@@ -1,0 +1,16 @@
+{
+  "name": "migration-to-firebase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-time migration script from MariaDB (15 legacy db_* databases) or SQL backups to Cloud Firestore",
+  "main": "migrate.js",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "migrate:dry-run": "node migrate.js --dry-run",
+    "verify": "node migrate.js --verify-only"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.2.0",
+    "mysql2": "^3.14.0"
+  }
+}

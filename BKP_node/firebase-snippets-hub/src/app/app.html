@@ -1,0 +1,83 @@
+<div class="app-shell">
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button
+        type="button"
+        class="menu-btn"
+        (click)="sidebarOpen.set(!sidebarOpen())"
+        aria-label="Toggle categories"
+      >
+        ☰
+      </button>
+      <a routerLink="/" class="brand">
+        <span class="brand-logo">&lt;/&gt;</span>
+        <div>
+          <strong>Snippets Hub</strong>
+          <small>{{ store.totalSnippetsCount() | number }} snippets · Firebase</small>
+        </div>
+      </a>
+    </div>
+
+    <nav class="topbar-nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        Snippets
+      </a>
+      <a routerLink="/links" routerLinkActive="active">Links</a>
+      @if (auth.isAdmin()) {
+        <a routerLink="/uploads" routerLinkActive="active">Storage Uploads</a>
+      }
+    </nav>
+
+    <div class="topbar-right">
+      <button
+        type="button"
+        class="btn btn-ghost"
+        (click)="themeService.toggle()"
+        [title]="'Switch to ' + (themeService.theme() === 'dark' ? 'light' : 'dark') + ' mode'"
+      >
+        {{ themeService.theme() === 'dark' ? '☀ Light' : '☾ Dark' }}
+      </button>
+
+      @if (auth.isAdmin()) {
+        <span class="admin-pill" title="Signed in as Admin">
+          ● Admin
+        </span>
+        <button type="button" class="btn btn-secondary" (click)="logout()">
+          Sign Out
+        </button>
+      } @else {
+        <a routerLink="/login" class="btn btn-primary">Admin Login</a>
+      }
+    </div>
+  </header>
+
+  <div class="layout-body">
+    <!-- Sidebar with 15 categories + counts -->
+    <aside class="sidebar" [class.open]="sidebarOpen()">
+      <div class="sidebar-header">
+        <span>Categories (15)</span>
+        <small>{{ store.cachedCategoriesCount() }} cached</small>
+      </div>
+
+      <div class="category-list">
+        @for (cat of store.categories(); track cat.id) {
+          <button
+            type="button"
+            class="cat-item"
+            [class.active]="store.selectedCategoryId() === cat.id"
+            (click)="selectCategory(cat.id)"
+          >
+            <span class="cat-name">{{ cat.label }}</span>
+            <span class="cat-count">{{ cat.count | number }}</span>
+          </button>
+        }
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content" (click)="sidebarOpen.set(false)">
+      <router-outlet />
+    </main>
+  </div>
+</div>

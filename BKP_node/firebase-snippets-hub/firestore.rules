@@ -1,0 +1,203 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Firebase Project: code-snippets-hub-67215
+//
+// Security Model Notes:
+// - `snippets`, `categories`, `links`, and `keywords` are public catalog
+//   collections containing non-PII technical snippets and references, so
+//   unauthenticated read access is intentionally permitted.
+// - Write operations require Firebase Authentication (`request.auth != null`).
+//   This assumes Firebase Authentication self-signup is disabled in the
+//   Firebase Console so only provisioned admin accounts can authenticate.
+//   To harden further, enforce a custom claim (e.g., `request.auth.token.admin == true`).
+// - File uploads are handled directly by Cloud Storage (`storage.rules` under
+//   `/uploads/{allPaths=**}`); `uploads_meta` is omitted and denied by default.
+//
+// Collection: snippets
+// Document ID: {snippetId} (e.g., "{category}_{legacyId}" or auto-ID)
+// Fields:
+//   - category: string (required, 1..40 chars)
+//   - legacyId: number (optional, >= 0)
+//   - title: string (required, 0..500 chars)
+//   - description: string (required, 0..200000 chars)
+//   - link: string (required, 0..2000 chars)
+//   - keywords: list (required, <= 50 items)
+//   - createdAt: timestamp (required, immutable on update)
+//   - updatedAt: timestamp (optional)
+//
+// Collection: categories
+// Document ID: {categoryId} (e.g., "javascript", "python")
+// Fields:
+//   - name: string (required, 1..40 chars)
+//   - count: int (required, >= 0)
+//   - updatedAt: timestamp (required)
+//
+// Collection: links
+// Document ID: {linkId}
+// Fields:
+//   - title: string (required, 0..500 chars)
+//   - url: string (required, 1..2000 chars)
+//   - description: string (optional, 0..5000 chars)
+//   - category: string (required, 0..40 chars)
+//   - createdAt: timestamp (required, immutable on update)
+//
+// Collection: keywords
+// Document ID: {keywordId}
+// Fields:
+//   - keyword: string (required, 0..200 chars)
+//   - title: string (required, 0..500 chars)
+//   - link: string (required, 0..2000 chars)
+//   - description: string (required, 0..5000 chars)
+//   - createdAt: timestamp (required, immutable on update)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request comes from an authenticated Firebase Auth user
+    // (admin-only accounts provisioned in Firebase Auth).
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Validate required fields exist on the incoming document.
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate the incoming document contains only allowed fields.
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate string type and inclusive min/max character length.
+    function validStringLength(field, minLen, maxLen) {
+      return request.resource.data[field] is string &&
+             request.resource.data[field].size() >= minLen &&
+             request.resource.data[field].size() <= maxLen;
+    }
+
+    // Validate optional string field (absent, or string within length bounds).
+    function isValidOptionalString(field, minLen, maxLen) {
+      return !(field in request.resource.data) ||
+             (request.resource.data[field] is string &&
+              request.resource.data[field].size() >= minLen &&
+              request.resource.data[field].size() <= maxLen);
+    }
+
+    // Validate list type and maximum element count.
+    function isValidList(value, maxSize) {
+      return value is list && value.size() <= maxSize;
+    }
+
+    // Ensure specified immutable fields are not modified during an update.
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators (Called in BOTH create and update rules)
+    // ===============================================================
+
+    function isValidSnippet(data) {
+      return hasRequiredFields(['category', 'title', 'description', 'link', 'keywords', 'createdAt']) &&
+             hasOnlyAllowedFields(['category', 'legacyId', 'title', 'description', 'link', 'keywords', 'createdAt', 'updatedAt']) &&
+             validStringLength('category', 1, 40) &&
+             (!('legacyId' in data) || (data.legacyId is number && data.legacyId >= 0)) &&
+             validStringLength('title', 0, 500) &&
+             validStringLength('description', 0, 200000) &&
+             validStringLength('link', 0, 2000) &&
+             isValidList(data.keywords, 50) &&
+             (data.keywords.size() == 0 || (data.keywords[0] is string && data.keywords[0].size() <= 200)) &&
+             data.createdAt is timestamp &&
+             (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidCategory(data) {
+      return hasRequiredFields(['name', 'count', 'updatedAt']) &&
+             hasOnlyAllowedFields(['name', 'count', 'updatedAt']) &&
+             validStringLength('name', 1, 40) &&
+             data.count is int && data.count >= 0 &&
+             data.updatedAt is timestamp;
+    }
+
+    function isValidLink(data) {
+      return hasRequiredFields(['title', 'url', 'category', 'createdAt']) &&
+             hasOnlyAllowedFields(['title', 'url', 'description', 'category', 'createdAt']) &&
+             validStringLength('title', 0, 500) &&
+             validStringLength('url', 1, 2000) &&
+             isValidOptionalString('description', 0, 5000) &&
+             validStringLength('category', 0, 40) &&
+             data.createdAt is timestamp;
+    }
+
+    function isValidKeyword(data) {
+      return hasRequiredFields(['keyword', 'title', 'link', 'description', 'createdAt']) &&
+             hasOnlyAllowedFields(['keyword', 'title', 'link', 'description', 'createdAt']) &&
+             validStringLength('keyword', 0, 200) &&
+             validStringLength('title', 0, 500) &&
+             validStringLength('link', 0, 2000) &&
+             validStringLength('description', 0, 5000) &&
+             data.createdAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Public snippet catalog: readable by everyone, writable by authenticated admins only.
+    match /snippets/{snippetId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && isValidSnippet(request.resource.data);
+      allow update: if isAuthenticated() &&
+                       isValidSnippet(request.resource.data) &&
+                       areImmutableFieldsUnchanged(['createdAt']);
+      allow delete: if isAuthenticated();
+    }
+
+    // Category summaries & counts: readable by everyone, writable by authenticated admins only.
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && isValidCategory(request.resource.data);
+      allow update: if isAuthenticated() && isValidCategory(request.resource.data);
+      allow delete: if isAuthenticated();
+    }
+
+    // Curated external/internal links: readable by everyone, writable by authenticated admins only.
+    match /links/{linkId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && isValidLink(request.resource.data);
+      allow update: if isAuthenticated() &&
+                       isValidLink(request.resource.data) &&
+                       areImmutableFieldsUnchanged(['createdAt']);
+      allow delete: if isAuthenticated();
+    }
+
+    // Keyword reference entries: readable by everyone, writable by authenticated admins only.
+    match /keywords/{keywordId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && isValidKeyword(request.resource.data);
+      allow update: if isAuthenticated() &&
+                       isValidKeyword(request.resource.data) &&
+                       areImmutableFieldsUnchanged(['createdAt']);
+      allow delete: if isAuthenticated();
+    }
+
+    // ===============================================================
+    // Default Deny
+    // ===============================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

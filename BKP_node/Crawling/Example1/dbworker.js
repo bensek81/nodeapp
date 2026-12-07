@@ -1,33 +1,13 @@
 
 const { parentPort } = require('worker_threads');
-const admin = require("firebase-admin");
+const { saveExchangeRates } = require('../firebase-uploader');
 
-//firebase credentials
-let firebaseConfig = {
-    apiKey: "XXXXXXXXXXXX-XXX-XXX",
-    authDomain: "XXXXXXXXXXXX-XXX-XXX",
-    databaseURL: "XXXXXXXXXXXX-XXX-XXX",
-    projectId: "XXXXXXXXXXXX-XXX-XXX",
-    storageBucket: "XXXXXXXXXXXX-XXX-XXX",
-    messagingSenderId: "XXXXXXXXXXXX-XXX-XXX",
-    appId: "XXXXXXXXXXXX-XXX-XXX"
-};
-
-// Initialize Firebase
-admin.initializeApp(firebaseConfig);
-let db = admin.firestore();
-// get current data in DD-MM-YYYY format
-let date = new Date();
-let currDate = `${date.getDate()}-${date.getMonth() + 1}-${date.getFullYear()}`;
-// recieve crawled data from main thread
-parentPort.once("message", (message) => {
-    console.log("Recieved data from mainWorker...");
-    // store data gotten from main thread in database
-    db.collection("Rates").doc(currDate).set({
-        rates: JSON.stringify(message)
-    }).then(() => {
-        // send data back to main thread if operation was successful
-        parentPort.postMessage("Data saved successfully");
+// Receive crawled data from main thread
+parentPort.once('message', (message) => {
+  console.log('Received data from mainWorker...');
+  saveExchangeRates(message)
+    .then((docId) => {
+      parentPort.postMessage(`Data saved successfully (Rates/${docId})`);
     })
-    .catch((err) => console.log(err))    
+    .catch((err) => console.error('Firestore upload failed:', err));
 });
