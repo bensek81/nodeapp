@@ -1,0 +1,5 @@
+__code-examples__sql__sql_query_duplicate_rows__?
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1 
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1
+SELECT [CaseNumber], COUNT(*) AS Occurrences FROM [CaseCountry] GROUP BY [CaseNumber] HAVING (COUNT(*) &gt; 1)
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1

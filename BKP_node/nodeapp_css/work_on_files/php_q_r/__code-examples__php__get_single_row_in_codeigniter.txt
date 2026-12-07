@@ -1,0 +1,2 @@
+__code-examples__php__get_single_row_in_codeigniter__?
+$query = $this-&gt;db-&gt;get(); $ret = $query-&gt;row(); return $ret-&gt;campaign_id;

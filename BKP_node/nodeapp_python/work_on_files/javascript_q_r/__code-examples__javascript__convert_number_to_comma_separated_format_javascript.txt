@@ -1,0 +1,5 @@
+__code-examples__javascript__convert_number_to_comma_separated_format_javascript__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+var n = 34523453.345 n.toLocaleString() &quot;34,523,453.345&quot; 
+// Convert a number to a string with commas function numberWithCommas(x) {     return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, &quot;,&quot;); }  // Convert a number to a string with commas taking into account decimal point function numberWithCommasDecimal(x) {     return x.toString().replace(/\B(?&lt;!\.\d*)(?=(\d{3})+(?!\d))/g, &quot;,&quot;); }
+x.toString().toLocaleString(); // x must be a number

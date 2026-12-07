@@ -1,0 +1,2 @@
+__code-examples__html__style_upload_button_vue__?
+&lt;input type=&quot;file&quot; ref=&quot;file&quot; style=&quot;display: none&quot;&gt; &lt;button @click=&quot;$refs.file.click()&quot;&gt;open file dialog&lt;/button&gt; 

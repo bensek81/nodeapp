@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_run_sql_query__?
+/*in Sql Server (SSMS)*/ /*Hightlight the statements you would like to execute*/ /*Then click on the green play button (somtimes with the word execute) or press F5*/
+mysql -u yourUserName -p yourDatabaseName &lt; yourFileName.sql
+sqlplus username/password@service	-- OR sqlplus / as sysdba  SQL&gt; SELECT * FROM dual;

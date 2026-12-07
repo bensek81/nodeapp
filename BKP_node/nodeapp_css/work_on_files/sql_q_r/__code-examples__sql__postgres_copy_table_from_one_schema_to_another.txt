@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_copy_table_from_one_schema_to_another__?
+create table schema2.the_table (like schema1.the_table including all); insert into schema2.the_table select *  from schema1.the_table;

@@ -1,0 +1,4 @@
+__code-examples__java__android_studio_start_activity__?
+Intent intent = new Intent(this, DisplayMessageActivity.class);         intent.putExtra(key:,value:);         startActivity(intent);
+startActivity(new Intent(getApplicationContext(), newActivity.class));
+ //Intent i = new Intent(getApplicationContext(), Second.class);                // startActivity(i);

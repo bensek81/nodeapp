@@ -1,0 +1,2 @@
+__code-examples__shell__docker_clean_logs__?
+truncate -s 0 /var/lib/docker/containers/*/*-json.log; 

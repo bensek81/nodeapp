@@ -1,0 +1,6 @@
+__code-examples__python__pandas_groupby_sum__?
+df.groupby(['Fruit','Name'])['Number'].sum()
+df.groupby(['att1', 'att2']).agg({'att1': &quot;count&quot;, 'att3': &quot;sum&quot;,'att4': 'mean'}) 
+df.groupby(['A','C'], as_index=False)['B'].sum() 
+df['new_column'] = df.groupby(['group_column'])['sum_column'].transform('sum')
+df.groupby(['Fiscal_Year','Billing_Group'])['CHARGE_AMT'].sum()

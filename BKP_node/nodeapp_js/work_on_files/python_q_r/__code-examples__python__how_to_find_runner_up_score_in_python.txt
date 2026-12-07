@@ -1,0 +1,6 @@
+__code-examples__python__how_to_find_runner_up_score_in_python__?
+price=[10,20,4,5,4,6,46,43,4,64,65,8,45,55,558,15,5,4,6,5,255,5] price.sort() price.reverse() max=price[0] sec_max=price[1] print(price) print(f&quot;the max is {max}, runner up is {sec_max}&quot;)
+from collections import Counter if __name__ == '__main__':     n = int(raw_input())     arr = Counter(map(int, raw_input().split())).keys()     arr.sort()     print arr[-2] 
+n = int(input()) arr = list(map(int, input().split())) zes = max(arr) i=0 while(i&lt;n):     if zes ==max(arr):         arr.remove(max(arr))     i+=1 print(max(arr)) #note: do not  use set() will not work for negative numbers # contact me : sandeshbhat2000@gmail.com
+if __name__ == '__main__':     n = int(input())     arr = map(int, input().split())     arr = list(arr)     x = max(arr)     y = -9999999     for i in range(0,n):         if arr[i]&lt;x and arr[i] &gt; y:             y = arr[i]          print(y) 
+if __name__ == '__main__':     n = int(input())     arr = map(int, input().split())     lista = list(arr)     lista.sort()     maximo = max(lista)     for actual in reversed(lista):         if actual == maximo:             lista.remove(max(lista))          print(max(lista)) 

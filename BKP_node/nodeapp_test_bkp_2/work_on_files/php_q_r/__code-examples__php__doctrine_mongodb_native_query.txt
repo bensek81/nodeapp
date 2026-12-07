@@ -1,0 +1,2 @@
+__code-examples__php__doctrine_mongodb_native_query__?
+/** @var DocumentManager $documentManager */ $documentManager = $this-&gt;container 	-&gt;get('doctrine_mongodb') 	-&gt;getManager();  $mongoClient = $documentManager-&gt;getConnection()-&gt;getMongoClient();  $db = $mongoClient-&gt;selectDB('dbname');  $collection = $mongoClient-&gt;selectCollection($db, 'collectionName'); $results = $collection-&gt;find();

@@ -1,0 +1,4 @@
+__code-examples__shell__thunk_redux__?
+npm&nbsp;install&nbsp;--save&nbsp;redux-thunk
+import { createStore, applyMiddleware } from 'redux'; import thunk from 'redux-thunk'; import rootReducer from './reducers/index';  // Note: this API requires redux@&gt;=3.1.0 const store = createStore(rootReducer, applyMiddleware(thunk));
+import { createStore, applyMiddleware } from 'redux'; import thunk from 'redux-thunk';  const store = createStore(     rootReducer,     applyMiddleware(thunk) );  /*** remember to install redux-thunk: */ npm i redux-thunk --save-dev

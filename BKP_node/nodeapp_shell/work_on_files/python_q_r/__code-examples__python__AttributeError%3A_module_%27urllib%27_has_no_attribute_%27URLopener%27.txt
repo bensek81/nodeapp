@@ -1,0 +1,2 @@
+__code-examples__python__AttributeError%3A_module_%27urllib%27_has_no_attribute_%27URLopener%27__?
+import urllib.request  with urllib.request.urlopen(&quot;http://www.python.org&quot;) as url:     s = url.read()     # I'm guessing this would output the html source code ?     print(s)

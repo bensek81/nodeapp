@@ -1,0 +1,2 @@
+__code-examples__java__read_csv_java_android__?
+import com.opencsv.CSVReader; import java.io.IOException; import java.io.FileReader;   ...  try {     CSVReader reader = new CSVReader(new FileReader(&quot;yourfile.csv&quot;));     String[] nextLine;     while ((nextLine = reader.readNext()) != null) {         // nextLine[] is an array of values from the line         System.out.println(nextLine[0] + nextLine[1] + &quot;etc...&quot;);     } } catch (IOException e) {  }

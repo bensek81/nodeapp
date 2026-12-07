@@ -1,0 +1,5 @@
+__code-examples__css__image_blur_css__?
+/* Answer to &quot;blur behind element css&quot; */  /* 	This blurs everything behind the element it's applied to */  backdrop-filter: blur(10px);
+  filter: blur(8px);   -webkit-filter: blur(8px);
+.mydiv { filter: grayscale(50%) }  /* Graut alle Bilder um 50% aus und macht sie um 10px unscharf */ img {   filter: grayscale(0.5) blur(10px); }
+backdrop-filter: blur(5px);

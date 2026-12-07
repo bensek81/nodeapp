@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_script_to_disable_screensaver__?
+#The below script will trigger dot key every 60 secs  param($minutes = 60) #//Duration. Until 60 mins below script will run  $myshell = New-Object -com &quot;Wscript.Shell&quot;  for ($i = 0; $i -lt $minutes; $i++) {   Start-Sleep -Seconds 60 #//every 60 secs dot key press   $myshell.sendkeys(&quot;.&quot;) }

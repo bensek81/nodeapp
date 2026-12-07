@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_open_chrome_url_in_incognito__?
+[System.Diagnostics.Process]::Start(&quot;chrome.exe&quot;,&quot;--incognito $url&quot;) 

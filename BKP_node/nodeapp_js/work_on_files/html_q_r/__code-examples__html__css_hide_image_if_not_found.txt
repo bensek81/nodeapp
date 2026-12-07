@@ -1,0 +1,2 @@
+__code-examples__html__css_hide_image_if_not_found__?
+&lt;!-- hide image if not find --&gt; &lt;img src=&quot;image.png&quot; onerror=&quot;this.style.display='none'&quot;/&gt;  &lt;!-- show image after load --&gt; &lt;img src=&quot;image.png&quot; style=&quot;display: none&quot; onload=&quot;this.style.display=''&quot;&gt;

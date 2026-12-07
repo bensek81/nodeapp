@@ -1,0 +1,3 @@
+__code-examples__javascript__string_reduction_javascript__?
+// method to extend String to call reduce the same way as an Array String.prototype.reduce = function () {      return this.split().reduce(...arguments); }  // sum of the ascii codes using the newly created String prototype method str.reduce((a,b) =&gt; a + b.charCodeAt(0), 0);
+let str = &quot;hello&quot;; // reduce string to the sum of the ascii codes of its characters str.split().reduce((a,b) =&gt; a + b.charCodeAt(0), 0);

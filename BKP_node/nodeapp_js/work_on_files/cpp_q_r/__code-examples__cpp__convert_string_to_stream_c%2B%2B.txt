@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_string_to_stream_c%2B%2B__?
+// stringstream::str #include &lt;string&gt;       // std::string #include &lt;iostream&gt;     // std::cout #include &lt;sstream&gt;      // std::stringstream, std::stringbuf  int main () {   std::stringstream ss;   ss.str (&quot;Example string&quot;);   std::string s = ss.str();   std::cout &lt;&lt; s &lt;&lt; '\n';   return 0; }

@@ -1,0 +1,7 @@
+__code-examples__php__str_replace_php__?
+&lt;?php //str_replace(&quot;Original Value&quot;, &quot;Value to be replaced&quot;, &quot;String&quot;); $result = str_replace(&quot;1&quot;, &quot;2&quot;, &quot;This is number 1&quot;); // Output: This is number 2 ?&gt;
+str_replace ($search, $replace, $subject);
+$var1 = 'hello.world'; $var2 = str_replace(&quot;.&quot;, &quot;-&quot;, $var1); echo $var2; // hello-world 
+echo str_replace(&quot;worss&quot;,&quot;world&quot;,&quot;Hello worss in PHP!!&quot;);
+//replaces every occurence of $search with $replace in the string $subject str_replace ($search, $replace, $subject);
+str_replace ( array|string $needle , array|string $needle_replacement , string|array $haystack , int &amp;$output_count = null ) : string|array str_replace ($needle, $needle_replacement, $haystack, $output_count);   // $needle --&gt; the string value or array of string values you're looking for   // $needle_replacement --&gt; the string value or array of string values you'll replace the needle(s) with   // $haysytack --&gt; the string or array of strings you'd like to search/replace needles in   // $output_count --&gt; not an input, but can be used to get an aggregator to count how many needles were replaced  str_replace ($needle, $needle_replacement, $haystack) //w/out count

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_play_pause_button__?
+var button = document.getElementById(&quot;button&quot;); var audio = document.getElementById(&quot;player&quot;);  button.addEventListener(&quot;click&quot;, function(){   if(audio.paused){     audio.play();     button.innerHTML = &quot;Pause&quot;;   } else {     audio.pause();     button.innerHTML = &quot;Play&quot;;   } });

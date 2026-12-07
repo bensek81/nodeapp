@@ -1,0 +1,3 @@
+__code-examples__python__python_for_enumerate_loop__?
+&gt;&gt;&gt; values = [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;] &gt;&gt;&gt; for count, value in enumerate(values): ...     print(count, value) ... 0 a 1 b 2 c 
+presidents = [&quot;Washington&quot;, &quot;Adams&quot;, &quot;Jefferson&quot;, &quot;Madison&quot;, &quot;Monroe&quot;, &quot;Adams&quot;, &quot;Jackson&quot;] for num, name in enumerate(presidents, start=1):     print(&quot;President {}: {}&quot;.format(num, name)) 

@@ -1,0 +1,2 @@
+__code-examples__cpp__cuda_allocate_memory__?
+  const size_t SIZE = 900;   float *abc;   cudaMalloc((void **)&amp;abc, SIZE * SIZE * sizeof(float));

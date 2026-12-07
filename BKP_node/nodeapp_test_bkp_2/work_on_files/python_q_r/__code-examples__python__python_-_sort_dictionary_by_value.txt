@@ -1,0 +1,4 @@
+__code-examples__python__python_-_sort_dictionary_by_value__?
+s = {1: 1, 7: 2, 4: 2, 3: 1, 8: 1} k = dict(sorted(s.items(),key=lambda x:x[0],reverse = True)) print(k)
+d = {'one':1,'three':3,'five':5,'two':2,'four':4}  # Sort a = sorted(d.items(), key=lambda x: x[1])  # Reverse sort r = sorted(d.items(), key=lambda x: x[1], reverse=True)
+from collections import OrderedDict dd = OrderedDict(sorted(d.items(), key=lambda x: x[1])) print(dd)

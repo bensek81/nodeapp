@@ -1,0 +1,4 @@
+__code-examples__python__how_to_split_an_input_in_python_by_comma__?
+lst = input().split(',')
+ string = input('Input')     &gt;&gt;&gt; 1,2     print(cord.split(','))     &gt;&gt;&gt;['1', '2']
+lst = input().split(',')#can use any seperator value inside '' of split print (lst) #given input = hello,world #output: ['hello', 'world'] #another example  lst = input().split(' ; ')#can use any seperator value inside '' of split print (lst) #given input = hello ; world ; hi there #output: ['hello', 'world', 'hi there']

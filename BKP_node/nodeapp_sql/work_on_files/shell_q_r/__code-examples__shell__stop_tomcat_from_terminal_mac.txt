@@ -1,0 +1,3 @@
+__code-examples__shell__stop_tomcat_from_terminal_mac__?
+kill -9 $(lsof -t -i:8080)
+$ netstat -an | grep 8080

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_it_so_the_pygame_window_will_close__?
+running = True while running:   for event in pygame.event.get():     if event.type == pygame.QUIT:       running = False     if running == False:       pygame.quit()

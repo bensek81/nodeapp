@@ -1,0 +1,2 @@
+__code-examples__css__hard_blink__?
+.blink {   animation: blink 1s step-start infinite; }  @keyframes blink {   50% {     opacity: 0;   } }

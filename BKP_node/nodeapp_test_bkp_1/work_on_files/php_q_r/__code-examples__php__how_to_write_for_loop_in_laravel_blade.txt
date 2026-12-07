@@ -1,0 +1,4 @@
+__code-examples__php__how_to_write_for_loop_in_laravel_blade__?
+&lt;div&gt;     @for ($i = 0; $i &lt; $max; $i++) //Where $max is whatever you need as break condition.         &lt;p&gt;{{ $i }}&lt;/p&gt; //This would print $i in a paragraph. You do whatever you need here.     @endfor &lt;/div&gt;
+// For @for ($i = 0; $i &lt; max_value; $i++)      //your code @endfor //Foreach @foreach ($items as $item)      //your code @endforeach
+@for ($i = 0; $i &lt; 10; $i++)     The current value is {{ $i }} @endfor  @foreach ($users as $user)     &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach  @forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse  @while (true)     &lt;p&gt;I'm looping forever.&lt;/p&gt; @endwhile

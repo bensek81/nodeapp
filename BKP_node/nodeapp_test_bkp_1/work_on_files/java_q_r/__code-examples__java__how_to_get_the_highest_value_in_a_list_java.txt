@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_the_highest_value_in_a_list_java__?
+import java.util.*; public class CollectionsMaxExample2 { public static void main(String[] args) { //Create collections lists. List&lt;Integer&gt; list = Arrays.asList(20, 10, 100, 140, 250); Integer max = Collections.max(list); System.out.println(&quot;Maximum element is: &quot;+max); }

@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__nodejs__node_js_post_multipart%2Fform-data__?
+var jsonUpload = {  };
+var formData = {
+    'file': fs.createReadStream(fileName),
+    'jsonUpload': JSON.stringify(jsonUpload)
+};
+var uploadOptions = {
+    "url": "https://upload/url",
+    "method": "POST",
+    "headers": {
+        "Authorization": "Bearer " + accessToken
+    },
+    "formData": formData
+}
+var req = request(uploadOptions, function(err, resp, body) {
+    if (err) {
+        console.log('Error ', err);
+    } else {
+        console.log('upload successful', body)
+    }
+});

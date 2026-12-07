@@ -1,0 +1,5 @@
+__code-examples__css__how_to_specify_multiple_transitions_for_multiple_properties_in_transition_property__?
+.myclass {   	/* ... */     transition: all 200ms ease;     transition-property: box-shadow, height, width, background, font-size; }
+.nav a {   transition: color .2s, text-shadow .2s; }
+.class-name {   /* element transitions top and font-size for two seconds */   transition: height 2s ease-in-out, font-size 2s ease-in-out; }
+/*You can add more and more using commas*/ .class-name {   /* element transitions top and font-size for two seconds */   transition: height 2s ease-in-out, font-size 2s ease-in-out; } 

@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_select_input_value_empty_and_hasclass__?
+$('.check-fields').on('click', function () {
+
+    var reqlength = $('.required-entry').length;
+    console.log(reqlength);
+    var value = $('.required-entry').filter(function () {
+        return this.value != '';
+    });
+
+    if (value.length>=0 && (value.length !== reqlength)) {
+        alert('Please fill out all required fields.');
+    } else {
+        alert('Everything has a value.');
+    }
+});

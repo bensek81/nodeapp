@@ -1,0 +1,2 @@
+__code-examples__php__%24this__?
+ &lt;?php class&nbsp;Test { &nbsp;&nbsp;&nbsp;&nbsp;static&nbsp;public&nbsp;function&nbsp;getNew() &nbsp;&nbsp;&nbsp;&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;new&nbsp;static; &nbsp;&nbsp;&nbsp;&nbsp;} }  class&nbsp;Child&nbsp;extends&nbsp;Test {}  $obj1&nbsp;=&nbsp;new&nbsp;Test(); $obj2&nbsp;=&nbsp;new&nbsp;$obj1; var_dump($obj1&nbsp;!==&nbsp;$obj2);  $obj3&nbsp;=&nbsp;Test::getNew(); var_dump($obj3&nbsp;instanceof&nbsp;Test);  $obj4&nbsp;=&nbsp;Child::getNew(); var_dump($obj4&nbsp;instanceof&nbsp;Child); ?&gt;  

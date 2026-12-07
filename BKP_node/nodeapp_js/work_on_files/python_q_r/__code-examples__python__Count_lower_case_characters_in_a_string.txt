@@ -1,0 +1,2 @@
+__code-examples__python__Count_lower_case_characters_in_a_string__?
+def n_lower_chars(string):     return sum([int(c.islower()) for c in string])

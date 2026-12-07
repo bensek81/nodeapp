@@ -1,0 +1,2 @@
+__code-examples__python__python_divide_every_element_in_a_list_by_a_number__?
+# Example usage using list comprehension: # Say you want to divide every number in your_list by some number your_list = [10,20,30,40,50,60,70,80,90] new_list = [x / 10 for item in your_list]  print(new_list) --&gt; [1,2,3,4,5,6,7,8,9] # Each number divided by 10

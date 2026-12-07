@@ -1,0 +1,2 @@
+__code-examples__html__import_html_into_html__?
+&lt;html&gt;    &lt;head&gt;      &lt;script src=&quot;jquery.js&quot;&gt;&lt;/script&gt;      &lt;script&gt;      $(function(){       $(&quot;#includeContent&quot;).load(&quot;fileName.html&quot;);      });     &lt;/script&gt;    &lt;/head&gt;     &lt;body&gt;       &lt;div id=&quot;includeContent&quot;&gt;&lt;/div&gt;   &lt;/body&gt;  &lt;/html&gt;

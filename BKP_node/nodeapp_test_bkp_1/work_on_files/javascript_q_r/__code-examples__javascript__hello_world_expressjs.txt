@@ -1,0 +1,3 @@
+__code-examples__javascript__hello_world_expressjs__?
+//to run : node filename.js const express = require('express') const app = express() const port = 3000  app.get('/', (req, res) =&gt; res.send('Hello World!'))  app.listen(port, () =&gt; console.log(`Example app listening at http://localhost:${port}`))  //visit localhost:3000 // assuming you have done 1) npm init 2) npm install express
+const&nbsp;express&nbsp;=&nbsp;require('express')const&nbsp;app&nbsp;=&nbsp;express()&nbsp;app.get('/',&nbsp;function&nbsp;(req,&nbsp;res)&nbsp;{&nbsp;&nbsp;res.send('Hello&nbsp;World')})&nbsp;app.listen(3000)

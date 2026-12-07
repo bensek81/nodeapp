@@ -1,0 +1,4 @@
+__code-examples__php__php_get_string_size__?
+$str = &quot;Hello Grepper!&quot;; echo strlen($str); //echo 14
+/* To measure the length of string there is built-in function in php which returns the exact length of string. */  Syntax: strlen(paramenter);  &lt;?php $name = 'ankur'; echo &quot;Name Length : &quot;.strlen($name);  // Name Length : 5  $message = 'Welcome greppers !'; echo &quot;Message Length : &quot;.strlen($message);  // Message Length : 18 ?&gt;    /* I hope it will help you. Namaste */
+$str = 'abcdef'; echo strlen($str); // 6

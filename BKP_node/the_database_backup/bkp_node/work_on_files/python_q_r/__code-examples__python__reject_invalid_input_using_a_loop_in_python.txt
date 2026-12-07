@@ -1,0 +1,2 @@
+__code-examples__python__reject_invalid_input_using_a_loop_in_python__?
+take input while incorrect input:     take input      #Eg. Taking the month input for the first quarter of the year. months = ['january', 'february', 'march'] month = input('Select the month').lower() while month not in months:   month = input('Oops! Incorrect input. Select month again').lower()       

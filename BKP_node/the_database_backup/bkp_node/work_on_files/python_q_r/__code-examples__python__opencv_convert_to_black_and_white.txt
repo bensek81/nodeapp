@@ -1,0 +1,3 @@
+__code-examples__python__opencv_convert_to_black_and_white__?
+import cv2 &nbsp;&nbsp; originalImage = cv2.imread('C:/Users/N/Desktop/Test.jpg') grayImage = cv2.cvtColor(originalImage, cv2.COLOR_BGR2GRAY) &nbsp;&nbsp; (thresh, blackAndWhiteImage) = cv2.threshold(grayImage, 127, 255, cv2.THRESH_BINARY) &nbsp; cv2.imshow('Black white image', blackAndWhiteImage) cv2.imshow('Original image',originalImage) cv2.imshow('Gray image', grayImage) &nbsp;&nbsp; cv2.waitKey(0) cv2.destroyAllWindows() 
+import cv2  originalImage = cv2.imread(&quot;PATH/TO/IMG&quot;) grayImage = cv2.cvtColor(originalImage, cv2.COLOR_BGR2GRAY)

@@ -1,0 +1,4 @@
+__code-examples__java__HTTP_FAILED%3A_java.net.UnknownServiceException%3A_CLEARTEXT_communication_to_ztdev.co.za_not_permitted_by_network_security_policy__?
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt; &lt;manifest ...&gt;     &lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;     &lt;application         ...         android:usesCleartextTraffic=&quot;true&quot;         ...&gt;         ...     &lt;/application&gt; &lt;/manifest&gt;
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt; &lt;network-security-config&gt;     &lt;base-config cleartextTrafficPermitted=&quot;true&quot; /&gt; &lt;/network-security-config&gt;  in manifest  &lt;application         android:usesCleartextTraffic=&quot;true&quot;     &lt;/application&gt;
+Muito obrigada

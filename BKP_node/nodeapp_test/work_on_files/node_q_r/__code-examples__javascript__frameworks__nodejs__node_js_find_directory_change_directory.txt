@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__node_js_find_directory_change_directory__?
+// get current directory 
+var cur_dir = process.cwd();
+console.log(cur_dir);
+// change current directory
+
+process.chdir('C:\\Projects\\experiments');
+console.log(process.cwd()); 
+
+// path.join for cross-platform paths:
+const path = require('path');
+process.chdir(path.join('C:', 'Projects', 'experiments'));
+console.log(process.cwd()); 
+process.exit();

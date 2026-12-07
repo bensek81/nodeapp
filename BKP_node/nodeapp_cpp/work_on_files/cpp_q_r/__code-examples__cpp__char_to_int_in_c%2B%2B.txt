@@ -1,0 +1,7 @@
+__code-examples__cpp__char_to_int_in_c%2B%2B__?
+char a = '6'; //bounded by 0 and 9 int n1 = a - '0';  int n2 = a - 48;  int n3 = std::stoi(&amp;a);
+std::string s = std::to_string(number); char const *pchar = s.c_str();  //use char const* as target type
+int x = std::stoi(&quot;42&quot;)
+int x = character - '0'
+int x  = '9' - 48; // x now equals 9 as an integer
+char a = '4'; int ia = a - '0';

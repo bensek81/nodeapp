@@ -1,0 +1,2 @@
+__code-examples__shell__bash_service_list__?
+# list all running services systemctl list-units --type=service  # look for one in particular systemctl list-units --type=service | grep serviceName

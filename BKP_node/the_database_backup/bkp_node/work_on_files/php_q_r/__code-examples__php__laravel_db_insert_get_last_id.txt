@@ -1,0 +1,4 @@
+__code-examples__php__laravel_db_insert_get_last_id__?
+// how to get last inserted id in laravel  //METHOD-1 $data-&gt;save(); $lastId = $data-&gt;id;  //METHOD-2 $data = Booking::latest('id')-&gt;first(); $id = data-&gt;id;
+$id = DB::table('users')    -&gt;insertGetId(  	  ['name' =&gt; 'Akash Savani', 'email'=&gt;'akash@gmail.com']  );
+$data-&gt;save(); $data-&gt;id; 

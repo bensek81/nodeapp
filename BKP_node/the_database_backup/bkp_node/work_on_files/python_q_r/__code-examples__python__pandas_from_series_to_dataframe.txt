@@ -1,0 +1,6 @@
+__code-examples__python__pandas_from_series_to_dataframe__?
+#To convert a series to a dataframe simply apply the to_frame() method #to the series s.to_frame() 
+&gt;&gt;&gt; s = pd.Series([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;], ...               name=&quot;vals&quot;) &gt;&gt;&gt; s.to_frame()   vals 0    a 1    b 2    c 
+df = pd.DataFrame([s]) print (df)          product_id_y  count 6159402       1159730      1
+import pandas as pd  data = {'First_Name': ['Jeff','Tina','Ben','Maria','Rob']} df = pd.DataFrame(data, columns = ['First_Name'])  print(df) #	First_Name #0       Jeff #1       Tina #2        Ben #3      Maria #4        Rob  print(type(df)) # &lt;class 'pandas.core.frame.DataFrame'&gt;  df = df.squeeze() # &lt;- Converts to a pandas series print(df) #0     Jeff #1     Tina #2      Ben #3    Maria #4      Rob #Name: First_Name, dtype: object  print(type(df)) # &lt;class 'pandas.core.series.Series'&gt;
+pd.DataFrame({'email':sf.index, 'list':sf.values})

@@ -1,0 +1,2 @@
+__code-examples__css__when_hover_target_diffrent_element__?
+//cube is directly inside the container: #container:hover &gt; #cube { background-color: yellow; }  //cube is next to (after containers closing tag) the container: #container:hover + #cube { background-color: yellow; }  //If the cube is somewhere inside the container: #container:hover #cube { background-color: yellow; }  //If the cube is a sibling of the container: #container:hover ~ #cube { background-color: yellow; }

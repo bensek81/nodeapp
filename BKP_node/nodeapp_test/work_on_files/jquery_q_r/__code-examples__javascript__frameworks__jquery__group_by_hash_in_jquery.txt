@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__group_by_hash_in_jquery__?
+const users = [{
+    name: "Jim",
+    color: "blue"
+  },
+  {
+    name: "Sam",
+    color: "blue"
+  },
+  {
+    name: "Eddie",
+    color: "green"
+  },
+  {
+    name: "Robert",
+    color: "green"
+  },
+];
+const groupBy = (arr, key) => {
+  const initialValue = {};
+  return arr.reduce((acc, cval) => {
+    const myAttribute = cval[key];
+    acc[myAttribute] = [...(acc[myAttribute] || []), cval]
+    return acc;
+  }, initialValue);
+};
+
+const res = groupBy(users, "color");
+console.log("group by:", res);

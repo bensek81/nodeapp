@@ -1,0 +1,3 @@
+__code-examples__java__geting_max_value_in_priority_queue_java__?
+PriorityQueue&lt;Integer&gt; maxPQ = new PriorityQueue&lt;&gt;((a,b) -&gt; b - a);  
+PriorityQueue&lt;Integer&gt; maxPriorityQ = new PriorityQueue&lt;Integer&gt;(Collections.reverseOrder());

@@ -1,0 +1,3 @@
+__code-examples__cpp__sleep_not_declared_in_this_scope_c%2B%2B__?
+Solution: #include &lt;unistd.h&gt;  Include unistd.h header file will solve the error.  Explanation: &quot;sleep&quot; function in c++ context, include in header file &quot;unistd.h&quot; .  otherwise we can see compilation error like below.  prashad@ubuntu:~/test$ g++ open_videofile.cpp  `pkg-config --cflags --libs opencv` -g  open_videofile.cpp: In function &lsquo;int main(int, char**)&rsquo;: open_videofile.cpp:34:2: error: &lsquo;sleep&rsquo; was not declared in this scope   sleep(5);   ^~~~~   
+&quot; 's' should be in the form of uppercase in Sleep&quot;

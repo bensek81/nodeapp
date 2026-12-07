@@ -1,0 +1,2 @@
+__code-examples__cpp__error%3A_%27std%3A%3Ahigh_resolution_clock%27_has_not_been_declared__?
+#include &lt;chrono&gt; using std::chrono::high_resolution_clock; using std::chrono::microseconds; using std::chrono::duration_cast;  auto start = high_resolution_clock::now(); rd(n); auto stop = high_resolution_clock::now(); auto duration = duration_cast&lt;microseconds&gt;(stop-start); std::cout &lt;&lt; duration.count() &lt;&lt; std::endl;

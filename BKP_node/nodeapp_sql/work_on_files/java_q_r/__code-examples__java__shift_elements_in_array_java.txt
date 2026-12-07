@@ -1,0 +1,2 @@
+__code-examples__java__shift_elements_in_array_java__?
+// Shift right from index of 'a' to 'b' for(int i = b; i&gt;a; i--) { array[i] = array[i-1]; } /* Note: element at 'a' index will remain unchanged */  // Shift left from index of 'b' to 'a'  for(int i = a; i&lt;b; i++) { array[i] = array[i+1]; } /* Note: element at 'b' index will remain unchanged */      

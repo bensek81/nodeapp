@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_make_a_array_in_c%2B%2B__?
+int foo [] = { 16, 2, 77, 40, 12071 };
+void initarr(int arrgender[TOT_MALE][TOT_FEMALE])   {       for(int a =0; a &lt; TOT_MALE;a++)       {           for(int b = 0; b &lt; TOT_FEMALE;b++)           {               arrgender[a][b] = 0;           }       }
+// datatype var_name[howmuch value you need to store] = {values, values} int a[5] = {1, 2 3, 4, 5};
+int foo[5] = {0};

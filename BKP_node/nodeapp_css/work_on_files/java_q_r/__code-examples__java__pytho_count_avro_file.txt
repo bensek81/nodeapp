@@ -1,0 +1,2 @@
+__code-examples__java__pytho_count_avro_file__?
+Get the latest released version or build it from source. https://github.com/jwoschitz/avrocount/releases/latest  Then simply invoke the tool via  java -jar avrocount.jar /path/to/myfile.avro  And it will print the amount of records found within the file to stdout.    Folders containing avro files  java -jar avrocount.jar /path/to/folder

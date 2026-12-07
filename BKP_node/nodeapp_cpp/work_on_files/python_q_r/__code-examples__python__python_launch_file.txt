@@ -1,0 +1,3 @@
+__code-examples__python__python_launch_file__?
+#how to open file with the default application for that file set by the OS  import os  filename = &quot;PATH_TO_FILE&quot; # EG. &quot;C:\Users\baguette\Downloads\image.png&quot;  os.system(&quot;open &quot; + shlex.quote(filename)) #MacOS/X os.system(&quot;start &quot; + filename) #windows  #Information and more available at  #https://stackoverflow.com/questions/434597/open-document-with-default-os-application-in-python-both-in-windows-and-mac-os
+# press [windows] + [R] (on windows only) # use the command : cd/the_way_of_your_program # and now use this command :  py the_name_of_your_program.py   # don't forget to write the extension (py for python)  # at the end of your program name

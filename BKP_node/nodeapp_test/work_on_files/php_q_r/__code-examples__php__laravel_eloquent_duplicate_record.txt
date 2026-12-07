@@ -1,0 +1,2 @@
+__code-examples__php__laravel_eloquent_duplicate_record__?
+// Retrieve the first task $task = Task::first();  $newTask = $task-&gt;replicate(); $newTask-&gt;project_id = 16; // the new project_id $newTask-&gt;save();

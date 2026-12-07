@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__firstElementChild_jquery_equivalent__?
+  $('#myList > li:first-child');
+// or
+$('#myList').children('li:first-child');
+// or
+$('#myList > li').first();
+// or
+$('#myList').children().first();
+// and so on
+

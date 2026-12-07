@@ -1,0 +1,10 @@
+__code-examples__23__Error%3A_EPERM%3A_operation_not_permitted%2C_mkdir_%27C%3A%5CUsers%5CSHUBHAM%7EKUNWAR%27_command_not_found%3A_create-react-app__?
+Open Terminal
+Go to c:/users and run dir /x 
+check shorter name of your usernsme you found with dir/x 
+//In my case my username is Nandini Jain and I got short id= NANDIN~1
+and run npm config set cache "C:/Users/<shortname-you-found-with-dir/x>/AppData/Roaming/npm-cache" --global
+//I ran the command
+//C:/Users/NANDIN~1/AppData/Roaming/npm-cache" --global
+
+HOPE THIS WILL WORK BECAUSE ITS THE ONLY REASON OF YOUR QUERY.

@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__jquery__jquery_wait_for_all_ajax_requests_to_complete__?
+//jQuery waiting for all ajax calls to complete b4 running
+$.when(ajaxCall1(), ajaxCall2()).done(function(ajax1Results,ajax2Results){
+    //this code is executed when all ajax calls are done
+});
+
+function ajaxCall1() {
+    return  $.ajax({
+        url: "some_url.php",
+        success: function(result){
+            console.log(result); 
+        }
+    });
+}   
+
+function ajaxCall2() {
+    return  $.ajax({
+        url: "some_url.php",
+        success: function(result){
+            console.log(result); 
+        }
+    });
+}

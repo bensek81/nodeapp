@@ -1,0 +1,2 @@
+__code-examples__cpp__swap_function_c%2B%2B_using_pointer__?
+#include &lt;stdio.h&gt; void SwapValue(int &amp;a, int &amp;b) { &nbsp; &nbsp;int t = a; &nbsp; &nbsp;a = b; &nbsp; &nbsp;b = t; } int main() { &nbsp; &nbsp;int a, b; &nbsp; &nbsp;printf(&quot;Enter value of a : &quot;); &nbsp; &nbsp;scanf(&quot;%d&quot;, &amp;a); &nbsp; &nbsp;printf(&quot;\nEnter value of b : &quot;); &nbsp; &nbsp;scanf(&quot;%d&quot;, &amp;b); &nbsp; &nbsp;SwapValue(a, b); &nbsp; &nbsp;printf(&quot;\nAfter swapping, the values are: a = %d, b = %d&quot;, a, b); &nbsp; &nbsp;return 0; }

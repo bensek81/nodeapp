@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_deploy_angular_site_firebase__?
+In the terminal: $ ng build --prod $ npm install -g firebase-tools $ firebase login $ firebase init //choose dist/&lt;project-name&gt; as public directory //index.html should not be overwritten $ firebase deploy
+{   &quot;hosting&quot;: {     &quot;public&quot;: &quot;dist/your_application_name&quot;,     &quot;ignore&quot;: [       &quot;firebase.json&quot;,       &quot;**/.*&quot;,       &quot;**/node_modules/**&quot;     ],     &quot;rewrites&quot;: [       {         &quot;source&quot;: &quot;**&quot;,         &quot;destination&quot;: &quot;/index.html&quot;       }     ]   } }

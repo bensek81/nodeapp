@@ -1,0 +1,2 @@
+__code-examples__cpp__Sum_of_first_and_last_digit_of_a_number_in_C%2B%2B__?
+// not my code but I figured it would be useful  int number, sum=0, firstDigit, lastDigit;       //Reading a number from user     cout&lt;&lt;&quot;Enter any number:&quot;;     cin&gt;&gt;number;       lastDigit = number % 10;      firstDigit = number;      while(number &gt;= 10)     {         number = number / 10;     }     firstDigit = number;       //Finding sum of first and last digit     sum = firstDigit + lastDigit;      cout&lt;&lt;&quot;Sum of first and last digit: &quot;&lt;&lt;sum;

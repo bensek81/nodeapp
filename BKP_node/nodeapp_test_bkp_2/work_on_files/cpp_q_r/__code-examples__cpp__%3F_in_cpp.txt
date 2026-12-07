@@ -1,0 +1,6 @@
+__code-examples__cpp__%3F_in_cpp__?
+int nums[100] = {0}; // initiallize all values to 0  int nums[5] = {1,2,3,4,5};  // type name[size] = {values};
+e = ((a &lt; d) ? (a++) : (a = d))   //advance if else condition
+int foo [5];
+#include &lt;iostream&gt;     // macro definition  #define LIMIT 5   int main()  {      for (int i = 0; i &lt; LIMIT; i++) {          std::cout &lt;&lt; i &lt;&lt; &quot;\n&quot;;      }         return 0;  } 
+You can use '#' sign to get exact name of an argument passed to a macro: #define what_is(x) cerr &lt;&lt; #x &lt;&lt; &quot; is &quot; &lt;&lt; x &lt;&lt; endl; int variable = 376; what_is(variable); // prints &quot;variable is 376&quot;

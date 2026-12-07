@@ -1,0 +1,2 @@
+__code-examples__cpp__print_text_colour_C%2B%2B__?
+#include &lt;stdio.h&gt;    // [0;31m	Red // [1;31m	Bold Red // [0;32m	Green // [1;32m	Bold Green // [0;33m	Yellow // [01;33m	Bold Yellow // [0;34m	Blue // [1;34m	Bold Blue // [0;35m	Magenta // [1;35m	Bold Magenta // [0;36m	Cyan // [1;36m	Bold Cyan // [0m	Reset     int main () {   printf(&quot;\033[1;31m&quot;);   printf(&quot;Hello world\n&quot;);   printf(&quot;\033[0m;&quot;)   return 0; } 

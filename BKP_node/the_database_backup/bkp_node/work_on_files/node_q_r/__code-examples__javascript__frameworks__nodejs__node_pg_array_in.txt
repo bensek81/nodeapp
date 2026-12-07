@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_pg_array_in__?
+client.query(
+	"SELECT * FROM stooges WHERE name = ANY ($1)", [
+		['larry', 'curly', 'moe']
+	]
+);

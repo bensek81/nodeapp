@@ -1,0 +1,2 @@
+__code-examples__cpp__arguments_to_a_class_instance_c%2B%2B__?
+int courseId = 0; Instructor instructor; // Here we default construct an Instructor std::string courseName = &quot;Foo&quot;; std::string dept = &quot;Bar&quot;;  Course my_course(courseId, instructor, courseName, dept); //                         ^^^^^^^^^^ //              Here the Instructor is being passed 

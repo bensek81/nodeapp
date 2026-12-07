@@ -1,0 +1,3 @@
+__code-examples__sql__find_duplicates_mysql_column__?
+SELECT name, COUNT(*) c FROM table GROUP BY name HAVING c &gt; 1;
+SELECT col, COUNT(col) FROM table_name GROUP BY col HAVING COUNT(col) &gt; 1;

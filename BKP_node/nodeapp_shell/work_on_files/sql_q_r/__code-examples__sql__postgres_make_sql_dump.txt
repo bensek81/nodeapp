@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_make_sql_dump__?
+pg_dump -U username dbname &gt; dbexport.pgsql 
+pg_dump dbname &gt; outfile
+psql databasename &lt; data_base_dump

@@ -1,0 +1,6 @@
+__code-examples__shell__check_ram_on_linux__?
+$ cat /proc/meminfo
+sudo dmidecode --type 17
+free -m
+$ free -t | awk 'NR == 2 {printf(&quot;Current Memory Utilization is : %.2f%&quot;), $3/$2*100}' or $ free -t | awk 'FNR == 2 {printf(&quot;Current Memory Utilization is : %.2f%&quot;), $3/$2*100}'  Current Memory Utilization is : 20.42% 
+for more information search this webside -- https://www.howtogeek.com/659529/how-to-check-memory-usage-from-the-linux-terminal/

@@ -1,0 +1,6 @@
+__code-examples__php__alert_in_php__?
+echo '&lt;script&gt;alert(&quot;Message&quot;)&lt;/script&gt;';
+echo '&lt;script type=&quot;text/javascript&quot;&gt;alert(&quot;'.$error.'&quot;);&lt;/script&gt;';
+// This is in the PHP file and sends a Javascript alert to the client $message = &quot;Something&quot;; echo &quot;&lt;script type='text/javascript'&gt;alert('$message');&lt;/script&gt;&quot;;
+echo '&lt;script language=&quot;javascript&quot;&gt;alert(&quot;juas&quot;);&lt;/script&gt;';
+javascript:alert('Email enviado com Sucesso!'); javascript:window.location='index.php';

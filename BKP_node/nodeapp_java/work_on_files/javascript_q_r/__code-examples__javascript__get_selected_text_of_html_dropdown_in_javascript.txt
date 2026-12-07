@@ -1,0 +1,2 @@
+__code-examples__javascript__get_selected_text_of_html_dropdown_in_javascript__?
+var e = document.getElementById(&quot;selectElementID&quot;); var value=e.options[e.selectedIndex].value;// get selected option value var text=e.options[e.selectedIndex].text;

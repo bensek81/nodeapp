@@ -1,0 +1,2 @@
+__code-examples__php__php_add_array_values_with_same_keys__?
+$sumArray = array();  foreach ($myArray as $k=&gt;$subArray) {   foreach ($subArray as $id=&gt;$value) {     $sumArray[$id]+=$value;   } }  print_r($sumArray); 

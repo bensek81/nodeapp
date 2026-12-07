@@ -1,0 +1,5 @@
+__code-examples__python__dropna_for_specific_column_pandas__?
+df.dropna() 
+df = df[df['EPS'].notna()] #instead of dropping, take another DF with non-na values
+df.dropna(subset = ['column1', 'column2'], inplace = True)
+fish_frame = fish_frame.dropna(axis = 1, how = 'all')

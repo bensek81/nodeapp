@@ -1,0 +1,2 @@
+__code-examples__java__animationtimer_javafx__?
+static int speed x ; // prefered speed to start with = 5;  new AnimationTimer(){   long lastTick = 0;   @Override   public void handle(long now){     if(lastTick == 0 ){       frame();       lastTick = now ;       return;     }     if(now - lastTick &gt; 1000000000 / speed){       frame();       lastTick = now;     }          }   }.start();

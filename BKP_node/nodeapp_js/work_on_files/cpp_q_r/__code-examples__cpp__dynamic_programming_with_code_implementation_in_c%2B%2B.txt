@@ -1,0 +1,2 @@
+__code-examples__cpp__dynamic_programming_with_code_implementation_in_c%2B%2B__?
+int fibonacci(int n) {     if(n == 0)     {         return 0;     }     if(n == 1)     {         return 1;     }     else     {         return fibonacci(n - 1) + fibonacci(n - 2);     } }

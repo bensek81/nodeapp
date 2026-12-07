@@ -1,0 +1,4 @@
+__code-examples__javascript__js_timer_wait_before_functoin__?
+//code before the pause setTimeout(function(){     //do what you need here }, 2000);
+ wait(ms) {         return new Promise(resolve =&gt; setTimeout(resolve, ms));  }
+setTimeout(() =&gt; {  console.log(&quot;World!&quot;); }, 2000);

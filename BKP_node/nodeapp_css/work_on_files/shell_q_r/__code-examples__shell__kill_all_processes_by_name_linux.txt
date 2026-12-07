@@ -1,0 +1,4 @@
+__code-examples__shell__kill_all_processes_by_name_linux__?
+ps -ef | grep 'myProcessName' | grep -v grep | awk '{print $2}' | xargs -r kill -9 
+###################################################### # How to Kill the supervisord process without the PID ###################################################### ps -ef | grep 'supervisord' | grep -v grep | awk '{print $2}' | xargs -r kill -9  
+killall -u username pkill -u username

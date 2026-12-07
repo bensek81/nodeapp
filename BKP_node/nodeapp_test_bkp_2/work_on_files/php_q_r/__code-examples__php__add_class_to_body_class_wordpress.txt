@@ -1,0 +1,4 @@
+__code-examples__php__add_class_to_body_class_wordpress__?
+add_filter( 'body_class', 'custom_class' ); function custom_class( $classes ) { &nbsp;&nbsp;&nbsp;&nbsp;if ( is_page_template( 'page-example.php' ) ) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$classes[] = 'example'; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp;&nbsp;&nbsp;&nbsp;return $classes; } 
+&lt;body &lt;?php body_class( 'class-name' ); ?&gt;&gt; 
+&lt;body &lt;?php body_class(); ?&gt;&gt; 

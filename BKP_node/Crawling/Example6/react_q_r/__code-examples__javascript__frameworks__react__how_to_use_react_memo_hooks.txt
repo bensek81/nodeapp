@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__how_to_use_react_memo_hooks__?
+const computeLetterCount = word => {
+    let i = 0;
+    while (i < 1000000000) i++;
+    return word.length;
+  };
+
+  // Memoize computeLetterCount so it uses cached return value if input array ...
+  // ... values are the same as last time the function was run.
+  const letterCount = useMemo(() => computeLetterCount(word), [word]);__code-examples__javascript__frameworks__react__how_to_use_react_memo_hooks__?
+function moviePropsAreEqual(prevMovie, nextMovie) {
+  return prevMovie.title === nextMovie.title
+    && prevMovie.releaseDate === nextMovie.releaseDate;
+}
+
+const MemoizedMovie2 = React.memo(Movie, moviePropsAreEqual);__code-examples__javascript__frameworks__react__how_to_use_react_memo_hooks__?
+const computeLetterCount = word => {
+    let i = 0;
+    while (i < 1000000000) i++;
+    return word.length;
+  };
+
+  // Memoize computeLetterCount so it uses cached return value if input array ...
+  // ... values are the same as last time the function was run.
+  const letterCount = useMemo(() => computeLetterCount(word), [word]);__code-examples__javascript__frameworks__react__how_to_use_react_memo_hooks__?
+function moviePropsAreEqual(prevMovie, nextMovie) {
+  return prevMovie.title === nextMovie.title
+    && prevMovie.releaseDate === nextMovie.releaseDate;
+}
+
+const MemoizedMovie2 = React.memo(Movie, moviePropsAreEqual);

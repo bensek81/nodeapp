@@ -1,0 +1,2 @@
+__code-examples__php__convert_text_file_to_json_php__?
+&lt;?php   header('Content-type: application/json');   echo json_encode( explode(&quot;\r\n&quot;,file_get_contents('data.txt')) ); ?&gt; 

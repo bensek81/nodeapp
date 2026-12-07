@@ -1,0 +1,4 @@
+__code-examples__python__pandas_rename_specific_column__?
+df_new = df.rename(columns={'A': 'a'}) #change a from A
+df.rename(columns={'old_name': 'new_name'}, inplace=True)
+&gt;gapminder.columns = ['country','year','population', &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'continent','life_exp','gdp_per_cap'] 

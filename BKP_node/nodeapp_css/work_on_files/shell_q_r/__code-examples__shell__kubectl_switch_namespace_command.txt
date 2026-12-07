@@ -1,0 +1,2 @@
+__code-examples__shell__kubectl_switch_namespace_command__?
+kubectl config set-context --current --namespace=&lt;insert-namespace-name-here&gt; # Validate it kubectl config view --minify | grep namespace:

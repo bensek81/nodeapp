@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_smartpointer__?
+#include &lt;memory&gt; &nbsp; void my_func() {     std::unique_ptr&lt;int&gt; valuePtr(new int(15));     int x = 45;     // ...     if (x == 45)         return;   // no memory leak anymore!     // ... } &nbsp; int main() { }

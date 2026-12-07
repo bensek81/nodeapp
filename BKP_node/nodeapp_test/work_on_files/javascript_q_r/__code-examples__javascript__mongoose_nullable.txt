@@ -1,0 +1,2 @@
+__code-examples__javascript__mongoose_nullable__?
+var userSchema = new mongoose.Schema({   name: {type: String, required: true},   preferences: {type : { preference1 : String, preference2 : String}, default : null} });

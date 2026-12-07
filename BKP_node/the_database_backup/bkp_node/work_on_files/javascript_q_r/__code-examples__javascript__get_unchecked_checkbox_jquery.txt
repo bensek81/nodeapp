@@ -1,0 +1,7 @@
+__code-examples__javascript__get_unchecked_checkbox_jquery__?
+$(&quot;#myCheckBox&quot;).prop(&quot;checked&quot;, false);
+//jQuery 1.6+ use $('.checkbox').prop('checked', true);  //false for uncheck //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);  //false for uncheck
+$('#myCheckbox').prop('checked', true); // Checks it $('#myCheckbox').prop('checked', false); // Unchecks it
+if ($(&quot;#check_box_id&quot;).is(':checked')) {   alert(&quot;checked&quot;); }else{   alert(&quot;unchecked&quot;); }
+$(&quot;input:radio[name='NAME']:radio[value='VALUE']&quot;).attr(&quot;checked&quot;,true); $(&quot;input:radio[name='NAME']&quot;).removeAttr(&quot;checked&quot;); 
+$('#submit').click(function(){ 		var redval = $('.red').val(); 		var grenval = $('.green').val(); 		$('.showCheckedValue').text(redval+'&amp;'+grenval ); 	});

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_if_undefined__?
+if (typeof myVariable === 'undefined'){      //myVariable is undefined  }
+if (typeof myVar !== &quot;undefined&quot;) {     console.log(&quot;myVar is DEFINED&quot;); }
+if(typeof comment === 'undefined') {    alert('Variable &quot;comment&quot; is undefined.');  } else if(comment === null){    alert('Variable &quot;comment&quot; is null.');  }
+let id;  if(typeof id === 'undefined') {     console.log(&quot;id is undefined...&quot;); }
+if (variable == null) {     // variable is either null or undefined }
+var x; //variable to change var y; //higher priority variable var z = 12; //lower priority variable x = !(y === undefined) ? y : z; console.log(x); //12

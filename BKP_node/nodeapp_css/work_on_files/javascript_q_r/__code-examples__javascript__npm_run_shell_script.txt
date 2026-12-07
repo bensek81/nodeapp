@@ -1,0 +1,5 @@
+__code-examples__javascript__npm_run_shell_script__?
+// Step 1 - Permissions $ chmod u+x ./cmd1.sh // Step 2 - Shebang (top of file cmd1.sh) $ #!/usr/bin/env bash // Step 3 - Config &quot;scripts&quot;: {   &quot;cmd1&quot;: &quot;bash ./cmd1.sh&quot; } // Step 4 - Run $ yarn/npm run cmd1
+chmod +x &lt;fileName&gt; ./fileName.  # or use -&gt;. bash fileName
+include  #!/bin/bash (1st line inside yourfile.sh)  to run ./yourfile.sh  if you do not include that line bash yourfile.sh
+bash yourfile.sh

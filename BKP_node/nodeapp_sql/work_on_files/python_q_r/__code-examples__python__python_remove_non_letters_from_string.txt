@@ -1,0 +1,2 @@
+__code-examples__python__python_remove_non_letters_from_string__?
+def nospecial(text): 	import re 	text = re.sub(&quot;[^a-zA-Z0-9]+&quot;, &quot;&quot;,text) 	return text

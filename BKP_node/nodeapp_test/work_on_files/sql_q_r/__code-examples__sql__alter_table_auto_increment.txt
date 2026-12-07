@@ -1,0 +1,4 @@
+__code-examples__sql__alter_table_auto_increment__?
+ALTER TABLE users AUTO_INCREMENT=1001;
+ALTER TABLE ALLITEMS CHANGE itemid itemid INT(10)AUTO_INCREMENT PRIMARY KEY;
+ALTER TABLE User AUTO_INCREMENT = 1;

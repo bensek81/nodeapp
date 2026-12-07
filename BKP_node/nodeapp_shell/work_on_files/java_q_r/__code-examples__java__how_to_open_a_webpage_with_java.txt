@@ -1,0 +1,2 @@
+__code-examples__java__how_to_open_a_webpage_with_java__?
+/**  * author Scratchy (Twitter @S_cratchy)  * Just import stuff  */ import java.awt.Desktop; import java.io.IOException; import java.net.URI; import java.util.logging.Level; import java.util.logging.Logger;   /** This you put in your button or whatever  */ String url_open =&quot;HTTPS://www.google.com&quot;; try { java.awt.Desktop.getDesktop().browse(java.net.URI.create(url_open)); } catch (IOException ex) { Logger.getLogger(Test.class.getName()).log(Level.SEVERE, null, ex); }

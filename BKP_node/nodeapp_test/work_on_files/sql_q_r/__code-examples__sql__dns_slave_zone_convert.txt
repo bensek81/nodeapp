@@ -1,0 +1,2 @@
+__code-examples__sql__dns_slave_zone_convert__?
+dom=example.com # convert text format zone file to raw named-compilezone -f raw -F text -o ${dom}.text ${dom} ${dom} # convert text format zone file to raw named-compilezone -f text -F raw -o ${dom}.raw ${dom} ${dom}

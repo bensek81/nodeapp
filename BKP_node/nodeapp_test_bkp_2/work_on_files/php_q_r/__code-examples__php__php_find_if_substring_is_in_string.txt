@@ -1,0 +1,4 @@
+__code-examples__php__php_find_if_substring_is_in_string__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$result = strpos(&quot;haystack&quot;, &quot;needle&quot;);  if ($result != false) {   // text found }
+// this method is new with PHP 8 and above $haystack = &quot;Damn, I wonder if this string contains a comma.&quot;; if (str_contains($haystack, &quot;,&quot;)) { 	echo &quot;There is a comma!!&quot;; }

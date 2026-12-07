@@ -1,0 +1,2 @@
+__code-examples__php__php_temp_directory__?
+&lt;?php //To get the name of the temp directory use the below sys_get_temp_dir(); // outputs the temp directory's name .. // To create a temporary file in the  // temporary files directory using sys_get_temp_dir() $temp_file = tempnam(sys_get_temp_dir(), 'Tux'); echo $temp_file; ?&gt;

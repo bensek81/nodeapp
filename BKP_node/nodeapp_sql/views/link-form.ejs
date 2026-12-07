@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="/javascripts/js/jquery-ui-1.12.1/external/jquery/jquery.js"></script>
+        <script src="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.js"></script>
+
+        <script type="text/javascript" src="/javascripts/js/highlight.min.js"></script>
+        <script type="text/javascript" src="/javascripts/js/prettier_standalone.js"></script>
+        <script type="text/javascript" src="/javascripts/js/prettier_plugin_standalone.js"></script>
+
+        
+        <!-- <script>
+    </script>
+    <script type="text/javascript" src="/javascripts/js/ajax-script.js"></script>
+    <script type="text/javascript" src="/javascripts/js/autocomplete.js"></script>
+    --> 
+
+<script>
+$(document).ready(function() 
+{
+    $('#show_div').val(format());
+});
+
+
+function copyToClipboard(element) 
+{
+    var $temp = $("<textarea>");
+    $("body").append($temp);
+    $temp.val($(element).text().trim()).select();
+    document.execCommand("copy");
+    $temp.remove();
+}
+
+function format() 
+{
+        
+     return prettier.format
+     ($('#show_div').val(), 
+     {
+        plugins: prettierPlugins,
+        parser: "php"
+      });
+  }
+
+hljs.initHighlightingOnLoad();
+</script>
+
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.min.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.min.css">
+    <!--adding highlight all dark stryle-->
+
+    <link rel="stylesheet" href="/stylesheets/css/a11y-dark.css" />
+
+    <link rel="stylesheet" href="/stylesheets/agate.min.css" />
+
+    <!--adding bootstrap vapòr-->
+    <link rel="stylesheet" href="/stylesheets/css/bootstrap.css" />
+    <link rel="stylesheet" href="/stylesheets/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet" href="/stylesheets/css/bootstrap.min.css" />
+
+
+<style> 
+    
+pre 
+{
+    height: 20em;
+    width: 80vw;
+    text-align: left;
+}
+
+</style>
+</head>
+<body>
+<!--====form section start====-->
+<!--====form section start====-->
+<div class="container ">
+    <!-- <%= (typeof showData!='undefined')?console.log("showData.description"):"" %>
+    <%= (typeof showData!='undefined')?console.dir(showData.description):"" %> -->
+
+            <div class="">
+                <div class="">
+                    <label for="title">Title</label>
+                </div>
+                <div class="">
+                <code style = "background-color:black;" class="hljs js"> 
+                    <div><%=(typeof showData!='undefined')? showData.title:''%></div>
+                </code> 
+                </div>
+            </div>
+                        
+            <div class="">    
+                <div class="">
+                    <label for="description">Description</label>
+                </div>
+                <button type="button" class="btn btn-success btn-sm" onclick="copyToClipboard('#show_div')">Copy</button>
+                <div id = 'show_div' class="" >
+                    <pre><code style = "text-align:left; background-color:black;" class="hljs js">
+<%=(typeof showData!='undefined')? showData.description.trim():''%>
+                    
+                    </pre></code>
+                </div>
+            </div>
+            <!--
+            <div class="row">
+                <div class="col-25">
+                    <label for="link">link</label>
+                </div>
+                <div class="col-75">
+                <code class="hljs js"> 
+                    <div><%=(typeof showData!='undefined')? showData.link:''%></div>
+                </code> 
+                </div>
+            </div>
+            -->
+            <br>
+            <div class="row">
+            <!--<input type="submit" value="Return" onclick="return confirm('Are you sure you want to proceed')">-->
+            </div>
+
+</div>
+                <!--====form section start====-->
+                <!--====form section start====-->
+</body>
+</html>

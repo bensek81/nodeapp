@@ -1,0 +1,4 @@
+__code-examples__shell__xampp_apache_not_starting__?
+sudo /etc/init.d/apache2 stop    sudo /opt/lampp/lampp start
+sudo systemctl stop nginx  sudo /opt/lampp/lampp start
+Follow the steps to solve your problem: 1_ open xammp 2_ click config in apache line 3_ click Apache(httpd.conf) 4_ search for '80'(Default Port) and change it to any number. ex: 81,82....   change:   1_ #Listen 12.34.56.78:80 to 81   Listen 80 to 81   2_ ServerName localhost:80 to 81 5_ save and exit. ** if your problem does not solved follow these steps** 1_ open xammp 2_ click config in apache line 3_ click Apache(httpd-ssl.conf) 4_ search for 443 and change it for 4433   change:   1_ Listen 443 to 4433   2_ &lt;VirtualHost _default_:443&gt; to 4433 5_ save and exit.

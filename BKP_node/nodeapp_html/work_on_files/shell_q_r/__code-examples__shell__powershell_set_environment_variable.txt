@@ -1,0 +1,6 @@
+__code-examples__shell__powershell_set_environment_variable__?
+# Windows PowerShell PS C:\&gt; $env:VAR_NAME=&quot;VALUE&quot;
+#pws $Env:path Get-ChildItem env
+$Env:&lt;variable-name&gt; = &quot;&lt;new-value&gt;&quot; 
+#Windows Powershell cd Env: Get-ChildItem
+Get-Childitem -path env:

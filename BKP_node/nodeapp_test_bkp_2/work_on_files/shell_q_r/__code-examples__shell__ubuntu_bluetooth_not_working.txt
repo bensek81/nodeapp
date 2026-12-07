@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_bluetooth_not_working__?
+sudo service bluetooth restart 
+#turn bluetooth on: sudo /etc/init.d/bluetooth restart  # make it automatic on boot sudo systemctl enable bluetooth
+sudo rfkill unblock bluetooth 
+bluetoothctl scan on

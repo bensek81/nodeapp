@@ -1,0 +1,2 @@
+__code-examples__sql__get_records_in_sql_according_to_month_name_and_count__?
+SELECT EXTRACT(month FROM dateofappointment) &quot;Month&quot;, count(*) FROM appointment WHERE EXTRACT(YEAR FROM dateofappointment) = '2014' GROUP BY EXTRACT(month FROM dateofappointment) ORDER BY EXTRACT(month FROM dateofappointment);

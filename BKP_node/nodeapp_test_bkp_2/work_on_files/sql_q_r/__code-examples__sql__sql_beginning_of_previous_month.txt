@@ -1,0 +1,2 @@
+__code-examples__sql__sql_beginning_of_previous_month__?
+SELECT DATEADD(d,1,EOMONTH(GETDATE(),-2))

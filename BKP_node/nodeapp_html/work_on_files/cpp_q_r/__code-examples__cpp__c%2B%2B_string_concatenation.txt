@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_string_concatenation__?
+// with C++11 string result = name + std::to_string(age);
+#include &lt;iostream&gt; #include &lt;cstdlib&gt;  std::string text = &quot;hello&quot;; std::string moretext = &quot;there&quot;; std::string together = text + moretext; std::cout &lt;&lt; together &lt;&lt; std::endl;  &gt;&gt; hello there
+#include &lt;iostream&gt; using namespace std;  int main() {     string s1, s2, result;      cout &lt;&lt; &quot;Enter string s1: &quot;;     getline (cin, s1);      cout &lt;&lt; &quot;Enter string s2: &quot;;     getline (cin, s2);      result = s1 + s2;      cout &lt;&lt; &quot;Resultant String = &quot;&lt;&lt; result;      return 0; } 
+#include &lt;iostream&gt; #include &lt;sstream&gt;  int main() {   std::string value = &quot;Hello, &quot; + &quot;world!&quot;;   std::cout &lt;&lt; value &lt;&lt; std::endl;    //Or you can use ostringstream and use integers too   //For example:    std::ostringstream ss;   ss &lt;&lt; &quot;This is an integer&quot; &lt;&lt; 104;   std::cout &lt;&lt; ss.str() &lt;&lt; std::endl; }
+string first_name = &quot;foo&quot; string last_name = &quot;bar&quot; std::cout &lt;&lt; first_name + &quot; &quot; + last_name &lt;&lt; std::endl;
+let str = 'Hello'; str += ' '; str += 'World'; str; // 'Hello World'

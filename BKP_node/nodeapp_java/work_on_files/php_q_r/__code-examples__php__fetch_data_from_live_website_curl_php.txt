@@ -1,0 +1,2 @@
+__code-examples__php__fetch_data_from_live_website_curl_php__?
+// Initialize Curl   $curl = curl_init();  curl_setopt($curl, CURLOPT_URL, &quot;https://coinmarketcap.com/&quot;); // set live website where data from  curl_setopt($curl, CURLOPT_RETURNTRANSFER, TRUE); // default  curl_setopt($curl, CURLOPT_SSL_VERIFYPEER, FALSE); // default  $content = curl_exec($curl);   preg_match_all('!&lt;p color=&quot;text3&quot; class=&quot;sc-AxhUy bzeXdk coin-item-symbol&quot; font-size=&quot;1&quot;&gt;(.*?)&lt;/p&gt;!', $content, $matches);   var_dump($matches);

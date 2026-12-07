@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__add_variable_to_nth_child_jquery__?
+var position = 5;
+
+$("#daddy > div:nth-child(" + position + ")").animate({
+    opacity: 0.01,
+}, 500);​

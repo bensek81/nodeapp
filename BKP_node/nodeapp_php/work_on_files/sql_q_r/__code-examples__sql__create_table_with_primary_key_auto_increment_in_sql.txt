@@ -1,0 +1,2 @@
+__code-examples__sql__create_table_with_primary_key_auto_increment_in_sql__?
+CREATE TABLE table_name (     id INT NOT NULL IDENTITY(1, 1),     name NVARCHAR (100) NULL,     school NVARCHAR (100) NULL,     PRIMARY KEY (ID) );

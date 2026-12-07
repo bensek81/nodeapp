@@ -1,0 +1,2 @@
+__code-examples__html__v-for_how_to_get_index__?
+&lt;ul id=&quot;example-2&quot;&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ parentMessage }} - {{ index }} - {{ item.message }}   &lt;/li&gt; &lt;/ul&gt;

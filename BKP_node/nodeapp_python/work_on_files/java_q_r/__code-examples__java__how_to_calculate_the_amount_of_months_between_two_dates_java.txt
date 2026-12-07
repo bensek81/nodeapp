@@ -1,0 +1,2 @@
+__code-examples__java__how_to_calculate_the_amount_of_months_between_two_dates_java__?
+LocalDate jamesBirthDay = new LocalDate(1955, 5, 19); LocalDate now = new LocalDate(2015, 7, 30);          int monthsBetween = Months.monthsBetween(jamesBirthDay, now).getMonths(); int yearsBetween = Years.yearsBetween(jamesBirthDay, now).getYears();          System.out.println(&quot;Month since father of Java born : &quot;                      + monthsBetween); System.out.println(&quot;Number of years since father of Java born : &quot;                      + yearsBetween);

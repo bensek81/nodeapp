@@ -1,0 +1,7 @@
+__code-examples__python__plt_figsize__?
+plt.figure(figsize=(20,10))
+    plt.figure(figsize=(20,8))
+import matplotlib.pyplot as plt  plt.figure(figsize=(14,7))  plt.bar(x,y)   # if you have plotted you graph directly using dataframe like this &darr; data.plot(kind='bar')  # then use this plt.rcParams[&quot;figure.figsize&quot;] = (14,7)  
+# figsize is an optional parameter in matplotlib.pyplot library's .figure() function # it defaults to = None # syntax: # 	figsize=(width, height) #		- each integer much be a float  import matplotlib.pyplot as plt  figure = plt.figure(figsize = (10,5));
+plt.figure(figsize=(14,7))
+from matplotlib.pyplot import figure figure(num=None, figsize=(8, 6), dpi=80, facecolor='w', edgecolor='k')

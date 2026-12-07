@@ -1,0 +1,3 @@
+__code-examples__php__mysqli_query_in_php__?
+ $con = mysqli_connect('localhost','root','','db_name');  $sql2 = mysqli_query($con,&quot;SELECT * FROM users WHERE email={'$email'}&quot;);          
+$con = mysqli_connect('localhost','root','','db_name'); $sql2 = mysqli_query($con,&quot;SELECT * FROM users WHERE email={'$email'}&quot;);          

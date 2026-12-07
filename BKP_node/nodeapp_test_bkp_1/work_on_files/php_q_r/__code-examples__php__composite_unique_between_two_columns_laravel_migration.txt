@@ -1,0 +1,3 @@
+__code-examples__php__composite_unique_between_two_columns_laravel_migration__?
+$table-&gt;unique(['mytext', 'user_id']);
+    public function up()     {         Schema::table('user_projects', function (Blueprint $table) {             $table-&gt;unique([&quot;user_id&quot;, &quot;project_id&quot;], 'user_project_unique');         });     }      public function down()     {         Schema::table('user_projects', function (Blueprint $table) {           $table-&gt;dropUnique('user_project_unique');         });     } 

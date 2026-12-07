@@ -1,0 +1,2 @@
+__code-examples__cpp__Powershell_can_parallel_threads_update_the_same_array__?
+$logNames.count  10  Measure-Command {      $logs = $logNames | ForEach-Object -Parallel {         Get-WinEvent -LogName $_ -MaxEvents 5000 2&gt;$null     } -ThrottleLimit 10 }  TotalMilliseconds : 115994.3 (1 minute 56 seconds) $logs.Count 50000   Measure-Command {     $logs = $logNames | ForEach-Object {         Get-WinEvent -LogName $_ -MaxEvents 5000 2&gt;$null     }  }  TotalMilliseconds : 229768.2364 (3 minutes 50 seconds) $logs.Count 50000

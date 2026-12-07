@@ -1,0 +1,4 @@
+trypython.asp?filename=demo_file_readline3__?
+f = open("demofile.txt", "r")
+for x in f:
+  print(x)

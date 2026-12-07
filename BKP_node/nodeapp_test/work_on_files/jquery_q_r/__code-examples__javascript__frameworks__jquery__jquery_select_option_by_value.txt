@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+$('.id_100 option[value=val2]').attr('selected','selected');
+__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+$( "#myselect option:selected" ).val();__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+<select id="myselect">
+    <option value="1">Mr</option>
+    <option value="2" selected="selected">Mrs</option>
+    <option value="3">Ms</option>
+    <option value="4">Dr</option>
+    <option value="5">Prof</option>
+</select>
+
+<script>
+  alert($( "#myselect" ).val()); //alert '2'
+  //OR
+  alert($( "#myselect option:selected" ).attr('value')); //alert '2'
+  
+  //Use this if you want to get the label and not the value
+  alert($( "#myselect option:selected" ).text()); //alert 'Mrs'
+</script>__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+$(document).ready(function(){
+    $("select.country").change(function(){
+        var selectedCountry = $(this).children("option:selected").val();
+        alert("You have selected the country - " + selectedCountry);
+    });__code-examples__javascript__frameworks__jquery__jquery_select_option_by_value__?
+$('.selDiv option[value="SEL1"]')

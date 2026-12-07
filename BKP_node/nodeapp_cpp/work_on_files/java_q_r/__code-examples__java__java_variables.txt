@@ -1,0 +1,6 @@
+__code-examples__java__java_variables__?
+/* Depending on what variables you want to declare */ String hello = &quot;hello&quot;; //characters short one = 12;//shorter integers int two = 2000; //complete integer up too 32 bits long number = 2000000; //complete integer up to 64 bits float decimal = 1.512 //up to 7 decimal digits double million = 1.387892847395 //up tp 16 decmial digits Bool condition = true; // true or false char a = &quot;a&quot;; // unicode character
+java decleration  float simpleInterest; //Declaring float variable
+/* ##	Variable - Container which holds the value while the Java program is executed.  - Assigned with a data type.  - Name of memory location.   ##	There are three types of variables in java:  1) Local variable  2) Static (or class) variable  3) Instance variable */
+int myVariable = 42;    //This is the most commonly used variable. Only use other variables if you have a good reason to.
+class Variables {     public static void main(String[] args) {         String msg = &quot;Hello World&quot;; // Strings         int number = 10; // Integers         float decimal = 7.369f; // Make sure to end the decimal with an f.         char letter = 'A'; // Characters         boolean result = true; // Booleans     } }

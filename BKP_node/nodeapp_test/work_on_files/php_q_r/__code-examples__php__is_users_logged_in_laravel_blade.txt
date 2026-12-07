@@ -1,0 +1,5 @@
+__code-examples__php__is_users_logged_in_laravel_blade__?
+$id = Auth::user()-&gt;id;print_r($id);
+@auth   // user logged in   @else   // not logged in @endauth
+$user = auth()-&gt;user();  print($user-&gt;id);print($user-&gt;name);print($user-&gt;email);
+$user = Auth::user();  echo $user-&gt;id;  echo $user-&gt;name;  echo $user-&gt;email;

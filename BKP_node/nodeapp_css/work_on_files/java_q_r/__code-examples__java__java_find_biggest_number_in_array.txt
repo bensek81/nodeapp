@@ -1,0 +1,4 @@
+__code-examples__java__java_find_biggest_number_in_array__?
+for (int counter = 1; counter &lt; decMax.length; counter++) {      if (decMax[counter] &gt; max)      {       max = decMax[counter];      } }  System.out.println(&quot;The highest maximum for the December is: &quot; + max);
+public int getIndexOfLargest( int[] array ) {   if ( array == null || array.length == 0 ) return -1; // null or empty    int largest = 0;   for ( int i = 1; i &lt; array.length; i++ )   {       if ( array[i] &gt; array[largest] ) largest = i;   }   return largest; // position of the first largest found }
+int max = (The provided List).stream().max((i1,i2)-&gt;(i1&gt;i2)?1:(i1&lt;i2)-1:0).get();

@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__how_to_pass_data_in_router_link_react-typescript__?
+<Link
+  to={{
+    pathname: path,
+    state: {
+      project,
+    },
+  }}
+  key={project.id}
+>
+  <ProjectSummary project={project} deleteCallback={projectDelete}/>
+</Link>
+__code-examples__javascript__frameworks__react__how_to_pass_data_in_router_link_react-typescript__?
+<Route
+  path='/project/:id'
+  render={({ location }) => {
+    const { state } = location;
+    return <ProjectDetails project={state.project} /> 
+  }}
+/>

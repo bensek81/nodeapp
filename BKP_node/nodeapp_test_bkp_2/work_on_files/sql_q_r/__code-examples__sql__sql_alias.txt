@@ -1,0 +1,4 @@
+__code-examples__sql__sql_alias__?
+UPDATE t SET t.COLUMN = 'UPDATE' FROM DATABASE_TABLE t WHERE t.ID = 1;
+-- SELECT my_col_name AS my_alias FROM my_table; SELECT sysdate() AS &quot;Current date&quot;;   			-- MySQl Alias SELECT sysdate AS &quot;Current date&quot; FROM dual;   	-- same in Oracle
+ALIAS command in SQL is the name that  can be given to any table or a column. This alias name can be referred in WHERE clause to identify a particular table or a column.

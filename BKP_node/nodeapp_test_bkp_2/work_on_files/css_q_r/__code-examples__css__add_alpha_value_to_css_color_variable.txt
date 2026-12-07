@@ -1,0 +1,2 @@
+__code-examples__css__add_alpha_value_to_css_color_variable__?
+:root {   /* #f0f0f0 in decimal RGB */   --color: 240, 240, 240; }  body {   color: #000;   background-color: #000; }  #element {   background-color: rgba(var(--color), 0.8); }

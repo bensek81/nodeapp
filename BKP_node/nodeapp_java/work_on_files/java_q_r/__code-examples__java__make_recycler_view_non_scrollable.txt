@@ -1,0 +1,2 @@
+__code-examples__java__make_recycler_view_non_scrollable__?
+//Override your LayoutManager's canScrollVertically::boolean linearLayoutManager = new LinearLayoutManager(context) {  @Override  public boolean canScrollVertically() {   return false;  } };

@@ -1,0 +1,2 @@
+__code-examples__java__exception_in_thread_%22main%22_java.lang.indexoutofboundsexception%3A_index_1_out_of_bounds_for_length_1__?
+ 0 means you are trying to access index 0 which is invalid, which in turn means the array is empty.  String[] names = new String[0]; // thats the problem  String[] names = new String[somelength];//this is true usage 

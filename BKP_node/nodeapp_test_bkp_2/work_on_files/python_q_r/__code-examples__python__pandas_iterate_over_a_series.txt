@@ -1,0 +1,2 @@
+__code-examples__python__pandas_iterate_over_a_series__?
+&gt;&gt;&gt; s = pd.Series(['A', 'B', 'C']) &gt;&gt;&gt; for index, value in s.items(): ...     print(f&quot;Index : {index}, Value : {value}&quot;)  Index : 0, Value : A Index : 1, Value : B Index : 2, Value : C

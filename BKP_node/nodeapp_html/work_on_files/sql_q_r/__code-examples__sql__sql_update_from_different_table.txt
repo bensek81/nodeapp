@@ -1,0 +1,2 @@
+__code-examples__sql__sql_update_from_different_table__?
+# SQL Server UPDATE     Sales_Import SET     Sales_Import.AccountNumber = RAN.AccountNumber FROM     Sales_Import SI INNER JOIN     RetrieveAccountNumber RAN ON      SI.LeadID = RAN.LeadID; # MySQL &amp; MariaDB UPDATE     Sales_Import SI,     RetrieveAccountNumber RAN SET     SI.AccountNumber = RAN.AccountNumber WHERE     SI.LeadID = RAN.LeadID;

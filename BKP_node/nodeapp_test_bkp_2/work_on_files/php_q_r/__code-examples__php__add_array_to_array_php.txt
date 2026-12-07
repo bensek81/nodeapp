@@ -1,0 +1,7 @@
+__code-examples__php__add_array_to_array_php__?
+$myArr = [1, 2, 3, 4];  array_push($myArr, 5, 8); print_r($myArr); // [1, 2, 3, 4, 5, 8]  $myArr[] = -1; print_r($myArr); // [1, 2, 3, 4, 5, 8, -1]
+array_push($cart, 13); 
+$fruits = [&quot;apple&quot;, &quot;banana&quot;]; // array_push() function inserts one or more elements to the end of an array array_push($fruits, &quot;orange&quot;);  // If you use array_push() to add one element to the array, it's better to use // $fruits[] = because in that way there is no overhead of calling a function. $fruits[] = &quot;orange&quot;;  // output: Array ( [0] =&gt; apple [1] =&gt; banana [2] =&gt; orange )
+ &lt;?php $cesta&nbsp;=&nbsp;array(&quot;laranja&quot;,&nbsp;&quot;morango&quot;); array_push($cesta,&nbsp;&quot;melancia&quot;,&nbsp;&quot;batata&quot;); print_r($cesta); ?&gt;  
+ &lt;?php $stack&nbsp;=&nbsp;array(&quot;orange&quot;,&nbsp;&quot;banana&quot;); array_push($stack,&nbsp;&quot;apple&quot;,&nbsp;&quot;raspberry&quot;); ?&gt;  
+&lt;?php $array1&nbsp;=&nbsp;array(&quot;color&quot;&nbsp;=&gt;&nbsp;&quot;red&quot;,&nbsp;2,&nbsp;4); $array2&nbsp;=&nbsp;array(&quot;a&quot;,&nbsp;&quot;b&quot;,&nbsp;&quot;color&quot;&nbsp;=&gt;&nbsp;&quot;green&quot;,&nbsp;&quot;shape&quot;&nbsp;=&gt;&nbsp;&quot;trapezoid&quot;,&nbsp;4); $result&nbsp;=&nbsp;array_merge($array1,&nbsp;$array2); /* Array (     [color] =&gt; green     [0] =&gt; 2     [1] =&gt; 4     [2] =&gt; a     [3] =&gt; b     [shape] =&gt; trapezoid     [4] =&gt; 4 ) */ ?&gt;

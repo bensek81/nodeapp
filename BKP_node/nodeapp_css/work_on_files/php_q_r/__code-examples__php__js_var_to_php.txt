@@ -1,0 +1,6 @@
+__code-examples__php__js_var_to_php__?
+&lt;script type=&quot;text/javascript&quot;&gt; var abc= 'this is text'; &lt;?php $abc = &quot;&lt;script&gt;document.write(abc)&lt;/script&gt;&quot;?&gt;    &lt;/script&gt; &lt;?php echo $abc;?&gt;
+&lt;script type=&quot;text/javascript&quot;&gt;    var php_var = &quot;&lt;?php echo $php_var; ?&gt;&quot;; &lt;/script&gt;
+&lt;script&gt;    var res = &quot;success&quot;; &lt;/script&gt; &lt;?php    echo &quot;&lt;script&gt;document.writeln(res);&lt;/script&gt;&quot;; ?&gt;
+&lt;script&gt; var p1 = &quot;success&quot;; &lt;/script&gt;  &lt;?php echo &quot;&lt;script&gt;document.writeln(p1);&lt;/script&gt;&quot;; ?&gt;
+&lt;script type=&quot;text/javascript&quot;&gt; // boolean outputs &quot;&quot; if false, &quot;1&quot; if true var bool = &quot;&lt;?php echo $bool ?&gt;&quot;;   // numeric value, both with and without quotes var num = &lt;?php echo $num ?&gt;; // 7 var str_num = &quot;&lt;?php echo $num ?&gt;&quot;; // &quot;7&quot; (a string)  var str = &quot;&lt;?php echo $str ?&gt;&quot;; // &quot;A string here&quot; &lt;/script&gt;

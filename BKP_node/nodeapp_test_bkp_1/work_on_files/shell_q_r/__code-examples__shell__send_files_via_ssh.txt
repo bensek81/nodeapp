@@ -1,0 +1,4 @@
+__code-examples__shell__send_files_via_ssh__?
+Syntax: scp &lt;source&gt; &lt;destination&gt;  To copy a file from B to A while logged into B: scp /path/to/file username@a:/path/to/destination  To copy a file from B to A while logged into A: scp username@b:/path/to/file /path/to/destination
+scp &lt;source&gt; &lt;destination&gt;  #To copy a file from B to A while logged into B: scp /path/to/file username@a:/path/to/destination  #To copy a file from B to A while logged into A: scp username@b:/path/to/file /path/to/destination
+cp original_file new_file 

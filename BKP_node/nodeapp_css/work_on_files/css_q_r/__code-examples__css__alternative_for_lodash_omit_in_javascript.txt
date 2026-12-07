@@ -1,0 +1,2 @@
+__code-examples__css__alternative_for_lodash_omit_in_javascript__?
+const omitSingle = (key, { [key]: _, ...obj }) =&gt; obj const profile = { name: 'Maria', age: 30 }  const result = omitSingle('name', profile)  console.log(result)

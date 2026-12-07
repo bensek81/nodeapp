@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__react_bootsrap_color_picker__?
+// Color picker in react-bootsrap
+<Form.Label htmlFor="exampleColorInput">Color picker</Form.Label>
+  <Form.Control
+    type="color"
+    id="exampleColorInput"
+    defaultValue="#563d7c"
+    title="Choose your color"
+	/>

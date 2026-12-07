@@ -1,0 +1,2 @@
+__code-examples__java__area_and_perimeter_of_trapezium_in_java__?
+import java.util.*; public class AreaAndPerimeterOfTrapezium {    public static void main(String[] args)    {       float a = 6;       float b = 14;       float c = 10;       float d = 5;       float h = 21;       float area = (float) (0.5 * (a + b) * h);       // a, b, c and d are sides of trapezium       float perimeter = a + b + c + d;       System.out.println(&quot;area of trapezium is: &quot; + area);       System.out.println(&quot;perimeter of trapezium is: &quot; + perimeter);    } }

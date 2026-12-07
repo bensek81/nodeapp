@@ -1,0 +1,4 @@
+__code-examples__javascript__play_a_sound_wiith_js__?
+var audio = new Audio('audio.mp3');   audio.play();
+ var bMusic = new Audio('welcome1.mp3') 	bMusic.play()
+//play audio with from html audio element:  document.getElementById('myAudioTagID').play();  //play audio with out html audio tag var myAudio = new Audio('my_great_song.mp3'); myAudio.play();

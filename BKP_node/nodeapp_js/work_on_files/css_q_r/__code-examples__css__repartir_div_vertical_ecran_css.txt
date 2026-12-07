@@ -1,0 +1,2 @@
+__code-examples__css__repartir_div_vertical_ecran_css__?
+.parent {   position: relative; } .enfant {   position: absolute;   top: 50%; /* pouss&eacute; de la moiti&eacute; de hauteur du r&eacute;f&eacute;rent */   transform: translateY(-50%); /* tir&eacute; de la moiti&eacute; de sa propre hauteur */ }

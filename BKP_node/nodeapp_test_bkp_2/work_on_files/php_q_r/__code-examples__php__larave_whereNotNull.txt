@@ -1,0 +1,2 @@
+__code-examples__php__larave_whereNotNull__?
+# whereNull $users = DB::table('users')   -&gt;whereNull('updated_at')   -&gt;get(); # whereNotNull $users = DB::table('users')   -&gt;whereNotNull('updated_at')   -&gt;get();

@@ -1,0 +1,2 @@
+__code-examples__php__eliminar_ultimo_caracter_string_php__?
+$mystring = 'number 1, number 2, number 3,'; $myString = substr($myString, 0, -1); echo $myString;  // 'number 1, number 2, number 3'

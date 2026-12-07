@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__react_dynamic_settings__?
+The easiest solution for me turned out to be to include a tag in my index.html. This gets minified during the NPM build but it does not get bundled with the other javascript so it can easily be replaced with another file at deploy time. My config.js looks like this:
+
+config = {
+    "title": "Application Title",
+    "envName": "LocalDev",
+    "URL": "localhost:8090"
+}
+Then inside my react components they're accessible by using:
+
+const config = window.config;
+alert("Application branding title is: " + config.title);

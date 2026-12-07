@@ -1,0 +1,3 @@
+__code-examples__java__sum_of_two_numbers_in_java__?
+import java.util.Scanner;  public class Main {      public static void main(String[] args) {          Scanner scanner = new Scanner(System.in);          System.out.print(&quot;Enter two numbers: &quot;);         int num1 = scanner.nextInt() , num2 = scanner.nextInt();          int sum = num1 + num2 ;         System.out.printf(&quot;The sum of %d and %d is %d&quot;,num1, num2, sum);     } }
+public class SumNatural {      public static void main(String[] args) {          int num = 100, sum = 0;          for(int i = 1; i &lt;= num; ++i)         {             // sum = sum + i;             sum += i;         }          System.out.println(&quot;Sum = &quot; + sum);     } }

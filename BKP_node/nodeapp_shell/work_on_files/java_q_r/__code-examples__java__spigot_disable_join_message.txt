@@ -1,0 +1,2 @@
+__code-examples__java__spigot_disable_join_message__?
+@EventHandler public void onJoin(PlayerJoinEvent e) {   e.setJoinMessage(&quot;&quot;); }

@@ -1,0 +1,5 @@
+__code-examples__javascript__remove_word_from_string_javascript__?
+var str = &quot;delete-this&quot; str.replace('delete-','') // str = &quot;this&quot;
+var ret = &quot;data-123&quot;.replace('data-',''); console.log(ret);   //prints: 123 
+var str = &quot;That is like so not cool, I was like totally mad.&quot;;  var cleanStr = str.replace(/like/g, &quot;&quot;);//replace every &quot;like&quot; with blank &quot;&quot;
+string2 = &quot;I love you 我爱你&quot; englishChars = string2.replace(/[^a-z ]/ig, &quot;&quot;).trim().split(/\s+/); nonEnglishChars = string2.replace(/[a-z ]/ig, &quot;&quot;).split(/[ ]*/); final = englishChars.concat(nonEnglishChars); console.log(final);

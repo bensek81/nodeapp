@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__jquery__jquery_find_multiple__?
+$( "div, span, p.myClass" ).css( "border", "3px solid red" );__code-examples__javascript__frameworks__jquery__jquery_find_multiple__?
+var tds = $(this).find('input, textarea');__code-examples__javascript__frameworks__jquery__jquery_find_multiple__?
+/* 
+If we want to apply same functionality and features to more than one selectors then we use multiple selector option.
+I think we can say this feature is used like reusability. write a jquery function and just add multiple selectors in which we want same features.
+
+
+Kindly take a look in below example:
+*/
+Html:
+<div>div</div>
+<p class="myClass">p class="myClass"</p>
+<p class="notMyClass">p class="notMyClass"</p>
+<span>span</span>
+
+Js:
+<script>
+$( "div, span, p.myClass" ).css( "border", "3px solid red" );
+</script>
+
+/*
+I Hope it will help you.
+Namaste
+*/

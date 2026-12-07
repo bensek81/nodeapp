@@ -1,0 +1,2 @@
+__code-examples__html__html_input_with_icon_right__?
+&lt;div class=&quot;input-icon-wrap&quot;&gt;   &lt;span class=&quot;input-icon&quot;&gt;     &lt;span class=&quot;fa fa-user&quot;&gt;&lt;/span&gt;            &lt;/span&gt;   &lt;input type=&quot;text&quot; class=&quot;input-with-icon&quot; id=&quot;form-name&quot;&gt; &lt;/div&gt;  	   // css .input-icon-wrap {   border: 1px solid #ddd;       display: flex;   flex-direction: row; }  .input-icon {   background: #ddd; }  .input-with-icon {   border: none;   flex: 1; }  .input-icon, .input-with-icon {   padding: 10px; } 

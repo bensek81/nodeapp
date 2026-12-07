@@ -1,0 +1,7 @@
+__code-examples__shell__unzip_tar.xz_linux__?
+tar -xf file.tar.xz
+tar -xf filename.tar.xz
+tar -xf archive.tar.xz -C /home/linuxize/files
+ tar -xf filename  
+tar -xvf archive.tar.xz
+compress : tar cfJ file.tar.xz myFile  decompress : tar -xJf file.tar.xz

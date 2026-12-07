@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_close_modal_using_esc_key_in_nuxt_js__?
+&lt;v-dialog v-model=&quot;dialog&quot; @keydown.esc=&quot;dialog = false&quot;&gt;&lt;/v-dialog&gt;  data: () =&gt; ({   dialog: false }), 

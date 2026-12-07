@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_reset_sequence__?
+ALTER SEQUENCE &lt;tablename&gt;_&lt;id&gt;_seq RESTART WITH 1 
+alter sequence &lt;tableName&gt;_id_seq restart with 1; For an instance, we have a table named &quot;groups&quot; and we need to reset the id sequence with 1.  alter sequence groups_id_seq restart with 1;

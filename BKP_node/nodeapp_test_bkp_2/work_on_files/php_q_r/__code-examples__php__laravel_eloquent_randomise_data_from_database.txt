@@ -1,0 +1,3 @@
+__code-examples__php__laravel_eloquent_randomise_data_from_database__?
+Model::select('column')     -&gt;where('column','value')     -&gt;inRandomOrder()     -&gt;limit(2) // here is yours limit     -&gt;get(); 
+ModelName::where('column',$condition)-&gt;random($number)-&gt;get();

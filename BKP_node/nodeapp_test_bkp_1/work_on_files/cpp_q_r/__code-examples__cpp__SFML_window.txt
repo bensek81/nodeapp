@@ -1,0 +1,3 @@
+__code-examples__cpp__SFML_window__?
+int main() {     sf::RenderWindow window(sf::VideoMode(800, 600), &quot;My window&quot;);      // run the program as long as the window is open     while (window.isOpen())     {         // check all the window's events that were triggered since the last iteration of the loop         sf::Event event;         while (window.pollEvent(event))         {             // &quot;close requested&quot; event: we close the window             if (event.type == sf::Event::Closed)                 window.close();         }     }      return 0; }
+sf::RenderWindow window(sf::VideoMode(900,900),&quot;My window&quot;); //VideoMode is an object who tell to the window which size take

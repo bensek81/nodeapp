@@ -1,0 +1,2 @@
+__code-examples__php__php_pdo_has_result__?
+&lt;?php /* Delete all rows from the FRUIT table */ $del = $dbh-&gt;prepare('DELETE FROM fruit'); $del-&gt;execute();  /* Return number of rows that were deleted */ print(&quot;Return number of rows that were deleted:\n&quot;); $count = $del-&gt;rowCount(); print(&quot;Deleted $count rows.\n&quot;); ?&gt;

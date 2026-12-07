@@ -1,0 +1,5 @@
+__code-examples__php__delete_file_in_php__?
+if(file_exists($file)) { 	unlink($file); } 
+/* Deleting files is a concept in file handeling of PHP We can remove or delete the file from real folder path using below code */  unlink($Your_file_path);   // direct deleting the file  /* Delete file if its exist in folder */  if (file_exists($Your_file_path)) {   unlink($Your_file_path); }   /* I hope it will help you. Namaste */
+unlink(filepath);
+// delete file function, if silent is false, function will throw exception function deleteFile($fullFileName, $silent=0) {   if (file_exists($fullFileName)) {     unlink($fullFileName);     return TRUE;   } else {     if ($silent == 1) {       return FALSE;     } else {       throw new \InvalidArgumentException('File &quot;'.$fullFileName.'&quot; not exists.');     }   } }

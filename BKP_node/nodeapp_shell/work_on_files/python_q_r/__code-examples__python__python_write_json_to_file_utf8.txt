@@ -1,0 +1,2 @@
+__code-examples__python__python_write_json_to_file_utf8__?
+open(jsonfile , &quot;w&quot;, encoding=&quot;utf8&quot;).write(json.dumps(file,indent=4, ensure_ascii=False))

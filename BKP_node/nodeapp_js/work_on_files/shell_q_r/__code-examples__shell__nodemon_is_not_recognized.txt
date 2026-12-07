@@ -1,0 +1,7 @@
+__code-examples__shell__nodemon_is_not_recognized__?
+//You need to install nodemon as globally. Use this command npm install -g nodemon //Now you can use nodemon it will work
+sudo&nbsp;npm install nodemon&nbsp;-g // This command will install nodemon into the system
+npx nodemon server.js or add in package.json config:  ... &quot;scripts&quot;: {     &quot;dev&quot;: &quot;npx nodemon server.js&quot;   }, ... then run:  npm run dev
+Run: $ npm install -g nodemon  Run: $ npm install --save-dev nodemon  Change package.json file as:  &quot;scripts&quot;: {     &quot;serve&quot;: &quot;nodemon index.js&quot; } Run: $ npm run serve
+'nodemon' is not recognized: // You need to install nodemon as globally. Use this command npm install -g nodemon // Now you can use nodemon it will work  'nodemon' is not recognized as an internal or external command, operable program or batch file: // Try this Run: $ npm install -g nodemon  Run: $ npm install --save-dev nodemon  Change package.json file as:  &quot;scripts&quot;: {     &quot;serve&quot;: &quot;nodemon index.js&quot; } Run: $ npm run serve
+... &quot;scripts&quot;: {     &quot;dev&quot;: &quot;npx nodemon server.js&quot;   }, ... 

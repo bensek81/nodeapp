@@ -1,0 +1,2 @@
+__code-examples__sql__search_mysql_database_for_column__?
+SELECT table_name, column_name from information_schema.columns WHERE column_name LIKE '%column_name_to_search%';

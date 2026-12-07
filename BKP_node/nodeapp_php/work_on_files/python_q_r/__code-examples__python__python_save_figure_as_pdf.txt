@@ -1,0 +1,2 @@
+__code-examples__python__python_save_figure_as_pdf__?
+import matplotlib.pyplot as plt  f = plt.figure() plt.plot(range(10), range(10), &quot;o&quot;) plt.show()  f.savefig(&quot;foo.pdf&quot;, bbox_inches='tight')

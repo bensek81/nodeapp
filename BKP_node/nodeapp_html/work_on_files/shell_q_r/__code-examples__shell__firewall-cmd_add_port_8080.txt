@@ -1,0 +1,2 @@
+__code-examples__shell__firewall-cmd_add_port_8080__?
+sudo firewall-cmd --zone=public --permanent --add-port=5000/tcp sudo firewall-cmd --zone=public --permanent --add-port=4990-4999/udp sudo firewall-cmd --zone=public --permanent --list-ports 

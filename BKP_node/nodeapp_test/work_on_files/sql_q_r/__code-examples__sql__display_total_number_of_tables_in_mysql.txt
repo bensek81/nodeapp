@@ -1,0 +1,2 @@
+__code-examples__sql__display_total_number_of_tables_in_mysql__?
+SELECT count(*) AS TOTALNUMBEROFTABLES    -&gt; FROM INFORMATION_SCHEMA.TABLES    -&gt; WHERE TABLE_SCHEMA = 'SCHEMA_HERE';

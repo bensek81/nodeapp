@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_pointer_to_struct_c%2B%2B__?
+typedef struct{     int vin;     char* make;     char* model;     int year;     double fee; }car;  car TempCar; tempCar-&gt;vin = 1234;  // metodo 1 (*tempCar).make = &quot;GM&quot;; // metodo 2 tempCar-&gt;year = 1999; tempCar-&gt;fee = 20.5; 

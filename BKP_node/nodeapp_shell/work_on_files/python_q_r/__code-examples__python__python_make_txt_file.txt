@@ -1,0 +1,3 @@
+__code-examples__python__python_make_txt_file__?
+file = open(&quot;text.txt&quot;, &quot;w&quot;)  file.write(&quot;Your text goes here&quot;)  file.close()  'r' open for reading (default) 'w' open for writing, truncating the file first 'x' open for exclusive creation, failing if the file already exists 'a' open for writing, appending to the end of the file if it exists
+	f= open(&quot;guru99.txt&quot;,&quot;w+&quot;)

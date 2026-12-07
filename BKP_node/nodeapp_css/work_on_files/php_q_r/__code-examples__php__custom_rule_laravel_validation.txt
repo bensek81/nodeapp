@@ -1,0 +1,4 @@
+__code-examples__php__custom_rule_laravel_validation__?
+public function store() {     $this-&gt;validate(request(), [         'song' =&gt; [function ($attribute, $value, $fail) {             if ($value &lt;= 10) {                 $fail(':attribute needs more cowbell!');             }         }]     ]); } 
+php artisan make:rule Uppercase
+php artisan make:rule RuleName

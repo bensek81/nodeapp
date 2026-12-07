@@ -1,0 +1,6 @@
+__code-examples__php__how_to_redirect_a_particular_user_role_to_a_page_after_login_laravel__?
+use Illuminate\Support\Facades\Auth;
+public function redirectTo() {  $role = Auth::user()-&gt;role;   switch ($role) {    case 'admin':      return '/admin_dashboard';      break;    case 'seller':      return '/seller_dashboard';      break;     default:      return '/home';     break;  }}
+public function handle($request, Closure $next, $guard = null) {  if (Auth::guard($guard)-&gt;check()) {    $role = Auth::user()-&gt;role;     switch ($role) {      case 'admin':         return redirect('/admin_dashboard');         break;      case 'seller':         return redirect('/seller_dashboard');         break;       default:         return redirect('/home');          break;    }  }  return $next($request);}
+protected $redirectTo = RouteServiceProvider::HOME;
+&lt;?phpnamespace App\Http\Middleware;use Closure;use Illuminate\Auth\Middleware\Role as Middleware;use Illuminate\Support\Facades\Auth;class Role {  public function handle($request, Closure $next, String $role) {    if (!Auth::check()) // This isnt necessary, it should be part of your 'auth' middleware      return redirect('/home');    $user = Auth::user();    if($user-&gt;role == $role)      return $next($request);    return redirect('/home');  }}

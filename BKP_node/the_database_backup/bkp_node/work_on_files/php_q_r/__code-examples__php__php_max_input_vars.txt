@@ -1,0 +1,4 @@
+__code-examples__php__php_max_input_vars__?
+max_input_vars = 3000
+htaccess --&gt; php_value max_input_vars 3000 .php     --&gt; ini_set('max_input_vars', 3000); 
+@ini_set( 'max_input_vars' , 4000 );

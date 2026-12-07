@@ -1,0 +1,5 @@
+__code-examples__cpp__factorial_using_recursion_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; #include&lt;stdio.h&gt; using namespace std;  int fact(int i){ 	if (i &lt;= 1) return 1;   	else return i*fact(i-1); }  int main(){   	ios::sync_with_stdio(0);   	cin.tie(0);   	int N;   	cin &gt;&gt; N;   	cout &lt;&lt; fact(N) &lt;&lt; &quot;\n&quot;;   	return 0; }
+#include &lt;iostream&gt; using namespace std;  int factorial(int n) {     if (n &lt; 0)         return (-1); /*Wrong value*/     if (n == 0)         return (1); /*Wrong value*/     else     {       return (n * factorial(n - 1));     } }  int main() {     int number, ans;     cin &gt;&gt; number;     ans = factorial(number);     cout &lt;&lt; ans;     return 0; } 
+#include &lt;cmath&gt;  int fact(int n){     return std::tgamma(n + 1);   }     // for n = 5 -&gt; 5 * 4 * 3 * 2 = 120  //tgamma performas factorial with n - 1 -&gt; hence we use n + 1
+#include &lt;iostream&gt;   //n! = n(n-1)! int factorial (int n) {   if (n ==0)   {     return 1;    }   else    { 	return n * factorial(n-1);    } }

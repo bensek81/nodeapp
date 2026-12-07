@@ -1,0 +1,5 @@
+__code-examples__shell__eslint_fix__?
+npm run lint -- --fix 
+# cd to your root project folder eslint &quot;./**&quot; --fix
+tslint --fix -c ./config/tslint.json 'src/**/*{.ts,.tsx}'
+yarn lint-fix

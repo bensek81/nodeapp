@@ -1,0 +1,7 @@
+__code-examples__html__HTML_button_onclick__?
+var element = document.getElementById(&quot;elem&quot;); element.onclick = function(event) {   console.log(event); }
+&lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;head&gt;     &lt;title&gt;Title of the document&lt;/title&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;p&gt;There is a hidden message for you. Click to see it.&lt;/p&gt;     &lt;button onclick=&quot;myFunction()&quot;&gt;Click me!&lt;/button&gt;     &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;     &lt;script&gt;       function myFunction() {         document.getElementById(&quot;demo&quot;).innerHTML = &quot;Hello Dear Visitor!&lt;/br&gt; We are happy that you've chosen our website to learn programming languages. We're sure you'll become one of the best programmers in your country. Good luck to you!&quot;;       }     &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt;
+&lt;a href='http://www.google.com' onclick='return check()'&gt;check&lt;/a&gt;  &lt;script type='text/javascript'&gt; function check() {     return false; } &lt;/script&gt;
+&lt;button onclick=&quot;Function()&quot;&gt;Text&lt;/button&gt;
+document.getElementById('button').onclick = function() {    alert(&quot;button was clicked&quot;); };
+var myElem = document.getElementByID('ElemID'); myElem.onclick = function() { 	//do stuff }

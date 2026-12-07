@@ -1,0 +1,2 @@
+__code-examples__php__app_service_provider_laravel_register_interface_sample__?
+// 1:  php artisan make:provider ShopServiceProvider    // 2: in ShopServiceProvider      public function register()     {         $this-&gt;app-&gt;bind(             Interfaces\Repositories\ReviewRepository::class,             Repositories\ReviewRepositoryImp::class         );           // 3: config/app/php in providers array           /**          * Custom Provider          */         App\Providers\ShopServiceProvider::class, 

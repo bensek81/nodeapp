@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__node_js_return_json__?
+server.get('/', (req, res) => {
+  const user = { name: 'Hero', isLearning: true, level: 'apprentice' };
+  return res.json(user);
+})var http = require('http');
+
+var app = http.createServer(function(req,res){
+    res.setHeader('Content-Type', 'application/json');
+    res.end(JSON.stringify({ a: 1 }));
+});
+app.listen(3000);
+
+// > {"a":1}

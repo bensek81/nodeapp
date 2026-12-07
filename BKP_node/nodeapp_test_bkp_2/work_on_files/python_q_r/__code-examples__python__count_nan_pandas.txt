@@ -1,0 +1,7 @@
+__code-examples__python__count_nan_pandas__?
+df[df.isnull().any(axis=1)]
+#Python, pandas #Count missing values for each column of the dataframe df  df.isnull().sum() 
+# position of NaN values in terms of index df.loc[pandas.isna(df[&quot;b&quot;]), :].index  # position of NaN values in terms of rows that cotnain NaN df.loc[pandas.isna(df[&quot;b&quot;]), :]
+df.isnull().values.any() 
+# Count total missing values in a dataframe  df.isnull().sum().sum()  # Gives a integer value
+In [5]: df = pd.DataFrame({'a':[1,2,np.nan], 'b':[np.nan,1,np.nan]})  In [6]: df.isna().sum() Out[6]: a    1 b    2 dtype: int64

@@ -1,0 +1,4 @@
+__code-examples__python__change_specific_column_name_pandas__?
+df_new = df.rename(columns={'A': 'a'}) #change a from A
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;}, inplace=True)
+df.rename(columns={'old_name': 'new_name'}, inplace=True)

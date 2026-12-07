@@ -1,0 +1,3 @@
+__code-examples__javascript__what_is_after.js__?
+After. js enables Next. js-like data fetching with any React SSR app that uses React Router.
+var parent = document.createElement(&quot;div&quot;); var child = document.createElement(&quot;p&quot;);  parent.appendChild(child);  child.after(&quot;Text&quot;);   console.log(parent.outerHTML); // &quot;&lt;div&gt;&lt;p&gt;&lt;/p&gt;Text&lt;/div&gt;&quot;

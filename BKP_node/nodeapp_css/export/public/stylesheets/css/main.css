@@ -1,0 +1,40 @@
+
+body {
+  padding: 25px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+   
+.hlw {
+  background-color: yellow;
+  color: black;
+}
+
+ 
+mark {
+    padding: 0px;
+    background-color: rgb(255, 201, 14);
+}
+
+.hideme {
+  display: none;  
+}
+
+label {
+  display: inline-block;
+  width: 5em;
+}
+  
+.show-read-more .more-text{
+        display: none;
+    }
+
+#draggable { width: 100px; height: 100px; padding: 0.5em; background:#7fffd4;}  
+.table-container 
+{ resize: both; overflow: auto; width: 100%; height: 100%; }

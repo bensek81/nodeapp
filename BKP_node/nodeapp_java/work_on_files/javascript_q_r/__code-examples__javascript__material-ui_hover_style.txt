@@ -1,0 +1,3 @@
+__code-examples__javascript__material-ui_hover_style__?
+const styles = theme =&gt; ({   ...   tr: {     background: &quot;#f1f1f1&quot;,     '&amp;:hover': {        background: &quot;#f00&quot;,     },   },   ... });  return &lt;TableRow className={props.classes.tr} ...&gt;
+const styles = theme =&gt; ({   ...   tr: {     background: &quot;#f1f1f1&quot;,     '&amp;:hover': {        background: &quot;#f00&quot;,     },   },   ... });  return &lt;TableRow className={props.classes.tr} ...&gt; 

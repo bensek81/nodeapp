@@ -1,0 +1,4 @@
+__code-examples__python__df.shape_0__?
+count_row = df.shape[0]  # gives number of row count count_col = df.shape[1]  # gives number of col count
+df.shape
+&gt;&gt;&gt; df = pd.DataFrame({'col1': [1, 2], 'col2': [3, 4]}) &gt;&gt;&gt; df.shape (2, 2) 

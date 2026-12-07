@@ -1,0 +1,3 @@
+__code-examples__javascript__check_if_element_is_visible__?
+.is(':visible') //Selects all elements that are visible.  if($('#Div').is(':visible')){ 	// add whatever code you want to run here. }  $('#yourDiv:visible').callYourFunction();
+if(driver.findElement(By.cssSelector(&quot;a &gt; font&quot;)).isDisplayed()) { System.out.println(&quot;Element is Visible&quot;);  }else{ System.out.println(&quot;Element is InVisible&quot;); } 

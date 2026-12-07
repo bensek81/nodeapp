@@ -1,0 +1,7 @@
+__code-examples__javascript__iterate_through_list_javascript__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  for (var i = 0; i &lt; colors.length; i++) {      console.log(colors[i]);  }
+const array = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;] array.forEach(function (item, index) {   console.log(item, index); });
+const array = [&quot;hello&quot;, &quot;world&quot;];  for (item of array) { 	//DO THIS }
+var myStringArray = [&quot;hey&quot;,&quot;World&quot;]; var arrayLength = myStringArray.length; for (var i = 0; i &lt; arrayLength; i++) {     console.log(myStringArray[i]);     //Do something }
+/* ES6 */ const cities = [&quot;Chicago&quot;, &quot;New York&quot;, &quot;Los Angeles&quot;]; cities.map(city =&gt; { 	console.log(city) }) 
+foreach ($objects as $obj) {    echo $obj-&gt;property; }

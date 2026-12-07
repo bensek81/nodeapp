@@ -1,0 +1,2 @@
+__code-examples__cpp__Function_with_Parameters__?
+// program to print a text  #include &lt;iostream&gt; using namespace std;  // display a number void displayNum(int n1, float n2) {     cout &lt;&lt; &quot;The int number is &quot; &lt;&lt; n1;     cout &lt;&lt; &quot;The double number is &quot; &lt;&lt; n2; }  int main() {            int num1 = 5;      double num2 = 5.5;      // calling the function     displayNum(num1, num2);      return 0; }

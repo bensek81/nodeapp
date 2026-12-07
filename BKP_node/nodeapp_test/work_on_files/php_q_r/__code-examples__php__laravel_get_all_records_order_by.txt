@@ -1,0 +1,4 @@
+__code-examples__php__laravel_get_all_records_order_by__?
+$posts = Post::orderBy('created_at', 'desc')-&gt;get(); 
+$results = Project::orderBy('name')-&gt;get(); 
+$results = Project::orderBy('name')-&gt;get();

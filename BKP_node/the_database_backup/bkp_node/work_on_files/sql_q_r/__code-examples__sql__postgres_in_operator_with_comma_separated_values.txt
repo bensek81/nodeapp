@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_in_operator_with_comma_separated_values__?
+select * from DUALS where num in (select unnest (string_to_array('1,2', ',')::integer[]))

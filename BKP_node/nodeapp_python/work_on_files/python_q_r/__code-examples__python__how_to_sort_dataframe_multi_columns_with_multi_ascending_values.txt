@@ -1,0 +1,2 @@
+__code-examples__python__how_to_sort_dataframe_multi_columns_with_multi_ascending_values__?
+df = df.sort_values([&quot;b&quot;, &quot;c&quot;], ascending = (False, True))

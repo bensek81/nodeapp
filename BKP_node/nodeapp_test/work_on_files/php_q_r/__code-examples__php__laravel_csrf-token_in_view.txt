@@ -1,0 +1,4 @@
+__code-examples__php__laravel_csrf-token_in_view__?
+{{ csrf_token() }} {{ csrf_field() }}
+&lt;head&gt;      &lt;meta name=&quot;csrf-token&quot; content=&quot;{{ csrf_token() }}&quot; /&gt;  &lt;/head&gt;
+&lt;form method=&quot;POST&quot; action=&quot;/profile&quot;&gt;     @csrf     &lt;input name=&quot;name&quot;&gt;   	&lt;button type=&quot;submit&quot;&gt;send&lt;/button&gt; &lt;/form&gt;

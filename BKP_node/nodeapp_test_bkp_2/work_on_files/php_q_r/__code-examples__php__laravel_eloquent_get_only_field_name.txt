@@ -1,0 +1,2 @@
+__code-examples__php__laravel_eloquent_get_only_field_name__?
+//Eloquent: Get specific columns (not all the row). Pluck returns an array. Model::where('id', 1)-&gt;pluck('name', 'surname'); // If you only want to get the result value: Model::where('id', 1)-&gt;value('name');

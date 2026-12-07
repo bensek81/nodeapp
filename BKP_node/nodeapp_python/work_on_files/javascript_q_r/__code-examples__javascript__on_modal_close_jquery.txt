@@ -1,0 +1,5 @@
+__code-examples__javascript__on_modal_close_jquery__?
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide');
+$('#myModal').on('hidden.bs.modal', function () {   // do something&hellip; })
+$('#registration-exams-modal').on('hidden.bs.modal', function () {   alert('close'); })
+jQuery('#modal_ajax').modal('show', {backdrop: 'static', keyboard: false}); 

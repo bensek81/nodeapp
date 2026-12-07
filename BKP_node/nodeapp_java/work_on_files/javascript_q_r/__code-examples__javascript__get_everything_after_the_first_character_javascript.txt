@@ -1,0 +1,2 @@
+__code-examples__javascript__get_everything_after_the_first_character_javascript__?
+var val = 'asdasd:111122:123123123'; var response = val.substring(val.indexOf(&quot;:&quot;));  alert(response); // &quot;:111122:123123123&quot;

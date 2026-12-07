@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__how_to_add_query_parameter_to_url_reactjs__?
+history.push({
+  pathname: '/dresses',
+  search: '?color=blue'
+})__code-examples__javascript__frameworks__react__how_to_add_query_parameter_to_url_reactjs__?
+history.push({
+  pathname: '/dresses',
+  search: '?color=blue'
+})
+
+or
+
+history.push('/dresses?color=blue')

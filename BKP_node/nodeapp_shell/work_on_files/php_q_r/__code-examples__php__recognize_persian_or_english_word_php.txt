@@ -1,0 +1,2 @@
+__code-examples__php__recognize_persian_or_english_word_php__?
+  // تشخیص کلمه فارسی و انگلیسی      public function isEnglish($str): bool     {         return strlen($str) == mb_strlen($str, 'utf-8');     }      public function webStandIsRTL(string $string): bool     {         if (preg_match('/^[^\x{600}-\x{6FF}]+$/u', str_replace(&quot;\\\\&quot;, &quot;&quot;, $string))) {             return false;         }         return true;     }

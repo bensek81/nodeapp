@@ -1,0 +1,4 @@
+__code-examples__css__border-box_css__?
+#example1 {   box-sizing: border-box; }
+/*universial selector example to include padding, border, and margin  in all box sizing totals*/ * {   box-sizing: border-box; } /*example of div that will total 100% and not exceed it because it is using the border-box property*/ div { box-sizing: border-box; width: 100%; border: solid #5B6DCD 10px; padding: 5px; margin: 10px; }
+*{  box-sizing: border-box;  }

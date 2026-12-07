@@ -1,0 +1,4 @@
+__code-examples__shell__mongodb_restart_command_ubuntu__?
+sudo apt update sudo apt install -y mongodb //checking service and db sudo systemctl status mongodb or service mongodb status //start service sudo systemctl start mongod or service mongodb start //stop service sudo systemctl stop mongod  or service mongodb stop 
+sudo systemctl restart mongodb # it will restarts running mongodb server
+sudo systemctl restart mongod

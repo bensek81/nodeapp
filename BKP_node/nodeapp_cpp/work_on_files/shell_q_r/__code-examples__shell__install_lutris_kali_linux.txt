@@ -1,0 +1,2 @@
+__code-examples__shell__install_lutris_kali_linux__?
+# For Debian echo &quot;deb http://download.opensuse.org/repositories/home:/strycore/Debian_10/ ./&quot; | sudo tee /etc/apt/sources.list.d/lutris.list wget -q https://download.opensuse.org/repositories/home:/strycore/Debian_10/Release.key -O- | sudo apt-key add -  # For Ubuntu, Elementary &amp; POP_OS sudo add-apt-repository ppa:lutris-team/lutris  sudo apt-get update sudo apt-get install lutris

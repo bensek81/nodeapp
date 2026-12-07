@@ -1,0 +1,2 @@
+__code-examples__css__css_dropdown__?
+&lt;style&gt; .dropdown {   position: relative;   display: inline-block; }  .dropdown-content {   display: none;   position: absolute;   background-color: #f9f9f9;   min-width: 160px;   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);   padding: 12px 16px;   z-index: 1; }  .dropdown:hover .dropdown-content {   display: block; } &lt;/style&gt;  &lt;div class=&quot;dropdown&quot;&gt;   &lt;span&gt;Mouse over me&lt;/span&gt;   &lt;div class=&quot;dropdown-content&quot;&gt;     &lt;p&gt;Hello World!&lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;

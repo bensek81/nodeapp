@@ -1,0 +1,5 @@
+__code-examples__shell__kill_x-server__?
+pkill -f '^/usr/bin/X '
+sudo systemctl stop sddm.service
+sudo service lightdm restart
+sudo systemctl restart lightdm.service

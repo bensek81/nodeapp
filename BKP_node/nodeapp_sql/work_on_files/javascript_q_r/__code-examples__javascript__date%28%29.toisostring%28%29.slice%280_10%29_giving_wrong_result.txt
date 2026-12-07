@@ -1,0 +1,2 @@
+__code-examples__javascript__date%28%29.toisostring%28%29.slice%280_10%29_giving_wrong_result__?
+//Add Z in the end for getting the correct value with local timezone var a = new Date(&quot;June 08, 2018 Z&quot;); var res = a.toISOString().slice(0, 10); console.log(res);

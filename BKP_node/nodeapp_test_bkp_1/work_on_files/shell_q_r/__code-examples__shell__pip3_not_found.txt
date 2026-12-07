@@ -1,0 +1,5 @@
+__code-examples__shell__pip3_not_found__?
+sudo apt-get remove python3-pip; sudo apt-get install python3-pip 
+python -m ensurepip  ##possibly the best way to autmatically install pip, if it is not found 
+#for pip, and not pip3: sudo apt-get install python-pip
+apt-get install python3-pip 

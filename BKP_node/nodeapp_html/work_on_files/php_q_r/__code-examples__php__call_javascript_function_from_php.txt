@@ -1,0 +1,5 @@
+__code-examples__php__call_javascript_function_from_php__?
+// The most basic method &lt;?php echo '&lt;script type=&quot;text/javascript&quot;&gt;',      'someJsFunc();', // Or Whatever      '&lt;/script&gt;'; ?&gt;    // However, if what you are trying to achieve requires more complexity, // You might be better off adding the V8JS module, see link below
+&lt;?php  if(your condition){      echo &quot;&lt;script&gt; window.onload = function() {      yourJavascriptFunction(param1, param2);  }; &lt;/script&gt;&quot;; ?&gt; 
+&lt;script&gt;   var phpadd= &lt;?php echo add(1,2);?&gt; //call the php add function   var phpmult= &lt;?php echo mult(1,2);?&gt; //call the php mult function   var phpdivide= &lt;?php echo divide(1,2);?&gt; //call the php divide function &lt;/script&gt;
+&lt;?php  if(your condition){      echo &quot;&lt;script&gt; window.onload = function() {      yourJavascriptFunction(param1, param2);  }; &lt;/script&gt;&quot;; ?&gt;

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_copy_an_array__?
+let arr =[&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]; // ES6 way const copy = [...arr];  // older method const copy = Array.from(arr);
+const sheeps = ['Apple', 'Banana', 'Juice'];  // Old way const cloneSheeps = sheeps.slice();  // ES6 way const cloneSheepsES6 = [...sheeps];
+/* Copying arrays or parts of arrays in JavaScript */  var fruit = [&quot;apple&quot;, &quot;banana&quot;, &quot;fig&quot;]; // Define initial array. console.log(fruit); // [&quot;apple&quot;, &quot;banana&quot;, &quot;fig&quot;]  // Copy an entire array using .slice() var fruit2 = fruit.slice();  console.log(fruit2); // [&quot;apple&quot;, &quot;banana&quot;, &quot;fig&quot;]  // Copy only two array indicies rather than all three // From index 0 (inclusive) to index 2 (noninclusive) var fruit3 = fruit.slice(0,2);  console.log(fruit3); // [&quot;apple&quot;, &quot;banana&quot;]
+let clone = [...myArray]
+let arr =[&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]; // ES6 way const duplicate = [...arr];  // older method const duplicate = Array.from(arr);
+var numbers = [1,2,3,4,5]; var newNumbers = Object.assign([], numbers);

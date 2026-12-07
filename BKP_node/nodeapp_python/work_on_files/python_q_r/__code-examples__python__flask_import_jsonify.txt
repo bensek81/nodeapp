@@ -1,0 +1,2 @@
+__code-examples__python__flask_import_jsonify__?
+from flask import jsonify  @app.route('/_get_current_user') def get_current_user():     return jsonify(username=g.user.username,                    email=g.user.email,                    id=g.user.id)

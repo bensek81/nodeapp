@@ -1,0 +1,4 @@
+__code-examples__php__php_remove_last_3_letters_from_string__?
+//Remove the last character using substr $string = substr($string, 0, -1);
+echo substr($string, 0, -3); 
+echo substr($string, 0, -3);

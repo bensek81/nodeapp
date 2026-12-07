@@ -1,0 +1,4 @@
+__code-examples__python__creating_venv_python3__?
+# CREATE FOLDER FOR A PROJECT mkdir project_folder cd project_folder  # CREATE VIRTUAL ENVIRONMENT python3.7 -m venv myvenv  # or alternativelly virtualenv myvenv --python=python3.7  # ACTIVATE VIRTUAL ENVIRONMENT source myvenv/bin/activate
+# Create the virtual environment. python -m venv venv  # Activate the env. venv\Scripts\activate.bat
+python3 -m venv env 

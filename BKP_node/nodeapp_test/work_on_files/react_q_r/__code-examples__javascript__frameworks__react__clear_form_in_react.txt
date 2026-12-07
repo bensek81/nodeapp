@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__clear_form_in_react__?
+//with the useref hook you can do it easily
+const form = useRef(null);
+
+const handlesubmit = () => {
+  form.current.reset(); //this will reset all the inputs in the form
+}
+<form ref={form} onSubmit={handlesubmit}></form>

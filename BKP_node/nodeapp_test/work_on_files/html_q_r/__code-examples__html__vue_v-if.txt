@@ -1,0 +1,7 @@
+__code-examples__html__vue_v-if__?
+&lt;h1 v-if=&quot;awesome&quot;&gt;Vue is awesome !&lt;/h1&gt; &lt;h1 v-else-if=&quot;sowSow&quot;&gt;Vue is not very nice !&lt;/h1&gt; &lt;h1 v-else&gt;Vue is baaaad !&lt;/h1&gt;
+&lt;div v-if=&quot;Math.random() &gt; 0.5&quot;&gt;   Now you see me &lt;/div&gt; &lt;div v-else&gt;   Now you don't &lt;/div&gt;
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;
+&lt;span v-for=&quot;role in user.roles&quot;&gt;     &lt;span v-if=&quot;role.name == 'Admin'&quot;&gt;Yes&lt;/span&gt;     &lt;span v-else&gt;-&lt;/span&gt; &lt;/span&gt; 
+&lt;ul&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ index }} - {{ item }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;h1 v-if=&quot;variable&quot;&gt;Vue is awesome!&lt;/h1&gt;

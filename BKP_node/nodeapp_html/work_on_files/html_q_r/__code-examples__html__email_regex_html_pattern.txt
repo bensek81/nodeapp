@@ -1,0 +1,5 @@
+__code-examples__html__email_regex_html_pattern__?
+&lt;input name=&quot;email&quot; type=&quot;email&quot; pattern=&quot;[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{1,63}$&quot; class=&quot;form-control&quot; placeholder=&quot;Email*&quot; id=&quot;email&quot; required=&quot;&quot;&gt; 
+&lt;form action=&quot;example.php&quot;&gt;   &lt;label for=&quot;email&quot;&gt;Email:&lt;/label&gt;   &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot;   pattern=&quot;[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$&quot;   title=&quot;Please Enter Valid Email Id&quot;&gt;   &lt;input type=&quot;submit&quot;&gt; &lt;/form&gt;
+&lt;input type=&quot;text&quot; name=&quot;Phone Number&quot; pattern=&quot;[7-9]{1}[0-9]{9}&quot;         title=&quot;Phone number with 7-9 and remaing 9 digit with 0-9&quot;&gt;
+var email = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$/; 

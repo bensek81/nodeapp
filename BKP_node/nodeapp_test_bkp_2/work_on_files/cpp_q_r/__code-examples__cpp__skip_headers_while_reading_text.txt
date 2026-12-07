@@ -1,0 +1,2 @@
+__code-examples__cpp__skip_headers_while_reading_text__?
+#include&lt;sstream&gt; ...  ... std::ifstream file {&quot;test.txt&quot;}; std::string word, line; std::istringstream iss; double var, tab[100][6]; int i=0, j; ...  while(getline(file, line)) {   if (!(line[0]=='#'))   {     iss.str(line);          j = 0;      while(iss &gt;&gt; var)     {       tab[i][j] = var;       ++j;     }          iss.clear();      ++i;   } }  file.close(); 

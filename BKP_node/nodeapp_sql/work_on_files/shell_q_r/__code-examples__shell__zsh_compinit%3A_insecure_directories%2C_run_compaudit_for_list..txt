@@ -1,0 +1,4 @@
+__code-examples__shell__zsh_compinit%3A_insecure_directories%2C_run_compaudit_for_list.__?
+$ sudo chmod -R 755 /usr/local/share/zsh $ sudo chown -R root:staff /usr/local/share/zsh 
+compaudit | xargs chmod g-w
+sudo chmod -R 755 /usr/local/share/zsh sudo chown -R root:staff /usr/local/share/zsh

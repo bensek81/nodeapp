@@ -1,0 +1,4 @@
+__code-examples__php__mysql_timestamp_format_php__?
+date(&quot;Y-m-d H:i:s&quot;, strtotime($_POST['timestamp']));
+echo date(&quot;Y-m-d H:i:s&quot;, time());
+date(&quot;d.m.Y&quot;, strtotime($mysqltimestamp)

@@ -1,0 +1,7 @@
+__code-examples__shell__kill_process_running_on_port_mac__?
+#First run this, to get port information (with the port you want to kill) sudo lsof -i :3000   #Then run this, with &lt;PID&gt; replaced by the value in the column returned by previous command. kill -9 &lt;PID&gt;
+sudo lsof -i :3000  kill -9 &lt;PID&gt;
+#To list any process listening to the port 8080: lsof -i:8080  #To kill any process listening to the port 8080: kill $(lsof -t -i:8080)  #or more violently: kill -9 $(lsof -t -i:8080)
+sudo lsof -i tcp:3000  
+npx kill-port 8080
+sudo lsof -i :3000 

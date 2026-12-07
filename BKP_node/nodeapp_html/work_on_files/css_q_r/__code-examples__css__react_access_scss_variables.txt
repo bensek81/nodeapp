@@ -1,0 +1,2 @@
+__code-examples__css__react_access_scss_variables__?
+const appBarElement = document.querySelector('.appBar'); if (appBarElement) {   const style = window.getComputedStyle(appBarElement);   const position = style.getPropertyValue('position');   console.log(position); }

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_chart_chart_title__?
+var chart = new Chart(ctx, {
+    type: 'line',
+    data: data,
+    options: {
+        title: {
+            display: true,
+            text: 'Custom Chart Title'
+        }
+    }
+});

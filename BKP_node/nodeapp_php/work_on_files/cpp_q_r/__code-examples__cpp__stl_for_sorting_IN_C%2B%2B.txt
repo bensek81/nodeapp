@@ -1,0 +1,3 @@
+__code-examples__cpp__stl_for_sorting_IN_C%2B%2B__?
+ // STL IN C++ FOR SORING #include &lt;bits/stdc++.h&gt;  #include &lt;iostream&gt;  using namespace std;  int main()  {      int arr[] = {1, 5, 8, 9, 6, 7, 3, 4, 2, 0};      int n = sizeof(arr)/sizeof(arr[0]);      sort(arr, arr+n);  // ASCENDING SORT     reverse(arr,arr+n);   //REVERESE ARRAY      sort(arr, arr + n, greater&lt;int&gt;());// DESCENDING SORT   } 
+sort(arr, arr + n, greater&lt;int&gt;())

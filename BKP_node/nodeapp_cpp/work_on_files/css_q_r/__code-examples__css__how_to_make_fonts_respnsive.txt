@@ -1,0 +1,3 @@
+__code-examples__css__how_to_make_fonts_respnsive__?
+h1 {   font-size: clamp(16px, 5vw, 34px); }
+/* Uses vh and vm with calc */ @media screen and (min-width: 25em){   html { font-size: calc( 16px + (24 - 16) * (100vw - 400px) / (800 - 400) ); } }  /* Safari &lt;8 and IE &lt;11 */ @media screen and (min-width: 25em){   html { font-size: calc( 16px + (24 - 16) * (100vw - 400px) / (800 - 400) ); } }  @media screen and (min-width: 50em){ html { font-size: calc( 16px + (24 - 16) * (100vw - 400px) / (800 - 400) ); } }

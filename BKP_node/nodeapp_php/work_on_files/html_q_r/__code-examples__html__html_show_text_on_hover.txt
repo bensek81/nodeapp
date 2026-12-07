@@ -1,0 +1,2 @@
+__code-examples__html__html_show_text_on_hover__?
+	&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; 	&lt;meta charset=&quot;utf-8&quot;&gt; 	&lt;title&gt;&lt;/title&gt; 	&lt;style type=&quot;text/css&quot;&gt; 	.par{ 		color: white; 		border: 1px solid black; 		width: 400px; 		 	} 	.par:hover { 		background-color: skyblue; 		transition: 1s; 		cursor: pointer; 	} 	&lt;/style&gt; 	 &lt;/head&gt; &lt;body&gt; &lt;p class=&quot;par&quot; &gt;&lt;font color=&quot;white&quot;&gt;hello thank you for hovering&lt;/font&gt;&lt;/p&gt; &lt;/body&gt; &lt;/html&gt;

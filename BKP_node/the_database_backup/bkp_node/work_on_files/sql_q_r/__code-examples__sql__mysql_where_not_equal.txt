@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_where_not_equal__?
+DELETE FROM konta WHERE taken &lt;&gt; '';
+SELECT book_name FROM book_mast WHERE pub_lang != &quot;English&quot;;

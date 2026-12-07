@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__react_break_out_of_useeffect__?
+React.useEffect(() => {
+  if (foo){
+    // do something
+  }
+})
+
+
+React.useEffect(() => {
+  if (!foo){
+    return;
+  }
+
+  // do something
+})

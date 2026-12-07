@@ -1,0 +1,3 @@
+__code-examples__shell__command_ng_not_found__?
+The issue is simple, npm doesn't know about ng  Just run npm link @angular/cli and it should work seamlessly.
+npm i -g @angular/cli

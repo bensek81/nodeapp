@@ -1,0 +1,4 @@
+__code-examples__shell__deploy_functions_firebase__?
+$ firebase deploy --only functions
+firebase deploy --only functions:functionNameHere
+firebase deploy --only functions:function1Name,functions:function2Name

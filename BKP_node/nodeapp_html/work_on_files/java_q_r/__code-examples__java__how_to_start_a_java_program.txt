@@ -1,0 +1,4 @@
+__code-examples__java__how_to_start_a_java_program__?
+ class A {  public static void main(String args[]){      System.out.println(&quot;Hello World&quot;);  } }
+javac MyFisrtProgam.java // enter to compile    java MyfirstProgram // run program  
+// Assuming that you have an executable jar java -jar myJavaProject.jar  // Assuming that you have packaged jar java -jar target/myJavaProject.jar

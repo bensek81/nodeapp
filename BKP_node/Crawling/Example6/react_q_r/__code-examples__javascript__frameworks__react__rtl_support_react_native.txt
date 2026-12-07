@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__rtl_support_react_native__?
+// add this line at the top before #import "AppDelegate.h"
+#import <React/RCTI18nUtil.h>
+
+//add this line to the didFinishLaunchingWithOptions method before return YES
+  [[RCTI18nUtil sharedInstance] allowRTL:YES];
+  [[RCTI18nUtil sharedInstance] forceRTL:YES];__code-examples__javascript__frameworks__react__rtl_support_react_native__?
+add two below codes to App.js => 
+I18nManager.allowRTL(true);
+I18nManager.forceRTL(true);

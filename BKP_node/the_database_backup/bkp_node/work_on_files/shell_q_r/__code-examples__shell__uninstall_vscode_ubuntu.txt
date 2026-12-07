@@ -1,0 +1,4 @@
+__code-examples__shell__uninstall_vscode_ubuntu__?
+sudo dpkg --remove visual-studio-code 
+sudo dpkg --purge code  sudo dpkg --remove code  move/delete the folders ~/.config/Code and ~/.vscode
+sudo apt purge code 

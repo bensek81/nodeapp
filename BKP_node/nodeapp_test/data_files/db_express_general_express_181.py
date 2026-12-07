@@ -1,0 +1,20 @@
+==============================
+express  forgotten password express  
+==============================
+extends layout
+
+block content
+  form(method='POST')
+    legend Login
+    .form-group
+      label(for='username') Username
+      input.form-control(type='text', name='username', autofocus)
+    .form-group
+      label(for='password') Password
+      input.form-control(type='password', name='password')
+    button.btn.btn-primary(type='submit') Login
+    a.btn.btn-link(href='/forgot') Forgot Password?
+  
+==============================
+181 at  Fri Oct 22 2021 12:16:12 GMT+0100 (GMT+01:00)
+==============================

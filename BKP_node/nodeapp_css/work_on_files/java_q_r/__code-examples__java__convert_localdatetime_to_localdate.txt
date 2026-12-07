@@ -1,0 +1,3 @@
+__code-examples__java__convert_localdatetime_to_localdate__?
+dateToConvert.toInstant()       .atZone(ZoneId.systemDefault())       .toLocalDate();
+import java.time.LocalDate; import java.time.LocalDateTime; &nbsp; public class Main { &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LocalDateTime localDateTime = LocalDateTime.now(); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LocalDate localDate = localDateTime.toLocalDate(); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(localDate); &nbsp;&nbsp;&nbsp;&nbsp;} } 

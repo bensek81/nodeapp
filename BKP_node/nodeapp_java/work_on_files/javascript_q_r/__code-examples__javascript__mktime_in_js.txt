@@ -1,0 +1,2 @@
+__code-examples__javascript__mktime_in_js__?
+var seconds = new Date(year, month, day, hours, minutes, seconds, 0).getTime() / 1000;

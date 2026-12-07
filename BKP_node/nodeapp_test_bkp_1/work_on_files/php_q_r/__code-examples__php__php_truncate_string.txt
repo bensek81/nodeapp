@@ -1,0 +1,7 @@
+__code-examples__php__php_truncate_string__?
+$lowercase = &quot;this is lower case&quot;; $uppercase = strtoupper($lowercase);  echo $uppercase; // THIS IS LOWER CASE
+ &lt;?php echo&nbsp;substr('abcdef',&nbsp;1);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;bcdef echo&nbsp;substr('abcdef',&nbsp;1,&nbsp;3);&nbsp;&nbsp;//&nbsp;bcd echo&nbsp;substr('abcdef',&nbsp;0,&nbsp;4);&nbsp;&nbsp;//&nbsp;abcd echo&nbsp;substr('abcdef',&nbsp;0,&nbsp;8);&nbsp;&nbsp;//&nbsp;abcdef echo&nbsp;substr('abcdef',&nbsp;-1,&nbsp;1);&nbsp;//&nbsp;f  //&nbsp;Accessing&nbsp;single&nbsp;characters&nbsp;in&nbsp;a&nbsp;string //&nbsp;can&nbsp;also&nbsp;be&nbsp;achieved&nbsp;using&nbsp;&quot;square&nbsp;brackets&quot; $string&nbsp;=&nbsp;'abcdef'; echo&nbsp;$string[0];&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;a echo&nbsp;$string[3];&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;d echo&nbsp;$string[strlen($string)-1];&nbsp;//&nbsp;f  ?&gt;  //substr() function returns certain bits of a string 
+$firstStringCharacter = substr(&quot;hello&quot;, 0, 1);
+$string = (strlen($string) &gt; 13) ? substr($string,0,10).'...' : $string; 
+$colors=trim(&quot;blue,red,green,&quot;,&quot;,&quot;);//remove last , with rtrim
+echo substr('hello world', 0, 5); //hello

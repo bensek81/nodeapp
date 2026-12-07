@@ -1,0 +1,2 @@
+__code-examples__php__php_include_file_in_parent_directory__?
+//If your server is not resolving the file from the parent directory using include '../somefilein_parent.php'  //try this (using the parent directory relative to the script): include __DIR__ . &quot;/../somefilein_parent.php&quot;;

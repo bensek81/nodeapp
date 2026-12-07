@@ -1,0 +1,7 @@
+__code-examples__sql__how_to_change_the_column_name_in_sql__?
+EXEC SP_RENAME 'TABLE_NAME.OLD_COLUMN_NAME','NEW_COLUMN_NAME'
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;
+ALTER TABLE table_name RENAME COLUMN old_name TO new_name;
+ALTER TABLE table_name CHANGE COLUMN old_name TO new_name; 
+ALTER TABLE `Table Name` MODIFY COLUMN `Column Name` Datatype(Size);
+-- Microsoft SQL style EXEC sp_rename 'TableOldName', 'TableNewName';

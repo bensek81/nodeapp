@@ -1,0 +1,2 @@
+__code-examples__python__matplotlib_does_not_support_generators_as_input__?
+list or tuple should be appropriate input for matplotlib.  A fixed length generator can always be converted to a list.   vals_list = list(vals_generator) 

@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__how_to_send_enter_event_to_input_field_jquery__?
+//jQuery detect user pressing enter
+$(document).on('keypress',function(e) {
+    if(e.which == 13) {
+        alert('User pressed Enter!');
+    }
+});__code-examples__javascript__frameworks__jquery__how_to_send_enter_event_to_input_field_jquery__?
+$('#textbox').keypress(function(event){
+	var keycode = (event.keyCode ? event.keyCode : event.which);
+	if(keycode == '13'){
+		alert('You pressed a "enter" key in textbox');
+	}
+});__code-examples__javascript__frameworks__jquery__how_to_send_enter_event_to_input_field_jquery__?
+var e = jQuery.Event("keydown");
+e.which = 13; //choose the one you want
+e.keyCode = 13;
+$("#theInputToTest").trigger(e);

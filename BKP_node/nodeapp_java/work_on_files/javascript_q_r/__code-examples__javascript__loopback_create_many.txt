@@ -1,0 +1,2 @@
+__code-examples__javascript__loopback_create_many__?
+this.productApi.create(   [     {name: &quot;Toy Car&quot;},     {name: &quot;Purse&quot;},     {name: &quot;Charger&quot;}   ] ).subscribe((res)=&gt;console.log(res))

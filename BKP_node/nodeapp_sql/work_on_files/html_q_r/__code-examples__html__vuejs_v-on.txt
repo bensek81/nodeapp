@@ -1,0 +1,6 @@
+__code-examples__html__vuejs_v-on__?
+// with v=bind  &lt;p&gt;&lt;a v-bind:href=&quot;website&quot;&gt;Text goes here fo the link &lt;/a&gt; &lt;/p&gt;   //or with :  &lt;p&gt;&lt;a :href=&quot;website&quot;&gt;Text goes here fo the link &lt;/a&gt; &lt;/p&gt;  //website is variable/property with link in a Vue instance
+&lt;ul&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ index }} - {{ item }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;div v-on:javascriptEvent = &quot;method&quot;&gt;&lt;/div&gt;  &lt;!-- v-on:click &lt;=&gt; @click --&gt;
+&lt;div id=&quot;example-3&quot;&gt;   &lt;button v-on:click=&quot;say('salut')&quot;&gt;Dire salut&lt;/button&gt;   &lt;button v-on:click=&quot;say('quoi')&quot;&gt;Dire quoi&lt;/button&gt; &lt;/div&gt;
+new Vue({   el: '#example-3',   methods: {     say: function (message) {       alert(message)     }   } })

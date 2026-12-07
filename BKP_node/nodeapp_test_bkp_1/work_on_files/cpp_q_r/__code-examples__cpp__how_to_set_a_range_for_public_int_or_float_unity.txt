@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_set_a_range_for_public_int_or_float_unity__?
+using UnityEngine;public class Example : MonoBehaviour {     // This integer will be shown as a slider,     // with the range of 1 to 6 in the Inspector     [Range(1, 6)]     public int integerRange;    // This float will be shown as a slider,     // with the range of 0.2f to 0.8f in the Inspector     [Range(0.2f, 0.8f)]     public float floatRange; } 

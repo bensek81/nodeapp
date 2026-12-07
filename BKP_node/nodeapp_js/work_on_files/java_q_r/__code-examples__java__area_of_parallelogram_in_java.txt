@@ -1,0 +1,2 @@
+__code-examples__java__area_of_parallelogram_in_java__?
+import java.util.Scanner; public class AreaOfParallelogram {    public static void main(String[] args)    {       Scanner sc = new Scanner(System.in);       System.out.println(&quot;Please enter base of parallelogram: &quot;);       double base = sc.nextDouble();       System.out.println(&quot;Please enter height of parallelogram: &quot;);       double height = sc.nextDouble();       double area = base * height;       System.out.println(&quot;Area of parallelogram is: &quot; + area);       sc.close();    } }

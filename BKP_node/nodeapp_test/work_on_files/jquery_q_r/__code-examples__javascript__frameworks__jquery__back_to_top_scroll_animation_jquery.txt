@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__back_to_top_scroll_animation_jquery__?
+$(function() {
+    $(window).scroll(function() {
+        if($(this).scrollTop() != 0) {
+            $('#toTop').fadeIn();    
+        } else {
+            $('#toTop').fadeOut();
+        }
+    });
+
+    $('#toTop').click(function() {
+        $('body,html').animate({scrollTop:0},800);
+    });    
+});​

@@ -1,0 +1,3 @@
+__code-examples__java__java_stream_order_by_property__?
+List&lt;String&gt; sorted = original.stream().sorted((o1,o2)-&gt; o1.compareTo(o2)).collect(Collectors.toList());
+List&lt;String&gt; sorted = original.stream().sorted().collect(Collectors.toList());

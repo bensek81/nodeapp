@@ -1,0 +1,3 @@
+__code-examples__javascript__adonis_limit__?
+await Database   .table('users')   .offset(11)   .limit(10)
+await Database   .table('users')   .innerJoin('accounts', 'user.id', 'accounts.user_id')

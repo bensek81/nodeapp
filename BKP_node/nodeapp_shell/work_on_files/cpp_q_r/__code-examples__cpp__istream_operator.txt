@@ -1,0 +1,2 @@
+__code-examples__cpp__istream_operator__?
+istream&amp; operator&gt;&gt; (istream&amp; is, Date&amp; dt) {     is&gt;&gt; dt.mo&gt;&gt; dt.da&gt;&gt; dt.yr;     return is; } 

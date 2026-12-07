@@ -1,0 +1,2 @@
+__code-examples__php__php_get_only_numbers__?
+$str = 'In My Cart : 11 items'; $int = (int) filter_var($str, FILTER_SANITIZE_NUMBER_INT);

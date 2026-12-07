@@ -1,0 +1,7 @@
+__code-examples__javascript__document.ready__?
+// jQuery document ready $(document).ready(function() {      });
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function() {   // code });
+// A document ready block with JQery. $( document ).ready(function() {     // we ready for fire action with JQery. });   // A document ready block with javascript. document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    // we ready for fire action with javascript. });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A $( document ).ready() block. $( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 

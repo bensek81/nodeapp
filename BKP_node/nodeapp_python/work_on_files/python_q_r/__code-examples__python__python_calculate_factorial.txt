@@ -1,0 +1,3 @@
+__code-examples__python__python_calculate_factorial__?
+def factorial(n):     fact = 1     for num in range(2, n + 1):         fact = fact * num     return(fact)
+def factorial(n):     if n == 0:         return 1     else:         return n * factorial(n-1) n=int(input(&quot;Input a number to compute the factiorial : &quot;)) print(factorial(n))  

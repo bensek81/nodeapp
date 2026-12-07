@@ -1,0 +1,7 @@
+__code-examples__css__css_flex_column__?
+.container { 	display: flex; 	flex-direction: column; }
+&lt;!--basic--flex--layout--&gt; &lt;html&gt; 	&lt;head&gt; 		&lt;style&gt; 			.parent{               display:  flex or inline-flex;               flex-direction: row  or column;               flex-wrap: wrap or wrap-reverse;  			} 		&lt;/style&gt; 	&lt;/head&gt; 	&lt;body&gt; 		&lt;div class=&quot;parent&quot;&gt; 			&lt;div class=&quot;child-1&quot;&gt;&lt;/div&gt; 			. 			. 			. 		&lt;/div&gt; 	&lt;/body&gt; &lt;/html&gt;
+.container {   flex-direction: row | row-reverse | column | column-reverse; }
+.container {   flex-flow: column wrap; }
+.container {   align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch | start | end | baseline | first baseline | last baseline + ... safe | unsafe; }
+.item {   order: 5; /* default is 0 */ }

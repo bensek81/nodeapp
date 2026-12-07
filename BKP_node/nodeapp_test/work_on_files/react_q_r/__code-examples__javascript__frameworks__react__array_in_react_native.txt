@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__array_in_react_native__?
+function NameList() {
+	const names = ['Bruce', 'Clark', 'Diana']
+    return (
+    	<div>
+      {names.map(name => <h2>{name}</h2>)}
+      	</div>
+    )
+}__code-examples__javascript__frameworks__react__array_in_react_native__?
+const numbers = [1, 2, 3, 4, 5];
+const listItems = numbers.map((number) =>  <li>{number}</li>);__code-examples__javascript__frameworks__react__array_in_react_native__?
+const App = props => {
+  const quoteArray = props.quotes.map((quote) => {
+    return (
+      <Quote text={quote.text} author={quote.author} />
+    );
+  });
+  return (
+    <div>
+      <h2>Famous Quotes</h2>
+      {quoteArray}
+    </div>
+  );
+};
+App.propTypes = {
+  quotes: React.PropTypes.array
+}

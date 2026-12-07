@@ -1,0 +1,3 @@
+__code-examples__javascript__array_minus_array_javascript__?
+let difference = arr1.filter(x =&gt; !arr2.includes(x));
+function diffArray(arr1, arr2) {   return arr1     .concat(arr2)     .filter(item =&gt; !arr1.includes(item) || !arr2.includes(item)); }

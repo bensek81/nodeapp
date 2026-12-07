@@ -1,0 +1,3 @@
+__code-examples__html__html_onkeypress__?
+&lt;input type=&quot;text&quot; onkeypress=&quot;myFunction()&quot;&gt;
+let msg = document.getDocumentById('#message');  msg.addEventListener(&quot;keydown&quot;, (event) =&gt; {     // handle keydown });  msg.addEventListener(&quot;keypress&quot;, (event) =&gt; {     // handle keypress });  msg.addEventListener(&quot;keyup&quot;, (event) =&gt; {     // handle keyup });

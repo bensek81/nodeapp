@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_compare_lower_case_character_to_uppercase_cpp__?
+for(int i=0;i&lt;str.size();i++){ int c = str[i];          if (islower(c))               str[i] = toupper(c); }

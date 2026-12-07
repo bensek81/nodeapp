@@ -1,0 +1,5 @@
+__code-examples__python__python_sort_a_dictionary_by_values__?
+s = {1: 1, 7: 2, 4: 2, 3: 1, 8: 1} k = dict(sorted(s.items(),key=lambda x:x[0],reverse = True)) print(k)
+x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0}  sort_by_key = dict(sorted(x.items(),key=lambda item:item[0])) sort_by_value = dict(sorted(x.items(), key=lambda item: item[1]))  print(&quot;sort_by_key:&quot;, sort_by_key) print(&quot;sort_by_value:&quot;, sort_by_value)  # sort_by_key: {0: 0, 1: 2, 2: 1, 3: 4, 4: 3} # sort_by_value: {0: 0, 2: 1, 1: 2, 4: 3, 3: 4}
+import operator x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0} sorted_x = sorted(x.items(), key=operator.itemgetter(1))   # Sort by key import operator x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0} sorted_x = sorted(x.items(), key=operator.itemgetter(0)) 
+&gt;&gt;&gt; d = {&quot;aa&quot;: 3, &quot;bb&quot;: 4, &quot;cc&quot;: 2, &quot;dd&quot;: 1} &gt;&gt;&gt; for k in sorted(d, key=d.get, reverse=True): ...     k, d[k] ... ('bb', 4) ('aa', 3) ('cc', 2) ('dd', 1)

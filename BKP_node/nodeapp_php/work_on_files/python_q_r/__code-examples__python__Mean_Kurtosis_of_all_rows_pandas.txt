@@ -1,0 +1,2 @@
+__code-examples__python__Mean_Kurtosis_of_all_rows_pandas__?
+# Kurtosis of all rows for specific range of columns df['kurt'] = df.iloc[:,&lt;col_num_start&gt;:&lt;col_num_end&gt;].kurtosis(axis = 1)  # Kurtosis of all rows for specific columns df['kurt'] = df.iloc[:,[&lt;col_1&gt;,&lt;col_2&gt;,&lt;col_3&gt;].kurtosis(axis = 1)  # Specify the columns in a list by number

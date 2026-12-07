@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__get_index_of_selector_jquery__?
+$("#wizard").delegate('li', 'click', function () {
+    console.log( $(this).index() );
+});

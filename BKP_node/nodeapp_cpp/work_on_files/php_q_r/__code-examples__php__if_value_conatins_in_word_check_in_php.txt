@@ -1,0 +1,5 @@
+__code-examples__php__if_value_conatins_in_word_check_in_php__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+if (strpos($haystack,$needle) !== false) {     echo &quot;$haystack contains $needle&quot;; }
+&lt;?php $word = &quot;fox&quot;; $mystring = &quot;The quick brown fox jumps over the lazy dog&quot;;   // Test if string contains the word  if(strpos($mystring, $word) !== false){     echo &quot;Word Found!&quot;; } else{     echo &quot;Word Not Found!&quot;; } ?&gt;
+// returns true if $needle is a substring of $haystack function contains($haystack, $needle){     return strpos($haystack, $needle) !== false; }

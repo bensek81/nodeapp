@@ -1,0 +1,3 @@
+__code-examples__python__django_drop_database_postgres__?
+find . -path &quot;*/migrations/*.py&quot; -not -name &quot;__init__.py&quot; -delete find . -path &quot;*/migrations/*.pyc&quot;  -delete  # Check status of files &gt; python3 manage.py showmigrations  create news migrations   Enjoy:)
+sudo su postgres psql drop database your_database_name; create database your_database_name with owner user_you_use_in_django; \q exit 

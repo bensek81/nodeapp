@@ -1,0 +1,5 @@
+__code-examples__javascript__jquery_display_none__?
+The correct way to do this is to use show and hide:  $('#id').hide(); $('#id').show();  An alternate way is to use the jQuery css method:  $(&quot;#id&quot;).css(&quot;display&quot;, &quot;none&quot;); $(&quot;#id&quot;).css(&quot;display&quot;, &quot;block&quot;);
+$(&quot;#YourElementID&quot;).css(&quot;display&quot;,&quot;block&quot;); 
+// The correct way to do this is to use show and hide: &lt;div id=&quot;check&quot;&gt;    &lt;h3&gt; Hello we check hide / show by jquery &lt;/h3&gt; &lt;/div&gt;  //Syntex $('#yourid').hide(); $('#yourid').show();  // Example  $('#check').hide(); $('#check').show();  // Alternate way is to use the jQuery by css method:  //Syntex $(&quot;#yourid&quot;).css(&quot;display&quot;, &quot;none&quot;); $(&quot;#yourid&quot;).css(&quot;display&quot;, &quot;block&quot;);  //Example $(&quot;#clear&quot;).css(&quot;display&quot;, &quot;none&quot;); $(&quot;#clear&quot;).css(&quot;display&quot;, &quot;block&quot;);
+$('li[style*=&quot;display: none&quot;]') 

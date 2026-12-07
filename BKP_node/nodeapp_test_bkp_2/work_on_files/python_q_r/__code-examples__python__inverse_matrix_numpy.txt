@@ -1,0 +1,4 @@
+__code-examples__python__inverse_matrix_numpy__?
+import numpy as np  # X is the matrix to invert X_inverted = numpy.linalg.inv(X)
+#You can either use the included inv fucntion M_inverse = numpy.linalg.inv(M)  #Or use the exponent notation, which is also understood by numpy M_inverse = M**(-1)
+# python3 inversion of matrix x inverse = numpy.linalg.inv(x) 

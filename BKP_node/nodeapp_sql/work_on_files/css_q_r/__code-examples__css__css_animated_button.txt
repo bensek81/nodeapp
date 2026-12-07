@@ -1,0 +1,2 @@
+__code-examples__css__css_animated_button__?
+/* Try this code by yourself HTML Layout &lt;button&gt;   login   &lt;span&gt;&lt;/span&gt; &lt;/button&gt; */ /* Custom Design our button*/ button{   padding: 10px;   background-color: #f00;   width: 120px;   position: relative;   border-radius: 10px;   overflow: hidden; } button &gt; span{   position: absolute;   top: 0;   left: 0;   height: 100%;   width: 0;   background-color: #00f;   transition: .3s ease-in-out; } button:hover &gt; span{   width: 100%; }

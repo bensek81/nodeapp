@@ -1,0 +1,2 @@
+__code-examples__html__calendar.js%3A156_Uncaught_TypeError%3A_Cannot_set_property_%27src%27_of_null_at_HTMLDivElement.%3Canonymous%3E__?
+If your img element looks like this,  &lt;img id=&quot;idToTarget&quot; src=&quot;&quot;&gt; and SRC is set to a valid resource URI, then  document.getElementById('idToTarget').src = SRC is how that line would be written.    

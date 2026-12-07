@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_just_the_filename_in_python__?
+ import os &gt;&gt;&gt; base=os.path.basename('/root/dir/sub/file.ext') &gt;&gt;&gt; base 'file.ext' &gt;&gt;&gt; os.path.splitext(base) ('file', '.ext') &gt;&gt;&gt; os.path.splitext(base)[0] 'file'

@@ -1,0 +1,2 @@
+__code-examples__sql__give_a_column_name_to_values_generated_from_case_statement_in_sql__?
+SELECT *, CASE WHEN a = 'test' THEN 'yes' END as value FROM (    SELECT col1 as a FROM table ) 

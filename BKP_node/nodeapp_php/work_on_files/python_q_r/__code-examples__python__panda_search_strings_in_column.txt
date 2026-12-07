@@ -1,0 +1,3 @@
+__code-examples__python__panda_search_strings_in_column__?
+df[df['A'].str.contains(&quot;hello&quot;)]
+# find rows in `df1` which contain &quot;foo&quot; followed by something df1[df1['col'].str.contains(r'foo(?!$)')]        col 1  foobar

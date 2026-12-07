@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_yesterday_date_in_sql__?
+SELECT DATEADD(day, -1, CAST(GETDATE() AS date)) AS YesterdayDate;

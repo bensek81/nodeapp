@@ -1,0 +1,5 @@
+__code-examples__cpp__min_priority_queue_C%2B%2B__?
+priority_queue &lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt; g ;
+priority_queue &lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt; minHeap;
+#include&lt;queue&gt; std::priority_queue &lt;int, std::vector&lt;int&gt;, std::greater&lt;int&gt; &gt; minHeap; 
+#include &lt;bits/stdc++.h&gt; using namespace std;    int main () {         priority_queue &lt;int&gt; pq;     pq.push(5);     pq.push(1);     pq.push(10);     pq.push(30);     pq.push(20);           while (pq.empty() == false)     {         cout &lt;&lt; pq.top() &lt;&lt; &quot; &quot;;         pq.pop();     }       return 0; }

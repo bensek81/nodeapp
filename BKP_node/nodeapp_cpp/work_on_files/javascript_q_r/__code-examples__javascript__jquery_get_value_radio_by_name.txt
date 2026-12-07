@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_get_value_radio_by_name__?
+By LOVE Here , name=Gender is the name attribute value of the radio button  $(&quot;input[name='Gender']:checked&quot;).val()
+var value = $('input[name=&quot;name_of_your_radiobutton&quot;]:checked').val();
+$(&quot;input[type='radio'][name='theme']&quot;).click(function() {     var value = $(this).val(); });

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_class_constructor_variable_arguments__?
+struct A {      template&lt;typename ... Args&gt;      A(const char * fmt, Args&amp;&amp; ... args) {           printf(fmt,std::forward&lt;Args&gt;(args) ...);      }; };  struct B: public A {   template&lt;typename ... Args&gt;   B(const char * fmt, Args&amp;&amp; ... args) : A(fmt, std::forward&lt;Args&gt;(args) ...) {} }; 

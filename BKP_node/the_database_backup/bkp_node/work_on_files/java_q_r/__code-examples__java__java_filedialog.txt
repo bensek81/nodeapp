@@ -1,0 +1,2 @@
+__code-examples__java__java_filedialog__?
+FileDialog fd = new FileDialog(yourJFrame, &quot;Choose a file&quot;, FileDialog.LOAD); fd.setDirectory(&quot;C:\\&quot;); fd.setFile(&quot;*.xml&quot;); fd.setVisible(true); String filename = fd.getFile(); if (filename == null)     System.out.println(&quot;You cancelled the choice&quot;); else     System.out.println(&quot;You chose &quot; + filename);

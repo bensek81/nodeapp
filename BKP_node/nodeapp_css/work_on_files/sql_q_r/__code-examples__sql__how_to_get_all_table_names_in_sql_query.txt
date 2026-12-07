@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_all_table_names_in_sql_query__?
+BY LOVE SINGH  SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_CATALOG='YOUR_Database_name'

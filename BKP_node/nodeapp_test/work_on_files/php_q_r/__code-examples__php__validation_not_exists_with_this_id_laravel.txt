@@ -1,0 +1,2 @@
+__code-examples__php__validation_not_exists_with_this_id_laravel__?
+$e = Subscription::find($request-&gt;subscription_id); $rules = [   'subscription_id' =&gt; 'required|integer|exists:subscriptions,id',   'date' =&gt; 'required|date|after:yesterday',   'date' =&gt; Rule::unique('member_attendances')-&gt;where(function ($query) use ($e) {               return $query-&gt;where('member_id', $e-&gt;member_id); }) //|unique:member_attendances,date,'.$e-&gt;member_id . ',member_id', ];

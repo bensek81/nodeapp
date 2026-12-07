@@ -1,0 +1,2 @@
+__code-examples__shell__kill_port_in_kali_linux__?
+sudo kill -9 $(sudo lsof -t -i:8000)

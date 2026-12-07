@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_start_docker__?
+$ sudo systemctl start docker 
+systemctl start docker.service #(OR) systemctl start docker # it will start docker
+$ docker start my_container 
+#make sure docker is installed  docker run -dp 80:80 docker/getting-started

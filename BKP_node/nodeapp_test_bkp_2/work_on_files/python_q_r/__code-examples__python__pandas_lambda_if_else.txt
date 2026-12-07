@@ -1,0 +1,3 @@
+__code-examples__python__pandas_lambda_if_else__?
+df['equal_or_lower_than_4?'] = df['set_of_numbers'].apply(lambda x: 'True' if x &lt;= 4 else 'False') 
+df.loc[df['age1'] - df['age2'] &gt; 0, 'diff'] = df['age1'] - df['age2']

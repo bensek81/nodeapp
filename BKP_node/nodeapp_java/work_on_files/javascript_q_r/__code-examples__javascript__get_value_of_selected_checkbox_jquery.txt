@@ -1,0 +1,4 @@
+__code-examples__javascript__get_value_of_selected_checkbox_jquery__?
+$('#checkbox_id:checked').val(); //if checkbox is selected than gets its value
+console.log($('input[name=&quot;locationthemes&quot;]:checked').serialize());  //or  $('input[name=&quot;locationthemes&quot;]:checked').each(function() {    console.log(this.value); });
+$(&quot;#merge_button&quot;).click(function(event){     event.preventDefault();     var searchIDs = $(&quot;#find-table input:checkbox:checked&quot;).map(function(){       return $(this).val();     }).get(); // &lt;----     console.log(searchIDs); }); 

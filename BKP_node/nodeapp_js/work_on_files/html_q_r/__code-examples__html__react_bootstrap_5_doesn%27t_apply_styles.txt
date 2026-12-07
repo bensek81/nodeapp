@@ -1,0 +1,2 @@
+__code-examples__html__react_bootstrap_5_doesn%27t_apply_styles__?
+add the following to your index.html:  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css&quot;     integrity=&quot;sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We&quot; crossorigin=&quot;anonymous&quot; /&gt;  add this to your src/index.js or App.js file:  import 'bootstrap/dist/css/bootstrap.min.css';

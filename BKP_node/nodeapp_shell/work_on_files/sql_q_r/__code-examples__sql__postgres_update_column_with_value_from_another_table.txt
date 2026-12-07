@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_update_column_with_value_from_another_table__?
+UPDATE t1  set &quot;Column&quot; = t2.column from t2  where t2.id = t1.&quot;Id&quot;;

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_change_the_auto_increment_in_existing_table_mysql__?
+ALTER TABLE tbl_access ADD COLUMN `access_id` int(10) NOT NULL PRIMARY KEY AUTO_INCREMENT FIRST 

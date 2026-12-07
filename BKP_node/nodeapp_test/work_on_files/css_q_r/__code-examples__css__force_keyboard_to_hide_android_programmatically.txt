@@ -1,0 +1,2 @@
+__code-examples__css__force_keyboard_to_hide_android_programmatically__?
+((InputMethodManager)getSystemService(Context.INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(_pay_box_helper.getWindowToken(), 0); 

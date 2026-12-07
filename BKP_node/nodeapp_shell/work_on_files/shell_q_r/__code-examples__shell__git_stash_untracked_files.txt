@@ -1,0 +1,7 @@
+__code-examples__shell__git_stash_untracked_files__?
+git stash --include-untracked
+# Print out the list of files which will be removed (dry run) git clean -n  # Interactive and you will get a quick overview of what is  # going to be deleted offering you the possibility to include/exclude  # the affected files git clean -i  # To remove files, run git clean -f  # To remove directories, run  git clean -fd  # To remove ignored files, run  git clean -fX  # To remove ignored and non-ignored files, run  git clean -fx
+git stash clear
+git stash save -u &quot;Message&quot;
+git clean -i 
+$&nbsp;git&nbsp;statusOn&nbsp;branch&nbsp;mainChanges&nbsp;to&nbsp;be&nbsp;committed:&nbsp;&nbsp;&nbsp;&nbsp;new&nbsp;file:&nbsp;&nbsp;&nbsp;style.cssChanges&nbsp;not&nbsp;staged&nbsp;for&nbsp;commit:&nbsp;&nbsp;&nbsp;&nbsp;modified:&nbsp;&nbsp;&nbsp;index.htmlUntracked&nbsp;files:&nbsp;&nbsp;&nbsp;&nbsp;script.js$&nbsp;git&nbsp;stash&nbsp;-uSaved&nbsp;working&nbsp;directory&nbsp;and&nbsp;index&nbsp;state&nbsp;WIP&nbsp;on&nbsp;main:&nbsp;5002d47&nbsp;our&nbsp;new&nbsp;homepageHEAD&nbsp;is&nbsp;now&nbsp;at&nbsp;5002d47&nbsp;our&nbsp;new&nbsp;homepage$&nbsp;git&nbsp;statusOn&nbsp;branch&nbsp;mainnothing&nbsp;to&nbsp;commit,&nbsp;working&nbsp;tree&nbsp;clean

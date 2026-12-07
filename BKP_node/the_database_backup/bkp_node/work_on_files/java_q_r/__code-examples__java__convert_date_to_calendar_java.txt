@@ -1,0 +1,2 @@
+__code-examples__java__convert_date_to_calendar_java__?
+public static Calendar toCalendar(Date date){    Calendar cal = Calendar.getInstance();   cal.setTime(date);   return cal; }

@@ -1,0 +1,2 @@
+__code-examples__php__kill_php_process_mac__?
+kill $(ps aux | grep '[p]hp' | awk '{print $2}')

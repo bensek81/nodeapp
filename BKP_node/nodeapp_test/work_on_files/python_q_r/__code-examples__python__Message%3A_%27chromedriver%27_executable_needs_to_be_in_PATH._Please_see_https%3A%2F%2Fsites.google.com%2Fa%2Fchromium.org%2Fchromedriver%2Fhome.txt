@@ -1,0 +1,4 @@
+__code-examples__python__Message%3A_%27chromedriver%27_executable_needs_to_be_in_PATH._Please_see_https%3A%2F%2Fsites.google.com%2Fa%2Fchromium.org%2Fchromedriver%2Fhome__?
+You can download ChromeDriver here: https://sites.google.com/a/chromium.org/chromedriver/downloads  Then you have multiple options:  add it to your system path put it in the same directory as your python script specify the location directly via executable_path  driver = webdriver.Chrome(executable_path='C:/path/to/chromedriver.exe') 
+from selenium import webdriver from webdriver_manager.chrome import ChromeDriverManager  driver = webdriver.Chrome(ChromeDriverManager().install()) 
+ driver = webdriver.Chrome('/path/to/chromedriver') 

@@ -1,0 +1,4 @@
+__code-examples__shell__shutdown_heroku_app__?
+stop with: $ heroku ps:scale web=0  and start with: $ heroku ps:scale web=1 
+From The Heroku Webpage Dashboard =&gt; Your App Name =&gt; Resources =&gt; Pencil icon=&gt; Flip the switch =&gt; Confirm
+$ heroku ps:scale web=0 Scaling web processes... done, now running 0 //once ready to go back online: heroku ps:scale web=1

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_upload_image_to_public_folder__?
+&lt;?php  if($request-&gt;hasFile('image')){     $image = $request-&gt;file('image');     $image_name = $image-&gt;getClientOriginalName();     $image-&gt;move(public_path('/images'),$image_name);      $image_path = &quot;/images/&quot; . $image_name; }  ?&gt;

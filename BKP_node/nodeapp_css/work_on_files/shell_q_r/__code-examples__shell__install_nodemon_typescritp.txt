@@ -1,0 +1,3 @@
+__code-examples__shell__install_nodemon_typescritp__?
+npm i -D typescript ts-node nodemon @types/node
+nodemon --watch &quot;src/**&quot; --ext &quot;ts,json&quot; --ignore &quot;src/**/*.spec.ts&quot; --exec &quot;ts-node src/index.ts&quot; 

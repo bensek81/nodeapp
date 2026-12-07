@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_reference_a_child_gameobject_unity__?
+    private void Start()     {         parentObject = GameObject.Find(&quot;Parent&quot;);// The name of the parent object         childObject = parentObject.transform.GetChild(0).gameObject; // the parent index (starting from 0)     }
+//For unity engine GameObject.transform.GetChild(The child index).transform;
+Transform[] transforms = this.GetComponentsInChildren&lt;Transform&gt;();    foreach(Transform t in transforms)  {      if (t.gameObject.name == &quot;Child&quot;)      {          Debug.Log (&quot;Found &quot; + t);      }  }
+		// spawns object         objToSpawn = new GameObject(&quot;Start&quot;);          // add Components         objToSpawn.AddComponent&lt;Rigidbody&gt;();         objToSpawn.AddComponent&lt;MeshFilter&gt;();         objToSpawn.AddComponent&lt;BoxCollider&gt;();         objToSpawn.AddComponent&lt;MeshRenderer&gt;();          // sets the obj's parent to the obj that the script is applied to         objToSpawn.transform.SetParent(this.transform);

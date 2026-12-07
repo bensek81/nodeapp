@@ -1,0 +1,2 @@
+__code-examples__java__spigot_custom_join_message__?
+@EventHandler public void onJoin(PlayerJoinEvent e) { 	e.setJoinMessage(&quot;Welcome, &quot; + e.getPlayer().getDisplayName()); }

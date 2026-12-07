@@ -1,0 +1,2 @@
+__code-examples__python__python_hide_details__?
+class MyClass: &nbsp; &nbsp; __hiddenVar = 12 &nbsp; &nbsp; def add(self, increment): &nbsp; &nbsp; &nbsp; &nbsp;self.__hiddenVar += increment &nbsp; &nbsp; &nbsp; &nbsp;print (self.__hiddenVar) myObject = MyClass() myObject.add(3) myObject.add (8) print (myObject._MyClass__hiddenVar)

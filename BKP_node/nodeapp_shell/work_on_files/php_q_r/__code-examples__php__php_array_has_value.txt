@@ -1,0 +1,7 @@
+__code-examples__php__php_array_has_value__?
+$myArr = [38, 18, 10, 7, &quot;15&quot;];  echo in_array(10, $myArr); // TRUE echo in_array(19, $myArr); // TRUE  // Without strict check echo in_array(&quot;18&quot;, $myArr); // TRUE // With strict check echo in_array(&quot;18&quot;, $myArr, true); // FALSE
+&lt;?php $os = array(&quot;Apple&quot;, &quot;Banana&quot;, &quot;Lemon&quot;); if (in_array(&quot;Apple&quot;, $os)) {     echo &quot;Yeah. Exist Apple&quot;; } if (!in_array(&quot;Buleberry&quot;, $os)) {     echo &quot;Oh, Don't Exist Blueberry!!!&quot;; } ?&gt;
+$colors = array(&quot;red&quot;, &quot;blue&quot;, &quot;green&quot;);    if (in_array(&quot;red&quot;, $colors)) {  	echo &quot;found red in array&quot;;  } 
+&lt;?php $os = array(&quot;Mac&quot;, &quot;NT&quot;, &quot;Irix&quot;, &quot;Linux&quot;); if (in_array(&quot;Irix&quot;, $os)) {     echo &quot;Existe Irix&quot;; } if (in_array(&quot;mac&quot;, $os)) {     echo &quot;Existe mac&quot;; } ?&gt;
+if (!empty($data_days) &amp;&amp; in_array(1, $data_days, true)){ // use numeric value 1, not string
+in_array ( mixed $needle , array $haystack , bool $strict = false ) : bool

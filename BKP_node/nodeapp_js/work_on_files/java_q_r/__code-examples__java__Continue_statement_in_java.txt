@@ -1,0 +1,5 @@
+__code-examples__java__Continue_statement_in_java__?
+int i=0; while(i&lt;10){   if(i%2==0){     i++;     continue;// If it's pair we return to the while   }   System.out.println(i);// If is not we print it.   i++; }
+// continue in java example import java.util.*; public class ContinueJavaExample  {    public static void main(String[] args)     {       for(int a = 1; a &lt;= 10; a++)       {          if(a % 2 != 0)          {             continue;          }          System.out.println(a + &quot; &quot;);       }    } }
+int i = 0; while (i &lt; 10) {   if (i == 4) {     i++;  //why do I need this line ?     continue;   }   System.out.println(i);   i++; }
+   int number = 4;         int finalnum = 20;         while(number &lt;= finalnum){             number++;             if(number %2 != 0){//Each odd number restarts the loop               continue;             }             System.out.println(&quot;Even Number!: &quot;+ number);         }     }//EOM

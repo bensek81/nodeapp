@@ -1,0 +1,4 @@
+__code-examples__php__php_yesterday__?
+date('F j, Y',strtotime(&quot;-1 days&quot;));
+$yesterday = new DateTime('yesterday'); echo $yesterday-&gt;format('Y-m-d');
+date(&quot;F j, Y&quot;, time() - 86400);

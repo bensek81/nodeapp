@@ -1,0 +1,5 @@
+__code-examples__css__background_degrade__?
+/* A gradient tilted 100 degrees,    starting gray and finishing black */  .class {     background: linear-gradient(100deg, rgba(63, 63, 63, 0.8) 0%, rgba(255, 255, 255, 0) 25%); }  /* A gradient going from the bottom to top    starting red and finishing orange */  .class {     background: linear-gradient(to top, #f32b60, #ff8f1f); } 
+background: linear-gradient(to left, #333, #333 50%, #eee 100%);
+background: linear-gradient(#333, #333 50%, #eee 100%); \\code for a basic gradient background    #grad {   background-image: linear-gradient(red, yellow); }  
+body {   background: linear-gradient(#12c2e9,#c471ed,#f64f59);   background-repeat: no-repeat;   background-attachment: fixed;   height: 100%;   margin: 0;   padding: 2rem; }

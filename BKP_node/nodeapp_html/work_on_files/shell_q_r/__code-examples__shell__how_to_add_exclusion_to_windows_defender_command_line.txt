@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_add_exclusion_to_windows_defender_command_line__?
+powershell -Command Add-MpPreference -ExclusionPath &quot;C:\tmp&quot; powershell -Command Add-MpPreference -ExclusionProcess &quot;java.exe&quot; powershell -Command Add-MpPreference -ExclusionExtension &quot;.java&quot;  powershell -Command Remove-MpPreference -ExclusionExtension &quot;.java&quot;

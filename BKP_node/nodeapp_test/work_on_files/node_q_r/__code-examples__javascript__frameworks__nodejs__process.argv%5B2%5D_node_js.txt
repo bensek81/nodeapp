@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__process.argv%5B2%5D_node_js__?
+>>node myprogram.js firstarg secondarg
+
+process.argv[0] == "node"
+
+process.argv[1] == "myprogram.js"
+
+process.argv[2] == "firstarg"
+
+process.argv[3] == "secondarg"
+
+//process.argv[0] same as process.argv.slice(0)
+

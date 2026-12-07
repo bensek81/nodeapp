@@ -1,0 +1,2 @@
+__code-examples__java__jpa_default_value__?
+@Entity public class User {       @Id       Long id;           @Column(columnDefinition = &quot;varchar(255) default 'John Snow'&quot;)       private String name;           @Column(columnDefinition = &quot;integer default 25&quot;)       private Integer age;           @Column(columnDefinition = &quot;boolean default false&quot;)       private Boolean locked; }

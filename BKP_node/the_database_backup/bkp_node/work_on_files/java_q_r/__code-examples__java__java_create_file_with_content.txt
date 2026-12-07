@@ -1,0 +1,2 @@
+__code-examples__java__java_create_file_with_content__?
+PrintWriter writer = new PrintWriter(&quot;the-file-name.txt&quot;, &quot;UTF-8&quot;); writer.println(&quot;The first line&quot;); writer.println(&quot;The second line&quot;); writer.close();

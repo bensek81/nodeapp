@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__nodejs__node_js_how_to_basic_auth_to_specific_urk__?
+var request = require('request')
+var username = 'fooUsername'
+var password = 'fooPassword'
+var options = {
+  url: 'http://localhost:1234/api/res/xyz',
+  auth: {
+    user: username,
+    password: password
+  }
+}
+
+request(options, function (err, res, body) {
+  if (err) {
+    console.dir(err)
+    return
+  }
+  console.dir('headers', res.headers)
+  console.dir('status code', res.statusCode)
+  console.dir(body)
+})

@@ -1,0 +1,2 @@
+__code-examples__python__Python_sort_dataframe_by_list__?
+# sorts the dataframe so resulting order of ColumnName matches order in list df = df.set_index(ColumnName).reindex(list_to_sort_by).reset_index()

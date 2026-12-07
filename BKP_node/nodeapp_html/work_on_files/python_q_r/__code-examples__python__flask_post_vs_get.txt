@@ -1,0 +1,2 @@
+__code-examples__python__flask_post_vs_get__?
+@app.route(&quot;/login&quot;, methods=[&quot;POST&quot;, &quot;GET&quot;]) def login():     if request.method == &quot;POST&quot;:         user = request.form[&quot;name&quot;]         return redirect(url_for(&quot;success&quot;, name=user))     else:         user = request.args.get(&quot;name&quot;)         return redirect(url_for(&quot;success&quot;, name=user))

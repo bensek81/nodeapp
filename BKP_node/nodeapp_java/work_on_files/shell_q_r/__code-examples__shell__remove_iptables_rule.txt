@@ -1,0 +1,4 @@
+__code-examples__shell__remove_iptables_rule__?
+#find line number of rule $ sudo iptables -L INPUT --line-numbers ## delete rule by number $ sudo iptables -D INPUT 1 . . .
+# flag -D for delete sudo iptables -D INPUT -i eth0 -p tcp --dport 22 -j ACCEPT
+sudo iptables -F

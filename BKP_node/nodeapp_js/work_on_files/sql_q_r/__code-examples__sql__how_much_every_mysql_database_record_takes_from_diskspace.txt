@@ -1,0 +1,2 @@
+__code-examples__sql__how_much_every_mysql_database_record_takes_from_diskspace__?
+SELECT table_schema as 'Database Name',          sum( data_length + index_length ) as 'Size-Bytes',                round((sum(data_length + index_length) / 1024 / 1024), 4) as 'Size-MB'  FROM     information_schema.TABLES  GROUP BY table_schema

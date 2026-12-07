@@ -1,0 +1,4 @@
+__code-examples__css__css_width_percentage__?
+/* &lt;length&gt; values */ width: 300px; width: 25em;  /* &lt;percentage&gt; value */ width: 75%;  /* Keyword values */ width: max-content; width: min-content; width: fit-content(20em); width: auto;  /* Global values */ width: inherit; width: initial; width: unset;
+/*Based on viewport*/ width: 100vh; width: 100vw;
+&lt;div style=&quot;background-color:navy;&quot;&gt;   &lt;div style=&quot;width:50%; margin-left:20%; background-color:chartreuse;&quot;&gt;     Width: 50%, Left margin: 20%   &lt;/div&gt;   &lt;div style=&quot;width:30%; margin-left:60%; background-color:pink;&quot;&gt;     Width: 30%, Left margin: 10%   &lt;/div&gt; &lt;/div&gt; 

@@ -1,0 +1,2 @@
+__code-examples__shell__split_and_get_last__?
+Use rev command altogether with cut command as follows: echo &quot;a1 a2 a3 a4 a5&quot; | rev | cut -d ' ' -f '1' | rev #rev reverses string, then you cut from 2th field to end and reverse back

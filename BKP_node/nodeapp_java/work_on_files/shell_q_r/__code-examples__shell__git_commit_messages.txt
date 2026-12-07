@@ -1,0 +1,6 @@
+__code-examples__shell__git_commit_messages__?
+git commit -m &quot;Title&quot; -m &quot;Content&quot;
+Allowed &lt;type&gt; values: # feat (new feature for the user, not a new feature for build script) fix (bug fix for the user, not a fix to a build script) docs (changes to the documentation) style (formatting, missing semi colons, etc; no production code change) refactor (refactoring production code, eg. renaming a variable) test (adding missing tests, refactoring tests; no production code change) chore (updating grunt tasks etc; no production code change)
+$ git commit -m&quot;Fix typo in introduction to user guide&quot; 
+git commit -m&quot;message&quot;
+git commit -m &lt;msg&gt;  git commit -message=&lt;msg&gt; 

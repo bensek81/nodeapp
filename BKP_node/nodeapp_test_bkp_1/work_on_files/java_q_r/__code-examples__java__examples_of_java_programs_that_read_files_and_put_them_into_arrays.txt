@@ -1,0 +1,2 @@
+__code-examples__java__examples_of_java_programs_that_read_files_and_put_them_into_arrays__?
+Scanner scanner = new Scanner(new File(&quot;input.txt&quot;)); int [] tall = new int [100]; int i = 0; while(scanner.hasNextInt()) {      tall[i++] = scanner.nextInt(); }

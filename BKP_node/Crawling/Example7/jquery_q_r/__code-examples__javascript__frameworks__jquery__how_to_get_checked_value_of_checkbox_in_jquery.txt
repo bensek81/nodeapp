@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_checked_value_of_checkbox_in_jquery__?
+if ($('#check_id').is(":checked"))
+{
+  // it is checked
+}__code-examples__javascript__frameworks__jquery__how_to_get_checked_value_of_checkbox_in_jquery__?
+  $("#check").change(function () {
+            if (this.checked) {
+                //I am checked
+                name_val = $('#name').val();
+                $('#player').val(name_val);
+            } else {
+                //I'm not checked
+                $('#player').val('');
+            }
+        });

@@ -1,0 +1,2 @@
+__code-examples__cpp__finding_no_of_unique_characters_in_a_string_c%2B%2B__?
+int countDistinct(string s)  {       unordered_map&lt;char, int&gt; m;       for (int i = 0; i &lt; s.length(); i++) {          m[s[i]]++;      }       return m.size();  } 

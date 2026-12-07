@@ -1,0 +1,4 @@
+__code-examples__php__laravel_ide_helper__?
+composer require --dev barryvdh/laravel-ide-helper
+php artisan ide-helper:generate
+Barryvdh\LaravelIdeHelper\IdeHelperServiceProvider::class,

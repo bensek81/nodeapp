@@ -1,0 +1,3 @@
+__code-examples__cpp__convert_string_to_char_c%2B%2B__?
+std::string myWord = &quot;myWord&quot;; char myArray[myWord.size()+1];//as 1 char space for null is also required strcpy(myArray, myWord.c_str());
+// &quot;std::string&quot; has a method called &quot;c_str()&quot; that returns a &quot;const char*&quot; // pointer to its inner memory. You can copy that &quot;const char*&quot; to a variable // using &quot;strcpy()&quot;.  std::string str = &quot;Hello World&quot;; char buffer[50];  strcpy(buffer, str.c_str());  std::cout &lt;&lt; buffer;	//Output: Hello World  //POSTED BY eferion ON STACK OVERFLOW (IN SPANISH). 

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__store_the_text_from_a_form_jquery__?
+$('form').submit(function(e) {
+    e.preventDefault();
+    var input = $('#search').val();
+    $('p').append(input);
+});

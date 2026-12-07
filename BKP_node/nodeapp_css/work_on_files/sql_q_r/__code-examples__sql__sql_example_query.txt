@@ -1,0 +1,5 @@
+__code-examples__sql__sql_example_query__?
+select [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; from &lt;TABLE_NAME&gt; [join &lt;JOIN_CONDITION&gt;] [where &lt;CONDITION&gt;] [group by &lt;COLUMN_NAME&gt;] [having &lt;SEARCH_CONDITION&gt;] [order by &lt;SORT_SPECIFICATION&gt;]   /* Specifically for SQL -&gt; Oracle  LEGEND:  [...]   :   optional entries &lt;...&gt;   :   your specific entry */
+SELECT * FROM users;
+SELECT column_name FROM table_name;
+Select REGEXP FROM DUAL

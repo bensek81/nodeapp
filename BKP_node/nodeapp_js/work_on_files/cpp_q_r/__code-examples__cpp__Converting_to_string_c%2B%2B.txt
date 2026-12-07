@@ -1,0 +1,6 @@
+__code-examples__cpp__Converting_to_string_c%2B%2B__?
+// to_string example #include &lt;iostream&gt;   // std::cout #include &lt;string&gt;     // std::string, std::to_string  int main () {   std::string pi = &quot;pi is &quot; + std::to_string(3.1415926);   std::string perfect = std::to_string(1+2+4+7+14) + &quot; is a perfect number&quot;;   std::cout &lt;&lt; pi &lt;&lt; '\n';   std::cout &lt;&lt; perfect &lt;&lt; '\n';   return 0; }
+std::to_string(23213.123)
+- Writing your own conversion function, the simple: template&lt;class T&gt; string toString(const T&amp; x) { 	ostringstream ss; 	ss &lt;&lt; x; 	return ss.str(); } - Since C++11 you can also use the std::to_string:  string s = to_string(0x12f3); // after this the string s contains &quot;4851&quot;
+int i=11; string str= to_string(i);
+#include &lt;iostream&gt;   #include &lt;boost/lexical_cast.hpp&gt;   using namespace std;   int main()   {    int i=11;    string str = boost::lexical_cast&lt;string&gt;(i);   cout&lt;&lt;&quot;string value of integer i is :&quot;&lt;&lt;str&lt;&lt;&quot;\n&quot;;      }  

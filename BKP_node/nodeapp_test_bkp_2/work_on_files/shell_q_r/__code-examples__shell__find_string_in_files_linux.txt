@@ -1,0 +1,4 @@
+__code-examples__shell__find_string_in_files_linux__?
+grep -rnw '/path/to/somewhere/' -e 'pattern'
+find . -name '*.js' -exec grep -i 'string to search for' {} \; -print
+# syntax:  # find *&lt;/path/to/dir&gt; ! -name '*&lt;substring-to-exclude&gt;&rsquo;  # example:  find . ! -name '*.csv'

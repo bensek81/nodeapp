@@ -1,0 +1,2 @@
+__code-examples__python__python_3_play_sound__?
+#!/usr/bin/env python3 # Import playsound module from playsound import playsound &nbsp; # Input an existing wav filename wavFile = input(&quot;Enter a wav filename: &quot;) # Play the wav file playsound(wavFile) &nbsp; # Input an existing mp3 filename mp3File = input(&quot;Enter a mp3 filename: &quot;) # Play the mp3 file playsound(mp3File)

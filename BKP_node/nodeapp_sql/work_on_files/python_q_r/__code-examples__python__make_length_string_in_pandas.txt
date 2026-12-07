@@ -1,0 +1,2 @@
+__code-examples__python__make_length_string_in_pandas__?
+df['name_length'] = df.Name.str.len()   // or   df['name_length'] = df.Name.apply(len)

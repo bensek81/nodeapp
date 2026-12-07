@@ -1,0 +1,28 @@
+283
+
+Tue Oct 12 2021 10:54:01 GMT+0100 (GMT+01:00)
+
+ add column mysql with foreign key
+
+ALTER TABLE
+  orders
+ADD
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE;
+ALTER TABLE
+  ` TABLE_NAME `
+ADD
+  COLUMN ` COLUMN_NAME ` BIGINT(20) UNSIGNED NULL DEFAULT NULL AFTER ` AFTER_COLUMN_NAME `,
+ADD
+  FOREIGN KEY ` FOREIGN_RELATION_NAME ` (` COLUMN_NAME `) REFERENCES ` FOREIGN_TABLE ` (` FOREIGN_COLUMN `) ON
+UPDATE
+SET
+  NULL ON DELETE
+SET
+  NULL
+ALTER TABLE
+  tryholpz_demo07.core_modules
+ADD
+  COLUMN belongs_to_role INT,
+ADD
+  FOREIGN KEY core_modules(belongs_to_role) REFERENCES role_specific_modules_info(id) ON DELETE CASCADE
+

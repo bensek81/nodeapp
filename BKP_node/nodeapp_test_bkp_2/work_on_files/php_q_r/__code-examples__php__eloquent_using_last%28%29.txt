@@ -1,0 +1,4 @@
+__code-examples__php__eloquent_using_last%28%29__?
+Model::latest()-&gt;first();
+Model::latest()-&gt;first(); 
+return DB::table('files')-&gt;order_by('upload_time', 'desc')-&gt;first();

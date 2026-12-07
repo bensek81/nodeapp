@@ -1,0 +1,4 @@
+__code-examples__php__how_to_remove_public_from_url_in_laravel__?
+RewriteEngine On  RewriteCond %{REQUEST_FILENAME} -d [OR] RewriteCond %{REQUEST_FILENAME} -f RewriteRule ^ ^$1 [N]  RewriteCond %{REQUEST_URI} (\.\w+$) [NC] RewriteRule ^(.*)$ public/$1   RewriteCond %{REQUEST_FILENAME} !-d RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^ server.php
+Rename server.php in your Laravel root folder to index.php Copy the .htaccess file from /public directory to your Laravel root folder.
+RewriteEngine On RewriteCond %{REQUEST_URI} !^/public/ RewriteRule ^(.*)$ /public/$1 [L,QSA]

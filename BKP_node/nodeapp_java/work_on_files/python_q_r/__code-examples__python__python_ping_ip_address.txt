@@ -1,0 +1,2 @@
+__code-examples__python__python_ping_ip_address__?
+import os  ip_list = ['8.8.8.8'] for ip in ip_list:     response = os.popen(f&quot;ping {ip}&quot;).read()     if &quot;Received = 4&quot; in response:         print(f&quot;UP {ip} Ping Successful&quot;)     else:         print(f&quot;DOWN {ip} Ping Unsuccessful&quot;)

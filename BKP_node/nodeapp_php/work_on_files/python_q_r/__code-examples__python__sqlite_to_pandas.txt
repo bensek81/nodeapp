@@ -1,0 +1,3 @@
+__code-examples__python__sqlite_to_pandas__?
+import sqlite3 import pandas as pd  dat = sqlite3.connect('data.db') query = dat.execute(&quot;SELECT * From &lt;TABLENAME&gt;&quot;) cols = [column[0] for column in query.description] results= pd.DataFrame.from_records(data = query.fetchall(), columns = cols)
+import pandas as pd import sqlite3  con = sqlite3.connect('/Users/mac/Desktop/Python/Baye_stat/productiondisruption/PCI_meat.sqlite')  df = pd.read_sql(&lt;your query here&gt;, con) 

@@ -1,0 +1,7 @@
+__code-examples__python__sqrt_python__?
+import math  math.sqrt( x )
+#Run this code in the shell - do not run this as a .py file. &gt;&gt;&gt; import math #On a different line type the following: &gt;&gt;&gt; math.sqrt(YourNumberHere) #You may replace YourNumberHere with any number.
+import math a = input(&quot;what do you wnat to square root&quot;) print(math.sqrt(a))
+import math  toSquare = 300 squared = math.sqrt(toSquare) 
+import math print(math.sqrt(589485))
+def square_root(num):   	return num**0.5 #prints out 4 print(square_root(16)) #prints out 10 print(square_root(100))

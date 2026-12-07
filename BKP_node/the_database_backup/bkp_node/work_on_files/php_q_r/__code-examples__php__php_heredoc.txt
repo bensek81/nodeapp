@@ -1,0 +1,5 @@
+__code-examples__php__php_heredoc__?
+	$output = &lt;&lt;&lt;HTML 	&lt;p&gt;Lorem ipsum dolor sit amet consectetur&lt;p&gt; 	&lt;a href=&quot;{$foobar}&quot;&gt;click here&lt;/a&gt; HTML;
+$str = &lt;&lt;&lt;MYTEXT This is a demo message with heredoc. MYTEXT;   echo $str;
+&lt;?php $str = &lt;&lt;&lt;EOD Exemple de cha&icirc;ne sur plusieurs lignes en utilisant la syntaxe Heredoc. EOD;  /* Exemple plus complexe, avec des variables. */ class foo {     var $foo;     var $bar;      function __construct()     {         $this-&gt;foo = 'Foo';         $this-&gt;bar = array('Bar1', 'Bar2', 'Bar3');     } }  $foo = new foo(); $name = 'MyName';  echo &lt;&lt;&lt;EOT Mon nom est &quot;$name&quot;. J'affiche quelques $foo-&gt;foo. Maintenant, j'affiche quelques {$foo-&gt;bar[1]}. Et ceci devrait afficher un 'A' majuscule : \x41 EOT; ?&gt;
+$name = 'name';  $str =  &lt;&lt;&lt;EOT  my name is $name   line 2  line 3    &quot; you can put double quote    ' you can put simple quote    few lines   EOT; // take it at the beginning of the line  echo $str;  

@@ -1,0 +1,2 @@
+__code-examples__python__convert_string_to_date_django__?
+from django.utils.dateparse import parse_date, parse_datetime  # For only Date date_str = &quot;2021-04-07&quot; date = parse_date(date_str) # For DateTime datetime_str = &quot;2021-09-10T18:40:54&quot; date = parse_date(datetime_str)  OR  date_str = &quot;2021-04-07&quot; datetime.datetime.strptime(date_str, &quot;%Y-%m-%d&quot;).date() 

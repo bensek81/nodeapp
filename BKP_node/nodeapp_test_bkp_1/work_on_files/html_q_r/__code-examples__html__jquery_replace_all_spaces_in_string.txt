@@ -1,0 +1,2 @@
+__code-examples__html__jquery_replace_all_spaces_in_string__?
+&lt;body&gt;   Title : &lt;input type=&quot;text&quot; id=&quot;title&quot;&gt;&lt;br/&gt;   Keyword : &lt;input type=&quot;text&quot; id=&quot;keyword&quot;&gt; &lt;/body&gt; &lt;script&gt;   $('#title').keyup(function() {     var replaceSpace = $(this).val();       // regular expression / /g ()     // The flag g means global. It causes all matches to be replaced     var result = replaceSpace.replace(/ /g, &quot;;&quot;);      $(&quot;#keyword&quot;).val(result);    }); &lt;/script&gt;

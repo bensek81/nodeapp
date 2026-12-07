@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__how_to_link_a_photo_in_expo_react_native__?
+import logo from './images/image.png'
+
+<Image source={logo} style={{ width: 305, height: 159 }} /> 

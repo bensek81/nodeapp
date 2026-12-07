@@ -1,0 +1,2 @@
+__code-examples__html__disable_copy_text_from_a_website__?
+&lt;script type=&quot;text/JavaScript&quot;&gt; //courtesy of BoogieJack.com function killCopy(e){ return false } function reEnable(){ return true } document.onselectstart=new Function (&quot;return false&quot;) if (window.sidebar){ document.onmousedown=killCopy document.onclick=reEnable } &lt;/script&gt; 

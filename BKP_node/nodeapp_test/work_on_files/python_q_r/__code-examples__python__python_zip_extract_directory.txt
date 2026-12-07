@@ -1,0 +1,2 @@
+__code-examples__python__python_zip_extract_directory__?
+import zipfile  archive = zipfile.ZipFile('archive.zip')  for file in archive.namelist():     if file.startswith('foo/'):         archive.extract(file, 'destination_path')

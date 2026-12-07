@@ -1,0 +1,4 @@
+__code-examples__php__laravel_notification_render__?
+Route::get('mail-preview', function () {     return (new MyNotification())-&gt;toMail($some_user); }); 
+php artisan make:notification InvoicePaid
+php artisan make:notification notificationName

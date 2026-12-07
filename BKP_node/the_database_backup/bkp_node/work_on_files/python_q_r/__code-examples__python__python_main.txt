@@ -1,0 +1,7 @@
+__code-examples__python__python_main__?
+def main():     print(&quot;Hello World!&quot;)  if __name__ == &quot;__main__&quot;:     main()
+if __name__ == &quot;__main__&quot;:
+# Defining main function  def main():      print(&quot;hello World&quot;)        # Using the special variable   # __name__  if __name__==&quot;__main__&quot;:      main() 
+ print(&quot;Hello&quot;)  print(&quot;__name__ value: &quot;, __name__)   def main():     print(&quot;python main function&quot;)   if __name__ == '__main__':     main() 
+if __name__ == &quot;__main__&quot;:     # execute only if run as a script     main() 
+ 1from time import sleep  2  3print(&quot;This is my file to demonstrate best practices.&quot;)  4  5def process_data(data):  6    print(&quot;Beginning data processing...&quot;)  7    modified_data = data + &quot; that has been modified&quot;  8    sleep(3)  9    print(&quot;Data processing finished.&quot;) 10    return modified_data 11 12def read_data_from_web(): 13    print(&quot;Reading data from the Web&quot;) 14    data = &quot;Data from the web&quot; 15    return data 16 17def write_data_to_database(data): 18    print(&quot;Writing data to a database&quot;) 19    print(data) 20 21def main(): 22    data = read_data_from_web() 23    modified_data = process_data(data) 24    write_data_to_database(modified_data) 25 26if __name__ == &quot;__main__&quot;: 27    main() 

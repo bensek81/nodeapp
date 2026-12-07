@@ -1,0 +1,6 @@
+__code-examples__html__button_as_href__?
+&lt;button onclick=&quot;window.location.href='/page2'&quot;&gt;Continue&lt;/button&gt;
+&lt;button onclick=&quot;location.href='http://www.example.com'&quot; type=&quot;button&quot;&gt;          www.example.com&lt;/button&gt;
+&lt;input type=&quot;button&quot; onclick=&quot;location.href='https://google.com';&quot; value=&quot;Go to Google&quot; /&gt; 
+&lt;a href=&quot;https://google.com&quot; class=&quot;button&quot;&gt;Go to Google&lt;/a&gt; //*button link *//
+&lt;form method=&quot;get&quot; action=&quot;/page2&quot;&gt;     &lt;button type=&quot;submit&quot;&gt;Continue&lt;/button&gt; &lt;/form&gt;

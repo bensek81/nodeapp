@@ -1,0 +1,3 @@
+__code-examples__shell__publish_pypi__?
+&quot;&quot;&quot;NOTE: Check for potential bugs or careless mistakes before uploading you work onto the Python Package Index (PyPi) &quot;&quot;&quot;  python3 -m pip install --upgrade twine setuptools python3 setup.py sdist bdist_wheel twine check dist/*  # Upload to test.pypi.org twine upload --repository-url https://test.pypi.org/legacy/ dist/* # Upload to &quot;real&quot; pypi.org twine upload dist/* 
+1. Create files:     __init__.py   setup.py   README.md   LICENSE 2. Check for setuptools and wheel:     pip install --user --upgrade setuptools wheel 3. Generate package:     py setup.py sdist bdist_wheel 4. Upload to pip:     twine upload dist/*

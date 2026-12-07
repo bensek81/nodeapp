@@ -1,0 +1,2 @@
+__code-examples__html__display_object_with_indentaion_in_html__?
+var data = {   &quot;data&quot;: {     &quot;x&quot;: &quot;1&quot;,     &quot;y&quot;: &quot;1&quot;,     &quot;url&quot;: &quot;http://url.com&quot;   },   &quot;event&quot;: &quot;start&quot;,   &quot;show&quot;: 1,   &quot;id&quot;: 50 }   document.getElementById(&quot;json&quot;).textContent = JSON.stringify(data, undefined, 2);  // &lt;pre id=&quot;json&quot;&gt;&lt;/pre&gt;

@@ -1,0 +1,5 @@
+__code-examples__css__css_parent_selector__?
+/* There is no such selector    in 2008, the following was suggested */  a &lt; img { 'border': none }  /* Which in theory, would set an an images 'a' parent    border to none    Of course, this does not exist     Another suggestion... */  div:parent { 'border': none }  /* Pretty self explainatory, nevertheless it does not    exist.     You will have to use JavaScript/jQuery */  $('some-element').parent();
+Short answer: no such selector exists. Use JavaScript Long answer: by Kaotik below
+//in css no way! //but in java can use this: $(&quot;a.active&quot;).parents('li').css(&quot;property&quot;, &quot;value&quot;);
+$(this).parent(); // jquery

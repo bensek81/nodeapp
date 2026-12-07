@@ -1,0 +1,7 @@
+__code-examples__php__laravel_order_by__?
+$posts = Post::orderBy('id', 'DESC')-&gt;get();
+-&gt;orderBy('id', 'DESC');
+$users = DB::table('users')          -&gt; orderBy('name', 'desc')          -&gt; get();
+$affected = DB::table('users')               -&gt;where('id', 1)               -&gt;update(['votes' =&gt; 1]);
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+/**  * Show the application dashboard.  *  * @return \Illuminate\Http\Response  */ public function index() {     $messages = Message::select(&quot;*&quot;)                             -&gt;where('receiver_id',$id)                             -&gt;orderBy('created_at', 'desc')                             -&gt;get();        dd($messages); }

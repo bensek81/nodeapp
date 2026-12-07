@@ -1,0 +1,2 @@
+__code-examples__shell__close_all_localhost_connections__?
+netstat -ano | findstr :yourPortNumber  taskkill /PID typeyourPIDhere /F

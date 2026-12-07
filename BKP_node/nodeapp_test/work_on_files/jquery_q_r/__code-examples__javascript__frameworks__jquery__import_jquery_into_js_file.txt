@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__import_jquery_into_js_file__?
+var script = document.createElement('script');
+script.src = 'https://code.jquery.com/jquery-3.4.1.min.js';
+script.type = 'text/javascript';
+document.getElementsByTagName('head')[0].appendChild(script);__code-examples__javascript__frameworks__jquery__import_jquery_into_js_file__?
+//add this line somewhere in the html
+<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>__code-examples__javascript__frameworks__jquery__import_jquery_into_js_file__?
+var script = document.createElement('script');
+script.src = 'https://code.jquery.com/jquery-3.4.1.min.js';
+script.type = 'text/javascript';
+document.getElementsByTagName('head')[0].appendChild(script);
+__code-examples__javascript__frameworks__jquery__import_jquery_into_js_file__?
+import $ from "jquery";__code-examples__javascript__frameworks__jquery__import_jquery_into_js_file__?
+$.getScript('ajax/test.js', function() {
+    alert('Load was performed.');
+});

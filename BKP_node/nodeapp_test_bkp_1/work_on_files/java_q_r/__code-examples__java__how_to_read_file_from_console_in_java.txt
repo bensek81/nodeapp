@@ -1,0 +1,2 @@
+__code-examples__java__how_to_read_file_from_console_in_java__?
+Scanner in = new Scanner(System.in);  System.out.println(&quot;Enter file path&quot;); String s = in.nextLine(); //C:\\testing.txt br = new BufferedReader(new FileReader(s)); // And to use that file path in the FIleReader use like this;

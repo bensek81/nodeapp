@@ -1,0 +1,4 @@
+__code-examples__python__matplotlib_subplots_title__?
+fig.suptitle('This is a somewhat long figure title', fontsize=16)
+ax[i].title.set_text('First Plot') plt.show()
+import matplolib.pyplot as plt for i in range(4):     plt.subplot(2,2,i+1).set_title('Subplot n&deg;{}' .format(i+1)) plt.show()

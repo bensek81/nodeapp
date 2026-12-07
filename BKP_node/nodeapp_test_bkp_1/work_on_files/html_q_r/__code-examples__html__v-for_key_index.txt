@@ -1,0 +1,4 @@
+__code-examples__html__v-for_key_index__?
+&lt;ul id=&quot;example-2&quot;&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ parentMessage }} - {{ index }} - {{ item.message }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;
+&lt;option v-for=&quot;(location, index) in locations&quot; v-bind:value=&quot;location.id&quot; v-bind:selected=&quot;index === 0&quot;&gt;   {{ location.from }} - {{ location.to }} &lt;/option&gt;

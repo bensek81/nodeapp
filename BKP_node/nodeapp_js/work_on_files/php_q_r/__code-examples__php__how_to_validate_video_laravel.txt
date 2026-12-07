@@ -1,0 +1,3 @@
+__code-examples__php__how_to_validate_video_laravel__?
+$this-&gt;validate($req, [       'video' =&gt; 'required|mimes:mp4,ogx,oga,ogv,ogg,webm',       ]); 
+'video' =&gt; 'mimetypes:video/x-ms-asf,video/x-flv,video/mp4,application/x-mpegURL,video/MP2T,video/3gpp,video/quicktime,video/x-msvideo,video/x-ms-wmv,video/avi' 

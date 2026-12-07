@@ -1,0 +1,3 @@
+__code-examples__php__php_pass_a_variabele_to_js__?
+&lt;script&gt; 'var name = &lt;?php echo json_encode($name); ?&gt;; &lt;/script&gt;'
+//passing PHP variable to JavaScript  var myJSVar = &lt;?php echo json_encode($myPHPVar); ?&gt;;

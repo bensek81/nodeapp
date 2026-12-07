@@ -1,0 +1,5 @@
+__code-examples__python__load_model_tensorflow__?
+model = tf.keras.models.load_model('PATH')
+new_model = tf.keras.models.load_model('my_model.h5')
+&nbsp; with tf.Session() as sess: &nbsp;&nbsp;new_saver = tf.train.import_meta_graph('my_test_model-1000.meta') &nbsp;&nbsp;new_saver.restore(sess, tf.train.latest_checkpoint('./')) 
+&nbsp; with tf.Session() as sess:&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;saver = tf.train.import_meta_graph('my-model-1000.meta') &nbsp;&nbsp;&nbsp;&nbsp;saver.restore(sess,tf.train.latest_checkpoint('./')) &nbsp;&nbsp;&nbsp;&nbsp;print(sess.run('w1:0')) ##Model has been restored. Above statement will print the saved value of w1. 

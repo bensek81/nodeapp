@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_insert_same_table_data_using_mysql_query__?
+Use INSERT ... SELECT:  insert into your_table (c1, c2, ...) select c1, c2, ... from your_table where id = 1

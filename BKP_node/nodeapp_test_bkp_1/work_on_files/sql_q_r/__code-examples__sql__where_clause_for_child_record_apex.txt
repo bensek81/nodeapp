@@ -1,0 +1,2 @@
+__code-examples__sql__where_clause_for_child_record_apex__?
+Select C1, C2 from A  where  ID in (Select ParentId from B where Status__c='Completed')  and  Id NOT IN (Select ParentId from Opportunity where Status__c &lt;&gt; 'Completed') 

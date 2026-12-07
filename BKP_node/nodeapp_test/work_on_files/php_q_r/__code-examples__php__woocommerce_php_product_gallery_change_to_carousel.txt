@@ -1,0 +1,2 @@
+__code-examples__php__woocommerce_php_product_gallery_change_to_carousel__?
+add_filter( 'woocommerce_single_product_carousel_options', 'cuswoo_update_woo_flexslider_options' ); /**   * Filer WooCommerce Flexslider options - Add Navigation Arrows  */ function cuswoo_update_woo_flexslider_options( $options ) {      $options['directionNav'] = true;      return $options; } 

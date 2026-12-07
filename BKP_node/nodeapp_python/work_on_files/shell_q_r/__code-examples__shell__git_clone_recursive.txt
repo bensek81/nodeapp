@@ -1,0 +1,5 @@
+__code-examples__shell__git_clone_recursive__?
+# When cloning repo ... git clone --recurse-submodules -j8 https://git.example.com/repo.git  # ... or for existing already cloned repo git submodule update --init --recursive
+git submodule update --init --recursive
+git clone --recurse-submodules
+#! Fetch and update submodules into an existing project git submodule update --init --recursive

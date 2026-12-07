@@ -1,0 +1,2 @@
+__code-examples__css__css_spinning_animation__?
+/* How to use : &lt;div class=&quot;spinning&quot;&gt;&lt;/div&gt;*/  .spinning {   animation-name: spin;   animation-duration: 1500ms; /* How long lasts 1 turn */   animation-iteration-count: infinite;   animation-timing-function: linear; }  @keyframes spin {     from {         transform:rotate(0deg);     }     to {         transform:rotate(360deg);     } }

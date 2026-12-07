@@ -1,0 +1,4 @@
+__code-examples__sql__search_for_column_name_in_sql_db_when_i_don%27t_know_which_table_it_is_in__?
+SELECT      COLUMN_NAME AS 'ColumnName'             ,TABLE_NAME AS  'TableName' FROM        INFORMATION_SCHEMA.COLUMNS WHERE       COLUMN_NAME LIKE '%MyName%' ORDER BY    TableName             ,ColumnName;
+SELECT      c.name  AS 'ColumnName'             ,t.name AS 'TableName' FROM        sys.columns c JOIN        sys.tables  t   ON c.object_id = t.object_id WHERE       c.name LIKE '%MyName%' ORDER BY    TableName             ,ColumnName;
+Select * from  INFORMATION_SCHEMA.COLUMNS where COLUMN_NAME LIKE '%MyName%'

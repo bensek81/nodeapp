@@ -1,0 +1,7 @@
+__code-examples__css__css_set_variable__?
+:root {   --main-bg-color: coral; }  #div1 {   background-color: var(--main-bg-color); }  #div2 {   background-color: var(--main-bg-color); }
+:root {     --main-bg-color: brown;   }    .uno {     color: white;     background-color: var(--main-bg-color);     margin: 10px;     width: 50px;     height: 50px;     display: inline-block; }
+/* &quot;css variables&quot; */ /* not for ie but good for Edge and other browser :D */  /*  By declaring a custom property on the :root pseudo-class  and using it where needed throughout the document */ :root {   --primary-bg: #8a2be2;   --btn-font-size: 18px;   --btn-padding: 10px 15px; }  .btn-primary {   background-color: var(--primary);   font-size: var(--btn-font-size);   padding: var(--btn-padding);   color: #E2E2E2; }
+... &lt;style&gt; 	:root{   		--couleur-principale: brown; 	} 	#test1{ 		color:var(--couleur-principale); 	} &lt;/style&gt; ...
+:root {   --first-color: #16f;   --second-color: #ff7; }  #firstParagraph {   background-color: var(--first-color);   color: var(--second-color); }  #secondParagraph {   background-color: var(--second-color);   color: var(--first-color); }  #container {   --first-color: #290; }  #thirdParagraph {   background-color: var(--first-color);   color: var(--second-color); }
+:root {   --tab-count: 5; }  #div1 {   width: calc(100% - var(--tab-count)); }

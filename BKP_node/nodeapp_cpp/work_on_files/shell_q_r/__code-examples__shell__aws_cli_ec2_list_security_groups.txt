@@ -1,0 +1,2 @@
+__code-examples__shell__aws_cli_ec2_list_security_groups__?
+# Get EC2 Security Group awsProfile=&quot;awsProfileName&quot; # Use your aws profile name instanceId=&quot;i-00000000000000000&quot; # Enter instance ID awsQuery=&quot;Reservations[].Instances[].{SecurityGroups:SecurityGroups}[0]&quot; aws --profile &quot;$awsProfile&quot; ec2 describeInstance --instance-ids &quot;$instanceId&quot; --query &quot;$awsQuery&quot;

@@ -1,0 +1,2 @@
+__code-examples__css__jquery_hide_scrollbar_but_allow_scrolling__?
+/*For Webkit browsers e.g Chrome, Opera,Edge and safari*/ *::-webkit-scrollbar{   display: none; } /*For firefox */ body{   scrollbar-width: transparent; }

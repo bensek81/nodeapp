@@ -1,0 +1,4 @@
+__code-examples__shell__bash_random_number__?
+$(( ( RANDOM % 10 )  + 1 ))
+$ echo $(( $RANDOM % 10 ))
+#If you have coreutils installed and want a number inbewtween a value shuf -i MIN-MAX -n 1 #or you can use bash  $RANDOM

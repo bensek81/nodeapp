@@ -1,0 +1,7 @@
+__code-examples__php__create_project_laravel__?
+composer create-project laravel/laravel example-app
+composer create-project --prefer-dist laravel/laravel blog &quot;6.*&quot;
+// To install and use a specific version, you can enter it at the end of the command. // For example using version 5.8 ==&gt; composer create-project --prefer-dist laravel/laravel projectName &quot;5.8.*&quot;
+composer global require laravel/installer  laravel new blog
+composer global require laravel/installer  laravel new example-app  cd example-app  php artisan serve
+composer create-project --prefer-dist laravel/laravel app_example

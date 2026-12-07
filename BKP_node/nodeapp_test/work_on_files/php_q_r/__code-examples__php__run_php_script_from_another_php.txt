@@ -1,0 +1,2 @@
+__code-examples__php__run_php_script_from_another_php__?
+&lt;?php  include('log test.php'); $output = shell_exec('php filename.php'); echo &quot;&lt;pre&gt;$output&lt;/pre&gt;&quot;;  $ch = curl_init(); curl_setopt($ch, CURLOPT_URL, &quot;http://localhost/Ia2/Watering/tests/log%20test.php&quot;); //URL of the file curl_setopt($ch, CURLOPT_HEADER, 0); curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);  $output = curl_exec($ch); curl_close($ch); echo &quot;&lt;pre&gt;$output&lt;/pre&gt;&quot;; ?&gt;

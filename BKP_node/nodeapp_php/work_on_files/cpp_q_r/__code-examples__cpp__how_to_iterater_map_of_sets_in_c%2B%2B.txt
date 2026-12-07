@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_iterater_map_of_sets_in_c%2B%2B__?
+    map&lt;string, set&lt;string&gt;&gt; mp;      for (auto const&amp; pair : mp) {          cout &lt;&lt; pair.first &lt;&lt; &quot;: &quot;;          for (auto const&amp; elem : pair.second) {              cout &lt;&lt; elem &lt;&lt; &quot;, &quot;;          }          cout &lt;&lt; &quot;\n&quot;;      }

@@ -1,0 +1,2 @@
+__code-examples__php__set_session_after_login_with_laravel__?
+    $user = Auth::User();     Session::put('user', $user);     $user=Session::get('user');     return $user-&gt;name;  

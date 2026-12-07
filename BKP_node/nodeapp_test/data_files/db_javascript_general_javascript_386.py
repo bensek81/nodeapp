@@ -1,0 +1,10 @@
+==============================
+ ajax  call  
+==============================
+$.ajax({     url:'your url',     type: 'POST',  // http method     data: { myData: 'This is my data.' },  // data to submit     success: function (data, status, xhr) { // after success your get data         $('p').append('status: ' + status + ', data: ' + data);     },     error: function (jqXhr, textStatus, errorMessage) { // if any error come then              $('p').append('Error' + errorMessage);     } });
+ $.ajax({         url: "Url",         dataType: "json",         type: "Post",         async: true,         data: {"Key":value,"Key2":value2},         success: function (data) {                          },         error: function (xhr, exception, thrownError) {             var msg = "";             if (xhr.status === 0) {                 msg = "Not connect.\n Verify Network.";             } else if (xhr.status == 404) {                 msg = "Requested page not found. [404]";             } else if (xhr.status == 500) {                 msg = "Internal Server Error [500].";             } else if (exception === "parsererror") {                 msg = "Requested JSON parse failed.";             } else if (exception === "timeout") {                 msg = "Time out error.";             } else if (exception === "abort") {                 msg = "Ajax request aborted.";             } else {                 msg = "Error:" + xhr.status + " " + xhr.responseText;             }             if (callbackError) {                 callbackError(msg);             }                     }     }); 
+var id = empid;  $.ajax({     type: "POST",     url: "../Webservices/EmployeeService.asmx/GetEmployeeOrders",     data: "{empid: " + empid + "}",     contentType: "application/json; charset=utf-8",     dataType: "json",     success: function(result){         alert(result.d);         console.log(result);     } }); 
+  
+==============================
+386 at  Tue Oct 12 2021 13:26:41 GMT+0100 (GMT+01:00)
+==============================

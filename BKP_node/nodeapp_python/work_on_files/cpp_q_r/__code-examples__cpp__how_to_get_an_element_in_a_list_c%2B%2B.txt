@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_an_element_in_a_list_c%2B%2B__?
+#include &lt;list&gt;  auto it = yourList.begin(); std::advance(it, index);  std::cout &lt;&lt; *it; 

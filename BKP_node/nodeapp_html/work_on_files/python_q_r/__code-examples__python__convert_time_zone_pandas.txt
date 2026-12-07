@@ -1,0 +1,2 @@
+__code-examples__python__convert_time_zone_pandas__?
+# convert timezone from UTC to GMT+7 df['timestamp'].map(lambda x: pd.to_datetime(x, yearfirst=True).tz_convert('Asia/Bangkok'))

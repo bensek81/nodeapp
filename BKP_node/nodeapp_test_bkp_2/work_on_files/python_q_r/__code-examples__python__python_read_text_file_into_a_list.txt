@@ -1,0 +1,2 @@
+__code-examples__python__python_read_text_file_into_a_list__?
+text_file = open(&quot;filename.dat&quot;, &quot;r&quot;) lines = text_file.readlines() print lines print len(lines) text_file.close()

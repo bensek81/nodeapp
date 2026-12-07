@@ -1,0 +1,2 @@
+__code-examples__javascript__%27ts-node%27_n%C3%A3o_%C3%A9_reconhecido_como_um_comando_interno_ou_externo%2C_um_programa_oper%C3%A1vel_ou_um_arquivo_em_lotes.__?
+I just encountered a similar issue: on Mac OS --exec ts-node works, on Windows it doesn't.  My workaround is to create a nodemon.json like this:  {   &quot;watch&quot;: &quot;src/**/*.ts&quot;,   &quot;execMap&quot;: {     &quot;ts&quot;: &quot;ts-node&quot;   } } and change the package.json scripts section to  &quot;scripts&quot;: {   &quot;start&quot;: &quot;nodemon src/index.ts&quot; },

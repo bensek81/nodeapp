@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_the_size_of_an_object_in_python__?
+import sys object = set()  print(sys.getsizeof(object)) ##### will get 216 possibly based on version 3.9 ###  ###  use different objects like list(), dict(), str(), int(), float(), etc..### ### for getting to know size of each objects and use the most appropriate ### ## particularly set and dict will seem to not change in size even after ## ## adding lots of values but they are just so huge, only use them to store ## ## large values ## 

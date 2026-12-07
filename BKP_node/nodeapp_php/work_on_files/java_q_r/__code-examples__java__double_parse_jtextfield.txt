@@ -1,0 +1,4 @@
+__code-examples__java__double_parse_jtextfield__?
+public static void main(String[] args) {     double amount=0.0;     try {          amount = Double.parseDouble(txtMonth.getText());     } catch (Exception e) {         System.err.println(&quot;ups, this was not castable to double&quot;);           amount=-10.0;     }     System.out.println(&quot;Here is the double: &quot;+ amount); }
+ double Amount = Double.parseDouble(txtMonth.getText());
+Double Amount = Double.valueOf(txtMonth.getText());

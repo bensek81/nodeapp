@@ -1,0 +1,2 @@
+__code-examples__php__loop_through_months_and_year_php__?
+$start = $month = strtotime('2009-02-01'); $end = strtotime('2011-01-01'); while($month &lt; $end) {      echo date('F Y', $month), PHP_EOL;      $month = strtotime(&quot;+1 month&quot;, $month); }

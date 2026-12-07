@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="/javascripts/js/jquery-ui-1.12.1/external/jquery/jquery.js"></script>
+        <script src="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.js"></script>
+
+        <script type="text/javascript" src="/javascripts/js/highlight.min.js"></script>
+
+        <script type="text/javascript" src="/javascripts/js/jquery.mark.min.js"></script>
+        <script type="text/javascript" src="/javascripts/js/typeahead.min.js"></script>
+        <script type="text/javascript" src="/javascripts/js/hogan-3.0.2.min.js"></script>
+        <!-- <script>
+    </script>
+    <script type="text/javascript" src="/javascripts/js/ajax-script.js"></script>
+    <script type="text/javascript" src="/javascripts/js/autocomplete.js"></script>
+    --> 
+
+    <script>hljs.initHighlightingOnLoad();</script>
+
+    <script src="/links_list.js"></script>
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.min.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.css">
+    <link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.min.css">
+    <!--adding highlight all dark stryle-->
+
+    <link rel="stylesheet" href="/stylesheets/css/a11y-dark.css" />
+
+    <link rel="stylesheet" href="/stylesheets/agate.min.css" />
+    
+    <!--adding bootstrap vapòr-->
+    <link rel="stylesheet" href="/stylesheets/css/bootstrap.css" />
+    <link rel="stylesheet" href="/stylesheets/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet" href="/stylesheets/css/bootstrap.min.css" />
+<style> 
+        pre {
+            height: 50em;
+            width: 80vw;
+        }
+</style>
+<script type="text/javascript">
+
+$(function() {
+$("#search-google").autocomplete({
+        name: 'search-google',
+        source: 'http://localhost:3006/search?key=%QUERY',
+        limit: 4
+    });
+});
+$('#search-google').on( 'keyup click', function () {
+    
+  } );
+
+</script>
+</head>
+    <body>
+        <div class="row dsp">
+        <div id="result_div"></div>    
+        <h2> Autocomplete Search </h2>
+            <!--<form method="post" action="/links/search_link_ajax" onsubmit="return do_search();">-->
+            <form method="post" action="" onsubmit="return do_search();">    
+                <div class="ui-widget">
+                    <label for="search_link_term">Search in titles and descriptions:</label>
+                    <input type="text" id="search_link_term" name="search_link_term" class=' form-control' placeholder="Enter Search">
+                    <input type='hidden' id='selected_link_ids' />
+                    <input type='hidden' id='keywords_link_vals' />
+                    <div class="form-group" >
+                        <label for="pwd">Nombre de rendus maximal:</label>
+                        <select name="limit_link_sql" id="limit_link_sql" class="form-control">
+                            <option value=100>100</option>
+                            <option value=1000>1000</option>
+                            <option value=10000>10000</option>
+                        </select>
+                    </div>
+                </div>
+                <label for="search_link_keyword">Search in titles:</label>
+                    <input type="text" id="search_link_keyword" name="search_link_keyword" class='auto form-control' placeholder="Enter Keyword">
+                    
+                <input type="submit" name="search" value="SEARCH">
+            </form>
+        </div>
+        <!--
+        <div class="bs-example">
+        <input type="text" name="typeahead" class="typeahead tt-query" autocomplete="off" spellcheck="false" placeholder="Type your Query">
+        </div>-->
+        <div id = 'main_div_bobnamespringsummer' class="table-data">
+            <h2>
+                Displaying Data
+            </h2>
+            <table border="1">
+                <tr>
+                    <th>Number</th>
+                    <th>Show</th>
+                    <th>Title</th>
+                    <th>Link</th>
+                </tr>
+                <% if(linkData.length!=0){ var i=1; linkData.forEach(function(data){ %>
+            
+                <tr id=link_div_<%=data.id%> class="link_div_bobnamespringsummer">
+                <td>
+                <%=i; %>
+                </td>
+                <td><a href="/links/show/<%=data.id%>">Show</a>
+                </td>
+                <td>
+                    <%=data.title %>
+                </td>
+
+                <td>
+                <%=data.link %>
+                </td>
+                </tr>
+                    <% i++; }) %>
+                        <% } else{ %>
+                            <tr>
+                                <td colspan="7">No Data Found</td>
+                </tr>
+                            <% } %>
+                            </table>
+                        </div>
+                    </body>
+                </html>

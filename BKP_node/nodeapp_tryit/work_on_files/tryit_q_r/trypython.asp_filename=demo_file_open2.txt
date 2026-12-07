@@ -1,0 +1,4 @@
+trypython.asp?filename=demo_file_open2__?
+f = open("demofile.txt", "r")
+
+print(f.read(5))

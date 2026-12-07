@@ -1,0 +1,2 @@
+__code-examples__javascript__get_checked_checkbox_jquery_by_name__?
+//option 1: checkboxes.filter(&quot;:checked&quot;).map(function () {     return this.value; }).get()  //Option 2 var selected = []; $('[name=&quot;price[]&quot;]:checked').each(function(checkbox) { selected.push(checkbox); });

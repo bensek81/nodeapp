@@ -1,0 +1,7 @@
+__code-examples__python__remove_duplicates_from_list_python__?
+mylist = [&quot;a&quot;, &quot;b&quot;, &quot;b&quot;, &quot;c&quot;, &quot;a&quot;] mylist = sorted(set(mylist)) print(mylist)
+   mylist = [&quot;a&quot;, &quot;b&quot;, &quot;a&quot;, &quot;c&quot;, &quot;c&quot;] mylist = list(dict.fromkeys(mylist))    print(mylist) 
+# HOW TO REMOVE DUPLICATES FROM A LIST: # 1) CREATE A LIST my_list = [1, 2, 3, 4, 5, 5, 5, 1] # 2) CONVERT IT TO A SET AND THEN BACK INTO A LIST my_list = list(set(my_list)) # 3) DONE!  print(my_list) #WILL PRINT: [1, 2, 3, 4, 5]
+# remove duplicate from given_list using list comprehension res = [] [res.append(x) for x in given_list if x not in res]
+mylist = [&quot;a&quot;, &quot;b&quot;, &quot;a&quot;, &quot;c&quot;, &quot;c&quot;] mylist = list(dict.fromkeys(mylist))
+&gt;&gt;&gt; list(dict.fromkeys('abracadabra')) ['a', 'b', 'r', 'c', 'd'] 

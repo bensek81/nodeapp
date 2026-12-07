@@ -1,0 +1,3 @@
+__code-examples__html__ionic_route_navigation__?
+&lt;ion-header&gt;   &lt;ion-toolbar&gt;     &lt;ion-title&gt;Login&lt;/ion-title&gt;   &lt;/ion-toolbar&gt; &lt;/ion-header&gt;  &lt;ion-content class=&quot;ion-padding&quot;&gt;   &lt;ion-button [routerLink]=&quot;['/detail']&quot;&gt;Go to detail&lt;/ion-button&gt; &lt;/ion-content&gt;
+// just like angular &lt;button [routerLink]=&quot;['/detail']&quot;&gt;click&lt;/button&gt;

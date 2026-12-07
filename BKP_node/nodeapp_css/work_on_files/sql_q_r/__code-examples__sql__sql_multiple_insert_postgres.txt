@@ -1,0 +1,3 @@
+__code-examples__sql__sql_multiple_insert_postgres__?
+                                     INSERT INTO table_name (column_list) VALUES     (value_list_1),     (value_list_2),     ...     (value_list_n);
+INSERT INTO User (name, surname, &quot;roomId&quot;) // roomId is with quetes(&quot;&quot;) because it is case sensitive in this example   VALUES      ('Joe', 'Travolta', 1),     ('Jim', 'Carrey', 2),     ('Shakira', 'whenever', 3); // remember about semicolon(;) at the end

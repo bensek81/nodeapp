@@ -1,0 +1,2 @@
+__code-examples__shell__sed_replace_number_of_variable_length__?
+Just use one of following commands for replacing a number of: sed &quot;s/[0-9]//&quot; f.txt	#One single digit as 1 sed &quot;s/[0-9]\+//&quot; f.txt #Further digits as 837, specifying match repetition &quot;\+&quot; sed &quot;s/[0-9\+\.[0-9]\+]//&quot; file.txt #Float type with decimals

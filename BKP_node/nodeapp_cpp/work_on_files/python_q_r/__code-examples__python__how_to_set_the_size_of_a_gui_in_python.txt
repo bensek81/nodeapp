@@ -1,0 +1,4 @@
+__code-examples__python__how_to_set_the_size_of_a_gui_in_python__?
+root.geometry('69x420')
+# Change window_name to the name of the window object, i.e. root window_name.geometry(&quot;500x500&quot;) # To ensure widgets resize: widget_name.pack(fill=&quot;both&quot;, expand=True)
+win.geometry(&quot;250x250&quot;)

@@ -1,0 +1,5 @@
+__code-examples__shell__create_a_repository_git_terminal__?
+# New local repository git init git add . git commit -m &quot;Initial commit&quot;  # New remote repository # Create remote repository (likely on github), then: git remote add origin https://github.com/username/new_repo #https git remote add origin git@github.com:username/new_repo #ssh # Now push git push -u origin master
+git init git add somefile git commit -m &quot;initial commit&quot; git remote add origin https://github.com/username/new_repo git push -u origin master 
+git init git add somefile git commit -m &quot;initial commit&quot; git remote add origin https://github.com/username/new_repo git push -u origin master   # New local repository git init git add . git commit -m &quot;Initial commit&quot;  # New remote repository # Create remote repository (likely on github), then: git remote add origin https://github.com/username/new_repo #https git remote add origin git@github.com:username/new_repo #ssh # Now push git push -u origin master
+git remote add origin &lt;repository url&gt; git branch -M main git push -u origin main

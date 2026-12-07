@@ -1,0 +1,2 @@
+__code-examples__php__php_get_all_elements_of_array_except_last__?
+$array = array( 1,2, 3 ); $sliced = array_slice($array, 0, -1); // array ( 1,2 )

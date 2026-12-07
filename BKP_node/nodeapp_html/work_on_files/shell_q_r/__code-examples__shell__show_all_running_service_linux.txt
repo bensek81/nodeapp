@@ -1,0 +1,4 @@
+__code-examples__shell__show_all_running_service_linux__?
+## List all services systemctl list-units &nbsp;--type=service  ## List running services systemctl list-units  --type=service  --state=running  ## List all svc in simplified way service --status-all
+//to see all runninig services sudo service --status-all | grep +   //to start service sudo service [service name] start  //to stop service sudo service [service name] stop    // to see specific service status sudo service [service name] status 
+$ sudo service httpd start Starting httpd:                                            [  OK  ] 

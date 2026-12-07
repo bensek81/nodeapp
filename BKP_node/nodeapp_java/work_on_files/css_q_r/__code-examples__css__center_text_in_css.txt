@@ -1,0 +1,7 @@
+__code-examples__css__center_text_in_css__?
+p {   text-align: center; }
+/* To center text, you need to use text-align. */  .centerText {   text-align: center; /* This puts the text into the center of the    screen. */ }  /* There are also other things that you can use in text-align: left, right, and justify. Left and right make the test align to the right or left of the screen, while justify makes the text align both sides by spreading out spaces between some words and squishing others. */
+/* Using flex to center anything*/ .parent{   display: flex;   justify-content: center; /* Centering Horizantly */   align-items: center; /* Centering Vertically */   /* Every element inside this div will be centered*/ } /* Using Line Height*/ .main-div{   width: 50%;   height: 40px; } .main-div p{   line-height: 40px; /* Same as parent height*/   /* p will be centered vertically inside its parent div*/ } /* CSS Property */ p{   text-align: center; }
+text-align: center;
+.class { 	text-align: center; }
+/* Character-based alignment in a table column */  text-align: center;  /* The inline contents are centered within the line box. */

@@ -1,0 +1,2 @@
+__code-examples__python__python_convert_between_list_numpy_array_and_pandas_series__?
+# Basic syntax: array = numpy.array(list) 	# Convert list to NumPy array list = array.tolist()		# Convert NumPy array to list series = pandas.series(list) # Convert list to Pandas series list = series.tolist()		# Convert Pandas series to list array = series.to_numpy()	# Convert Pandas series to NumPy array series = pandas.Series(array) # Convert NumPy array to Pandas series  # Note, you need to import the NumPy and Pandas packages for this to work

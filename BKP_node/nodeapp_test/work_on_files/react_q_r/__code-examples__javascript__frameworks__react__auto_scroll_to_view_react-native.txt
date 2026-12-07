@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__auto_scroll_to_view_react-native__?
+<ScrollView ref={view => this._scrollView = view} />
+And set the scroll position elsewhere with:
+
+scrollToRow(itemIndex) {
+  this._scrollView.scrollTo({y:itemIndex * ROW_HEIGHT});
+}

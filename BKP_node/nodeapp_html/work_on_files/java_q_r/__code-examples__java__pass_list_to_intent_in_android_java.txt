@@ -1,0 +1,3 @@
+__code-examples__java__pass_list_to_intent_in_android_java__?
+First, make the class of the list implement Serializable.  public class Object implements Serializable{} Then you can just cast the list to (Serializable). Like so:  List&lt;Object&gt; list = new ArrayList&lt;Object&gt;(); myIntent.putExtra(&quot;LIST&quot;, (Serializable) list); And to retrieve the list you do:  Intent i = getIntent(); list = (List&lt;Object&gt;) i.getSerializableExtra(&quot;LIST&quot;); 
+Intent intent = new Intent(getApplicationContext(),YourActivity.class); Bundle bundle = new Bundle(); bundle.putParcelable(&quot;data&quot;, sharedBookingObject); intent.putExtras(bundle); startActivity(intent);

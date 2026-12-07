@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_parentheses_and_contents_from_string__?
+$string = &quot;ABC (Test1)&quot;; echo preg_replace(&quot;/\([^)]+\)/&quot;,&quot;&quot;,$string); // 'ABC '

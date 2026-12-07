@@ -1,0 +1,2 @@
+__code-examples__cpp__hamming_distance_c%2B%2B__?
+int hamming(int a, int b) { 	return __builtin_popcount(a^b); //hamming distance between string a and b }

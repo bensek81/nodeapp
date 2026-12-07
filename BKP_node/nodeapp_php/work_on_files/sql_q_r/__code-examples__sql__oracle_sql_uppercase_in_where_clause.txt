@@ -1,0 +1,4 @@
+__code-examples__sql__oracle_sql_uppercase_in_where_clause__?
+UPDATE   MyTable SET   MyColumn = UPPER(MyColumn)
+SELECT upper('Hello World');		-- HELLO WORLD SELECT lower('Hello World');		-- hello world
+SELECT * FROM my_table WHERE upper(MY_COLUMN) = upper('My_String');

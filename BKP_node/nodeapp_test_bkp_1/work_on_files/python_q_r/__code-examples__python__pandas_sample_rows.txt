@@ -1,0 +1,3 @@
+__code-examples__python__pandas_sample_rows__?
+# To sample a fixed number of rows df.sample(n = 100)  # To sample a fraction of rows df.sample(frac = 0.5)
+&gt;&gt;&gt; df = pd.DataFrame({'num_legs': [2, 4, 8, 0], ...                    'num_wings': [2, 0, 0, 0], ...                    'num_specimen_seen': [10, 2, 1, 8]}, ...                   index=['falcon', 'dog', 'spider', 'fish']) &gt;&gt;&gt; df         num_legs  num_wings  num_specimen_seen falcon         2          2                 10 dog            4          0                  2 spider         8          0                  1 fish           0          0                  8 

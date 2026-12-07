@@ -1,0 +1,5 @@
+__code-examples__javascript__sequelize_limit__?
+const Op = Sequelize.Op;  app.get('/notes/search', function(req, res) {   Note.findAll({     limit: 2,     where: {       tag: {         [Op.or]: [].concat(req.query.tag)       }     }   }).then(notes =&gt; res.json(notes)); }); 
+const Sequelize = require('sequelize'); const Op = Sequelize.Op;  let data: Array&lt;any&gt; = await MyDataSequelizeAccess.findAll({   where: {     name: {       [Op.like]: '%Bob%'     }   } }); 
+yourTableModel.findAll({   //optional filters   where: {},   raw: true, })
+  exports.getMinPrice = () =&gt; Item.findAll({    attributes: [[sequelize.fn('min', sequelize.col('price')), 'minPrice']],  });

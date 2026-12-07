@@ -1,0 +1,2 @@
+__code-examples__php__put_woocommerce_orders_on_pending_payment_automatically__?
+add_action( 'woocommerce_thankyou', 'woocommerce_thankyou_change_order_status', 10, 1 ); function woocommerce_thankyou_change_order_status( $order_id ){     if( ! $order_id ) return;      $order = wc_get_order( $order_id );      if( $order-&gt;get_status() == 'processing' )         $order-&gt;update_status( 'pending' ); } 

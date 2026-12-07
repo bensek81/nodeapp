@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_value_checkbox_checked__?
+console.log($('input[name="locationthemes"]:checked').serialize());
+
+//or
+
+$('input[name="locationthemes"]:checked').each(function() {
+   console.log(this.value);
+});

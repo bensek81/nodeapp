@@ -1,0 +1,2 @@
+__code-examples__javascript__js_regex_valid_name__?
+//^[a-z\u00C0-\u02AB'&acute;`]+\.?\s([a-z\u00C0-\u02AB'&acute;`]+\.?\s?)+$  function isValidName(myval) {     var validCharactersRegex = /^[a-z\u00C0-\u02AB'&acute;`]+\.?\s([a-z\u00C0-\u02AB'&acute;`]+\.?\s?)+$/;       return validCharactersRegex.test(myval.trim()); } 

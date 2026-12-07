@@ -1,0 +1,2 @@
+__code-examples__shell__install_packages_from_selected_repo_yum__?
+yum --disablerepo=&quot;*&quot; --enablerepo=&quot;&lt;desired-repo-id&gt;&quot; install package-name 

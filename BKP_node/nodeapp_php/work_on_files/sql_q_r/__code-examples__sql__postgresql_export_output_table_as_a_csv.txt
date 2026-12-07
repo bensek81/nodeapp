@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_export_output_table_as_a_csv__?
+COPY table_name TO 'file_name.csv' DELIMITER ',' CSV HEADER; 

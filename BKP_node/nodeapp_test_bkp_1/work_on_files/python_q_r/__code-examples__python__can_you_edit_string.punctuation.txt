@@ -1,0 +1,3 @@
+__code-examples__python__can_you_edit_string.punctuation__?
+&gt;&gt;&gt; from string import punctuation &gt;&gt;&gt; from re import sub &gt;&gt;&gt;  &gt;&gt;&gt; string = &quot;\Fred-Daniels!&quot; &gt;&gt;&gt; translator = str.maketrans('','', sub('\-', '', punctuation)) &gt;&gt;&gt; string '\\Fred-Daniels!' &gt;&gt;&gt; string = string.translate(translator) &gt;&gt;&gt; string 'Fred-Daniels' 
+&gt;&gt;&gt; name = '\\test-1.' &gt;&gt;&gt; valid_characters = 'abcdefghijklmnopqrstuvwxyz1234567890- ' &gt;&gt;&gt; filtered_name = ''.join([ x for x in name if x.lower() in valid_characters ]) &gt;&gt;&gt; print(filtered_name) test-1 

@@ -1,0 +1,4 @@
+__code-examples__javascript__js_simulate_click__?
+document.getElementById('elementID').click(); 
+function eventFire(el, etype){   if (el.fireEvent) {     el.fireEvent('on' + etype);   } else {     var evObj = document.createEvent('Events');     evObj.initEvent(etype, true, false);     el.dispatchEvent(evObj);   } }
+eventFire(document.getElementById('mytest1'), 'click');

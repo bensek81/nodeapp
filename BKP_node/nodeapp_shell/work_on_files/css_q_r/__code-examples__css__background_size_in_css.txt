@@ -1,0 +1,6 @@
+__code-examples__css__background_size_in_css__?
+#example1 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+body {    &nbsp; background-image: url(&quot;img_tree.gif&quot;);   &nbsp;&nbsp;background-repeat: no-repeat;  &nbsp;  background-attachment: fixed;       background-position: top center;   background-size: contain;   }
+#example1 {		/* Example1 has an auto background size */   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {		/* Example2 has an fixed background size */   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+Background Size is Responsible for Setting a Background picutre in a given Contaiener in which you apply that special Background  /* This will make width as static and height as auto */ /* These three are quite same */  background-size: 100vw auto; background-size: 100%; background-size: cover;   /* for getting full width and height every time */  background-size: 100vw 100vh;

@@ -1,0 +1,6 @@
+__code-examples__python__drop_null_rows_pandas__?
+df.dropna() 
+df = df[df['EPS'].notna()] 
+df.dropna(subset=['name', 'born'])
+# It will erase every row (axis=0) that has &quot;any&quot; Null value in it. df = df.dropna(how='any',axis=0) 
+&gt;&gt;&gt; df.dropna(axis='columns')        name 0    Alfred 1    Batman 2  Catwoman 

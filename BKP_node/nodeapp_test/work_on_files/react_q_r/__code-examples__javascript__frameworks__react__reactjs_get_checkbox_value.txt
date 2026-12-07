@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__reactjs_get_checkbox_value__?
+handleChange(e) {
+  let isChecked = e.target.checked;
+  // do whatever you want with isChecked value
+}
+
+render() {
+  // ... your code here
+  return (
+    {/* your other jsx here */}
+    <Checkbox otherProps onChange={e => this.handleChange(e)} />
+    {/* your other jsx here */}
+  );
+}

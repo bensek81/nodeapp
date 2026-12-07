@@ -1,0 +1,3 @@
+__code-examples__javascript__safeareaview_react_native__?
+/* SafeAreaView it's a react native component that allows you to ensure that  your content is visible for all ios devices screens */  import { SafeAreaView } from 'react-native'; // import it like this &lt;SafeAreaView&gt; // use it later like this 	// some content &lt;/SafeAreaView&gt;
+import SafeAreaView from 'react-native-safe-area-view';  &lt;SafeAreaView forceInset={{ top: 'always' }}&gt;   &lt;View&gt;     &lt;Text&gt;Yeah, I'm safe too!&lt;/Text&gt;   &lt;/View&gt; &lt;/SafeAreaView&gt;

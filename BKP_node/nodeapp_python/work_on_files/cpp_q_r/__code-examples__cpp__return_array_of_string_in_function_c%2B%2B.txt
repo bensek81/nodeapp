@@ -1,0 +1,4 @@
+__code-examples__cpp__return_array_of_string_in_function_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;ctime&gt;  using namespace std;  // function to generate and retrun random numbers. int * getRandom( ) {     static int  r[10];     // set the seed    srand( (unsigned)time( NULL ) );        for (int i = 0; i &lt; 10; ++i) {       r[i] = rand();       cout &lt;&lt; r[i] &lt;&lt; endl;    }     return r; }  // main function to call above defined function. int main () {     // a pointer to an int.    int *p;     p = getRandom();        for ( int i = 0; i &lt; 10; i++ ) {       cout &lt;&lt; &quot;*(p + &quot; &lt;&lt; i &lt;&lt; &quot;) : &quot;;       cout &lt;&lt; *(p + i) &lt;&lt; endl;    }     return 0; }
+string* getNames() {  string* names = new string[3];  names[0] = &quot;Simon&quot;;  names[1] = &quot;Peter&quot;;  names[2] = &quot;Dave&quot;;    return names; } 
+delete[] names; 

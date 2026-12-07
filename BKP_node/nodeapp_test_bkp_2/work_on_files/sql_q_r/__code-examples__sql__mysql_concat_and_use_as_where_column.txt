@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_concat_and_use_as_where_column__?
+select * from table where concat_ws(' ',first_name,last_name)  like '%$search_term%';

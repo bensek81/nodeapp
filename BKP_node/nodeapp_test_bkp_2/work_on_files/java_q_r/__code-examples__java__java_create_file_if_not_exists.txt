@@ -1,0 +1,3 @@
+__code-examples__java__java_create_file_if_not_exists__?
+String yourFile = &quot;YourFile.txt&quot;; String yourContent = &quot;YourContent&quot;  File tmpDir = new File(yourFile); boolean exists = tmpDir.exists();  if(!exists) { 	FileOutputStream fos = new FileOutputStream(yourFile); 	fos.write(yourContent.getBytes()); 	fos.flush(); 	fos.close(); }
+File yourFile = new File(&quot;score.txt&quot;); yourFile.createNewFile(); // if file already exists will do nothing  FileOutputStream oFile = new FileOutputStream(yourFile, false); 

@@ -1,0 +1,4 @@
+__code-examples__python__python_set_cwd_to_file_location__?
+import os  abspath = os.path.abspath(__file__) dname = os.path.dirname(abspath) os.chdir(dname)
+os.chdir(os.path.dirname(__file__)) 
+abspath = os.path.abspath(__file__) dname = os.path.dirname(abspath) os.chdir(dname)

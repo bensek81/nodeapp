@@ -1,0 +1,5 @@
+__code-examples__css__truncate_text_css__?
+div {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+//Truncate text overflow  .element { 	white-space: nowrap;   	overflow: hidden;   	text-overflow: ellipsis; }
+.text-ellipsis{   display: block;   width: 100%;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+.element{    text-overflow: ellipsis;    /* Required for text-overflow to do anything */   white-space: nowrap;   overflow: hidden; } 

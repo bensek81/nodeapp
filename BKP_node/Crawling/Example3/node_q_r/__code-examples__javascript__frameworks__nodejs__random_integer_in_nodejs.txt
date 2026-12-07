@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__random_integer_in_nodejs__?
+//in npm, type npm install random-int
+
+import randomInteger from 'random-int';
+
+randomInteger(5);
+//=> 3
+
+randomInteger(10, 100);
+//=> 54

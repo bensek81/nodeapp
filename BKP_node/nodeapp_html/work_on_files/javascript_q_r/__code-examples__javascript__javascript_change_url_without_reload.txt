@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_change_url_without_reload__?
+window.history.pushState('', 'New Page Title', '/new-url.php');
+window.history.replaceState({}, '','/dashboard');
+history.pushState({}, null, newUrl);
+history.pushState(state, title, url)

@@ -1,0 +1,4 @@
+__code-examples__java__how_to_add_the_last_area_of_an_array_in_java__?
+//original array String[] rgb = new String[] {&quot;red&quot;, &quot;green&quot;}; //new array with one more length String[] rgb2 = new String[rgb.length + 1]; //copy the old in the new array System.arraycopy(rgb, 0, rgb2, 0, rgb.length); //add element to new array rgb2[rgb.length] = &quot;blue&quot;; //optional: set old array to new array rgb = rgb2;
+car redCar = new Car(&quot;Red&quot;); car Garage [] = new Car [100]; Garage[0] = redCar;
+-- how to add objects using an array car redCar = new Car(&quot;Red&quot;); car Garage [] = new Car [100]; Garage[0] = redCar;

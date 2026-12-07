@@ -1,0 +1,2 @@
+__code-examples__cpp__take_pieces_of_a_string_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;string.h&gt;  using namespace std; int main() { &nbsp; &nbsp;string str1 = &quot;Apples are red&quot;; &nbsp; &nbsp;string str2 = str1.substr(11, 3); &nbsp; &nbsp;string str3 = str1.substr(0, 6);  &nbsp; &nbsp;cout &lt;&lt; &quot;Substring starting at position 11 and length 3 is: &quot; &lt;&lt; str2 &lt;&lt;endl; &nbsp; &nbsp;cout &lt;&lt; &quot;Substring starting at position 0 and length 6 is: &quot; &lt;&lt; str3; &nbsp; &nbsp;return 0; }

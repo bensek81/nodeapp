@@ -1,0 +1,6 @@
+trysql.asp?filename=trysql_select_not_between_text__?
+SELECT * FROM Products
+WHERE ProductName NOT BETWEEN 'Carnarvon Tigers' AND 'Mozzarella di Giovanni'
+ORDER BY ProductName;
+
+        

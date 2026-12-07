@@ -1,0 +1,2 @@
+__code-examples__cpp__time_t__?
+# include &lt;stdio.h&gt; # include &lt;time.h&gt;   int main(void)  {      time_t now;      struct tm  ts;      char       buf[80];       // Obtem o tempo corrente      now = time(NULL);       // Formata e imprime o tempo, &quot;ddd yyyy-mm-dd hh:mm:ss zzz&quot;      ts = *localtime(&amp;now);      strftime(buf, sizeof(buf), &quot;%a %Y-%m-%d %H:%M:%S %Z&quot;, &amp;ts);      printf(&quot;%s\n&quot;, buf);       return 0;  } 

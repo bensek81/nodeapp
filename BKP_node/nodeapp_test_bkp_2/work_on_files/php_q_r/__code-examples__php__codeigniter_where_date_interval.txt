@@ -1,0 +1,2 @@
+__code-examples__php__codeigniter_where_date_interval__?
+$this-&gt;db-&gt;where('order_date &gt;=', $first_date); $this-&gt;db-&gt;where('order_date &lt;=', $second_date); return $this-&gt;db-&gt;get('orders'); 

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_checkbox_is_not_checked__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_checkbox_is_not_checked__?
+if (!$("#checkboxID").is(":checked")) {
+    // do something if the checkbox is NOT checked
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_checkbox_is_not_checked__?
+$('input.checkbox').is(':checked')__code-examples__javascript__frameworks__jquery__jquery_check_if_checkbox_is_not_checked__?
+$('#isAgeSelected').click(function() {
+    $("#txtAge").toggle(this.checked);
+});
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js">
+  </script>
+<input type="checkbox" id="isAgeSelected"/>
+<div id="txtAge" style="display:none">Age is something</div>__code-examples__javascript__frameworks__jquery__jquery_check_if_checkbox_is_not_checked__?
+var $boxes = $('input[name=thename]:checked');

@@ -1,0 +1,2 @@
+__code-examples__java__java_get_domain_from_url__?
+public static String getDomainName(String url) throws URISyntaxException {     URI uri = new URI(url);     String domain = uri.getHost();     return domain.startsWith(&quot;www.&quot;) ? domain.substring(4) : domain; } 

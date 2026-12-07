@@ -1,0 +1,6 @@
+__code-examples__javascript__disable_console_log_alert_eslint__?
+/* eslint-disable no-debugger, no-console */ console.log('test') 
+debugger // eslint-disable-line no-debugger 
+/* eslint-disable no-debugger, no-console */ console.log('test') /* eslint-enable no-alert, no-console */ 
+console.log('test') // eslint-disable-line no-console 
+alert('test') // eslint-disable-line no-alert 

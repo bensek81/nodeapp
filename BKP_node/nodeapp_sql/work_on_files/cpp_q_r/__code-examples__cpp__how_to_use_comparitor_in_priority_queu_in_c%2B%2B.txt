@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_comparitor_in_priority_queu_in_c%2B%2B__?
+class Node; bool Compare(Node a, Node b);  std::priority_queue&lt;Node, std::vector&lt;Node&gt;, decltype(&amp;Compare)&gt; openSet(Compare); 

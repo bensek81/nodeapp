@@ -1,0 +1,2 @@
+__code-examples__sql__check_if_record_exists_mysql__?
+-- Returns 1 if exists, 0 else SELECT EXISTS(SELECT 1 FROM my_table WHERE text LIKE '%something%');  SELECT  	CASE  		WHEN EXISTS(SELECT 1 FROM my_table WHERE text LIKE '%something%') = 1 THEN     		'It exists'     	ELSE 'Does not exist' 	END;

@@ -1,0 +1,7 @@
+__code-examples__css__css_text_highlight__?
+/*Term: css text highlight*/  /*This uses the element ::selection, which is as far as i know only supported by Google Chrome so far. This is not a problem though, since other browsers will simply keep the regular highliting styles.*/  /*Example*/ ::selection {   background-color: #000; /*Highlight Color*/   color: #fff; /*Text Color*/ }
+.highlight {     box-shadow: 0 0 0 100000px rgba(0, 0, 0, .8); }
+For HTML5: (with 'mark' tag)  &lt;p&gt;Do not forget to buy &lt;mark&gt;milk&lt;/mark&gt; today.&lt;/p&gt;   In CSS file: (To customize highlight)  mark {   background-color: yellow;   color: black; }
+&lt;style&gt; mark {    background-color: yellow;   color: black; } &lt;/style&gt;  &lt;mark&gt;Highlighted text!!&lt;/mark&gt;
+/* Now supported by all major browsers */  ::selection {   background-color: #000 /* Selection highight color */   color: #FFF /* Optional colour change of text that is being selected */ }
+mark {   display: inline-block;   line-height: 0em;   padding-bottom: 0.5em; }

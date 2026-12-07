@@ -1,0 +1,5 @@
+__code-examples__shell__git_remove_remote_tage__?
+# Add tags git tag tagName  # Push tags git push --follow-tags  # Delete locally git tag -d tagName  # Delete remote tag: git tag -d tagName git push origin :tagName
+Delete a remote Git tag  $ git push --delete origin tagname
+git push --delete origin tagname
+git push --delete origin tagname 

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_wher_in__?
+$users = DB::table('users')                     -&gt;whereIn('id', [1, 2, 3])                     -&gt;get();

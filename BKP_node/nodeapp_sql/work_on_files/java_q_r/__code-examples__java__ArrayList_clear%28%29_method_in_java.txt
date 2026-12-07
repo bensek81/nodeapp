@@ -1,0 +1,2 @@
+__code-examples__java__ArrayList_clear%28%29_method_in_java__?
+import java.util.ArrayList; public class ArrayListClearMethodExample {    public static void main(String[] args)    {       ArrayList&lt;Integer&gt; al = new ArrayList&lt;Integer&gt;(4);       al.add(9);       al.add(3);       al.add(5);       al.add(1);       System.out.println(&quot;ArrayList before clear() method: &quot; + al);       al.clear();       System.out.println(&quot;ArrayList after clear() method: &quot; + al);    } }

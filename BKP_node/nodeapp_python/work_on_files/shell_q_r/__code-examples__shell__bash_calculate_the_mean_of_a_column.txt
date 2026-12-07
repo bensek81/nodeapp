@@ -1,0 +1,2 @@
+__code-examples__shell__bash_calculate_the_mean_of_a_column__?
+# Example usage: awk 'BEGIN{s=0;}{s=s+$1;}END{print s/NR;}' input_file # Mean of column 1 # Change the 1 to the number of the column for which you want the mean

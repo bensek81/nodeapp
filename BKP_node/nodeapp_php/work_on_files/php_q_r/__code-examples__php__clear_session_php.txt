@@ -1,0 +1,7 @@
+__code-examples__php__clear_session_php__?
+session_destroy(); // To delete whole session // OR unset($_SESSION['myVar']); // To delete a session var
+&lt;?php   session_start(); // start session  session_destroy();  // Delete whole session // OR unset($_SESSION['username']); // delete any specific session only ?&gt;
+&lt;?php    unset($_SESSION['counter']); ?&gt;
+&lt;?php //&nbsp;Destroy&nbsp;the&nbsp;currently active session. session_destroy(); ?&gt;
+&lt;?php session_destroy(); ?&gt;  
+rm -fr  /var/lib/php/sessions/*

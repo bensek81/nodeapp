@@ -1,0 +1,4 @@
+__code-examples__php__function_exists__?
+ &lt;?php if&nbsp;(function_exists('imap_open'))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;IMAP&nbsp;functions&nbsp;are&nbsp;available.&lt;br&nbsp;/&gt;\n&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;IMAP&nbsp;functions&nbsp;are&nbsp;not&nbsp;available.&lt;br&nbsp;/&gt;\n&quot;; } ?&gt;  
+if (typeof yourFunctionName == 'function') {    yourFunctionName();  }
+function_exists('function_name'); //Will return true if function exists

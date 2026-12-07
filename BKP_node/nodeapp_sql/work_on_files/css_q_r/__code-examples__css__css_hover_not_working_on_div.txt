@@ -1,0 +1,2 @@
+__code-examples__css__css_hover_not_working_on_div__?
+/*there can be instances where the class or the id was not set well  Make sure that you have your css link well set, e.g; */ /*.class  if you used class=&quot;class&quot; */ /*#class  if you use id=&quot;class&quot;*/  .class{   background-color: blue; } .class:hover{   background-color: red; }  /* OR */  #class{   background-color: blue; }  #class:hover{   background-color: red; } 

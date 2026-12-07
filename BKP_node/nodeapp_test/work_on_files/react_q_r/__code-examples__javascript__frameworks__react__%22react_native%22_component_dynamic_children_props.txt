@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__%22react_native%22_component_dynamic_children_props__?
+const the_children = () => (<Text>Hello</Text>)
+...
+<Component children={the_children}></Component>
+...
+export const Component = ({ children }) => {
+    return (
+        <View> {!!children && children()} </View>
+    );
+};

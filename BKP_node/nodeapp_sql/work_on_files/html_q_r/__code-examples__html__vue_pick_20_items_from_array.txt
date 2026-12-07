@@ -1,0 +1,2 @@
+__code-examples__html__vue_pick_20_items_from_array__?
+&lt;div v-if=&quot;showLess&quot;&gt;   &lt;div v-for=&quot;value in array.slice(0, 20)&quot;&gt;&lt;/div&gt; &lt;/div&gt;  &lt;div v-else&gt;    &lt;div v-for=&quot;value in array&quot;&gt;&lt;/div&gt; &lt;/div&gt;  &lt;button @click=&quot;showLess = false&quot;&gt;&lt;/button&gt; 

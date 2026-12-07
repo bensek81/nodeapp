@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_use_group_concat_in_sql_server__?
+SELECT STRING_AGG(column_name, ',') AS Result FROM table_name

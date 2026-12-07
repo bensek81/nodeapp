@@ -1,0 +1,2 @@
+__code-examples__sql__How_do_I_insert_a_blob_in_SQL%3F__?
+create table a(id integer, item blob); insert into a values(3, FILE_READ('file.dat')); 

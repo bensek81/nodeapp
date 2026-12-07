@@ -1,0 +1,2 @@
+__code-examples__shell__macbook_Couldn%27t_connect_to_Docker_daemon_-_you_might_need_to_run_%60docker-machine_start_default%60__?
+$ docker-machine restart default $ eval $(docker-machine env default) // Apparently you need to run the eval $(docker-machine env default) every time you run the quick start terminal.

@@ -1,0 +1,3 @@
+__code-examples__java__java_for_map__?
+Map&lt;String, String&gt; map = new HashMap&lt;&gt;();  for(Entry&lt;String, String&gt; entry:map.entrySet()) {   System.out.println(&quot;key: &quot;+entry.getKey()+&quot; value: &quot;+entry.getValue()); }
+//traditional way (long) for(map&lt;string,int&gt;::iterator it=m.begin(); it!=m.end(); ++it) 	if(it-&gt;second)cout&lt;&lt;it-&gt;first&lt;&lt;&quot; &quot;; //easy way(short) just works with c++11 or later versions for(auto &amp;x:m) 	if(x.second)cout&lt;&lt;x.first&lt;&lt;&quot; &quot;; //condition is just an example of use

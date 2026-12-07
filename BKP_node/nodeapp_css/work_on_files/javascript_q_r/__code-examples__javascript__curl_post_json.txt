@@ -1,0 +1,7 @@
+__code-examples__javascript__curl_post_json__?
+$ch = curl_init( $url ); # Setup request to send json via POST. $payload = json_encode( array( &quot;customer&quot;=&gt; $data ) ); curl_setopt( $ch, CURLOPT_POSTFIELDS, $payload ); curl_setopt( $ch, CURLOPT_HTTPHEADER, array('Content-Type:application/json')); # Return response instead of printing. curl_setopt( $ch, CURLOPT_RETURNTRANSFER, true ); # Send request. $result = curl_exec($ch); curl_close($ch);
+curl -X POST -H &quot;Content-Type: application/json&quot; \  -d '{&quot;username&quot;:&quot;abc&quot;,&quot;password&quot;:&quot;abc&quot;}' \  https://api.example.com/v2/login 
+# dont forget the content type, else it will throw an error  curl -X POST -H &quot;Content-Type: application/json&quot; \  -d '{&quot;username&quot;:&quot;abc&quot;,&quot;password&quot;:&quot;abc&quot;}' \  https://api.example.com/v2/login
+curl&nbsp;-d&nbsp;&quot;user=user1&amp;pass=abcd&quot;&nbsp;-X&nbsp;POST&nbsp;https://example.com/login
+curl -H &quot;Accept: application/json&quot; -H &quot;Content-type: application/json&quot; -X POST -d '{&quot;id&quot;:100}' http://localhost/api/postJsonReader.do
+curl -X POST -H &quot;Content-Type: application/json&quot; -d @../data/cats.json http://localhost:8080/mSfvMwNAfj 

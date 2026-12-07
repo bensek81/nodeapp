@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__multidimensional_array_push_in_jquery__?
+var ItemArray = [];
+ItemArray.push({
+    RoomName : 'RoomName', 
+    Item : []
+});
+
+ItemArray[0].Item.push("New Item");
+
+console.log(ItemArray);

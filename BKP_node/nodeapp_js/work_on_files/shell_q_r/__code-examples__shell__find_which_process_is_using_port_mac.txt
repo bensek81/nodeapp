@@ -1,0 +1,4 @@
+__code-examples__shell__find_which_process_is_using_port_mac__?
+sudo lsof -i tcp:3000  
+ lsof -i tcp:3000  
+sudo lsof -i tcp:3001

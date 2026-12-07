@@ -1,0 +1,2 @@
+__code-examples__python__connect_with_pyodbc_with_statement__?
+with pyodbc.connect(conx_string) as conx:     cursor = conx.cursor()     cursor.execute(query)     data = cursor.fetchall()     

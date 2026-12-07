@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_change_image_src__?
+//change image src with jquery  $(&quot;#myImageID&quot;).attr(&quot;src&quot;,&quot;images/my_other_image.png&quot;);    //change image src plain javascript  document.getElementById('myImageID').src=&quot;images/my_other_image.png&quot;;  
+$(document).ready(function () {     $('img').click(function(){         $(this).attr('src','images/download.jpeg')       }) })
+$(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;);
+// https://codepen.io/kman/pen/dXjpoX // Stockphotos JS  $(document).ready(function(){   var flag = 0;     $(&quot;button#changeSize&quot;).click(function(){     if(flag == 0) {       $(&quot;#dummyimage&quot;).attr(&quot;src&quot;,&quot;http://dummyimage.com/350x155/&quot;);       flag = 1;     }     else if(flag == 1) {       $(&quot;#dummyimage&quot;).attr(&quot;src&quot;,&quot;http://dummyimage.com/450x255/&quot;);       flag = 0;     }   }); });
+&lt;img id=&quot;my_image&quot; src=&quot;first.jpg&quot;/&gt; &lt;script&gt; //Then you can change the src of your image with jQuery like this: $(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;); &lt;/script&gt;
+$(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;); 

@@ -1,0 +1,2 @@
+__code-examples__java__counter_in_java__?
+HashMap&lt;String, MutableInteger&gt; efficientCounter = new HashMap&lt;String, MutableInteger&gt;(); &nbsp; for (String a : sArr) { 	MutableInteger initValue = new MutableInteger(1); 	MutableInteger oldValue = efficientCounter.put(a, initValue); &nbsp; 	if(oldValue != null){ 		initValue.set(oldValue.get() + 1); 	} }

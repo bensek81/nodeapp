@@ -1,0 +1,4 @@
+__code-examples__python__pandas_replace_values_in_column_based_on_condition__?
+In [41]: df.loc[df['First Season'] &gt; 1990, 'First Season'] = 1 df  Out[41]:                  Team  First Season  Total Games 0      Dallas Cowboys          1960          894 1       Chicago Bears          1920         1357 2   Green Bay Packers          1921         1339 3      Miami Dolphins          1966          792 4    Baltimore Ravens             1          326 5  San Franciso 49ers          1950         1003
+df.loc[df['employrate'] &gt; 70, 'employrate'] = 7
+df.loc[df['First Season'] &gt; 1990, 'First Season'] = 1 

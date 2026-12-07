@@ -1,0 +1,3 @@
+__code-examples__html__reactive_forms_radio_button__?
+&lt;form [formGroup]=&quot;form&quot;&gt;    &lt;label&gt;      &lt;input type=&quot;radio&quot; value=&quot;Male&quot; formControlName=&quot;gender&quot;&gt;        &lt;span&gt;male&lt;/span&gt;    &lt;/label&gt;    &lt;label&gt;      &lt;input type=&quot;radio&quot; value=&quot;Female&quot; formControlName=&quot;gender&quot;&gt;        &lt;span&gt;female&lt;/span&gt;    &lt;/label&gt; &lt;/form&gt; 
+  form: FormGroup;   constructor(fb: FormBuilder) {     this.name = 'Angular2'     this.form = fb.group({       gender: ['', Validators.required]     });   } 

@@ -1,0 +1,4 @@
+__code-examples__php__redirect_from_index.php__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt;
+RewriteCond %{REQUEST_URI} /index.php RewriteRule ^(.*)$ http://site.ru/ [R=301,L] 

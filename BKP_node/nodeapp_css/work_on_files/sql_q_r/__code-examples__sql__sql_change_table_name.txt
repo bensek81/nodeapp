@@ -1,0 +1,7 @@
+__code-examples__sql__sql_change_table_name__?
+ALTER TABLE STUDENTS   RENAME TO ARTISTS;  
+USE AdventureWorks2012;    GO   EXEC sp_rename 'Sales.SalesTerritory', 'SalesTerr';   
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;
+ALTER TABLE table_name CHANGE COLUMN old_name TO new_name; 
+ALTER TABLE `Table Name` MODIFY COLUMN `Column Name` Datatype(Size);
+ALTER TABLE exampletable RENAME TO new_table_name;

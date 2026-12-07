@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__kendo-react-ui_grid_toggle_checkbox__?
+   const data = this.state.data.map(item=>{         
+        if(item.ProductID === event.dataItem.ProductID){
+            item.selected = !event.dataItem.selected;
+            return item;
+        }
+       item.selected = false;
+        return item;
+    });

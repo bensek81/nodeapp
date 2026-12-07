@@ -1,0 +1,2 @@
+__code-examples__python__python_convert_a_string_of_tuples_to_a_tuple_of_tuples__?
+# Basic syntax: import ast ast.literal_eval(your_string)  # Example usage: # Say you want to convert a string like: '(0,0,0), (0,0,1), (1,1,0)' # or like '((0,0,0), (0,0,1), (1,1,0))' # to a tuple of tuples like: ((0,0,0), (0,0,1), (1,1,0))  # Import the Abstract Syntax Trees package: import ast your_string = '(0,0,0), (0,0,1), (1,1,0)'  # Convert to tuple of tuples: your_tuple = ast.literal_eval(your_string) print(your_tuple) --&gt; ((0,0,0), (0,0,1), (1,1,0))

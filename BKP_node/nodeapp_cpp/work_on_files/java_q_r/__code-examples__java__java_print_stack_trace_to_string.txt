@@ -1,0 +1,2 @@
+__code-examples__java__java_print_stack_trace_to_string__?
+StringWriter sw = new StringWriter(); e.printStackTrace(new PrintWriter(sw)); String exceptionAsString = sw.toString(); 

@@ -1,0 +1,7 @@
+__code-examples__javascript__set_port_nextjs__?
+&quot;scripts&quot;: {     &quot;dev&quot;: &quot;next dev -p 8080&quot;, // for dev      &quot;start&quot;: &quot;next start -p 8080&quot; // for prod },
+ &quot;scripts&quot;: {         &quot;dev&quot;: &quot;next -p 8080&quot;  },
+&quot;dev&quot;: &quot;next dev -p 3001&quot;
+npm run dev -- -p 3005
+how to change port in next js
+scripts: { &quot;dev&quot;: &quot;next -p 8000&quot; }

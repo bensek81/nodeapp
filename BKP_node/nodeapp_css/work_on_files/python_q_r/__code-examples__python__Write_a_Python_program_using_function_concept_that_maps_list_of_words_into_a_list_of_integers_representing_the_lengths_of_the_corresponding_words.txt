@@ -1,0 +1,2 @@
+__code-examples__python__Write_a_Python_program_using_function_concept_that_maps_list_of_words_into_a_list_of_integers_representing_the_lengths_of_the_corresponding_words__?
+listOfWords = input('List of Word: ').split()  listOfInts = []   for i in range(len(listOfWords)):     listOfInts.append(len(listOfWords[i]))       print (&quot;List of wordlength:&quot;+str(listOfInts))

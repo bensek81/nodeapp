@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_add_proxy__?
+-- Grants proxy connection to OTHER_SCHEMA for MY_USER. -- Connexion User: MY_USER[OTHER_SCHEMA] ALTER USER OTHER_SCHEMA GRANT CONNECT THROUGH MY_USER;

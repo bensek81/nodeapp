@@ -1,0 +1,4 @@
+__code-examples__shell__update_composer_on_windows__?
+composer self-update
+php composer.phar self-update
+ To update composer command just find location of composer.phar and update as:  where composer 	#Retrieves you location of your composer.phar  cd path_to_composer.phar #Move to directory with composer.phar  php composer.phar self-update	#Update your composer

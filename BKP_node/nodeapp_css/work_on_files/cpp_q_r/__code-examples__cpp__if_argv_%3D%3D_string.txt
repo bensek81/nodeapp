@@ -1,0 +1,2 @@
+__code-examples__cpp__if_argv_%3D%3D_string__?
+int main(int argc, char * argv[]) {    if (argv[1] == &quot;yes&quot;); // Wrong, compares two pointers   if (strcmp(argv[1], &quot;yes&quot;) == 0); // This compares what the pointers point to   if (std::string(argv[1]) == &quot;yes&quot;); // Works fine   if (argv[1] == std::string(&quot;yes&quot;)); // Works fine    // Easy-mode       std::vector&lt;std::string&gt; args(argv, argv+argc);   for (size_t i = 1; i &lt; args.size(); ++i) {       if (args[i] == &quot;yes&quot;) {           // do something       }   }  }

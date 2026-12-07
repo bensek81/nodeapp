@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_on_input__?
+$('input[name=&quot;noofppl&quot;]').keyup(function(){   console.log($(this).val()); });
+$(&quot;#someDiv&quot;).bind(&quot;DOMSubtreeModified&quot;, function() {     alert(&quot;tree changed&quot;); });
+$('input').on('input propertychange', ()=&gt;{});
+$(&quot;#textInput&quot;).val() // To get value of element textInput
+// On element change. $('mydiv').bind('DOMSubtreeModified', function () {   console.log('changed'); });
+$(&quot;.formData&quot;).val(&quot;valuesgoeshere&quot;)

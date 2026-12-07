@@ -1,0 +1,2 @@
+__code-examples__sql__base64_encode_sql_server__?
+--String to Base64 SELECT CAST('string' as varbinary(max)) FOR XML PATH(''), BINARY BASE64  --Base64 to String SELECT CAST( CAST( 'c3RyaW5n' as XML ).value('.','varbinary(max)') AS varchar(max) )

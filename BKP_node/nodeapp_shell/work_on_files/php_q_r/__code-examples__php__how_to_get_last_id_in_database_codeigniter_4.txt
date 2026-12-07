@@ -1,0 +1,4 @@
+__code-examples__php__how_to_get_last_id_in_database_codeigniter_4__?
+function add_post($post_data){    $this-&gt;db-&gt;insert('posts', $post_data);    $insert_id = $this-&gt;db-&gt;insert_id();     return  $insert_id; }
+   $this-&gt;db-&gt;insert('posts', $post_data);    $insert_id = $this-&gt;db-&gt;insert_id();    return  $insert_id;
+  $db = db_connect();   $query = $db-&gt;query(&quot;SELECT * FROM users ORDER BY id DESC LIMIT 1&quot;);   $result = $query-&gt;getRow();

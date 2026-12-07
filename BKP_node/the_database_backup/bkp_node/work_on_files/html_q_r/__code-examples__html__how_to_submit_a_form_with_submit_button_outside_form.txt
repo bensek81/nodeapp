@@ -1,0 +1,2 @@
+__code-examples__html__how_to_submit_a_form_with_submit_button_outside_form__?
+&lt;div&gt;   &lt;form id=&quot;my-form&quot;&gt;     &lt;label for=&quot;name&quot;&gt;Name:&lt;/label&gt;     &lt;input type=&quot;text&quot; name=&quot;name&quot;&gt;&lt;/input&gt;   &lt;/form&gt;    &lt;!-- ... --&gt;    &lt;button type=&quot;submit&quot; form=&quot;my-form&quot;&gt;Submit&lt;/button&gt; &lt;/div&gt;

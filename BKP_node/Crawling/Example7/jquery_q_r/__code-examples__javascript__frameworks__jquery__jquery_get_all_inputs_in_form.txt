@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_all_inputs_in_form__?
+$("form").submit(function(){ return validateForm($(this)) });
+function validateForm(form){
+var retVal = true;
+var re;
+$.each(form.serializeArray(), function(i, field) {
+  var input = $('input[name='+field.name+']');
+  field.value = $.trim(field.value);
+  switch(field.name){
+    case "name" :
+        and another cases...
+      }
+    })
+ }

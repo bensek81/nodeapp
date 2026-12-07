@@ -1,0 +1,2 @@
+__code-examples__javascript__nodejs_get_response_time__?
+request.get({   url : 'http://example.com',   time : true },function(err, response){   console.log('Request time in ms', response.elapsedTime); });

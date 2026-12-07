@@ -1,0 +1,2 @@
+__code-examples__cpp__cin.fail%28%29__?
+#include &lt;iostream&gt; using namespace std;  int main() {     int number;     do{         cin &gt;&gt; number;         if(cin.fail())             cout &lt;&lt; &quot;Not a number &quot; &lt;&lt; endl;     }while(!cin.fail());     cout &lt;&lt; &quot;number is &quot; &lt;&lt; number &lt;&lt; endl;     system(&quot;pause&quot;);     return 0; }

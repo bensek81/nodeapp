@@ -1,0 +1,2 @@
+__code-examples__sql__copying_query_result_to_excel__?
+COPY (SELECT * FROM tracks WHERE genre_id = 6) TO '/Users/dave/Downloads/blues_tracks.csv' DELIMITER ',' CSV HEADER;

@@ -1,0 +1,2 @@
+__code-examples__java__euclids_algoritm_java_gcd__?
+//Calculating GCD with euclid's algorithm using recursion  public static int calcGCD(int num1, int num2) { 		if (num2 == 0) { 			return num1; 		} else { 			return calcGCD(num2, num1 % num2); 		} 	}

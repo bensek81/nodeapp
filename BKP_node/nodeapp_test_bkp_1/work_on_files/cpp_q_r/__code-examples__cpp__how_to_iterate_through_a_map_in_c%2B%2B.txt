@@ -1,0 +1,3 @@
+__code-examples__cpp__how_to_iterate_through_a_map_in_c%2B%2B__?
+//traditional way (long) for(map&lt;string,int&gt;::iterator it=m.begin(); it!=m.end(); ++it) 	if(it-&gt;second)cout&lt;&lt;it-&gt;first&lt;&lt;&quot; &quot;; //easy way(short) just works with c++11 or later versions for(auto &amp;x:m) 	if(x.second)cout&lt;&lt;x.first&lt;&lt;&quot; &quot;; //condition is just an example of use 
+//Since c++17 for (auto&amp; [key, value]: myMap) {     cout &lt;&lt; key &lt;&lt; &quot; has value &quot; &lt;&lt; value &lt;&lt; endl; } //Since c++11 for (auto&amp; kv : myMap) {     cout &lt;&lt; kv.first &lt;&lt; &quot; has value &quot; &lt;&lt; kv.second &lt;&lt; endl; }

@@ -1,0 +1,2 @@
+__code-examples__shell__ssh_into_ec2_from_ubuntu__?
+sudo chmod 400 ec2.pem ssh -i ec2.pem ubuntu@ec2-23-22-122-111.compute-1.amazonaws.com

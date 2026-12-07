@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_date_first_day_of_current_month__?
+var date = new Date(); var firstDay = new Date(date.getFullYear(), date.getMonth(), 1); var lastDay = new Date(date.getFullYear(), date.getMonth() + 1, 0); 

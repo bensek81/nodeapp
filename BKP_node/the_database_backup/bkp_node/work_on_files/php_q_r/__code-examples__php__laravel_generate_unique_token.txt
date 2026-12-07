@@ -1,0 +1,3 @@
+__code-examples__php__laravel_generate_unique_token__?
+use Illuminate\Support\Str;  public function yourFunction(){  $var = Str::random(32);   dd($var); }
+do {     $token_id = makeRandomToken();     $token_key = makeRandomTokenKey(); } while (User::where(&quot;token_id&quot;, &quot;=&quot;, $token_id)-&gt;where(&quot;token_key&quot;, &quot;=&quot;, $token_key)-&gt;first() instanceof User);

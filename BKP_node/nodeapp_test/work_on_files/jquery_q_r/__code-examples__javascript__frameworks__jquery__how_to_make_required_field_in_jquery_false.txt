@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_make_required_field_in_jquery_false__?
+if(val == 'other')
+{
+  $('#amount1').show().prop('required','true');
+}
+else
+{
+  $('#amount1').hide().removeAttr('required');   
+}__code-examples__javascript__frameworks__jquery__how_to_make_required_field_in_jquery_false__?
+making required false with js
+$('#amount1').show().prop('required','true');

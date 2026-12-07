@@ -1,0 +1,38 @@
+__code-examples__javascript__frameworks__react__how_to_display_text_one_after_one_from_an_array_with_2_seconds_delay_in_react__?
+import React from "react";
+import ReactDOM from "react-dom";
+
+import "./styles.css";
+
+const messages = ["fetching from sources...", "loading account..."];
+
+const Loader = props => {
+  const { messages } = props;
+  // Default to the first message passed
+  const [messageIndex, setMessageIndex] = React.useState(0);
+
+  React.useEffect(() => {
+    // Move on to the next message every `n` milliseconds
+    let timeout;
+    if (messageIndex < messages.length - 1) {
+      timeout = setTimeout(() => setMessageIndex(messageIndex + 1), 1000);
+    }
+
+    return () => {
+      clearTimeout(timeout);
+    };
+  }, [messages, messageIndex]);
+
+  return <div>{messages[messageIndex]}</div>;
+};
+
+function App() {
+  return (
+    <div className="App">
+      <Loader messages={messages} />
+    </div>
+  );
+}
+
+const rootElement = document.getElementById("root");
+ReactDOM.render(<App />, rootElement);

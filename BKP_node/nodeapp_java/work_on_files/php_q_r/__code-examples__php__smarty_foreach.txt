@@ -1,0 +1,3 @@
+__code-examples__php__smarty_foreach__?
+{foreach from=$myArray item=foo}     &lt;li&gt;{$foo}&lt;/li&gt; {/foreach}  OR  {foreach $aZoneRecord as $aZoneRecordKey =&gt; $aZoneRecordVal}{/foreach}
+{*Array of items*} {foreach from=$myArray item=foo}     &lt;li&gt;{$foo}&lt;/li&gt; {/foreach}  {*Key value array*} {foreach from=$myArray key=k item=v}    &lt;li&gt;{$k}: {$v}&lt;/li&gt; {/foreach}

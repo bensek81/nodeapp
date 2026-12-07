@@ -1,0 +1,2 @@
+__code-examples__php__parse_data_from_xml_CDATA_php__?
+$xml_file_data = json_decode(json_encode(simplexml_load_string($xml, 'SimpleXMLElement', LIBXML_NOCDATA),true), true);

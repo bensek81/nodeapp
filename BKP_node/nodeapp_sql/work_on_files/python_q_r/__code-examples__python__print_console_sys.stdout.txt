@@ -1,0 +1,2 @@
+__code-examples__python__print_console_sys.stdout__?
+sys.stdout = open(&quot;test.txt&quot;, &quot;w&quot;)  print(&quot;Hello World&quot;)  sys.stdout.close() # TEST.TXT: # Hello World

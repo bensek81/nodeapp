@@ -1,0 +1,2 @@
+__code-examples__cpp__vector_erase_not_working_c%2B%2B__?
+for (int i = 0; i &lt; numbers.size(); i++){     if (numbers[i] == 1){         numbers.erase(numbers.begin() + i);         i--;     } }

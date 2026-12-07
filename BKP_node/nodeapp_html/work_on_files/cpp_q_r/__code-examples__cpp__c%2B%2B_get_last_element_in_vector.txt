@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_last_element_in_vector__?
+vector&lt;int&gt; vec; vec.push_back(0); vec.push_back(1); int last_element = vec.back(); int also_last_element = vec[vec.size() - 1]; 
+#include &lt;iostream&gt; #include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myvector;      //add 2 to the back   myvector.push_back(2);      std::cout &lt;&lt; myvector.back() &lt;&lt; std::endl; //this will print 2      myvector.push_back(46);   std::cout &lt;&lt; myvector.back() &lt;&lt; std::endl; //prints 46      return 0;    }  /*Output 2 46 */
+std::v.back()

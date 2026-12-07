@@ -1,0 +1,2 @@
+__code-examples__php__laravel_8_%24request-%3Eintersect_not_working__?
+//Instead of this... $request-&gt;intersect(['name','description']);  //Try this... $request-&gt;only('name','description');

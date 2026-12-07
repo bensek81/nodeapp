@@ -1,0 +1,7 @@
+__code-examples__css__css_hover_change_another_element__?
+#a:hover + #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt;
+// If the cube is directly inside the container: #container:hover &gt; #cube { background-color: yellow; }  // If cube is next to (after containers closing tag) the container: #container:hover + #cube { background-color: yellow; }  // If the cube is somewhere inside the container: #container:hover #cube { background-color: yellow; }  // If the cube is a sibling of the container: #container:hover ~ #cube { background-color: yellow; }
+.showme {   display: none; }  .showhim:hover .showme {   display: block; }   &lt;div class=&quot;showhim&quot;&gt;HOVER ME   &lt;div class=&quot;showme&quot;&gt;hai&lt;/div&gt; &lt;/div&gt;
+#a:hover ~ #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt; 
+#container:hover &gt; #cube { background-color: yellow; }
+#a:hover + #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt; 

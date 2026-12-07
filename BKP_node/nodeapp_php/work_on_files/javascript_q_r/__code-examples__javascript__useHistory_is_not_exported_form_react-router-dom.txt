@@ -1,0 +1,2 @@
+__code-examples__javascript__useHistory_is_not_exported_form_react-router-dom__?
+In react-router-dom version 6  useHistory() is replaced by useNavigate() ;  import {useNavigate} from 'react-router-dom'; const navigate = useNavigate(); navigate('/home') 

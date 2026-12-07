@@ -1,0 +1,3 @@
+__code-examples__shell__cmd_unzip_windows__?
+# Unzip files of the current directory calling the Powershell powershell -Command &quot;Get-ChildItem . -Filter *.zip | Expand-Archive -DestinationPath . -Force&quot;
+echo unzi started powershell -Command &quot;Expand-Archive -Path advanced-systemcare-setup.zip -DestinationPath $env:USERPROFILE\Desktop&quot; echo done pause

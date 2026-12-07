@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__strpad_jquery__?
+function pad (str, max) {
+  str = str.toString();
+  return str.length < max ? pad("0" + str, max) : str;
+}
+
+pad("3", 3);    // => "003"
+pad("123", 5);  // => "00123"
+pad("1234", 2); // => "1234"

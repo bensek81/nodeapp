@@ -1,0 +1,5 @@
+__code-examples__java__java_decimalformat__?
+import java.text.DecimalFormat;
+&nbsp; package org.arpit.java2blog; &nbsp; public class StringFromatformatDouble { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double d = 2.456534; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;Double upto 2 decimal places: &quot;+String.format(&quot;%.2f&quot;,d)); &nbsp;&nbsp;&nbsp;&nbsp;} } &nbsp; 
+String pattern = &quot;###,###.###&quot;; DecimalFormat decimalFormat = new DecimalFormat(pattern); 
+printf(%.2f);

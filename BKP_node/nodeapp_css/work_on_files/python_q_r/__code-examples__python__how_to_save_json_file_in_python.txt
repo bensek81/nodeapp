@@ -1,0 +1,7 @@
+__code-examples__python__how_to_save_json_file_in_python__?
+with open('output.json', 'w') as outfile:     json.dump(data, outfile)
+with open('data.txt', 'w') as outfile:     json.dump(data, outfile)
+import json  data = {} data['people'] = [] data['people'].append({     'name': 'Scott',     'website': 'stackabuse.com',     'from': 'Nebraska' }) data['people'].append({     'name': 'Larry',     'website': 'google.com',     'from': 'Michigan' }) data['people'].append({     'name': 'Tim',     'website': 'apple.com',     'from': 'Alabama' })  with open('data.txt', 'w') as outfile:     json.dump(data, outfile) 
+import json  data = {}  with open('data.txt', 'w') as outfile:     json.dump(data, outfile) 
+import json  with open('data.txt') as json_file:     data = json.load(json_file)     for p in data['people']:         print('Name: ' + p['name'])         print('Website: ' + p['website'])         print('From: ' + p['from'])         print('') 
+# to write on file # data_dict is a dictionary  import json          with open('data.json', 'w') as f: 	json.dump(data_dict, f)

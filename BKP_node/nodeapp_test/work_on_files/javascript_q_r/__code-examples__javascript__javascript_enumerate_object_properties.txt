@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_enumerate_object_properties__?
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }

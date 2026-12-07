@@ -1,0 +1,5 @@
+__code-examples__php__php_artisan_serve__?
+The full command works like this:  php artisan serve --host=&lt;host IP address&gt; --port=&lt;port to use&gt;  php artisan serve --host=127.0.0.1 --port=8080
+// run laravel project  php artisan serve --port=&quot;port&quot; --host=&quot;host&quot;
+php artisan serve   // The original answer is:   /*    The full command works like this:  php artisan serve --host=&lt;host IP address&gt; --port=&lt;port to use&gt;  php artisan serve --host=127.0.0.1 --port=8080   */
+if your laravel application running in server/hosting,  just change DocumentRoot pointing to /path/to/your-laravel-app/public

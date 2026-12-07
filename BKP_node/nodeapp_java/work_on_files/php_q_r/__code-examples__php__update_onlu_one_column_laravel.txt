@@ -1,0 +1,2 @@
+__code-examples__php__update_onlu_one_column_laravel__?
+Page::where('id', $id)-&gt;update(array('image' =&gt; 'asdasd'));  // -----or-----  $page = Page::findOrFail($id); // Make sure you've got the Page model if($page) {     $page-&gt;image = 'imagepath';     $page-&gt;save(); } 

@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+$( "SELECTOR" ).attr( "checked" )  // Returns ‘true’ if present on the element, returns undefined if not present
+$( "SELECTOR" ).prop( "checked" ) // Returns true if checked, false if unchecked.
+$( "SELECTOR" ).is( ":checked" ) // Returns true if checked, false if unchecked.__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+if ($('#check_id').is(":checked"))
+{
+  // it is checked
+}__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+//jQuery 1.6+ use:
+$('.checkboxClass').prop('checked', true);
+//jQuery 1.5.x and below use:
+$('.checkboxClass').attr('checked', true);__code-examples__javascript__frameworks__jquery__checkbox_jquery_checked__?
+var isExpanded = $(this).attr('checked') == "checked";

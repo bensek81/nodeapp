@@ -1,0 +1,2 @@
+__code-examples__css__deep_selector__?
+&lt;style scoped&gt; .a &gt;&gt;&gt; .b { /* ... */ } /* will be rendered as */ .a[data-v-f3f3eg9] .b { /* ... */ } &lt;/style&gt;  &lt;style scoped&gt; .a::v-deep .b { /* ... */ } &lt;/style&gt;  &lt;style scoped&gt; .a /deep/ .b { /* ... */ } &lt;/style&gt;

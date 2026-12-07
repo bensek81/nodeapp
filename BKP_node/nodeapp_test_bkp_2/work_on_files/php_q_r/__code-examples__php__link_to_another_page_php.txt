@@ -1,0 +1,3 @@
+__code-examples__php__link_to_another_page_php__?
+echo ' &lt;a href=&quot;index1.php&quot;&gt;page1&lt;/a&gt;'; echo '&lt;a href=&quot;page2.php&quot;&gt;page2&lt;/a&gt;';
+header(&quot;Location: https://example.com&quot;);  

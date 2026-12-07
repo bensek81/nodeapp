@@ -1,0 +1,2 @@
+__code-examples__php__php_mail_success_message__?
+if(mail($ToEmail, $EmailSubject, $MESSAGE_BODY, $mailheader))       {       echo &quot;&lt;script&gt;document.location.href='contact.php'&lt;/script&gt;&quot;;       }       else       {       echo &quot;&lt;script&gt;alert('Mail was not sent. Please try again later');&lt;/script&gt;&quot;;       }      }

@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_array_includes_another_array__?
+const array1= [&quot;cheese&quot;, &quot;dough&quot;, &quot;sauce&quot;, &quot;pepperoni&quot;] const array2= [&quot;mozzarella&quot;, &quot;peppers&quot;, &quot;chicken&quot;, &quot;cheese&quot;]  const isIncluded =  array1.some(value =&gt; array2.includes(value)) // true  const values = array1.filter(value =&gt; array2.includes(value)) // &quot;cheese&quot;
+const found = arr1.some(r=&gt; arr2.includes(r))
+const found = arr1.some(r=&gt; arr2.includes(r)) 
+const found = arr1.some(r=&gt; arr2.indexOf(r) &gt;= 0) 

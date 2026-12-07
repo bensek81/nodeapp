@@ -1,0 +1,7 @@
+__code-examples__shell__docker_remove_all_image__?
+docker rmi -f $(docker images -a -q) 
+# List all containers (only IDs) docker ps -aq # Stop all running containers docker stop $(docker ps -aq) # Remove all containers docker rm $(docker ps -aq) # Remove all images docker rmi $(docker images -q)
+docker rmi $(docker images -a -q) 
+docker container rm $(docker container ls -aq)
+# Use this to delete everything: docker system prune -a --volumes  # remove containers created between now upto 4hrs back docker container prune --filter &quot;until=4h&quot;  # remove images created between now upto 4hrs back docker image prune --filter &quot;until=4h&quot;
+docker system prune -a --volumes

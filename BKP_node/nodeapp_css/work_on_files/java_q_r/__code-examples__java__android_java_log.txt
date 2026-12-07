@@ -1,0 +1,5 @@
+__code-examples__java__android_java_log__?
+Log.e(String, String); //(error) Log.w(String, String); //(warning) Log.i(String, String); //(information) Log.d(String, String); //(debug) Log.v(String, String); //(verbose) Log.println(Log.ASSERT,&quot;TAG&quot;,&quot;Msg&quot;) //You should choose assert from logcat 
+Button: Log.i(&quot;Info&quot;, &quot;Example of info (like Button Pressed)&quot;); Plain Text: Log.i(&quot;Username&quot;, usernameEditText.getText().toString());
+import android.util.Log; Log.d(&quot;tagString&quot;, &quot;messageString&quot;);
+Log.i(&quot;The place or function from where log is made&quot;,&quot;The log text to show&quot;);

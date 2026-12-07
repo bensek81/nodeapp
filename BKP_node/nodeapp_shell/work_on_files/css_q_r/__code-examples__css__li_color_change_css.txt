@@ -1,0 +1,6 @@
+__code-examples__css__li_color_change_css__?
+li::before {content: &quot;&bull;&quot;; color: red;   display: inline-block; width: 1em;   margin-left: -1em} 
+ul { &nbsp; list-style: none; /* Remove default bullets */ }  ul li::before { &nbsp;    content: &quot;\2022&quot;;&nbsp; /* Add content: \2022 is the CSS Code/unicode for a    bullet */ &nbsp; color: red; /* Change the color */ &nbsp; font-weight:    bold; /* If you want it to be bold */ &nbsp; display: inline-block; /*    Needed to add space between the bullet and the text */  &nbsp; width: 1em;    /* Also needed for space (tweak if needed) */ &nbsp; margin-left: -1em; /*    Also needed for space (tweak if needed) */ }
+/* li only changes its bullets color, if you want to change the text, you must use the 'a' tag after the li */ li a{     color: white; }
+li::before {content: counter(li); color: red;   display: inline-block; width: 1em;   margin-left: -1em} 
+h1&gt;Todos&lt;/h1&gt; &lt;style&gt;      &lt;/style&gt; &lt;ul&gt;  &lt;li class=&quot;done&quot;&gt;Walk Chickens&lt;/li&gt;   &lt;li&gt;Clean Out Coop&lt;/li&gt;   &lt;li class=&quot;done&quot;&gt;Collect Chicken Eggs&lt;/li&gt;   &lt;li&gt;Incubate Chicken Eggs&lt;/li&gt;   &lt;li&gt;Hatch New Chickens!&lt;/li&gt; &lt;/ul&gt; &lt;button id=&quot;clear&quot;&gt;Clear List&lt;/button&gt; &lt;button&gt;Add Todo&lt;/button&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__useeffect_umnount__?
+  useEffect(() =&gt; {     return () =&gt; {       console.log(&quot;cleaned up&quot;);     };   }, []);

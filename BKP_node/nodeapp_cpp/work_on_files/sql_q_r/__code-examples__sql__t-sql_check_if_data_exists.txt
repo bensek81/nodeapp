@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_check_if_data_exists__?
+if exists(select 1 from INFORMATION_SCHEMA.TABLES T                where T.TABLE_NAME = 'Bookings')  begin     drop table Bookings end GO  create table Bookings(   FlightID    int identity(1, 1) primary key,   TicketsMax    int not null,   TicketsBooked int not null ) GO  insert  Bookings(TicketsMax, TicketsBooked) select 1, 0 insert  Bookings(TicketsMax, TicketsBooked) select 2, 2 insert  Bookings(TicketsMax, TicketsBooked) select 3, 1 GO  select * from Bookings

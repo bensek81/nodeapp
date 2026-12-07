@@ -1,0 +1,7 @@
+__code-examples__java__replace_character_in_string_java__?
+String s = &quot;new String&quot;; String replaced = s.replace(&quot;new&quot;,&quot;Test&quot;); 							  ^		 ^                              old    new char
+public static void main(String args[]){   String s1=&quot;my name is khan my name is java&quot;;   String replaceString=s1.replace(&quot;is&quot;,&quot;was&quot;);//replaces all occurrences of &quot;is&quot; to &quot;was&quot;   System.out.println(replaceString);   }}   
+String str = in.nextLine();	//Original String char cr = in.next().charAt(0); // character to replace int index = in.nextInt();	// Index where replaced str = str.substring(0, index) + cr + str.substring(index + 1);// modified string 
+// We want to replace every # with a 8 String larry = &quot;Larry is # years old&quot;; String newString = larry.replace(&quot;#&quot;, &quot;8&quot;);
+String str = &quot;..............................&quot;;           int index = 5;             char ch = '|';            StringBuilder string = new StringBuilder(str);          string.setCharAt(index, ch);           System.out.println(string); 
+public class JavaExample{    public static void main(String args[]){ 	String str = new String(&quot;Site is BeginnersBook.com&quot;);  	System.out.print(&quot;String after replacing com with net :&quot; ); 	System.out.println(str.replaceFirst(&quot;com&quot;, &quot;net&quot;));  	System.out.print(&quot;String after replacing Site name:&quot; ); 	System.out.println(str.replaceFirst(&quot;Beginners(.*)&quot;, &quot;XYZ.com&quot;));    } }

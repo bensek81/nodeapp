@@ -1,0 +1,5 @@
+__code-examples__php__php_ip__?
+$ip = $_SERVER['REMOTE_ADDR'];
+$clientIPAddress=$_SERVER['REMOTE_ADDR']; 
+// Function to get the client IP address function get_client_ip() {     $ipaddress = '';     if (getenv('HTTP_CLIENT_IP'))         $ipaddress = getenv('HTTP_CLIENT_IP');     else if(getenv('HTTP_X_FORWARDED_FOR'))         $ipaddress = getenv('HTTP_X_FORWARDED_FOR');     else if(getenv('HTTP_X_FORWARDED'))         $ipaddress = getenv('HTTP_X_FORWARDED');     else if(getenv('HTTP_FORWARDED_FOR'))         $ipaddress = getenv('HTTP_FORWARDED_FOR');     else if(getenv('HTTP_FORWARDED'))        $ipaddress = getenv('HTTP_FORWARDED');     else if(getenv('REMOTE_ADDR'))         $ipaddress = getenv('REMOTE_ADDR');     else         $ipaddress = 'UNKNOWN';     return $ipaddress; }
+if($_SERVER[&quot;REMOTE_ADDR&quot;]=='111.111.111.111'){ //run only my ip }

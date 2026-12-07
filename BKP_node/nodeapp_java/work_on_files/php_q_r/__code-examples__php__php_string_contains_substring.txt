@@ -1,0 +1,7 @@
+__code-examples__php__php_string_contains_substring__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$string&nbsp;=&nbsp;'The&nbsp;lazy&nbsp;fox&nbsp;jumped&nbsp;over&nbsp;the&nbsp;fence';  if&nbsp;(str_contains($string,&nbsp;'lazy'))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;string&nbsp;'lazy'&nbsp;was&nbsp;found&nbsp;in&nbsp;the&nbsp;string\n&quot;; }  
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; } 
+if (strpos($string, 'substring') !== false) { 	// do stuff  }
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; }
+$a = 'Hello world?';  if (strpos($a, 'Hello') !== false) { //PAY ATTENTION TO !==, not !=     echo 'true'; } if (stripos($a, 'HELLO') !== false) { //Case insensitive     echo 'true'; }

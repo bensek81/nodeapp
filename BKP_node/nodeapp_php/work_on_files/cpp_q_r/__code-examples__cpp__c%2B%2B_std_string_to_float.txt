@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_std_string_to_float__?
+#include &lt;iostream&gt; #include &lt;string&gt;  int main() {     std::string str = &quot;123.4567&quot;;      // convert string to float     float num_float = std::stof(str);      // convert string to double     double num_double = std::stod(str);     std:: cout&lt;&lt; &quot;num_float = &quot; &lt;&lt; num_float &lt;&lt; std::endl;    std:: cout&lt;&lt; &quot;num_double = &quot; &lt;&lt; num_double &lt;&lt; std::endl;      return 0; }
+std::string num = &quot;0.6&quot;; double temp = ::atof(num.c_str());  std::cout &lt;&lt; temp &lt;&lt; std::endl; // Output: 0.6

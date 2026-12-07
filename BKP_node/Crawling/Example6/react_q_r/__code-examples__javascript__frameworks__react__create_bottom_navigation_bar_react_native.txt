@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__create_bottom_navigation_bar_react_native__?
+Copyimport { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+const Tab = createBottomTabNavigator();
+function MyTabs() {  return (    <Tab.Navigator>      <Tab.Screen name="Home" component={HomeScreen} />      <Tab.Screen name="Settings" component={SettingsScreen} />    </Tab.Navigator>  );}

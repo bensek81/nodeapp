@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_get_query_param_in_javascript__?
+// example url: https://mydomain.com/?fname=johnny&amp;lname=depp const queryString = window.location.search; console.log(queryString); // ?fname=johnny&amp;lname=depp  const urlParams = new URLSearchParams(queryString);  const firstName = urlParams.get('fname'); console.log(firstName); // johnny  const lastName = urlParams.get('lname'); console.log(lastName); // depp
+const queryString = window.location.search; const parameters = new URLSearchParams(queryString); const value = parameters.get('key');
+const urlParams = new URLSearchParams(window.location.search); const myParam = urlParams.get('myParam'); 
+function getUrlParameter(name) {     name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');     var regex = new RegExp('[\\?&amp;]' + name + '=([^&amp;#]*)');     var results = regex.exec(location.search);     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' ')); };

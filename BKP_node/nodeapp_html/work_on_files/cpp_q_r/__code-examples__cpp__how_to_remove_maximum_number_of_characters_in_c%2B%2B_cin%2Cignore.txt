@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_remove_maximum_number_of_characters_in_c%2B%2B_cin%2Cignore__?
+std::cin.ignore(std::numeric_limits&lt;std::streamsize&gt;::max(), '\n');

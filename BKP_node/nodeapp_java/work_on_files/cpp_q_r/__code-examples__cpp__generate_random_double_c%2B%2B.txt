@@ -1,0 +1,2 @@
+__code-examples__cpp__generate_random_double_c%2B%2B__?
+double fRand(double fMin, double fMax) {     double f = (double)rand() / RAND_MAX;     return fMin + f * (fMax - fMin); }

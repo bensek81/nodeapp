@@ -1,0 +1,5 @@
+__code-examples__javascript__jquery_disable_option_by_value__?
+$('#pizza_kind').prop('disabled', false);
+//disable by value $(&quot;#ddlList option[value='jquery']&quot;).attr(&quot;disabled&quot;,&quot;disabled&quot;);  //disable by text $('#ddlList option:contains(&quot;HTML&quot;)').attr(&quot;disabled&quot;,&quot;disabled&quot;);
+$(&quot;select option[value='&quot;+ $variable + &quot;']&quot;).attr('disabled', true);  
+$(&quot;select option:contains('Value b')&quot;).attr(&quot;disabled&quot;,&quot;disabled&quot;); 

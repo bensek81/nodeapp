@@ -1,0 +1,7 @@
+__code-examples__python__anaconda_create_new_environment__?
+conda create -n myenv python=3.6
+conda info --envs  conda env list
+conda create -n myenv python=x.x
+conda create -n yourenvname python=x.x anaconda
+conda create -n myenv python=3.6 
+conda create -n [env-name] python

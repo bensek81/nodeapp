@@ -1,0 +1,2 @@
+__code-examples__javascript__how_do_i_backspace_from_javascript_calculator__?
+function backSpace(){     screenView.value = screenView.value.slice(0, - 1); }

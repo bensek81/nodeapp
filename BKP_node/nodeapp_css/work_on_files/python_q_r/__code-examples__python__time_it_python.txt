@@ -1,0 +1,7 @@
+__code-examples__python__time_it_python__?
+import time  start = time.time() print(&quot;hello&quot;) end = time.time() print(end - start)
+import time  start = time.time() print(&quot;hello&quot;) end = time.time() print(end - start) 
+import time  # Calculate the power of two for a defined range of number def power_two(my_range):     return [x**2 for x in range(my_range)]   # Measure time def measure_time(func):     start = time.time()     func()               # any specific function to measure     end = time.time()     print(end - start)        measure_time(lambda: power_two(10000000)) # lambda permits to pass the argument of our function
+import timeit import_module = &quot;import random&quot; testcode = '''  def test():      return random.randint(10, 100) ''' print(timeit.repeat(stmt=testcode, setup=import_module)) 
+import time timer_length = float(input(&quot;How many seconds would you like you're timer to be set for? &quot;)) time.sleep(timer_length) print(&quot;Done!&quot;)
+import datetime  x = datetime.datetime.now()  print(x) 

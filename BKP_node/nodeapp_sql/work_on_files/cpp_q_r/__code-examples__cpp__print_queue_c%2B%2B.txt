@@ -1,0 +1,2 @@
+__code-examples__cpp__print_queue_c%2B%2B__?
+#include &lt;queue&gt; #include &lt;iostream&gt;  void print_queue(std::queue q) {   while (!q.empty())   {     std::cout &lt;&lt; q.front() &lt;&lt; &quot; &quot;;     q.pop();   }   std::cout &lt;&lt; std::endl; }  int main() {   std::queue&lt;int&gt; q;   for (auto i : {1,2,3,7,4,9,7,2,4}) q.push(i);   print_queue(q); } 

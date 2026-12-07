@@ -1,0 +1,4 @@
+__code-examples__php__php_destroy_session_after_some_time__?
+session_destroy(); // To delete whole session // OR unset($_SESSION['myVar']); // To delete a session var
+// Create a session variable called something like this after you start the session: $_SESSION['user_start'] = time();   // Then when they get to submitting the payment, just check whether they're within the 5 minute window if (time() - $_SESSION['user_start'] &lt; 300) { // 300 seconds = 5 minutes     // they're within the 5 minutes so save the details to the database } else {     // sorry, you're out of time    unset($_SESSION['user_start']); // and unset any other session vars for this task }
+&lt;?php //&nbsp;Destroy&nbsp;the&nbsp;currently active session. session_destroy(); ?&gt;

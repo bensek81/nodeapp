@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_get_html_code_from_url__?
+import urllib.request		#pip install concat(&quot;urllib&quot;, number of current version)  my_request = urllib.request.urlopen(&quot;INSERT URL HERE&quot;)  my_HTML = my_request.read().decode(&quot;utf8&quot;)  print(my_HTML)

@@ -1,0 +1,2 @@
+__code-examples__javascript__permission_api_js__?
+navigator.permissions.query({name:'geolocation'}).then(function(result) {  if (result.state == 'granted') {    showLocalNewsWithGeolocation();  } else if (result.state == 'prompt') {    showButtonToEnableLocalNews();  }  // Don't do anything if the permission was denied. }); //name: camera //name: microphone

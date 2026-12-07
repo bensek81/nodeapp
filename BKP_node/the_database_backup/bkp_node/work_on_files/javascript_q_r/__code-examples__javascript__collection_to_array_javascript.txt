@@ -1,0 +1,2 @@
+__code-examples__javascript__collection_to_array_javascript__?
+var coll = document.getElementsByTagName('div');  var arr = Array.prototype.slice.call( coll, 0 );

@@ -1,0 +1,3 @@
+__code-examples__javascript__jQuery_checkbox_changed_event__?
+//jQuery listen for checkbox change  $(&quot;#myCheckBoxID&quot;).change(function() {      if(this.checked) {          //I am checked      }else{          //I'm not checked      }  });
+$('input[type=&quot;checkbox&quot;]').change(function() {     alert (&quot;The element with id &quot; + this.id + &quot; changed.&quot;); });

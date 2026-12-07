@@ -1,0 +1,2 @@
+__code-examples__java__list_of_BigInteger_to_list_of_long__?
+List&lt;Long&gt; longList = bigIntegerList.stream().map(BigInteger::longValue).collect(Collectors.toList());

@@ -1,0 +1,2 @@
+__code-examples__sql__bulk_update_record_sql__?
+update      Table1 set         Description = t2.Description from        Table1 t1 inner join  Table2 t2 on          t1.DescriptionID = t2.ID 

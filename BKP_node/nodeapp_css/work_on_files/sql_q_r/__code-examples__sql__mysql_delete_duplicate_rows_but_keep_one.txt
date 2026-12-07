@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_delete_duplicate_rows_but_keep_one__?
+DELETE t1 FROM subscriptions t1 INNER JOIN subscriptions t2  WHERE      t1.id &lt; t2.id AND      t1.user_id = t2.user_id AND t1.name = t2.name
+DELETE FROM table_name WHERE id         NOT IN ( SELECT id FROM table_name                     GROUP BY field_1, field_2)
+DELETE c1 FROM contacts c1 INNER JOIN contacts c2  WHERE     c1.id &gt; c2.id AND      c1.email = c2.email;
+DELETE FROM FriendsData WHERE fID         NOT IN ( SELECT fID FROM FriendsData                     GROUP BY UserID, FriendsUserID, IsSpecial, CreatedBy) 
+DELETE FROM table_name  WHERE  	id IN ( 	SELECT  		id  	FROM ( 		SELECT  			id, 			ROW_NUMBER() OVER ( 				PARTITION BY field_1 				ORDER BY field_1) AS row_num 		FROM  			table_name 		 	) t     WHERE row_num &gt; 1 );
+DELETE FROM NAMES  WHERE id NOT IN (SELECT *                      FROM (SELECT MIN(n.id)                             FROM NAMES n                         GROUP BY n.name) x)

@@ -1,0 +1,4 @@
+__code-examples__python__tkinter_window_title__?
+ windowName.title('Window Title')  #Example import tkinter window = tkinter.Tk() window.title('My Title')
+from tkinter import * window = Tk()  # Create instance  window.title(&quot;This is the window title!!!&quot;)  # Add a title
+from tkinter import Tk, Button, Frame, Entry, END  class ABC(Frame):     def __init__(self,parent=None):         Frame.__init__(self,parent)         self.parent = parent         self.pack()         ABC.make_widgets(self)      def make_widgets(self):         self.root = Tk()         self.root.title(&quot;Simple Prog&quot;)

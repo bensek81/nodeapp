@@ -1,0 +1,2 @@
+__code-examples__shell__This_system_is_not_registered_with_an_entitlement_server._You_can_use_subscription-manager_to_register.__?
+In the plugin configuration file disable plugin  vim /etc/yum/pluginconf.d/subscription-manager.conf  enabled=0

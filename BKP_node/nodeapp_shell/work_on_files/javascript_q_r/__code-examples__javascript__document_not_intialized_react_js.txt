@@ -1,0 +1,2 @@
+__code-examples__javascript__document_not_intialized_react_js__?
+import React from 'react'; import ReactDOM from 'react-dom';  var MainWrapper = React.createClass ({     render: function() {         return (             &lt;button&gt;go&lt;/button&gt;         )     } });  React.render(&lt;MainWrapper /&gt;, document.getElementById(&quot;root&quot;)); 

@@ -1,0 +1,6 @@
+__code-examples__html__submit_html__?
+  &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt;
+&lt;form action=&quot;/action.php&quot;&gt;   &lt;label for=&quot;fname&quot;&gt;First name:&lt;/label&gt;&lt;br&gt;   &lt;input type=&quot;text&quot; id=&quot;fname&quot; value=&quot;Mike&quot;&gt;&lt;br&gt;&lt;br&gt;   &lt;label for=&quot;lname&quot;&gt;Last name:&lt;/label&gt;&lt;br&gt;   &lt;input type=&quot;text&quot; id=&quot;lname&quot; value=&quot;Walker&quot;&gt;&lt;br&gt;&lt;br&gt;   &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;
+&lt;button type=&quot;submit&quot; form=&quot;form1&quot; value=&quot;Submit&quot;&gt;Submit&lt;/button&gt;
+&lt;input type=&quot;submit&quot;&gt;
+&lt;!-- put this line of code inside of your input --&gt;  onchange=&quot;this.form.submit()  &lt;!-- EXAMPLE --&gt;        &lt;input type=&quot;checkbox&quot; onchange=&quot;this.form.submit()&quot;&gt; 

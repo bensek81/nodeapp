@@ -1,0 +1,2 @@
+__code-examples__css__html_disable_spin_buttons_on_input_type_number__?
+/* Chrome &amp; Safari */ input[type=number]::-webkit-inner-spin-button,  input[type=number]::-webkit-outer-spin-button {  	-webkit-appearance: none; 	margin: 0; } /* Firefox */ input[type=&quot;number&quot;] { 	-moz-appearance: textfield; }

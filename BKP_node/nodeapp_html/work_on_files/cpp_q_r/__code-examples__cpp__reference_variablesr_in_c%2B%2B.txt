@@ -1,0 +1,3 @@
+__code-examples__cpp__reference_variablesr_in_c%2B%2B__?
+#include &lt;iostream&gt;   using namespace std;   int main () {    // declare simple variables    int    i;    double d;      // declare reference variables    int&amp;    r = i;    double&amp; s = d;        i = 5;    cout &lt;&lt; &quot;Value of i : &quot; &lt;&lt; i &lt;&lt; endl;    cout &lt;&lt; &quot;Value of i reference : &quot; &lt;&lt; r  &lt;&lt; endl;      d = 11.7;    cout &lt;&lt; &quot;Value of d : &quot; &lt;&lt; d &lt;&lt; endl;    cout &lt;&lt; &quot;Value of d reference : &quot; &lt;&lt; s  &lt;&lt; endl;        return 0; }
+Value of i : 5 Value of i reference : 5 Value of d : 11.7 Value of d reference : 11.7 

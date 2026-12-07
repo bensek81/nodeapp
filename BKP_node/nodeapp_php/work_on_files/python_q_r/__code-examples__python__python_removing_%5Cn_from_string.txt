@@ -1,0 +1,3 @@
+__code-examples__python__python_removing_%5Cn_from_string__?
+line = line.strip('\n') line = line.strip('\t')
+example_string = &quot;Hello there&quot;  def remove_chars(n, string):     list_of_chars_in_string = [char for char in string]           for num in range(n):         list_of_chars_in_string.pop() # Removes last n characters in string          new_string = ''.join(list_of_chars_in_string)     return new_string

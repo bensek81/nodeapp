@@ -1,0 +1,2 @@
+__code-examples__shell__bash_list_the_top_ten_largest_values_in_a_column__?
+# Example usage: sort -k3n,3 input_file | tail -10 # Here we sort the input_file in numerical order based on the third  # field and then pipe to tail to print the last ten rows.   # If you only want to return specific fields from the sorted file, pipe # to cut. E.g. to return the largest values from the third field: sort -k3n,3 input_file | tail -10 | cut -f 3

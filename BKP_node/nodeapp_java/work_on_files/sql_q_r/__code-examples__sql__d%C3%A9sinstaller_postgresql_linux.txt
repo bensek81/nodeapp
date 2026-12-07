@@ -1,0 +1,2 @@
+__code-examples__sql__d%C3%A9sinstaller_postgresql_linux__?
+sudo aptitude purge postgresql postgresql-common sudo dpkg -P postgresql-8.4  sudo find / -name postgresql -exec rm -Rf {} \; sudo find / -name pgsql -exec rm -Rf {} \; sudo find / -name psql -exec rm -Rf {} \;  sudo userdel postgres 

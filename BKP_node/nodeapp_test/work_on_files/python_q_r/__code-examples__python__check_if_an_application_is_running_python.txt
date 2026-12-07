@@ -1,0 +1,2 @@
+__code-examples__python__check_if_an_application_is_running_python__?
+#Iterates through all the programs running in your system and checks for the one in the string import psutil     &quot;someProgram&quot; in (p.name() for p in psutil.process_iter())

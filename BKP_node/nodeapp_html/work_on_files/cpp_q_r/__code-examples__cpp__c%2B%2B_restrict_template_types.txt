@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_restrict_template_types__?
+#include &lt;type_traits&gt;  template&lt;typename T&gt; class observable_list {     static_assert(std::is_base_of&lt;list, T&gt;::value, &quot;T must inherit from list&quot;);     // code here.. }; 

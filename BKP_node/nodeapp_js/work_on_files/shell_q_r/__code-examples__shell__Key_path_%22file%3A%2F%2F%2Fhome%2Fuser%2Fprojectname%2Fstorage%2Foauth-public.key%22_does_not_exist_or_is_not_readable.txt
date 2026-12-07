@@ -1,0 +1,2 @@
+__code-examples__shell__Key_path_%22file%3A%2F%2F%2Fhome%2Fuser%2Fprojectname%2Fstorage%2Foauth-public.key%22_does_not_exist_or_is_not_readable__?
+#Install passport composer require laravel/passport  #Register the service provider in config/app.php Laravel\Passport\PassportServiceProvider::class,  #Run the migrations php artisan migrate  #Generate key php artisan passport:install

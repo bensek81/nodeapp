@@ -1,0 +1,2 @@
+__code-examples__php__default_index_page_for_laravel_in_cpanel__?
+# on cpanel, set document root to Laravels 'public' folder # put .htaccess to 'public_html' / root directory  RewriteEngine on RewriteBase /frameworkRootFolder/ RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^(.*)$ /frameworkRootFolder/index.php [L,QSA]

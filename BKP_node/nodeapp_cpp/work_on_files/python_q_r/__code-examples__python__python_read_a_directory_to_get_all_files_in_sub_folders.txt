@@ -1,0 +1,2 @@
+__code-examples__python__python_read_a_directory_to_get_all_files_in_sub_folders__?
+import os  path =&quot;C:/workspace/python&quot; #we shall store all the file names in this list filelist = []  for root, dirs, files in os.walk(path): 	for file in files:         #append the file name to the list 		filelist.append(os.path.join(root,file))  #print all the file names for name in filelist:     print(name)

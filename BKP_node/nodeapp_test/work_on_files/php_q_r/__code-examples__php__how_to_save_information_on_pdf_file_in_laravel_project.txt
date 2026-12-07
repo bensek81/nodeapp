@@ -1,0 +1,2 @@
+__code-examples__php__how_to_save_information_on_pdf_file_in_laravel_project__?
+$pdf = PDF::loadView('pdf.invoice', $data);  Storage::put('public/pdf/invoice.pdf', $pdf-&gt;output());  return $pdf-&gt;download('invoice.pdf'); 

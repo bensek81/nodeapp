@@ -1,0 +1,2 @@
+__code-examples__php__Line_%3A_83_--_syntax_error%2C_unexpected_end_of_file_php__?
+The &quot;unexpected end of file&quot; error usually means you have a php block unterminated. The parser reads off the end of the file searching for block termination, usually } . In your case, the } right before your second &lt;? php is the culprit.

@@ -1,0 +1,7 @@
+__code-examples__css__PHP_foreach__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+&lt;?php $food = array('burger','pizza','golgappa','momoes'); foreach($food as $value) {     echo $value,&quot;&lt;br&gt;&quot;; } ?&gt;
+&lt;?php $arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }  $dict = array(&quot;key1&quot;=&gt;&quot;35&quot;, &quot;key2&quot;=&gt;&quot;37&quot;, &quot;key3&quot;=&gt;&quot;43&quot;);  foreach($dict as $key =&gt; $val) {   echo &quot;$key = $val&lt;br&gt;&quot;; } ?&gt;
+&lt;?php $age = array(&quot;Peter&quot;=&gt;&quot;35&quot;, &quot;Ben&quot;=&gt;&quot;37&quot;, &quot;Joe&quot;=&gt;&quot;43&quot;);  foreach($age as $x =&gt; $val) {   echo &quot;$x = $val&lt;br&gt;&quot;; } ?&gt;
+  &lt;?php $age = array(&quot;Peter&quot;=&gt;&quot;35&quot;, &quot;Ben&quot;=&gt;&quot;37&quot;, &quot;Joe&quot;=&gt;&quot;43&quot;);    foreach($age as $x =&gt; $val) { &nbsp; echo &quot;$x = $val&lt;br&gt;&quot;; } ?&gt;  

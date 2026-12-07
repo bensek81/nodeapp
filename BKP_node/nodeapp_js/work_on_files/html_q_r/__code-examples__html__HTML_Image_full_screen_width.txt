@@ -1,0 +1,2 @@
+__code-examples__html__HTML_Image_full_screen_width__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt;	    	&lt;style&gt; 		body{ margin:0px } 		div#middle &gt; div{ float:left; width:100%; } 		div#middle &gt; div &gt; div &gt; img{ width:100%; } 	&lt;/style&gt; &lt;/head&gt;  &lt;body&gt;   &lt;div id=&quot;middle&quot;&gt; 		&lt;div&gt; 			&lt;div&gt; 				&lt;img src=&quot;example.jpg&quot; alt=&quot;example&quot;&gt; 			&lt;/div&gt; 		&lt;/div&gt; 	&lt;/div&gt;  &lt;/body&gt; &lt;/html&gt;

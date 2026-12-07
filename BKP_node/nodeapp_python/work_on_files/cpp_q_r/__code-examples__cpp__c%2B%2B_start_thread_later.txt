@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_start_thread_later__?
+#include &lt;iostream&gt; #include &lt;thread&gt;  void thread_func(const int i) {     std::cout &lt;&lt; &quot;hello from thread: &quot; &lt;&lt; i &lt;&lt; std::endl; }  int main() {     std::thread t;      t = std::thread{ thread_func, 7 };     t.join(); }

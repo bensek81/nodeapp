@@ -1,0 +1,5 @@
+__code-examples__php__laravel_add_request__?
+  request()-&gt;request-&gt;add(['index'=&gt;'value']);
+$request-&gt;all() + ['index' =&gt; 'value'];
+$request-&gt;input('name'); $request-&gt;input('user.name'); // fetch from user object
+$request-&gt;fullUrl() 

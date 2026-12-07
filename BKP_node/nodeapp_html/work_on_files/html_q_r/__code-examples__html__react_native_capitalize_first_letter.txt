@@ -1,0 +1,3 @@
+__code-examples__html__react_native_capitalize_first_letter__?
+&lt;Text&gt;{str.charAt(0).toUpperCase() + str.slice(1);}&lt;/Text&gt; 
+// I think the best way is to do it using styles (it will work for any UI framework) // JS &lt;Text class=&quot;capitalize-me&quot;&gt;sometext&lt;/Text&gt; // CSS .capitalize-me::first-letter {   text-transform: capitalize; }

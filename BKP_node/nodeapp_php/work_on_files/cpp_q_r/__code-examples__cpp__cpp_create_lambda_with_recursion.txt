@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_create_lambda_with_recursion__?
+std::function&lt;int(int,int)&gt; sum; sum = [term,next,&amp;sum](int a, int b)-&gt;int { if(a&gt;b)     return 0; else     return term(a) + sum(next(a),b); };

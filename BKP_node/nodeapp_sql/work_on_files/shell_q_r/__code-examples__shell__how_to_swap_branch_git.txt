@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_swap_branch_git__?
+[git checkout &quot;branch_name&quot;]  is another way to say:  [git checkout -b branch_name origin/branch_name]  in case &quot;branch_name&quot; exists only remotely.  [git checkout -b branch_name origin/branch_name] is useful in case you have multiple remotes.  Regarding [git checkout origin 'another_branch'] I'm not sure this is possible, AFAK you can do this using &quot;fetch&quot; command -- [git fetch origin 'another_branch']

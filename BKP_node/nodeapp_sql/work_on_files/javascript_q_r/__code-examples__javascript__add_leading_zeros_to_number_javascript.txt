@@ -1,0 +1,5 @@
+__code-examples__javascript__add_leading_zeros_to_number_javascript__?
+function padLeadingZeros(num, size) {      var s = num+&quot;&quot;;      while (s.length &lt; size) s = &quot;0&quot; + s;      return s;  }  padLeadingZeros(57, 3);// &quot;057&quot;  padLeadingZeros(57, 4); //&quot;0057&quot;
+('0' + 11).slice(-2) // '11' ('0' + 4).slice(-2)  // '04'
+const number = 5; console.log(number.toString().padStart(2, '0')); // expected output: &quot;05&quot;
+const str1 = '5'; console.log(str1.padStart(2, '0')); // expected output: &quot;05&quot;

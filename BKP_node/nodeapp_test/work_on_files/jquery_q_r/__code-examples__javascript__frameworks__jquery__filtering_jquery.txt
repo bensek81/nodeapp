@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__filtering_jquery__?
+$("span strong").first();   // first strong in first span
+$("span strong").last();    // last strong in last span
+$("div").eq(9);             // element with a specific index
+$("div").filter(".big");    // all div elements with .big class
+$("div").not(".big");       // opposite of filter

@@ -1,0 +1,2 @@
+__code-examples__cpp__oncomponentbeginoverlap_ue4_c%2B%2B__?
+// Signature for OnOverlapBegin UFUNCTION() void OnOverlapBegin(UPrimitiveComponent* OverlappedComp, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult&amp; SweepResult);  // In the constructor make sure to use AddDynamic to handle this function dynamically TriggerComp-&gt;OnComponentBeginOverlap.AddDynamic(this, &amp;AClass::OnOverlapBegin);

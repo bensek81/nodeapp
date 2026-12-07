@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_a_keylistener_to_a_jframe__?
+System.out.println(&quot;test&quot;); frame.addKeyListener(new KeyListener() {     public void keyPressed(KeyEvent e) { System.out.println( &quot;tester&quot;); }      public void keyReleased(KeyEvent e) { System.out.println(&quot;2test2&quot;); }      public void keyTyped(KeyEvent e) { System.out.println(&quot;3test3&quot;); } });

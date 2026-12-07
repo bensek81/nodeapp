@@ -1,0 +1,7 @@
+__code-examples__shell__maven_skip_test__?
+mvn clean install -Dmaven.test.skip=true
+mvn install -Dmaven.test.skip=true  # or  mvn install -DskipTests  # If -Dmaven.test.skip=true (or simply -Dmaven.test.skip) is specified,  # the test-jars aren't built, and any module that relies on them will  # fail its build.  # In contrast, when you use -DskipTests, Maven does not run the tests,  # but it does compile them and build the test-jar, making it available  # for the subsequent modules.
+mvn package -Dmaven.test.skip=true 
+mvn install -Dmaven.test.skip=true
+mvn install -Dmaven.test.skip=true mvn install -DskipTests
+Skipping tests in Maven

@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__enzyme_adapter_react_17__?
+npm install --save-dev @wojtekmaj/enzyme-adapter-react-17
+	// or
+yarn add --dev @wojtekmaj/enzyme-adapter-react-17
+
+import Enzyme from 'enzyme';
+// Import Adapter
+import Adapter from '@wojtekmaj/enzyme-adapter-react-17';
+//use adapter
+Enzyme.configure({ adapter: new Adapter() });
+__code-examples__javascript__frameworks__react__enzyme_adapter_react_17__?
+import { configure } from 'enzyme';
+import Adapter from 'enzyme-adapter-react-16';
+//dont forget to install 'enzyme-adapter-react-(your React version)' dependency
+//In this case 'enzyme-adapter-react-16'
+
+configure({ adapter: new Adapter() });__code-examples__javascript__frameworks__react__enzyme_adapter_react_17__?
+npm i --save-dev enzyme enzyme-adapter-react-16__code-examples__javascript__frameworks__react__enzyme_adapter_react_17__?
+import Enzyme from 'enzyme';
+import Adapter from '@wojtekmaj/enzyme-adapter-react-17';
+
+Enzyme.configure({ adapter: new Adapter() });__code-examples__javascript__frameworks__react__enzyme_adapter_react_17__?
+how to fix this use this
+
+"peerDependencies": {
+    "react": "^16.13.1",
+    "react-dom": "^16.13.1"
+  }

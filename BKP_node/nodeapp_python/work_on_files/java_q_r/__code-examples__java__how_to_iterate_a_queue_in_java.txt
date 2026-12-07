@@ -1,0 +1,2 @@
+__code-examples__java__how_to_iterate_a_queue_in_java__?
+Queue&lt;Integer&gt; queue = new LinkedList&lt;Integer&gt;();         queue.add(1);         queue.add(2);         queue.add(3);           for (Integer item: queue) {             System.out.println(item);         }

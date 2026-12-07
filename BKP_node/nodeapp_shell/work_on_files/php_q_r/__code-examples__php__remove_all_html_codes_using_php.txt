@@ -1,0 +1,2 @@
+__code-examples__php__remove_all_html_codes_using_php__?
+&lt;?php   // Remove all html codes from a string   	$html = '&lt;p&gt;I love &lt;em&gt;codes&lt;/em&gt;.&lt;br&gt;We shall keep the learning going&lt;/p&gt;'; 	echo strip_tags($html); 	echo '&lt;br&gt;'; 	// Remove specific html tag/s from a string 	echo strip_tags($html, '&lt;br&gt;'); ?&gt;

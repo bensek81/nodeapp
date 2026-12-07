@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__toast_react__?
+// toast in react
+// create toast.js component
+
+import { toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+toast.configure()
+
+const options = {
+  autoClose: 2000,
+  className: '',
+  position: toast.POSITION.TOP_RIGHT,
+};
+
+export const toastSuccess = message => {
+  console.log("Hello0 success toast")
+  toast.success(message, options);
+}
+
+export const toastError = message => {
+  toast.error(message,

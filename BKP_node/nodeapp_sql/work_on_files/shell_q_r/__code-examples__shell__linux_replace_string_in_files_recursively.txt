@@ -1,0 +1,4 @@
+__code-examples__shell__linux_replace_string_in_files_recursively__?
+find . -type f -name &quot;*.txt&quot; -exec sed -i'' -e 's/foo/bar/g' {} +
+sed -i 's/old-text/new-text/g' input.txt
+find /home/www \( -type d -name .git -prune \) -o -type f -print0 | xargs -0 sed -i 's/subdomainA\.example\.com/subdomainB.example.com/g' 

@@ -1,0 +1,2 @@
+__code-examples__python__How_to_make_an_simple_python_client__?
+import time import sys import socket import os  s = socket.socket() host = &quot;User-PC&quot; port = 8080 s.connect((host,port)) print(&quot;&quot;) print(&quot;connected to server&quot;) print(&quot;&quot;) 

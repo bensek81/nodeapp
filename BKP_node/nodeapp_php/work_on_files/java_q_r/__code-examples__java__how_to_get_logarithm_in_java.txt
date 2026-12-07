@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_logarithm_in_java__?
+import java.lang.Math; int y = 69; double x = Math.log(y);   // this will return the log base e of a number  // for log base b (anything else from e) double x = Math.log(y)/Math.log(b);   // this will return the log base b of a number

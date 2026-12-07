@@ -1,0 +1,2 @@
+__code-examples__cpp__two_sum_problem_in_c%2B%2B__?
+bool twosum(int A[], int N, int X) {   	sort(A, A+N);     int i = 0, j = N-1;     while (i &lt; j) {         if (A[i] + A[j] == X) return true;         else if (A[i] + A[j] &gt; X) j--;         else i++;     }     return false; }

@@ -1,0 +1,2 @@
+__code-examples__python__python_print_error_traceback__?
+import traceback  try:     raise TypeError(&quot;Oups!&quot;) except Exception, err:     try:         raise TypeError(&quot;Again !?!&quot;)     except:         pass      traceback.print_exc()

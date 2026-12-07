@@ -1,0 +1,2 @@
+__code-examples__python__merge_two_dictionaries_in_a_single_expression__?
+z = {**x, **y}  #python 3.5 and above  z = x | y    #python 3.9+ ONLY  def merge_two_dicts(x, y): # python 3.4 or lower       z = x.copy()   # start with x's keys and values       z.update(y)    # modifies z with y's keys and values &amp; returns None       return z

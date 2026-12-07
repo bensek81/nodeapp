@@ -1,0 +1,7 @@
+__code-examples__css__%40media_screen_and_%28max-width__?
+/* Max-width */ @media only screen and (max-width: 600px)  {...}  /* Min-width */ @media only screen and (min-width: 600px)  {...}  /* Combining media query expressions */ @media only screen and (max-width: 600px) and (min-width: 400px)  {...}
+@media screen and (min-width: 769px) {     /* STYLES HERE */ }  @media screen and (min-device-width: 481px) and (max-device-width: 768px) {      /* STYLES HERE */ }  @media only screen and (max-device-width: 480px) {     /* STYLES HERE */ } 
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+/* BOOSTRAP MEDIA BREAKPOINTS */ /* Small devices (landscape phones, 576px and up) */ @media (min-width: 576px) {     .selector {   	background-color:#f00;   } } /* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */ @media (min-width: 768px) {} /* Large devices (desktops, 992px and up) */ @media (min-width: 992px) {} /* Extra large devices (large desktops, 1200px and up) */ @media (min-width: 1200px) {}
+@media (max-width: 989px) and (min-width: 768px) {}
+@media screen and (min-width: 200px) and (max-width: 640px) {   .bloc {     display:block;     clear:both;   } }

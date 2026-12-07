@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_to_get_column_names_and_data_types_in_sql_server__?
+SELECT COLUMN_NAME,  	DATA_TYPE,      IS_NULLABLE,      CHARACTER_MAXIMUM_LENGTH,      NUMERIC_PRECISION,      NUMERIC_SCALE  FROM 'your_database_name'.INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME='your_table_name';

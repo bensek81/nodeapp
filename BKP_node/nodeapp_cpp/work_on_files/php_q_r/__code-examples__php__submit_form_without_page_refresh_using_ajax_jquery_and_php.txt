@@ -1,0 +1,2 @@
+__code-examples__php__submit_form_without_page_refresh_using_ajax_jquery_and_php__?
+$(document).ready(function(){ 		$('button').click(function(event){ 			event.preventDefault(); 			var	name = $('#name').val(); 			var	mobile = $('#mobile').val(); 			var	address = $('#address').val(); 			var	city = $('#city').val(); 			$.ajax({ 			    type: &quot;POST&quot;, 			    url: &quot;upload.php&quot;, 			    data: { name:name, mobile:mobile, address:address, city:city },		     			    dataType: &quot;json&quot;, 			    success: function(result){ 			        			    } 			}); 		}); 	});

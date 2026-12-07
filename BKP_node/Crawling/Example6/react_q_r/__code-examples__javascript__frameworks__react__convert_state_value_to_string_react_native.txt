@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__convert_state_value_to_string_react_native__?
+var foo = 45;
+var bar = '' + foo;__code-examples__javascript__frameworks__react__convert_state_value_to_string_react_native__?
+var foo = 45;
+var bar = JSON.stringify(foo);

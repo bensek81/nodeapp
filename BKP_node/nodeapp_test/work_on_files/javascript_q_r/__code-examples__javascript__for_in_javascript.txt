@@ -1,0 +1,7 @@
+__code-examples__javascript__for_in_javascript__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+//for ... in statement  const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }  // expected output: // &quot;a: 1&quot; // &quot;b: 2&quot; // &quot;c: 3&quot; 
+for (let i = start; i &lt; end; i++) {  }
+let items = ['beef', 'cabbage', 'javascript']; // Defines a list of items for (let item of items) { // Defines for loop with a variable of 'item'   console.log(item); // Prints the item that is found }
+const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }  // expected output: // &quot;a: 1&quot; // &quot;b: 2&quot; // &quot;c: 3&quot; 
+const object = {a: 1, b: 2, c: 3};  for (const property in object) {   console.log(`${property}: ${object[property]}`); }  // expected output: // &quot;a: 1&quot; // &quot;b: 2&quot; // &quot;c: 3&quot; 

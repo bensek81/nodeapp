@@ -1,0 +1,2 @@
+__code-examples__css__To_set_HTML_attribute_and_css_styles_in_html_helper_control_in_mvc__?
+@Html.ActionLink(emp.Name, &quot;EmployeeDetail&quot;, new { Id = emp.Id },                  new { target=&quot;_blank&quot;,                    	  style=&quot;font-weight: bold;color: red;&quot;}) 

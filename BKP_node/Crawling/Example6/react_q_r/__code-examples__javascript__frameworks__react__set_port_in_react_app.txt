@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__set_port_in_react_app__?
+//in package.json
+
+"start": "react-scripts start"
+t0
+//linux
+"start": "PORT=3006 react-scripts start"
+or 
+"start": "export PORT=3006 react-scripts start"
+//windows
+"start": "set PORT=3006 && react-scripts start"
+
+__code-examples__javascript__frameworks__react__set_port_in_react_app__?
+"start": "react-scripts start"
+t0
+//linux
+"start": "PORT=3006 react-scripts start"
+or 
+"start": "export PORT=3006 react-scripts start"
+//windows
+"start": "set PORT=3006 && react-scripts start"__code-examples__javascript__frameworks__react__set_port_in_react_app__?
+// Ubuntu / CentOS / RHEL / MacOS environment:
+
+...
+  "scripts": {
+    "start": "PORT=8000 react-app-rewired start",
+    "build": "react-app-rewired build",
+    "test": "react-app-rewired test --env=jsdom",
+    "eject": "react-app-rewired eject"
+  }
+...

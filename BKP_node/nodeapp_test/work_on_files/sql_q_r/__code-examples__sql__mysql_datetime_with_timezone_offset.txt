@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_datetime_with_timezone_offset__?
+INSERT INTO table_name  CONVERT_TZ(SUBSTR('2011-10-04 12:58:36 -0600',1,19),'+00:00',SUBSTR('2011-10-04 12:58:36 -0600',20));

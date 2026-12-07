@@ -1,0 +1,7 @@
+__code-examples__php__php_Array_to_string_conversion__?
+Using implode() function in Php ----------------------- Syntax implode(separator,array);    Example &lt;?php   //assigning value to the array   $dummyArr = array(&quot;Hello&quot;,&quot;Greppers,&quot;,&quot;Ankur&quot;,&quot;here !&quot;);      echo implode(&quot; &quot;,$dummyArr);// Use of implode function   ?&gt;      Output: Hello Greppers, Ankur here !
+$gadget = array( 'computer', 'mobile', 'tablet' ); echo implode($arr);
+phpCopy&lt;?php    $array = [&quot;Lili&quot;, &quot;Rose&quot;, &quot;Jasmine&quot;, &quot;Daisy&quot;];    $JsonObject = serialize($array);    echo &quot;The array is converted to the Json string.&quot;;    echo &quot;\n&quot;;     echo&quot;The Json string is $JsonObject&quot;; ?&gt; 
+$person = [     'name' =&gt; 'Jon',     'age' =&gt; 26,     'status' =&gt; null,     'friends' =&gt; ['Matt', 'Kaci', 'Jess'] ];  echo json_encode($person); // {&quot;name&quot;:&quot;Jon&quot;,&quot;age&quot;:26,&quot;status&quot;:null,&quot;friends&quot;:[&quot;Matt&quot;,&quot;Kaci&quot;,&quot;Jess&quot;]} 
+// for one-dimentional arrays $str = implode('|', $arr);	// &quot;v1|v2|v3&quot;...  // for multi-dimensional/structured arrays, or to keep hierarchy $str = json_encode($arr); // or $str = var_export($arr);
+// Use json_encode to collapse the array to json string: $stuff = array(1,2,3); print json_encode($stuff);   //Prints [1,2,3]

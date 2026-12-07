@@ -1,0 +1,2 @@
+__code-examples__php__hacer_array_php_stack_overflow__?
+&lt;?php include_once&quot;arrays1.php&quot;; ?&gt; &lt;!doctype hmtl&gt; &lt;html&gt; &lt;body&gt;     &lt;?php       $a=array(3,5,4,890);  $respuesta=imprimirArrays($a);  echo $respuesta;/*linea 11 donde esta el error*/     ?&gt; &lt;/body&gt; &lt;/html&gt; 

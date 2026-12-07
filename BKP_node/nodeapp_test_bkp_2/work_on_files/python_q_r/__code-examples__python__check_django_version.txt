@@ -1,0 +1,7 @@
+__code-examples__python__check_django_version__?
+python -m django --version
+$ django-admin.py version
+python3 -m django --version // mac py -m django --version // windows
+pip list
+import django django.VERSION
+&gt;&gt;&gt; import django &gt;&gt;&gt; django.VERSION (2, 0, 0, 'final', 0)

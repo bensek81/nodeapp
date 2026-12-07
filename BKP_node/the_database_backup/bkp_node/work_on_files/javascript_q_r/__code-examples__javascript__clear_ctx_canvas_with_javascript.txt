@@ -1,0 +1,3 @@
+__code-examples__javascript__clear_ctx_canvas_with_javascript__?
+var canvas = document.getElementById(&quot;myCanvasID&quot;);  var context = canvas.getContext('2d');  context.clearRect(0, 0, canvas.width, canvas.height); //clear html5 canvas
+ctx.clearRect(0, 0, canvas.width, canvas.height);

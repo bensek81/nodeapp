@@ -1,0 +1,4 @@
+__code-examples__php__nl2br_php__?
+$var = str_replace(array(&quot;\r\n&quot;,&quot;\n&quot;),'&lt;br&gt;', $var);
+because each OS have different ASCII chars for linebreak: windows = \r\n unix = \n mac = \r    &lt;?php echo nl2br(&quot;foo isn't\n bar&quot;); ?&gt;
+// add to the functions file function translateLineBreaks($string) { 	$result = nl2br ($string);   	return $result; }

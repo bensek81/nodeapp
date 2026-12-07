@@ -1,0 +1,7 @@
+__code-examples__python__import_sklearn__?
+pip install scikit-learn
+import sklearn import pandas as pd from sklearn import datasets iris=datasets.iris() 
+conda install scikit-learn=0.20
+import nltk import sklearn  print('The nltk version is {}.'.format(nltk.__version__)) print('The scikit-learn version is {}.'.format(sklearn.__version__))  # The nltk version is 3.0.0. # The scikit-learn version is 0.15.2.
+sudo pip3 install scikit-learn
+# Define the model model1 = LogisticRegression()  # Check the name of the model # It is useful when we are dealing with many alternative models model1.__class__.__name__

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_parse_dicts_in_reqparse_in_flask__?
+self.postreqparse = reqparse.RequestParser() self.postreqparse.add_argument(&quot;shopping_cart&quot;, type=dict, action=&quot;append&quot;) 

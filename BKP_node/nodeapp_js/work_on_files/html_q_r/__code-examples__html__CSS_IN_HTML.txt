@@ -1,0 +1,7 @@
+__code-examples__html__CSS_IN_HTML__?
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt;
+&lt;html&gt;   &lt;head&gt;     &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;mystyle.css&quot;&gt;&lt;/link&gt;   &lt;/head&gt;    &lt;body&gt;
+&lt;link rel=&ldquo;stylesheet&rdquo; type=&ldquo;text/css&rdquo; href=&ldquo;style.css&rdquo; /&gt;
+/* Adding css file into html document */  &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;yourstylesheetname.css&quot;&gt;  /* add this line into head tag of the file with change in file name. */  /* I hope it will help you. Namaste */
+&lt;!-- There are 3 ways to do this--&gt;  &lt;!-- #1: Inline CSS--&gt; &lt;h1 style=&quot;color: red;&quot;&gt;Red Heading&lt;/h1&gt;  &lt;!-- #2 Element CSS--&gt; &lt;style&gt;   h1 {     color: red;   } &lt;/style&gt; &lt;h1&gt;Red Heading&lt;/h1&gt;  &lt;!-- #3 Stylesheet CSS--&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;[stylesheet link]&quot;&gt;
+&lt;!-- EXAMPLE --&gt; &lt;div class=&quot;your_class&quot; style=&quot;display:none&quot;&gt;  &lt;!--[SYNTAX: style=&quot;&lt;CSS-code&gt;&quot;] --&gt;

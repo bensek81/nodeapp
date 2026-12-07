@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_get_first_x_characters__?
+SELECT LEFT(title , 10) FROM articles; 
+SELECT author FROM lyrics WHERE author LIKE 'B%';

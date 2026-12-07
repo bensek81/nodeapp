@@ -1,0 +1,3 @@
+__code-examples__php__return_last_inserted_id_in_laravel__?
+$id = DB::table('users')-&gt;insertGetId([     'email' =&gt; 'john@example.com',     'votes' =&gt; 0 ]); 
+DB::getPdo()-&gt;lastInsertId(); 

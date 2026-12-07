@@ -1,0 +1,2 @@
+__code-examples__java__android%3AwindowLightStatusBar_programmatically__?
+if (on) {     View view = getWindow().getDecorView();     view.setSystemUiVisibility(view.getSystemUiVisibility() | View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR); } else {     View view = getWindow().getDecorView();     view.setSystemUiVisibility(view.getSystemUiVisibility() &amp; ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR); }

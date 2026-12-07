@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_server_query_column_yes_or_no__?
+SELECT  a.ID, a.FirstName, a.Lastname,         CASE WHEN COUNT(b.CustID) &gt; 0 THEN 'YES' ELSE 'NO' END AS HasOrders FROM    Customer a         LEFT JOIN Orders b             ON a.ID = b.CustID        -- &lt;&lt;== the linking column on both tables GROUP   BY a.ID, a.FirstName, a.Lastname

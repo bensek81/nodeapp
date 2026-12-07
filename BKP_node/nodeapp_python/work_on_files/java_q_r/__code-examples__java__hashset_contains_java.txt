@@ -1,0 +1,3 @@
+__code-examples__java__hashset_contains_java__?
+import java.util.HashSet; public class HashSetContainsObjectMethodExample {    public static void main(String[] args)    {       HashSet&lt;String&gt; hs = new HashSet&lt;String&gt;();       hs.add(&quot;hello&quot;);       hs.add(&quot;world&quot;);       hs.add(&quot;java&quot;);       // check if element exists       boolean bool = hs.contains(&quot;world&quot;);       System.out.println(&quot;Is element 'world' exists: &quot; + bool);    } }
+ HashSet&lt;Integer&gt; set = new HashSet&lt;Integer&gt;();       set.contains(110)//public boolean contains(Object o)  

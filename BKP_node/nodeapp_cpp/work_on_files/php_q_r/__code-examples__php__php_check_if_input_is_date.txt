@@ -1,0 +1,2 @@
+__code-examples__php__php_check_if_input_is_date__?
+function isRealDate($date) {      if (false === strtotime($date)) {          return false;     }      list($year, $month, $day) = explode('-', $date);      return checkdate($month, $day, $year); } 

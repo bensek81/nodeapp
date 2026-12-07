@@ -1,0 +1,2 @@
+__code-examples__php__filename_php__?
+echo&nbsp;&quot;1)&nbsp;&quot;.basename(&quot;/etc/sudoers.d&quot;,&nbsp;&quot;.d&quot;).PHP_EOL;//sudoers echo&nbsp;&quot;2)&nbsp;&quot;.basename(&quot;/etc/sudoers.d&quot;).PHP_EOL;//sudoers.d echo&nbsp;&quot;3)&nbsp;&quot;.basename(&quot;/etc/passwd&quot;).PHP_EOL;//passwd echo&nbsp;&quot;4)&nbsp;&quot;.basename(&quot;/etc/&quot;).PHP_EOL;//etc echo&nbsp;&quot;5)&nbsp;&quot;.basename(&quot;.&quot;).PHP_EOL;//. echo&nbsp;&quot;6)&nbsp;&quot;.basename(&quot;/&quot;);//

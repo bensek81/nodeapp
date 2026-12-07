@@ -1,0 +1,3 @@
+__code-examples__python__Python_change_screen_brightness__?
+pip install screen-brightness-control
+import screen_brightness_control as screen sent_the_brightness = screen.set_brightness(10) get = screen.get_brightness() print(get)

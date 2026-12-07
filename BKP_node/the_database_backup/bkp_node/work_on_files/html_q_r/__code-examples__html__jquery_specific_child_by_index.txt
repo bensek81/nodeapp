@@ -1,0 +1,2 @@
+__code-examples__html__jquery_specific_child_by_index__?
+&lt;div class=&quot;second&quot;&gt;     &lt;div class=&quot;selector&quot; id=&quot;selFirst&quot;&gt;Number One&lt;/div&gt;     &lt;div class=&quot;selector&quot; id=&quot;selSecond&quot;&gt;Number Two&lt;/div&gt;     &lt;div&gt;&lt;/div&gt; &lt;/div&gt;  &lt;script&gt; 	var index = 0  	console.log($('.second').children().eq(index).text());  	//Number One &lt;/script&gt; 

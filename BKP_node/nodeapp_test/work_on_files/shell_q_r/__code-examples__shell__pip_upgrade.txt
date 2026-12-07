@@ -1,0 +1,7 @@
+__code-examples__shell__pip_upgrade__?
+python -m pip install --upgrade pip 
+python -m pip install --upgrade pip
+python -m pip install --upgrade pip python3 -m pip install --upgrade pip # on mac 
+pip --version
+pip install Django --upgrade
+import pkg_resources from subprocess import call  packages = [dist.project_name for dist in pkg_resources.working_set] call(&quot;pip install --upgrade &quot; + ' '.join(packages), shell=True) 

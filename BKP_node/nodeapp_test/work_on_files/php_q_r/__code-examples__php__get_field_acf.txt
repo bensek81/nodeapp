@@ -1,0 +1,5 @@
+__code-examples__php__get_field_acf__?
+$content = get_field('content', $post_id);
+$value = get_field( &quot;text_field&quot; );  if( $value ) {     echo $value; } else {     echo 'empty'; }
+get_field($selector, [$post_id], [$format_value]); /* $selector (string) (Required) The field name or field key. $post_id (mixed) (Optional) The post ID where the value is saved. Defaults to the current post. $format_value (bool) (Optional) Whether to apply formatting logic. Defaults to true. */ // Get a value from the current post $value = get_field( &quot;text_field&quot; ); // Get a value from a specific post $value = get_field( &quot;field_name&quot;, $post_id );
+get_field_object('content', post_id);

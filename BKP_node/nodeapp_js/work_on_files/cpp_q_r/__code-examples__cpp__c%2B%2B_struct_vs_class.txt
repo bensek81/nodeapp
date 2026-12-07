@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_struct_vs_class__?
+// In C++, a class and a struct are COMPLETELY IDENTICAL // Except structs default to PUBLIC access and inheritance // Whereas class defaults to PRIVATE.
+1) Members of a class are private by default and members of a struct are public by default. For example program 1 fails in compilation and program 2 works fine.  / Program 1  #include &lt;stdio.h&gt;     class Test {      int x; // x is private  };  int main()  {    Test t;    t.x = 20; // compiler error because x is private    getchar();    return 0;  }   // Program 2  #include &lt;stdio.h&gt;     struct Test {      int x; // x is public  };  int main()  {    Test t;    t.x = 20; // works fine because x is public    getchar();    return 0;  } 

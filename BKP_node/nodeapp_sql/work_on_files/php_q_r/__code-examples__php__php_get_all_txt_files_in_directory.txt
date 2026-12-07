@@ -1,0 +1,2 @@
+__code-examples__php__php_get_all_txt_files_in_directory__?
+$path = '/path/to/directory'; $files = glob($path.&quot;/*.txt&quot;); foreach ($files as $file) {   echo $file;   echo '&lt;br&gt;'; } /* Outputs something like:  	/path/to/directory/someFile.txt 	/path/to/directory/someOtherFile.txt 	/path/to/directory/anotherFile.txt */

@@ -1,0 +1,6 @@
+__code-examples__shell__stop_apache_server__?
+# Restart Apache 2 server on Linux/Unix sudo service apache2 restart  # Start Apache 2 server on Linux/Unix sudo service apache2 start  # Stop Apache 2 server on Linux/Unix sudo service apache2 stop
+# On Ubuntu ## Start command ## systemctl start apache2.service ## Stop command ## systemctl stop apache2.service ## Restart command ## systemctl restart apache2.service
+# Restart Apache 2 server on Linux/Unix sudo service apache2 restart  # Start Apache 2 server on Linux/Unix sudo service apache2 start  # Stop Apache 2 server on Linux/Unix sudo service apache2 stop  # Reload Apache 2 server on Linux/Unix &quot;No downtime!&quot; sudo service apache2 reload
+ #how to start a web server linux  sudo service apache2 start
+# how to stop a web server linux sudo service apache2 stop

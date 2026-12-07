@@ -1,0 +1,2 @@
+__code-examples__html__how_to_crop_an_image_in_html__?
+&lt;head&gt; &lt;style&gt; .crop {   width: 200px;   height: 150px;   overflow: hidden; }  .crop img {   width: 400px;   height: 300px;   margin: -75px 0 0 -100px; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   	&lt;!-- This is an image that exists online --&gt; 	&lt;div class=&quot;crop&quot;&gt;         &lt;img src=&quot;https://i.stack.imgur.com/wPh0S.jpg&quot; alt=&quot;Donald Duck&quot;&gt;     &lt;/div&gt; &lt;/body&gt;

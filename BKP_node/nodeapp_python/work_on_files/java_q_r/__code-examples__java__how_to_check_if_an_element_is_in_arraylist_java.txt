@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_if_an_element_is_in_arraylist_java__?
+// creating an Empty Integer ArrayList         ArrayList&lt;Integer&gt; arr = new ArrayList&lt;Integer&gt;(4); // using add() to initialize values // [1, 2, 3, 4]         arr.add(1);         arr.add(2);         arr.add(3);         arr.add(4);  // use contains() to check if the element // 2 exits or not         boolean ans = arr.contains(2);

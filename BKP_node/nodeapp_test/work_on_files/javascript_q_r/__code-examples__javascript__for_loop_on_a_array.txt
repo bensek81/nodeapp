@@ -1,0 +1,7 @@
+__code-examples__javascript__for_loop_on_a_array__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  for (var i = 0; i &lt; colors.length; i++) {      console.log(colors[i]);  }
+var array = [1, 2, 3, 4, 5]; // made an array  for (var i = 0; array[i]; i++) // browse your array with this simple condition on index 	console.log('element '+i+' = '+array[i]);  //output: element 0 = 1 element 1 = 2 element 2 = 3 element 3 = 4 element 4 = 5
+var colors = ['red', 'green', 'blue']; 	 	colors.forEach((color, colorIndex) =&gt; {      console.log(colorIndex + &quot;. &quot; + color);      });
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;h2&gt;JavaScript For Loop&lt;/h2&gt;  &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; const cars = [&quot;BMW&quot;, &quot;Volvo&quot;, &quot;Saab&quot;, &quot;Ford&quot;];  let i = 0; let len = cars.length; let text = &quot;&quot;;  for (; i &lt; len; ) {   text += cars[i] + &quot;&lt;br&gt;&quot;;   i++; } document.getElementById(&quot;demo&quot;).innerHTML = text; &lt;/script&gt;  &lt;/body&gt; &lt;/html&gt; 
+let colors = ['red', 'green', 'blue']; for (const color of colors){     console.log(color); }
+let array = [&quot;loop&quot;, &quot;this&quot;, &quot;array&quot;]; // input array variable for (let i = 0; i &lt; array.length; i++) { // iteration over input 	console.log(array[i]); // logs the elements from the current input }

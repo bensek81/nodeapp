@@ -1,0 +1,7 @@
+__code-examples__python__file_exist_python__?
+import os  os.path.exists(&quot;file.txt&quot;) # Or folder, will return true or false
+import os.path  if os.path.isfile('filename.txt'):     print (&quot;File exist&quot;) else:     print (&quot;File not exist&quot;) 
+import os.path  if os.path.isfile('filename.txt'):     print (&quot;File exist&quot;) else:     print (&quot;File not exist&quot;)
+import os.path  if os.path.exists('filename.txt'):     print (&quot;File exist&quot;) else:     print (&quot;File not exist&quot;)
+#using pathlib from pathlib import Path  file_name = Path(&quot;file.txt&quot;) if file_name.exists():     print(&quot;exists&quot;)  else:     print(&quot;does not exist&quot;) 
+path.exists(&quot;guru99.txt&quot;)

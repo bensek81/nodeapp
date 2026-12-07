@@ -1,0 +1,6 @@
+__code-examples__php__create_a_class_in_php__?
+&lt;?php class Fruit {   public $name;   public $color;    function __construct($name, $color) {     $this-&gt;name = $name;     $this-&gt;color = $color;   }   function get_name() {     return $this-&gt;name;   }   function get_color() {     return $this-&gt;color;   } }  $apple = new Fruit(&quot;Apple&quot;, &quot;red&quot;); echo $apple-&gt;get_name(); echo &quot;&lt;br&gt;&quot;; echo $apple-&gt;get_color(); ?&gt;
+class Bike {     	function Bike() {             $this-&gt;type = 'BMX';     } }  $blackSheep = new Bike();  print $blackSheep-&gt;type;
+ &lt;?php class Foo { &nbsp; &nbsp; public $aMemberVar = 'aMemberVar Member Variable'; &nbsp; &nbsp; public $aFuncName = 'aMemberFunc'; &nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp; &nbsp; function aMemberFunc() { &nbsp; &nbsp; &nbsp; &nbsp; print 'Inside `aMemberFunc()`'; &nbsp; &nbsp; } }  $foo = new Foo;  function getVarName() { &nbsp; &nbsp;&nbsp; return 'aFuncName';  }  print $foo-&gt;{$foo-&gt;{getVarName()}}();  
+The  PHP Object-Oriented Programming concepts are: Class  Objects Inheritance Interface Abstraction Magic Methods
+var numbers = [10, 20, 30, 40] // sums to 100var sum = 0;for (var i = 0; i &lt; numbers.length; i++) {  sum += numbers[i]}

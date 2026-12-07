@@ -1,0 +1,2 @@
+__code-examples__php__guzzlehttp_post_json_example__?
+use GuzzleHttp\Client;  $client = new Client();  $response = $client-&gt;post('url', [     GuzzleHttp\RequestOptions::JSON =&gt; ['foo' =&gt; 'bar'] // or 'json' =&gt; [...] ]);

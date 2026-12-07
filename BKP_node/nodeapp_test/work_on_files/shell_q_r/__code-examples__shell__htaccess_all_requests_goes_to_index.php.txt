@@ -1,0 +1,2 @@
+__code-examples__shell__htaccess_all_requests_goes_to_index.php__?
+# eg. on cpanel, set document root to Laravels 'public' folder # put .htaccess to 'public_html' / root directory  RewriteEngine on RewriteBase /frameworkRootFolder/ RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^(.*)$ /frameworkRootFolder/index.php [L,QSA]

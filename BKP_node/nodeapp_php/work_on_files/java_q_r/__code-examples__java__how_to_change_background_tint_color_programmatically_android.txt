@@ -1,0 +1,2 @@
+__code-examples__java__how_to_change_background_tint_color_programmatically_android__?
+    Drawable buttonDrawable = button.getBackground();     buttonDrawable = DrawableCompat.wrap(buttonDrawable);     //the color is a direct color int and not a color resource     DrawableCompat.setTint(buttonDrawable, Color.RED);     button.setBackground(buttonDrawable); 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_capture_screen_as_pixel_array__?
+HWND desktop = GetDesktopWindow(); HDC desktopHdc = GetDC(desktop); COLORREF color = GetPixel(desktopHdc, x, y); 

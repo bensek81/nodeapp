@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_add_new_property_array_object__?
+const data = [{ name: 'dendi', age: 23 }, { name: 'dhani' }]
+const result = data.filter((v, i) => {
+	if (!Object.keys(v).includes('age')) {
+		Object.defineProperty(v, 'age', {
+			value: 25,
+			writeable: true,
+			enumerable: true
+		})
+	}
+	return v
+})

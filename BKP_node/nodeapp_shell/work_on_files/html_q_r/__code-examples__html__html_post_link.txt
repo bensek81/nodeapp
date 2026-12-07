@@ -1,0 +1,2 @@
+__code-examples__html__html_post_link__?
+&lt;form name=&quot;myform&quot; action=&quot;handle-data.php&quot; method=&quot;post&quot;&gt;   &lt;label for=&quot;query&quot;&gt;Search:&lt;/label&gt;   &lt;input type=&quot;text&quot; name=&quot;query&quot; id=&quot;query&quot;/&gt;   &lt;button&gt;Search&lt;/button&gt; &lt;/form&gt;  &lt;script&gt; var button = document.querySelector('form[name=&quot;myform&quot;] &gt; button'); button.addEventListener(function() {   document.querySelector(&quot;form[name=&quot;myform&quot;]&quot;).submit(); }); &lt;/script&gt; 

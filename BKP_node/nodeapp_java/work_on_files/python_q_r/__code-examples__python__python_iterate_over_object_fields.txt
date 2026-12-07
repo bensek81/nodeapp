@@ -1,0 +1,2 @@
+__code-examples__python__python_iterate_over_object_fields__?
+&gt;&gt;&gt; dir(obj) ['__class__', '__delattr__', '__dict__', '__doc__', '__format__', '__getattribute__', '__hash__', '__init__', '__module__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'bar', 'foo', 'func']  &gt;&gt;&gt; [a for a in dir(obj) if not a.startswith('__')] ['bar', 'foo', 'func']

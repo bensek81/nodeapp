@@ -1,0 +1,2 @@
+__code-examples__sql__insert_pg_result_of_select__?
+insert into items_ver (item_id, name, item_group) select item_id, name, item_group from items where item_id=2;

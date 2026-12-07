@@ -1,0 +1,2 @@
+__code-examples__css__matsnackbar_background_color__?
+/*In the ts file:*/ this.snackBar.openFromComponent(SnackComponent, {       data: {         message: 'Hello, snackbar!'       },       duration: 2000,       panelClass: ['snackbar'] /*This is the class you'll refer to*/     }); /*In the css file:*/ .snackbar {   background: lightgreen; }

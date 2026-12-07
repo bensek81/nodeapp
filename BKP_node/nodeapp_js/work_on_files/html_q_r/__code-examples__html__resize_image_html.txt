@@ -1,0 +1,4 @@
+__code-examples__html__resize_image_html__?
+&lt;!-- Resize image using html   When we add any image in 'src' attribute of 'img' tag then image appears with original size on webpage and if we want to resize the image we have to add extra attribute i.e. height and width to img tag to resize the image --&gt;  Simple img tag &lt;img src=&quot;image_path&quot; alt=&quot;Image Sample&quot;&gt;  With height and width attribute &lt;img src=&quot;image_path&quot; width=&quot;200&quot; height=&quot;40&quot; alt=&quot;Image Sample&quot;&gt;  &lt;!-- I hope it will help you. Namaste Stay Home Stay Safe --&gt;
+.container {   width: 50%;   height: 200px;   overflow: hidden; }  .container img {   max-width: 100%;   height: auto;   display: block; }
+&lt;figure class=&quot;image is-128x128&quot;&gt;   &lt;img src=&quot;https://bulma.io/images/placeholders/256x256.png&quot;&gt; &lt;/figure&gt;

@@ -1,0 +1,2 @@
+__code-examples__css__how_to_alternate_background_colour_in_html_div_elements_in_css__?
+/* to color odd children in parent-container with children of type div */ #parent-container &gt; div:nth-child(odd) {  background-color:red; }  /* to color even children in parent-container with children of type div */ #parent-container &gt; div:nth-child(even) {  background-color:red; }

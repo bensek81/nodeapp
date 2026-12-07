@@ -1,0 +1,5 @@
+__code-examples__cpp__%23define_in_cpp__?
+#include &lt;iostream&gt;     // macro definition  #define LIMIT 5   int main()  {      for (int i = 0; i &lt; LIMIT; i++) {          std::cout &lt;&lt; i &lt;&lt; &quot;\n&quot;;      }         return 0;  } 
+#define SPEED ios::sync_with_stdio(false); cin.tie(0); cout.tie(0) #define ar array #define ll long long #define pb push_back
+// The #define preprocessor directive creates symbolic constants #include &lt;iostream&gt; using namespace std;  #define CONSTANT 2.71828  int main () {    cout &lt;&lt; &quot;Declared constant: &quot; &lt;&lt; CONSTANT &lt;&lt; endl;      return 0; }
+// #define is a macro that lets you use an alias name to // make code more readable. During C++'s preproccessing stage, your macro // will be replaced with the suitable code needed for proper compiling.   #include &lt;iostream&gt; // used to define constants, types, functions and more....  #define SIZE 5  #define MacroInt int  #define getmax(a,b) ((a)&gt;(b)?(a):(b))  int main(){   	MacroInt myIntAsMacro = 7;     std::cout&lt;&lt; getmax(SIZE, myIntAsMacro); // will return 7 } 

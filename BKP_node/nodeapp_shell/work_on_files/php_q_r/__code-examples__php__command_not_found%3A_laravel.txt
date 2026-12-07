@@ -1,0 +1,7 @@
+__code-examples__php__command_not_found%3A_laravel__?
+export PATH=&quot;$PATH:$HOME/.composer/vendor/bin&quot; 
+export PATH=~/.config/composer/vendor/bin:$PATH  source ~/.bashrc
+echo 'export PATH=&quot;~/.config/composer/vendor/bin&quot;' &gt;&gt; ~/.bashrc # or echo 'export PATH=&quot;~/.config/composer/vendor/bin&quot;' &gt;&gt; ~/.zshrc
+#these commands executed on Ubunyu 20.04 export PATH=~/.config/composer/vendor/bin:$PATH source ~/.bashrc
+source ~/.bashrc 
+# For mac just run these 2 commands echo 'export PATH=&quot;$HOME/.composer/vendor/bin:$PATH&quot;' &gt;&gt;  ~/.zshrc source ~/.zshrc

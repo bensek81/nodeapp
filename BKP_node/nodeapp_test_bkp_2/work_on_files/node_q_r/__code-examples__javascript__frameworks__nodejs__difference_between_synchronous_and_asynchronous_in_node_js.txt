@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__difference_between_synchronous_and_asynchronous_in_node_js__?
+// Example 1 - Synchronous (blocks)
+var result = database.query("SELECT * FROM hugetable");
+console.log("Query finished");
+console.log("Next line");
+
+
+// Example 2 - Asynchronous (doesn't block) 
+database.query("SELECT * FROM hugetable", function(result) {
+    console.log("Query finished");
+});
+console.log("Next line");

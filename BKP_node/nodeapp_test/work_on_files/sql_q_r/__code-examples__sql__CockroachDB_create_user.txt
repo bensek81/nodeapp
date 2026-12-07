@@ -1,0 +1,2 @@
+__code-examples__sql__CockroachDB_create_user__?
+#Create User CREATE USER &lt;CREATEDUSER&gt; WITH PASSWORD '&lt;PASSWORD&gt;';  #Grants Permission for database or table GRANT SELECT, INSERT, UPDATE, DELETE ON DATABASE &lt;DATABASENAME&gt; TO &lt;CREATEDUSER&gt;;  #Revoke access from database or table REVOKE SELECT ON DATABASE &lt;DATABASENAME&gt; FROM &lt;USER_OR_ROLE&gt;;

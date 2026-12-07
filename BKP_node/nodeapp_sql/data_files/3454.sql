@@ -1,0 +1,14 @@
+3454
+
+Tue Oct 12 2021 10:59:27 GMT+0100 (GMT+01:00)
+
+ rename azure database
+
+USE master;
+GO ALTER DATABASE MyTestDatabase
+SET
+  SINGLE_USER WITH ROLLBACK IMMEDIATE GO ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy;
+GO ALTER DATABASE MyTestDatabaseCopy
+SET
+  MULTI_USER GO
+

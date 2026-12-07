@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_create_html_element__?
+var newDiv = $('<div>My new div</div>');  //create Div Element w/ jquery
+$( "#someOtherElement" ).append(newDiv); //append new div somewhere__code-examples__javascript__frameworks__jquery__jquery_create_html_element__?
+$('<div>hello</div>').appendTo('#parent');__code-examples__javascript__frameworks__jquery__jquery_create_html_element__?
+$("p").append(" <b>You can write your Text Here </b>.");

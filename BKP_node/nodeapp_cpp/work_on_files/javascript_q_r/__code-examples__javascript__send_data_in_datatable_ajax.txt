@@ -1,0 +1,2 @@
+__code-examples__javascript__send_data_in_datatable_ajax__?
+$('#datatable').DataTable({         order: [],         responsive: true,         autoWidth: false,         processing: true,         serverSide: true,         ajax: {             url: AJAX_URL,             data(d) {                 d.parameter_name_1 = 'value';               	d.parameter_name_2 = 'value';             }         },         columns: [           {           ---}         ] });

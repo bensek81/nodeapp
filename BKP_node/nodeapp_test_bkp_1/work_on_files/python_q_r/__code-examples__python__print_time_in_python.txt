@@ -1,0 +1,7 @@
+__code-examples__python__print_time_in_python__?
+from datetime import datetime now = datetime.now() print (now.strftime(&quot;%Y-%m-%d %H:%M:%S&quot;))   Output: 2020-06-19 10:34:45
+import datetime &nbsp; currentDT = datetime.datetime.now() print(str(currentDT))  # prints XXXX-XX-XX XX:XX:XX.XXXXXX # or  import datetime &nbsp; currentDT = datetime.datetime.now() &nbsp; print (&quot;Current Year is: %d&quot; % currentDT.year) print (&quot;Current Month is: %d&quot; % currentDT.month) print (&quot;Current Day is: %d&quot; % currentDT.day) print (&quot;Current Hour is: %d&quot; % currentDT.hour) print (&quot;Current Minute is: %d&quot; % currentDT.minute) print (&quot;Current Second is: %d&quot; % currentDT.second) print (&quot;Current Microsecond is: %d&quot; % currentDT.microsecond) # prints &quot;&quot;&quot; Current Year is: XXXX Current Month is: XX Current Day is: XX Current Hour is: XX Current Minute is: XX Current Second is: XX Current Microsecond is: XXXXXX &quot;&quot;&quot;
+import datetime now = datetime.datetime.now() print (now.strftime(&quot;%Y-%m-%d %H:%M:%S&quot;)) # key: https://strftime.org/
+ from datetime import datetime  now = datetime.now()  current_time = now.strftime(&quot;%H:%M:%S&quot;) print(&quot;Current Time =&quot;, current_time) 
+import datetime now = datetime.datetime.now() print (&quot;Current date and time : &quot;) print (now.strftime(&quot;%Y-%m-%d %H:%M:%S&quot;))  
+ import time  t = time.localtime() current_time = time.strftime(&quot;%H:%M:%S&quot;, t) print(current_time) 

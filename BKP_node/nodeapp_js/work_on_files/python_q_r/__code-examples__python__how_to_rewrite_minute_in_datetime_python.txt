@@ -1,0 +1,2 @@
+__code-examples__python__how_to_rewrite_minute_in_datetime_python__?
+from datetime import datetime date = datetime.strptime('26 Sep 2012', '%d %b %Y') newdate = date.replace(hour=11, minute=59) 

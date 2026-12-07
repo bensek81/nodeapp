@@ -1,0 +1,2 @@
+__code-examples__cpp__Dynamically_allocate_a_string_object_and_save_the_address_in_the_pointer_variable_p.__?
+#include &lt;iostream&gt;  int main() { string* p; int n;  p = new string; // Dynamically allocate a string object and save the address in the pointer variable p.  }

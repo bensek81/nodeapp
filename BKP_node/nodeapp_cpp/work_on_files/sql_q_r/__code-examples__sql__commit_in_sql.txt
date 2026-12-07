@@ -1,0 +1,4 @@
+__code-examples__sql__commit_in_sql__?
+&bull; COMMIT &mdash;&gt; making all pending changes permanent; &bull; SAVEPOINT name &mdash;&gt; marks a save point &bull; ROLLBACK &mdash;&gt; discharges all pending changes to prev commit &bull; ROLLBACK TO name &mdash;&gt; rolls back changes to savepoint
+ COMMIT &mdash;&gt; making all pending changes permanent; &bull; SAVEPOINT name &mdash;&gt; marks a save point &bull; ROLLBACK &mdash;&gt; discharges all pending changes to prev commit &bull; ROLLBACK TO name &mdash;&gt; rolls back changes to savepoint 
+DELETE clause is from DML, we can use ROLLBACK to recover the data. &bull; ROLLBACK &mdash;&gt; discharges all pending changes to prev commit &bull; ROLLBACK TO name &mdash;&gt; rolls back changes to savepoint

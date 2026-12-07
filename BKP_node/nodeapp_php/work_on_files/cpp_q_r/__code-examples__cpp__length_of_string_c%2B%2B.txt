@@ -1,0 +1,7 @@
+__code-examples__cpp__length_of_string_c%2B%2B__?
+// string::length #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;Test string&quot;);   std::cout &lt;&lt; &quot;The size of str is &quot; &lt;&lt; str.length() &lt;&lt; &quot; bytes.\n&quot;;   return 0; }
+str.length();
+#include &lt;iostream&gt; #include &lt;string&gt;  int main() {   string str = &quot;iftee&quot;;      //method 1: using length() function   int len = str.length();   cout &lt;&lt; &quot;The String Length: &quot; &lt;&lt; len &lt;&lt; endl;      //method 2: using size() function   int len2 = str.size();   cout &lt;&lt; &quot;The String Length: &quot; &lt;&lt; len2 &lt;&lt; endl;      return 0; }
+#include &lt;string&gt; #include &lt;iostream&gt;  int main() {     std::string s(21, '*');      std::cout &lt;&lt; s &lt;&lt; std::endl;      return 0; } 
+string str =&quot;hello world&quot;;  //different ways to find length of a string:  str.length();  str.size();  
+#include &lt;iostream&gt; #include &lt;cstring&gt; using namespace std;  int main() {    // initialize C-string   char song[] = &quot;We Will Rock You!&quot;;    // print the length of the song string   cout &lt;&lt; strlen(song);    return 0; }  // Output: 17

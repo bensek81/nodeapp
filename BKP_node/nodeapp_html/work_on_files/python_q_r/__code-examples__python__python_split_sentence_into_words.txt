@@ -1,0 +1,4 @@
+__code-examples__python__python_split_sentence_into_words__?
+sentence = 'Hello world a b c' split_sentence = sentence.split(' ') print(split_sentence)
+def split(word): &nbsp;&nbsp;&nbsp;&nbsp;return [char for char in word]   word = &quot;word&quot; print(split(word)) #output: [&quot;w&quot;, &quot;o&quot;, &quot;r&quot;, &quot;d&quot;] 
+text= &quot;I am Batman&quot; splitted_text= text.split()  Print(splitted_text)

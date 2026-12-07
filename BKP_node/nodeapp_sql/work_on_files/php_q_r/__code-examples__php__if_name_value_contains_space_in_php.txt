@@ -1,0 +1,2 @@
+__code-examples__php__if_name_value_contains_space_in_php__?
+if ($str == trim($str) &amp;&amp; strpos($str, ' ') !== false) {     echo 'has spaces, but not at beginning or end'; }

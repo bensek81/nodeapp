@@ -1,0 +1,7 @@
+__code-examples__shell__git_allow_unrelated_histories__?
+git pull origin master --allow-unrelated-histories
+fatal: refusing to merge unrelated histories solution: git pull --allow-unrelated-histories
+git pull origin branchname --allow-unrelated-histories 
+git pull origin main --allow-unrelated-histories
+git pull origin master --allow-unrelated-histories 
+I think its get sorted after using below command &gt;git pull --allow-unrelated-histories

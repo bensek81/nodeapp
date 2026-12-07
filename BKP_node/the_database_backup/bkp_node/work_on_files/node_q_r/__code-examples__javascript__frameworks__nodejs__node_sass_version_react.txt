@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__node_sass_version_react__?
+yarn add node-sass@4.14.1var sass = require('node-sass');
+sass.render({
+  file: scss_filename,
+  [, options..]
+}, function(err, result) { /*...*/ });
+// OR
+var result = sass.renderSync({
+  data: scss_content
+  [, options..]
+});

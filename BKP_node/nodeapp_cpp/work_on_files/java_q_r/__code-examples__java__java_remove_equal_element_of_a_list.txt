@@ -1,0 +1,3 @@
+__code-examples__java__java_remove_equal_element_of_a_list__?
+public static &lt;T&gt; List&lt;T&gt; removeDuplicates(List&lt;T&gt; list){   Set&lt;T&gt; set = new LinkedHashSet&lt;&gt;(list);   return new ArrayList&lt;T&gt;(set); }
+public static &lt;T&gt; ArrayList&lt;T&gt; removeDuplicates(ArrayList&lt;T&gt; list){   Set&lt;T&gt; set = new LinkedHashSet&lt;&gt;(list);   return new ArrayList&lt;T&gt;(set); }

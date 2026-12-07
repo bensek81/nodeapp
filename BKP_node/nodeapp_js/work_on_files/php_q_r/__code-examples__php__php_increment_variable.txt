@@ -1,0 +1,4 @@
+__code-examples__php__php_increment_variable__?
+$var = 0; // use value (0) THEN increment by one $var++; // increment by one THEN use value (1) ++$var;  // aside: increment by custom amount (1 emulates the above) $var += 1; $var += $step;
+// To increment a variable by 1 $var++;
+$variable++;

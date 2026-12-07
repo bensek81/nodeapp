@@ -1,0 +1,7 @@
+__code-examples__java__java_print__?
+//print and create new line after System.out.println(&quot;text&quot;); System.out.println(String); //You can use any variable type, not just strings, although //they are the most common  //Print without creating a new line System.out.print(&quot;text&quot;); System.out.print(String);
+System.out.println(&quot;Hello, World!&quot;); /*type System the class, the .out the field, and the println short  for print line */ 
+System.out.println(&quot;whatever you want&quot;); //you can type sysout and then ctrl + space 
+System.out.println(&quot;Your text here.&quot;);
+String[] array = new String[] {&quot;John&quot;, &quot;Mary&quot;, &quot;Bob&quot;}; System.out.println(Arrays.toString(array)); // [John, Mary, Bob]
+System.out.print(&lt;string&gt;); //prints in the same line as the previous print System.out.println(&lt;string&gt;); //prints in a new line  // Example System.out.print(&quot;This &quot;); System.out.print(&quot;will &quot;); System.out.print(&quot;be &quot;); System.out.print(&quot;all &quot;); System.out.print(&quot;in &quot;); System.out.print(&quot;one &quot;); System.out.print(&quot;line.&quot;);  System.out.println(&quot;Hello World!&quot;); System.out.println(&quot;second line&quot;);

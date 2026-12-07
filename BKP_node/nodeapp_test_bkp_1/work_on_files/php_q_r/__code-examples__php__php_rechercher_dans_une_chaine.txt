@@ -1,0 +1,2 @@
+__code-examples__php__php_rechercher_dans_une_chaine__?
+&lt;?php   $string = 'Hello World!';   if(stristr($string, 'terre') === FALSE) {    echo '&quot;terre&quot; non trouv&eacute; dans la cha&icirc;ne de caract&egrave;res';   } // affiche : &quot;terre&quot; non trouv&eacute; dans la cha&icirc;ne de caract&egrave;res ?&gt;

@@ -1,0 +1,2 @@
+__code-examples__shell__remove_debian_gnu%2Flinux_-_continue_with_install_process__?
+Open command prompt: cmd Type bcdedit (as Marcos suggested) You will find the booting partitions (this term doesn't really exist) Spot the partition that says &quot;Continue with installation&quot;  as a description Copy its {identifier} (yeah, that long number) Finally, type bcdedit /delete {identifier},  where in the place of identifier you have to put the identifier you selected. (Make sure to keep the identifier between braces {..} ). Type bcdedit to confirm deletion

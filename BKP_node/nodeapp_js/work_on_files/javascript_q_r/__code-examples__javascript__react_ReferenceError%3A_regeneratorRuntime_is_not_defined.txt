@@ -1,0 +1,4 @@
+__code-examples__javascript__react_ReferenceError%3A_regeneratorRuntime_is_not_defined__?
+// yarn add @babel/plugin-transform-runtime --dev // yarn add @babel/runtime  //.babelrc  &quot;plugins&quot;: [     [&quot;@babel/plugin-transform-runtime&quot;,       {         &quot;regenerator&quot;: true       }     ]   ], 
+# First install the package yarn add babel-polyfill --dev # or npm add babel-polyfill --dev # Then require it in the angular.json &quot;scripts&quot;: [&quot;node_modules/babel-polyfill/dist/polyfill.min.js&quot;]
+// In package.json add  { ...   &quot;browserslist&quot;: {     &quot;production&quot;: [       &quot;&gt;0.2%&quot;,       &quot;not dead&quot;,       &quot;not op_mini all&quot;     ],     &quot;development&quot;: [       &quot;last 1 chrome version&quot;,       &quot;last 1 firefox version&quot;,       &quot;last 1 safari version&quot;     ]   }   ...

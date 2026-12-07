@@ -1,0 +1,2 @@
+__code-examples__css__see_css_from_site__?
+var sts = document.styleSheets; var result = []; for (var i = 0; i &lt; sts.length; i++) {     var st = sts.item(i);     if (st &amp;&amp; st.href) {        result.push(st.href.match(/\w*\.css/));     } } console.dir(result);

@@ -1,0 +1,2 @@
+__code-examples__javascript__access_variable_outside_for_loop_javascript__?
+var x = []; var y = [1,2,3,4]// see the change here      var i; for (i = 0; i &lt; y.length; ++i) {     x.push(y[i]); // push every element here } console.log(x);

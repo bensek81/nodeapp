@@ -1,0 +1,5 @@
+__code-examples__php__laravel_check_if_table_has_column__?
+if (Schema::hasColumn('users', 'phone')) {  	Schema::table('users', function (Blueprint $table){        $table-&gt;dropColumn('phone');     }); }
+// You may check for the existence of a table or column // using the hasTable and hasColumn methods:  if (Schema::hasTable('users')) {     // The &quot;users&quot; table exists... }  if (Schema::hasColumn('users', 'email')) {     // The &quot;users&quot; table exists and has an &quot;email&quot; column... }
+Schema::hasColumn('users', 'email') // laravel
+if (Schema::hasTable('users')) {     // The &quot;users&quot; table exists... }  if (Schema::hasColumn('users', 'email')) {     // The &quot;users&quot; table exists and has an &quot;email&quot; column... }

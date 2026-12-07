@@ -1,0 +1,5 @@
+__code-examples__python__pandas_save_without_index__?
+df.to_csv('out.csv')
+df.to_csv('file_name.csv')
+#Save to csv without index: df.to_csv('name.csv', index=False)
+df.to_csv(file_name, sep='\t')

@@ -1,0 +1,2 @@
+__code-examples__java__for_with_two_values_java__?
+public class forloop {     public static void main(String[] args) {         // for loop with two variable i &amp; j         // i will start with 0 and keep on incrementing till 10         // j will start with 10 and keep on decrementing till 0         for (int i = 0, j = 10; i &lt; 10 &amp;&amp; j &gt; 0; i++, j--) {             System.out.println(&quot;i = &quot; + i + &quot; :: &quot; + &quot;j = &quot; + j);         }     } }

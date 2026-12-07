@@ -1,0 +1,2 @@
+__code-examples__cpp__roscpp_publish_int32__?
+#include &lt;std_msgs/Int8.h&gt;  std_msgs::Int8 msg; msg.data = 17; ROS_INFO(&quot;%d&quot;, msg.data); chatter_pub.publish(msg);

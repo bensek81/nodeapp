@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_sum_with_group_by__?
+-- Sum Columns only show up in SELECT statement  -- All other columns must be in both SELECT categories_column, SUM(units_column) AS total_units FROM schema.table GROUP BY categories_column;

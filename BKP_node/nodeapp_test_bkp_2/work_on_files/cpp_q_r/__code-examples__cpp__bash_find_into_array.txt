@@ -1,0 +1,2 @@
+__code-examples__cpp__bash_find_into_array__?
+readarray -d '' array &lt; &lt;(find . -name &quot;$input&quot; -print0) 

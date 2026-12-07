@@ -1,0 +1,4 @@
+__code-examples__javascript__mongoose_connection_nodejs__?
+const mongoose = require('mongoose');  const connectDB = async () =&gt; {     mongoose         .connect('mongodb://localhost:27017/playground', {             useCreateIndex: true,             useNewUrlParser: true,             useUnifiedTopology: true,             useFindAndModify: false         })         .then(() =&gt; console.log('Connected Successfully'))         .catch((err) =&gt; console.error('Not Connected')); }  module.exports = connectDB;
+mongoose.connect('mongodb://localhost:27017/test', {   useMongoClient: true,   connectTimeoutMS: 1000 })
+mongoose.connect('mongodb://username:password@host:port/database?options...', {useNewUrlParser: true});

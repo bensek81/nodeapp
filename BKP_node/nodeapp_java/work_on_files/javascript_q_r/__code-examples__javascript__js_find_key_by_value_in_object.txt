@@ -1,0 +1,4 @@
+__code-examples__javascript__js_find_key_by_value_in_object__?
+function getKeyByValue(object, value) {   return Object.keys(object).find(key =&gt; object[key] === value); }   const map = {&quot;first&quot; : &quot;1&quot;, &quot;second&quot; : &quot;2&quot;}; console.log(getKeyByValue(map,&quot;2&quot;));
+Object.keys(object).find(key =&gt; object[key] === value)
+const person = {   name: 'Bob',   age: 47 }  Object.keys(person).forEach((key) =&gt; {   console.log(person[key]); // 'Bob', 47 });

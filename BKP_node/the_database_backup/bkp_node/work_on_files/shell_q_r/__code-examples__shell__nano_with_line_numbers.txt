@@ -1,0 +1,6 @@
+__code-examples__shell__nano_with_line_numbers__?
+nano --linenumbers [filename]
+Press  Alt+#  or Alt+Shift+3
+according to the man page for nanorc, you can add set linenumbers in ~/.nanorc, /etc/nanorc, $XDG_CONFIG_HOME/nano/nanorc or ~/.config/nano/nanorc.
+To show line numbers along the side: ALT + SHIFT + 3 To show cursor position at the bottom: ALT + C (or CTRL + C for temporary)
+       -l, --linenumbers               Display line numbers to the left of the text area. 

@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_middle_of_array__?
+var arr = [1,2,3,4,5];  return arr[Math.floor(arr.length/2)];
+var value = arr[arr.length / 2 | 0];

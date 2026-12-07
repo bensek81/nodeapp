@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_9_how_to_get_previous_state__?
+//Update angular 6+ //The events.filter gives error because filter is not part of events, so change the code to  import { filter, pairwise } from 'rxjs/operators';  this.router.events .pipe(filter((evt: any) =&gt; evt instanceof RoutesRecognized), pairwise()) .subscribe((events: RoutesRecognized[]) =&gt; {   console.log('previous url', events[0].urlAfterRedirects);   console.log('current url', events[1].urlAfterRedirects); });

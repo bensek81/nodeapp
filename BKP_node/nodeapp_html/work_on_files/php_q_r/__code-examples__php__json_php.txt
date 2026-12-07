@@ -1,0 +1,7 @@
+__code-examples__php__json_php__?
+function IsJsonString(str) {     try {         JSON.parse(str);     } catch (e) {         return false;     }     return true; }
+//Json Encode  $person = array(      &quot;name&quot; =&gt; &quot;KINGASV&quot;,      &quot;title&quot; =&gt; &quot;CTO&quot; );  $personJSON=json_encode($person);//returns JSON string  //Json Decode  $personJSON = '{&quot;name&quot;:&quot;KINGASV&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // KINGASV 
+header('Content-type: application/json'); echo json_encode($array);
+$data = json_decode(file_get_contents('php://input'), true); print_r($data); echo $data; 
+&lt;?php $jsonurl = &quot;http://api.wipmania.com/json&quot;; $json = file_get_contents($jsonurl); var_dump(json_decode($json)); ?&gt;
+//Json Encode  $person = array(      &quot;name&quot; =&gt; &quot;KINGASV&quot;,      &quot;title&quot; =&gt; &quot;CTO&quot; );  $personJSON=json_encode($person);//returns JSON string  //Json Decode  $personJSON = '{&quot;name&quot;:&quot;KINGASV&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // KINGASV  

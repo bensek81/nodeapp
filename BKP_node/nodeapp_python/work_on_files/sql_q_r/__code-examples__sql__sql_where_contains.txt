@@ -1,0 +1,7 @@
+__code-examples__sql__sql_where_contains__?
+WHERE CustomerName LIKE 'a%'	 --Finds any values that start with &quot;a&quot; WHERE CustomerName LIKE '%a'	 --Finds any values that end with &quot;a&quot; WHERE CustomerName LIKE '%or%'	 --Finds any values that have &quot;or&quot; in any position WHERE CustomerName LIKE '_r%'	 --Finds any values that have &quot;r&quot; in the second position WHERE CustomerName LIKE 'a__%'	 --Finds any values that start with &quot;a&quot; and are at least 3 characters in length WHERE ContactName LIKE 'a%o'	 --Finds any values that start with &quot;a&quot; and ends with &quot;o&quot;
+SELECT * FROM tbl WHERE tbl.col NOT LIKE '%text%';
+SELECT * FROM mytable WHERE column1 LIKE '%word1%'    OR column1 LIKE '%word2%'    OR column1 LIKE '%word3%'
+SELECT * FROM table WHERE Contains(Column, &quot;test&quot;); 
+-- To find an exact string SELECT * FROM [table] WHERE [field] LIKE '%stringtosearchfor%'. 
+IF (SELECT COUNT(*) FROM foos WHERE bar = 'baz') &gt; 0

@@ -1,0 +1,7 @@
+__code-examples__java__methods_in_java__?
+public class Main {   public static void main(String args[]) {     SayHi();          int sum = AddNums(5, 6);     System.out.println(sum);   }      public static void SayHi() { //This method has no return value     System.out.println(&quot;Hi!&quot;);   }      public static int AddNums(int a, int b) { //This method has a return value     return a + b; }
+//declare a function like this: void function(int parameter1) { 	//function body } //call the function like this: function(1);
+public class MyClass {   static int myMethod(int x) {     return 5 + x;   }    public static void main(String[] args) {     System.out.println(myMethod(3));   } } // Returns 8
+A method in java is a group of statements to carry out some operation also  known as functions.
+Method is a collection of statements which returns a value upon its execution Method have a return and the method's name may or not be same as the class name. Method is invoked explicitly. Method is not provided by compiler in any case. Methods are inherited by child classes.
+Method is a collection of statements which returns a value upon its execution.   Method have a return and the method's name may or not be same as the class name. Method is invoked explicitly. Method is not provided by compiler in any case. Methods are inherited by child classes.

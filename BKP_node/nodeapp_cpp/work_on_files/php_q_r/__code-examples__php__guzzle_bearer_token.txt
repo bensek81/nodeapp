@@ -1,0 +1,2 @@
+__code-examples__php__guzzle_bearer_token__?
+$newresponse = $basicauth-&gt;request(     'GET',     'api/1/curriculum',     ['debug'   =&gt; true],      ['headers' =&gt;          [             'Authorization' =&gt; &quot;Bearer {$acceso-&gt;access_token}&quot;         ]     ] )-&gt;getBody()-&gt;getContents();

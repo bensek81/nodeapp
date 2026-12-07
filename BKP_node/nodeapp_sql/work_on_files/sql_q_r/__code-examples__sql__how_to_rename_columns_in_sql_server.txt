@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_rename_columns_in_sql_server__?
+--The following example renames the column TerritoryID in the table Sales.SalesTerritory to TerrID in the AdventureWorks database.  EXEC sp_rename 'Sales.SalesTerritory.TerritoryID', 'TerrID', 'COLUMN';
+ALTER TABLE STUDENTS   RENAME TO ARTISTS;  
+EXEC sp_rename 'Sales.SalesTerritory.TerritoryID', 'TerrID', 'COLUMN'; 
+ALTER TABLE `db_name`.`table_name`  	CHANGE `current_column_name` `new_column_name` datatype(size) NOT NULL COMMENT '';

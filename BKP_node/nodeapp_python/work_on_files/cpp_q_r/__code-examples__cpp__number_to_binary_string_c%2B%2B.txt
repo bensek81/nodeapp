@@ -1,0 +1,4 @@
+__code-examples__cpp__number_to_binary_string_c%2B%2B__?
+std::string str = std::bitset&lt;8&gt;(123).to_string(); 
+auto int_bits_size = 32; // maximum number of bits for the integer auto some_integer = 123456789; std::string str = std::bitset&lt;int_bits_size&gt;(some_integer).to_string();
+  ==== Convert number to binary string C++ ======  int n = 100;  string s1=&quot;&quot; //Method 1:  string s1 = bitset&lt;8&gt;(n).to_string(); // 01100100 //Method 2  while(n) {  	s1 += (n%2) + '0';     n /= 2;  }  reverse(s1.begin(),s1.end()); // 1100100

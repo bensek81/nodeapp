@@ -1,0 +1,2 @@
+__code-examples__sql__Find_most_frequent_value_in_SQL_column__?
+SELECT       `column`,              COUNT(`column`) AS `value_occurrence`      FROM     `my_table`     GROUP BY `column`     ORDER BY `value_occurrence` DESC     LIMIT    1;

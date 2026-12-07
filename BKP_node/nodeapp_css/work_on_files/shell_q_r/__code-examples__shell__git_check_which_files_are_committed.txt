@@ -1,0 +1,4 @@
+__code-examples__shell__git_check_which_files_are_committed__?
+$ git diff-tree --no-commit-id --name-only -r bd61ad98 index.html javascript/application.js javascript/ie6.js 
+git diff --name-only HEAD HEAD~1
+$ git show --pretty=&quot;&quot; --name-only bd61ad98     index.html javascript/application.js javascript/ie6.js 

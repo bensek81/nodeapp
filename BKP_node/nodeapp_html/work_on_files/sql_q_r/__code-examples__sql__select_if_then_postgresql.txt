@@ -1,0 +1,2 @@
+__code-examples__sql__select_if_then_postgresql__?
+SELECT field1, field2,   CASE     WHEN field1&gt;0 THEN field2/field1     ELSE 0   END    AS field3 FROM test

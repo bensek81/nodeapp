@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__getting_ad_to_close_jquery__?
+<script src="//ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+   
+<div id="adbox"> ad code goes here </div>__code-examples__javascript__frameworks__jquery__getting_ad_to_close_jquery__?
+document.querySelector('#adbox').onclick = function() {
+  this.style.display = 'none';
+};__code-examples__javascript__frameworks__jquery__getting_ad_to_close_jquery__?
+$('#adbox').on('click', function() {
+  $(this).hide();
+});__code-examples__javascript__frameworks__jquery__getting_ad_to_close_jquery__?
+<div id="adbox"> ad code goes here </div>

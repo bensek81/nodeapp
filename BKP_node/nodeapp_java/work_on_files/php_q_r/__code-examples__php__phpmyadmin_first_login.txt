@@ -1,0 +1,2 @@
+__code-examples__php__phpmyadmin_first_login__?
+// in config.sample.inc.php change this to true $cfg['Servers'][$i]['AllowNoPassword'] = false; // in config.sample.inc.php add this  $cfg['Servers'][$i]['user'] = 'root'; $cfg['Servers'][$i]['password'] = '123'; // refresh

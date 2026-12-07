@@ -1,0 +1,2 @@
+__code-examples__java__java_take_out_cn_from_dn__?
+String dn = &quot;CN=Jimmy Blooptoop,OU=Someplace,OU=Employees,DC=Bloopsoft-Inc&quot;; LdapName ln = new LdapName(dn);  for(Rdn rdn : ln.getRdns()) {     if(rdn.getType().equalsIgnoreCase(&quot;CN&quot;)) {         System.err.println(&quot;CN is: &quot; + rdn.getValue());         break;     } }

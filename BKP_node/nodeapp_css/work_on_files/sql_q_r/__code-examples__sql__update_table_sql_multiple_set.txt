@@ -1,0 +1,2 @@
+__code-examples__sql__update_table_sql_multiple_set__?
+-- CANT do multiple sets but can do case UPDATE table SET ID = CASE WHEN ID = 2555 THEN 111111259                WHEN ID = 2724 THEN 111111261               WHEN ID = 2021 THEN 111111263               WHEN ID = 2017 THEN 111111264          END WHERE ID IN (2555,2724,2021,2017) 

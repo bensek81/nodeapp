@@ -1,0 +1,6 @@
+__code-examples__css__how_to_crop_images_in_css__?
+    .crop {         width: 200px;         height: 150px;         overflow: hidden;     }
+.img { 	object-fit: cover;            	object-position: 100% 0;  //move image position in x direction.    	object-position: 0 100%; //move image position in y direction. }
+.alligator-turtle {   object-fit: cover;   object-position: 100% 0;    width: 300px;   height: 337px; }
+img{ 	object-fit: cover; }
+.imgContainerDiv {   overflow: hidden; }

@@ -1,0 +1,2 @@
+__code-examples__javascript__puppeteer_quick_start__?
+const puppeteer = require('puppeteer');   (async () =&gt; {   const browser = await puppeteer.launch();   const page = await browser.newPage();   await page.goto('https://example.com');   await page.screenshot({path: 'example.png'});     await browser.close(); })();

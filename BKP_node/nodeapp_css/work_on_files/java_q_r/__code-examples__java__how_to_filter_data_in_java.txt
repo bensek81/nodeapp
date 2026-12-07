@@ -1,0 +1,2 @@
+__code-examples__java__how_to_filter_data_in_java__?
+List&lt;Person&gt; beerDrinkers = persons.stream()     .filter(p -&gt; p.getAge() &gt; 16).collect(Collectors.toList()); 

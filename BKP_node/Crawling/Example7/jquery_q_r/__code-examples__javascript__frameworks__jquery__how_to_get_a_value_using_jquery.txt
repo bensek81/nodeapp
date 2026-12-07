@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_a_value_using_jquery__?
+//for imput field given in HTML
+
+<input type="text" id="myid" class="myclass" >
+  
+// Using ID to find value
+  
+$("#myid").val();
+
+// Using Class to find value
+
+$(".myclass").val();
+ __code-examples__javascript__frameworks__jquery__how_to_get_a_value_using_jquery__?
+$("#textInput").val() // To get value of element textInput

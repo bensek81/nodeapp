@@ -1,0 +1,6 @@
+__code-examples__cpp__stoi_in_c%2B%2B__?
+std::string s = &quot;10&quot;; int i = std::stoi(s);
+// For C++11 and later versions string str1 = &quot;45&quot;;  string str2 = &quot;3.14159&quot;;  string str3 = &quot;31337 geek&quot;;   int myint1 = stoi(str1);  int myint2 = stoi(str2);  int myint3 = stoi(str3);   // Output stoi(&quot;45&quot;) is 45 stoi(&quot;3.14159&quot;) is 3 stoi(&quot;31337 geek&quot;) is 31337 
+atoi( str.c_str() )
+// EXAMPLE std::string sStringAsString = &quot;789&quot;; int iStringAsInt = atoi( sStringAsString.c_str() );  /* SYNTAX atoi( &lt;your-string&gt;.c_str() ) */  /* HEADERS #include &lt;cstring&gt; #include &lt;string&gt; */
+stoi() //a function used to convert string to integer!

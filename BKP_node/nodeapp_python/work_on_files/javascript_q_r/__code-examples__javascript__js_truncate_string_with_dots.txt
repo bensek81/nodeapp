@@ -1,0 +1,3 @@
+__code-examples__javascript__js_truncate_string_with_dots__?
+const string = &quot;Name&quot;.slice(0, 250).concat('...'); const string2 = &quot;Name&quot;.substring(0, 250).concat('...');
+if (string.length &gt; 25) {   string = string.substring(0, 24) + &quot;...&quot;; }  //or   function truncate(str, n){   return (str.length &gt; n) ? str.substr(0, n-1) + '&amp;hellip;' : str; };  //or with CSS  p {     white-space: nowrap;     overflow: hidden;     text-overflow: ellipsis; }  //or with replace  short = long.replace(/(.{7})..+/, &quot;$1&amp;hellip;&quot;);

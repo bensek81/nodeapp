@@ -1,0 +1,2 @@
+__code-examples__javascript__vue_add_script_tags_and_link_tags__?
+created() { 	let doc = document.createElement('script');   	doc.setAttribute('src',&quot;your-link-here&quot;); 	document.head.appendChild(doc); }

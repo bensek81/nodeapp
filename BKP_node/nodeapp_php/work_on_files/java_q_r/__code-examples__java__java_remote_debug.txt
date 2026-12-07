@@ -1,0 +1,2 @@
+__code-examples__java__java_remote_debug__?
+java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8000 OurApplication

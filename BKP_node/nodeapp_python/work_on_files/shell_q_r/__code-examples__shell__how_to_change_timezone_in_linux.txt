@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_change_timezone_in_linux__?
+# To view timezone timedatectl  # list all available timezones timedatectl list-timezones  # update timezone sudo timedatectl set-timezone your_time_zone 
+sudo timedatectl set-timezone &lt;your_time_zone&gt;
+sudo timedatectl set-timezone America/New_York

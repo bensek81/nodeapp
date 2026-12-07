@@ -1,0 +1,2 @@
+__code-examples__python__extract_first_letter_of_column_python__?
+df['new_col'] = df['First'].astype(str).str[0] df  Out[29]:    First  Second new_col 0    123     234       1 1     22    4353       2 2     32     355       3 3    453     453       4 4     45     345       4 5    453     453       4 6     56      56       5

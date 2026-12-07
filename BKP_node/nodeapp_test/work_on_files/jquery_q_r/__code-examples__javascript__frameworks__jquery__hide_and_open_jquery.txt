@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__hide_and_open_jquery__?
+$("#hide").click(function(){
+  $("p").hide();
+});
+
+$("#show").click(function(){
+  $("p").show();
+});

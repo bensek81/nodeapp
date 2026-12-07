@@ -1,0 +1,4 @@
+__code-examples__python__install_python_packages_in_python_shell__?
+import subprocess import sys  def install(package):     subprocess.check_call([sys.executable, &quot;-m&quot;, &quot;pip&quot;, &quot;install&quot;, package])
+python -m pip install SomePackage 
+pip3/pip2 install &lt;package&gt;

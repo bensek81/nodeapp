@@ -1,0 +1,2 @@
+__code-examples__shell__rsync_--iinclude__?
+rsync -a -m --include='*.jpg' --include='*/' --exclude='*' src_directory/ dst_directory/

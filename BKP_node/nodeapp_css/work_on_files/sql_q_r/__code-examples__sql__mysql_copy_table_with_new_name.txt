@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_copy_table_with_new_name__?
+                                     CREATE TABLE IF NOT EXISTS new_table LIKE existing_table;  INSERT new_table SELECT * FROM existing_table;

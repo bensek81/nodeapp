@@ -1,0 +1,4 @@
+__code-examples__javascript__format_money_javascript_commas__?
+function formatMoney(n) {     return &quot;$ &quot; + (Math.round(n * 100) / 100).toLocaleString(); }  n = 2123000; // =&gt;2,123,000
+var n = 34523453.345 n.toLocaleString() &quot;34,523,453.345&quot; 
+x.toString().toLocaleString(); // x must be a number

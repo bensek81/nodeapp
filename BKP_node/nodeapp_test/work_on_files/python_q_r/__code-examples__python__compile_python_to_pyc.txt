@@ -1,0 +1,2 @@
+__code-examples__python__compile_python_to_pyc__?
+import py_compile py_compile.compile('yourFile.py') # the compiled file will be saved as yourfile.pyc in a __pycache__ folder, which will be created the same folder as yourfile.py

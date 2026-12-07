@@ -1,0 +1,4 @@
+__code-examples__python__opencv_grayscale_to_rgb__?
+backtorgb = cv2.cvtColor(gray,cv2.COLOR_GRAY2RGB)
+import cv2  # Reading color image as grayscale gray = cv2.imread(&quot;color-img.png&quot;,0)  # Showing grayscale image cv2.imshow(&quot;Grayscale Image&quot;, gray)  # waiting for key event cv2.waitKey(0)  # destroying all windows cv2.destroyAllWindows()
+cv::transform(white_balance_image, i_test_base, cv::Matx13f(0.114, 0.587, 0.299)); 

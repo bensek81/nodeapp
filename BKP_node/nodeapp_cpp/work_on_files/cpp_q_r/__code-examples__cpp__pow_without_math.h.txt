@@ -1,0 +1,2 @@
+__code-examples__cpp__pow_without_math.h__?
+int pow(int base, int exp)     {       if(exp &lt; 0)         return -1;          int result = 1;         while (exp)         {             if (exp &amp; 1)                 result *= base;             exp &gt;&gt;= 1;             base *= base;         }          return result;     } 

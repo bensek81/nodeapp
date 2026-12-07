@@ -1,0 +1,3 @@
+__code-examples__html__button_with_icon_android__?
+&lt;!-- ImageView which will used as a button with OnClickListener --&gt;     &lt;ImageView         android:id=&quot;@+id/imageView&quot;         android:layout_width=&quot;200dp&quot;         android:layout_height=&quot;wrap_content&quot;         android:layout_centerInParent=&quot;true&quot;         app:srcCompat=&quot;@drawable/homeicon&quot; /&gt;
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt; &lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; android:shape=&quot;oval&quot;&gt;     &lt;solid android:color=&quot;#FE4543&quot;&gt;&lt;/solid&gt;      &lt;stroke android:color=&quot;#FE4543&quot; android:width=&quot;1dp&quot;&gt;&lt;/stroke&gt;  &lt;/shape&gt; 

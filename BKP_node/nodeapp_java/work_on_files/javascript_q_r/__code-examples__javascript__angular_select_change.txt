@@ -1,0 +1,6 @@
+__code-examples__javascript__angular_select_change__?
+&lt;mat-select (selectionChange)=&quot;doSomething($event)&quot;&gt; 
+&lt;select [ngModel]=&quot;selectedItem&quot; (ngModelChange)=&quot;onChange($event)&quot;&gt; onChange(newValue) {     console.log(newValue);     this.selectedItem = newValue;  // don't forget to update the model here     // ... do other stuff here ... }
+&lt;select (change)=&quot;onChange($event.target.value)&quot;&gt;     &lt;option *ngFor=&quot;let i of devices&quot;&gt;{{i}}&lt;/option&gt; &lt;/select&gt;  onChange(deviceValue) {     console.log(deviceValue); } 
+&lt;select (change)=&quot;onChange($event.target.value)&quot;&gt;     &lt;option *ngFor=&quot;let i of devices&quot;&gt;{{i}}&lt;/option&gt; &lt;/select&gt;  onChange(deviceValue) {     console.log(deviceValue); }
+-------------For Two Way Data Binding----------------- &lt;select [ngModel]=&quot;selectedDevice&quot; (ngModelChange)=&quot;onChange($event)&quot; name=&quot;deviceText&quot;&gt;     &lt;option [value]=&quot;i&quot; *ngFor=&quot;let i of devices&quot;&gt;{{i}}&lt;/option&gt; &lt;/select&gt;  onChange(event){ selectedDevice=event;   -----   ----- }

@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__enable_button_jquery__?
+$('#ButtonId').prop('disabled', false);__code-examples__javascript__frameworks__jquery__enable_button_jquery__?
+$( "button" ).prop( "disabled", true );__code-examples__javascript__frameworks__jquery__enable_button_jquery__?
+$('.class').prop("disabled", true);
+$('#id').prop("disabled", true);
+
+// As function
+const disable = (id) => $(`#${id}`).prop("disabled", true);__code-examples__javascript__frameworks__jquery__enable_button_jquery__?
+//jQuery 1.6+ use:
+$("#submitButtonID").prop('disabled', true); //disable 
+$("#submitButtonID").prop('disabled', false); //enable
+
+//jQuery 1.5 and below use:
+$("#submitButtonID").attr('disabled','disabled'); //disable 
+$("#submitButtonID").removeAttr('disabled'); //enable__code-examples__javascript__frameworks__jquery__enable_button_jquery__?
+function disable(i){
+    $("#rbutton_"+i).prop("disabled",true);
+}

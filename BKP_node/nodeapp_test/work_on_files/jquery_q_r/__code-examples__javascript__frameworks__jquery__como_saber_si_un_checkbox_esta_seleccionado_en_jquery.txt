@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__como_saber_si_un_checkbox_esta_seleccionado_en_jquery__?
+if( $('.micheckbox').is(':checked') ) {
+    alert('Seleccionado');
+}else{
+ alert('NO seleccionado');
+}

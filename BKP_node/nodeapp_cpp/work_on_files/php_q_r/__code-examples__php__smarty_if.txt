@@ -1,0 +1,3 @@
+__code-examples__php__smarty_if__?
+{if isset($name) &amp;&amp; $name == 'Blog'}      {* do something *} {elseif $name == $foo}     {* do something *} {/if}  {if is_array($foo) &amp;&amp; count($foo) &gt; 0}     {* do a foreach loop *} {/if}
+{if $userroleid eq 12 || $userroleid eq 13 || $userroleid eq 14 }     &lt;a href=&quot;{$v.feature_url}&quot; class=&quot;re-upload&quot;&gt; View&lt;/a&gt; {else}     &lt;a href=&quot;{$v.feature_url}&quot; class=&quot;re-upload&quot;&gt; Re-upload&lt;/a&gt; {/if} 

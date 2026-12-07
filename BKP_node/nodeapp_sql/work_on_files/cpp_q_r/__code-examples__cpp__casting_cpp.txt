@@ -1,0 +1,6 @@
+__code-examples__cpp__casting_cpp__?
+int main() {   short a = 2000;   int b;   b = (int)a; // c-like cast notation   b = int(a); // functional notation }
+static_cast&lt;int&gt;(some_double);
+casting
+#include &lt;iostream&gt; using namespace std; int main(){ 	int x = 4; 	int y = 2; 	cout&lt;&lt;&quot;La divisione dei valori e': &quot;&lt;&lt;(float)y/x&lt;&lt;endl; }
+static_cast: //does implicit conversions between types. void* data; pointer *pData = static_cast&lt;pointer*&gt;(data);  const_cast: //this can be used to remove or add the const to a variable. const char* characters; const_cast&lt;char*&gt;(characters);  reinterpret_cast: //this cast is dangerous since it turns one type directly into another. struct S1 { int a; } s1; int* p1 = reinterpret_cast&lt;int*&gt;(&amp;s1);

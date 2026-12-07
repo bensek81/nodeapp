@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_open_email_client__?
+&lt;Button onPress={() =&gt; Linking.openURL('mailto:support@example.com') }       title=&quot;support@example.com&quot; /&gt;                   With subject and body:  &lt;Button onPress={() =&gt; Linking.openURL('mailto:support@example.com?subject=SendMail&amp;body=Description') }       title=&quot;support@example.com&quot; /&gt;

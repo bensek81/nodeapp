@@ -1,0 +1,7 @@
+__code-examples__cpp__typedef__?
+#include &lt;stdio.h&gt; #include &lt;string.h&gt;   typedef struct Books {    char title[50];    char author[50];    char subject[100];    int book_id; } Book;   int main( ) {     Book book;      strcpy( book.title, &quot;C Programming&quot;);    strcpy( book.author, &quot;Nuha Ali&quot;);     strcpy( book.subject, &quot;C Programming Tutorial&quot;);    book.book_id = 6495407;      printf( &quot;Book title : %s\n&quot;, book.title);    printf( &quot;Book author : %s\n&quot;, book.author);    printf( &quot;Book subject : %s\n&quot;, book.subject);    printf( &quot;Book book_id : %d\n&quot;, book.book_id);     return 0; }
+// typedef [type] [alias] // Example: typedef unsigned long int ulong;  ulong someNumber = 158426;
+// Typedefs can also simplify definitions or declarations for structure pointer types. Consider this:  struct Node {     int data;     struct Node *nextptr; }; // Using typedef, the above code can be rewritten like this:  typedef struct Node Node;  struct Node {     int data;     Node *nextptr; };
+typedef int myint; 
+- Type Names The command typedef can be used to give a short name to a data type.  - For example, the name long long is long, so we can define a short name ll typedef long long ll;
+typedef int tabla1N[N + 1];

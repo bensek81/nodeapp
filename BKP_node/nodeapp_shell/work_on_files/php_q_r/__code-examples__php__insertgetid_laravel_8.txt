@@ -1,0 +1,6 @@
+__code-examples__php__insertgetid_laravel_8__?
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+/** * The attributes that are mass assignable. * * @var array */ public function index() {     $id = User::insertGetId( 	        ['email' =&gt; 'john@example.com','name' =&gt; 'john'] 	    ); }
+/** * The attributes that are mass assignable. * * @var array */ public function index() { 	$id = DB::table('users')-&gt;insertGetId(             ['email' =&gt; 'john@example.com','name' =&gt; 'john']         ); }
+// Retrieve a model by its primary key... $flight = App\Models\Flight::find(1);  // Retrieve the first model matching the query constraints... $flight = App\Models\Flight::where('active', 1)-&gt;first();  // Shorthand for retrieving the first model matching the query constraints... $flight = App\Models\Flight::firstWhere('active', 1);
+DB::table('users')-&gt;where('name', Input::get('name'))-&gt;get(); 

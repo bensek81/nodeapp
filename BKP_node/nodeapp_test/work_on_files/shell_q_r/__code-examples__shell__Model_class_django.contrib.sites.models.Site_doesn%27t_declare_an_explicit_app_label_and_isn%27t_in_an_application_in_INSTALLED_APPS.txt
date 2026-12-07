@@ -1,0 +1,2 @@
+__code-examples__shell__Model_class_django.contrib.sites.models.Site_doesn%27t_declare_an_explicit_app_label_and_isn%27t_in_an_application_in_INSTALLED_APPS__?
+Just add 'django.contrib.sites', to INSTALLED_APPS and set SITE_ID = 1 in your settings.py file.

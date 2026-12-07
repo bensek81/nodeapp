@@ -1,0 +1,4 @@
+__code-examples__shell__install_chromedriver_linux_command_line__?
+wget https://chromedriver.storage.googleapis.com/2.41/chromedriver_linux64.zip unzip chromedriver_linux64.zip 
+sudo apt-get install unzip &amp;&amp; a=$(uname -m) &amp;&amp; rm -r /tmp/chromedriver/ mkdir /tmp/chromedriver/ &amp;&amp; wget -O /tmp/chromedriver/LATEST_RELEASE http://chromedriver.storage.googleapis.com/LATEST_RELEASE &amp;&amp; if [ $a == i686 ]; then b=32; elif [ $a == x86_64 ]; then b=64; fi &amp;&amp; latest=$(cat /tmp/chromedriver/LATEST_RELEASE) &amp;&amp; wget -O /tmp/chromedriver/chromedriver.zip 'http://chromedriver.storage.googleapis.com/'$latest'/chromedriver_linux'$b'.zip' &amp;&amp; sudo unzip /tmp/chromedriver/chromedriver.zip chromedriver -d /usr/local/bin/ &amp;&amp; echo 'success?'
+npm install chromedriver

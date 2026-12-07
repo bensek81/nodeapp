@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_dump_.csv_file_into_mysql__?
+LOAD DATA LOCAL INFILE 'c:/country.csv'  INTO TABLE country  FIELDS TERMINATED BY ','  ENCLOSED BY '&quot;' LINES TERMINATED BY '\n' IGNORE 1 ROWS;

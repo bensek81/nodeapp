@@ -1,0 +1,5 @@
+__code-examples__shell__list_all_users_linux__?
+cat /etc/passwd
+awk -F: '{ print $1}' /etc/passwd
+cut -d: -f1 /etc/passwd or cat /etc/passwd
+cut -d: -f1 /etc/passwdCopy

@@ -1,0 +1,7 @@
+__code-examples__sql__check_constraint_in_sql__?
+ALTER TABLE &lt;table&gt; ADD CONSTRAINT chk_val CHECK (col in ('yes','no','maybe'))
+CREATE TABLE Persons (     ID int NOT NULL,     LastName varchar(255) NOT NULL,     FirstName varchar(255),     Age int,     City varchar(255),     CONSTRAINT CHK_Person CHECK (Age&gt;=18 AND City='Sandnes') );
+CREATE TABLE test(     _id BIGINT PRIMARY KEY NOT NULL,     decision NVARCHAR(5),     CHECK (decision in ('yes','no','maybe')) );
+#For one column CREATE TABLE Persons (     ID int NOT NULL,     LastName varchar(255) NOT NULL,     FirstName varchar(255),     Age int CHECK (Age&gt;=18) );
+#Add Check ALTER TABLE Persons ADD CONSTRAINT CHK_PersonAge CHECK (Age&gt;=18 AND City='Sandnes');  #Drop Check  ALTER TABLE Persons DROP CHECK CHK_PersonAge;
+/*Adding Check constraint in sql server*/ ALTER TABLE (Table_Name) ADD CONSTRAINT (Constraint_Name) CHECK (Boolean_Expression) 

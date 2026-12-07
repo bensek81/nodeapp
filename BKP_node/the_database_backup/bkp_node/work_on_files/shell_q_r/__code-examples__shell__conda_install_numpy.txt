@@ -1,0 +1,6 @@
+__code-examples__shell__conda_install_numpy__?
+conda install numpy
+conda install -c anaconda scipy
+py -m pip install numpy
+#To install a package in currently active enviroment conda install package-name
+import numpy as np np.version 

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_script_get_all_stored_procedures_from_database__?
+SELECT    SCHEMA_NAME(schema_id) AS [Schema],   name FROM sys.objects WHERE type = 'P';

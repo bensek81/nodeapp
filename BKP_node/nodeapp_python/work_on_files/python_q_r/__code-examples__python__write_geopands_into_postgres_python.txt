@@ -1,0 +1,2 @@
+__code-examples__python__write_geopands_into_postgres_python__?
+from sqlalchemy import create_engine db_connection_url = &quot;postgres://myusername:mypassword@myhost:5432/mydatabase&quot;; engine = create_engine(db_connection_url) countries_gdf.to_postgis(name=&quot;countries_table&quot;, con=engine) 

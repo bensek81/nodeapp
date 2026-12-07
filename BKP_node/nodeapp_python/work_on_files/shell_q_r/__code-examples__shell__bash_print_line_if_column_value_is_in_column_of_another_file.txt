@@ -1,0 +1,2 @@
+__code-examples__shell__bash_print_line_if_column_value_is_in_column_of_another_file__?
+# Example usage: awk 'FNR==NR{a[$1]=$1; next}; $8 in a {print $0;}' input_file_1 input_file_2 # This command prints rows from input_file_2 if the value in a specific #	field of input_file_2 is found in a specific column of input_file_1. #	With these specific numbers, this function prints the row from  #	input_file_2 if the value in column 8 is present in column 1 of  #	input_file_1.

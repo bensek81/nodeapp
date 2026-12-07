@@ -1,0 +1,6 @@
+__code-examples__php__do_while_php__?
+&lt;?php 	$fruits = [&quot;apple&quot;, &quot;banana&quot;, &quot;orange&quot;]; 	for($i=0;$i&lt;count($fruits);$i++){     echo &quot;Index of &quot;.$i.&quot;= &quot;.$fruits[$i].&quot;&lt;br&gt;&quot;;     }   ?&gt;
+&lt;?php 	$a = 0; 	while($a&lt;=5){     	echo $a.&quot;&lt;br&gt;&quot;;       $a++;     }   ?&gt;
+for($i = 0; $i &lt;=10; $i++){ 	echo &quot;The index is $i&quot;; }
+ &lt;?php $i&nbsp;=&nbsp;0; do&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;$i; }&nbsp;while&nbsp;($i&nbsp;&gt;&nbsp;0); ?&gt;  
+while(true) {  // Infinite Loop }

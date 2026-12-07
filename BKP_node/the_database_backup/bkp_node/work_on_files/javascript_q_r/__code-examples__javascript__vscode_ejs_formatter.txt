@@ -1,0 +1,3 @@
+__code-examples__javascript__vscode_ejs_formatter__?
+// install digitalbrainstem.javascript-ejs-support  //then add this to settings.json {   &quot;html.format.templating&quot;: true }
+// Go to vscode settings (Ctrl + Comma) then search for &quot;files.associations&quot; // Finally add following lines into your vscode settings  // (or add that using vscode GUI settings by providing key (*.ejs) and value (html))  &quot;files.associations&quot;: {   &quot;*.ejs&quot;: &quot;html&quot; }

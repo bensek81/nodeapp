@@ -1,0 +1,4 @@
+__code-examples__php__laravel_asset__?
+// To access laravel assets asset('sp-icon/Vodacom-Original.svg')  // To echo the value use braces {{ asset('you-are-in-public/your-file-name') }}
+asset() 
+use Illuminate\Support\Str;  $length = Str::length('Laravel');  // 7

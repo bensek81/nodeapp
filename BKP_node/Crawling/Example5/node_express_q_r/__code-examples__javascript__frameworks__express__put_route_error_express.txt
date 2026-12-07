@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__express__put_route_error_express__?
+//don't forget the "/" in the route targeted URL : 
+app.put("/collection/:id", (req, res)=>{
+	//route content
+})

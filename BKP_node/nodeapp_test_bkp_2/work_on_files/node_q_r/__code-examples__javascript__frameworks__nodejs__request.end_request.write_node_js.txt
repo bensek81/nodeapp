@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__nodejs__request.end_request.write_node_js__?
+const http = require("http")
+
+let body = JSON.stringify({
+  title: "Make a request with Node's http module"
+})
+
+let options = {
+  hostname: "postman-echo.com",
+  path: "/post",
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "Content-Length": Buffer.byteLength(body)
+  }
+}
+
+http
+  .request(options, res => {
+    let data = ""
+    res.on("data", d => {
+      data += d
+    })
+    res.on("end", () => {
+      console.log(data)
+    })
+  })
+  .on("error", console.error)
+  .end(body)

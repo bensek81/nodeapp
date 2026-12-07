@@ -1,0 +1,2 @@
+__code-examples__python__django_genericforeignkey_null__?
+class MyModel(models.Model):     ...other fields...     content_type = models.ForeignKey(ContentType, blank=True, null=True, on_delete=models.SET_NULL)     object_id = models.PositiveIntegerField(blank=True, null=True)     content_object = generic.GenericForeignKey('content_type', 'object_id')

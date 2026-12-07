@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_Write_a_program_that_simulates_a_coin_toss_using_random_method_of_Javascript_Math_class__?
+var head = 1; var tail = 2;  var toss = Math.random() * 2; var floor = Math.floor(toss) if(floor === 0){     document.write(&quot;0 &lt;br&gt; Random Coin Value: Head&quot;) } else if(floor === 1) {     document.write(&quot;1 &lt;br&gt; Random Coin Value: Tails&quot;) }

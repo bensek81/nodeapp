@@ -1,0 +1,2 @@
+__code-examples__javascript__nuxt_error_without_source__?
+// Check the components methods: // Ex: export default {    watchQuery(newQuery, oldQuery) {      // Cannot read $refs of undefined    	 const test = this.$refs.test    } } 

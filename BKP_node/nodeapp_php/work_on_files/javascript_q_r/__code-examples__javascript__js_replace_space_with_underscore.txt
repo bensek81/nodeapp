@@ -1,0 +1,10 @@
+__code-examples__javascript__js_replace_space_with_underscore__?
+var string = &quot;my name&quot;; string = string.replace(/ /g,&quot;_&quot;); //returns my_name
+// replaces space with '_' str = str.replace(/ /g, &quot;_&quot;); // or str = str.split(' ').join('_');
+var str = 'a b c'; var replaced = str.split(' ').join('_');
+using System; class Demo { &nbsp; &nbsp;static void Main() { &nbsp; &nbsp; &nbsp; String str, str2; &nbsp; &nbsp; &nbsp; str =&quot;Hello World !&quot;; &nbsp; &nbsp; &nbsp; Console.WriteLine(&quot;String: &quot;+str); &nbsp; &nbsp; &nbsp; str2 = str.Replace(&quot; &quot;, &quot;-&quot;); &nbsp; &nbsp; &nbsp; Console.WriteLine(&quot;String (After replacing): &quot;+str2); &nbsp; &nbsp;} }
+__code-examples__javascript__js_replace_space_with_underscore__?
+var string = &quot;my name&quot;; string = string.replace(/ /g,&quot;_&quot;); //returns my_name
+// replaces space with '_' str = str.replace(/ /g, &quot;_&quot;); // or str = str.split(' ').join('_');
+var str = 'a b c'; var replaced = str.split(' ').join('_');
+using System; class Demo { &nbsp; &nbsp;static void Main() { &nbsp; &nbsp; &nbsp; String str, str2; &nbsp; &nbsp; &nbsp; str =&quot;Hello World !&quot;; &nbsp; &nbsp; &nbsp; Console.WriteLine(&quot;String: &quot;+str); &nbsp; &nbsp; &nbsp; str2 = str.Replace(&quot; &quot;, &quot;-&quot;); &nbsp; &nbsp; &nbsp; Console.WriteLine(&quot;String (After replacing): &quot;+str2); &nbsp; &nbsp;} }

@@ -1,0 +1,3 @@
+__code-examples__sql__procedures_in_pl_sql__?
+CREATE [OR REPLACE] PROCEDURE procedure_name  [(parameter_name [IN | OUT | IN OUT] type [, ...])]  {IS | AS}  BEGIN    &lt; procedure_body &gt;  END procedure_name; 
+CREATE PROCEDURE nome_procedura [(parametri)] IS 	Definizioni; BEGIN 	Corpo procedura; END;

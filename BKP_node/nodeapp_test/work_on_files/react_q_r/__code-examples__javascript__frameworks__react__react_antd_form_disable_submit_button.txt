@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__react_antd_form_disable_submit_button__?
+<Form.Item shouldUpdate className="submit">
+  {() => (
+    <Button
+      type="primary"
+      htmlType="submit"
+      disabled={
+        !form.isFieldsTouched(true) ||
+        form.getFieldsError().filter(({ errors }) => errors.length)
+          .length > 0
+      }
+    >
+      Log in
+    </Button>
+  )}
+</Form.Item>

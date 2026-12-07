@@ -1,0 +1,3 @@
+__code-examples__javascript__js_is_element_descendant__?
+const isDescendant = (child, parent) =&gt; parent.contains(child);
+/* if you want to check deeply nested children*/ const isDescendant = (el, parentId) =&gt; {   let isChild = false    if (el.id === parentId) { //is this the element itself?     isChild = true   }    while (el = el.parentNode) {     if (el.id == parentId) {       isChild = true     }   }   return isChild }

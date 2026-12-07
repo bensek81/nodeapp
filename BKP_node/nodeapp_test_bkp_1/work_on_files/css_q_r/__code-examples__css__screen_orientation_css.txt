@@ -1,0 +1,5 @@
+__code-examples__css__screen_orientation_css__?
+ @media screen and (orientation:portrait) { &hellip; }  @media screen and (orientation:landscape) { &hellip; }
+/* For portrait, we want the tool bar on top */  @media screen and (orientation: portrait) {   #toolbar {     width: 100%;   } }  /* For landscape, we want the tool bar stick on the left */  @media screen and (orientation: landscape) {   #toolbar {     position: fixed;     width: 2.65em;     height: 100%;   }    p {     margin-left: 2em;   }    li + li {     margin-top: .5em;   } } 
+@media (orientation: portrait) {   body {     flex-direction: column;   } }
+@media screen and (min-width: 0px) and (max-width: 1204px) and (orientation: landscape) {   html {     transform: rotate(-90deg);     transform-origin: left top;     width: 100vh;     overflow-x: hidden;     position: absolute;     top: 100%;     left: 0;   } }

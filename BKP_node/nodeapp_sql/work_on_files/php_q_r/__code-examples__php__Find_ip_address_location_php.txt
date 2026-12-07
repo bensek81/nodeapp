@@ -1,0 +1,3 @@
+__code-examples__php__Find_ip_address_location_php__?
+$clientIPAddress=$_SERVER['REMOTE_ADDR']; 
+//You can use an api: //Link to documentation: https://ip-get-geolocation.com/documentation/  $LocationArray = json_decode( file_get_contents('http://ip-get-geolocation.com/api/json/35.188.125.133'), true);&nbsp;	  echo $LocationArray['country'];&nbsp;	 echo $LocationArray['city'];&nbsp;	 echo $LocationArray['region'];&nbsp;	 echo $LocationArray['timezone'];&nbsp;

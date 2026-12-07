@@ -1,0 +1,4 @@
+__code-examples__cpp__calculate_factorial__?
+int factorial(int n) { 	int res = 1, i;      for (i = 2; i &lt;= n; i++)          res *= i;      return res;  }
+(apply * (range n 0 -1)) ; plug in anything for n for n factorial
+// METHOD ONE const factorialNumber = num =&gt; {     let factorials = []     for(let i = 1; i &lt;= num; i++) factorials.push(i)     return factorials.reduce((acc , curr) =&gt; acc * curr, 1) }  // METHOD TWO const factorialNumber = num =&gt; {     let factorial = 1, i = 1     while(i &lt;= num){ factorial *= i; i++ }     return factorial } // METHOD THREE function factorialNumber(num) {     if(num &lt; 1) return 1     else return factorialNumber(num - 1) * num }

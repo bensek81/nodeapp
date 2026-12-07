@@ -1,0 +1,3 @@
+__code-examples__sql__create_table_variable_in_sql_stored_procedure__?
+DECLARE @table_variable_name TABLE (     Number int IDENTITY(1,1) , 	Id int not null, 	[Name] nvarchar(200) NULL, 	Amount decimal(38,2) NULL );
+                                     DECLARE      @product_name VARCHAR(MAX),     @list_price DECIMAL(10,2); 

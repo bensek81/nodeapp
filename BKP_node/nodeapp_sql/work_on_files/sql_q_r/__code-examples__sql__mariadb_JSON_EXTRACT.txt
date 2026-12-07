@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb_JSON_EXTRACT__?
++----+--------+-------+-------+---------------------------------+ | id | name   | price | stock | attr                            | +----+--------+-------+-------+---------------------------------+ |  2 | Shirt  | 10.50 |    78 | {&quot;size&quot;: 42, &quot;colour&quot;: &quot;white&quot;} | |  3 | Blouse | 17.00 |    15 | {&quot;colour&quot;: &quot;white&quot;}             | +----+--------+-------+-------+---------------------------------+    SELECT name FROM clothes WHERE JSON_EXTRACT(attr, '$.size') = 42;

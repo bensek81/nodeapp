@@ -1,0 +1,2 @@
+__code-examples__javascript__REPLACE_BROKEN_IMAGES_WITH_A_DEFAULT_IMAGE__?
+$('img').on('error', function (){ 	$(this).attr('src', '/path/to/image/default.png'); });  /*// OR hide ---------------------------*/ $('img').on('error', function(){ 	$(this).hide(); });

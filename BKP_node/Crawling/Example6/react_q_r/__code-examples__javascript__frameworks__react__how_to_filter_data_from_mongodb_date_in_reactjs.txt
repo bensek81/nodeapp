@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__how_to_filter_data_from_mongodb_date_in_reactjs__?
+ar moment = require ('moment')
+
+ function previous_year_artist(req, res, next) {
+        var dateTimeTofilter = moment().subtract(1, 'year');
+        var filter = {
+            "date_added": {
+                $gte: new Date(dateTimeTofilter._d)
+            }
+        };
+        db.collection.find(
+            filter
+        ).toArray(function(err, result) {
+            if (err) return next(err);
+            res.send(result);
+        });
+
+    }

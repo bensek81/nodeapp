@@ -1,0 +1,4 @@
+__code-examples__shell__linux_what_is_curl__?
+curl is a command line tool to transfer data to or from a server, using any of the supported protocols (HTTP, FTP, IMAP, POP3, SCP, SFTP, SMTP, TFTP, TELNET, LDAP or FILE). curl is powered by Libcurl. This tool is preferred for automation, since it is designed to work without user interaction
+curl https://example.com/index.php?username=luffy&amp;loggedin=true
+curl --header &quot;Authorization: key=AAAAbh_xxx-nI:APBAwd91bGn1OssamQlG4R1v84yXOv-6oynz1i4eNltzQLd5ojIiFSHvnCFHJyA33QcRfeAMa5As2mjfEjkRA_XA-YM8gsqEQssm3Ykrn8FSBEwwwkot5KPWY0zMefYB1RZj1ZlZfsWy&quot; --header &quot;Content-Type: application/json&quot; -d '{&quot;to&quot;: &quot;f8UQCp0VHqCrBR0Yeiwx0:APA91bHuqLN7Wp40U2Wt8LS3VcRipttiViYF4TXHKP1Rusdov542XEgUYaVk9GIAEM3Q2kHcME5D85BsyWg7vk3H3oLhKJdNQLSNyoxzfnhGAvuQo4BiTZ43sIdVGQ7t86WQDn6s9HBj&quot;, &quot;data&quot;: {&quot;status&quot;: &quot;New information!!!&quot;}}' https://fcm.googleapis.com/fcm/send 

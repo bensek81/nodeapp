@@ -1,0 +1,2 @@
+__code-examples__php__array_merge_recursive_in_php__?
+// array_merge_recursive function in php  &lt;?php $a1=array(color=&gt;&quot;red&quot;,&quot;green&quot;); $a2=array(color=&gt;&quot;blue&quot;,&quot;yellow&quot;); print_r(array_merge_recursive($a1,$a2)); ?&gt;  //OUTPUT Array ( [color] =&gt; Array ( [0] =&gt; red [1] =&gt; blue ) [0] =&gt; green [1] =&gt; yellow )

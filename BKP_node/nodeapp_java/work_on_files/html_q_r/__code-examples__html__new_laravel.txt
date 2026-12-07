@@ -1,0 +1,7 @@
+__code-examples__html__new_laravel__?
+composer create-project --prefer-dist laravel/laravel blog &quot;6.*&quot;
+&lt;!-- If you using Docker, try this, replace example-app with your app name --&gt; curl -s https://laravel.build/example-app | bash &lt;!-- Here's the official docs for this. https://laravel.com/docs/8.x/installation --&gt;
+// To install and use a specific version, you can enter it at the end of the command. // For example using version 5.8 ==&gt; composer create-project --prefer-dist laravel/laravel projectName &quot;5.8.*&quot;
+composer global require laravel/installer  laravel new blog
+composer global require laravel/installer  laravel new example-app  cd example-app  php artisan serve
+composer global require &quot;laravel/installer=~4.0&quot;

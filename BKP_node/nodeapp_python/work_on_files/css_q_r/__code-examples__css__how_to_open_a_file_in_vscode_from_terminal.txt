@@ -1,0 +1,7 @@
+__code-examples__css__how_to_open_a_file_in_vscode_from_terminal__?
+Open VCode press CMD + SHIFT + P type 'shell command'  select 'Install code command in path' navigate to any project from the terminal and type 'code .'
+code -r .
+code -r &lt;path-to-working-directory&gt;
+code -r nameOfFile
+Launch VS Code. Open the Command Palette (Cmd+Shift+P) and type 'shell command' to find the Shell Command: Install 'code' command in PATH command. Restart the terminal Navigate to project folder in terminal,  Type code . press enter
+code -r fileName

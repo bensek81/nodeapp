@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_relationship_query_two_different_tables_in_MySQL__?
+create table yourTableName (    select *from yourTableName1 ) UNION (    select *from yourTableName2 );
+SELECT product_name, customer.name, date_of_sale   FROM sales, product, customer  WHERE  product.product_id = sales.product_id  AND customer.customer_id &gt;= sales.customer_id LIMIT 0, 30

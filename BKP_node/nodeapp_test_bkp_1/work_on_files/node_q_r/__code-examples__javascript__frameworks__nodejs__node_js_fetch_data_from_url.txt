@@ -1,0 +1,34 @@
+__code-examples__javascript__frameworks__nodejs__node_js_fetch_data_from_url__?
+var http = require('http');
+
+var options = {
+    host: 'google.com',
+    path: '/'
+}
+var request = http.request(options, function (res) {
+    var data = '';
+    res.on('data', function (chunk) {
+        data += chunk;
+    });
+    res.on('end', function () {
+        console.log(data);
+
+    });
+});
+request.on('error', function (e) {
+    console.log(e.message);
+});
+request.end();const fetch   = require('node-fetch');
+ 
+app.get('/', function (req, res) {
+    var url = 'https://api.darksky.net/forecast/<API KEY>/37.8267,-122.4233';
+     
+    fetch(url)
+    .then(res => res.json())
+    .then(data => {
+        res.send({ data });
+    })
+    .catch(err => {
+        res.send(err);
+    });
+});

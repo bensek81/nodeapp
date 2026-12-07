@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_read_a_line_from_the_console_in_c%2B%2B__?
+#include &lt;string&gt; std::string str; std::getline(std::cin, str); // The output of std::getline(std::cin, str) will be stored in str.

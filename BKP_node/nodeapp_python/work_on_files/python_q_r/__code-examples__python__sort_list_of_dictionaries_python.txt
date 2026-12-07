@@ -1,0 +1,6 @@
+__code-examples__python__sort_list_of_dictionaries_python__?
+newlist = sorted(list_to_be_sorted, key=lambda k: k['name']) 
+unsorted_list = [{&quot;key1&quot;:5, &quot;key2&quot;:2}, {&quot;key1&quot;:5, &quot;key2&quot;:1}] sorted_list = sorted(unsorted_list, key=lambda k: k[&quot;key2&quot;])
+d = {2: 3, 1: 89, 4: 5, 3: 0} od = sorted(d.items()) print(od)
+x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0} {k: v for k, v in sorted(x.items(), key=lambda item: item[1])} {0: 0, 2: 1, 1: 2, 4: 3, 3: 4}
+orders = { 	'cappuccino': 54, 	'latte': 56, 	'espresso': 72, 	'americano': 48, 	'cortado': 41 }  sort_orders = sorted(orders.items(), key=lambda x: x[1], reverse=True)  for i in sort_orders: 	print(i[0], i[1])

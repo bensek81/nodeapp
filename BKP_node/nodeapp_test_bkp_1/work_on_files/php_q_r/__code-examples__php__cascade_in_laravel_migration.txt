@@ -1,0 +1,4 @@
+__code-examples__php__cascade_in_laravel_migration__?
+$table-&gt;dropForeign('answers_user_id_foreign'); $table-&gt;foreign('user_id') -&gt;references('id')-&gt;on('users') -&gt;onDelete('cascade'); 
+Schema::create('posts', function (Blueprint $table) {     $table-&gt;increments('id');     $table-&gt;integer('author')-&gt;unsigned();     $table-&gt;timestamps();     $table-&gt;foreign('author')-&gt;references('id')-&gt;on('users')-&gt;onUpdate('cascade'); }); 
+Schema::create('posts', function (Blueprint $table) {     $table-&gt;id();     $table-&gt;foreignId('author')-&gt;constrained('users')-&gt;onDelete('cascade')-&gt;onUpdate('cascade');     $table-&gt;timestamps(); }); 

@@ -1,0 +1,6 @@
+__code-examples__python__intersection_of_two_lists_python__?
+&gt;&gt;&gt; a = [1,2,3,4,5] &gt;&gt;&gt; b = [1,3,5,6] &gt;&gt;&gt; list(set(a) &amp; set(b)) [1, 3, 5]
+def intersection(lst1, lst2):      lst3 = [value for value in lst1 if value in lst2]      return lst3     # Driver Code  lst1 = [4, 9, 1, 17, 11, 26, 28, 54, 69]  lst2 = [9, 9, 74, 21, 45, 11, 63, 28, 26]  print(intersection(lst1, lst2)) 
+import numpy as np recent_coding_books =  np.intersect1d(recent_books,coding_books)
+# Python program to illustrate the intersection # of two lists in most simple way def intersection(lst1, lst2): &nbsp;&nbsp;&nbsp;&nbsp;lst3 = [value for value in lst1 if value in lst2] &nbsp;&nbsp;&nbsp;&nbsp;return lst3 &nbsp;&nbsp; # Driver Code lst1 = [4, 9, 1, 17, 11, 26, 28, 54, 69] lst2 = [9, 9, 74, 21, 45, 11, 63, 28, 26] print(intersection(lst1, lst2)) 
+# 3 Approaches to find intersect of two lists: # set two lists: a = [1,2,3,4,5,6,7,8] b = [8,7,4,3,100,200] # the intersect c should be [3,4,7,8] # Method 1: c = list(set(a) &amp; set(b)) print(c) # Method 2: c = list(filter(set(a).__contains__, b)) print(c) # Method 3: c = list(set(a).intersection(b))

@@ -1,0 +1,4 @@
+__code-examples__shell__linux_search_all_directories_for_file__?
+find / -iname 'book1*' 
+find /home/username/ -name &quot;*.err&quot; 
+# syntax  # find *&lt;/path/to/dir&gt; '(' *&lt;Filter-1&gt; *&lt;and/or-operator&gt; *&lt;filter-2&gt; ')'  # example  find . '(' -name &quot;Test*.pm&quot; -a ! -name 'Useless*' ')'

@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_like_case_insensitive__?
+using ILIKE instead of LIKE
+SELECT id    FROM groups  WHERE LOWER(name)=LOWER('Administrator')
+-- Postgresql case insensitive: SELECT * FROM people WHERE name ILIKE 'JOHN' -- John -- JOHN -- john

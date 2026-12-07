@@ -1,0 +1,2 @@
+__code-examples__css__max_css__?
+.content {   /*Choose the biggest value between these two values at any time*/   width:max(500px,70%);   /*equivalent to */   width:70%;   max-width:500px; }

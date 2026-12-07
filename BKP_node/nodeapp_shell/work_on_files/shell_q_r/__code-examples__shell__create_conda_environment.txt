@@ -1,0 +1,7 @@
+__code-examples__shell__create_conda_environment__?
+conda create -n myenv python=3.6
+conda info --envs  conda env list
+# using pip pip install -r requirements.txt  # using Conda conda create --name &lt;env_name&gt; --file requirements.txt
+conda create --name myenv python=3.8 --no-default-packages
+conda env remove -n ENV_NAME
+conda create -n &lt;my_env&gt; python=3.8 #Remember to install &quot;ipykernel&quot; so you can use jupyter notebook. conda install ipykernel

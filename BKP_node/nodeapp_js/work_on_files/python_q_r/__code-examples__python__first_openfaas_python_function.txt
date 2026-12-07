@@ -1,0 +1,2 @@
+__code-examples__python__first_openfaas_python_function__?
+import json  def handle(req):     json_req = json.loads(req)     return json_req 

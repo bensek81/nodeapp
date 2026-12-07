@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__add_table_row_jQuery__?
+$('#myTable tr:last').after('<tr>...</tr><tr>...</tr>');
+
+//OR
+
+$('#myTable > tbody:last-child').append('<tr>...</tr><tr>...</tr>');__code-examples__javascript__frameworks__jquery__add_table_row_jQuery__?
+$("#tableId > tbody").append(data);__code-examples__javascript__frameworks__jquery__add_table_row_jQuery__?
+$('#myTable tr:last').after('<tr>...</tr>');__code-examples__javascript__frameworks__jquery__add_table_row_jQuery__?
+$('#someTableID tr:last').after('<tr><td>Some data here</td></tr>');

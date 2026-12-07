@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_get_element_by_name__?
+document.getElementsByName(&quot;acc&quot;)[0].value 
+var element = document.querySelector(&quot;form[name='second'] input[name='secondText']&quot;);

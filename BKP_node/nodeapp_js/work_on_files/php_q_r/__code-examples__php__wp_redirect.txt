@@ -1,0 +1,4 @@
+__code-examples__php__wp_redirect__?
+function redirect_to_home() {   if(!is_admin() &amp;&amp; is_page('2')) {     wp_redirect(home_url());     exit();   } } add_action('template_redirect', 'redirect_to_home');
+add_action( 'template_redirect', 'redirect_to_other_page' ); function redirect_to_other_page() {     if ( is_page( 143 ) ) { 	         wp_redirect( '&quot;'.home_url().'/services/messenger/&quot;', 301 );       ///wp_redirect( 'example.com/page', 301 );      exit;     } }
+wp_redirect( $url ); 

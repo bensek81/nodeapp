@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_keep_scroll_position__?
+var scroll = $(window).scrollTop();
+// yada
+$("html").scrollTop(scroll);

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_json_file_in_python__?
+#import the json module import json   #create a dictionary which we can add to a json file dictionary ={      &quot;name&quot; : &quot;sathiyajith&quot;,      &quot;rollno&quot; : 56,      &quot;cgpa&quot; : 8.6,      &quot;phonenumber&quot; : &quot;9976770500&quot; }   #open an object with following inputs: 'name_of_file.json', 'w' #dump the content fromt he dictionary into the outfile with open(&quot;sample.json&quot;, &quot;w&quot;) as outfile:      json.dump(dictionary, outfile) 

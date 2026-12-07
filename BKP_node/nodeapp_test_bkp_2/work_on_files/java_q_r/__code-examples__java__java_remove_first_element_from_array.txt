@@ -1,0 +1,2 @@
+__code-examples__java__java_remove_first_element_from_array__?
+String[] stringArray = {&quot;foo&quot;, &quot;bar&quot;, &quot;baz&quot;}; String[] modifiedArray = Arrays.copyOfRange(stringArray, 1, stringArray.length);

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_readFileSync_json__?
+const fs = require('fs');
+
+let rawdata = fs.readFileSync('student.json');
+let student = JSON.parse(rawdata);
+console.log(student);

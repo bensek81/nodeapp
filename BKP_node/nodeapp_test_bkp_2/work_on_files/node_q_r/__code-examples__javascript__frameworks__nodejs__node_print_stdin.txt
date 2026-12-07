@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__node_print_stdin__?
+const process = require("process")
+process.stdin.on('data', data => {
+    console.log(data.toString())
+})

@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_data_from_database_using_jquery_ajax_in_asp_net__?
+ function GetEmployeeUsingAjax() {
+        var EmpId = 2;
+        $.ajax({
+            type: 'GET',
+            url: '@Url.Action("GetAllUser")',
+            data: { "EmpId": EmpId },
+            dataType: 'json',
+            success: function (data) {
+                alert(data);
+                //$('#id').text(emp.employee.Id);
+                //$('#firstName').text(emp.employee.FirstName);
+                //$('#lastName').text(emp.employee.LastName);
+            },
+            error: function (emp) {
+                alert('error');
+            }
+        });
+    }
+
+       [HttpGet]
+        public JsonResult GetAllUser(int EmpId)
+        {
+        // your code
+       }
+
+ plus string.Format("Select * From Employee where empid = {0} ",EmpId)

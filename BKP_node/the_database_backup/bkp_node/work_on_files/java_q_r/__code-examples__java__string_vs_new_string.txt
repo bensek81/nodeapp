@@ -1,0 +1,2 @@
+__code-examples__java__string_vs_new_string__?
+String str = new String(&quot;&quot;); String str2 = &quot;&quot;;  They both immutable and they save in different  memory location. String objects created without the use of new keyword are stored in the String Constant Pool part of the heap. It doesn't create the same string object if there is already string constant in the pool. 

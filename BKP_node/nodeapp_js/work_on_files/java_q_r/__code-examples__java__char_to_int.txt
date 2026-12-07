@@ -1,0 +1,5 @@
+__code-examples__java__char_to_int__?
+public class JavaExample{      public static void main(String args[]){   	char ch = '9'; 		 	/* Since parseInt() method of Integer class accepts    	 * String argument only, we must need to convert 	 * the char to String first using the String.valueOf() 	 * method and then we pass the String to the parseInt() 	 * method to convert the char to int 	 */ 	int num = Integer.parseInt(String.valueOf(ch)); 		 	System.out.println(num);    } }
+int n = Character.getNumericValue(char);
+int i = (int)(c - '0'); 
+char something = '1'; int value = Integer.parseInt(something + &quot;&quot;); System.out.println(value);  // prints 1

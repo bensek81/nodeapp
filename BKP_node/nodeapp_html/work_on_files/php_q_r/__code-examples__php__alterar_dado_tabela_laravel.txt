@@ -1,0 +1,2 @@
+__code-examples__php__alterar_dado_tabela_laravel__?
+$flight = App\Flight::find(1);  $flight-&gt;name = 'New Flight Name';  $flight-&gt;save();

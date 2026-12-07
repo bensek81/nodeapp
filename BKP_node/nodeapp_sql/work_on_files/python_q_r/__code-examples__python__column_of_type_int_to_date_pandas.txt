@@ -1,0 +1,4 @@
+__code-examples__python__column_of_type_int_to_date_pandas__?
+df['DataFrame Column'] = pd.to_datetime(df['DataFrame Column'], format=specify your format)  #Example import pandas as pd  values = {'dates':  [20190902,20190913,20190921],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%Y%m%d')  print (df) print (df.dtypes) 
+# convert the 'Date' column to datetime format df['Date']= pd.to_datetime(df['Date'])   # Check the format of 'Date' column df.info()
+df['time'] = df['time'].apply(lambda x: x.value) 

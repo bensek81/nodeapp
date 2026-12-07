@@ -1,0 +1,2 @@
+__code-examples__sql__select_true_if_exists_on_another_table_or_false_sqlserver__?
+  select A.name,         CASE WHEN B.name IS NOT NULL        THEN 1        ELSE 0        END      from table1 A     left join table2 B     on A.name = B.name

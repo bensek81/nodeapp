@@ -1,0 +1,2 @@
+__code-examples__html__html_sms_link_android__?
+&lt;!-- For both Android and IOS --&gt; &lt;a href=&quot;sms:/* phone number here */;?body=/* body text here */&quot;&gt;Link&lt;/a&gt; &lt;!-- Use %20 instead of spaces, + for country code --&gt; &lt;a href=&quot;sms:+123456789?body=Question%20from%20me&quot;&gt;Send me a SMS&lt;/a&gt; &lt;!-- Without phone number --&gt; &lt;a href=&quot;sms:?&amp;body=Question%20from%20me&quot;&gt;Send a SMS&lt;/a&gt;

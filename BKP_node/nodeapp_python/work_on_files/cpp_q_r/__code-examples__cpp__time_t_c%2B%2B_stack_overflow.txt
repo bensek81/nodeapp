@@ -1,0 +1,2 @@
+__code-examples__cpp__time_t_c%2B%2B_stack_overflow__?
+time_t mktimeUTC(struct tm* timeinfo) {     // *** enter in UTC mode     char* oldTZ = getenv(&quot;TZ&quot;);     putenv(&quot;TZ=UTC&quot;);     _tzset();     // ***      time_t ret = mktime ( timeinfo );      // *** Restore previous TZ     if(oldTZ == NULL)     {         putenv(&quot;TZ=&quot;);     }     else     {         char buff[255];         sprintf(buff,&quot;TZ=%s&quot;,oldTZ);         putenv(buff);     }     _tzset();     // ***      return ret; } 

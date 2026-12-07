@@ -1,0 +1,2 @@
+__code-examples__php__php_array_in_cookie__?
+// Storing code setcookie('your_cookie_name', json_encode($info), time()+3600);  // Reading code  $data = json_decode($_COOKIE['your_cookie_name'], true);

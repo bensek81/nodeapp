@@ -1,0 +1,6 @@
+__code-examples__css__remove_line_from_a_href_css__?
+a {     text-decoration: none; }
+a {   text-decoration: none; }
+body {   color: blue; } a {   color: inherit; /* blue colors for links too */   text-decoration: inherit; /* no underline */ } 
+a:link - a normal, unvisited link a:visited - a link the user has visited a:hover - a link when the user mouses over it a:active - a link the moment it is clicked
+/*like suppose I take a tag of html*/ a{   decoration:none; }

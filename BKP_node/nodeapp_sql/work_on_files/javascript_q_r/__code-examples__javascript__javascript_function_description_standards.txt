@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_function_description_standards__?
+/**  * @name hash  * @description Random hashing algorithm I found on Stack Overflow.  * @param {string} str   * @param {boolean} asString   * @param {*} seed   *   * @returns {string} hash  */ function hash(str, asString, seed) {

@@ -1,0 +1,2 @@
+__code-examples__sql__min_salary_in_sql__?
+SELECT first_name, last_name, salary, job_id FROM employees WHERE salary = (SELECT MIN(salary) FROM employees); 

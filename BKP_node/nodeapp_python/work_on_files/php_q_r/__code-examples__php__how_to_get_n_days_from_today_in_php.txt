@@ -1,0 +1,2 @@
+__code-examples__php__how_to_get_n_days_from_today_in_php__?
+//Simple method how to get the date of tomorrow, yesterday, etc. is to use:  $tomorrow = date( &quot;Ymd&quot;, strtotime( &quot;+1 days&quot; ) );  $dayaftertomorrow = date( &quot;Ymd&quot;, strtotime( &quot;+2 days&quot; ) );  $yesterday = date( &quot;Ymd&quot;, strtotime( &quot;-1 days&quot; ) );

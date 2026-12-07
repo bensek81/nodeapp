@@ -1,0 +1,7 @@
+__code-examples__php__php_now__?
+$today = date(&quot;F j, Y, g:i a&quot;);   // October 30, 2019, 10:42 pm $today = date(&quot;D M j G:i:s T Y&quot;); // Wed Oct 30 22:42:18 UTC 2019 $today = date(&quot;Y-m-d H:i:s&quot;);     // 2019-10-30 22:42:18(MySQL DATETIME format)
+date('Y-m-d H:i:s')
+//Get current date time in PHP  // Simply: $date = date('Y-m-d H:i:s');  // Or: $date = date('Y/m/d H:i:s');  // This would return the date in the following formats respectively: $date = '2012-03-06 17:33:07'; // Or $date = '2012/03/06 17:33:07';  /**   * This time is based on the default server time zone.  * If you want the date in a different time zone,  * say if you come from Nairobi, Kenya like I do, you can set  * the time zone to Nairobi as shown below.  */  date_default_timezone_set('Africa/Nairobi');  // Then call the date functions $date = date('Y-m-d H:i:s'); // Or $date = date('Y/m/d H:i:s');  // date_default_timezone_set() function is however // supported by PHP version 5.1.0 or above. 
+&lt;?php   // To change the format of an existing date   $old_date_format = &quot;20/03/1999&quot;;   $new_data_format = date(&quot;Y-m-d H:i:s&quot;, strtotime($old_date_format));
+date(&quot;Y-m-d H:i:s&quot;); 
+// In my case I want to print to log my zone time (Rome GMT +2) // without changing the default timezone // Add +2 hours respect to php time $new_time = date(&quot;Y-m-d H:i:s&quot;, strtotime('+2 hours'));

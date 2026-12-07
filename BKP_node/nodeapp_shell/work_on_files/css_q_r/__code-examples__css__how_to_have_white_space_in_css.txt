@@ -1,0 +1,2 @@
+__code-examples__css__how_to_have_white_space_in_css__?
+#HTML_code &lt;h1&gt;  	My text 	&lt;span&gt; 		Here my white space 	&lt;/span&gt; &lt;/h1&gt;  #Css_Code h1 span::before {   content: &quot;\A&quot;;   white-space:pre; }

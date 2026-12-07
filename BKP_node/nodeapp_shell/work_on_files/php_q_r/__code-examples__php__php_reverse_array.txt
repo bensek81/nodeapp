@@ -1,0 +1,6 @@
+__code-examples__php__php_reverse_array__?
+foreach(array_reverse($array) as $var) { 	echo $var // Will show in reversed order }
+$array= array(1,2,3,4,5); $reversedArray = array_reverse($array);  var_dump($y);
+ &lt;?php $input&nbsp;&nbsp;=&nbsp;array(&quot;php&quot;,&nbsp;4.0,&nbsp;array(&quot;green&quot;,&nbsp;&quot;red&quot;)); $reversed&nbsp;=&nbsp;array_reverse($input); $preserved&nbsp;=&nbsp;array_reverse($input,&nbsp;true);  print_r($input); print_r($reversed); print_r($preserved); ?&gt;  
+array_reverse($array);
+&lt;?php $i_arr = [&quot;html&quot;, &quot;css&quot;, &quot;javascript&quot;, &quot;php&quot;, &quot;vue&quot;, &quot;react&quot;];  echo &quot;&lt;pre&gt;&quot;; print_r($i_arr); echo &quot;&lt;/pre&gt;&quot;;  $reverse = array_reverse($i_arr, false); $preserve = array_reverse($i_arr, true);  echo &quot;&lt;pre&gt;&quot;; print_r($reverse); echo &quot;&lt;/pre&gt;&quot;;  echo &quot;&lt;pre&gt;&quot;; print_r($preserve); echo &quot;&lt;/pre&gt;&quot;; ?&gt;

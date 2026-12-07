@@ -1,0 +1,9 @@
+3006
+
+Tue Oct 12 2021 10:58:41 GMT+0100 (GMT+01:00)
+
+ oracle to timestamp
+
+-- TO_TIMESTAMP(date_string,'YYYY-MM-DD HH24:MI:SS') SELECT TO_TIMESTAMP('2021-02-21 23:12:01','YYYY-MM-DD HH24:MI:SS') FROM DUAL;
+CAST(timestamp_expression AS DATE)
+

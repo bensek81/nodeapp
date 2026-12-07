@@ -1,0 +1,4 @@
+__code-examples__java__how_to_convert_int_array_to_Integer_List_in_java__?
+int[] arr = {1,2,3}; IntStream.of(arr).boxed().collect(Collectors.toList());
+int[] ints = {1, 2, 3}; List&lt;Integer&gt; intList = new ArrayList&lt;Integer&gt;(ints.length); for (int i : ints) {     intList.add(i); }
+int[] ints = {1,2,3}; List&lt;Integer&gt; list = Arrays.stream(ints).boxed().collect(Collectors.toList()); 

@@ -1,0 +1,2 @@
+__code-examples__java__get_current_system_time_in_nanoseconds_java__?
+package com.tutorialspoint;  import java.lang.*;  public class SystemDemo {     public static void main(String[] args) {        // returns the current value of the system timer, in nanoseconds       System.out.print(&quot;time in nanoseconds = &quot;);       System.out.println(System.nanoTime());        // returns the current value of the system timer, in milliseconds       System.out.print(&quot;time in milliseconds = &quot;);       System.out.println(System.currentTimeMillis());    } }  

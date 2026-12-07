@@ -1,0 +1,4 @@
+__code-examples__sql__mysqli_connect_using_prepare_statement__?
+$stmt = $mysqli-&gt;prepare(&quot;DELETE FROM myTable WHERE id = ?&quot;); $stmt-&gt;bind_param(&quot;i&quot;, $_SESSION['id']); $stmt-&gt;execute(); $stmt-&gt;close(); Copy
+$stmt = $mysqli-&gt;prepare(&quot;INSERT INTO myTable (name, age) VALUES (?, ?)&quot;); $stmt-&gt;bind_param(&quot;si&quot;, $_POST['name'], $_POST['age']); $stmt-&gt;execute(); $stmt-&gt;close(); Copy
+$stmt = $mysqli-&gt;prepare(&quot;UPDATE myTable SET name = ? WHERE id = ?&quot;); $stmt-&gt;bind_param(&quot;si&quot;, $_POST['name'], $_SESSION['id']); $stmt-&gt;execute(); $stmt-&gt;close(); Copy

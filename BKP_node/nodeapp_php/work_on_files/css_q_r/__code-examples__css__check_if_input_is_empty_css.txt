@@ -1,0 +1,2 @@
+__code-examples__css__check_if_input_is_empty_css__?
+/* If input is not empty */ input:not(:placeholder-shown) {   /* You need to add a placeholder to your fields. For example: &lt;input &quot;placeholder=&quot; &quot;/&gt; */   border-color: green; }  /* If input is empty */ input:placeholder-shown {   border-color: red; }

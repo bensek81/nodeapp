@@ -1,0 +1,4 @@
+__code-examples__shell__origin_git__?
+# If you require full output and you are on a network that can reach the remote repo where the origin resides  git remote show origin 
+git remote add origin git@github.com:User/UserRepo.git 
+# when you are not connected to the network, you can use this git config --get remote.origin.url 

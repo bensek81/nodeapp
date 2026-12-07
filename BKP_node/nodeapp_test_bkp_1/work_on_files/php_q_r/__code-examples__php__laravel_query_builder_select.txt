@@ -1,0 +1,7 @@
+__code-examples__php__laravel_query_builder_select__?
+ DB::table('user')-&gt;whereIn('id', [100,200])-&gt;get();
+ DB::table('user')-&gt;where('email', $userEmail)-&gt;update(array('member_type' =&gt; $plan));   
+use Illuminate\Support\Facades\DB;  $users = DB::table('users')             -&gt;select('name', 'email as user_email')             -&gt;get();
+$query = DB::table('table')-&gt;whereIn('some_field', [1,2,30]);  $sql = $query-&gt;toSql();  $bindings = $query-&gt;getBindings(); 
+$email = DB::table('users')-&gt;where('name', 'John')-&gt;value('email');
+use Illuminate\Database\Eloquent\Builder;  public function scopeFakePersons(Builder $query): Builder {   return $query-&gt;where('is_fake', 1); }

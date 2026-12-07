@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__how_to_use_regex_in_jquery__?
+jQuery(function () {
+    $(".mail").keyup(function () {
+        var VAL = this.value;
+
+        var email = new RegExp('^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$');
+
+        if (email.test(VAL)) {
+            alert('Great, you entered an E-Mail-address');
+        }
+    });
+});

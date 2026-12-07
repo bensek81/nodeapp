@@ -1,0 +1,2 @@
+__code-examples__php__convert_multidimensional_array_to_single_array_php__?
+$singleArray = [];&nbsp; foreach ($parentArray as $childArray)&nbsp; {&nbsp; &nbsp; &nbsp; foreach ($childArray as $value)&nbsp; &nbsp; &nbsp; {&nbsp; &nbsp; &nbsp; $singleArray[] = $value;&nbsp; &nbsp; &nbsp; }&nbsp; } 

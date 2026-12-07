@@ -1,0 +1,2 @@
+__code-examples__javascript__jspdf_text_align_center__?
+const doc = new jsPDF(); doc.text(100, 20, 'Hello World', 'center'); // Default is 'left', so either use 'center' or 'right' // You will need to use an increased left-offset // Documentation says you need to add an argument for the text angle before the alignment, but it works regardless

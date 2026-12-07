@@ -1,0 +1,2 @@
+__code-examples__javascript__three.js_create_sphere__?
+const geometry = new THREE.SphereGeometry(5, 32, 32); // (radius, widthSegments, heightSegments) const material = new THREE.MeshBasicMaterial( {color: 0xffff00} ); const sphere = new THREE.Mesh(geometry, material); scene.add(sphere);

@@ -1,0 +1,7 @@
+__code-examples__php__php_convert_to_string__?
+return strval($integer);
+$number = 10; // To convert this number to a string: $numberString = (string)$number;
+$var = 5;  // Inline variable parsing echo &quot;I'd like {$var} waffles&quot;; // = &quot;I'd like 5 waffles  // String concatenation  echo &quot;I'd like &quot;.$var.&quot; waffles&quot;; // I'd like 5 waffles  // Explicit cast  $items = (string)$var; // $items === &quot;5&quot;;  // Function call $items = strval($var); // $items === &quot;5&quot;; 
+&lt;?php class StrValTest {     public function __toString()     {         return __CLASS__;     } }  // Prints 'StrValTest' echo strval(new StrValTest); ?&gt;
+echo &quot;'$animal'&quot;;
+$stuff = array(1,2,3); print_r($stuff); $stuff = array(3,4,5); var_dump($stuff);

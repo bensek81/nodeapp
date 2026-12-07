@@ -1,0 +1,2 @@
+__code-examples__cpp__iterative_highest_common_factor_hcf__?
+#include &lt;iostream&gt;  using namespace std;   int hcf(int a, int b) {     while (a != b) {         if (a &gt; b)                 a = a - b;             else                b = b - a;         }     return a; }   int main() {     int a = 24, b = 36;     cout &lt;&lt; hcf(a, b) &lt;&lt; endl;     return 0; }

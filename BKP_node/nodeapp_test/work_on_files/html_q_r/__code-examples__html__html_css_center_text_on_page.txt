@@ -1,0 +1,4 @@
+__code-examples__html__html_css_center_text_on_page__?
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+&lt;style&gt; body { background: white } section {   background: black;   color: white;   border-radius: 1em;   padding: 1em;   position: absolute;   top: 50%;   left: 50%;   margin-right: -50%;   transform: translate(-50%, -50%)   } &lt;/style&gt;  &lt;section&gt;   &lt;h1&gt;Nicely centered&lt;/h1&gt;   &lt;p&gt;This text block is vertically centered.   &lt;p&gt;Horizontally, too, if the window is wide enough. &lt;/section&gt;
+body{   display: grid;   place-items: center; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__delete_specific_vector_element_c%2B%2B__?
+#include &lt;algorithm&gt; #include &lt;vector&gt;  // using the erase-remove idiom  std::vector&lt;int&gt; vec {2, 4, 6, 8}; int value = 8 // value to be removed vec.erase(std::remove(vec.begin(), vec.end(), value), vec.end());

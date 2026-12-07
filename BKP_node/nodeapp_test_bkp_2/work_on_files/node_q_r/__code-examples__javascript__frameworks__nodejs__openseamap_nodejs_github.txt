@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__openseamap_nodejs_github__?
+
+var OpenSeaMap = L.tileLayer('https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png', {
+	attribution: 'Map data: © <a href="http://www.openseamap.org">OpenSeaMap</a> contributors'
+});

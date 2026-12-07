@@ -1,0 +1,7 @@
+__code-examples__sql__select__?
+&lt;select&gt;   &lt;option value=&quot;actual value 1&quot;&gt;Display Text 1&lt;/option&gt;   &lt;option value=&quot;actual value 2&quot;&gt;Display Text 2&lt;/option&gt;   &lt;option value=&quot;actual value 3&quot;&gt;Display Text 3&lt;/option&gt; &lt;/select&gt;
+&lt;label for=&quot;cars&quot;&gt;Choose a car:&lt;/label&gt;  &lt;select id=&quot;cars&quot;&gt;   &lt;option value=&quot;volvo&quot;&gt;Volvo&lt;/option&gt;   &lt;option value=&quot;saab&quot;&gt;Saab&lt;/option&gt;   &lt;option value=&quot;mercedes&quot;&gt;Mercedes&lt;/option&gt;   &lt;option value=&quot;audi&quot;&gt;Audi&lt;/option&gt; &lt;/select&gt;
+&lt;select class=&quot;form-select&quot;&gt;     &lt;option selected&gt;Open this select menu&lt;/option&gt;     &lt;option value=&quot;1&quot;&gt;One&lt;/option&gt;     &lt;option value=&quot;2&quot;&gt;Two&lt;/option&gt;     &lt;option value=&quot;3&quot;&gt;Three&lt;/option&gt; &lt;/select&gt;                       
+select [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; from &lt;TABLE_NAME&gt; [join &lt;JOIN_CONDITION&gt;] [where &lt;CONDITION&gt;] [group by &lt;COLUMN_NAME&gt;] [having &lt;SEARCH_CONDITION&gt;] [order by &lt;SORT_SPECIFICATION&gt;]   /* Specifically for SQL -&gt; Oracle  LEGEND:  [...]   :   optional entries &lt;...&gt;   :   your specific entry */
+SELECT * FROM table WHERE condition GROUP BY expression HAVING condition { UNION | INTERSECT | EXCEPT } ORDER BY expression LIMIT count OFFSET start
+SELECT * FROM TABLE_NAME;

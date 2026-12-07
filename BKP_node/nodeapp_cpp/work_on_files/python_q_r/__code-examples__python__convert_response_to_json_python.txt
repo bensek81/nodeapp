@@ -1,0 +1,3 @@
+__code-examples__python__convert_response_to_json_python__?
+import json import requests  response = requests.get(...) json_data = json.loads(response.text)
+#You can use json.loads:  import json import requests  response = requests.get(...) json_data = json.loads(response.text)

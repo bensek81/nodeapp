@@ -1,0 +1,2 @@
+__code-examples__cpp__cudamemcpy__?
+cudaMemcpy(dst_array, src_array, size*sizeof(int),  cudaMemcpyHostToDevice)  //cudaMemcpyHostToHost, cudaMemcpyHostToDevice, cudaMemcpyDeviceToHost, or cudaMemcpyDeviceToDevice

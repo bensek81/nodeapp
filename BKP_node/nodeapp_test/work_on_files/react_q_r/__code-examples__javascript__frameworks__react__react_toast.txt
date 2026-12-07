@@ -1,0 +1,207 @@
+__code-examples__javascript__frameworks__react__react_toast__?
+// toast in react
+// create toast.js component
+
+import { toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+toast.configure()
+
+const options = {
+  autoClose: 2000,
+  className: '',
+  position: toast.POSITION.TOP_RIGHT,
+};
+
+export const toastSuccess = message => {
+  console.log("Hello0 success toast")
+  toast.success(message, options);
+}
+
+export const toastError = message => {
+  toast.error(message, options);
+}
+
+export const toastWarning = message => {
+  toast.warn(message, options);
+}
+
+export const toastInformation = message => {
+  toast.info(message, options);
+}
+
+export const toastDark = message => {
+  toast.dark(message, options);
+}
+
+export const toastDefault = message => {
+  toast(message, options);
+}
+
+// wherever in need that toast use like this 
+
+import { toastError, toastSuccess } from "./Toast";
+toastSuccess("User successfully registered");
+toastError("User is not created try again");
+__code-examples__javascript__frameworks__react__react_toast__?
+import { ToastProvider } from 'react-toast-notifications';
+import { Snack } from '../snackbar';
+
+const App = () => (
+  <ToastProvider
+    autoDismiss
+    autoDismissTimeout={6000}
+    components={{ Toast: Snack }}
+    placement="bottom-center"
+	appearance: 'success',
+    autoDismiss: true,
+  >
+    ...
+  </ToastProvider>
+);
+__code-examples__javascript__frameworks__react__react_toast__?
+npm install react-native-simple-toast --save
+react-native link react-native-simple-toast // only RN < 0.60
+cd ios && pod install__code-examples__javascript__frameworks__react__react_toast__?
+/* eslint react/no-multi-comp: 0, react/prop-types: 0 */
+
+import React, { useState } from 'react';
+import { Button, Toast, ToastBody, ToastHeader } from 'reactstrap';
+
+const ToastDismissExample = (props) => {
+  const { buttonLabel } = props;
+  const [show, setShow] = useState(false);
+
+  const toggle = () => setShow(!show);
+
+  return (
+    <div>
+      <Button color="primary" onClick={toggle}>{buttonLabel}</Button>
+      <br />
+      <br />
+      <Toast isOpen={show}>
+        <ToastHeader toggle={toggle}>Toast title</ToastHeader>
+        <ToastBody>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </ToastBody>
+      </Toast>
+    </div>
+  );
+}
+
+export default ToastDismissExample;
+__code-examples__javascript__frameworks__react__react_toast__?
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/2.1.3/toastr.min.css">
+__code-examples__javascript__frameworks__react__react_toast__?
+import React from 'react';
+import { Toast, ToastBody, ToastHeader } from 'reactstrap';
+
+const Example = (props) => {
+  return (
+    <div>
+      <div className="p-3 my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a white background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 my-2 rounded bg-docs-transparent-grid">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a gridded background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-primary my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a primary background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-secondary my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a secondary background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-success my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a success background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-danger my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a danger background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-warning my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a warning background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-info my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on an info background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 bg-dark my-2 rounded">
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a dark background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+      <div className="p-3 my-2 rounded" style={{ background: 'black' }}>
+        <Toast>
+          <ToastHeader>
+            Reactstrap
+          </ToastHeader>
+          <ToastBody>
+            This is a toast on a black background — check it out!
+          </ToastBody>
+        </Toast>
+      </div>
+    </div>
+  );
+};
+
+export default Example;

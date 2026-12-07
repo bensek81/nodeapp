@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_concurrently_run_angular_and_node__?
+#Add following script to package.json &quot;both&quot;: &quot;concurrently \&quot;ng serve\&quot; \&quot;cd ../server &amp;&amp; nodemon server\&quot;&quot;  #Use following in the terminal to run the code npm run both

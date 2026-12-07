@@ -1,0 +1,2 @@
+__code-examples__php__add_post_meta_wordpress__?
+&lt;?php  $post_id = 1; $meta_key = '_test'; $meta_value = 'this is a test'; $unique = true;  add_post_meta( $post_id, $meta_key, $meta_value, $unique ); 

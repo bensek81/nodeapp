@@ -1,0 +1,4 @@
+__code-examples__php__laravel_get_auth_user_in_constructor__?
+&lt;?php  namespace App\Http\Controllers;  use App\User; use Illuminate\Support\Facades\Auth; use App\Http\Controllers\Controller;  class ProjectController extends Controller {     /**      * All of the current user's projects.      */     protected $projects;      /**      * Create a new controller instance.      *      * @return void      */     public function __construct()     {         $this-&gt;middleware(function ($request, $next) {             $this-&gt;projects = Auth::user()-&gt;projects;              return $next($request);         });     } } 
+Auth::user();
+public function __construct() {   $this-&gt;middleware(function ($request, $next) {     $this-&gt;user = Auth::user();     return $next($request);   }); }

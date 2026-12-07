@@ -1,0 +1,3 @@
+__code-examples__php__smarty_php__?
+{* this template includes a {php} block that assign's the variable $varX *} {php}    global $foo, $bar;    if($foo == $bar){      echo 'This will be sent to browser';    }   // assign a variable to Smarty   $this-&gt;assign('varX','Toffee'); {/php} {* output the variable *} &lt;strong&gt;{$varX}&lt;/strong&gt; is my fav ice cream :-) 
+ {php}    // including a php script directly from the template.    include('/path/to/display_weather.php'); {/php}    

@@ -1,0 +1,2 @@
+__code-examples__cpp__insert_into_a_vector_more_than_once_c%2B%2B__?
+std::vector&lt;unsigned int&gt; array;  // First argument is an iterator to the element BEFORE which you will insert: // In this case, you will insert before the end() iterator, which means appending value // at the end of the vector. array.insert(array.end(), { 1, 2, 3, 4, 5, 6 });

@@ -1,0 +1,58 @@
+__code-examples__javascript__frameworks__react__TS2307%3A_Cannot_find_module_%27.%2Farchive.svg%27__jest_react__?
+"jest": {
+  "setupTestFrameworkScriptFile": "<rootDir>/jest.setup.js",
+  "testPathIgnorePatterns": [
+    "<rootDir>/.next/",
+    "<rootDir>/node_modules/"
+  ],
+  "transform": {
+    "\\.(gql|graphql)$": "jest-transform-graphql",
+    ".*": "babel-jest",
+    "^.+\\.js?$": "babel-jest"
+  },
+  "moduleFileExtensions": [
+    "js",
+    "json",
+    "ts",
+    "tsx"
+  ],
+  "modulePaths": [
+    "<rootDir>/components/",
+    "<rootDir>/pages/",
+    "<rootDir>/shared/"
+  ]
+}__code-examples__javascript__frameworks__react__TS2307%3A_Cannot_find_module_%27.%2Farchive.svg%27__jest_react__?
+import React from 'react';
+
+import { moonHoldings } from '../../shared/models';  // <-- The problem
+import { astronaut } from '../../styles'; // <-- This works
+
+const { AstronautContainer, Heading } = astronaut;
+
+interface LogoCheck {
+  showLogo: boolean;
+}
+
+export default (showLogo: LogoCheck) =>  (
+  <AstronautContainer>
+    { showLogo.showLogo === true ? <Heading>{moonHoldings}</Heading> : null }
+    <img src="static/astronaut.png" alt="astronaut" />
+  </AstronautContainer>
+);__code-examples__javascript__frameworks__react__TS2307%3A_Cannot_find_module_%27.%2Farchive.svg%27__jest_react__?
+import React from 'react';
+import { shallow } from 'enzyme';
+import toJson from 'enzyme-to-json';
+
+// @ts-ignore (works with .tsx)
+import Astronaut from '../Astronaut.tsx';
+
+describe('<Astronaut /> component', () => {
+  describe('should render', () => {
+    const wrapper = shallow(<Astronaut showLogo={true} />);
+    it ('should render a component matching the snapshot', () => {
+      const tree = toJson(wrapper);
+      expect(tree).toMatchSnapshot();
+      expect(wrapper).toHaveLength(1);
+    });
+  });
+});

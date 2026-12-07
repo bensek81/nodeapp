@@ -1,0 +1,4 @@
+__code-examples__cpp__winmain_example__?
+INT WinMain(HINSTANCE hInstance,              HINSTANCE hPrevInstance,              PSTR lpCmdLine,             INT nCmdShow) { 	return 0; }
+INT WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance,     PSTR lpCmdLine, INT nCmdShow) {     return 0; }
+int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nShowCmd); 

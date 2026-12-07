@@ -1,0 +1,2 @@
+__code-examples__javascript__limit_checkbox_selection_javascript__?
+// Limit/fix max number of items user can select via checkbox  var checks = document.querySelectorAll(&quot;.selected_products&quot;); var max = 2; for (var i = 0; i &lt; checks.length; i++)   checks[i].onclick = selectiveCheck;  function selectiveCheck(event) {   var checkedChecks = document.querySelectorAll(&quot;.selected_products:checked&quot;);   if (checkedChecks.length &gt;= max + 1){     alert(&quot;Maximum Items Selected&quot;)     return false;   } }

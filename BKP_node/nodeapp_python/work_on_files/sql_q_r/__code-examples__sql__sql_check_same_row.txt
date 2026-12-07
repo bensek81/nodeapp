@@ -1,0 +1,2 @@
+__code-examples__sql__sql_check_same_row__?
+//  select duplicate ------------- -- users (name, email) -- // -------------------------------  SELECT     id, school_id, COUNT(*) FROM     booster_school_languages GROUP BY     id, school_id HAVING      COUNT(*) &gt; 3

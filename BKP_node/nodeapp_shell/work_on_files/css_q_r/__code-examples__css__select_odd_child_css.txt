@@ -1,0 +1,7 @@
+__code-examples__css__select_odd_child_css__?
+tr:nth-child(even) {background: #CCC} tr:nth-child(odd) {background: #FFF}
+/* Selects the second &lt;li&gt; element in a list */ li:nth-child(2) {    color: lime; }  /* Selects every fourth element    among any group of siblings */ :nth-child(4n) {   color: lime; } 
+li:nth-child(even) { /* Selects only even elements */     color: green;    }
+:nth-child(3) { //the number is the child number you are targeting 	//styles here  }
+li:nth-child(odd) { /* Selects only odd elements */     color: green;    }
+p:nth-child(2n+1){   background: #05ffb0;   border: 1px solid;   padding: 5px; }  /* OR  */ p:nth-child(odd){   background: #05ffb0;   border: 1px solid;   padding: 5px; }

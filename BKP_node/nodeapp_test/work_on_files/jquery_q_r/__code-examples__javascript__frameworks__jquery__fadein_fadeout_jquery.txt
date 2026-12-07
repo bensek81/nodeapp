@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__fadein_fadeout_jquery__?
+$(".example").fadeIn(500);__code-examples__javascript__frameworks__jquery__fadein_fadeout_jquery__?
+	$('.btn-cart').click(function(e) {
+		e.preventDefault();
+		$('.cartlist').fadeIn().addClass('active');
+	});
+
+	$('.btn-cartlist-close').click(function() {
+		$('.cartlist').removeClass('active').fadeOut();
+	});

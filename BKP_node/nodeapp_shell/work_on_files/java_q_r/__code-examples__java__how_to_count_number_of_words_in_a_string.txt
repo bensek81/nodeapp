@@ -1,0 +1,2 @@
+__code-examples__java__how_to_count_number_of_words_in_a_string__?
+ String name = &quot;Carmen is a fantastic play&quot;; //arbitrary sentence                  int numWords = (name.split(&quot;\\s+&quot;)).length; //split string based on whitespace                                                 //split returns array - find legth of array                  System.out.println(numWords);

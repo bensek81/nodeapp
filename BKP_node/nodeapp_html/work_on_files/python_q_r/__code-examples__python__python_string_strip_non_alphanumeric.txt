@@ -1,0 +1,2 @@
+__code-examples__python__python_string_strip_non_alphanumeric__?
+Regular expressions to the rescue:  import re stripped_string = re.sub(r'\W+', '', your_string)

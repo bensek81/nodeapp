@@ -1,0 +1,2 @@
+__code-examples__java__programmation_android_avoir_acces_%C3%A0_la_liste_des_instants_de_partage__?
+String messageToSend = &quot;Ici tu entre le texte &agrave; envoyer&quot;; Intent intent = new Intent(Intent.ACTION_SEND); 	intent.putExtra(Intent.EXTRA_TEXT,messageToSend); 	intent.setType(&quot;text/plain&quot;); startActivity(intent);

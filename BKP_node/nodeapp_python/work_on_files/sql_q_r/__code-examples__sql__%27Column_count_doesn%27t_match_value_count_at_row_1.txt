@@ -1,0 +1,2 @@
+__code-examples__sql__%27Column_count_doesn%27t_match_value_count_at_row_1__?
+-- The error means that you are providing not as much data as the table wp_posts does contain  -- columns. And now the DB engine does not know in which columns to put your data. -- To overcome this you must provide the names of the columns you want to fill. Example:  insert into wp_posts (column_name1, column_name2) values (1, 3)

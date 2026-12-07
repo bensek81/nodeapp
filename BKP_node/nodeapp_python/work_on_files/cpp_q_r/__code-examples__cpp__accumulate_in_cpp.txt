@@ -1,0 +1,4 @@
+__code-examples__cpp__accumulate_in_cpp__?
+#include &lt;numeric&gt; // Accumulate #include &lt;vector&gt; // Vector  using namespace std;  int main() {   vector&lt;int&gt; nums{1,2,3,4,5};   int sum = 0;   sum = accumulate(nums.begin(), nums.end(), sum);   // nums.begin() -&gt; first number in a list    // nums.end() -&gt; last number in a list    // sum -&gt; starting value before accumulating: Here its 0 }
+accumulate(first, last, sum); first, last : first and last elements of range                whose elements are to be added               suppose array is 'a'. sum :  initial value of the sum Eg: int sum=0; 	accumulate(a.begin(),a.end(),sum);
+    accumulate(start, end, initial_sum); 

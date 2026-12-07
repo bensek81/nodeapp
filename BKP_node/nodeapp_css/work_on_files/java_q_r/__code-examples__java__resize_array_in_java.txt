@@ -1,0 +1,2 @@
+__code-examples__java__resize_array_in_java__?
+int [] basedata = new int[10];  int [] original = basedata; basedata = new int[12];  for(int i = 0; i &lt; original.length; i++){   basedata[i] = original[i]; }

@@ -1,0 +1,3 @@
+__code-examples__php__how_remove_%5Cr%5Cn_from_string_in_php__?
+$text = preg_replace(&quot;/\r|\n/&quot;, &quot;&quot;, $text);
+//Replace the newline and carriage return characters //using regex and preg_replace. $text = preg_replace(&quot;/\r|\n/&quot;, &quot;&quot;, $text); 

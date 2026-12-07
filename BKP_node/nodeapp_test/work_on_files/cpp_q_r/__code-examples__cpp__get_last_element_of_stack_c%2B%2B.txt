@@ -1,0 +1,3 @@
+__code-examples__cpp__get_last_element_of_stack_c%2B%2B__?
+vector&lt;int&gt; vec; vec.push_back(0); vec.push_back(1); int last_element = vec.back(); int also_last_element = vec[vec.size() - 1]; 
+// stack::top #include &lt;iostream&gt;       // std::cout #include &lt;stack&gt;          // std::stack  int main () {   std::stack&lt;int&gt; mystack;    mystack.push(10);   mystack.push(20);   // .top() gets the last/top element of stack c++   mystack.top() -= 5;    std::cout &lt;&lt; &quot;mystack.top() is now &quot; &lt;&lt; mystack.top() &lt;&lt; '\n';    return 0; }

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_find_checkbox_by_value__?
+$('#checkbox_id:checked').val();
+//if checkbox is selected than gets its value__code-examples__javascript__frameworks__jquery__jquery_find_checkbox_by_value__?
+$.each(arrayValues, function(i, val){
+
+   $("input[value='" + val + "']").prop('checked', true);
+
+});
+__code-examples__javascript__frameworks__jquery__jquery_find_checkbox_by_value__?
+$(":checkbox[value=4]").prop("checked","true");
+__code-examples__javascript__frameworks__jquery__jquery_find_checkbox_by_value__?
+var grenval = $('.green').val();
+ $('.showCheckedValue').text(redval+'&'+grenval );

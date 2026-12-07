@@ -1,0 +1,14 @@
+334
+
+Tue Oct 12 2021 10:54:07 GMT+0100 (GMT+01:00)
+
+ alter database name script
+
+USE master;
+GO ALTER DATABASE MyTestDatabase
+SET
+  SINGLE_USER WITH ROLLBACK IMMEDIATE GO ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy;
+GO ALTER DATABASE MyTestDatabaseCopy
+SET
+  MULTI_USER GO
+

@@ -1,0 +1,7 @@
+__code-examples__sql__laravel_sql_query__?
+DB::table('users')-&gt;toSql()
+$users = DB::table('users')             -&gt;where('votes', '&gt;', 100)             -&gt;orWhere(function($query) {                 $query-&gt;where('name', 'Abigail')                       -&gt;where('votes', '&gt;', 50);             })             -&gt;get();
+DB::statement('DROP TABLE users'); DB::statement('ALTER TABLE projects AUTO_INCREMENT=123');
+$users = DB::table('users')                     -&gt;whereIn('id', [1, 2, 3])                     -&gt;get();
+use Illuminate\Support\Facades\DB;  $users = DB::select('select * from users');  foreach ($users as $user) {     echo $user-&gt;name; }
+DB::connection()-&gt;getDatabaseName() //laravel

@@ -1,0 +1,2 @@
+__code-examples__css__css_display_block_ease_in__?
+div {   border: 1px solid #eee; } div &gt; ul {   visibility: hidden;   opacity: 0;   transition: visibility 0s, opacity 0.5s linear; } div:hover &gt; ul {   visibility: visible;   opacity: 1; }

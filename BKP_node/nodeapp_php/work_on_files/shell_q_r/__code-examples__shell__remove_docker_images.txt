@@ -1,0 +1,7 @@
+__code-examples__shell__remove_docker_images__?
+docker rmi -f $(docker images -a -q) 
+docker system prune -a
+docker image rm [image id]
+docker system prune -a 
+docker image prune
+docker image rm [OPTIONS] IMAGE [IMAGE...] #[OPTIONS] --force , -f		Force removal of the image --no-prune		Do not delete untagged parents

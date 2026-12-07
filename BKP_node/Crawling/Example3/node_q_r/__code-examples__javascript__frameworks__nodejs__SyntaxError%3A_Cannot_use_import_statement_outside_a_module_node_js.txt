@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__SyntaxError%3A_Cannot_use_import_statement_outside_a_module_node_js__?
+// Note: "import" should generally be used for modules/package projects, otherwise use
+// "require"
+// In your NodeJS project's package.json add the following "type" field to allow use of "import":
+{
+  "type": "module"
+}<script type="module" src="source.js"></script>

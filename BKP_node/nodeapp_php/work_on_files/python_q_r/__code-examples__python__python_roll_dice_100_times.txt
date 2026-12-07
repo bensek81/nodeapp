@@ -1,0 +1,2 @@
+__code-examples__python__python_roll_dice_100_times__?
+import random  roll = [random.randint(1,6) for x in range(100)]  print(roll)

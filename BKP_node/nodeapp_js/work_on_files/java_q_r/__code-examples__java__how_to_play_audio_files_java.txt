@@ -1,0 +1,2 @@
+__code-examples__java__how_to_play_audio_files_java__?
+File audioFile = new File(&quot;ur file's path&quot;).getAbsoluteFile(); AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(audioFile); Clip clip = AudioSystem.getClip(); clip.open(audioInputStream); //Plays audio once clip.start(); //Plays the audio in a loop clip.loop(Clip.LOOP_CONTINUOUSLY); //Stop the audio clip.stop(); //optional clip.close();

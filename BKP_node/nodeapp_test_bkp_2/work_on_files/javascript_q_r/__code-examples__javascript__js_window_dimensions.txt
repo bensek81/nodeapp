@@ -1,0 +1,4 @@
+__code-examples__javascript__js_window_dimensions__?
+const window {   width: window.innerWidth,   height: window.innerHeight }
+// better than using window.innerWidth / window.innerHeight  // because of scrollbars const client = {       width: document.documentElement.clientWidth,       height: document.documentElement.clientHeight }
+&lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; document.getElementById(&quot;demo&quot;).innerHTML =  &quot;Screen width is &quot; + screen.width; &lt;/script&gt;

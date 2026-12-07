@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__export_aab_bundle_react_native_android__?
+Before uploading the release build to the Play Store, 
+make sure you test it thoroughly. 
+
+mkdir -p android/app/src/main/assets
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+react-native run-android --variant=release
+
+cd android && ./gradlew bundleRelease -x bundleReleaseJsAndAssets
+
+- Your AAB will be present in the folder
+<project>/android/app/build/outputs/bundle/release__code-examples__javascript__frameworks__react__export_aab_bundle_react_native_android__?
+mkdir -p android/app/src/main/assets
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+cd android && ./gradlew bundleRelease -x bundleReleaseJsAndAssets
+
+- Your AAB will be present in the folder
+<project>/android/app/build/outputs/bundle/release

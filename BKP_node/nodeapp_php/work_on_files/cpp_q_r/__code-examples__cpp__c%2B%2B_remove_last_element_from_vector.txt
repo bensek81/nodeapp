@@ -1,0 +1,6 @@
+__code-examples__cpp__c%2B%2B_remove_last_element_from_vector__?
+vector.pop_back();
+#include &lt;bits/stdc++.h&gt;  using namespace std; int main(){     vector&lt;int&gt; v1{10, 20, 30, 40, 50};          //removing elemenets     v1.pop_back();  //removes 50     v1.pop_back();  //removes 40  }
+Removes the last element of the vector
+vectorname.pop_back();
+Not Possible because C++ array has fixed size

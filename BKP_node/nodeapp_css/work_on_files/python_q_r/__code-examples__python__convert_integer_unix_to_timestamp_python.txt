@@ -1,0 +1,2 @@
+__code-examples__python__convert_integer_unix_to_timestamp_python__?
+import datetime print(     datetime.datetime.fromtimestamp(         int(&quot;1284105682&quot;)     ).strftime('%Y-%m-%d %H:%M:%S') )  

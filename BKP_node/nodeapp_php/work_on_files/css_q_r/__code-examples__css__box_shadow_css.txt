@@ -1,0 +1,8 @@
+__code-examples__css__box_shadow_css__?
+box-shadow: 3px 3px 6px 5px #ccc;  or  box-shadow: 0px 5px 17px -7px rgba(0, 0, 0, 0.75);
+#Box-shadow-example { Box-shadow:0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23); } &lt;!-- offset-x, offset-y, (blur-radius and/or spread-radius=optional) and color--&gt;
+     #example1 { &nbsp; box-shadow: 10px 10px 8px 10px #888888;      }  
+box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+/*  box-shadow: horizontal-offset | vertical-offset | blur-distance | spread-of-shadow | color  Horizontal offset:  Negative values position the shadow to the left of the box. Vertical offset:    Negative values position the shadow to the top of the box. Blur distance:      If omitted, the shadow is a solid line like a border. Spread of shadow:   Positive value will cause shadow to expand in all directions, and negative value will make it contract.  */ box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); 
+-webkit-box-shadow: 5px 5px 15px 5px #000000;    -moz-box-shadow: 5px 5px 15px 5px #000000; 		box-shadow: 5px 5px 15px 5px #000000;
+/* add depth to your webpage */  box-shadow: &lt;x-offset&gt; &lt;y-offset&gt; &lt;blur-radius&gt; &lt;spread-radius&gt; &lt;color&gt;; 

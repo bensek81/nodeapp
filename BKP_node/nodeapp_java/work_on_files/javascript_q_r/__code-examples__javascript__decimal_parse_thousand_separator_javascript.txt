@@ -1,0 +1,2 @@
+__code-examples__javascript__decimal_parse_thousand_separator_javascript__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }

@@ -1,0 +1,2 @@
+__code-examples__shell__mongodb_shell_query_last_document__?
+db.collection.find().limit(1).sort({$natural:-1})

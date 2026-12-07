@@ -1,0 +1,2 @@
+__code-examples__shell__install_ruby_and_rails_on_mac__?
+brew install rbenv ruby-build  # Add rbenv to bash so that it loads every time you open a terminal echo 'if which rbenv &gt; /dev/null; then eval &quot;$(rbenv init -)&quot;; fi' &gt;&gt; ~/.zshrc source ~/.zshrc  # Install Ruby rbenv install 2.6.6 rbenv global 2.6.6 ruby -v

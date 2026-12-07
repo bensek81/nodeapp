@@ -1,0 +1,2 @@
+__code-examples__php__calcolo_iva_php__?
+$prezzo = 12.21; $iva = 22; $qty = 1;  $prezzo_tot = $prezzo * $qty;  $iva_val = ($prezzo_tot * $iva)/100;  $totale = $prezzo_tot + $iva_val;  echo number_format($totale, 2, '.', '');

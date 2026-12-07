@@ -1,0 +1,5 @@
+__code-examples__php__laravel_order_by_desc__?
+$posts = Post::orderBy('id', 'DESC')-&gt;get();
+-&gt;orderBy('id', 'DESC');
+$orders = DB::table('orders')                 -&gt;orderByRaw('updated_at - created_at DESC')                 -&gt;get();
+/**  * Show the application dashboard.  *  * @return \Illuminate\Http\Response  */ public function index() {     $messages = Message::select(&quot;*&quot;)                             -&gt;where('receiver_id',$id)                             -&gt;orderBy('created_at', 'desc')                             -&gt;get();        dd($messages); }

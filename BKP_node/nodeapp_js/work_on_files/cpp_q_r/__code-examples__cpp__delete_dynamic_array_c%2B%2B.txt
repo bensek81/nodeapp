@@ -1,0 +1,4 @@
+__code-examples__cpp__delete_dynamic_array_c%2B%2B__?
+// Delete pointer int* ptr1 = new int; delete ptr1;  // Delete array int* array = new int[10]; delete[] array;  
+int length = 69; int * numbers = new int[length]; delete[] numbers;
+int* v=new int[10];  // Creating a dynamic array  delete[] v; // delete the dynamic array  v=nullptr; //recommended

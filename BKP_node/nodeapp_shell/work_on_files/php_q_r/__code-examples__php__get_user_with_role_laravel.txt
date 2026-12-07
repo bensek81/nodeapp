@@ -1,0 +1,2 @@
+__code-examples__php__get_user_with_role_laravel__?
+$students = User::whereHas(     'roles', function($q){         $q-&gt;where('name', 'Teacher');     } )-&gt;get(); 

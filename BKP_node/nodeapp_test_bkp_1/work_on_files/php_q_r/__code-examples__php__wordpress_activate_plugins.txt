@@ -1,0 +1,3 @@
+__code-examples__php__wordpress_activate_plugins__?
+// Attempts activation of plugin in a &ldquo;sandbox&rdquo; and redirects on success. activate_plugin( string $plugin, string $redirect = '',                   bool $network_wide = false, bool $silent = false )
+// Activate multiple plugins. activate_plugins( string|string[] $plugins, string $redirect = '',                    bool $network_wide = false, bool $silent = false )

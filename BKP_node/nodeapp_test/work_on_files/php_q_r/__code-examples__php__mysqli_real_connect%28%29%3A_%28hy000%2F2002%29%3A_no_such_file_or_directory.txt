@@ -1,0 +1,2 @@
+__code-examples__php__mysqli_real_connect%28%29%3A_%28hy000%2F2002%29%3A_no_such_file_or_directory__?
+Locate config.sample.inc.php  Change  $cfg['Servers'][$i]['host'] = 'localhost'; into  $cfg['Servers'][$i]['host'] = '127.0.0.1'; Save.  Then rename the file and remove sample from the name.

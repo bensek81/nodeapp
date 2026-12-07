@@ -1,0 +1,2 @@
+__code-examples__php__how_remember_me_in_laravel_working__?
+     $remember_me = $request-&gt;has('remember') ? true : false;        if (auth()-&gt;attempt(['email' =&gt; $request-&gt;input('email'), 'password' =&gt; $request-&gt;input('password')], $remember_me))     {       $user = auth()-&gt;user();       Auth::login($user,true);     }else{          return back()-&gt;with('error','your username and password are wrong.');      }

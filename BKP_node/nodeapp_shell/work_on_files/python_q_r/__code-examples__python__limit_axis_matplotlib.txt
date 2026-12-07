@@ -1,0 +1,4 @@
+__code-examples__python__limit_axis_matplotlib__?
+axes.set_xlim([xmin, xmax]) axes.set_ylim([ymin, ymax])
+plt.xlim(0, 100)
+axes = plt.gca() axes.set_xlim([xmin,xmax]) axes.set_ylim([ymin,ymax])

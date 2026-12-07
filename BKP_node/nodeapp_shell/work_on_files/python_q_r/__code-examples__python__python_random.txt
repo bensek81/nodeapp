@@ -1,0 +1,9 @@
+__code-examples__python__python_random__?
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+#import random  import random  names = ['Harry', 'John', 'Smith', 'Larry']  #print random name from names print(random.choice(names))  #print random integer in a range of numbers print(random.randint(1, 100)
+import random  # random number 1 to 100 x = random.randrange(0, 99) x = x + 1 print(x)
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100)) # random generates a random real number in the interval [0, 1) print(random.random())
+from random import randint # Import randint from random print(randint(1,20)) # Gets random number from first parameter to the second
+# I know somebody else has made a similar thing from mine. # Just letting you know that I didn't mean to copy his idea for this code. # If you saw this, I recommend check the other answers out, too. # Hope you guys understand... from random import randint  # Prints a random number in between 1 and 1000 print(f&quot;Here is a random number: {randint(1, 1000)}&quot;)
+import random print(random.randint(0,1))
+import random  print(random.randint(3, 9))

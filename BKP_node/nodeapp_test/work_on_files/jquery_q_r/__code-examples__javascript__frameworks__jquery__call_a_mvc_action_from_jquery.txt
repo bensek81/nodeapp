@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__call_a_mvc_action_from_jquery__?
+$.ajax({
+    // edit to add steve's suggestion.
+    //url: "/ControllerName/ActionName",
+    url: '<%= Url.Action("ActionName", "ControllerName") %>',
+    success: function(data) {
+         // parse your data here
+         alert(data);
+    }
+});

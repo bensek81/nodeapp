@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_property_mongodb__?
+db.myCollection.update({}, {$unset: {fieldToRemove:1}} , {multi: true});

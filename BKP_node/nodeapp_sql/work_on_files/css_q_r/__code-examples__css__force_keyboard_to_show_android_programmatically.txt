@@ -1,0 +1,4 @@
+__code-examples__css__force_keyboard_to_show_android_programmatically__?
+fun View.showKeyboard() = ViewCompat.getWindowInsetsController(this)     ?.show(WindowInsetsCompat.Type.ime())      //Now you can just call editText.showKeyboard() to show the keyboard for the EditText
+((InputMethodManager)getSystemService(Context.INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(_pay_box_helper.getWindowToken(), 0); 
+((InputMethodManager)getSystemService(Context.INPUT_METHOD_SERVICE)).toggleSoftInput(InputMethodManager.SHOW_FORCED, InputMethodManager.HIDE_IMPLICIT_ONLY); 

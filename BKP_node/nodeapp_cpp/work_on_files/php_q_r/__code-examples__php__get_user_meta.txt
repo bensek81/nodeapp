@@ -1,0 +1,3 @@
+__code-examples__php__get_user_meta__?
+&lt;?php 	$meta_data = get_user_meta($user_id, $key, $single); ?&gt;
+global $current_user;  &nbsp; get_currentuserinfo(); &nbsp; if ( $current_user ) { &nbsp;&nbsp;&nbsp;&nbsp;$permission = get_user_meta( $current_user-&gt;ID, 'some_meta' , true ); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;if ( ! empty( $permission ) ) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// do stuff &nbsp;&nbsp;&nbsp;&nbsp;} } // works for both array and single values 

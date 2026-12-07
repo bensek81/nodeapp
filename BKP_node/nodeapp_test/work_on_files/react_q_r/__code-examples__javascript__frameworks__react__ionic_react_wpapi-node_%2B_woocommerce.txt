@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__ionic_react_wpapi-node_%2B_woocommerce__?
+const wpapi = require('wpapi')
+
+let site = new wpapi.discover('https://your-site.com'); // Let wpwpi discover the routes of your site
+site.then(function(site){
+  site.auth({
+  	username: 'woo_rest_username',
+    password: 'woo_rest_password'
+  })
+})
+
+let woocommerce = site.namespace('wc/v3'); // woocommerce endpoint
+
+// Get the latest 10 products
+woocommerce.products().perPage(10).embed().then(products => {
+  // your code
+})__code-examples__javascript__frameworks__react__ionic_react_wpapi-node_%2B_woocommerce__?
+const wpapi = require('wpapi')
+
+let site = new wpapi.discover('https://your-site.com'); // Let wpwpi discover the routes of your site
+site.then(function(site){
+  site.auth({
+  	username: 'woo_rest_username',
+    password: 'woo_rest_password'
+  })
+})
+
+let woocommerce = site.namespace('wc/v3'); // woocommerce endpoint
+
+// Get the latest 10 products
+woocommerce.products().perPage(10).embed().then(products => {
+  // your code
+})

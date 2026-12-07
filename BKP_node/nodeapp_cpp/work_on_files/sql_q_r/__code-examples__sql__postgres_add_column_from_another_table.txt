@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_add_column_from_another_table__?
+ALTER TABLE customers  ADD COLUMN contact_name VARCHAR NOT NULL; 
+UPDATE student SET name = institute.inst_name FROM institute WHERE student.student_id = institute.inst_id;
+Alter Postgres Table

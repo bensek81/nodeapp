@@ -1,0 +1,2 @@
+__code-examples__css__jpa_select_date_format__?
+//Spring Boot Repository @Query(value = &quot;SELECT count(ac) as count, function('date_format', max(ac.subscriptionStartDate), '%Y, %m, %d') as date FROM MyTable ac &quot; +         &quot;WHERE ac.subscriptionStartDate BETWEEN :startDate AND :endDate GROUP BY function('date_format', ac.subscriptionStartDate, '%Y, %m, %d')&quot;) public List&lt;Map&lt;String,Object&gt;&gt; findRegisteredCustomersHistory(@Param(&quot;startDate&quot;) Date startDate, @Param(&quot;endDate&quot;) Date endDate); 

@@ -1,0 +1,2 @@
+__code-examples__cpp__add_a_timer_c%2B%2B__?
+# include &lt;windows.h&gt; # include &lt;iostream&gt; using namespace std;  void timer(int sec) {     Sleep(sec*1000); }  int main() {     cout &lt;&lt; &quot;Wait 5 seconds &quot; &lt;&lt; endl;     timer(5);     cout &lt;&lt; &quot;FireWorks !&quot; &lt;&lt; endl;      return 0; }

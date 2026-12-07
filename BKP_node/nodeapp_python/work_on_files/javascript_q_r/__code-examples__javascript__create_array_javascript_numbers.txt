@@ -1,0 +1,4 @@
+__code-examples__javascript__create_array_javascript_numbers__?
+[...Array(5).keys()];  =&gt; [0, 1, 2, 3, 4] 
+var foo = new Array(45); // create an empty array with length 45 
+const arr = [...Array(2)] // output [undefined, undefined]

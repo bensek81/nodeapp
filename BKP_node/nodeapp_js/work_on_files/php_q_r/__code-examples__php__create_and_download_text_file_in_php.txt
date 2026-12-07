@@ -1,0 +1,2 @@
+__code-examples__php__create_and_download_text_file_in_php__?
+$file = &quot;test.txt&quot;; $txt = fopen($file, &quot;w&quot;) or die(&quot;Unable to open file!&quot;); fwrite($txt, &quot;lorem ipsum&quot;); fclose($txt);  header('Content-Description: File Transfer'); header('Content-Disposition: attachment; filename='.basename($file)); header('Expires: 0'); header('Cache-Control: must-revalidate'); header('Pragma: public'); header('Content-Length: ' . filesize($file)); header(&quot;Content-Type: text/plain&quot;); readfile($file);

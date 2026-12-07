@@ -1,0 +1,9 @@
+3838
+
+Tue Oct 12 2021 11:00:06 GMT+0100 (GMT+01:00)
+
+ sql current timestamp
+
+SELECT
+  CURRENT_TIMESTAMP;
+

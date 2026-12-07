@@ -1,0 +1,4 @@
+__code-examples__sql__change_database_postgres__?
+\c DBNAME
+psql: \connect DBNAME. or in short: \c DBNAME.
+user_name=# CREATE DATABASE testdatabase;  user_name=# \c testdatabase  

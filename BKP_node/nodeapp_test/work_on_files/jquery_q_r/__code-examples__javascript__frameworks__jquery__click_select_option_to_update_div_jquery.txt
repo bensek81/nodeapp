@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__click_select_option_to_update_div_jquery__?
+You can apply any one approach:
+
+$("#Input_Id").change(function(){   // 1st
+    // do your code here
+    // When your element is already rendered
+});
+
+
+$("#Input_Id").on('change', function(){    // 2nd (A)
+    // do your code here
+    // It will specifically called on change of your element
+});
+
+$("body").on('change', '#Input_Id', function(){    // 2nd (B)
+    // do your code here
+    // It will filter the element "Input_Id" from the "body" and apply "onChange effect" on it
+});__code-examples__javascript__frameworks__jquery__click_select_option_to_update_div_jquery__?
+$('select option[value=8272]').attr('selected', '');__code-examples__javascript__frameworks__jquery__click_select_option_to_update_div_jquery__?
+    $('#choose').change(function(event) {
+        $.post('info.php', { selected: $('#choose').val() },
+            function(data) {
+                $('#update').html(data);
+            }
+        );            
+    });

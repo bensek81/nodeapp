@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__change_navigation_animation_react_native__?
+import {
+  CardStyleInterpolators,
+  createStackNavigator,
+} from '@react-navigation/stack';
+    
+const Stack = createStackNavigator();
+export default () => (
+  <Stack.Navigator
+    screenOptions={{
+      cardStyleInterpolator: CardStyleInterpolators.forHorizontalIOS
+    }}
+  >
+    <Stack.Screen name="Screen 1" component={ScreenComponent1} />
+    <Stack.Screen name="Screen 2" component={ScreenComponent2} />
+  </Stack.Navigator>
+);

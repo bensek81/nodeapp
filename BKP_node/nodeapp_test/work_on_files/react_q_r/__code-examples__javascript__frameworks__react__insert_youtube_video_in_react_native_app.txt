@@ -1,0 +1,62 @@
+__code-examples__javascript__frameworks__react__insert_youtube_video_in_react_native_app__?
+npm install --save react-native-video__code-examples__javascript__frameworks__react__insert_youtube_video_in_react_native_app__?
+// Load the module
+
+import Video from 'react-native-video';
+
+// Within your render function, assuming you have a file called
+// "background.mp4" in your project. You can include multiple videos
+// on a single screen if you like.
+
+<Video source={{uri: "background"}}   // Can be a URL or a local file.
+       ref={(ref) => {
+         this.player = ref
+       }}                                      // Store reference
+       onBuffer={this.onBuffer}                // Callback when remote video is buffering
+       onError={this.videoError}               // Callback when video cannot be loaded
+       style={styles.backgroundVideo} />
+
+// Later on in your styles..
+var styles = StyleSheet.create({
+  backgroundVideo: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    bottom: 0,
+    right: 0,
+  },
+});__code-examples__javascript__frameworks__react__insert_youtube_video_in_react_native_app__?
+import React from 'react';
+import {View} from 'react-native';
+import YoutubePlayer from 'react-native-youtube-iframe';
+
+const App = () => {
+
+  return (
+    <View>
+      <YoutubePlayer
+        height={300}
+        play={true}
+        videoId={'84WIaK3bl_s'}
+      />
+    </View>
+  );
+};__code-examples__javascript__frameworks__react__insert_youtube_video_in_react_native_app__?
+import React, { Component } from 'react'
+import ReactPlayer from 'react-player'
+
+class App extends Component {
+  render() {
+    return (
+      <div>
+        <ReactPlayer
+          url='https://www.youtube.com/watch?v=rnwlWn603g4'
+          className='react-player'
+          playing
+          width='100%'
+          height='100%'
+        />
+      </div>
+    );
+  }
+}

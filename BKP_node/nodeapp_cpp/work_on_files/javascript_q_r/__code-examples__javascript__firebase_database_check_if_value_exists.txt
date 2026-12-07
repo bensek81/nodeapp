@@ -1,0 +1,2 @@
+__code-examples__javascript__firebase_database_check_if_value_exists__?
+var ref = firebase.database().ref(&quot;users/ada&quot;); ref.once(&quot;value&quot;)   .then(function(snapshot) {     var a = snapshot.exists();  // true     var b = snapshot.child(&quot;name&quot;).exists(); // true     var c = snapshot.child(&quot;name/first&quot;).exists(); // true     var d = snapshot.child(&quot;name/middle&quot;).exists(); // false   });

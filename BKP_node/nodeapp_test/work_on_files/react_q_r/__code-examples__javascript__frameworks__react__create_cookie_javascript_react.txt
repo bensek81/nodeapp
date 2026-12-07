@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__create_cookie_javascript_react__?
+const [cookies, setCookie, removeCookie] = useCookies(['cookie-name']);__code-examples__javascript__frameworks__react__create_cookie_javascript_react__?
+createCookieInHour: (cookieName, cookieValue, hourToExpire) => {
+    let date = new Date();
+    date.setTime(date.getTime()+(hourToExpire*60*60*1000));
+    document.cookie = cookieName + " = " + cookieValue + "; expires = " +date.toGMTString();
+},
+
+//create any new cookie 
+createCookieInHour('cookieName', 'cookieValue', 5);
+
+//view cookies
+let cookie = document.cookie.split(';');
+console.log('cookie : ', cookie);__code-examples__javascript__frameworks__react__create_cookie_javascript_react__?
+// server.jsrequire('@babel/register'); const express = require('express');const serverMiddleware = require('./src/server').default;const cookiesMiddleware = require('universal-cookie-express'); const app = express(); app  .use('/assets', express.static('dist'))  .use(cookiesMiddleware())  .use(serverMiddleware); app.listen(8080, function() {  console.log('Listening on 8080...');});

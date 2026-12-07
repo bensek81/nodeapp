@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__how_to_import_dotenv_in_react__?
+//create .env file and use prefix "REACT_APP_" infront of variable name
+//for example
+REACT_APP_TOKEN=abcdefghijklmnopqrstuvwxyz
+
+// inside react file simple call it by
+process.env.REACT_APP_TOKEN
+
+//if your react server was running before creation of .env and restart it.

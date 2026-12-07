@@ -1,0 +1,2 @@
+__code-examples__cpp__sum_of_stack_c%2B%2B__?
+ stack&lt;int&gt; si;     int sum = 0;     stack&lt;int&gt; tsi(si);     while (!tsi.empty()) {         sum += tsi.top();         tsi.pop();     }

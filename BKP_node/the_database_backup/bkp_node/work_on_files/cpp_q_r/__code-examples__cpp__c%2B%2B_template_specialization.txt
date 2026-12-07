@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_template_specialization__?
+#include &lt;iostream&gt; template&lt;typename T&gt;   // primary template struct is_void : std::false_type { }; template&lt;&gt;  // explicit specialization for T = void struct is_void&lt;void&gt; : std::true_type { }; int main() {     // for any type T other than void, the      // class is derived from false_type     std::cout &lt;&lt; is_void&lt;char&gt;::value &lt;&lt; '\n';      // but when T is void, the class is derived     // from true_type     std::cout &lt;&lt; is_void&lt;void&gt;::value &lt;&lt; '\n'; }

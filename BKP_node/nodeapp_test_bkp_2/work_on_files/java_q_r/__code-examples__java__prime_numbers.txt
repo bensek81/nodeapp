@@ -1,0 +1,7 @@
+__code-examples__java__prime_numbers__?
+public class Prime {     public static void main(String[] args) {          int num = 29;         boolean flag = false;         for(int i = 2; i &lt;= num/2; ++i){             if(num % i == 0){                 flag = true;                 break;             }         }          if (!flag)             System.out.println(num + &quot; is a prime number.&quot;);         else             System.out.println(num + &quot; is not a prime number.&quot;); }}
+Numbers -- Prime Number Write a method that can check if a number is prime or not   Solution: public static boolean primeNumber(int num) {      if(num &lt;= 1){         return false;     }      for(int i = 2; i &lt; num; i++) {         if(num % i == 0) {             return false;         }     }      return true;  }
+def is_prime(n):   if(n&lt;0):     print(&quot;n is not a nature number!&quot;)     return False   for i in range(1,ceil(n/2)+1):     if (i != n and i != 1 and n%i == 0):       return False   return True print(is_prime(int(input(&quot;number&gt;&gt;&quot;))))
+a number that is divisible only by itself and 1 (e.g. 2, 3, 5, 7, 11) suppose a number 'n' it can be divided by if '1' and only by itself then it can be a prime number
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 ...
+A number only divisible by 1 and itself

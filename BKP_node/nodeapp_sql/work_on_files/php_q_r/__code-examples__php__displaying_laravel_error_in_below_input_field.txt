@@ -1,0 +1,2 @@
+__code-examples__php__displaying_laravel_error_in_below_input_field__?
+@error('field-name')     &lt;div class=&quot;alert alert-danger&quot;&gt;{{ $message }}&lt;/div&gt; @enderror 

@@ -1,0 +1,2 @@
+__code-examples__python__comb_function_in_python__?
+import math     n = 10 k = 2    # Get the number of ways to choose  # k items from n items without  # repetition and without order  nCk = math.comb(n, k)  print(nCk) 

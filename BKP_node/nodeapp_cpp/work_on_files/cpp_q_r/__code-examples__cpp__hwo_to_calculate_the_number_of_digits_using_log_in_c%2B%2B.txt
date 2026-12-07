@@ -1,0 +1,2 @@
+__code-examples__cpp__hwo_to_calculate_the_number_of_digits_using_log_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cmath&gt; using namespace std; int count_digit(int number) {    return int(log10(number) + 1);             //log (number) to the base 10 } int main() {    cout &gt;&gt; &quot;Number of digits in 1245: &quot; &gt;&gt; count_digit(1245)&gt;&gt; endl; } 

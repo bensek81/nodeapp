@@ -1,0 +1,2 @@
+__code-examples__python__only_keep_few_key_value_from_dict__?
+&gt;&gt;&gt; dict_filter = lambda x, y: dict([ (i,x[i]) for i in x if i in set(y) ]) &gt;&gt;&gt; large_dict = {&quot;a&quot;:1,&quot;b&quot;:2,&quot;c&quot;:3,&quot;d&quot;:4} &gt;&gt;&gt; new_dict_keys = (&quot;c&quot;,&quot;d&quot;) &gt;&gt;&gt; small_dict=dict_filter(large_dict, new_dict_keys) &gt;&gt;&gt; print(small_dict) {'c': 3, 'd': 4} &gt;&gt;&gt; 

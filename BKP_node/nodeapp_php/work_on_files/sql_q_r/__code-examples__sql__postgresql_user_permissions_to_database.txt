@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_user_permissions_to_database__?
+sudo -u postgres psqlpostgres=# create database mydb;postgres=# create user myuser with encrypted password 'mypass';postgres=# grant all privileges on database mydb to myuser;
+sudo -u postgres  psqlpostgres=# create database mydb; postgres=# create user myuser with encrypted password 'mypass'; postgres=# grant all privileges on database mydb to myuser;

@@ -1,0 +1,4 @@
+__code-examples__cpp__explicit_in_c%2B%2B_meaning__?
+class String { public:     explicit String (int n); //allocate n bytes     String(const char *p); // initialize sobject with string p }; 
+class String { public:     String(int n); // allocate n bytes to the String object     String(const char *p); // initializes object with char *p }; 
+String mystring = 'x'; 

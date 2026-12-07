@@ -1,0 +1,2 @@
+__code-examples__python__sort_a_list_by_values_of_another_one_python__?
+numbers = [1, 2, 3] letters = ['c', 'a', 'b']  #The numbers array sorted by the letters order sorted_list = [number for letter, number in sorted(zip(letters, numbers))]  print(sorted_list) #prints: [2, 3, 1]

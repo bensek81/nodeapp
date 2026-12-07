@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_add_attribute__?
+var element = document.getElementById('btnBuild'); element.setAttribute(&quot;disabled&quot;, &quot;disabled&quot;);
+	// Selecting the element     var btn = document.getElementById(&quot;myBtn&quot;); 	     // Setting new attributes     btn.setAttribute(&quot;class&quot;, &quot;click-btn&quot;);     btn.setAttribute(&quot;disabled&quot;, &quot;&quot;);
+//This is for creating an attribute with setAttributeNode &lt;script&gt; var f = document.querySelector(&quot;#menu-item-16 &gt; a&quot;);// Get the &lt;a&gt; element var c = document.createAttribute(&quot;target&quot;);// Create a &quot;target&quot; attribute c.value = &quot;_blank&quot;; // Set the value of the target attribute f.setAttributeNode(c); // Add the target attribute to &lt;a&gt; &lt;/script&gt;  //With setAttribute &lt;script&gt; let e = document.querySelector(&quot;#menu-item-16 &gt; a&quot;); e.setAttribute(&quot;target&quot;, &quot;_blank&quot;); &lt;/script&gt;
+Element.setAttribute(name, value);
+element.setAttribute(name, value); element.setAttribute(&quot;style&quot;, &quot;background-color: red;&quot;);
+// Here's what you do for the style attribute span.setAttribute(&quot;style&quot;, &quot;width:110%;float:center;left-margin:-10px;top-margin:-10;&quot;);

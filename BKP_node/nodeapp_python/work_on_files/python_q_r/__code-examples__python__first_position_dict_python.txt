@@ -1,0 +1,2 @@
+__code-examples__python__first_position_dict_python__?
+my_dict = {'foo': 'bar', 'spam': 'eggs'} next(iter(my_dict)) # outputs 'foo'  # or  my_dict = {'foo': 'bar', 'spam': 'eggs'} list(my_dict.keys())[0] # outputs 'foo'

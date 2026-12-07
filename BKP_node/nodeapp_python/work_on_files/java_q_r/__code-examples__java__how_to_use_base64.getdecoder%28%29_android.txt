@@ -1,0 +1,2 @@
+__code-examples__java__how_to_use_base64.getdecoder%28%29_android__?
+import android.util.Base64;  ...  String testValue = &quot;Hello, world!&quot;;  byte[] encodeValue = Base64.encode(testValue.getBytes(), Base64.DEFAULT); byte[] decodeValue = Base64.decode(encodeValue, Base64.DEFAULT);  Log.d(&quot;ENCODE_DECODE&quot;, &quot;defaultValue = &quot; + testValue); Log.d(&quot;ENCODE_DECODE&quot;, &quot;encodeValue = &quot; + new String(encodeValue)); Log.d(&quot;ENCODE_DECODE&quot;, &quot;decodeValue = &quot; + new String(decodeValue)); 

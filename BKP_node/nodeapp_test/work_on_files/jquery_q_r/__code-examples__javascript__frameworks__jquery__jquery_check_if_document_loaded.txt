@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_document_loaded__?
+$(document).ready(function(){
+  if (jQuery) {  
+    // jQuery is loaded  
+    alert("Yeah!");
+  } else {
+    // jQuery is not loaded
+    alert("Doesn't Work");
+  }
+});__code-examples__javascript__frameworks__jquery__jquery_check_if_document_loaded__?
+jQuery offers several ways to attach a function that will run when the DOM is ready. All of the following syntaxes are equivalent:
+
+$( handler )
+$( document ).ready( handler )
+$( "document" ).ready( handler )
+$( "img" ).ready( handler )
+$().ready( handler )

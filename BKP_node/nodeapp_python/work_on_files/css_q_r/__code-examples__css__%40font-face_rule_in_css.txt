@@ -1,0 +1,3 @@
+__code-examples__css__%40font-face_rule_in_css__?
+@font-face {   // Defining what the font will be called   font-family: thisSpecialFont;   // Linking to the font file   src: url(linkToFontFile.woff); } body {   font-family: thisSpecialFont; }
+@font-face {   font-family: &quot;Open Sans&quot;;   src: url(&quot;/fonts/OpenSans-Regular-webfont.woff2&quot;) format(&quot;woff2&quot;),        url(&quot;/fonts/OpenSans-Regular-webfont.woff&quot;) format(&quot;woff&quot;); }

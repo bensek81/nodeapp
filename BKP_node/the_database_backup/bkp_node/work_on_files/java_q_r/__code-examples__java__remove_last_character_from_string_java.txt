@@ -1,0 +1,7 @@
+__code-examples__java__remove_last_character_from_string_java__?
+String s = &quot;Hello Worlds&quot;; String end = &quot;&quot;; end = s.substring((0, s.length()-1));
+private static String removeLastChar(String str) {     return str.substring(0, str.length() - 1); }
+str = str.substring(0, str.length() - 1);
+public static String removeLastCharacter(String str) {    	String result = null;        if ((str != null) &amp;&amp; (str.length() &gt; 0)) {           	result = str.substring(0, str.length() - 1);        }             return result; }
+public String method(String str) {     if (str.charAt(str.length()-1)=='x'){         str = str.replace(str.substring(str.length()-1), &quot;&quot;);         return str;     } else{         return str;     } } 
+String s = &quot;Hello Worlds&quot;; String end = &quot;&quot;; end = s.substring((0, s.length()-1)); 

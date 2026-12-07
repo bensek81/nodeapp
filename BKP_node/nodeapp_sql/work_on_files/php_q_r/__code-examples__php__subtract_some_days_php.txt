@@ -1,0 +1,2 @@
+__code-examples__php__subtract_some_days_php__?
+// First date of the month. $monthFirstDate = date('Y-m-01', strtotime('today'));  // Last date of the month. $monthLastDate = date('Y-m-t', strtotime('today'));  // Second last date of the month $monthLastSecondDate = date('Y-m-d', strtotime('-2 day', strtotime('today')));

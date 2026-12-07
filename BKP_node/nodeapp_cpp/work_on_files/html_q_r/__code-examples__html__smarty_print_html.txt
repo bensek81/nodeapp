@@ -1,0 +1,4 @@
+__code-examples__html__smarty_print_html__?
+{$var nofilter}
+{if $settings.use_referal_program == 1 &amp;&amp; $ref_plans} Use our referral program and earn up to {$percent}% of referral deposits!&lt;br&gt;&lt;br&gt; &lt;b&gt;Our first level referral bonuses:&lt;/b&gt; &lt;table cellspacing=0 cellpadding=2 border=0 width=100%&gt; &lt;tr&gt;  &lt;td class=inheader&gt;Name&lt;/td&gt;  &lt;td class=inheader&gt;From&lt;/td&gt;  &lt;td class=inheader&gt;To&lt;/td&gt;  &lt;td class=inheader&gt;Commision (%)&lt;/td&gt; &lt;/tr&gt;
+{include file=&quot;footer.tpl&quot;}

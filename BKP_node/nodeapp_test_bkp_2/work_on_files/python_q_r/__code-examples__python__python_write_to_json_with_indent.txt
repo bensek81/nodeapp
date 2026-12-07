@@ -1,0 +1,3 @@
+__code-examples__python__python_write_to_json_with_indent__?
+ import json  json_data = '[{&quot;ID&quot;:10,&quot;Name&quot;:&quot;Pankaj&quot;,&quot;Role&quot;:&quot;CEO&quot;},' \             '{&quot;ID&quot;:20,&quot;Name&quot;:&quot;David Lee&quot;,&quot;Role&quot;:&quot;Editor&quot;}]'  json_object = json.loads(json_data)  json_formatted_str = json.dumps(json_object, indent=2)  print(json_formatted_str) 
+import json  # alphabetic dictionary json_data = {hex(k): chr(k) for k in range(ord('a'), ord('z') + 1)} # to file with open(&quot;my_json.json&quot;, &quot;w&quot;) as file:     json.dump(json_data, file, indent=4, sort_keys=True) 

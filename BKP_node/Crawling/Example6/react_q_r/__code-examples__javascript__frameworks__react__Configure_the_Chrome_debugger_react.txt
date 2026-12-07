@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__Configure_the_Chrome_debugger_react__?
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Launch Chrome against localhost",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

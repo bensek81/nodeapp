@@ -1,0 +1,2 @@
+__code-examples__php__model_json_laravel_accessor_to_convert_to_array__?
+public function getBalanceAttribute($value) {     return json_decode($value); }

@@ -1,0 +1,5 @@
+__code-examples__python__capitalize_string_python__?
+# Python string capitalization string = &quot;this isn't a #Standard Sntence.&quot; string.capitalize() # &quot;This isn't a #standard sentence.&quot; string.upper() # &quot;THIS ISN'T A #STANDARD SENTENCE.&quot; string.lower() # &quot;this isn't a #standard sentence.&quot; string.title() # &quot;This Isn'T A #Standard Sentence.&quot;  # ---------- Alternate Title Case ---------- # &quot;This Isn't A #standard Sentence.&quot;  from string import capwords string = capwords(string) # capitalize characters after each separator. # see the doc: string.capwords(s, sep=None), separator defaults to space  # or implement it directly: string = &quot; &quot;.join(s.capitalize() for s in string.split()) #
+string=str(&quot;caPiTalIZE&quot;) print(string.capitalize()) 	#output : Capitalize
+message=&quot;hi&quot; print(message) print(message.upper())
+string_name.capitalize() 

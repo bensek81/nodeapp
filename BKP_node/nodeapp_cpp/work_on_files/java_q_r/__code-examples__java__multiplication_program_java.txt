@@ -1,0 +1,2 @@
+__code-examples__java__multiplication_program_java__?
+int i,k; 			Scanner sc = new Scanner(System.in); 			System.out.println(&quot;Enter the Number for the table: &quot;);  			int n = sc.nextInt(); 			for (i=1;i&lt;=10;i++){ 				 k = n * i; 				//n + &quot;*&quot; + c + &quot; = &quot; + (n*c)) 				System.out.println(n + &quot;*&quot;+ i + &quot; = &quot; + k);	 			}

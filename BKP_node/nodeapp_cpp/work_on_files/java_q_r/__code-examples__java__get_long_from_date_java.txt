@@ -1,0 +1,2 @@
+__code-examples__java__get_long_from_date_java__?
+String string_date = &quot;12-December-2012&quot;;  SimpleDateFormat f = new SimpleDateFormat(&quot;dd-MMM-yyyy&quot;); try {     Date d = f.parse(string_date);     long milliseconds = d.getTime(); } catch (ParseException e) {     e.printStackTrace(); }

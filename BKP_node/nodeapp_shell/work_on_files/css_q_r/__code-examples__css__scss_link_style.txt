@@ -1,0 +1,2 @@
+__code-examples__css__scss_link_style__?
+$fade-white : #eee; $white : #ccc;  a{   color: $fade-white;   text-decoration: none;    &amp;:visited{     color: $white;     text-decoration: none;     opacity: 0.42;   }   &amp;:hover{     opacity: 0.7;     text-decoration: underline;   }   &amp;:active{     opacity: 1;     text-decoration: none;   } }

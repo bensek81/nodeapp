@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__add_object_in_array_state_react__?
+this.setState({ myArray: [...this.state.myArray, 'new value'] }) //simple value
+this.setState({ myArray: [...this.state.myArray, ...[1,2,3] ] }) //another array
+__code-examples__javascript__frameworks__react__add_object_in_array_state_react__?
+const handleAdd = (todo) => {
+  const newTodos = [...todos];
+  newTodos.push(todo);
+  setTodos(newTodos);
+}

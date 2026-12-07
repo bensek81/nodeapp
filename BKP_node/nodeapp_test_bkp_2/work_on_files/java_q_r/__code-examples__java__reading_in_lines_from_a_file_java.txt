@@ -1,0 +1,2 @@
+__code-examples__java__reading_in_lines_from_a_file_java__?
+private ArrayList&lt;String&gt; readFileLines(String filepath) throws FileNotFoundException, IOException{   File fp = new File(filepath);   FileReader fr = new FileReader(fp);   BufferedReader br = new BufferedReader(fr);    ArrayList&lt;String&gt; lines = new ArrayList&lt;&gt;();   String line;   while((line = br.readLine()) != null) { lines.add(line); }    fr.close();   return lines; }

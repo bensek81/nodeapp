@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_make_a_screen_recording_software_with_js__?
+const stream = await navigator. mediaDevices. getDisplayMedia({ video: { mediaSource: &quot;screen&quot; } }); const recorder = new MediaRecorder(stream); const chunks = []; recorder. ondataavailable = e =&gt; chunks. push(e. ... recorder. onstop = e =&gt; { const completeBlob = new Blob(chunks, { type: chunks[0]. type }); video.

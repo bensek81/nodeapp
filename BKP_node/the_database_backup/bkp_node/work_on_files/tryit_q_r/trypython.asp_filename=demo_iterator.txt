@@ -1,0 +1,7 @@
+trypython.asp?filename=demo_iterator__?
+mytuple = ("apple", "banana", "cherry")
+myit = iter(mytuple)
+
+print(next(myit))
+print(next(myit))
+print(next(myit))

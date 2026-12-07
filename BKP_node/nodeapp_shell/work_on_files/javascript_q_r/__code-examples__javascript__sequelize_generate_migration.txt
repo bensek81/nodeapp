@@ -1,0 +1,4 @@
+__code-examples__javascript__sequelize_generate_migration__?
+npx sequelize-cli migration:generate --name add-title-post-table
+queryInterface.createTable(     'Posts',     {         title: {             type: Sequelize.DataTypes.STRING(100),             allowNull: false         }     } );
+app.get('/fruit/:fruitName', function(req, res) {     console.log(req.params.fruitName); });

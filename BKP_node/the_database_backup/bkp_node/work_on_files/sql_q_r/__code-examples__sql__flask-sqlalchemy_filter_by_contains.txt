@@ -1,0 +1,2 @@
+__code-examples__sql__flask-sqlalchemy_filter_by_contains__?
+games = Game.query.filter(Game.players.contains(p)).order_by(Game.some_field).all()

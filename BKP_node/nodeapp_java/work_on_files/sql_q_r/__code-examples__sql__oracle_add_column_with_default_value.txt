@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_add_column_with_default_value__?
+-- ALTER TABLE &lt;table&gt; ADD &lt;column&gt; &lt;type&gt;  &lt;constraint&gt;; ALTER TABLE members ADD age NUMBER; ALTER TABLE members ADD birth_date DATE NOT NULL; ALTER TABLE members ADD registering DATE DEFAULT sysdate; ALTER TABLE members ADD member_id NUMBER UNIQUE;
+alter table DWSODS01.DWT00301_ORD_DTL_OMS add ( COMB_ORD_FLG NUMBER(5,0) default 0 not nulll);   alter table DWSODS01.DWT00301_ORD_DTL_OMS add ( COMB_ORD_NO NUMBER(12,0) default 0 not null); 

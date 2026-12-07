@@ -1,0 +1,2 @@
+__code-examples__shell__openssh_client_for_windows_10__?
+Open powershell with admin and run below cmds: # Install the OpenSSH Client Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0  # Install the OpenSSH Server Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0  # Both of these should return the following output:  Path          : Online        : True RestartNeeded : False

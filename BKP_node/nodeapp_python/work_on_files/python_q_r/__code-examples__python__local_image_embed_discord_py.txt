@@ -1,0 +1,2 @@
+__code-examples__python__local_image_embed_discord_py__?
+embed = discord.Embed(title=&quot;Title&quot;, description=&quot;Desc&quot;, color=0x00ff00) #creates embed file = discord.File(&quot;path/to/image/file.png&quot;, filename=&quot;image.png&quot;) embed.set_image(url=&quot;attachment://image.png&quot;) await ctx.send(file=file, embed=embed) 

@@ -1,0 +1,5 @@
+__code-examples__python__extract_text_from_pdf_python__?
+# using PyMuPDF import sys, fitz fname = sys.argv[1]  # get document filename doc = fitz.open(fname)  # open document out = open(fname + &quot;.txt&quot;, &quot;wb&quot;)  # open text output for page in doc:  # iterate the document pages     text = page.get_text().encode(&quot;utf8&quot;)  # get plain text (is in UTF-8)     out.write(text)  # write text of page     out.write(bytes((12,)))  # write page delimiter (form feed 0x0C) out.close()
+# pip install tika from tika import parser  raw = parser.from_file('yourfile.pdf') print(raw['content']) 
+import pdfplumber  with pdfplumber.open(r'example.pdf') as pdf:     first_page = pdf.pages[0]     print(first_page.extract_text())
+import pdfplumberwith pdfplumber.open(r'D:\examplepdf.pdf') as pdf:    first_page = pdf.pages[0]    print(first_page.extract_text())

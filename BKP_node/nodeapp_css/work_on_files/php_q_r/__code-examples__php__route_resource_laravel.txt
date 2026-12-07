@@ -1,0 +1,7 @@
+__code-examples__php__route_resource_laravel__?
+php artisan make:controller MyController
+// Implicit Model Binding Routes can be created with one line using either: Route::resource('photos', PhotoController::class); // OR Route::resources([ 	'photos' =&gt; PhotoController::class,     'posts' =&gt; PostController::class, ]);  php artisan make:controller PhotoController --resource --model=Photo   // makes a controller with stubouts for methods:   // index   // create   // store   // show   // edit   // update   // destroy 
+Route::resources([     'photos' =&gt; 'PhotoController',     'posts' =&gt; 'PostController', ]);
+By default, all resource controller actions have a route name; however, you can override these names by passing a names array with your desired route names:  use App\Http\Controllers\PhotoController;  Route::resource('photos', PhotoController::class)-&gt;names([     'create' =&gt; 'photos.build' ]);
+Verb          Path                        Action  Route Name GET           /users                      index   users.index GET           /users/create               create  users.create POST          /users                      store   users.store GET           /users/{user}               show    users.show GET           /users/{user}/edit          edit    users.edit PUT|PATCH     /users/{user}               update  users.update DELETE        /users/{user}               destroy users.destroy
+php artisan make:controller PhotoController --resource --model=Photo

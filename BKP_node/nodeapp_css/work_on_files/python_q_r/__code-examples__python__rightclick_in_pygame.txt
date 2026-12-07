@@ -1,0 +1,6 @@
+__code-examples__python__rightclick_in_pygame__?
+if event.type == pygame.MOUSEBUTTONDOWN:     print(event.button)      #------------------------# 1 - left click 2 - middle click 3 - right click 4 - scroll up 5 - scroll down #------------------------#
+if event.type == pygame.MOUSEBUTTONDOWN:   if event.button == 1:     print(&quot;Left Mouse Button Down!&quot;)
+__code-examples__python__rightclick_in_pygame__?
+if event.type == pygame.MOUSEBUTTONDOWN:     print(event.button)      #------------------------# 1 - left click 2 - middle click 3 - right click 4 - scroll up 5 - scroll down #------------------------#
+if event.type == pygame.MOUSEBUTTONDOWN:   if event.button == 1:     print(&quot;Left Mouse Button Down!&quot;)

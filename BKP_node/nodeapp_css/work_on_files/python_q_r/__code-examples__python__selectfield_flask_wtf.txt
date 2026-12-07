@@ -1,0 +1,2 @@
+__code-examples__python__selectfield_flask_wtf__?
+HOUR_CHOICES = [('1', '8am'), ('2', '10am')]  class TestForm(Form):      hour = SelectField(u'Hour', choices=HOUR_CHOICES)

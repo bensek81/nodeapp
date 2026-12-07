@@ -1,0 +1,4 @@
+__code-examples__java__java_math.floor_example__?
+import java.lang.*;  public class Math {     public static void main(String[] args) {        // get two double numbers       double x = 60984.1;       double y = -497.99;           // call floor and print the result       System.out.println(&quot;Math.floor(&quot; + x + &quot;)=&quot; + Math.floor(x));       System.out.println(&quot;Math.floor(&quot; + y + &quot;)=&quot; + Math.floor(y));       System.out.println(&quot;Math.floor(0)=&quot; + Math.floor(0));    } } Let us compile and run the above program, this will produce the following result &minus;  Math.floor(60984.1)=60984.0 Math.floor(-497.99)=-498.0 Math.floor(0)=0.0
+Math.floor(value);
+The floor of a floating point number is the largest integer that is &lt;= to the number.

@@ -1,0 +1,5 @@
+__code-examples__php__get_single_column_value_in_laravel_eloquent__?
+Vehicle::find(3)-&gt;value('register_number');
+$items = DB::table('items')              -&gt;select('id', 'ref_code', 'name', 'price')              -&gt;where('ref_code','=', $request-&gt;ref_code)              -&gt;first(); 
+$collection = collect([     ['product_id' =&gt; 'prod-100', 'name' =&gt; 'Desk'],     ['product_id' =&gt; 'prod-200', 'name' =&gt; 'Chair'], ]);  $plucked = $collection-&gt;pluck('name');  $plucked-&gt;all();  // ['Desk', 'Chair']
+ModelName::find(id)-&gt;value('column_name');

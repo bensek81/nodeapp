@@ -1,0 +1,2 @@
+__code-examples__php__back%28%29_with_errors_in_laravel__?
+return Redirect::back()-&gt;withErrors(['msg' =&gt; 'The Message']); inside you view @if($errors-&gt;any()) &lt;h4&gt;{{$errors-&gt;first()}}&lt;/h4&gt; @endif

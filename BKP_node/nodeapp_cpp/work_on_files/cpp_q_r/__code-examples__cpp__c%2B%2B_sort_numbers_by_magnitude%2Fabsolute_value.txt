@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_sort_numbers_by_magnitude%2Fabsolute_value__?
+// sort numbers by their magnitude value bool sortByAbsolute(int a, int b) {     return abs(a) &lt; abs(b); }  void find(std::vector&lt;int&gt; &amp;nums, std::vector&lt;int&gt; &amp;sorted) {     std::sort(nums.begin(), nums.end(), sortByAbsolute); }

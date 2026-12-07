@@ -1,0 +1,2 @@
+__code-examples__java__java_set_value_of_arraylist__?
+import java.util.ArrayList;  public class SetExample {   public static void main(String args[]) {     ArrayList&lt;Integer&gt; arraylist = new ArrayList&lt;Integer&gt;();     arraylist.add(1);     System.out.println(arrayList.get(0));     //1 	arrayList.set(0, 2)     System.out.println(arrayList.get(0));     //2   } }

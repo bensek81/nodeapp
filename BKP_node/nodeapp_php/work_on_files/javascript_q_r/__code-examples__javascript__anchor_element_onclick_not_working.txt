@@ -1,0 +1,2 @@
+__code-examples__javascript__anchor_element_onclick_not_working__?
+//Onclick event of anchor tag won't work if href is set. //Workaround: make href call a function that does onclick and then redirects page to link address //NOT GOOD: &lt;a href=&quot;/info&quot; onclick=&quot;doSomething();&quot; &gt;Link &lt;/a&gt; //BETTER: &lt;a href=&quot;javascript:onLinkClick();&quot; &gt;Link &lt;/a&gt; function onLinkClick() {   doSomething();   window.location.href = &quot;/info&quot;; }

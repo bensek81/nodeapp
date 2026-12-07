@@ -1,0 +1,5 @@
+__code-examples__python__create_dict_from_json_file_python__?
+import json with open('result.json', 'w') as fp:     json.dump(sample, fp)
+import json  with open(&quot;data.json&quot;, &quot;r&quot;) as json_file:     my_dict = json.load(json_file)
+import json  with open('data.json', 'w') as fp:     json.dump(data, fp)
+import json&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Data to be written&nbsp;&nbsp;  dictionary ={&nbsp;&nbsp;  &nbsp;&nbsp;&quot;id&quot;: &quot;04&quot;,&nbsp;&nbsp;  &nbsp;&nbsp;&quot;name&quot;: &quot;sunil&quot;,&nbsp;&nbsp;  &nbsp;&nbsp;&quot;depatment&quot;: &quot;HR&quot; }&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Serializing json&nbsp;&nbsp;&nbsp;  json_object = json.dumps(dictionary, indent = 4)&nbsp;&nbsp;  print(json_object)&nbsp;  

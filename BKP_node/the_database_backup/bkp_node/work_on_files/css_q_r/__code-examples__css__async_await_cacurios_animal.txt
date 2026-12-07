@@ -1,0 +1,2 @@
+__code-examples__css__async_await_cacurios_animal__?
+// Verifying a user with async/await const verifyUser = async function(username, password){    try {        const userInfo = await dataBase.verifyUser(username, password);        const rolesInfo = await dataBase.getRoles(userInfo);        const logStatus = await dataBase.logAccess(userInfo);        return userInfo;    }catch (e){        //handle errors as needed    } };  // Here we use the same `database.verifyUser`, `database.getRoles` // and `database.logAccess` implementation based on promises

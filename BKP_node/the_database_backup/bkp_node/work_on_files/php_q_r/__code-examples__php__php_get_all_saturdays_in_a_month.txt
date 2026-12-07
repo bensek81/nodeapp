@@ -1,0 +1,2 @@
+__code-examples__php__php_get_all_saturdays_in_a_month__?
+function getSundays($y, $m) {     return new DatePeriod(         new DateTime(&quot;first sunday of $y-$m&quot;),         DateInterval::createFromDateString('next sunday'),         new DateTime(&quot;last day of $y-$m&quot;)     ); }  // Usage: foreach (getSundays(2021, 03) as $sundays) {     echo $sundays-&gt;format(&quot;l, Y-m-d\n&quot;); }

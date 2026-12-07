@@ -1,0 +1,6 @@
+__code-examples__python__django_delete_object__?
+SomeModel.objects.filter(id=id).delete()
+class Thing(object):     # The function below runs when this object is deleted.     # I just put it there so you can visulise it properly.     def __del__(self):          print(&quot;Object was deleted.&quot;)          def func(self):         print(&quot;Random function ran from class Thing().&quot;)  random_object = Thing() random_object.func() # Run the function so you know the class exists. del random_object # Delete the object. Will run the __del__ function when done this.  # Try to run the func() function now, it won't run because the object is deleted. random_object.func() # Produces NameError.
+Author.objects.create(name=&quot;Joe&quot;)
+&gt;&gt;&gt; one_entry = Entry.objects.get(pk=1) 
+pk is short for primary key, which is a unique identifier for each  record in a database.

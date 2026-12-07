@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_merge_multiple_values__?
+DECLARE @combinedString VARCHAR(MAX) SELECT @combinedString = COALESCE(@combinedString + ', ', '') + column_name FROM table_name WHERE ID = 1234  SELECT @combinedString as StringValue

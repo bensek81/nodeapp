@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__oncheck_event_jquery__?
+$(".checkbox").change(function() {
+    if(this.checked) {
+        //Do stuff
+    }
+});

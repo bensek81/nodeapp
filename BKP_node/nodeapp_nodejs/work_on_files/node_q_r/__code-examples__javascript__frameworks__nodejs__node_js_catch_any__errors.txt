@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__nodejs__node_js_catch_any__errors__?
+process.on('uncaughtException', function(err) {
+  console.log('Caught exception: ' + err);
+});

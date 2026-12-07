@@ -1,0 +1,4 @@
+__code-examples__cpp__print_space_in_array_cpp__?
+#include &lt;iostream&gt; // cout #include &lt;iomanip&gt; // setw int main() {     int array[10] = { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };            for (auto n : array)     {         std::cout &lt;&lt; std::setw(4) &lt;&lt; n;     } } 
+cout &lt;&lt; array &lt;&lt; &quot; &quot;;
+const int n = 10; int array[n] = { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }; for (int i=0;i&lt;n;i++)     printf(&quot;%4d&quot;,array[i]); 

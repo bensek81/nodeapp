@@ -1,0 +1,7 @@
+__code-examples__html__script_tag_in_html__?
+&lt;script type=&quot;text/javascript&quot;&gt;   /*Detects that you are using javascript or text*/ &lt;/script&gt;
+&lt;script&gt; 	// Put JavaScript inside here &lt;/script&gt; &lt;!-- OR --&gt; &lt;script src=&quot;all-js/01001/015.js&quot;&gt;&lt;/script&gt;
+&lt;script type=&quot;text/javascript&quot;&gt; 	console.log(&quot;text console log&quot;); &lt;/script&gt;
+&lt;script&gt;   // Write JS here &lt;/script&gt;  &lt;script src=&quot;link/to/js/file.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;   //Insert JS scripts here   var html   html = &quot;You can use the &lt;script&gt; tag to incorporate JS code into your HTML code&quot;   console.log(html) &lt;/script&gt;
+&lt;script&gt;  document.getElementById(&quot;id&quot;).innerText = (&quot;&quot;); &lt;/script&gt;

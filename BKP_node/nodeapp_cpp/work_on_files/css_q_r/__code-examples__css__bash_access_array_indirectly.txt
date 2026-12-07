@@ -1,0 +1,2 @@
+__code-examples__css__bash_access_array_indirectly__?
+#!/usr/bin/env bash  ARRAYNAME='FRUITS' FRUITS=( APPLE BANANA ORANGE )  eval array=\( \${${ARRAYNAME}[@]} \)  for fruit in &quot;${array[@]}&quot;; do   echo ${fruit} done 

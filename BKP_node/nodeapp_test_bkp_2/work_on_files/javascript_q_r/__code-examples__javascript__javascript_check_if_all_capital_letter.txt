@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_check_if_all_capital_letter__?
+function isUpper(str) {     return !/[a-z]/.test(str) &amp;&amp; /[A-Z]/.test(str); }  isUpper(&quot;FOO&quot;); //true isUpper(&quot;bar&quot;); //false isUpper(&quot;123&quot;); //false isUpper(&quot;123a&quot;); //false isUpper(&quot;123A&quot;); //true isUpper(&quot;A123&quot;); //true isUpper(&quot;&quot;); //false 
+var regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!#\*\?])(?=.{8,})/;

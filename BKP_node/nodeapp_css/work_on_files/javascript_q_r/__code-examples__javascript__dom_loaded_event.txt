@@ -1,0 +1,4 @@
+__code-examples__javascript__dom_loaded_event__?
+window.addEventListener('DOMContentLoaded', (event) =&gt; {     console.log('DOM fully loaded and parsed'); }); 
+document.addEventListener('DOMContentLoaded', (event) =&gt; {     console.log('DOM fully loaded and parsed'); });
+import domloaded from 'domloaded'; domloaded(() =&gt; { /* dom is loaded... */ });

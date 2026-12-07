@@ -1,0 +1,2 @@
+__code-examples__css__how_can_i_make_a_menu_bar_appear_by_clicking_an_icon%3F_in_css%3F__?
+/*you can use the :checked or the :focus property on the icon you want the user to click and than change the display of the menu from none to whatver you want*/ #yourmenu{   /*style*/   display: none; } #yourbutton{   /*style*/ } #yourbutton:checked &gt; yourmenu{   display: block;/*whathever value you want*/ } /*sorry for the shitty english, hope to help someone with this concept*/

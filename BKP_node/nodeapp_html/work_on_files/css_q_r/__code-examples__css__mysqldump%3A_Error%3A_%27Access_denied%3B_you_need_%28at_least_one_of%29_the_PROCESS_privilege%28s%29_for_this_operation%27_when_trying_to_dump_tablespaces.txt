@@ -1,0 +1,2 @@
+__code-examples__css__mysqldump%3A_Error%3A_%27Access_denied%3B_you_need_%28at_least_one_of%29_the_PROCESS_privilege%28s%29_for_this_operation%27_when_trying_to_dump_tablespaces__?
+first goto the folder where you have the write privileges and then  run this command  mysqldump --no-tablespaces --add-drop-table -u dbuser -p`cat /etc/psa/.psa.shadow` dbname &gt; dbname.sql where dbuser = database user  	  dbname = database name  --for more info click on the click given below :

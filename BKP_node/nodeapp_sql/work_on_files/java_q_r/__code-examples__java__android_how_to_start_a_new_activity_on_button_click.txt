@@ -1,0 +1,4 @@
+__code-examples__java__android_how_to_start_a_new_activity_on_button_click__?
+Intent intent = new Intent(this, DisplayMessageActivity.class);         intent.putExtra(key:,value:);         startActivity(intent);
+Intent intent = new Intent(this, ActivityToBeCalled.class); startActivity(intent);
+ private Button button;      @Override     protected void onCreate(Bundle savedInstanceState) {         super.onCreate(savedInstanceState);         setContentView(R.layout.activity_main4);         button = (Button)findViewById(R.id.button7);          button.setOnClickListener(new View.OnClickListener() {             @Override             public void onClick(View v) {                 openInsideActivity4();             }         });     }     public void openInsideActivity4()     {         Intent intent = new Intent(this,InsideActivity4.class);         startActivity(intent);     }

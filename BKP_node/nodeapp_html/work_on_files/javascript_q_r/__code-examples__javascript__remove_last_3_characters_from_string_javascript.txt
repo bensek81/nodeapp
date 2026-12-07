@@ -1,0 +1,6 @@
+__code-examples__javascript__remove_last_3_characters_from_string_javascript__?
+var str = 'mystring';  // the character 'g' will be removed str = str.slice(0, -1);
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+str = str.slice(0, -3);
+var str = &quot;Hello TecAdmin!&quot;; var newStr = str.slice(0, -1); 
+let str = &quot;12345.00&quot;; str = str.slice(0, -1); 

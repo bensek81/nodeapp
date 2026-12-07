@@ -1,0 +1,5 @@
+__code-examples__php__how_get_the_photo_size_upload_in_laravel__?
+$request-&gt;file('image')-&gt;getSize()
+ request()-&gt;validate([             'image' =&gt; 'image|mimes:jpeg,png,jpg|max:2048',         ]);
+use Illuminate\Support\Facades\Storage;  $size = Storage::size('public/'.$picture-&gt;filename'); 
+   $image = getimagesize($request-&gt;image);         $width = $image[0];         $height = $image[1];

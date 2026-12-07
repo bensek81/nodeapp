@@ -1,0 +1,3 @@
+__code-examples__php__get_parameter_php__?
+&lt;?php    // if your url is http://link?var=value    if (isset($_GET['var'])) // works with request 	$var = $_GET['var']; echo $var;  // output value 
+&lt;a href=&quot;index.php?id=&lt;?php echo $my_id;?&gt;&amp;name=&lt;?php echo $my_name;?&gt;Click&lt;/a&gt;  &lt;?php $id = intval($_GET['id']);		// integer value $name = strval($_GET['name']);	// string value ?&gt;

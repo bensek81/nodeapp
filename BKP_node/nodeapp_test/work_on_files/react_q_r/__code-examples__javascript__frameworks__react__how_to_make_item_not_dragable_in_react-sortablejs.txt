@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__how_to_make_item_not_dragable_in_react-sortablejs__?
+new Sortable(example2Left, {
+    group: 'shared1', // set both lists to same group
+    animation: 150
+});
+
+new Sortable(example2Right, {
+    group: 'shared',
+    animation: 150
+});

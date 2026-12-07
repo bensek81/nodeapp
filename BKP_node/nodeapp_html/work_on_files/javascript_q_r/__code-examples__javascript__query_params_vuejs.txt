@@ -1,0 +1,4 @@
+__code-examples__javascript__query_params_vuejs__?
+ http://localhost:8000?name=John&amp;email=john@gmail.com   parameters = this.$route.query  console.log(parameters)   name = this.$route.query.name  console.log(name)
+//we can configure the routes to receive data via the url //first configure the route so it can receive data:  const routes=[ . . {path : '/page/:id?', name='page', component: Page}, . .  //inside the Page component we can get the data:    name:'Page',   mounted(){      this.url_data=this.$route.params.id;     },   data(){    return{      url_data: null     };   }         //the data can be then used in the template section of the component   &lt;h2&gt; {{url_data}}&lt;/h2&gt;
+const resolved = this.$router.resolve({   name: 'SomeRouteName',   params: { id: item.id } }) resolved.href // '/some-route-name/:id'

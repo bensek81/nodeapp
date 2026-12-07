@@ -1,0 +1,4 @@
+__code-examples__javascript__bootstrap_show_modal_jquery__?
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide');
+&lt;script&gt;     var myModal = new bootstrap.Modal(document.getElementById('ModalID'))     myModal.show() &lt;/script&gt;
+$('#code').on('shown.bs.modal', function (e) {   // do something... }) 

@@ -1,0 +1,2 @@
+__code-examples__python__convert_pandas_datetime_to_day%2C_weekday%2C_month__?
+#Convert datetime column/series to hour of the day. NB: Column must be in datetime format. df['hour'] = df['column_name'].dt.hour #Convert datetime column/series to day of the week df['day'] = df['column_name'].dt.weekday #Convert datetime column/series to month df['month'] = df['column_name'].dt.month #Convert datetime column/series to year df['year'] = df['column_name'].dt.year #NB: Weekday/Month will be in int. Eg. for months, January=1, February=2...etc,

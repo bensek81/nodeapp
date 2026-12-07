@@ -1,0 +1,4 @@
+__code-examples__css__css_not__?
+/* Style everything but the .different class */ li:not(.different) {   font-size: 3em; }
+/* Selects any element that is NOT a paragraph */ :not(p) {   color: blue; }
+$morphemes.not('[data-width]'); $morphemes.not(':not([data-width])'); //Double Negative logic, derp derp. 

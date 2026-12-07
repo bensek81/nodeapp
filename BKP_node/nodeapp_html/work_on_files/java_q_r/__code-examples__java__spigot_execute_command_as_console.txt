@@ -1,0 +1,2 @@
+__code-examples__java__spigot_execute_command_as_console__?
+ConsoleCommandSender console = Bukkit.getServer().getConsoleSender(); String command = &quot;command&quot;; Bukkit.dispatchCommand(console, command)

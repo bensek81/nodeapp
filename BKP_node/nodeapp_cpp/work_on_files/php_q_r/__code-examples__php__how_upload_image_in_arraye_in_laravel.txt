@@ -1,0 +1,2 @@
+__code-examples__php__how_upload_image_in_arraye_in_laravel__?
+   foreach ($request['contact'] as $value) {           $name = time() . rand(1000, 9999) . $value['image']-&gt;getClientOriginalName();           $value['image']-&gt;move(public_path('/src/admin/assets/uploader/workImage'), $name);         }

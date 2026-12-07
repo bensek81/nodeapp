@@ -1,0 +1,2 @@
+__code-examples__javascript__open_submenu_jquery__?
+$('.nav li &gt; .sub-menu').parent().hover(function() {   var submenu = $(this).children('.sub-menu');   if ( $(submenu).is(':hidden') ) {     $(submenu).slideDown(200);   } else {     $(submenu).slideUp(200);   } });

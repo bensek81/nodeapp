@@ -1,0 +1,2 @@
+__code-examples__java__java_output_array_lists_to_file__?
+import java.io.FileWriter; ... FileWriter writer = new FileWriter(&quot;output.txt&quot;);  for(String str: arr) {   writer.write(str + System.lineSeparator()); } writer.close();

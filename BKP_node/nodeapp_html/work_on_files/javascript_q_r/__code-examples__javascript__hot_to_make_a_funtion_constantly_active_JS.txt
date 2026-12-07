@@ -1,0 +1,2 @@
+__code-examples__javascript__hot_to_make_a_funtion_constantly_active_JS__?
+function sleep(ms) {   return new Promise(resolve =&gt; setTimeout(resolve, ms)); }  console.log(&quot;Hello&quot;); sleep(2000).then(() =&gt; { console.log(&quot;World!&quot;); });

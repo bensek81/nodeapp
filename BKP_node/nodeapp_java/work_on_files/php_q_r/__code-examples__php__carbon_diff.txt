@@ -1,0 +1,7 @@
+__code-examples__php__carbon_diff__?
+use Carbon/Carbon Carbon::now()-&gt;format('Y-m-d H:i:s');
+&lt;?php use Carbon\Carbon;
+$dt  =Carbon::now();  echo $dt-&gt;subDay();                      // 2012-03-03 00:00:00 echo $dt-&gt;subDays(29); 
+$dt-&gt;diffInMinutes($dt-&gt;copy()-&gt;addSeconds(59));  $dtOttawa-&gt;diffInHours($dtVancouver); 
+1. First parse the created_at field as Carbon object. 	$createdAt = Carbon::parse($item['created_at']);  2.Then you can use 	$suborder['payment_date'] = $createdAt-&gt;format('M d Y');
+$now = Carbon::now(); echo $now;                               // 2020-03-22 17:45:58 echo &quot;\n&quot;; $today = Carbon::today(); echo $today;                             // 2020-03-22 00:00:00 echo &quot;\n&quot;; $tomorrow = Carbon::tomorrow('Europe/London'); echo $tomorrow;                          // 2020-03-23 00:00:00 echo &quot;\n&quot;; $yesterday = Carbon::yesterday(); echo $yesterday;                         // 2020-03-21 00:00:00

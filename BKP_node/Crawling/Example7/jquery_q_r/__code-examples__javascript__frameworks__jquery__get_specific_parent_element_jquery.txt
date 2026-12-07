@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__get_specific_parent_element_jquery__?
+/*
+For accessing parent element details by using reference of children element.
+Just Take a look on below example:
+*/
+
+<div id="parentDiv">
+	<p>Child paragraph element</p>
+</div>
+
+$(document).ready(function(){
+  alert($("p").parent().attr("id"));  // output: parentDiv
+});
+
+/*
+I hope it will help you.
+Namaste
+*/__code-examples__javascript__frameworks__jquery__get_specific_parent_element_jquery__?
+$(this).parents("tr:first");
+__code-examples__javascript__frameworks__jquery__get_specific_parent_element_jquery__?
+$( "li.item-a" ).parent().css( "background-color", "red" );

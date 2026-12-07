@@ -1,0 +1,2 @@
+__code-examples__css__custom_taxonomy_pagination_404__?
+function modify_product_cat_query( $query ) {   if (!is_admin() &amp;&amp; $query-&gt;is_tax(&quot;product_cat&quot;)){        $query-&gt;set('posts_per_page', 2);   } } add_action( 'pre_get_posts', 'modify_product_cat_query' ); 

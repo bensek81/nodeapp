@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_clip_values__?
+template &lt;typename T&gt; T clip(const T&amp; n, const T&amp; lower, const T&amp; upper) {   return std::max(lower, std::min(n, upper)); }  // Credit: https://stackoverflow.com/questions/9323903/most-efficient-elegant-way-to-clip-a-number

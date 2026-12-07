@@ -1,0 +1,7 @@
+__code-examples__css__how_to_make_a_triangle_in_css__?
+.arrow-up {   width: 0;    height: 0;    border-left: 5px solid transparent;   border-right: 5px solid transparent;      border-bottom: 5px solid black; }  .arrow-down {   width: 0;    height: 0;    border-left: 20px solid transparent;   border-right: 20px solid transparent;      border-top: 20px solid #f00; }  .arrow-right {   width: 0;    height: 0;    border-top: 60px solid transparent;   border-bottom: 60px solid transparent;      border-left: 60px solid green; }  .arrow-left {   width: 0;    height: 0;    border-top: 10px solid transparent;   border-bottom: 10px solid transparent;       border-right:10px solid blue;  }
+.triangle{   border-left: 5px solid transparent;   border-right: 5px solid transparent;   border-bottom: 5px solid red;   border-width:100px; }
+div { 	clip-path: polygon(100% 100%, 100% 100%, 100% 100%) }
+// css clip &lt;div id=&quot;triangle&quot;&gt;&lt;/div&gt;  #triangle { 	background-color: #003BDE; 	clip-path: polygon(50% 0, 100% 100%, 0 100%); 	width: 100px; 	height: 100px; }
+#triangle {     width: 0;     height: 0;     border-left: 18px solid transparent;     border-right: 18px solid transparent;     border-bottom: 30px solid blue; }
+&lt;!DOCTYPE html&gt;   &lt;html&gt;   &lt;head&gt;   &lt;meta charset=utf-8 /&gt;   &lt;title&gt;Draw a circle&lt;/title&gt;   &lt;/head&gt;   &lt;body onload=&quot;draw();&quot;&gt;   &lt;canvas id=&quot;circle&quot; width=&quot;150&quot; height=&quot;150&quot;&gt;&lt;/canvas&gt;   &lt;/body&gt;   &lt;/html&gt;

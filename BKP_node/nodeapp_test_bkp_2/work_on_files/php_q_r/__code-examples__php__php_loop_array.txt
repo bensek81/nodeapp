@@ -1,0 +1,7 @@
+__code-examples__php__php_loop_array__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+$arr&nbsp;=&nbsp;array(1,&nbsp;2,&nbsp;3,&nbsp;4); foreach&nbsp;($arr&nbsp;as&nbsp;&amp;$value)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;$value&nbsp;=&nbsp;$value&nbsp;*&nbsp;2; }
+for ($i = 0; $i &lt; count($array); $i++) {     echo $array[$i]['filename'];     echo $array[$i]['filepath']; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+foreach (array as $value){    //code to be executed;    print(&quot;value : $value&quot;); }   foreach (array as  $key =&gt; $value){    //code to be executed;    print(&quot;key[$key] =&gt; $value&quot;); } 
+&lt;?php $arr = array(1, 2, 3, 4); foreach ($arr as &amp;$value) {     $value = $value * 2; } // $arr is now array(2, 4, 6, 8) unset($value); // break the reference with the last element ?&gt;

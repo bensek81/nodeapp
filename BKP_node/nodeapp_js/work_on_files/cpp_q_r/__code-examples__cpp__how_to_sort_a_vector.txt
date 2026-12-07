@@ -1,0 +1,6 @@
+__code-examples__cpp__how_to_sort_a_vector__?
+sort(v.begin(), v.end()); 
+// C++ program to sort a vector in non-decreasing  // order.  #include &lt;bits/stdc++.h&gt; // Vector  #include &lt;algorithm&gt;  // Sort using namespace std;     int main()  {  // Initalizing the vector v with these values     vector&lt;int&gt; v{ 1, 5, 8, 9, 6, 7, 3, 4, 2, 0 };  // Vector is sorted in ascending order        sort(v.begin(), v.end());         return 0;  } 
+sort(begin(v), end(v), [] (int a, int b) { return a &gt; b; }); // decrease
+sort(a.begin(), a.end());
+vector&lt;int&gt; v; sort(v.begin(),v.end());

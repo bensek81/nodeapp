@@ -1,0 +1,7 @@
+__code-examples__shell__cannot_be_loaded_because_running_scripts_is_disabled_on_this_system.__?
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted 
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted 
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser 
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS C:\&gt; Set-ExecutionPolicy RemoteSigned
+PS C:\&gt; Set-ExecutionPolicy RemoteSigned  

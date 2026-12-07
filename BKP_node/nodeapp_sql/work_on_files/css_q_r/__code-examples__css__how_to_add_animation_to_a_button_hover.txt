@@ -1,0 +1,4 @@
+__code-examples__css__how_to_add_animation_to_a_button_hover__?
+/* Changes an element's color on hover */  .selector { 	background-color: black; }  .selector:hover { 	background-color: blue; }
+.a:hover{background-color: black;}
+.btn {   background-color: #ddd;   border: none;   color: black;   padding: 16px 32px;   text-align: center;   font-size: 16px;   margin: 4px 2px;   transition: 0.3s; }  .btn:hover {   background-color: #3e8e41;   color: white; }

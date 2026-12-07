@@ -1,0 +1,4 @@
+__code-examples__javascript__generate_random_alphanumeric_string_javascript__?
+Math.random().toString(36).substr(2, 6); //6 is the length of the string
+var characters = 'abcdefghijklmnopqrstuvwxyz0123456789'; var result = &quot;&quot; var charactersLength = characters.length;  for ( var i = 0; i &lt; 5 ; i++ ) {     result += characters.charAt(Math.floor(Math.random() * charactersLength)); }  console.log(result)
+let characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ' let result = '' let length = 10 // Customize the length here. for (let i = length; i &gt; 0; --i) result += characters[Math.round(Math.random() * (characters.length - 1))] console.log(result)

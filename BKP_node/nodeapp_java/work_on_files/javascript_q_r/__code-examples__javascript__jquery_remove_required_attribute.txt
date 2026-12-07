@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_remove_required_attribute__?
+$('#edit-submitted-first-name').removeAttr('required');
+$(&quot;button&quot;).click(() =&gt; {   $(&quot;div&quot;).removeAttr(&quot;id&quot;); // &lt;div id='12' class='nice'&gt;&lt;/div&gt; --&gt; &lt;div class='nice'&gt;&lt;/div&gt; });
+//jQuery option 1 $('#fieldToRemove').prop('required',false);  //jQuery option 2 $('#fieldToRemove').removeAttr('required');  //with querySelector document.querySelector('#fieldToRemove').required = false;

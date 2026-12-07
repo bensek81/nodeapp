@@ -1,0 +1,7 @@
+__code-examples__css__padding_left__?
+padding: 5px 10px 15px 20px; //top right bottom left  padding: 10px 20px;//top &amp; bottom then left &amp; right  padding-top: 5px; //just top padding padding-right: 10px; //just right padding padding-bottom: 15px; //just bottom padding padding-left: 20px; //just left padding
+padding:10px 5px 15px 20px; means top padding is 10px right padding is 5px bottom padding is 15px left padding is 20px
+padding: 00px 00px 0px 0px; //top right bottom left // mnemonic to remeber positions Te-Rri-B-Le (terrible)
+.yourClass {   padding-left: 50px; // or   padding-left: 1%; // to scale it in relation to its parent }
+&lt;h2 style=&quot;padding-top: 20px; padding-right: 20px; padding-bottom: 20px; padding-left: 20px&quot;&gt;London&lt;/h2&gt; 
+/* Individual Padding */ padding-top: 1px; // just top padding padding-right: 2px; // just right padding padding-bottom: 3px; // just bottom padding padding-left: 4px; // just left padding  /* Shorthand padding */ padding: 25px 50px 75px 100px;   /*top padding is 25px   right padding is 50px   bottom padding is 75px   left padding is 100px*/ padding: 25px 50px 75px;   /*top padding is 25px   right and left paddings are 50px   bottom padding is 75px*/ padding: 25px 50px;   /*top and bottom paddings are 25px   right and left paddings are 50px*/ padding: 25px; 	/*all four paddings are 25px*/

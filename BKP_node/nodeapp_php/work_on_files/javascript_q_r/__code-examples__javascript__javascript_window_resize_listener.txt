@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_window_resize_listener__?
+//listen for window resize event  window.addEventListener('resize', function(event){      var newWidth = window.innerWidth;      var newHeight = window.innerHeight;   });
+window.addEventListener(&quot;resize&quot;, () =&gt; { 		// CODE });
+window.resize = event =&gt; {   // Code here };

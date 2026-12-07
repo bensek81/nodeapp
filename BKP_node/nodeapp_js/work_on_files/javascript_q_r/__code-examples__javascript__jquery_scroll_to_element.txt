@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_scroll_to_element__?
+$('html, body').animate({   scrollTop: $(&quot;#grepperRocks&quot;).offset().top });
+document.getElementById(&quot;divId&quot;).scrollIntoView();
+$(&quot;#button&quot;).click(function() {     $([document.documentElement, document.body]).animate({         scrollTop: $(&quot;#elementtoScrollToID&quot;).offset().top     }, 2000); });
+$(&quot;#overflow_div&quot;).scrollTo(&quot;#innerItem&quot;); $(&quot;#overflow_div&quot;).scrollTo(&quot;#innerItem&quot;, 2000); //custom animation speed  
+jQuery.fn.scrollTo = function(elem, speed) {      $(this).animate({         scrollTop:  $(this).scrollTop() - $(this).offset().top + $(elem).offset().top      }, speed == undefined ? 1000 : speed);      return this;  }; 

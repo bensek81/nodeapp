@@ -1,0 +1,4 @@
+__code-examples__python__set_axis_labels_python__?
+# Basic syntax: plt.xlabel(&quot;X axis label&quot;) # Add &quot;, fontsize = #&quot; to control fontsize plt.ylabel(&quot;Y axis label&quot;)  # Example usage: plt.plot(range(5)) plt.xlabel(&quot;X axis label&quot;) plt.ylabel(&quot;Y axis label&quot;) plt.title(&quot;Figure title&quot;, fontsize = 20)  # Note, xlabel and ylabel come from matplotlib.pyplot and plt is an  # 	abbreviation for this, e.g. import matplotlib.pyplot as plt
+fig = plt.figure() ax = fig.add_subplot(...)  ax.set_title('Title Here')  ax.set_xlabel('x label here') ax.set_ylabel('y label here') ax.set_zlabel('z label here')
+ax2.set_xlabel('time (s)')

@@ -1,0 +1,4 @@
+__code-examples__css__opacity_animation_css__?
+animation-fill-mode:forwards;
+&lt;style&gt; .myelement{   animation: fade-out; }  @keyframes fade-out{   0%{     opacity: 1.0   }   100{     opacity: 0.0   } } &lt;/style&gt;
+&lt;style&gt; 	.element-class { 		opacity: 0.5;       	transition: opacity 0.5s ease-in-out; 	} &lt;/style&gt;

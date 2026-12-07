@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_rotate__?
+//we can add any css transform in this way ex: rotate,scale e.t.c
+const mainSection = $('.main_section'); 
+mainSection.css('transform','rotate('+ 30 +'deg)');

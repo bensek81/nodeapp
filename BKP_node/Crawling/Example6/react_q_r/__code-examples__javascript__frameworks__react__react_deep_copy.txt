@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_deep_copy__?
+JSON.parse(JSON.stringify(object))__code-examples__javascript__frameworks__react__react_deep_copy__?
+import _ from "lodash"; // cool kids know _ is low-dash
+var fastAndDeepCopy = _.cloneDeep(objects);
+console.log(original, lodashDeep);
+__code-examples__javascript__frameworks__react__react_deep_copy__?
+JSON.parse(JSON.stringify(o))__code-examples__javascript__frameworks__react__react_deep_copy__?
+function copy(arr1, arr2) {
+	for (var i =0; i< arr1.length; i++) {
+    	arr2[i] = arr1[i];
+    }
+}
+copy(arr1, arr2)

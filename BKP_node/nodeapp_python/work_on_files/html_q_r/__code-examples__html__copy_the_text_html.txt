@@ -1,0 +1,4 @@
+__code-examples__html__copy_the_text_html__?
+&lt;div class=&quot;CopyMeClass&quot; id=&quot;CopyMeID&quot;&gt;The text to copy to the clipboard.&lt;/div&gt; &lt;div&gt;&lt;button onclick=&quot;CopyClassText()&quot;&gt;Copy The Text&lt;/button&gt;&lt;/div&gt;
+&lt;a class=&quot;cls_copy_pg_action copyAction copy-action-btn&quot; data-value=&quot;THIS TEXT WILL BE COPIED&quot;&gt; &lt;i class=&quot;far fa-copy&quot;&gt;&lt;/i&gt; Copy&lt;/a&gt;
+&lt;script type=&quot;text/JavaScript&quot;&gt; //courtesy of BoogieJack.com function killCopy(e){ return false } function reEnable(){ return true } document.onselectstart=new Function (&quot;return false&quot;) if (window.sidebar){ document.onmousedown=killCopy document.onclick=reEnable } &lt;/script&gt; 

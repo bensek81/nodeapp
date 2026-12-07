@@ -1,0 +1,3 @@
+__code-examples__java__how_to_convert_int_into_int_array_of_digits_in_java__?
+String temp = Integer.toString(guess); int[] newGuess = new int[temp.length()]; for (int i = 0; i &lt; temp.length(); i++) {     newGuess[i] = temp.charAt(i) - '0'; }
+int number = 110101;  String temp = Integer.toString(number); int[] numbers = new int[temp.length()]; for (int i = 0; i &lt; temp.length(); i++) {     numbers[i] = temp.charAt(i) - '0'; }

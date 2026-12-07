@@ -1,0 +1,2 @@
+__code-examples__python__python_get_all_variables_in_class__?
+vars = [attr for attr in dir(dino) if not callable(getattr(dino, attr)) and not attr.startswith(&quot;__&quot;)]           for v in vars: 	print(&quot;{0} = {1}&quot;.format(v,getattr(dino, v)))

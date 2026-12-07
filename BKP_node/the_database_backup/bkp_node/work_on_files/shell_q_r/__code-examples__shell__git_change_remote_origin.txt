@@ -1,0 +1,7 @@
+__code-examples__shell__git_change_remote_origin__?
+git remote set-url origin new.git.url/here
+# change remote url git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+# Overwriting an existing git url: git remote set-url origin &lt;git_url&gt;
+git remote set-url origin git@your.git.repo.example.com:user/repository2.git
+git remote set-url origin git@accountname.git.beanstalkapp.com:/your-repository.git

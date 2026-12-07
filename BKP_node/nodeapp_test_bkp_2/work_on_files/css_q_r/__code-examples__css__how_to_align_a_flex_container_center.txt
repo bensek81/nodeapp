@@ -1,0 +1,4 @@
+__code-examples__css__how_to_align_a_flex_container_center__?
+	display: flex;     width: 60%;     justify-content: center;     margin: 0 auto;
+section {   width: 200px;   border: 1px solid #2d2d2d;   display: flex;   justify-content: center; }
+.table-wrapper {   display: flex;   flex-direction: column;   padding: 2rem;   margin: 0 auto; }

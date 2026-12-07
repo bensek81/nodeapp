@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_change_value__?
+mysql&gt; UPDATE tableName SET sometotal = sometotal+10 WHERE Id = 4;
+UPDATE [LOW_PRIORITY] [IGNORE] table_name  SET      column_name1 = expr1,     column_name2 = expr2,     ... [WHERE     condition];
+                                     UPDATE employees  SET      email = 'mary.patterson@classicmodelcars.com' WHERE     employeeNumber = 1056;Code language: SQL (Structured Query Language) (sql)

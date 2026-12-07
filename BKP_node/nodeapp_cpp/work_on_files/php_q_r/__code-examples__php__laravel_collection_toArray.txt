@@ -1,0 +1,2 @@
+__code-examples__php__laravel_collection_toArray__?
+$collection = collect(['name' =&gt; 'Desk', 'price' =&gt; 200]);  $collection-&gt;toArray();  /*     [         ['name' =&gt; 'Desk', 'price' =&gt; 200],     ] */

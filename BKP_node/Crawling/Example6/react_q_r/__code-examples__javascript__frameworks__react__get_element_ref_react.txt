@@ -1,0 +1,59 @@
+__code-examples__javascript__frameworks__react__get_element_ref_react__?
+import React, { useEffect, useRef } from "react";
+
+const MyComponent = () => {
+  const myContainer = useRef(null);
+  
+  useEffect(() => {
+    console.log("myContainer..", myContainer.current);
+  });
+
+  return (
+    <>
+      <h1>Ref with react</h1>
+      <div ref={myContainer}>I can use the DOM with react ref</div>
+    </>
+  );
+};
+
+export default MyComponent;
+__code-examples__javascript__frameworks__react__get_element_ref_react__?
+const node = this.myRef.current;__code-examples__javascript__frameworks__react__get_element_ref_react__?
+import React, { useEffect, useRef } from "react";
+
+const MyComponent = () => {
+  const myContainer = useRef(null);
+  
+  useEffect(() => {
+    console.log("myContainer..", myContainer.current);
+  });
+
+  return (
+    <>
+      <h1>Ref with react</h1>
+      <div ref={myContainer}>I can use the DOM with react ref</div>
+    </>
+  );
+};
+
+export default MyComponent;
+__code-examples__javascript__frameworks__react__get_element_ref_react__?
+const node = this.myRef.current;__code-examples__javascript__frameworks__react__get_element_ref_react__?
+import React, { useEffect, useRef } from "react";
+
+const MyComponent = () => {
+  const myContainer = useRef(null);
+  
+  useEffect(() => {
+    console.log("myContainer..", myContainer.current);
+  });
+
+  return (
+    <>
+      <h1>Ref with react</h1>
+      <div ref={myContainer}>I can use the DOM with react ref</div>
+    </>
+  );
+};
+
+export default MyComponent;

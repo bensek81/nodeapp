@@ -1,0 +1,4 @@
+__code-examples__php__get_next_month_first_day_php__?
+&lt;?php     // First day of this month     $d = new DateTime('first day of this month');     echo $d-&gt;format('jS, F Y'); ?&gt;
+$lastDateOfNextMonth =strtotime('last day of next month') ;  $lastDay = date('d/m/Y', $lastDateOfNextMonth);     print_r($lastDay);
+$config_month  = 1; $config_day = 1;  $new_expiry_date = date('Y-m-d', mktime(0, 0, 0, date('m') + $config_month, 1 + $config_day, date('Y')));                 

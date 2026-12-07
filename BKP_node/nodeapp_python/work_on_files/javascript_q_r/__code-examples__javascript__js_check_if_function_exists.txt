@@ -1,0 +1,6 @@
+__code-examples__javascript__js_check_if_function_exists__?
+//check if sayHello() function exists  if (typeof sayHello === &quot;function&quot;) {       // This function exists  }  
+if (typeof yourFunctionName == 'function') {    yourFunctionName();  }
+if (typeof payment === &quot;function&quot;) {   // Do something }
+if (typeof sourceObj.someMethod === &quot;function&quot;) {      // you are safe using the method   	sourceObj.someMethod(); }
+How to check if function exists in JavaScript?

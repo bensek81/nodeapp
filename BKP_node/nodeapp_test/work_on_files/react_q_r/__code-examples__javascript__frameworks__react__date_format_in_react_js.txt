@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__date_format_in_react_js__?
+import React  from 'react';
+import Moment from 'react-moment';
+
+export default class MyComponent extends React.Component {
+    render() {
+        return (
+            const dateToFormat = '1976-04-19';
+            <Moment>{dateToFormat}</Moment>
+        );
+    }
+}__code-examples__javascript__frameworks__react__date_format_in_react_js__?
+npm install --save moment react-moment__code-examples__javascript__frameworks__react__date_format_in_react_js__?
+npm install moment --save

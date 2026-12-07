@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__adding_jquery_to_vuepress__?
+export default ({ isServer }) => {
+  if (!isServer) {
+    // Register jQuery
+    window.$ = window.jQuery = require('jquery')
+    // Register your jQuery plugin
+    require('owl.carousel')
+    require('owl.carousel/dist/assets/owl.carousel.min.css')
+    require('owl.carousel/dist/assets/owl.theme.default.min.css')
+  }
+}

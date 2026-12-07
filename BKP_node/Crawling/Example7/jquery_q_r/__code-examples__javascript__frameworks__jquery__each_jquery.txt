@@ -1,0 +1,32 @@
+__code-examples__javascript__frameworks__jquery__each_jquery__?
+$.each(array, function(key, value) { 
+    if(value === "foo") {
+        return false; // breaks
+    }
+});
+
+// or
+
+$(selector).each(function() {
+  if (condition) {
+    return false;
+  }
+});__code-examples__javascript__frameworks__jquery__each_jquery__?
+var arr = ['one','two','three','four','five'];
+$.each(arr, function(index, value){
+	console.log('The value at arr[' + index + '] is: ' + value);
+});__code-examples__javascript__frameworks__jquery__each_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__each_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__each_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__each_jquery__?
+$(".demo").each(function() {                // parse each .demo element
+document.write($(this).text() + "\n");  // output their text
+});

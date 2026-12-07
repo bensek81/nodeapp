@@ -1,0 +1,2 @@
+__code-examples__java__convert_every_character_in_string_to_arraylist_jva__?
+import java.util.ArrayList; import java.util.List;  // Convert a String to a List of Characters class Util { 	public static void main(String[] args) 	{ 		String string = &quot;Techie Delight&quot;; 		List&lt;Character&gt; chars = new ArrayList&lt;&gt;();  		for (char ch: string.toCharArray()) { 			chars.add(ch); 		}  		System.out.println(chars); 	} }

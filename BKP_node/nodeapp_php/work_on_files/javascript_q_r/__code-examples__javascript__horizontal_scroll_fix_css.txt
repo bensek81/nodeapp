@@ -1,0 +1,2 @@
+__code-examples__javascript__horizontal_scroll_fix_css__?
+var docWidth = document.documentElement.offsetWidth;  [].forEach.call(   document.querySelectorAll('*'),   function(el) {     if (el.offsetWidth &gt; docWidth) {       console.log(el);     }   } );

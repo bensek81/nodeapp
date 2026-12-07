@@ -1,0 +1,7 @@
+__code-examples__css__gradient_color_css__?
+#show_bg_2 {   background-image:   /*two color gradient over an image*/ linear-gradient(to bottom, rgba(245, 246, 252, 0.52),  rgba(117, 19, 93, 0.73)),url('images/background.jpg');   width: 80%; height: 400px; background-size: cover; }
+#grad {   background-image: linear-gradient(to right, #f1b1b1 , #82e6e8);  }
+.yourElementClass{   background: linear-gradient(to top, #fff000 0%, #000fff 100%);   /* 1st property: from where the 100% starts */   /* 2nd property: the first color */   /* 3rd property: the second color */   /* to add some colors to the gradient, do the same thing of 2nd and 3rd properties, edit the color and the color-stop */ }
+background: linear-gradient(to left, red, blue);
+background: linear-gradient(to left, #333, #333 50%, #eee 100%);
+   background: #ada996; /* fallback for old browsers */   background: -webkit-linear-gradient(to left, #ada996, #f2f2f2, #dbdbdb, #eaeaea); /* Chrome 10-25, Safari 5.1-6 */   background: linear-gradient(to left, #ada996, #f2f2f2, #dbdbdb, #eaeaea); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */ 

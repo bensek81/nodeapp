@@ -1,0 +1,4 @@
+__code-examples__shell__bash_if_greater_than__?
+if (( a &gt; b )); then     ... fi #Use above example or below one: if [ &quot;$a&quot; -gt &quot;$b&quot; ]; then     ... fi
+-eq is equal to  if [ &quot;$a&quot; -eq &quot;$b&quot; ]  -ne is not equal to  if [ &quot;$a&quot; -ne &quot;$b&quot; ]  -gt is greater than  if [ &quot;$a&quot; -gt &quot;$b&quot; ]  -ge is greater than or equal to  if [ &quot;$a&quot; -ge &quot;$b&quot; ]  -lt is less than  if [ &quot;$a&quot; -lt &quot;$b&quot; ]  -le is less than or equal to  if [ &quot;$a&quot; -le &quot;$b&quot; ]
+# In bash, you should do your check in arithmetic context:  if (( a &gt; b )); then     ... fi  # For POSIX shells that don't support (()), you can use -lt and -gt.  if [ &quot;$a&quot; -gt &quot;$b&quot; ]; then     ... fi

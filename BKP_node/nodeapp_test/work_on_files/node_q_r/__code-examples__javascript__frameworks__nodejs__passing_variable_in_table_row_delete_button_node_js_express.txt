@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__passing_variable_in_table_row_delete_button_node_js_express__?
+<button class="delete-button" onclick="deleting(<%= item._id %>)">X</button>
+function deleting(value){
+fetch('/delete', { method: 'POST', data: {buttonId: value} })
+  .then(function (response) {
+    if (response.ok) {
+      console.log('Delete was recorded')
+      return
+    }
+    throw new Error('Request failed.')
+  })
+  .catch(function (error) {
+    console.log(error)
+  })

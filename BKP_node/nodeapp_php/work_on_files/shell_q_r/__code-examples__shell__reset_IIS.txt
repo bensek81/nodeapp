@@ -1,0 +1,5 @@
+__code-examples__shell__reset_IIS__?
+iisreset
+iisreset /stop /timeout:60 taskkill /F /FI &quot;SERVICES eq was&quot; iisreset /start
+iisreset /noforce
+iis reset

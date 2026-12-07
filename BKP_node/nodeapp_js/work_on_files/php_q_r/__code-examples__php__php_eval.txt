@@ -1,0 +1,2 @@
+__code-examples__php__php_eval__?
+&lt;?php   $string = &quot;beautiful&quot;;   $time = &quot;winter&quot;;   $str = 'This is a $string $time morning!';   echo $str. &quot;&lt;br&gt;&quot;;   eval(&quot;\$str = \&quot;$str\&quot;;&quot;);   echo $str; ?&gt; // This is a $string $time morning! // This is a beautiful winter morning!

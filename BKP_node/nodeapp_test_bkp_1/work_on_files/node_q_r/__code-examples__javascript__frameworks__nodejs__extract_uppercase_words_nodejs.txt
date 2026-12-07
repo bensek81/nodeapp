@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__extract_uppercase_words_nodejs__?
+const str = "HERE'S AN UPPERCASE PART of the string";
+const upperCaseWords = str.match(/(\b[A-Z][A-Z]+|\b[A-Z]\b)/g);
+
+console.log(upperCaseWords);

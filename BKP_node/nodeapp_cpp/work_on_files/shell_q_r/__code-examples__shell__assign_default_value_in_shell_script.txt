@@ -1,0 +1,2 @@
+__code-examples__shell__assign_default_value_in_shell_script__?
+FOO=${VARIABLE:-default}  # If variable not set or null, use default.

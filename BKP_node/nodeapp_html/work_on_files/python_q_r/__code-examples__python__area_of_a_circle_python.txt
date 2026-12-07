@@ -1,0 +1,4 @@
+__code-examples__python__area_of_a_circle_python__?
+radius = float(input(&quot;Enter radius:&quot;)) pi = 3.14 Area = pi * radius * radius print(&quot;Area = &quot; + str(Area)) 
+import math  radius = 3 area = math.pi * radius * radius # another way would be to set variable and round - rounded_area = round(area, 3) print(f'The area of the circle is {area:.3f}') # round answer to 3 decimal places 
+#Area Of A Circle in python R = int(input(&quot;Enter the radius of the circle: &quot;)) PI = 22/7 #This is a constant A = PI * R * R print(A)

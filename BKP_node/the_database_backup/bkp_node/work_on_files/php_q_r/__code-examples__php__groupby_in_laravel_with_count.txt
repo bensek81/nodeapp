@@ -1,0 +1,2 @@
+__code-examples__php__groupby_in_laravel_with_count__?
+$user_info = Usermeta::groupBy('browser')-&gt;select('browser', DB::raw('count(*) as total'))-&gt;get(); 

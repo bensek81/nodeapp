@@ -1,0 +1,5 @@
+__code-examples__css__vertical_align_text_inside_div__?
+.top-align { 	vertical-align: top; }    .center-align {   	vertical-align: middle; }
+.center {   height: 309px;   line-height: 309px; /* same as height! */ }
+/* CSS */ div.outer {    display: table;  }  div.inner {   display: table-cell;   text-align: center;   vertical-align: middle; }  /* HTML */ &lt;div class=&quot;outer&quot;&gt;   &lt;div class=&quot;inner&quot;&gt;     lorem ipsum...    &lt;/div&gt; &lt;/div&gt;  /*  ------------------------------------ 'vertical-align' values:  	top | middle | bottom  	text-top | text-bottom      super | baseline | sub      % | px  */
+text {   	line-height: 100px; /*size of parent div*/  }

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_fix_turtle_has_no_member__?
+from turtle import Screen, Turtle  screen = Screen()  turtle = Turtle()  turtle.forward(100)  screen.mainloop()

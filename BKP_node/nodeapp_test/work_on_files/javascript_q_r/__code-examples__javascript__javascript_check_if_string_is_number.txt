@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_check_if_string_is_number__?
+// native returns true if the variable does NOT contain a valid number isNaN(num)  // can be wrapped for making simple and readable function isNumeric(num){   return !isNaN(num) }  isNumeric(123)         // true isNumeric('123')       // true isNumeric('1e10000')   // true (This translates to Infinity, which is a number) isNumeric('foo')       // false isNumeric('10px')      // false
+if (typeof myVar === 'string'){      //I am indeed a string  }
+isNaN(num)         // returns true if the variable does NOT contain a valid number  isNaN(123)         // false isNaN('123')       // false isNaN('1e10000')   // false (This translates to Infinity, which is a number) isNaN('foo')       // true isNaN('10px')      // true
+function isNumeric(num){    return !isNaN(num)  }  isNumeric(&quot;23.33&quot;); //true, checking if string is a number. 
+function isInt(str) {   return !isNaN(str) &amp;&amp; Number.isInteger(parseFloat(str)); }
+const value = 2 isNaN(value) //false isNaN('test') //true isNaN({}) //true isNaN(1.2) //false

@@ -1,0 +1,2 @@
+__code-examples__python__pandas_shift_columns_up_until_value__?
+#We create a function to shift up the data of each column up until the first actual number def shift_up(data):     i=0     while(i&lt;len(data.columns)):         while(pd.isnull(data.iloc[0,i])==True):             data.iloc[:,i]=data.iloc[:,i].shift(-1)         i+=1     return data

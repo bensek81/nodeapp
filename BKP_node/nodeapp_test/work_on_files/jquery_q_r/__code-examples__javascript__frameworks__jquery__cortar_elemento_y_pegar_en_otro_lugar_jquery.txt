@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__jquery__cortar_elemento_y_pegar_en_otro_lugar_jquery__?
+ $("#yourElement").after("<p>Element was there</p>").appendTo("body"); __code-examples__javascript__frameworks__jquery__cortar_elemento_y_pegar_en_otro_lugar_jquery__?
+ $('#yourElement').clone().appendTo('#anotherDiv'); 

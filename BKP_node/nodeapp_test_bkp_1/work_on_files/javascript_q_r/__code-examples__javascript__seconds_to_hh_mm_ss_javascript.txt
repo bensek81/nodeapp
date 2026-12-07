@@ -1,0 +1,2 @@
+__code-examples__javascript__seconds_to_hh_mm_ss_javascript__?
+new Date(SECONDS * 1000).toISOString().substr(11, 8) 

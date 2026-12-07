@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__react_native_scaling_font__?
+<Text
+    numberOfLines={1}// add this
+    adjustsFontSizeToFit// add this
+    style={{textAlign:'center',fontSize:30}}
+  >__code-examples__javascript__frameworks__react__react_native_scaling_font__?
+<View>
+  <Text
+    numberOfLines={1}
+    adjustsFontSizeToFit
+    style={{textAlign:'center',fontSize:30}}
+  >
+    {this.props.email}
+  </Text>
+</View>

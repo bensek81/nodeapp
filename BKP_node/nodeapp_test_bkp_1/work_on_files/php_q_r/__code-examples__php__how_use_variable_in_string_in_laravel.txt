@@ -1,0 +1,2 @@
+__code-examples__php__how_use_variable_in_string_in_laravel__?
+   foreach($seeders as $seeder){             \Artisan::call(&quot;db:seed --class={$seeder}&quot;);         }

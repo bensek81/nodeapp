@@ -1,0 +1,42 @@
+__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+/* html */
+<a data-id="123">link</a>
+
+/* js */
+$(this).attr("data-id") // returns string "123"
+
+$(this).data("id") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+const dataId = $('#elementId').attr("data-id");__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+$("ul").find(`[data-slide='${current}']`)__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+/* html */
+<a data-number="123">link</a>
+
+/* js */
+$(this).attr("data-number") // returns string "123"
+
+$(this).data("number") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+alert($('#outer').html());   // alerts <div id="mydiv" data-myval="10"> </div>
+var a = $('#mydiv').data('myval'); //getter
+$('#mydiv').attr("data-myval","20"); //setter
+alert($('#outer').html());   //alerts <div id="mydiv" data-myval="20"> </div>__code-examples__javascript__frameworks__jquery__jquery_data_attribute__?
+data attribute in jquery 
+
+For setting attribute data to the element
+Html
+<p id="assign">Assigning data attribute</p>
+jquery
+$("#assign").data("title","firstparagraph");
+
+Output:
+<p id="assign" data-title="firstparagraph">Assigning data attribute</p>
+
+For getting attribute data from the element
+Html
+<p id="assign" data-title="firstparagraph">Assigning data attribute</p>
+jquery
+console.log($("#assign").data("title"));
+console.log($("#assign").data());
+
+Output:
+firstparagraph
+{ title: firstparagraph }

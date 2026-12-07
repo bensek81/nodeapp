@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__nodejs__socket.io_client_send_data_node_js_server__?
+var socket = io.connect('http://localhost');
+socket.emit('my other event', { my: 'data' });
+//server side
+io.sockets.on('connection', function (socket) {
+  socket.on('my other event', function (data) {
+    console.log(data);
+  });
+});
+//sending data from the user via a socket.io
+socket.on("test", function (data) {
+    data.forEach(obj => {
+        console.log("Yer : " + obj.yer + ", Lat : " + obj.lat + ", Long : " + obj.lng);
+    })
+});<script src="/socket.io/socket.io.js"></script>
+<script>
+  const socket = io();
+</script>

@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__dynamic_button_click_event_in_jquery__?
+$('body').on('click', selector, function() {
+    // do something
+});__code-examples__javascript__frameworks__jquery__dynamic_button_click_event_in_jquery__?
+var counter = 0;
+
+$("button").click(function() {
+    $("h2").append("<p class='test'>click me " + (++counter) + "</p>")
+});
+
+// With on():
+
+$("h2").on("click", "p.test", function(){
+    alert($(this).text());
+});__code-examples__javascript__frameworks__jquery__dynamic_button_click_event_in_jquery__?
+$('body').on('click', selector, function() {
+    // do something
+});__code-examples__javascript__frameworks__jquery__dynamic_button_click_event_in_jquery__?
+var counter = 0;
+
+$("button").click(function() {
+    $("h2").append("<p class='test'>click me " + (++counter) + "</p>")
+});
+
+// With on():
+
+$("h2").on("click", "p.test", function(){
+    alert($(this).text());
+});

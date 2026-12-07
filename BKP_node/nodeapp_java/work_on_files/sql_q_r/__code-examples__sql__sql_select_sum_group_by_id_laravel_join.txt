@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_sum_group_by_id_laravel_join__?
+$users = User::select('users*', 'analytics.*', DB::raw('SUM(analytics.revenue) As revenue'))          -&gt;leftJoin('analytics', 'analytics.user_id', '=', 'users.id')          -&gt;where('analytics.date', Carbon::today()-&gt;toDateString())          -&gt;get();

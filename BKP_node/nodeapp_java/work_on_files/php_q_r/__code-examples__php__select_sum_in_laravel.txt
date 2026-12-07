@@ -1,0 +1,2 @@
+__code-examples__php__select_sum_in_laravel__?
+Sometime for such queries you need to disable the strict check  So inside config/database.php and inside mysql,   Set 'strict' =&gt; false,  -&gt;select('user_id', DB::raw('SUM(points) as total_points'))

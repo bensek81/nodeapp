@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+// Check if an element currently exists
+if ($('#element').length) {
+
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+$(document).ready(function() {
+    var $myDiv = $('#DivID');
+
+    if ( $myDiv.length){
+        //you can now reuse  $myDiv here, without having to select it again.
+    }
+
+
+});__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+if ($('.element').length) {
+  // there is at least one element matching the selector
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+if ( $( "#myDiv" ).length ) {
+ 
+    $( "#myDiv" ).show();
+ 
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+if ($(selector).length)__code-examples__javascript__frameworks__jquery__jquery_check_if_element_exists__?
+if ($("#myElementID").length){
+   //I exist
+}

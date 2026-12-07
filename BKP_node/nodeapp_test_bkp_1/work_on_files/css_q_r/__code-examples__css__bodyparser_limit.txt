@@ -1,0 +1,2 @@
+__code-examples__css__bodyparser_limit__?
+import bodyParser from &quot;body-parser&quot;;  const app= express(); app.use(bodyParser.json({ limit: &quot;5mb&quot;, extended: true })); app.use(bodyParser.urlencoded({ limit: &quot;5mb&quot;, extended: true })); 

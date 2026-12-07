@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_uniform_real_distribution_get_same_result__?
+//don't use a time based seed, you could use std::random_device like this: // Create a random device and use it to generate a random seed std::random_device myRandomDevice; unsigned int seed = myRandomDevice(); //generate a random seed  std::uniform_real_distribution&lt;double&gt; dist(-1.0, 1.0); //will be from -1 to 1 double randomNumber = dist(seed); //now you get random numbers

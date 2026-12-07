@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_chrono__?
+std::chrono::steady_clock::time_point begin = std::chrono::steady_clock::now(); //other stuff std::chrono::steady_clock::time_point end = std::chrono::steady_clock::now(); std::chrono::duration_cast&lt;std::chrono::microseconds&gt;(end - begin).count()  //time difference in microseconds

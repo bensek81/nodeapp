@@ -1,0 +1,4 @@
+__code-examples__sql__average_salary_in_sql__?
+SELECT FIRST_NAME FROM EMPLOYEES WHERE SALARY = (SELECT AVG(SALARY) FROM EMPLOYEES);
+SELECT FIRST_NAME, LAST_NAME FROM EMPLOYEES WHERE SALARY &gt; (SELECT AVG(SALARY) FROM EMPLOYEES);
+SELECT first_name, salary FROM employees WHERE salary &lt;= (SELECT AVG(salary) FROM employees); 

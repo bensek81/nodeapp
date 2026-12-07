@@ -1,0 +1,2 @@
+__code-examples__php__how_to_solve_php_mysqli_query_function_problem_does_not_execute__?
+&lt;?php $con = mysqli_connect(&quot;localhost&quot;, &quot;root&quot;, &quot;&quot;, &quot;test&quot;); if (mysqli_connect_errno()) {   printf(&quot;Connect failed: %s\n&quot;, mysqli_connect_error());   exit(); }  $query = &quot;INSERT INTO files VALUES (NULL, 5, 'hello')&quot;; echo &quot;&lt;pre&gt;Debug: $query&lt;/pre&gt;\m&quot;; $result = mysqli_query($con, $query); if ( false===$result ) {   printf(&quot;error: %s\n&quot;, mysqli_error($con)); } else {   echo 'done.'; }

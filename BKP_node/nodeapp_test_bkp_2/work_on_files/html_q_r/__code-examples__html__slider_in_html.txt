@@ -1,0 +1,4 @@
+__code-examples__html__slider_in_html__?
+&lt;input type=&quot;range&quot; min=&quot;1&quot; max=&quot;100&quot; value=&quot;50&quot;&gt;
+ &lt;input className=&quot;newpost-rating-slider&quot; type=&quot;range&quot; name=&quot;rangeInput&quot;  min=&quot;0&quot; max=&quot;5&quot; onChange={handleSliderRating} /&gt;  &lt;span className=&quot;slider-rating-field&quot;&gt;0/5&lt;/span&gt;    const handleSliderRating = () =&gt; {          var curVal = document.querySelector('.newpost-rating-slider').value;         var sliderRatingEle = document.querySelector('.slider-rating-field');          sliderRatingEle.textContent =   curVal.toString() + &quot;/5&quot;;          }
+var slideIndex = 0; showSlides();  function showSlides() {   var i;      var slides = document.getElementsByClassName(&quot;mySlides&quot;);    for (i = 0; i &lt; slides.length; i++) {

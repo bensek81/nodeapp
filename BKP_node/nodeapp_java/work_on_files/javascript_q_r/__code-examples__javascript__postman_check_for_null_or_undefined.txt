@@ -1,0 +1,2 @@
+__code-examples__javascript__postman_check_for_null_or_undefined__?
+pm.test(&quot;To Check if Value is Null&quot;, function() { var jsonData = pm.response.json(); pm.expect(jsonData.&lt;yourfield&gt;).not.eq(undefined); )};

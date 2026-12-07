@@ -1,0 +1,7 @@
+__code-examples__php__php_array_length__?
+&lt;?php 	$arr = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;]; 	echo count($arr);   ?&gt;
+count($myArray);
+// using count() we can get proper length of the array $names = array(&quot;Ankur&quot;,&quot;Raj&quot;,&quot;Ram&quot;,&quot;Suresh&quot;); // pass array into count() as parameter it will return array length echo count($names);  // output : 4
+var arr = [10,20,30,40,50]; //An Array is defined with 5 instances  var len= arr.length;  //Now arr.length returns 5.Basically, len=5. console.log(len); //gives 5 console.log(arr.length); //also gives 5
+&lt;?php $cars=array(&quot;Volvo&quot;,&quot;BMW&quot;,&quot;Toyota&quot;); echo count($cars); ?&gt;
+&lt;?php    $names = array(&quot;Ankur&quot;,&quot;Raj&quot;,&quot;Ram&quot;,&quot;Suresh&quot;);   echo count($names);  $cars=array(&quot;Volvo&quot;,&quot;BMW&quot;,&quot;Toyota&quot;);  echo count($cars); // test

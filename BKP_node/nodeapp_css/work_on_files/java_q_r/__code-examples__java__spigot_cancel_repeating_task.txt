@@ -1,0 +1,2 @@
+__code-examples__java__spigot_cancel_repeating_task__?
+int taskID; public void startCountdown(){ 	taskID = Bukkit.getServer().getScheduler().scheduleSyncRepeatingTask(this,new Countdown(),20L,20L); } public void stopCountdown(){ 	Bukkit.getServer().getScheduler().cancelTask(taskID); } // 20L = 1 Second

@@ -1,0 +1,7 @@
+__code-examples__html__python_virtualenv_venv__?
+#------FOR LINUX/MAC---------# #installing venv  sudo apt-get install python3.6-venv #creating virtual env python3 -m venv env #activating virtual env source env/bin/activate   #-------FOR WINDOWS----------# #installing venv py -m pip install --user virtualenv #creating virtual env py -m venv env #activating virtual env .\env\Scripts\activate 
+python3 -m venv tutorial-env
+# install the package virtualenv pip install virtualenv  # setup envioronment for Data engineering pipeline virtualenv dataengineer_pipeline  # if using python &gt;= 3.3 python -m venv dataengineer_pipeline  # start the environment in linux using  dataengineer_pipeline/bin/activate  # or in windows dataengineer_pipeline\Scripts\activate.bat  # when you are done using the environment, type in the command below deactivate
+python -m venv my_env
+python3 -m venv tutorial-env tutorial-env\Scripts\activate.bat (window) source tutorial-env/bin/activate (linux)
+python -m venv venv

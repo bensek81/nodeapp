@@ -1,0 +1,4 @@
+__code-examples__php__php_date_%2B_30_days__?
+$NewDate=Date('y:m:d', strtotime('+50 days'));
+echo date('d/m/Y',strtotime('+30 days',strtotime(str_replace('/', '-', '05/06/2016')))) . PHP_EOL;
+the time() +2592000

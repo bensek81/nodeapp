@@ -1,0 +1,2 @@
+__code-examples__php__php_session_regenerate_id__?
+&lt;?php session_start();  $old_sessionid&nbsp;=&nbsp;session_id();  session_regenerate_id();  $new_sessionid&nbsp;=&nbsp;session_id();  echo&nbsp;&quot;Old&nbsp;Session:&nbsp;$old_sessionid&lt;br&nbsp;/&gt;&quot;; echo&nbsp;&quot;New&nbsp;Session:&nbsp;$new_sessionid&lt;br&nbsp;/&gt;&quot;; ?&gt;

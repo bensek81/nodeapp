@@ -1,0 +1,2 @@
+__code-examples__sql__import_Data_in_MySQL_without_using_any_other_software__?
+Convert file in .csv CREATE TABLE (name of the table you insert data in)( columns );  LOAD DATA INFILE &quot;path\\name.csv&quot; INTO TABLE (name of the table you insert data in) FIELDS TERMINATED BY &quot;fields terminated by&quot; LINES TERMINATED BY &quot;lines terminated by&quot; IGNORE (how many lines to ignore) LINES (columns)

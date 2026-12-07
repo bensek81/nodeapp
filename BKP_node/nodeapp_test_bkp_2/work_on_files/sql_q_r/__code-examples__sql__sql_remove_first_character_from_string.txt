@@ -1,0 +1,2 @@
+__code-examples__sql__sql_remove_first_character_from_string__?
+UPDATE MyTable SET MyColumn = RIGHT(MyColumn, LEN(MyColumn) - 1);

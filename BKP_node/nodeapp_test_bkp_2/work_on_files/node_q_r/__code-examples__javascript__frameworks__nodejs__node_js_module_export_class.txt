@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__node_js_module_export_class__?
+module.exports = class Person {
+	constructor(firstName, lastName) {
+		this.firstName = firstName;
+		this.lastName = lastName;
+	}
+
+	display() {
+		console.log(this.firstName + " " + this.lastName);
+	}
+}class TestClass {
+  
+}
+
+module.exports.TestClass = TestClass;

@@ -1,0 +1,7 @@
+__code-examples__java__check_if_array_is_empty_java__?
+if (list != null &amp;&amp; !list.isEmpty()) { do something }
+if (myArray == null || myArray.length == 0) { }
+arr = new int[0]; if (arr.length == 0) {   System.out.println(&quot;array is empty&quot;); } 
+Object arr[] = new Object[10]; boolean empty = true; for (Object ob : arr) {   if (ob != null) {     empty = false;     break;   } } 
+public class test {      public static void main(String[] args) {         Object[][] someArray = new Object[5][];         someArray[0] = new Object[10];         someArray[1] = null;         someArray[2] = new Object[1];         someArray[3] = null;         someArray[4] = new Object[5];          for (int i=0; i&lt;=someArray.length-1; i++) {             if (someArray[i] != null) {                 System.out.println(&quot;not null&quot;);             } else {                 System.out.println(&quot;null&quot;);             }         }     } }  $ /cygdrive/c/Program\ Files/Java/jdk1.6.0_03/bin/java -cp . test not null null not null null not null 
+Object arr[] = new Object[10]; boolean empty = true; for (int i=0; i&lt;arr.length; i++) {   if (arr[i] != null) {     empty = false;     break;   } } 

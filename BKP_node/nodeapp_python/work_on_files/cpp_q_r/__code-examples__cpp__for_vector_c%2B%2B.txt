@@ -1,0 +1,4 @@
+__code-examples__cpp__for_vector_c%2B%2B__?
+std::vector&lt;int&gt;::iterator it = vector.begin(); 
+vector&lt;int&gt; vi; ... for(int i : vi)    cout &lt;&lt; &quot;i = &quot; &lt;&lt; i &lt;&lt; endl; 
+for (auto it = begin (vector); it != end (vector); ++it) {     it-&gt;doSomething (); } 

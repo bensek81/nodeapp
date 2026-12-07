@@ -1,0 +1,2 @@
+__code-examples__shell__trojit%C3%A1_ubuntu__?
+sudo -s sudo sh -c &quot;echo 'deb https://download.opensuse.org/repositories/home:/jkt-gentoo:/trojita/xUbuntu_16.04/ /' &gt; /etc/apt/sources.list.d/trojita.list&quot; wget https://download.opensuse.org/repositories/home:jkt-gentoo:trojita/xUbuntu_16.04/Release.key sudo apt-key add - &lt; Release.key sudo apt update sudo apt upgrade -y sudo apt install trojita 

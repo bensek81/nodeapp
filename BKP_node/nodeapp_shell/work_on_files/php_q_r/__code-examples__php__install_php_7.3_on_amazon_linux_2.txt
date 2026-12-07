@@ -1,0 +1,2 @@
+__code-examples__php__install_php_7.3_on_amazon_linux_2__?
+sudo yum install -y amazon-linux-extras sudo  amazon-linux-extras | grep php sudo amazon-linux-extras enable php7.4 sudo yum install php php7.4-{pear,cgi,common,curl,mbstring,gd,mysqlnd,gettext,bcmath,json,xml,fpm,intl,zip,imap}

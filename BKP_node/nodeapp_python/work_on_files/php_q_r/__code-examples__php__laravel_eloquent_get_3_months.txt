@@ -1,0 +1,2 @@
+__code-examples__php__laravel_eloquent_get_3_months__?
+$dateS = Carbon::now()-&gt;startOfMonth()-&gt;subMonth(3); $dateE = Carbon::now()-&gt;startOfMonth();  $TotalSpent = DB::table('orders') -&gt;select('total_cost','placed_at') -&gt;whereBetween('placed_at',[$dateS,$dateE]) -&gt;where(['deleted' =&gt; '0', 'delivery_address_id' =&gt; $DeliveryAddress-&gt;id]) -&gt;sum('total_cost');

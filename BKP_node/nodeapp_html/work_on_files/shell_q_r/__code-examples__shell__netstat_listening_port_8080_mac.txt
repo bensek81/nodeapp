@@ -1,0 +1,2 @@
+__code-examples__shell__netstat_listening_port_8080_mac__?
+lsof -nP -iTCP:$PORT | grep LISTEN 

@@ -1,0 +1,7 @@
+__code-examples__shell__restart_nginx__?
+sudo systemctl restart nginx
+sudo service nginx restart
+sudo systemctl reload nginx
+sudo nginx -s stop &amp;&amp; sudo nginx 
+systemctl reload nginx 
+sudo systemctl start nginx  sudo systemctl stop nginx  sudo systemctl restart nginx   sudo service nginx start sudo service nginx stop sudo service nginx restart  sudo /etc/init.d/nginx start sudo /etc/init.d/nginx stop sudo /etc/init.d/nginx restart

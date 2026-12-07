@@ -1,0 +1,2 @@
+__code-examples__php__orwherebetween_laravel__?
+$users = DB::table('users')            -&gt;orWhereBetween('votes', [1, 100])            -&gt;get();

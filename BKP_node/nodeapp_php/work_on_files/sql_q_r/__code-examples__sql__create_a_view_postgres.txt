@@ -1,0 +1,4 @@
+__code-examples__sql__create_a_view_postgres__?
+CREATE VIEW influencers AS   SELECT name, email, created_at   FROM users   WHERE follower_count &gt; 1000;
+CREATE VIEW custom_view AS 	(SELECT ...)
+                                     CREATE OR REPLACE view_name  AS  query

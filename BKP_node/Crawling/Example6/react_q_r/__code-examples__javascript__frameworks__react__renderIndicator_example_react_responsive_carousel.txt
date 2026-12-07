@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__renderIndicator_example_react_responsive_carousel__?
+renderIndicator: (
+    clickHandler: (e: React.MouseEvent | React.KeyboardEvent) => void,
+    isSelected: boolean,
+    index: number,
+    label: string
+) => React.ReactNode;

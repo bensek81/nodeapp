@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_resizable_pygame_window__?
+import pygame  surface = pygame.display.set_mode((350, 250), pygame.RESIZABLE)  for event in pygame.event.get(): 	if event.type == pygame.VIDEORESIZE:       surface = pygame.display.set_mode((event.w, event.h), pygame.RESIZABLE)

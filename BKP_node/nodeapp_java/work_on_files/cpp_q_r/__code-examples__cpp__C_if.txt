@@ -1,0 +1,7 @@
+__code-examples__cpp__C_if__?
+if (condition) {      //Block of C statements here      //These statements will only execute if the condition is true }
+#include &lt;studio.h&gt; int main() {   if (logic goes here)   {     CODE   }   else if (logic)   {     CODE   }   else{     CODE   }   return 0 }
+if (&lt;condition&gt;) { 	&lt;code&gt; } else if (&lt;condition&gt;) { 	&lt;code&gt; } else { 	&lt;code&gt; }  /* example */ int money = 50; if (money &lt; 15) { 	go_home(); } else if (money &gt;= 600) { 	buy_all(); } else { 	buy_tickets(money / 15); }  /* You can chain together as many else ifs as you want. But if there are too many it will make the code hard to understand. In that case I would  recommend trying other solutions. */
+if ( TRUE ) { &nbsp;&nbsp;&nbsp;&nbsp;/* Execute these statements if TRUE */ } else { &nbsp;&nbsp;&nbsp;&nbsp;/* Execute these statements if FALSE */ } 
+if (false){ } else{ } return 0;
+if (test expression1) {    // statement(s) } else if(test expression2) {    // statement(s) } else if (test expression3) {    // statement(s) } . . else {    // statement(s) }

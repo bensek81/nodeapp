@@ -1,0 +1,2 @@
+__code-examples__php__laravel_find_or_fail_exception__?
+use Illuminate\Database\Eloquent\ModelNotFoundException;  // Will return a ModelNotFoundException if no user with that id try {     $user = User::findOrFail($id); } // catch(Exception $e) catch any exception catch(ModelNotFoundException $e) {     dd(get_class_methods($e)); // lists all available methods for exception object     dd($e); }

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_sql_add_created_updated_timestamp_to_existing_table__?
+ALTER TABLE t1 ADD COLUMN created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, ADD COLUMN updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;

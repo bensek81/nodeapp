@@ -1,0 +1,3 @@
+__code-examples__javascript__is_there_a_way_to_determine_if_my_object_is_an_array_in_javascript__?
+Array.isArray(object);
+//We will make a search box kind of thing. It will ask the user to enter a fruit and we will make a list fruits. If the user input is in list, then print you win  //Make a list for fruits var FRUITS = [&quot;Apple&quot;,&quot;Bananna&quot;,&quot;Mango&quot;,&quot;Kiwi&quot;];  //User input var User_Input = prompt(&quot;Enter a fruit&quot;);  //Variable to check if user_input is in fruit var UserInFruit = FRUITS.contains(User_Input);  //If staatement if (UserInFruit = true){   print(&quot;You win&quot;) }

@@ -1,0 +1,2 @@
+__code-examples__css__mysqli_check_if_delete_was_successful__?
+$sql = &quot;DELETE FROM art WHERE id='5'&quot;;  if($db-&gt;query($sql)=== TRUE) { 	    $message = &quot;good&quot;; // all worked good. }else{ 	    $message = &quot;bad&quot;; // didnt work because something was wrong }

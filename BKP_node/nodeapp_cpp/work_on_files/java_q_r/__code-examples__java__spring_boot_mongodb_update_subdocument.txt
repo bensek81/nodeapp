@@ -1,0 +1,2 @@
+__code-examples__java__spring_boot_mongodb_update_subdocument__?
+final Query query = new Query(new Criteria().andOperator(         Criteria.where(&quot;_id&quot;).is(&quot;id&quot;),         Criteria.where(&quot;listA&quot;).elemMatch(Criteria.where(&quot;_id&quot;).is(&quot;id&quot;)) )); final Update update = new Update().addToSet(&quot;listA.$.listB&quot;, stuff).set(&quot;listA.$.thing&quot;, &quot;thing&quot;); final WriteResult wr = mongoOperations.updateFirst(query, update, &quot;collectionName&quot;);

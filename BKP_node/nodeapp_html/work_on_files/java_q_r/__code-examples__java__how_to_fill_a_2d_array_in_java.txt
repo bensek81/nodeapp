@@ -1,0 +1,2 @@
+__code-examples__java__how_to_fill_a_2d_array_in_java__?
+int rows = 5, column = 7; int[][] arr = new int[rows][column];         //2D arrays are row major, so always row first     for (int row = 0; row &lt; arr.length; row++) { 	for (int col = 0; col &lt; arr[row].length; col++)     {     	arr[row][col] = 5; //Whatever value you want to set them to     } }

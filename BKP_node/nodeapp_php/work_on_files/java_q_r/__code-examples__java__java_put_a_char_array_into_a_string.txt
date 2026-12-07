@@ -1,0 +1,2 @@
+__code-examples__java__java_put_a_char_array_into_a_string__?
+char[] arr = { 'p',&quot; &quot;,'q', 'r', 's' };       String str = String.valueOf(arr);       System.out.println(str);//&quot;p qrs&quot;

@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__how_to_connect_socket_in_react_js__?
+connect to the socket server on component mount with useEffect
+save each new incoming message in the component's state.
+
+function App() {
+  const [response, setResponse] = useState("");
+
+  useEffect(() => {
+    const socket = socketIOClient(ENDPOINT);
+    socket.on("FromAPI", data => {
+      setResponse(data);
+    });
+  }, []);
+
+  return (
+    <p>
+      It's <time dateTime={response}>{response}</time>
+    </p>
+  );
+}__code-examples__javascript__frameworks__react__how_to_connect_socket_in_react_js__?
+npm i socket.io-client

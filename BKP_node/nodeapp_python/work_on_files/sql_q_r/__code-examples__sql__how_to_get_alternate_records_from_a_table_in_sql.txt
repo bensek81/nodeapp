@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_alternate_records_from_a_table_in_sql__?
+Select studentId from (Select rowno, studentId from student) where mod(rowno,2)=1

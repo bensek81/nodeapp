@@ -1,0 +1,2 @@
+__code-examples__python__python_get_current_month__?
+Use:  from datetime import datetime today = datetime.today() datem = datetime(today.year, today.month, 1) I assume you want the first of the month.

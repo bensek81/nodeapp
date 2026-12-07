@@ -1,0 +1,2 @@
+__code-examples__shell__linux_loop_over_all_arguments_one_by_one__?
+for var in &quot;$@&quot; do     echo &quot;$var&quot; done

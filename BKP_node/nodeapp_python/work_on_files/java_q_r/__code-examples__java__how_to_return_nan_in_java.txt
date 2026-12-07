@@ -1,0 +1,2 @@
+__code-examples__java__how_to_return_nan_in_java__?
+public class NaN {     public static void main(String[]args)     {         System.out.println(0.0 / 0.0);	  //zero divided by zero         System.out.println(Math.sqrt(-1)); //take sqrt of negative number         System.out.println(10.0 % 0);      //taking mod by zero     } }

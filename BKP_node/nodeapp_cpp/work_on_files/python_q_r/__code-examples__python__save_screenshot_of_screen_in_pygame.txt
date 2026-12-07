@@ -1,0 +1,2 @@
+__code-examples__python__save_screenshot_of_screen_in_pygame__?
+rect = pygame.Rect(25, 25, 100, 50) sub = screen.subsurface(rect) pygame.image.save(sub, &quot;screenshot.jpg&quot;) #The saved portion of the screen will be the rect portion

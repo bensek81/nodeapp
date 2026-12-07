@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_log_error_without_traceback__?
+try {   // code that throws error   throw new Error(&quot;The message&quot;); } catch (error) {   // this will log just the error's message   console.error(error.message); }  // output: &quot;The message&quot;

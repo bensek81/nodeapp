@@ -1,0 +1,6 @@
+__code-examples__javascript__get_value_from_url__?
+// www.example.com/users?token=12345  let params = (new URL(document.location)).searchParams; let token = params.get(&quot;token&quot;); // 12345
+// view.jsp?id=101 let queryString = window.location.search;  let urlParams = new URLSearchParams(queryString); let opportunity_id = urlParams.get('id');
+const queryString = window.location.search; const urlParams = new URLSearchParams(queryString); const code = urlParams.get('code')
+var url_string = &quot;http://www.example.com/t.html?a=1&amp;b=3&amp;c=m2-m3-m4-m5&quot;; //window.location.href var url = new URL(url_string); var c = url.searchParams.get(&quot;c&quot;); console.log(c);
+examplepage.php?var1=value&amp;var2=value

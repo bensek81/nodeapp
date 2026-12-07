@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_.click_function_call__?
+function example() {
+
+}
+function exampleParams(string, number, bool) {
+  
+}
+//to call a function onclick without passing arguments 
+$(selector).click(example);
+//to call a function onclick and pass arguments
+$(selector).click(function() {
+  exampleParams("string example",  3, true);
+});

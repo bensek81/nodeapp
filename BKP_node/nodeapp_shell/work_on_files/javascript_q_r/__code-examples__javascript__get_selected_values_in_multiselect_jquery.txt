@@ -1,0 +1,2 @@
+__code-examples__javascript__get_selected_values_in_multiselect_jquery__?
+$('.select2-multi option').prop('selected','true').map(option =&gt; option.value).join(',');

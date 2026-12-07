@@ -1,0 +1,5 @@
+__code-examples__python__standard_deviation_in_python__?
+import numpy as np dataset=[13, 22, 26, 38, 36, 42,49, 50, 77, 81, 98, 110] print('Standard Deviation:', np.std(dataset))  Standard Deviation: 29.694275542602483
+import numpy as np values=[1,10,100] print(np.std(values)) values=[1,10,100,np.nan] print(np.nanstd(values))
+a = [1,2,3,4,5] numpy.std(a) # will give the standard deviation of a
+import panda as pd df = pd.DataFrame(data) window=5 running_vol=df['x'].rolling(window).std()

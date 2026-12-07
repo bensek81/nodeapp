@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__react__How_to_make_this_transform_with_React-Native%3F_https%3A%2F%2Fstackoverflow.com%2Fquestions%2F37538303%2Fhow-to-make-this-transform-with-react-native__?
+render() {
+  return (
+    <View style={styles.container}>
+      <View style={styles.child} />
+    </View>
+  )
+},
+
+var styles = StyleSheet.create({
+  container: {
+      backgroundColor:'green',
+      flex: 1,
+  },
+  child: {
+    flex: 1,
+    backgroundColor: 'blue',
+    transform: [
+      { perspective: 850 },
+      { translateX: - Dimensions.get('window').width * 0.24 },
+      { rotateY: '60deg'},
+
+    ],
+  }
+});

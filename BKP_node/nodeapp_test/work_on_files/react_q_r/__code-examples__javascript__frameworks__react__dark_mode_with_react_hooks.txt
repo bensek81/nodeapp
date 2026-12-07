@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__dark_mode_with_react_hooks__?
+// DarkMode/index.js
+
+const DarkModeToggle = () => {
+  const [isDark, setIsDark] = useState(localStorage.getItem("theme") === "dark" ? true : false);
+  useEffect(() => {
+    document
+    .getElementsByTagName("HTML")[0]
+    .setAttribute("data-theme", localStorage.getItem("theme"));
+  },[]);

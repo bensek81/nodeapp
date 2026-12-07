@@ -1,0 +1,3 @@
+__code-examples__javascript__copy_text_to_clipboard_jquery__?
+function copyToClipboard(element) {  var $temp = $(&quot;&lt;input&gt;&quot;);  $(&quot;body&quot;).append($temp);  $temp.val($(element).html()).select();  document.execCommand(&quot;copy&quot;);  $temp.remove(); }
+document.execCommand(&quot;copy&quot;);

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_set_element_at_index__?
+std::set&lt;int&gt; my_set; //inserting element in set my_set.insert(5); my_set.insert(15); my_set.insert(10); my_set.insert(7);  //accessing nth element form set int x = *std::next(my_set.begin(), n);

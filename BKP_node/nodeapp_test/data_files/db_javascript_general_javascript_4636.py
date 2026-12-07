@@ -1,0 +1,10 @@
+==============================
+ usehistory example  
+==============================
+import { useHistory } from 'react-router-dom';  function Home() {   const history = useHistory();   return <button onClick={() => history.push('/profile')}>Profile</button>; }
+import { useHistory } from "react-router-";  function HomeButton() {   let history = useHistory();    function handleClick() {     history.push("/home");   }    return (     <button type="button" onClick={handleClick}>       Go home     </button>   ); } 
+import styled from 'styled-components' import {useHistory} from 'react-router-dom' import {useState , useEffect} from 'react' function Sidebar() {      const [channel , setChannel ] = useState([])      const getConnectFirebase = ()=>{         db.collection('channels').onSnapshot((snapshot)=>{             setChannel(snapshot.docs.map((doc)=>{                 return {id:doc.id , name:doc.data().name}             }))         })     }      const history = useHistory();      const goToChannel = (id)=>{         if(id)         {             history.push(`/channel/${id}`)         }     }       useEffect(()=>{         getConnectFirebase()     })      return (       <div>       	<Container>        		<CreateChannel>       			{          			channel.map((items)=>{          			return (          				<NamingChannel onClick={goToChannel(items.id)} >          					# {items.name}            				</NamingChannel>    						   ) 						} ) 				}           	</CreateChannel>           </Container>                     </div>     ) }  export default Sidebar  const Container = styled.div` background:#350d36; height:95.9vh; padding-left:35px; color:violet; font-family: 'Courier New', Courier, monospace; `;  const CreateChannel = styled.div` margin-top:25px; `;  const NamingChannel = styled.div ` padding-left:5px; color:violet; cursor:pointer; :hover{     color:whitesmoke; } `;
+  
+==============================
+4636 at  Tue Oct 12 2021 13:34:01 GMT+0100 (GMT+01:00)
+==============================

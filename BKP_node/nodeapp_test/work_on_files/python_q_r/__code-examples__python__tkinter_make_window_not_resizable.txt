@@ -1,0 +1,4 @@
+__code-examples__python__tkinter_make_window_not_resizable__?
+root.resizable(False, False) 
+root.resizable(False, False)
+win.wm_minsize(180, 120) #Change the two numbers to the minimum window width and minimum window height.

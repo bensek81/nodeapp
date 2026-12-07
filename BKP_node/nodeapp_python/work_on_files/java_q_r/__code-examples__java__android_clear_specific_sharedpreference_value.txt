@@ -1,0 +1,2 @@
+__code-examples__java__android_clear_specific_sharedpreference_value__?
+SharedPreferences preferences = getSharedPreferences(&quot;Mypref&quot;, 0); preferences.edit().remove(&quot;text&quot;).commit();

@@ -1,0 +1,5 @@
+__code-examples__javascript__check_if_string_starts_with_javascript__?
+var str = &quot;Hello world, welcome to the universe.&quot;; var n = str.startsWith(&quot;Hello&quot;);
+var str = &quot;Hello world, welcome to the universe.&quot;; var n = str.startsWith(&quot;Hello&quot;);//true
+const str = &quot;Saturday night plans&quot;; const res = str.startsWith(&quot;Sat&quot;); console.log(res); //&gt; true
+//checks if a string starts with a word  function startsWith(str, word) {      return str.lastIndexOf(word, 0) === 0;  }  startsWith(&quot;Welcome to earth.&quot;,&quot;Welcome&quot;); //true

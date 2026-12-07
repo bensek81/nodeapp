@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_redirect_page__?
+// similar behavior as an HTTP redirect window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link window.location.href = &quot;http://stackoverflow.com&quot;;
+&lt;script&gt;   window.location.href = &quot;http://mywebsite.com/home.html&quot;; &lt;/script&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+// removes the link from the history,  // e.g. if you would click the arrow back in any browser // user wouldn't return to that site window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link // user will return to that site if pressing arrow back window.location.href = &quot;http://stackoverflow.com&quot;; 
+window.location.replace('http://mywebsite.com/home.html');
+&lt;p onclick=&quot;myFunction()&quot;&gt;&lt;/p&gt; &lt;script&gt; function myFunction() { 	  window.location.href = &quot;https://whereyouwouldliketogo.com&quot; } &lt;/script&gt;

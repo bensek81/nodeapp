@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_add_user_to_group__?
+sudo usermod -a -G group username
+usermod -a -G examplegroup exampleusername
+# add user to additional group  usermod -G groupname username

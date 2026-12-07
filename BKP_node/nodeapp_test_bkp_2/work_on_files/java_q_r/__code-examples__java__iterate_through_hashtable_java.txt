@@ -1,0 +1,2 @@
+__code-examples__java__iterate_through_hashtable_java__?
+//create hash table HashTable&lt;String , int&gt; ht = new HashTable&lt;&gt;(); ht.put(&quot;first&quot;,1); ht.put(&quot;second&quot;,2);  //create a set holding all keys in the hashtable Set&lt;String&gt; keys = ht.keySet();  //iterate through with a for loop for(String key : keys) {  System.out.println(ht.get(key)); }    //OUTPUT // 1 // 2

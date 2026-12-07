@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb_change_column_type__?
+ALTER TABLE Schema.TableName   CHANGE COLUMN CurrentTableName NewTableName MEDIUMTEXT DEFAULT NULL COMMENT '(DC2Type:json_array)';

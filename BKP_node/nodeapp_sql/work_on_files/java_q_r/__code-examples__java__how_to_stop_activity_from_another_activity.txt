@@ -1,0 +1,3 @@
+__code-examples__java__how_to_stop_activity_from_another_activity__?
+public static Activity fa; onCreate() {     fa = this; }
+onCreate() {     FirstActivity.fa.finish(); }

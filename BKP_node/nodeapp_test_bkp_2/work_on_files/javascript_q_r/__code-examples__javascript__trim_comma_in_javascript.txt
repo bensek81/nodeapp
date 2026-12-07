@@ -1,0 +1,2 @@
+__code-examples__javascript__trim_comma_in_javascript__?
+let myString = &quot;string,with,trailing,comma,&quot;;  // remove the last character of the string (regardless of what it is) myString.substr(0, myString.length-1)  // remove only a comma if it appears at the end of the string myString.replace(/,$/, &quot;&quot;);

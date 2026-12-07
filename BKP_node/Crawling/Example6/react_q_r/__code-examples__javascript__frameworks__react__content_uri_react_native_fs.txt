@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__content_uri_react_native_fs__?
+const destPath = `${RNFS.TemporaryDirectoryPath}/${shortid.generate()}`;
+await RNFS.copyFile(selectedDocument.uri, destPath);
+
+console.log(await RNFS.stat(destPath);

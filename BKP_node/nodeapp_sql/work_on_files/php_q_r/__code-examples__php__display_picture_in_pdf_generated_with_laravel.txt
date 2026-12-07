@@ -1,0 +1,2 @@
+__code-examples__php__display_picture_in_pdf_generated_with_laravel__?
+   //in Controller             $path = 'images/V.png';         $type = pathinfo($path, PATHINFO_EXTENSION);         $data = file_get_contents($path);         $logo = 'data:image/' . $type . ';base64,' . base64_encode($data);   //in View          &lt;img src=&quot;{{ $data['logo'] }}&quot; width=&quot;150&quot; height=&quot;150&quot; /&gt;                 

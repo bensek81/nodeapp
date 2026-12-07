@@ -1,0 +1,7 @@
+__code-examples__shell__update_composer_ubuntu__?
+##update composer in ubuntu #update packages sudo apt-get update #if you don't have curl install it sudo apt-get install curl #download installer sudo curl -s https://getcomposer.org/installer | php #move composer.phar file sudo mv composer.phar /usr/local/bin/composer #check composer version composer -v
+you need to first remove the composer  -&gt;sudo apt-get remove composer   and then type the below command to install composer globally    -&gt;sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer  for more info : click on the link below
+php -r &quot;copy('https://getcomposer.org/installer', 'composer-setup.php');&quot; php -r &quot;if (hash_file('sha384', 'composer-setup.php') === '8a6138e2a05a8c28539c9f0fb361159823655d7ad2deecb371b04a83966c61223adc522b0189079e3e9e277cd72b8897') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;&quot; php composer-setup.php php -r &quot;unlink('composer-setup.php');&quot;
+php -r &quot;copy('https://getcomposer.org/installer', 'composer-setup.php');&quot;
+sudo curl -s https://getcomposer.org/installer | phpmixed
+#Ubuntu-Download Composer and create a Phar (PHP Archive) file $ curl -s https://getcomposer.org/installer | php  #Move it to bin directory $ sudo mv composer.phar /usr/local/bin/composer

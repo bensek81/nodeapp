@@ -1,0 +1,2 @@
+__code-examples__php__get_term_thumbnail__?
+$image_id           = get_term_meta( $term-&gt;term_id, 'thumbnail_id', true ); $post_thumbnail_img = wp_get_attachment_image_src( $image_id, 'large' );  echo '&lt;img src=&quot;' . $post_thumbnail_img[0] . '&quot; alt=&quot;' . $term-&gt;name . '&quot; /&gt;';

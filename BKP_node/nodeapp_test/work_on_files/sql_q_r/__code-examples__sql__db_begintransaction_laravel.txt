@@ -1,0 +1,4 @@
+__code-examples__sql__db_begintransaction_laravel__?
+// try...catch try {     // Transaction     $exception = DB::transaction(function() {          // Do your SQL here      });      if(is_null($exception)) {         return true;     } else {         throw new Exception;     }  } catch(Exception $e) {     return false; } 
+DB::beginTransaction();  try {     DB::insert(...);     DB::insert(...);     DB::insert(...);      DB::commit();     // all good } catch (\Exception $e) {     DB::rollback();     // something went wrong } 
+DB::beginTransaction();  try {     DB::insert(...);         DB::commit(); } catch (\Throwable $e) {     DB::rollback();     throw $e; }

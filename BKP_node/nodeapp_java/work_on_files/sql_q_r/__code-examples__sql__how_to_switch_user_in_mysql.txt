@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_switch_user_in_mysql__?
+Mysql user switch
+[madegow@fedora20 ~]$ mysql -u root -p Enter password:  ... MariaDB [(none)]&gt; select user() -&gt; ; +----------------+ | user()         | +----------------+ | root@localhost | +----------------+ 1 row in set (0.00 sec)  MariaDB [(none)]&gt; system mysql -u madegow -p Enter password:  ... MariaDB [(none)]&gt; select user(); +-------------------+ | user()            | +-------------------+ | madegow@localhost| 

@@ -1,0 +1,2 @@
+__code-examples__sql__median_mysql__?
+SELECT x.val from data x, data y GROUP BY x.val HAVING SUM(SIGN(1-SIGN(y.val-x.val))) = (COUNT(*)+1)/2

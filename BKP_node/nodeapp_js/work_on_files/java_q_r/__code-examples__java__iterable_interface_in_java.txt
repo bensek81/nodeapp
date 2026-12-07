@@ -1,0 +1,2 @@
+__code-examples__java__iterable_interface_in_java__?
+List&lt;String&gt; list = new ArrayList&gt;&lt;();  list.add(&quot;one&quot;); list.add(&quot;two&quot;); list.add(&quot;three&quot;);  Iterator&lt;String&gt; iterator = list.iterator();  while(iterator.hasNext()) {     String element = iterator.next();     System.out.println( element ); }

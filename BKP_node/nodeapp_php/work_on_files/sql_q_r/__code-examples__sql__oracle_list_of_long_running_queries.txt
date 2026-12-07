@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_list_of_long_running_queries__?
+SELECT SID, to_char(START_TIME, 'hh24:mi:ss') STIME, MESSAGE, (SOFAR / TOTALWORK) * 100 PERCENT FROM V$SESSION_LONGOPS WHERE SOFAR / TOTALWORK &lt; 1;

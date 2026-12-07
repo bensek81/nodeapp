@@ -1,0 +1,2 @@
+__code-examples__cpp__sort_index_c%2B%2B__?
+vector&lt;int&gt; V(n);    std::iota(V.begin(),V.end(),0); //Initializing    sort( V.begin(),V.end(), [&amp;](int i,int j){return arr[i]&lt;arr[j];} );

@@ -1,0 +1,7 @@
+__code-examples__python__python_square_root__?
+from math import * # We import the math module print(sqrt(16)) # We print the square root of the number 16
+import math a = input(&quot;what do you wnat to square root&quot;) print(math.sqrt(a))
+import math  toSquare = 300 squared = math.sqrt(toSquare) 
+import math print(math.sqrt(589485))
+a = int(input(&quot;enter a real number: &quot;)) sqrt = a**(1/2) print(&quot;the square root of &quot;,a ,&quot;is&quot;,sqrt)
+def square_root(num):   	return num**0.5 #prints out 4 print(square_root(16)) #prints out 10 print(square_root(100))

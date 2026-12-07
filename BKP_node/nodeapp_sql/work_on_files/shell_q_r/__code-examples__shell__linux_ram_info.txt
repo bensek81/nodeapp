@@ -1,0 +1,7 @@
+__code-examples__shell__linux_ram_info__?
+sudo lshw -short -C memory
+sudo dmidecode --type 17
+free -mh
+sudo dmidecode | grep -A 15 Memory
+sudo dmidecode -t 17
+#Without root (total memory, available memory, etc) less /proc/meminfo vmstat -s free -mh #Or you can just look at the 4th and 5th line of &quot;top&quot; command top #And press &quot;m&quot; letter from the keyboard while looking at &quot;top&quot;  #for a better visualization of free RAM  #With root access (Memory type, speed, free, ...) -&gt; more infos sudo dmidecode -type memory

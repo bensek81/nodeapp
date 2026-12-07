@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__REACt_helmet_og_tags_DONT_WORK__?
+This is related to a known prerendering issue.
+
+My fix was to remove the <!DOCTYPE html> declaration from the index.html file as a temporary workaround until the above issue is resolved.

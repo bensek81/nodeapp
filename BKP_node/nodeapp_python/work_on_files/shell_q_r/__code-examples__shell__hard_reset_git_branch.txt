@@ -1,0 +1,5 @@
+__code-examples__shell__hard_reset_git_branch__?
+git fetch origin git reset --hard origin/master
+git fetch origin git reset --hard origin/main
+git reset --hard origin/master; git commit -m 'reset to remote';git push --force local dev
+git checkout reset HEAD~1

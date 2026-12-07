@@ -1,0 +1,7 @@
+__code-examples__html__html_background_image__?
+background-image: url(&quot;image.png&quot;); background-position: center; background-repeat: no-repeat; background-size: cover;
+&lt;!-- Add image by a HTML element: --&gt; &lt;div style=&quot;background-image: url('img.jpg');&quot;&gt;  &lt;!-- Add image by a &lt;style&gt; element: --&gt; &lt;style&gt; div {   background-image: url('img.jpg'); } &lt;/style&gt;  &lt;!-- Add to the entire body: --&gt; &lt;style&gt; body {   background-image: url('img.jpg'); } &lt;/style&gt;
+&lt;style&gt; body {   background-image: url('img_girl.jpg');   background-repeat: no-repeat;   background-attachment: fixed;   background-size: cover; } &lt;/style&gt;
+&lt;style&gt; div {   background-image: url('img_girl.jpg'); } &lt;/style&gt;
+&lt;!-- Code by Scratchy --&gt; &lt;!-- Twitter: @S_cratchy--&gt;  &lt;head&gt;   &lt;style&gt;     body {       background-image: url(https://wallup.net/wp-content/uploads/2019/09/110394-cats-grey-kittens-fluffy-fat-grass-animals-cat-kitten-baby-cute-748x468.jpg)      }   &lt;/style&gt;      &lt;body&gt;     You have set the background image!                  &lt;/body&gt;
+   &lt;style&gt; body { &nbsp; background-image: url('img_girl.jpg'); &nbsp;    background-repeat: no-repeat; &nbsp; background-attachment: fixed;  &nbsp;    background-size: 100% 100%;    } &lt;/style&gt; 

@@ -1,0 +1,3 @@
+__code-examples__html__dont_show_suggestions_in_input_hs__?
+&lt;form method=&quot;post&quot; action=&quot;/post/&quot; autocomplete=&quot;off&quot;&gt; 	&lt;!-- The entire form has autocomplete disabled. --&gt; &lt;/form&gt;  &lt;!-- or you turn it off for just one input --&gt; &lt;input type=&quot;text&quot; autocomplete=&quot;off&quot;&gt;
+&lt;input     id={field.name}     className=&quot;form-control&quot;     type=&quot;text&quot;     placeholder={field.name}     autoComplete=&quot;off&quot;     {...fields}/&gt; 

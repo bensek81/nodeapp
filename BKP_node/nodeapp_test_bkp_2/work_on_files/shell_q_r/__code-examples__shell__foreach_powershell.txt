@@ -1,0 +1,6 @@
+__code-examples__shell__foreach_powershell__?
+foreach ($item in $items) { ## Do something to each item }
+ForEach($user in $users){ 	Write-Output $user }
+$Items = &quot;A&quot;, &quot;B&quot;, &quot;C&quot; #There are 2 ways to do this. #The Foreach Keyword foreach ($item in $items) { 	Write-host $Item } #OR By Piping  #$_ is a dedicated varible for the object in the Pipe $Items | Foreach-Object { 	Write-host $_ }
+&gt; $array = @(&quot;item1&quot;, &quot;item2&quot;, &quot;item3&quot;)   &gt; foreach ($element in $array) { $element } item1 item2 item3   &gt; $array | foreach { $_ } item1 item2 item3
+ForEach-Object        [-InputObject &lt;PSObject&gt;]        [-Begin &lt;ScriptBlock&gt;]        [-Process] &lt;ScriptBlock[]&gt;        [-End &lt;ScriptBlock&gt;]        [-RemainingScripts &lt;ScriptBlock[]&gt;]        [-WhatIf]        [-Confirm]        [&lt;CommonParameters&gt;]

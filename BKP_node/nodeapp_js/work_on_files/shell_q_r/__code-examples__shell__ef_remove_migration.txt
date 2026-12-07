@@ -1,0 +1,5 @@
+__code-examples__shell__ef_remove_migration__?
+/*to remove the last migration:*/ /*Visual Studio:*/ Remove-Migration /*.Net Core CLI:*/ dotnet ef migrations remove
+* CLI dotnet ef migrations remove  *Package Manager Console PM&gt; Remove-Migration
+dotnet ef database drop -f -v dotnet ef migrations add Initial dotnet ef database update
+dotnet ef database update 

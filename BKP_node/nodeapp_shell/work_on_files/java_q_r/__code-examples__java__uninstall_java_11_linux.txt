@@ -1,0 +1,3 @@
+__code-examples__java__uninstall_java_11_linux__?
+sudo apt remove openjdk-11* sudo apt remove icedtea*
+sudo update-alternatives --remove &quot;java&quot; &quot;/usr/lib/jvm/jdk[version]/bin/java&quot; 

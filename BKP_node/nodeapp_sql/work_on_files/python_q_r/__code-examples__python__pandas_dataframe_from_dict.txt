@@ -1,0 +1,7 @@
+__code-examples__python__pandas_dataframe_from_dict__?
+data = {'col_1': [3, 2, 1, 0], 'col_2': ['a', 'b', 'c', 'd']} pd.DataFrame.from_dict(data)
+&gt;&gt;&gt; data = {'col_1': [3, 2, 1, 0], 'col_2': ['a', 'b', 'c', 'd']} &gt;&gt;&gt; pd.DataFrame.from_dict(data)    col_1 col_2 0      3     a 1      2     b 2      1     c 3      0     d 
+&gt;&gt;&gt; data = {'row_1': [3, 2, 1, 0], 'row_2': ['a', 'b', 'c', 'd']} &gt;&gt;&gt; pd.DataFrame.from_dict(data, orient='index')        0  1  2  3 row_1  3  2  1  0 row_2  a  b  c  d 
+#Lazy way to convert json dict to df  pd.DataFrame.from_dict(data, orient='index').T
+In [11]: pd.DataFrame(d.items())  # or list(d.items()) in python 3 Out[11]:              0    1 0   2012-07-02  392 1   2012-07-06  392 2   2012-06-29  391 3   2012-06-28  391 ...  In [12]: pd.DataFrame(d.items(), columns=['Date', 'DateValue']) Out[12]:           Date  DateValue 0   2012-07-02        392 1   2012-07-06        392 2   2012-06-29        391 
+&gt;&gt;&gt; pd.DataFrame.from_dict(data, orient='index', ...                        columns=['A', 'B', 'C', 'D'])        A  B  C  D row_1  3  2  1  0 row_2  a  b  c  d 

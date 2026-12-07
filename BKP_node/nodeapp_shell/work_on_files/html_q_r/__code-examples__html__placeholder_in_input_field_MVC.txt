@@ -1,0 +1,2 @@
+__code-examples__html__placeholder_in_input_field_MVC__?
+ @Html.TextBoxFor(m =&gt; m.UserName, new { @class = &quot;form-control&quot;,@placeholder = &quot;Name&quot;  })   

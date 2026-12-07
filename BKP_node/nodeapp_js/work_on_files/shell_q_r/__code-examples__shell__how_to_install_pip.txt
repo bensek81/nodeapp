@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_install_pip__?
+python -m pip install --upgrade pip
+sudo apt install python3-pip
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py 
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py #Once you do that, enter line 3 inside python get-pip.py
+#Install pip for python 2.7 curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py sudo python2 get-pip.py  #Install pip3 sudo apt install python3-pip
+python -m ensurepip

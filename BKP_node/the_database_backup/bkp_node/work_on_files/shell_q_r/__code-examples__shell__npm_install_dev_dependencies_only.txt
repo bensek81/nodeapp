@@ -1,0 +1,7 @@
+__code-examples__shell__npm_install_dev_dependencies_only__?
+# install as devDependency npm install &lt;package-name&gt; --save-dev  # install as normal dependency npm install &lt;package-name&gt; --save  # install all devDependencies listed in package.json npm install --only=dev  # install all normal dependencies listed in package.json npm install --only=prod # or if NODE_ENV is set to production npm install
+npm i -D 
+npm install --only=prod
+npm install --save-dev package # example: npm install --save-dev nodemon
+npm install &lt;package-name&gt; --save-dev 
+npm install packageName --save-dev

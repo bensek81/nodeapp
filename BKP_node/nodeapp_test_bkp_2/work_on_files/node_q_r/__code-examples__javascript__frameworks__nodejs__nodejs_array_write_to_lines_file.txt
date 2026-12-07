@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_array_write_to_lines_file__?
+let arr = ["a", "b", "c", "d", "e", "f"];
+
+console.log(arr); // [ 'a', 'b', 'c', 'd', 'e', 'f' ]
+
+console.log(arr.join('\n'));
+// a
+// b
+// c
+// d
+// e
+// f
+
+let text = arr.join('\n');
+
+fs.writeFileSync('modified.txt', text, "utf8");

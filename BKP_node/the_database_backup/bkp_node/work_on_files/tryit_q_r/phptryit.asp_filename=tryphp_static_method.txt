@@ -1,0 +1,36 @@
+phptryit.asp?filename=tryphp_static_method__?
+phptryit.asp?filename=tryphp_static_method__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+class greeting {
+  public static function welcome() {
+    echo "Hello World!";
+  }
+}
+
+// Call static method
+greeting::welcome();
+?>
+ 
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+class greeting {
+  public static function welcome() {
+    echo "Hello World!";
+  }
+}
+
+// Call static method
+greeting::welcome();
+?>
+ 
+</body>
+</html>

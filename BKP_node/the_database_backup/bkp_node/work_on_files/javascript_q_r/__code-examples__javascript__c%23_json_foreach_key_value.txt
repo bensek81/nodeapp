@@ -1,0 +1,2 @@
+__code-examples__javascript__c%23_json_foreach_key_value__?
+var dict = JObject.Parse(@&quot;{&quot;&quot;1&quot;&quot;:&quot;&quot;Name 1&quot;&quot;,&quot;&quot;2&quot;&quot;:&quot;&quot;Name 2&quot;&quot;}&quot;);  var dict = JsonConvert.DeserializeObject&lt;Dictionary&lt;string, string&gt;&gt;(json); foreach(var kv in dict) {     Console.WriteLine(kv.Key + &quot;:&quot; + kv.Value); }

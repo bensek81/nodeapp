@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__limit_data_with_axios_in_react_js__?
+componentDidMount() {
+  axios.get('https://jsonplaceholder.typicode.com/todos',{
+    params: {
+      _limit: 10
+     }
+  })
+    .then((res) => {
+      this.setState({
+        todos: res.data
+      });
+    })
+}

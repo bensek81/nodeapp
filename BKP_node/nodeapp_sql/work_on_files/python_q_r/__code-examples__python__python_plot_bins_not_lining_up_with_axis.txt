@@ -1,0 +1,2 @@
+__code-examples__python__python_plot_bins_not_lining_up_with_axis__?
+# Basic syntax for left-aligned bins: plt.hist(data, bins=range(number))   # Basic syntax for center-aligned bins: plt.hist(data, bins=np.arange(number)-0.5)

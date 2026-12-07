@@ -1,0 +1,7 @@
+__code-examples__shell__unzip_tar.gz__?
+# Basic syntax: tar -zxvf file.tar.gz  # Where: #	- x tells tar to extract the files #	- v tells the command to list all of the files in the archive #	- z tells the tar command to uncompress the file (gzip) #	- f tells tar that you are going to give it a file name to work with
+tar -xvf file.tar.gz
+tar -xvf yourfile.tar.gz
+tar -xzf file.tar.gz
+tar -zxvf file_name.tar.gz
+tar -xvzf community_images.tar.gz

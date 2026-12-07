@@ -1,0 +1,2 @@
+__code-examples__cpp__cuda_copy_memory__?
+cudaMemcpy(d_dst, h_src, N*sizeof(float), cudaMemcpyHostToDevice); cudaMemcpy(h_dst, d_src, N*sizeof(float), cudaMemcpyDeviceToHost);

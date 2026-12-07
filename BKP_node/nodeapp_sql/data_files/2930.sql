@@ -1,0 +1,11 @@
+2930
+
+Tue Oct 12 2021 10:58:33 GMT+0100 (GMT+01:00)
+
+ oracle show trigger code
+
+SELECT
+  DBMS_METADATA.get_ddl('TRIGGER', TRIGGER_NAME, OWNER)
+FROM
+  ALL_TRIGGERS -- or DBA_TRIGGERS, USER_TRIGGERS WHERE OWNER = 'swhema_name'   AND TRIGGER_NAME = 'trigger_name';
+

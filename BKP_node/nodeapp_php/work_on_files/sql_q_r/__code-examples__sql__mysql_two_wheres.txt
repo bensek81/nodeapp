@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_two_wheres__?
+SELECT suppliers.suppler_name, orders.order_id FROM suppliers, orders WHERE suppliers.supplier_id = orders.supplier_id AND suppliers.state = 'California';

@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__how_to_resolve_click_for_div_logging_as_parent_too%2C_in_react__?
+var App = React.createClass({
+  handleParentClick: function (e) { 
+    console.log('parent');
+  },
+
+  handleChildClick: function (e) {
+    e.stopPropagation();
+    console.log('child');
+  },
+
+  render: function() {
+    return <div>
+      <p onClick={this.handleParentClick}>
+        <span onClick={this.handleChildClick}>Click</span>
+      </p>
+    </div>;
+  }
+});
+
+ReactDOM.render(<App />, document.getElementById('root'));

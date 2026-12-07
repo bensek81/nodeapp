@@ -1,0 +1,2 @@
+__code-examples__php__check_file_selected_in_php__?
+if(!isset($_FILES['file_upload']) || $_FILES['file_upload']['error'] == UPLOAD_ERR_NO_FILE) {     echo &quot;Error no file selected&quot;;  } else {     print_r($_FILES); }

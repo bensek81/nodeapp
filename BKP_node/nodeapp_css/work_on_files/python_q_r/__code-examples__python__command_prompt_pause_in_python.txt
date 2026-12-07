@@ -1,0 +1,2 @@
+__code-examples__python__command_prompt_pause_in_python__?
+# Don't use os.system(&quot;pause&quot;), it is very slow because it needs to create # an entire shell process. Use this instead:  import getch  def pause():   print(&quot;Press any key to continue . . . &quot;)   getch.getch()

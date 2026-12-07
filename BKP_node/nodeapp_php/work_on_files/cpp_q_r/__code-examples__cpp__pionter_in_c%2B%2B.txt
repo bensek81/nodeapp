@@ -1,0 +1,2 @@
+__code-examples__cpp__pionter_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main(){    //Pointer declaration    int *p, var=101;      //Assignment    p = &amp;var;     cout&lt;&lt;&quot;Address of var: &quot;&lt;&lt;&amp;var&lt;&lt;endl;    cout&lt;&lt;&quot;Address of var: &quot;&lt;&lt;p&lt;&lt;endl;    cout&lt;&lt;&quot;Address of p: &quot;&lt;&lt;&amp;p&lt;&lt;endl;    cout&lt;&lt;&quot;Value of var: &quot;&lt;&lt;*p;    return 0; }

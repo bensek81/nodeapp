@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_count_number_of_rows_in_sql__?
+SELECT count(*) FROM information_schema.columns WHERE table_name = 'Your_table_nale'; 
+#The COUNT() function returns the number of rows that match specific characteristics. SELECT 	COUNT(*) FROM 	database_name.table_name
+SELECT COUNT(*) FROM dbo.bigTransactionHistory; 

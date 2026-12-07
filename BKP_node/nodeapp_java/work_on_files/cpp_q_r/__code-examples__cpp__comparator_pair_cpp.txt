@@ -1,0 +1,2 @@
+__code-examples__cpp__comparator_pair_cpp__?
+ // Driver function to sort the vector elements // by second element of pairs bool sortbysec(const pair&lt;int,int&gt; &amp;a, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const pair&lt;int,int&gt; &amp;b) { &nbsp;&nbsp;&nbsp;&nbsp;return (a.second &lt; b.second); } 

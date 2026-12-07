@@ -1,0 +1,4 @@
+__code-examples__sql__sqlite_drop_table__?
+# SQLite-&gt; DROP TABLE table_name
+DROP TABLE IF EXISTS table_name
+import sqlite3 db = &quot;./db.sqlite3&quot; conn = sqlite3.connect(db) conn.execute(&quot;DROP TABLE paintshop_category&quot; ) conn.commit() conn.close() print('success')

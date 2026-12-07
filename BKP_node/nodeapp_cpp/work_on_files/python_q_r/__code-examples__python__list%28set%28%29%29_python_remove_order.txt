@@ -1,0 +1,2 @@
+__code-examples__python__list%28set%28%29%29_python_remove_order__?
+&gt;&gt;&gt; x = [1, 2, 20, 6, 210] &gt;&gt;&gt; sorted(set(x), key=x.index) [1, 2, 20, 6, 210] 

@@ -1,0 +1,7 @@
+__code-examples__javascript__type_of_variable_js__?
+var foo = &quot;Hello&quot;; console.log(typeof foo); // string
+function doSomething(x) {   if(typeof(x) === 'string') {     alert('x is a string')   } else if(typeof(x) === 'number') {     alert('x is a number')   } }
+// get type of variable  var number = 1 var string = 'hello world' var dict = {a: 1, b: 2, c: 3}  console.log(typeof number) // number console.log(typeof string) // string console.log(typeof dict)   // object
+typeof operando
+var x = 12345;  console.log(typeof x) // number x = 'string';  console.log(typeof x) // string x = { key: 'value' }; console.log(typeof x) // object
+// You can use the built-in method 'typeof' in order to check the variable datatype  //examples:  typeof &quot;hello&quot; // &quot;string&quot;  //or var a = 1; typeof(a); //the output will be &gt; 'number'

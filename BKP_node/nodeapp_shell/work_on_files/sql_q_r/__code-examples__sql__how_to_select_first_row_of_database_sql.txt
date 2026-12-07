@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_select_first_row_of_database_sql__?
+-- select the first row of database table select * from company limit 1
+-- NOTE: This is for Oracle/PLSQL only  -- &gt; EXAMPLE select *  from CONSUMERS where ROWNUM &lt;= 1  /* -- &gt; SYNTAX select *  from {yourTable} where ROWNUM &lt;= {number-of-rows}  */

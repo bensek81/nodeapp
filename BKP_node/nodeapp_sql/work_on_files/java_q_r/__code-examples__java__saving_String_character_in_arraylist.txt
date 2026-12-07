@@ -1,0 +1,2 @@
+__code-examples__java__saving_String_character_in_arraylist__?
+//storing String character in arraylist import java.util.*; public class Basic_Practice2 { 	public static void main(String[] args) { 		 		String s = &quot;Hello&quot;;        		ArrayList&lt;String&gt; al = new ArrayList&lt;String&gt;();       //storing String character in arraylist 		for(int i = 0; i &lt; s.length(); i++) 			{ 				al.add(Character.toString(s.charAt(i))); 			}       // printing ArrayList 		System.out.println(al);//[H,e,l,l,o] 		 	} }

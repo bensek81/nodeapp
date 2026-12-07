@@ -1,0 +1,3 @@
+__code-examples__cpp__implement_a_linked_list_in_typescript__?
+	class LinkedListItem { 		value: any; 		next: LinkedListItem;  		constructor(val) { 			this.value = val; 			this.next = null; 		} 	} 
+1 2 3 4 5 6 	class LinkedList { 		private head: LinkedListItem; 		constructor(item: LinkedListItem) { 			this.head = item; 		} 	} 

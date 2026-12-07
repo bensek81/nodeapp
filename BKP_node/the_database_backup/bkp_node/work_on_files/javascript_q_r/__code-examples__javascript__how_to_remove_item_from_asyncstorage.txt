@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_remove_item_from_asyncstorage__?
+async removeItemValue(key) {     try {         await AsyncStorage.removeItem(key);         return true;     }     catch(exception) {         return false;     } }

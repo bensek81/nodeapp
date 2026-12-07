@@ -1,0 +1,7 @@
+__code-examples__php__how_to_combine_variables_and_text_into_a_string_php__?
+&lt;?php $number = 8; $txt = &quot;the number is&quot;.$number.&quot;, ok?&quot;; //Use a dot to combine echo $txt; ?&gt;
+$a = &quot;hello&quot;; $b = &quot;world&quot;; $c = $a . &quot; &quot; . $b;  echo $c; // hello world
+$a = &quot;Hello &quot;; $a .= &quot;World!&quot;;   
+Remember dot .
+&lt;?php   $name = &quot;Paul&quot;;	   $age = 26;    echo &quot;My name is {$name}, I'm {$age} years old &quot;;
+public function getAvg(string $var) {   # A sample from a game I wrote.   # Concatenatin on the other side is just {stuff.$var}   # You can also concatenate multiple variables in a varaible:   # {$varA.$varb}   $min = $this-&gt;{$var._min};   # Assigns to $min object property matching $var + '_min' string.   $max = $this-&gt;{$var._max};   # Assigns to $max object property matching $var + '_max' string.   $avg = (($min + $max) / 2);   return round($avg); }

@@ -1,0 +1,4 @@
+__code-examples__javascript__js_string_pop_last_character__?
+var str = 'mystring';  // the character 'g' will be removed str = str.slice(0, -1);
+var str = &quot;Your string&quot; str = str.slice(0, -1);  console.log(str) //returns &quot;Your strin&quot;
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell

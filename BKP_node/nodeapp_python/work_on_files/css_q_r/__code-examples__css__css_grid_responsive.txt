@@ -1,0 +1,4 @@
+__code-examples__css__css_grid_responsive__?
+@supports (display: grid) {   main {      max-width: 10000px;     margin: 0;   }   .grid-container {     display: grid;     grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));     grid-gap: 1rem;   } }
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+&lt;div class=&quot;user-profile&quot;&gt;    &lt;span class=&quot;user-profile__username&quot;&gt;     Rob Ott   &lt;/span&gt;    &lt;img src=&quot;avatar.jpg&quot; class=&quot;user-profile__avatar&quot;/&gt;    &lt;p class=&quot;user-profile__bio&quot;&gt;     made of metal     likes animals     hates water skiing   &lt;/p&gt;  &lt;/div&gt; 

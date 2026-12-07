@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_see_all_branches_in_git__?
+git branch -a
+git fetch --all 
+$ git branch -a. If you require only listing the remote branches from Git Bash then use this command: $ git branch -r. You may also use the show-branch command for seeing the branches and their commits as follows: $ git show-branch.
+git branch -l
+git branch #To see local branches, run this command git branch -r #To see remote branches, run this command git branch -a #To see all local and remote branches, run this command
+git checkout --detach git fetch origin '+refs/heads/*:refs/heads/*' 

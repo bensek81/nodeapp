@@ -1,0 +1,4 @@
+__code-examples__css__css_height_auto_vs_100__?
+&lt;style&gt;   img {     width: 100%;     height: auto;     aspect-ratio: attr(width) / attr(height);   }  &lt;/style&gt; &lt;img src=&quot;hero_image.jpg&quot; alt=&quot;&quot; width=&quot;500&quot; height=&quot;500&quot;&gt;
+&lt;div style=&quot;height:50px&quot;&gt;     &lt;div id=&quot;innerDiv&quot; style=&quot;height:auto&quot;&gt;           &lt;div id=&quot;evenInner&quot; style=&quot;height:10px&quot;&gt;           &lt;/div&gt;     &lt;/div&gt; &lt;/div&gt;
+&lt;div style=&quot;height:50px&quot;&gt;     &lt;div id=&quot;innerDiv&quot; style=&quot;height:100%&quot;&gt;     &lt;/div&gt; &lt;/div&gt;

@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__programmatic_title_react__?
+// npm install --save react-helmet in terminal 
+// Then in file
+
+import React from 'react';
+import { Helmet } from 'react-helmet';
+
+const Home = () => {
+  return (
+    <div>
+      <Helmet>
+        <title>The Title You Want</title>
+      </Helmet>
+    // The Rest Of Your File....
+    //
+    //
+    </div>
+  );
+    

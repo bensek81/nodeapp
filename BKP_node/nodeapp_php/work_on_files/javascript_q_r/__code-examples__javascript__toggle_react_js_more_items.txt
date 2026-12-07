@@ -1,0 +1,2 @@
+__code-examples__javascript__toggle_react_js_more_items__?
+import React, {useState} from 'react'  const [toggleItems, setToggleItems] = useState(   [     {     	name: 'First',       	active: false     },     {     	name: 'Second'       	active: false,     }   ] )  const toggle = () =&gt; {   setToggleItems(old =&gt; old.map(item =&gt; {   		item.active = !item.active     	return item   	})   ) }  console.log(toggleItems)

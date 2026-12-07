@@ -1,0 +1,5 @@
+__code-examples__html__min_length_input_html__?
+&lt;form action=&quot;/action_page.php&quot;&gt;   &lt;label for=&quot;password&quot;&gt;Password:&lt;/label&gt;   &lt;input type=&quot;password&quot; id=&quot;password&quot; name=&quot;password&quot; minlength=&quot;8&quot;&gt;&lt;br&gt;&lt;br&gt;   &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;
+&lt;--html forms min. charcter--&gt; &lt;input pattern=&quot;.{3,}&quot;   required title=&quot;3 characters minimum&quot;&gt; &lt;input pattern=&quot;.{5,10}&quot; required title=&quot;5 to 10 characters&quot;&gt;
+&lt;input pattern=&quot;.{3,}&quot;   required title=&quot;3 characters minimum&quot;&gt; &lt;input pattern=&quot;.{5,10}&quot; required title=&quot;5 to 10 characters&quot;&gt;
+&lt;form action=&quot;/action_page.php&quot;&gt;       &lt;label for=&quot;myNumber&quot;&gt;My Number:&lt;/label&gt;       &lt;input type=&quot;number&quot; name=&quot;myNumber&quot; id=&quot;myNumber&quot; min=&quot;5&quot; max=&quot;15&quot;&gt;       &lt;br&gt;&lt;br&gt;       &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;

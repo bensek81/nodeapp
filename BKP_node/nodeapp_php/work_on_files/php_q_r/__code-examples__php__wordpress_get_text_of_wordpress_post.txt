@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_get_text_of_wordpress_post__?
+&lt;?php  $my_postid = get_the_ID(); // Get Current Page ID or just use the number like 315 //get_the_ID() gets the page/post id of the current page/post. We use it here to make it dynamic in templates / shortcodes $content_post = get_post($my_postid); $content = $content_post-&gt;post_content; $content = apply_filters('the_content', $content); $content = str_replace(']]&gt;', ']]&gt;', $content);// Strip Symbols echo $content; // Outputs Content ?&gt; 

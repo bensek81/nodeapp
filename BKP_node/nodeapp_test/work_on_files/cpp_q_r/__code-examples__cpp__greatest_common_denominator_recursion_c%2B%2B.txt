@@ -1,0 +1,3 @@
+__code-examples__cpp__greatest_common_denominator_recursion_c%2B%2B__?
+int gcd(int a, int b){    if(b==0)       return a;     return gcd(b, a % b); }
+#include &lt;iostream&gt; using namespace std; int gcd(int a, int b) { &nbsp; &nbsp;if (b == 0) &nbsp; &nbsp;return a; &nbsp; &nbsp;return gcd(b, a % b); } int main() { &nbsp; &nbsp;int a , b; &nbsp; &nbsp;cout&lt;&lt;&quot;Enter the values of a and b: &quot;&lt;&lt;endl; &nbsp; &nbsp;cin&gt;&gt;a&gt;&gt;b; &nbsp; &nbsp;cout&lt;&lt;&quot;GCD of &quot;&lt;&lt; a &lt;&lt;&quot; and &quot;&lt;&lt; b &lt;&lt;&quot; is &quot;&lt;&lt; gcd(a, b); &nbsp; &nbsp;return 0; }

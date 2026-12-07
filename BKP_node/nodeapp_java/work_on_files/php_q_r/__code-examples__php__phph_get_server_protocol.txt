@@ -1,0 +1,2 @@
+__code-examples__php__phph_get_server_protocol__?
+$protocol = stripos($_SERVER['SERVER_PROTOCOL'],'https') === 0 ? 'https://' : 'http://'; 

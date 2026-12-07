@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_add_attribute__?
+$('#someid').attr('name', 'value');
+var some_var = $( some_jquery_selector ).attr( 'some_attribute_name' );
+$input.attr(&quot;attributeName&quot;, &quot;attributeValue&quot;);
+$( some_item ).attr( &quot;id&quot;, &quot;some-id&quot; ); // for setting multiple attributes, it's similar to the css() property. However, quotes are not always required for attr() $( some_item ).attr({   id: &quot;some-id&quot;,   // or others.   title: &quot;Opens in a new window&quot;,   // attributes which contain dash(-), should be covered in quotes.   &quot;data-value&quot;: &quot;internal link&quot; });
+&lt;!DOCTYPE html&gt; &lt;html lang=&quot;en&quot;&gt; &lt;head&gt; &lt;meta charset=&quot;utf-8&quot;&gt; &lt;title&gt;jQuery Adding Attribute to HTML Element&lt;/title&gt; &lt;script src=&quot;https://code.jquery.com/jquery-1.12.4.min.js&quot;&gt;&lt;/script&gt; &lt;script&gt;     $(document).ready(function(){         $(&quot;.add-attr&quot;).click(function(){                         $('input[type=&quot;checkbox&quot;]').attr(&quot;checked&quot;, &quot;checked&quot;);         });     }); &lt;/script&gt;  &lt;/head&gt; &lt;body&gt;     &lt;button type=&quot;button&quot; class=&quot;add-attr&quot;&gt;Select Checkbox&lt;/button&gt;     &lt;input type=&quot;checkbox&quot;&gt;  &lt;/body&gt; &lt;/html&gt;

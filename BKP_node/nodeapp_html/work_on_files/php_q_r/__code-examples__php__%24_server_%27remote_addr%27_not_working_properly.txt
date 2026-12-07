@@ -1,0 +1,2 @@
+__code-examples__php__%24_server_%27remote_addr%27_not_working_properly__?
+if(!empty($_SERVER['HTTP_X_FORWARDED_FOR'])) {     $ip_address = $_SERVER['HTTP_X_FORWARDED_FOR']; } else {     $ip_address = $_SERVER['REMOTE_ADDR']; }

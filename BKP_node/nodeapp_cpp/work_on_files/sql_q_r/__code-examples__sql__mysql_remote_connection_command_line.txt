@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_remote_connection_command_line__?
+mysql --host=localhost --user=myname --password mydb
+mysql&gt; CREATE USER 'monty'@'localhost' IDENTIFIED BY 'some_pass'; mysql&gt; GRANT ALL PRIVILEGES ON *.* TO 'monty'@'localhost'     -&gt;     WITH GRANT OPTION; mysql&gt; CREATE USER 'monty'@'%' IDENTIFIED BY 'some_pass'; mysql&gt; GRANT ALL PRIVILEGES ON *.* TO 'monty'@'%'     -&gt;     WITH GRANT OPTION; 

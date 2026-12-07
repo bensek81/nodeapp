@@ -1,0 +1,3 @@
+__code-examples__php__laravel_relation_one_to_one__?
+// User model public function phone() {   return $this-&gt;hasOne(Phone::class); }  // User controller $phone = User::find(1)-&gt;phone;
+&lt;?php  namespace App\Models;  use Illuminate\Database\Eloquent\Model;  class User extends Model {     /**      * Get the phone associated with the user.      */     public function phone()     {         return $this-&gt;hasOne(Phone::class);     } }

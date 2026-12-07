@@ -1,0 +1,7 @@
+__code-examples__javascript__redirect_with_javascript__?
+// similar behavior as an HTTP redirect window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link window.location.href = &quot;http://stackoverflow.com&quot;;
+&lt;script&gt;   window.location.href = &quot;http://mywebsite.com/home.html&quot;; &lt;/script&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+window.location.replace('http://mywebsite.com/home.html');
+&lt;p onclick=&quot;myFunction()&quot;&gt;&lt;/p&gt; &lt;script&gt; function myFunction() { 	  window.location.href = &quot;https://whereyouwouldliketogo.com&quot; } &lt;/script&gt;
+&lt;html&gt;   &lt;head&gt;     &lt;script type=&quot;text/javascript&quot;&gt;       function RedirectionJavascript(){         document.location.href=&quot;http://manouvellepage.com&quot;;       }    &lt;/script&gt;   &lt;/head&gt;   &lt;body onLoad=&quot;setTimeout('RedirectionJavascript()', 2000)&quot;&gt;      &lt;div&gt;Dans 2 secondes vous allez &ecirc;tre redirig&eacute; vers http://manouvellepage.com&lt;/div&gt;   &lt;/body&gt; &lt;/html&gt;

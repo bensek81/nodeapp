@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_if_checkbox_checked__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+$( &quot;SELECTOR&quot; ).attr( &quot;checked&quot; )  // Returns &lsquo;true&rsquo; if present on the element, returns undefined if not present $( &quot;SELECTOR&quot; ).prop( &quot;checked&quot; ) // Returns true if checked, false if unchecked. $( &quot;SELECTOR&quot; ).is( &quot;:checked&quot; ) // Returns true if checked, false if unchecked.
+$(your_checkbox).is(':checked');
+// Check a checkbox $(selector).prop('checked', true); // Un-check a checkbox $(selector).prop('checked', false); // Determine if checked or not isChecked = $(selector).prop('checked');
+if ($('#grepperRocks').is(':checked')) { 	// this checkbox is checked }
+//using plane javascript  if(document.getElementById('on_or_off_checkbox').checked) {     //I am checked }   //using jQuery if($('#on_or_off_checkbox').is(':checked')){     //I am checked }

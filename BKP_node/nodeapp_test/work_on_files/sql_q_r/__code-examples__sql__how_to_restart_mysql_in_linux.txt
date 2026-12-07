@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_restart_mysql_in_linux__?
+##  mariadb ## systemctl start mariadb ## mysql  systemctl start mysqld
+sudo /etc/init.d/mysql restart
+                                     service mysqld restart 

@@ -1,0 +1,7 @@
+__code-examples__java__JOptionPane.showMessageDialog__?
+JOptionPane.showMessageDialog(null, &quot;A basic JOptionPane message dialog&quot;);
+import javax.swing.JOptionPane;  public class Main {   public static void main(String[] argv) throws Exception {      JOptionPane.showMessageDialog(null, &quot;I am happy.&quot;);    } } 
+alert('Message');
+import javax.swing.ImageIcon; import javax.swing.JFrame; import javax.swing.JOptionPane;  public class ShowMessageDialogExample1 {   public static void main(String[] args)   {     String backupDir = &quot;/Users/al/backups&quot;;          // create a jframe     JFrame frame = new JFrame(&quot;JOptionPane showMessageDialog example&quot;);          // show a joptionpane dialog using showMessageDialog     JOptionPane.showMessageDialog(frame,         &quot;Problem writing to backup directory: '&quot; + backupDir + &quot;'.&quot;);     System.exit(0);   } } 
+JOptionPane.showMessageDialog(null, &quot;java is fun&quot;);
+JOptionPane.showMessageDialog(frame, &quot;A basic JOptionPane message dialog&quot;); 

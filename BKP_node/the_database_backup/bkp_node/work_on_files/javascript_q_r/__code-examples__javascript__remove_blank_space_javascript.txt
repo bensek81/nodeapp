@@ -1,0 +1,5 @@
+__code-examples__javascript__remove_blank_space_javascript__?
+const removeSpaces = str =&gt; str.replace(/\s/g, '');  // Example removeSpaces('hel lo wor ld');      // 'helloworld'
+str.replaceAll(/\s/g,'')  .replace(/ /g,'')
+var str = &quot;       Hello World!        &quot;; alert(str.trim());
+const greeting = '   Hello world!   ';  console.log(greeting); // expected output: &quot;   Hello world!   &quot;;  console.log(greeting.trim()); //your boy siddhesh Kuakde

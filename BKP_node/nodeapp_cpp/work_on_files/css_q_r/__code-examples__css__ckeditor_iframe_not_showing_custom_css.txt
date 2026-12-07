@@ -1,0 +1,2 @@
+__code-examples__css__ckeditor_iframe_not_showing_custom_css__?
+Edit the 'contents.css' file that is located in the main CKEditor directory and  add font-face there for displaying custom font inside the iframe  inside 'ckeeditor/contents.css'  @font-face {     font-family: 'PRKSI';     src: url('/fonts/PRKSI.ttf') format('truetype'); }

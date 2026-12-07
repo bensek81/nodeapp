@@ -1,0 +1,7 @@
+__code-examples__css__remove_background_from_image__?
+.clear-background{ background-image: none; } 
+Use this one its best linK: https://www.remove.bg/ 
+This one provides unlimited free full-resolution PNGs https://erase.bg/
+Most useful: https://www.remove.bg/
+This is very good website for remove background and convert img into png format both https://www.remove.bg/ 
+// Requires &quot;guzzle&quot; to be installed (see guzzlephp.org)  $client = new GuzzleHttp\Client(); $res = $client-&gt;post('https://api.remove.bg/v1.0/removebg', [     'multipart' =&gt; [         [             'name'     =&gt; 'image_file',             'contents' =&gt; fopen('/path/to/file.jpg', 'r')         ],         [             'name'     =&gt; 'size',             'contents' =&gt; 'auto'         ]     ],     'headers' =&gt; [         'X-Api-Key' =&gt; 'INSERT_YOUR_API_KEY_HERE'     ] ]);  $fp = fopen(&quot;no-bg.png&quot;, &quot;wb&quot;); fwrite($fp, $res-&gt;getBody()); fclose($fp); 

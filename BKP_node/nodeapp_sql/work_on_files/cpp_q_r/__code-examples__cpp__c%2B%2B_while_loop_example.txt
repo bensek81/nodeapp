@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_while_loop_example__?
+do {    // codes; } while (testExpression);
+while (x != 0){ ... }
+//Executes a statement repeatedly, until the value of condition becomes false. //The test takes place before each iteration while(condition) {   statement }
+while (x){ ... }
+ int i = 1; while (i &lt; 6) {   cout &lt;&lt; i &lt;&lt; &quot;\n&quot;;   i++; } 
+// Executes a statement repeatedly until the value of the condition expression //becomes false. The test takes place after each iteration. do {    //statement } while(condition);

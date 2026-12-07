@@ -1,0 +1,3 @@
+__code-examples__css__showing_two_iframes_side_by_side__?
+.box{     float:left;     margin-right:20px; } .clear{     clear:both; } 
+&lt;div class=&quot;box&quot;&gt;   &lt;iframe src=&quot;https://embed.spotify.com/?uri=spotify:user:1290230929:playlist:6nTIVNGZfnZ4urUiwHIgpT&quot; frameborder=&quot;0&quot; scrolling=&quot;no&quot; width=&quot;100%&quot; height=&quot;512&quot; align=&quot;left&quot;&gt; &lt;/iframe&gt; &lt;/div&gt;  &lt;div class=&quot;box&quot;&gt;   &lt;iframe src=&quot;https://embed.spotify.com/?uri=spotify:user:1285279066:playlist:56KI83cMiMTOocIdXq2R5j&quot; frameborder=&quot;0&quot; scrolling=&quot;no&quot; width=&quot;100%&quot; height=&quot;512&quot; align=&quot;right&quot;&gt;&lt;/iframe&gt; &lt;/div&gt; 

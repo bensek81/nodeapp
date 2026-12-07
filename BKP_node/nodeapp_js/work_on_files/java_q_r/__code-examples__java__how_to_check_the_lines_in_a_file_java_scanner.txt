@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_the_lines_in_a_file_java_scanner__?
+int count = 0; while (scanner.hasNextLine()) {     count++;     scanner.nextLine(); }

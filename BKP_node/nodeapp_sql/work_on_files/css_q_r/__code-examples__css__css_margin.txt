@@ -1,0 +1,7 @@
+__code-examples__css__css_margin__?
+/* Apply to all four sides */ margin: 1em; margin: -3px;  /* vertical | horizontal */ margin: 5% auto;  /* top | horizontal | bottom */ margin: 1em auto 2em;   /* top | right | bottom | left */ margin: 2px 1em 0 auto;  /* Global values */ margin: inherit; margin: initial; margin: unset;
+Margin is on the outside of block elements, padding is on the inside.  Use margin to separate the block from things outside it Use padding to move the contents away from the edges of the block.  Main differences: - Vertical margins of adjacent items will overlap, padding will not - Padding is included in the click region and background color/image, but not the margin
+ p.ex1 {  margin-left: 30px;  }  
+#blockOrInline-Block {margin: 0px/*top*/ 0px/*right*/ 0px/*bottom*/ 0px/*left*/;}
+body {   margin: 0px; }
+margin: top right bottom left;

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_add_external_library_in_clion__?
+include_directories(&quot;/usr/include/SDL2&quot;) target_link_libraries(ProjectName &quot;/usr/lib/x86_64-linux-gnu/libSDL.so&quot;)

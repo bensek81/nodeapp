@@ -1,0 +1,2 @@
+__code-examples__php__php_www_to_non_www_redirect__?
+$url = $_SERVER['HTTP_HOST'].$_SERVER['REQUEST_URI'];  if (preg_match('/www./', $url)){    $url = str_replace('www.','https://', $url);    header( &quot;HTTP/1.1 301 Moved Permanently&quot; );   header( 'Location: ' . $url );   exit; }

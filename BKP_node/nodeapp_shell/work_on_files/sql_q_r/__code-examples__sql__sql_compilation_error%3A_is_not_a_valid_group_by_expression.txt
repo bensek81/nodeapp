@@ -1,0 +1,2 @@
+__code-examples__sql__sql_compilation_error%3A_is_not_a_valid_group_by_expression__?
+SELECT a, b, sum(c) FROM my_table GROUP BY a;		-- Error SELECT a, b, sum(c) FROM my_table GROUP BY a, b;	-- OK, all expressions there -- CASE WHEN statement, for example: SELECT a, CASE WHEN b=1 THEN 'Ok' ELSE 'Ko' END AS r, sum(c)  FROM my_table GROUP BY a, CASE WHEN b=1 THEN 'Ok' ELSE 'Ko' END;		-- No alias name (r)

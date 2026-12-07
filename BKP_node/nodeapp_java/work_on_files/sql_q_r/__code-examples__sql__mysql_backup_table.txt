@@ -1,0 +1,6 @@
+__code-examples__sql__mysql_backup_table__?
+-- If you are dumping tables t1, t2, and t3 from mydb  mysqldump -u... -p... mydb t1 t2 t3 &gt; mydb_tables.sql  /* If you have a ton of tables in mydb and you want to dump everything  --except t1, t2, and t3, do this: */  DBTODUMP=mydb SQL=&quot;SET group_concat_max_len = 10240;&quot; SQL=&quot;${SQL} SELECT GROUP_CONCAT(table_name separator ' ')&quot; SQL=&quot;${SQL} FROM information_schema.tables WHERE table_schema='${DBTODUMP}'&quot; SQL=&quot;${SQL} AND table_name NOT IN ('t1','t2','t3')&quot; TBLIST=`mysql -u... -p... -AN -e&quot;${SQL}&quot;` mysqldump -u... -p... ${DBTODUMP} ${TBLIST} &gt; mydb_tables.sql
+#Take backup of database mysqldump database &gt; backup-file.sql;   #Restore database mysql database &lt; backup-file.sql;
+mysqldump db_name table_name &gt;  table_backup.sql
+mysqldump db_name table_name &gt; table_name.sql 
+mysqldump db_name table_name --where=&quot;id &gt; 1&quot;

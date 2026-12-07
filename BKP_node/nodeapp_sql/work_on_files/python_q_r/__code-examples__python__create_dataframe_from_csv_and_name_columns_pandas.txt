@@ -1,0 +1,2 @@
+__code-examples__python__create_dataframe_from_csv_and_name_columns_pandas__?
+# create list and enter header values  header_list = [&quot;Val1&quot;, &quot;Val2&quot;, &quot;Val3&quot;] # create a dataframe ex: df and tell pandas to read in your csv # in same line assign your list to the names= df = pd.read_csv(&quot;sample_file.csv&quot;, names=header_list)

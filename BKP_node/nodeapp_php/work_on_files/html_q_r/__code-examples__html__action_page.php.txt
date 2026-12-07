@@ -1,0 +1,2 @@
+__code-examples__html__action_page.php__?
+&lt;form method=&quot;GET&quot;&gt;   &lt;input type=&quot;text&quot; name=&quot;someName&quot;&gt;   //The Name Attribute will be put into the _GET inside of php    &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt;  &lt;/form&gt;    &lt;?php $var = $_GET(&quot;TestUser1&quot;); echo ($var); ?&gt;

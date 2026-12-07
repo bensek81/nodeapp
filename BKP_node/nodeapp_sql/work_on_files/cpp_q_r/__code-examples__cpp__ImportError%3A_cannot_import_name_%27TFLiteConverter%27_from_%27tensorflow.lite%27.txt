@@ -1,0 +1,2 @@
+__code-examples__cpp__ImportError%3A_cannot_import_name_%27TFLiteConverter%27_from_%27tensorflow.lite%27__?
+from tensorflow import lite  converter = lite.TFLiteConverter.from_saved_model('/drive/My Drive/FSD_modelV09A.h5') tflite_model = converter.convert() open(&quot;/drive/My Drive/FSD_modelV09A.tflite&quot;, &quot;wb&quot;).write(tflite_model) 

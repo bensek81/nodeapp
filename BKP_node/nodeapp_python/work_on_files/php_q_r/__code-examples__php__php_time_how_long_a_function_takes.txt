@@ -1,0 +1,2 @@
+__code-examples__php__php_time_how_long_a_function_takes__?
+&lt;?php $startTime = microtime(true);  /*stuff is going on*/  echo &quot;Elapsed time is: &quot;. (microtime(true) - $startTime) .&quot; seconds&quot;;

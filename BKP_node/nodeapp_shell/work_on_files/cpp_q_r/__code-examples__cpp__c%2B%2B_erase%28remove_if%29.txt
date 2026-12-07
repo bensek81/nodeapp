@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_erase%28remove_if%29__?
+class Anything{ public:	int func() };  list&lt;Anything&gt; lst = &lt;some_elements&gt;;  //removes every element in list that returned true in line 9 lst.erase(std::remove_if(lst.begin(), lst.end(),                        [&amp;](const Anything lst)-&gt; bool                        { return lst.func() == something; }), //any condition         lst.end());

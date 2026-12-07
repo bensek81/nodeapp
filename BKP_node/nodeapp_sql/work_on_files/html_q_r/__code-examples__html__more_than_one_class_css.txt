@@ -1,0 +1,5 @@
+__code-examples__html__more_than_one_class_css__?
+If you want two classes on one element, do it this way: 	&lt;div class=&quot;social first&quot;&gt;&lt;/div&gt;  Reference it in css like so: 	.social.first {}
+To specify multiple classes, separate the class names with a space, e.g. &lt;span class=&quot;classA classB&quot;&gt;. This allows you to combine several CSS classes for one HTML element.
+&lt;!-- You can use multiple classes per element if you simply put spaces between the names: --&gt;  &lt;div class=&quot;c1 c2&quot;&gt; This div has two classes &lt;/div&gt;
+&lt;div class=&quot;a-class another-class&quot;&gt;&lt;/div&gt;

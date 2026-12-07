@@ -1,0 +1,2 @@
+__code-examples__javascript__js_localstorage_boolean__?
+let storeMe = {   myBool: true }  localStorage.setItem('test', JSON.stringify(storeMe)) let result = JSON.parse(localStorage.getItem('test'))  

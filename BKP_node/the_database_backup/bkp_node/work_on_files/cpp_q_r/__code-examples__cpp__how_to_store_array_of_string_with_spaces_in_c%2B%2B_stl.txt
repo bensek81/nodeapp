@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_store_array_of_string_with_spaces_in_c%2B%2B_stl__?
+#include &lt;iostream&gt; #include &lt;string&gt;  using namespace std;  int main() { string input; getline(cin, input);  cout &lt;&lt; &quot;You entered: &quot; &lt;&lt; input &lt;&lt; endl; } 

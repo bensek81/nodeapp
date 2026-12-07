@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_check_if_not_null__?
+SELECT *  FROM table  WHERE YourColumn IS NOT NULL;
+IFNULL(MAX(EMAIL), &quot;example@google.com&quot;) as email

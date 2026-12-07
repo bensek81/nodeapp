@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_count_elements_in_json_object__?
+  var myObject = {'name':'Sherlock', 'address':'221b Bakerstreet','city': 'London'}    var count = Object.keys(myObject).length;   console.log(count);

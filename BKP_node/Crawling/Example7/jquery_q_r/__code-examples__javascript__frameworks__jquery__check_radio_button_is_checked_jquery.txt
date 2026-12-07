@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__check_radio_button_is_checked_jquery__?
+// jQuery version 1.6 or above use:  
+$("#myRadioID").prop("checked", true);
+ 
+//jQuery versions below 1.6 use:
+$("#myRadioID").attr('checked', 'checked');__code-examples__javascript__frameworks__jquery__check_radio_button_is_checked_jquery__?
+$('input:radio[name="postage"]').change(function(){
+
+        if ($(this).val() == 'Yes') {
+            //true
+        }
+        else {
+            //false
+        }
+    });__code-examples__javascript__frameworks__jquery__check_radio_button_is_checked_jquery__?
+$(document).ready(function(){
+  $('#submit_button').click(function() {
+    if (!$("input[name='name']:checked").val()) {
+       alert('Nothing is checked!');
+        return false;
+    }
+    else {
+      alert('One of the radio buttons is checked!');
+    }
+  });
+});

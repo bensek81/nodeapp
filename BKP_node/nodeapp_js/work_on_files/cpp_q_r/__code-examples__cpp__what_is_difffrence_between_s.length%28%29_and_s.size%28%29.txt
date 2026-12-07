@@ -1,0 +1,2 @@
+__code-examples__cpp__what_is_difffrence_between_s.length%28%29_and_s.size%28%29__?
+The size() function is consistent with other STL containers  (like vector, map, etc.) and length() is consistent with most  peoples intuitive notion of character strings like a word, sentence or paragraph. We say a paragraph'ss length not its size, so length()  is to make things more readable.

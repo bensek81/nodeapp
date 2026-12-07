@@ -1,0 +1,7 @@
+__code-examples__javascript__array_remove_element_js__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;];  var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index  //remove car from the colors array  colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]
+let value = 3  let arr = [1, 2, 3, 4, 5, 3]  arr = arr.filter(item =&gt; item !== value)  console.log(arr) // [ 1, 2, 4, 5 ]
+var myArray = [&quot;Sunday&quot;, &quot;Monday&quot;, &quot;Tuesday&quot;, &quot;Wednesday&quot;, &quot;Thursday&quot;, &quot;Friday&quot;, &quot;Saturday&quot;];  //removing element using splice method --  //arr.splice(index of the item to be removed, number of elements to be removed) //Here lets remove Sunday -- index 0 and Monday -- index 1   myArray.splice(0,2)  //using filter method let itemToBeRemoved = [&quot;Sunday&quot;, &quot;Monday&quot;] var filteredArray = myArray.filter(item =&gt; !itemToBeRemoved.includes(item))
+const cars = ['farrari', 'Ice Cream'/* It is not an car */, 'tata', 'BMW']  //to remove a specific element cars.splice(colors.indexOf('Ice Cream'), 1);  //to remove the last element cars.pop();
+let originalArray = [1, 2, 3, 4, 5];  let filteredArray = originalArray.filter((value, index) =&gt; index !== 2);
+// remove element at certain index without changing original let arr = [0,1,2,3,4,5] let newArr = [...arr] newArr.splice(1,1)//remove 1 element from index 1 console.log(arr) // [0,1,2,3,4,5] console.log(newArr)// [0,2,3,4,5]

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__configuration_file_must_specify_a_supported_nodejs10_version_that_is_compatible_with_the_runtime_specified_in_the_deployment.__?
+Add this to package.json:
+"engines": {
+    "node": ">=10.0"
+  }

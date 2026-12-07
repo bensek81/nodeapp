@@ -1,0 +1,4 @@
+__code-examples__css__CSS_Global_variables__?
+:root {   --main-bg-color: coral; }  #div1 {   background-color: var(--main-bg-color); }  #div2 {   background-color: var(--main-bg-color); }
+:root { 	--global--color-primary: #28303d; }  a { 	color: var(--global--color-primary); }  .social-icons a { 	background: var(--global--color-primary); }
+/* &quot;css variables&quot; */ /* not for ie but good for Edge and other browser :D */  /*  By declaring a custom property on the :root pseudo-class  and using it where needed throughout the document */ :root {   --primary-bg: #8a2be2;   --btn-font-size: 18px;   --btn-padding: 10px 15px; }  .btn-primary {   background-color: var(--primary);   font-size: var(--btn-font-size);   padding: var(--btn-padding);   color: #E2E2E2; }

@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_object_from_array_by_property__?
+$new_array = []; foreach ($myarray as $key =&gt; $value) {     if ($value-&gt;catid == 29) {         $new_array[] = $value;         unset($myarray[$key]);             } } 

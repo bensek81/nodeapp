@@ -1,0 +1,4 @@
+__code-examples__php__foreign_id_laravel_migration__?
+$table-&gt;unsignedBigInteger('user_id'); $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users')-&gt;onDelete('cascade');
+$table-&gt;foreign('column_name')-&gt;references('id')-&gt;on('table_name')-&gt;onDelete('cascade');
+$table-&gt;foreignId('post_id')                 -&gt;constrained()                 -&gt;onUpdate('cascade')                 -&gt;onDelete('cascade');

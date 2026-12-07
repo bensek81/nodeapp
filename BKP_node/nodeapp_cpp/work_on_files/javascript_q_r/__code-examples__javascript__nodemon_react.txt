@@ -1,0 +1,6 @@
+__code-examples__javascript__nodemon_react__?
+npm install nodemon   in your package.json add in the scripts  &quot;command&quot;:&quot;nodemon mainfile.js&quot;  eg {   &quot;name&quot;: &quot;abc&quot;,   &quot;version&quot;: &quot;0.0.1&quot;,   &quot;description&quot;: &quot;my server&quot;,   &quot;scripts&quot;: {     &quot;start&quot;: &quot;nodemon my_file.js&quot;   },   &quot;devDependencies&quot;: {     &quot;nodemon&quot;: &quot;~1.3.8&quot;,   },   &quot;dependencies&quot;: {    } } 
+npm install nodemon --save-dev
+npm&nbsp;install&nbsp;-g&nbsp;nodemon
+npm install -g nodemon
+nodemon --exec npm run dev:test

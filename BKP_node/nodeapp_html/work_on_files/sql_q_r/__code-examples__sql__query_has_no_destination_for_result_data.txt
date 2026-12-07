@@ -1,0 +1,2 @@
+__code-examples__sql__query_has_no_destination_for_result_data__?
+/* you cannot junt do the select, you're supposed to use it in the return as the code below */  CREATE OR REPLACE FUNCTION fun() RETURNS text AS $$ BEGIN     --- ....     RETURN(SELECT dblink_disconnect()); END $$ LANGUAGE plpgsql;

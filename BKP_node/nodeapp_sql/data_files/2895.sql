@@ -1,0 +1,22 @@
+2895
+
+Tue Oct 12 2021 10:58:29 GMT+0100 (GMT+01:00)
+
+ oracle running queries
+
+SELECT
+  s.SID,
+  s.USERNAME,
+  sql.OPTIMIZER_MODE,
+  sql.CPU_TIME,
+  sql.ELAPSED_TIME,
+  sql.SQL_TEXT,
+  s.SERIAL #
+FROM
+  V $ SQLAREA sql,
+  V $ SESSION s
+WHERE
+  s.SQL_HASH_VALUE = sql.HASH_VALUE
+  AND s.SQL_ADDRESS = sql.ADDRESS
+  AND s.USERNAME IS NOT NULL;
+

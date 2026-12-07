@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__get_image_url_in_react_input_file_or_preview_form_image__?
+getInitialState: function(){
+  return{file: []}
+}
+
+_onChange: (event)=>{
+    this.setState({
+        imgs: event.target.files
+    })
+},
+
+render: function(){
+ return(
+  <div>
+    <form>
+      <input 
+        ref="file" 
+        type="file" 
+        name="user[image]" 
+        multiple="true"
+        onChange={this._onChange}/>
+    </form>
+
+    {/* Display all selected images. */}        
+    {this.state.imgs && [...this.state.imgs].map((file)=>(
+       <img src={URL.createObjectURL(file)} />
+    ))}
+
+  </div>
+ )
+}

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_default_timestamp_value_to_be_current_timestamp__?
+CURRENT_TIMESTAMP  You can use two timestamp in one table. For default, use DEFAULT field first  and then the rest timestamp fields.  Below query should work.  CREATE TABLE myTable  (  id INT,  date_registered TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,   date_validated TIMESTAMP );

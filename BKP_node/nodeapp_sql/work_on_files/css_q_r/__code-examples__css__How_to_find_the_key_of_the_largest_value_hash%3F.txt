@@ -1,0 +1,2 @@
+__code-examples__css__How_to_find_the_key_of_the_largest_value_hash%3F__?
+# short version hash.key(hash.values.max)  # longer more flexable version:  puts hash.max_by(&amp;:last).first  #without the .first you get the key and the value pair as array

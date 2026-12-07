@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_timestamp_to_date__?
+ DATE_FORMAT(FROM_UNIXTIME(`timestamp`), '%Y-%m-%d') AS 'send_date',  %H:%i:%s
+-- Use the FROM_UNIXTIME() function in MySQL select from_unixtime(timestamp) from my_tbl;
+INSERT INTO ... VALUES ('YYYY-MM-DD HH:MM:SS');

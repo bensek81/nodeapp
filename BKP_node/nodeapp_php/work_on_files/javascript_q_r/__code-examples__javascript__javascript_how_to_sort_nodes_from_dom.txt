@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_how_to_sort_nodes_from_dom__?
+var list = document.getElementById('list');  [...list.children]   .sort( (a, b) =&gt; a.getAttribute('data-date') - b.getAttribute('data-date'))   .forEach( node =&gt; list.appendChild(node));

@@ -1,0 +1,2 @@
+__code-examples__java__java_get_distinct_values_from_list__?
+List&lt;String&gt; distinctElements = list.stream()                         .distinct()                         .collect(Collectors.toList());

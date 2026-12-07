@@ -1,0 +1,3 @@
+__code-examples__sql__this_month_mysql_where__?
+SELECT * FROM table  WHERE MONTH(`columnName`) = MONTH(CURRENT_DATE());
+SELECT MONTH(&quot;2017-06-15&quot;);

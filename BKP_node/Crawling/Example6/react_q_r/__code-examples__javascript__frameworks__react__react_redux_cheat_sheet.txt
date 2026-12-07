@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+// Dispatches an action; this changes the state
+store.dispatch({ type: 'INCREMENT' })
+store.dispatch({ type: 'DECREMENT' })
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+// Reducer
+function counter (state = { value: 0 }, action) {
+  switch (action.type) {
+  case 'INCREMENT':
+    return { value: state.value + 1 }
+  case 'DECREMENT':
+    return { value: state.value - 1 }
+  default:
+    return state
+  }
+}
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+let store = createStore(counter)
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+// Gets the current state
+store.getState()
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+import { createStore } from 'redux'
+__code-examples__javascript__frameworks__react__react_redux_cheat_sheet__?
+// Optional - you can pass `initialState` as a second arg
+let store = createStore(counter, { value: 0 })

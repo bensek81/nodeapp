@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_dynamically_show_image_from_local_storage_in_react_native__?
+// our data // we need to require all images,  // so that React Native knows about them statically const items = [     {         id: '001',         image: require('../images/001.jpeg'),     },     {         id: '002',         image: require('../images/002.jpeg'),     }, ];  // render items.map( (item) =&gt;      &lt;Image key={item.id} source={item.image} /&gt; ) 

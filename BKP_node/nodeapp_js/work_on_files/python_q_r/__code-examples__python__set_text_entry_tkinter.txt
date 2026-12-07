@@ -1,0 +1,2 @@
+__code-examples__python__set_text_entry_tkinter__?
+ pythonCopyimport tkinter as tk root = tk.Tk() root.geometry(&quot;400x50&quot;)  def setTextInput(text):     textExample.delete(0,&quot;end&quot;)     textExample.insert(0, text)  textExample = tk.Entry(root) textExample.pack()  btnSet = tk.Button(root, height=1, width=10, text=&quot;Set&quot;,                      command=lambda:setTextInput(&quot;new content&quot;)) btnSet.pack()  root.mainloop()

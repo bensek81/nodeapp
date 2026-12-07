@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_set_value_select2__?
+$('#sel_users').select2().trigger('change');  $(document).ready(function(){    // Initialize Select2   $('#sel_users').select2();    // Set option selected onchange   $('#user_selected').change(function(){     var value = $(this).val();      // Set selected      $('#sel_users').val(value);     $('#sel_users').select2().trigger('change');    }); });

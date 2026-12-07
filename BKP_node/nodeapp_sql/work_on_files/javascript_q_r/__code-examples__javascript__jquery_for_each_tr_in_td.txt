@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_for_each_tr_in_td__?
+// tr is the jquery object $(tr).find('td').each (function (index, td) {   console.log(td) });  // for each tr get each td  $('#tableContent tr').each(function(index, tr) {   $(tr).find('td').each (function (index, td) {     console.log(td)   }); });

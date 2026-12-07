@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_how_to_check_if_ifle_is_opened__?
+ifstream file; file.open(argv[1]); if (!file.is_open()) {    cerr &lt;&lt; &quot;File did not open&quot;;   exit(1);  }

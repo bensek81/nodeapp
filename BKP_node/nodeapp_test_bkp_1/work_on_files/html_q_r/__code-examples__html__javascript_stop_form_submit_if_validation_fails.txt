@@ -1,0 +1,2 @@
+__code-examples__html__javascript_stop_form_submit_if_validation_fails__?
+&lt;form onsubmit = &quot;event.preventDefault(); myValidation();&quot;&gt;  &lt;script&gt;   function myValidation() {    if(check if your conditions are not satisfying)    {       alert(&quot;Oops! Validation failed!&quot;);       returnToPreviousPage();       return false;    }    alert(&quot;Validations successful!&quot;);    return true; }   &lt;/script&gt;

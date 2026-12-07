@@ -1,0 +1,2 @@
+__code-examples__css__adjust_font_size_according_container_width__?
+/**  * You can automatically increase or decrease   * the font size of the text in an element using CSS  */ &lt;p&gt; Some text to automatically Adjust&lt;/p&gt;  &lt;style&gt;  p {   font-size: 16px; /* The font size if container is too small */   font-size: 5vw; /* Font size adjustment in percent, if the container is larger and there is more room */ }  &lt;/style&gt;

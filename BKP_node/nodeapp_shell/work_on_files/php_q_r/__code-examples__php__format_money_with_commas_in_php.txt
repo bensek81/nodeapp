@@ -1,0 +1,2 @@
+__code-examples__php__format_money_with_commas_in_php__?
+&lt;?php function CurrencyFormat($number) {    $decimalplaces = 2;    $decimalcharacter = '.';    $thousandseparater = ',';    return number_format($number,$decimalplaces,$decimalcharacter,$thousandseparater); } ?&gt;  

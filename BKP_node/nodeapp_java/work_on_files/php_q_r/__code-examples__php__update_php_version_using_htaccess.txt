@@ -1,0 +1,3 @@
+__code-examples__php__update_php_version_using_htaccess__?
+# php -- BEGIN cPanel-generated handler, do not edit # Set the &ldquo;ea-php74&rdquo; package as the default &ldquo;PHP&rdquo; programming language. &lt;IfModule mime_module&gt;   AddHandler application/x-httpd-ea-php74 .php .php7 .phtml &lt;/IfModule&gt; # php -- END cPanel-generated handler, do not edit
+AddHandler application/x-httpd-php54 .php AddHandler application/x-httpd-php7 .php AddHandler application/x-httpd-php71 .php

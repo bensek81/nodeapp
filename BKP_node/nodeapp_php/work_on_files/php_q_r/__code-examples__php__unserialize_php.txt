@@ -1,0 +1,2 @@
+__code-examples__php__unserialize_php__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;?php $data = serialize(array(&quot;Red&quot;, &quot;Green&quot;, &quot;Blue&quot;)); echo $data . &quot;&lt;br&gt;&quot;;  $test = unserialize($data); var_dump($test); ?&gt;  &lt;/body&gt; &lt;/html&gt; 

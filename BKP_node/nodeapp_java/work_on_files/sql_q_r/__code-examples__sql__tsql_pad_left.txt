@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_pad_left__?
+declare @T table(id int) insert into @T values (1), (2), (12), (123), (1234)  select right('0000'+convert(varchar(4), id), 4) from @T

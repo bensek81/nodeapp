@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__Reached_heap_limit_Allocation_failed_-_JavaScript_heap_out_of_memory_nodejs__?
+create swap memory
+
+https://aws.amazon.com/premiumsupport/knowledge-center/ec2-memory-swap-file/
+
+After that set the environment variable
+
+export NODE_OPTIONS=--max_old_space_size=4096

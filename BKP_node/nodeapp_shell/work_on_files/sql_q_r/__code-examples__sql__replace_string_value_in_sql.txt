@@ -1,0 +1,3 @@
+__code-examples__sql__replace_string_value_in_sql__?
+UPDATE employees  SET      phone_number = REPLACE(phone_number, '.', '-');
+UPDATE tableName  SET  fieldName = REPLACE(fieldName, 'fromStringValue', 'toStringValue');

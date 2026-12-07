@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_brew_install_mongodb__?
+#Step 1 $ brew tap mongodb/brew  #Step 2 to install latest community version $ brew install mongodb-community
+brew services start mongodb-community@4.4 
+//Starts Mongdb server @ mongodb://127.0.0.1:27017/ brew services start mongodb-community@4.2 mongod --config /usr/local/etc/mongod.conf --fork ps aux | grep -v grep | grep mongod mongo

@@ -1,0 +1,3 @@
+__code-examples__javascript__cypress_support_ability_to_set_viewport_in_%60before%60__?
+// pass viewport in cmd, this will over ride settings in cypress.json  &quot;script_name&quot;: &quot;./node_modules/.bin/cypress run --browser chrome --config viewportWidth=414,viewportHeight=896 --spec 'cypress/integration/file_name.js'&quot;       
+//add this in cypress.json {     &quot;viewportWidth&quot;: 1280,   &quot;viewportHeight&quot;: 720 }

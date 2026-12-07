@@ -1,0 +1,7 @@
+__code-examples__python__find_common_elements_in_two_lists_python__?
+list1 = [1,2,3,4,5,6] list2 = [3, 5, 7, 9] list(set(list1).intersection(list2))
+list1 = ['little','blue','widget'] list2 = ['there','is','a','little','blue','cup','on','the','table']  list3 = set(list1)&amp;set(list2)  list4 = sorted(list3, key = lambda k : list1.index(k))
+len([x for x in list1 if x in list2])
+# using numpy import numpy as np a = np.array([1,2,3,2,3,4,3,4,5,6]) b = np.array([7,2,10,2,7,4,9,4,9,8]) # using intersect1d print(np.intersect1d(a,b)) # output # [2 4]
+x = {2, 3, 5, 6} y = {1, 2, 3, 4}  z = x.intersection(y) 
+&gt;&gt;&gt; p = [[1,2,3], [1,9,9], [1,2,4]] &gt;&gt;&gt; set.intersection(*map(set, p)) set([1]) &gt;&gt;&gt; ip = iter(p) &gt;&gt;&gt; s = set(next(ip)) &gt;&gt;&gt; s.intersection(*ip) set([1]) 

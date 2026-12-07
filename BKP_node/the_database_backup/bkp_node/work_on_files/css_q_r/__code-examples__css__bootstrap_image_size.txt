@@ -1,0 +1,7 @@
+__code-examples__css__bootstrap_image_size__?
+&lt;img src=&quot;...&quot; class=&quot;img-responsive&quot;&gt;
+&lt;div class=&quot;w-25 p-3&quot; style=&quot;background-color: #eee;&quot;&gt;Width 25%&lt;/div&gt; &lt;div class=&quot;w-50 p-3&quot; style=&quot;background-color: #eee;&quot;&gt;Width 50%&lt;/div&gt; &lt;div class=&quot;w-75 p-3&quot; style=&quot;background-color: #eee;&quot;&gt;Width 75%&lt;/div&gt; &lt;div class=&quot;w-100 p-3&quot; style=&quot;background-color: #eee;&quot;&gt;Width 100%&lt;/div&gt;
+&lt;img src=&quot;...&quot; alt=&quot;...&quot; class=&quot;img-thumbnail&quot;&gt;
+you have to set the width of image to 100%, for that you can use Bootstrap class &quot;w-100&quot;. keep in mind that &quot;container-fluid&quot; and &quot;col-12&quot; class sets left and right padding to 15px and &quot;row&quot; class sets left and right margin to &quot;-15px&quot; by default. make sure to set them to 0.
+.food1 img {     width:100%;     height: 230px; }
+.top1 {     height:390px;     background-color:#FFFFFF;     margin-top:10px;     overflow: hidden; }  .top1 img {     height:100%; }

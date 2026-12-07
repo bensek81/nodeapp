@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_aws_s3_bucket_delete_item__?
+var params = {  Bucket: 'your bucket', Key: 'your object' };
+
+s3.deleteObject(params, function(err, data) {
+  if (err) console.log(err, err.stack);  // error
+  else     console.log();                 // deleted
+});

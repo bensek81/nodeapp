@@ -1,0 +1,2 @@
+__code-examples__sql__create_user_mysql_debian_10__?
+mysql -u root -p --enter password-- CREATE USER 'user'@'localhost' IDENTIFIED BY 'password'; CREATE DATABASE `myDB`; GRANT ALL PRIVILEGES ON myDB . * TO 'user'@'localhost'; FLUSH PRIVILEGES;

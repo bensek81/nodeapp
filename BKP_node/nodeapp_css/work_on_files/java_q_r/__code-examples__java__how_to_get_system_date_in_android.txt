@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_system_date_in_android__?
+String date = new SimpleDateFormat(&quot;yyyy-MM-dd&quot;, Locale.getDefault()).format(new Date());

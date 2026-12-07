@@ -1,0 +1,5 @@
+__code-examples__css__dark_mode_css__?
+@media (prefers-color-scheme: dark) {  }
+body {   background-color: black;   color: white; }  @media screen and (prefers-color-scheme: light) {   body {     background-color: white;     color: black;   } }
+@media (prefers-color-scheme: dark) {   body {     background-color: black;     color: white;   } }
+@media (prefers-color-scheme: dark) { ... }

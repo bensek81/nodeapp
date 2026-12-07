@@ -1,0 +1,2 @@
+__code-examples__php__php_execute_a_background_process__?
+exec(sprintf(&quot;%s &gt; %s 2&gt;&amp;1 &amp; echo $! &gt;&gt; %s&quot;, $cmd, $outputfile, $pidfile));

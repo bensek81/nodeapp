@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_range_of_dates_in_between_two_dates_unsing_python__?
+ sdate = date(2008, 8, 15)   # start date edate = date(2008, 9, 15)   # end date  delta = edate - sdate       # as timedelta  for i in range(delta.days + 1):     day = sdate + timedelta(days=i)     print(day)

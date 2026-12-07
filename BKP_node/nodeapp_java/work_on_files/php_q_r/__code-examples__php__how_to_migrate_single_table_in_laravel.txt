@@ -1,0 +1,3 @@
+__code-examples__php__how_to_migrate_single_table_in_laravel__?
+php artisan migrate --path=/database/migrations/2020_04_10_130703_create_test_table.php
+php artisan migrate:refresh --path=/database/migrations/fileName.php

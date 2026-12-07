@@ -1,0 +1,7 @@
+__code-examples__cpp__create_array_c%2B%2B__?
+#include &lt;iostream&gt; using std::cout;  int a[] = { 1, 2, 3, 4, 5 }; int counta()   {   return sizeof( a ) / sizeof( a[ 0 ] );  // works, since a[] is an array   }  int countb( int b[] )   {   return sizeof( b ) / sizeof( b[ 0 ] );  // fails, since b[] is a pointer   }
+int foo [] = { 16, 2, 77, 40, 12071 };
+int foo [5];
+void initarr(int arrgender[TOT_MALE][TOT_FEMALE])   {       for(int a =0; a &lt; TOT_MALE;a++)       {           for(int b = 0; b &lt; TOT_FEMALE;b++)           {               arrgender[a][b] = 0;           }       }
+int arr[3] = {1, 5, 4};
+int foo[5] = {0};

@@ -1,0 +1,2 @@
+__code-examples__python__sorting_rows_and_columns_in_pandas__?
+df.sort_values(by=&quot;ColumnName&quot;, axis=0, ascending=False, inplace=False, kind='quicksort') #axis 0 is rows and axis 1 is columns. For axis 0 by needs to contain column name  

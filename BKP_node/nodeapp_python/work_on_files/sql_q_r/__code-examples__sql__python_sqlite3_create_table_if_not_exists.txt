@@ -1,0 +1,4 @@
+__code-examples__sql__python_sqlite3_create_table_if_not_exists__?
+CREATE TABLE IF NOT EXISTS some_table (id INTEGER PRIMARY KEY AUTOINCREMENT, ...); 
+CREATE TABLE IF NOT EXISTS [schema_name].table_name (...);
+CREATE TABLE IF NOT EXISTS some_table (id INTEGER PRIMARY KEY AUTOINCREMENT, ...);

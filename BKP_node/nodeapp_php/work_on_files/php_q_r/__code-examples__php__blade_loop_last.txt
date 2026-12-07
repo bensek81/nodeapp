@@ -1,0 +1,2 @@
+__code-examples__php__blade_loop_last__?
+$loop-&gt;last  @foreach ($colors as $k =&gt; $v)      @if($loop-&gt;last)          // at last loop, code here      @endif @endforeach 

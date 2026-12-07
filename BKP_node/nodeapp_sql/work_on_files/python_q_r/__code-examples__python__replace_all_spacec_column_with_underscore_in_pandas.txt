@@ -1,0 +1,2 @@
+__code-examples__python__replace_all_spacec_column_with_underscore_in_pandas__?
+import pandas as pd   # remove spaces in columns name df.columns = df.columns.str.replace(' ','_')

@@ -1,0 +1,5 @@
+__code-examples__css__linking_in_css__?
+a:hover {   text-decoration: underline; }
+&lt;html&gt;   &lt;head&gt;     &lt;title&gt;CSS Styling&lt;/title&gt;     &lt;!-- `./` because the file is in the same directory as the HTML file --&gt;     &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;./styles.css&quot; /&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;h1&gt;CSS Styling&lt;/h1&gt;   &lt;/body&gt; &lt;/html&gt; 
+/*a normal, unvisited link*/ a:link{ 	color: green; } /*a link the user has visited*/ a:visited{ 	color: purple; } /*a link when the user mouses over it*/ a:hover{ 	color: yellow; } /*a link the moment it is clicked*/ a:active{ 	color: brown; }
+&lt;p&gt;&lt;a href&gt;.css&lt;/a&gt;&lt;/p&gt;

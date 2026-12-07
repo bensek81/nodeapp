@@ -1,0 +1,4 @@
+__code-examples__php__insert_multiple_rows_laravel__?
+$array = [      ['value' =&gt; &quot;value1&quot;, 'status_id' =&gt; 1],      ['value' =&gt; &quot;value2&quot;, 'status_id' =&gt; 2] ];  ModelName::insert($array); // or DB::table('table_name')-&gt;insert($array);
+$data = [     ['user_id'=&gt;'Coder 1', 'subject_id'=&gt; 4096],     ['user_id'=&gt;'Coder 2', 'subject_id'=&gt; 2048],     //... ];  Model::insert($data); // Eloquent approach DB::table('table')-&gt;insert($data); // Query Builder approach 
+/* It is really easy to do a bulk insert in Laravel with or without the query builder. You can use the following official approach. */   Entity::upsert([     ['name' =&gt; 'Pierre Yem Mback', 'city' =&gt; 'Eseka', 'salary' =&gt; 10000000],     ['name' =&gt; 'Dial rock 360', 'city' =&gt; 'Yaounde', 'salary' =&gt; 20000000],     ['name' =&gt; 'Ndibou La Menace', 'city' =&gt; 'Dakar', 'salary' =&gt; 40000000] ], ['name', 'city'], ['salary']);

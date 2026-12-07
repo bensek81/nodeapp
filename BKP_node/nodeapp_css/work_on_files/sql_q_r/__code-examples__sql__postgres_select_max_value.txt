@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_select_max_value__?
+SELECT * FROM payment WHERE amount = (  	SELECT   	   MAX(amount) 	FROM 	   payment );

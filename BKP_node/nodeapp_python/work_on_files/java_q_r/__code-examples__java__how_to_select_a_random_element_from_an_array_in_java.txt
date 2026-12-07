@@ -1,0 +1,2 @@
+__code-examples__java__how_to_select_a_random_element_from_an_array_in_java__?
+import java.util.Random;  public class RandomStringFromArray {       	public static void main(String[] args)         {               	String[] arr={&quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;};       	Random r=new Random();               	int randomNumber=r.nextInt(arr.length);       	System.out.println(arr[randomNumber]);     } }

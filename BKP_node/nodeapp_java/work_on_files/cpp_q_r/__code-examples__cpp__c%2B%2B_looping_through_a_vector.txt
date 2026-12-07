@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_looping_through_a_vector__?
+vector&lt;int&gt; vi; ... for(int i : vi)    cout &lt;&lt; &quot;i = &quot; &lt;&lt; i &lt;&lt; endl;
+for(std::vector&lt;T&gt;::size_type i = 0; i != v.size(); i++) {     v[i].doSomething(); }

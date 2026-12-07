@@ -1,0 +1,2 @@
+__code-examples__sql__ValueError%3A_A_string_literal_cannot_contain_NUL_%280x00%29_characters.__?
+s.decode(&quot;utf-8&quot;, errors=&quot;replace&quot;).replace(&quot;\x00&quot;, &quot;\uFFFD&quot;) 

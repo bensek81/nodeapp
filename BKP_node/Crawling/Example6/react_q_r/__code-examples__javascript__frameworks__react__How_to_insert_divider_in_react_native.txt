@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__How_to_insert_divider_in_react_native__?
+import { Divider } from 'react-native-elements';
+<Divider orientation="horizontal" />;
+<Divider orientation="vertical" width={5} />;
+<Divider inset={true} insetType="middle" />;
+<Divider  orientation="horizontal"  subHeader="Test"  subHeaderStyle={{ color: 'blue' }}/>;

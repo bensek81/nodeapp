@@ -1,0 +1,2 @@
+__code-examples__python__access_the_value_in_settings_django__?
+#settings.py  EMAIL_PASS = &quot;FOO&quot;  # in any file  from django.conf import settings  email_password = settings.EMAIL_PASS #to access that variable.

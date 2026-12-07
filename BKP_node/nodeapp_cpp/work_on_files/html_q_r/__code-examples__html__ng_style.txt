@@ -1,0 +1,6 @@
+__code-examples__html__ng_style__?
+&lt;div [ngStyle]=&quot;{'background-color':person.country === 'UK' ? 'green' : 'red' }&quot;&gt;&lt;/&lt;div&gt;
+&lt;some-element [ngStyle]=&quot;{'max-width.px': widthExp}&quot;&gt;...&lt;/some-element&gt; 
+               content_copy              &lt;some-element [ngStyle]=&quot;{'max-width.px': widthExp}&quot;&gt;...&lt;/some-element&gt;     
+&lt;!-- for dynamic content in components --&gt;  &lt;ng-content&gt;&lt;/ng-content&gt; &lt;!-- in app-component template --&gt;  &lt;app-component&gt;   &lt;!-- insert html here --&gt; &lt;/app-component&gt; 
+&lt;input type=&quot;button&quot; value=&quot;set color&quot; ng-click=&quot;myStyle={color:'red'}&quot;&gt; &lt;input type=&quot;button&quot; value=&quot;set background&quot; ng-click=&quot;myStyle={'background-color':'blue'}&quot;&gt; &lt;input type=&quot;button&quot; value=&quot;clear&quot; ng-click=&quot;myStyle={}&quot;&gt; &lt;br/&gt; &lt;span ng-style=&quot;myStyle&quot;&gt;Sample Text&lt;/span&gt; &lt;pre&gt;myStyle={{myStyle}}&lt;/pre&gt;

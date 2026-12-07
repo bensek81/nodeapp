@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_add_more_columns_to_a_table_in_mysql__?
+                                CREATE TABLE IF NOT EXISTS vendors (     id INT AUTO_INCREMENT PRIMARY KEY,     name VARCHAR(255) ); ALTER TABLE vendors ADD COLUMN phone VARCHAR(15) AFTER name;

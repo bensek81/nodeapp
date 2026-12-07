@@ -1,0 +1,2 @@
+__code-examples__php__extract_all_arrays_from_sql_response_in_php__?
+$response = mysqli_query($db_connection, $querry); foreach($response as $result){   print_r($result); }

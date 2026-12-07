@@ -1,0 +1,2 @@
+__code-examples__cpp__gray_c%2B%2B__?
+	vector &lt;string&gt; a;     a={&quot;0&quot;,&quot;1&quot;};     int i, j;     for (i = 2; i &lt; (1&lt;&lt;n); i = i&lt;&lt;1)     {         for (j = i-1 ; j &gt;= 0 ; j--)             a.push_back(a[j]);         for (j = 0 ; j &lt; i ; j++)             a[j] = &quot;0&quot; + a[j];         for (j = i ; j &lt; 2*i ; j++)             a[j] = &quot;1&quot; + a[j];     }     for (i = 0 ; i &lt; a.size() ; i++ )         cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;

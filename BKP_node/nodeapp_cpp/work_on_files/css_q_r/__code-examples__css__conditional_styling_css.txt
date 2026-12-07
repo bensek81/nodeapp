@@ -1,0 +1,3 @@
+__code-examples__css__conditional_styling_css__?
+class App extends Component {   constructor() {     super()     this.state = { isRed: true }   }    render() {     const isRed = this.state.isRed      return &lt;p style={{ color: isRed ? 'red' : 'blue' }}&gt;Example Text&lt;/p&gt;   } }
+Not in the traditional sense, but you can use classes for this, if you have access to the HTML. Consider this:  &lt;p class=&quot;normal&quot;&gt;Text&lt;/p&gt;  &lt;p class=&quot;active&quot;&gt;Text&lt;/p&gt; and in your CSS file:  p.normal {   background-position : 150px 8px; } p.active {   background-position : 4px 8px; } That's the CSS way to do it.

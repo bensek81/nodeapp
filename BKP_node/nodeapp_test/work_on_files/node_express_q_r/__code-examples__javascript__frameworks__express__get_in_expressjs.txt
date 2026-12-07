@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__express__get_in_expressjs__?
+const express = require('express');
+const app = express();
+app.get('/', async (req, res)=>{
+  req.("request is sent");
+res.send("Message here...");
+})

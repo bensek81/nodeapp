@@ -1,0 +1,7 @@
+__code-examples__python__value_counts_pandas__?
+df = df.value_counts().rename_axis('unique_values').reset_index(name='counts') print (df)    unique_values  counts 0              2       3 1              1       2 
+&gt;&gt;&gt; index = pd.Index([3, 1, 2, 3, 4, np.nan]) &gt;&gt;&gt; index.value_counts() 3.0    2 4.0    1 2.0    1 1.0    1 dtype: int64 
+df.stack().value_counts()
+  df.letters.value_counts().sort_values().plot(kind = 'barh') 
+col-name.value_count()
+df.value_counts(normalize=True) 

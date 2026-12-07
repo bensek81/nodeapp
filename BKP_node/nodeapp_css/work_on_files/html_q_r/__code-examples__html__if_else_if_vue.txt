@@ -1,0 +1,4 @@
+__code-examples__html__if_else_if_vue__?
+&lt;div v-if=&quot;type === 'A'&quot;&gt;   A &lt;/div&gt; &lt;div v-else-if=&quot;type === 'B'&quot;&gt;   B &lt;/div&gt; &lt;div v-else-if=&quot;type === 'C'&quot;&gt;   C &lt;/div&gt; &lt;div v-else&gt;   Not A/B/C &lt;/div&gt;
+&lt;div v-if=&quot;type === 'A'&quot;&gt;   A &lt;/div&gt; &lt;div v-else-if=&quot;type === 'B'&quot;&gt;   B &lt;/div&gt; &lt;div v-else-if=&quot;type === 'C'&quot;&gt;   C &lt;/div&gt; &lt;div v-else&gt;   No A, B or C &lt;/div&gt;
+&lt;h1 v-if=&quot;variable&quot;&gt;Vue is awesome!&lt;/h1&gt;

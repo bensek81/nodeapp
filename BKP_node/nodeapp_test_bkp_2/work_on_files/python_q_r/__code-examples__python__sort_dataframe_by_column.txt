@@ -1,0 +1,7 @@
+__code-examples__python__sort_dataframe_by_column__?
+df.sort_values(by='col1', ascending=False)
+#Python, Pandas #Sorting dataframe df on the values of a column col1 #Temporary df.sort_values(by=[&quot;col1&quot;])   #Permanent df.sort_values(by=[&quot;col1&quot;], inplace = True)
+&gt;&gt;&gt; df.sort_values(by=['col1'])     col1 col2 col3 0   A    2    0 1   A    1    1 2   B    9    9 5   C    4    3 4   D    7    2 3   NaN  8    4 
+df = df.reindex(sorted(df.columns), axis=1) 
+DataFrame.sort_values(self, by, axis=0, ascending=True,                       inplace=False, kind='quicksort',                       na_position='last',                       ignore_index=False)  # Example df.sort_values(by=['ColToSortBy'])
+df.sort_values(by='col1', ascending=False, na_position='first', inplace=True)

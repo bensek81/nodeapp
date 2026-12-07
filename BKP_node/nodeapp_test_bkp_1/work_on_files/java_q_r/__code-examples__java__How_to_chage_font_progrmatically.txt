@@ -1,0 +1,2 @@
+__code-examples__java__How_to_chage_font_progrmatically__?
+TextView tv = (TextView) findViewById(R.id.appname); Typeface face = Typeface.createFromAsset(getAssets(),             &quot;fonts/epimodem.ttf&quot;); tv.setTypeface(face);

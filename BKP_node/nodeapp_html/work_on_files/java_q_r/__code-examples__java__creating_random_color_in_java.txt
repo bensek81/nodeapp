@@ -1,0 +1,2 @@
+__code-examples__java__creating_random_color_in_java__?
+Random rand = new Random();     // Java 'Color' class takes 3 floats, from 0 to 1.     float r = rand.nextFloat();     float g = rand.nextFloat();     float b = rand.nextFloat();     Color randomColor = new Color(r, g, b);

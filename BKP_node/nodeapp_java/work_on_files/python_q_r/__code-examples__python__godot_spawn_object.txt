@@ -1,0 +1,2 @@
+__code-examples__python__godot_spawn_object__?
+node = preload(&quot;res://node.tscn&quot;) #Whatever you want to spawn  func whatever(): 	nodeInstance = node.instance()     nodeInstance.position = Vector2(x, y)      add_child(nodeInstance) #Spawns wherever script is attatched.

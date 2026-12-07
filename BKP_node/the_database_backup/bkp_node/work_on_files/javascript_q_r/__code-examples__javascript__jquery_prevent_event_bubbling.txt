@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_prevent_event_bubbling__?
+$('myclass').bind('amodaldestroy'), function(event) {     ....does something....     event.stopPropagation(); }); 

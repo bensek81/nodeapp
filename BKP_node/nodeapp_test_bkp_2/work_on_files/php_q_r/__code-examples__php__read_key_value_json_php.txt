@@ -1,0 +1,2 @@
+__code-examples__php__read_key_value_json_php__?
+// json object.     $contents = '{&quot;firstName&quot;:&quot;John&quot;, &quot;lastName&quot;:&quot;Doe&quot;}';      // Option 1: through the use of an array.     $jsonArray = json_decode($contents,true);      $key = &quot;firstName&quot;;      $firstName = $jsonArray[$key];       // Option 2: through the use of an object.     $jsonObj = json_decode($contents);      $firstName = $jsonObj-&gt;$key; 

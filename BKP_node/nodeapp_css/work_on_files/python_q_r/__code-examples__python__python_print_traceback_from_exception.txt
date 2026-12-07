@@ -1,0 +1,4 @@
+__code-examples__python__python_print_traceback_from_exception__?
+import traceback  try:     do_stuff() except Exception as err:     print(err, traceback.format_exc()) 
+import traceback  try:     raise TypeError(&quot;Oups!&quot;) except Exception, err:     try:         raise TypeError(&quot;Again !?!&quot;)     except:         pass      traceback.print_exc()
+import traceback  try: #Error prone code 	x=1/0 except Exception as e:   	print(e) 	traceback.print_exc()

@@ -1,0 +1,4 @@
+__code-examples__shell__bash_loop_over_files_in_file__?
+#!/bin/bash for filename in /Data/*.txt; do     ... done
+# Basic syntax: for filename in `cat file_of_filenames.txt`; do 	echo $filename done  # This iterates through each of the filenames listed in the  #	file_of_filenames.txt # Note, the filenames should be separated by spaces or new-lines
+for i in *.java; do     [ -f &quot;$i&quot; ] || break     ... done 

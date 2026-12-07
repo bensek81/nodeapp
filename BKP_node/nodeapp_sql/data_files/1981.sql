@@ -1,0 +1,16 @@
+1981
+
+Tue Oct 12 2021 10:56:56 GMT+0100 (GMT+01:00)
+
+ mysql check auto increment value
+
+ALTER TABLE
+  users AUTO_INCREMENT = 1001;
+SELECT
+  AUTO_INCREMENT
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_SCHEMA = 'database_name'
+  AND TABLE_NAME = 'table_name';
+

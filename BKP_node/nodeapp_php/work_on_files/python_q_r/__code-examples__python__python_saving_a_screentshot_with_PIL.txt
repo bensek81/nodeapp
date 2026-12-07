@@ -1,0 +1,2 @@
+__code-examples__python__python_saving_a_screentshot_with_PIL__?
+#python 3 from PIL import ImageGrab  snapshot = ImageGrab.grab() save_path = &quot;C:\\Users\\YourUser\\Desktop\\MySnapshot.jpg&quot; #dont forget to write the name and the extension of the file in the end snapshot.save(save_path)

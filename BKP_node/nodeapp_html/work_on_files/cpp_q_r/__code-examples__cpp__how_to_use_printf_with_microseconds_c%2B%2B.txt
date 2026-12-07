@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_use_printf_with_microseconds_c%2B%2B__?
+template&lt;typename Rep, typename Ratio&gt; printf_dur( std::chrono::duration&lt; Rep, Ratio &gt; dur ) {     printf( &quot;%lld ticks of %lld/%lld == %.3fs&quot;,             (long long int) dur.count(),             (long long int) Ratio::num,             (long long int) Ratio::den,             ( (Ratio::num == 1LL)               ? (float) dur.count() / (float) Ratio::den               : (float) dur.count() * (float) Ratio::num             )          ); } 
+printf(&quot;%lld&quot;, static_cast&lt;long long int&gt; (d)); 
+ {    printf(&quot;%s&quot;, std::to_string(d).c_str() );  } 

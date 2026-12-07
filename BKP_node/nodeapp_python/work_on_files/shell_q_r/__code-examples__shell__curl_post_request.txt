@@ -1,0 +1,7 @@
+__code-examples__shell__curl_post_request__?
+curl -X POST -H &quot;Content-Type: application/json&quot; \  -d '{&quot;username&quot;:&quot;abc&quot;,&quot;password&quot;:&quot;abc&quot;}' \  https://api.example.com/v2/login 
+# dont forget the content type, else it will throw an error  curl -X POST -H &quot;Content-Type: application/json&quot; \  -d '{&quot;username&quot;:&quot;abc&quot;,&quot;password&quot;:&quot;abc&quot;}' \  https://api.example.com/v2/login
+curl&nbsp;-d&nbsp;&quot;user=user1&amp;pass=abcd&quot;&nbsp;-X&nbsp;POST&nbsp;https://example.com/login
+curl --data '' https://example.com/resource.cgi  curl -X POST https://example.com/resource.cgi  curl --request POST https://example.com/resource.cgi 
+curl --data &quot;param1=value1&amp;param2=value2&quot; https://example.com/post
+curl -d &quot;user=user1&amp;pass=abcd&quot; https://example.com/login

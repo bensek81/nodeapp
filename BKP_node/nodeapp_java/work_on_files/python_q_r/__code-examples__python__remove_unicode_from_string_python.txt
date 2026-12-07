@@ -1,0 +1,3 @@
+__code-examples__python__remove_unicode_from_string_python__?
+.encode(&quot;ascii&quot;, &quot;ignore&quot;)
+return ''.join([i if ord(i) &lt; 128 else ' ' for i in text])

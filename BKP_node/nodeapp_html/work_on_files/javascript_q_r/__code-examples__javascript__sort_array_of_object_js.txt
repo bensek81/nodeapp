@@ -1,0 +1,7 @@
+__code-examples__javascript__sort_array_of_object_js__?
+const books = [   {id: 1, name: 'The Lord of the Rings'},   {id: 2, name: 'A Tale of Two Cities'},   {id: 3, name: 'Don Quixote'},   {id: 4, name: 'The Hobbit'} ]  books.sort((a,b) =&gt; (a.name &gt; b.name) ? 1 : ((b.name &gt; a.name) ? -1 : 0));
+var array = [   {name: &quot;John&quot;, age: 34},   {name: &quot;Peter&quot;, age: 54},   {name: &quot;Jake&quot;, age: 25} ];  array.sort(function(a, b) {   return a.age - b.age; }); // Sort youngest first
+const list = [   { color: 'white', size: 'XXL' },   { color: 'red', size: 'XL' },   { color: 'black', size: 'M' } ]  var sortedArray = list.sort((a, b) =&gt; (a.color &gt; b.color) ? 1 : -1)  // Result: //sortedArray: //{ color: 'black', size: 'M' } //{ color: 'red', size: 'XL' } //{ color: 'white', size: 'XXL' }
+grossaryList = {   'bread': 1,   'apple': 6,   'milk': 1,    'orange': 3,   'broccoli': 2  }  return Object   .entries(grossaryList)   .sort((a,b) =&gt; b[1]-a[1])  //=&gt; [['apple', 6],['orange', 3],['broccoli', 2],['bread',1],['milk', 1]]
+list.sort((a, b) =&gt; (a.color &gt; b.color) ? 1 : -1)
+function sortObjectByKeys(o) {      return Object.keys(o).sort().reduce((r, k) =&gt; (r[k] = o[k], r), {});  }  var unsorted = {&quot;c&quot;:&quot;crane&quot;,&quot;b&quot;:&quot;boy&quot;,&quot;a&quot;:&quot;ant&quot;};  var sorted=sortObjectByKeys(unsorted); //{a: &quot;ant&quot;, b: &quot;boy&quot;, c: &quot;crane&quot;}

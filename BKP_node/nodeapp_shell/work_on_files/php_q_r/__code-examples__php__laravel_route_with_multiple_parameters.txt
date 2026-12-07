@@ -1,0 +1,4 @@
+__code-examples__php__laravel_route_with_multiple_parameters__?
+route('routeName',['param1' =&gt; param1,'param2' =&gt; param2]);
+route('memberHelper',['status'=&gt;$statusId,'member'=&gt;$memberId]); 
+Route::match(['get', 'post'], '/user', [     'uses' =&gt; 'AppController@user',     'as'   =&gt; 'useraccess',     'roles'=&gt; 'HomeController@useroles',  ]);

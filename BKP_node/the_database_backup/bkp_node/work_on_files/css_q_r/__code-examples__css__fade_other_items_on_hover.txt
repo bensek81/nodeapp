@@ -1,0 +1,2 @@
+__code-examples__css__fade_other_items_on_hover__?
+.parent:hover &gt; * {   opacity: 0.5; }  .parent:hover &gt; *:hover {   transform: scale(1.1);   opacity: 1; }

@@ -1,0 +1,7 @@
+__code-examples__php__sha256_in_php__?
+echo hash('sha256', $_POST['ppasscode']);
+$hash = hash('sha256', 'hello, world!'); var_dump($hash); 
+$password = 'test123';  /* 	Always use salt for security reasons.     I'm using the BCRYPT algorithm use any valid one you like. */ $options['salt'] = 'usesomesillystringforsalt'; $options['cost'] = 3; echo password_hash($password, PASSWORD_BCRYPT, $options)
+ &lt;?php echo&nbsp;hash('ripemd160',&nbsp;'The&nbsp;quick&nbsp;brown&nbsp;fox&nbsp;jumped&nbsp;over&nbsp;the&nbsp;lazy&nbsp;dog.'); ?&gt;  
+Could this be a typo? (two Ps in ppasscode, intended?)  $_POST['ppasscode']; I would make sure and do:  print_r($_POST); and make sure the data is accurate there, and then echo out what it should look like:  echo hash('sha256', $_POST['ppasscode']); Compare this output to what you have in the database (manually). By doing this you're exploring your possible points of failure:  Getting password from form hashing the password stored password comparison of the two.
+hash($hashingMethod, $dataToBeHashed, $BinaryOutputMode = false)    some hashingMethod options:  md5 sha1 sha256 sha384 sha512

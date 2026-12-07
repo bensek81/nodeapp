@@ -1,0 +1,4 @@
+__code-examples__php__php_self_submit__?
+&lt;form action=&quot;&lt;?php echo $_SERVER['PHP_SELF']; ?&gt;&quot;&gt;  //there is no reason to use this to submit form data to the same page &lt;form action=&quot;&quot;&gt;  //will do the same thing
+&lt;?php if (!empty($_POST)): ?&gt;     Welcome, &lt;?php echo htmlspecialchars($_POST[&quot;name&quot;]); ?&gt;!&lt;br&gt;     Your email is &lt;?php echo htmlspecialchars($_POST[&quot;email&quot;]); ?&gt;.&lt;br&gt; &lt;?php else: ?&gt;     &lt;form action=&quot;&lt;?php echo htmlspecialchars($_SERVER[&quot;PHP_SELF&quot;]); ?&gt;&quot; method=&quot;post&quot;&gt;         Name: &lt;input type=&quot;text&quot; name=&quot;name&quot;&gt;&lt;br&gt;         Email: &lt;input type=&quot;text&quot; name=&quot;email&quot;&gt;&lt;br&gt;         &lt;input type=&quot;submit&quot;&gt;     &lt;/form&gt; &lt;?php endif; ?&gt; 
+action=&quot;&lt;?php echo htmlspecialchars($_SERVER[&quot;PHP_SELF&quot;]); ?&gt;&quot;

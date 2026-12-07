@@ -1,0 +1,2 @@
+__code-examples__python__time_%28current%29__?
+import time  t = time.localtime() current_time = time.strftime(&quot;%H:%M:%S&quot;, t) print(current_time) 

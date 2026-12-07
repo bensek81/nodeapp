@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_the_day_name_from_date_in_javascript__?
+var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']; var d = new Date(dateString); var dayName = days[d.getDay()]; 

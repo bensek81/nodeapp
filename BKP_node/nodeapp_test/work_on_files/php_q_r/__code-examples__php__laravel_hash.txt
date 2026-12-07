@@ -1,0 +1,4 @@
+__code-examples__php__laravel_hash__?
+use Illuminate\Support\Facades\Hash;  Hash::make($newPassword);  if (Hash::check('plain-text', $hashedPassword)) {     // The passwords match... }
+$password = Hash::make('yourPa$$w0rd');
+use Illuminate\Support\Facades\Hash;

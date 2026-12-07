@@ -1,0 +1,2 @@
+__code-examples__shell__How_to_revert_uncommitted_changes_including_files_and_folders%3F__?
+# If you want to revert the changes only in current working directory git checkout -- .  # discard anything (note: you have to be in the directory # where all of the changes are located) # or you can use the command on line 9, you can discard anything # on the repo git checkout -- * git checkout -- :/  # or if you check the git status message after modifying a file  # there is this command  git restore &lt;file&gt;

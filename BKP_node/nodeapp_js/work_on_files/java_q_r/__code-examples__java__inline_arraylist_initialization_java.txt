@@ -1,0 +1,6 @@
+__code-examples__java__inline_arraylist_initialization_java__?
+    List&lt;Integer&gt; integerArray = Arrays.asList(2, 41, 42, 48);
+ArrayList&lt;String&gt; list = new ArrayList&lt;String&gt;() {{     add(&quot;A&quot;);     add(&quot;B&quot;);     add(&quot;C&quot;); }}; 
+ArrayList&lt;Type&gt; obj = new ArrayList&lt;Type&gt;(         Arrays.asList(Object o1, Object o2, Object o3, ....so on));
+import java.util.*; public class InitializationExample1 {    public static void main(String args[]) { 	   ArrayList&lt;String&gt; obj = new ArrayList&lt;String&gt;( 		Arrays.asList(&quot;Pratap&quot;, &quot;Peter&quot;, &quot;Harsh&quot;)); 	  System.out.println(&quot;Elements are:&quot;+obj);    } }
+ArrayList&lt;Type&gt; list = new ArrayList&lt;Type&gt;(Arrays.asList( 		elem1, elem2,..., elemN         ));

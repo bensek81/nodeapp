@@ -1,0 +1,2 @@
+__code-examples__sql__minus_equivalent_in_my_sql__?
+select column_name from table1 where some_column not in (select column_name from table2)

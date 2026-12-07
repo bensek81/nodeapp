@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_visibility_hidden_show__?
+$(".Deposit").css('visibility', 'visible');__code-examples__javascript__frameworks__jquery__jquery_visibility_hidden_show__?
+An even simpler way to do this is to use jQuery's toggleClass() method
+
+CSS
+.newClass{visibility: hidden}
+
+HTML
+<a href="#" class=trigger>Trigger Element </a>
+<div class="hidden_element">Some Content</div>
+
+JS
+$(document).ready(function(){
+    $(".trigger").click(function(){
+        $(".hidden_element").toggleClass("newClass");
+    });
+});

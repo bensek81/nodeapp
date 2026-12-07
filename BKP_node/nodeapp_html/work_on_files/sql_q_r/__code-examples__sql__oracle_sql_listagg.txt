@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_listagg__?
+SELECT     job_title,     LISTAGG(         first_name,         ','     ) WITHIN GROUP(     ORDER BY         first_name     ) AS employees FROM     employees GROUP BY     job_title ORDER BY     job_title;

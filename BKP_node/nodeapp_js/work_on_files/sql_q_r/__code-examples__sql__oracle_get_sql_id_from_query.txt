@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_get_sql_id_from_query__?
+SELECT * FROM DBA_HIST_SQLTEXT WHERE upper(SQL_TEXT) LIKE 'INSERT INTO MY_TABLE%';

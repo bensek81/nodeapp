@@ -1,0 +1,2 @@
+__code-examples__php__javascript_php_loop__?
+&lt;?php $s=array('a','b','c','d','e','f'); $s_to_json=json_encode((array)$s); ?&gt;  &lt;script type=&quot;text/javascript&quot;&gt;  var fromPHP=&lt;? echo $s_to_json ?&gt;;  for (i=0; i&lt;fromPHP.length; i++) {  yourValue=fromPHP[i];  }  &lt;/script&gt;

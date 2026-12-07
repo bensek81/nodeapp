@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_make_new_user_linux_termil__?
+sudo useradd -m username  #set user password sudo passwd username  #add user to sudoers [DANGEROUS] usermod -aG sudo username

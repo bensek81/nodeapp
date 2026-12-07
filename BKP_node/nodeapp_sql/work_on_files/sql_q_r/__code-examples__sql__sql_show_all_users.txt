@@ -1,0 +1,2 @@
+__code-examples__sql__sql_show_all_users__?
+#For the SQL Server Owner, you should be able to use: select suser_sname(owner_sid) as 'Owner', state_desc, * from sys.databases  #For a list of SQL Users: select * from master.sys.server_principals

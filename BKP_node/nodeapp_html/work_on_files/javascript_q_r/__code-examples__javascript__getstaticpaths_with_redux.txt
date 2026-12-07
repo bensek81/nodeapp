@@ -1,0 +1,2 @@
+__code-examples__javascript__getstaticpaths_with_redux__?
+import store from '.../store';  export const getStaticPaths: GetStaticPaths = async () =&gt; {   const state = store.getState();    const paths = state.user.users.map((user) =&gt; {     return (       {params: {username: user.username}}     );   });    return {paths, fallback: false} };

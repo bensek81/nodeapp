@@ -1,0 +1,2 @@
+__code-examples__php__Undefined_index%3A_HTTP_HOST__?
+/* When a request is done with an empty host:  GET / HTTP/1.1 Host: Then isset($_SERVER['HTTP_HOST']) is true!  It is better to use empty like:*/  $host = ''; if (!empty($_SERVER['HTTP_HOST'])) {   $host = $_SERVER['HTTP_HOST']; }

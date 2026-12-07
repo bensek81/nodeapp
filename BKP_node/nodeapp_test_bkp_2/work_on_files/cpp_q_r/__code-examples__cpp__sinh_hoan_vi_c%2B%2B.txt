@@ -1,0 +1,2 @@
+__code-examples__cpp__sinh_hoan_vi_c%2B%2B__?
+OK = false ; while(!OK) { 	in(); 	int t = n-1; 	while(a[t] &gt; a[t+1]) t--; 	if(t) { 		int i = n; 		while(a[i] &lt; a[t]) i--; 		swap(a[i],a[t]); 		int l = t+1, r= n; 		while(l&lt;r) { 			swap(a[l],a[r]); 			l++; r--; 		} 	} else OK = true; }

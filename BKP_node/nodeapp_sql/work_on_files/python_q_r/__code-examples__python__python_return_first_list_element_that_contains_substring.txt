@@ -1,0 +1,2 @@
+__code-examples__python__python_return_first_list_element_that_contains_substring__?
+# Example usage: your_list = ['The answer to', 'the ultimate question', 'of life',       'the universe', 'and everything', 'is 42']  [idx for idx, elem in enumerate(your_list) if 'universe' in elem][0] --&gt; 3 # The 0-based index of the first list element containing &quot;universe&quot;

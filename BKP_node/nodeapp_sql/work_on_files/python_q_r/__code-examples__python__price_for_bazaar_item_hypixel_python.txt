@@ -1,0 +1,2 @@
+__code-examples__python__price_for_bazaar_item_hypixel_python__?
+import requests  data = requests.get( url = &quot;https://api.hypixel.net/skyblock/bazaar?key=a70af678-ec9f-4aea-b95c-4ea4d88acc08&quot;, ).json() print(data[&quot;products&quot;][&quot;EMERALD&quot;][&quot;quick_status&quot;][&quot;sellPrice&quot;])

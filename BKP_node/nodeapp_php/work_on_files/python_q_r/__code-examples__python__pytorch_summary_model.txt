@@ -1,0 +1,2 @@
+__code-examples__python__pytorch_summary_model__?
+from torchsummary import summary help(summary) import torchvision.models as models alexnet = models.alexnet(pretrained=False) alexnet.cuda() summary(alexnet, (3, 224, 224)) print(alexnet)

@@ -1,0 +1,2 @@
+__code-examples__cpp__input_time_from_console_C%2B%2B__?
+friend istream &amp;operator&gt;&gt;( istream &amp;input, Time &amp;right ) //input in hh:mm format {         input &gt;&gt; right.hour; // input hours         input.ignore(); // skip :         input &gt;&gt;right.min; // input minute part         return input; }

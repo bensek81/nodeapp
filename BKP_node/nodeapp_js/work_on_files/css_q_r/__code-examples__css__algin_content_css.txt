@@ -1,0 +1,4 @@
+__code-examples__css__algin_content_css__?
+.center_me {   display: flex;   justify-content: center;   align-items: center; }
+1. Enclose the div that you want to center with a parent element  (commonly known as a wrapper or container)  2. Set &ldquo;text-align: center&rdquo; to parent element.  3. Then set the inside div to &ldquo;display: inline-block&rdquo;
+       div  { &nbsp;&nbsp;width: 70px; &nbsp;&nbsp;height: 300px; &nbsp; border: 1px solid #c3c3c3; &nbsp;&nbsp;display: flex;      &nbsp; flex-wrap: wrap; &nbsp;&nbsp;align-content: center; }  

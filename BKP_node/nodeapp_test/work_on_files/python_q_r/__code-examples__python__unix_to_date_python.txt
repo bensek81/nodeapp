@@ -1,0 +1,2 @@
+__code-examples__python__unix_to_date_python__?
+&gt;&gt;&gt; from datetime import datetime &gt;&gt;&gt; ts = int(&quot;1284101485&quot;)  # if you encounter a &quot;year is out of range&quot; error the timestamp # may be in milliseconds, try `ts /= 1000` in that case &gt;&gt;&gt; print(datetime.utcfromtimestamp(ts).strftime('%Y-%m-%d %H:%M:%S')) #'%Y' will be replaced by the year '%m' by the month '%d; by the day and so on  #You move these how you want in the string, other characters will be ignored! ... '2010-09-10 06:51:25'

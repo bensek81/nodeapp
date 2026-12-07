@@ -1,0 +1,2 @@
+__code-examples__javascript__js_form_submit_listener__?
+document.getElementById(&quot;#myFormId&quot;).addEventListener(&quot;submit&quot;, function(e){     if(!isValid){         e.preventDefault();    //stop form from submitting     }   	//do whatever an submit the form });

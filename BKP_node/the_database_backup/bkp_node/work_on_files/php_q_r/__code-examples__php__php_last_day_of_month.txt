@@ -1,0 +1,6 @@
+__code-examples__php__php_last_day_of_month__?
+$lastDay = date('t',strtotime('last month'));  print_r($lastDay);
+$lastDateOfNextMonth =strtotime('last day of next month') ;  $lastDay = date('d/m/Y', $lastDateOfNextMonth);     print_r($lastDay);
+$a_date = &quot;2009-11-23&quot;; echo date(&quot;Y-m-t&quot;, strtotime($a_date));
+//Last month $lastMonth = Date(&quot;F&quot;, strtotime(&quot;first day of previous month&quot;); $nextMonth = Date(&quot;F&quot;, strtotime(&quot;first day of next month&quot;);
+if(gmdate('t') == gmdate('d')){     echo 'Last day of the month.'; }

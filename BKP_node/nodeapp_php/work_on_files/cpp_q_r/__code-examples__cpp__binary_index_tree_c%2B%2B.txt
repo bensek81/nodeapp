@@ -1,0 +1,2 @@
+__code-examples__cpp__binary_index_tree_c%2B%2B__?
+class bit{ public:     int n;     vector&lt;int&gt; tree;      bit(){};     bit(int _n){         n=_n;         tree.resize(n+1);     };      void update(int idx,int val){         while(idx&lt;=n){             tree[idx]+=val;             idx+=idx&amp;(-idx);         }     };      int read(int idx){         int res=0;         while(idx&gt;0){             res+=tree[idx];             idx-=idx&amp;(-idx);         }         return res;     };      int sum(int L,int R){         return read(R)-read(L-1);     }; };

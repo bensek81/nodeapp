@@ -1,0 +1,7 @@
+__code-examples__python__how_to_get_absolute_path_in_python__?
+import os # you have to be in the same directory as the file file = 'myfile.txt' # or also file = 'directory/to/myfile.txt'  path = os.path.abspath(file) 
+from os import path path.abspath(&quot;my_path&quot;)
+&gt;&gt;&gt; import os &gt;&gt;&gt; os.path.abspath(&quot;mydir/myfile.txt&quot;) 'C:/example/cwd/mydir/myfile.txt' 
+import os  print('getcwd:      ', os.getcwd()) print('__file__:    ', __file__) 
+from pathlib import Path relative = Path(&quot;my_path&quot;) absolute = relative.asolute()
+&gt;&gt;&gt; f = open('/Users/Desktop/febROSTER2012.xls') &gt;&gt;&gt; f.name '/Users/Desktop/febROSTER2012.xls'

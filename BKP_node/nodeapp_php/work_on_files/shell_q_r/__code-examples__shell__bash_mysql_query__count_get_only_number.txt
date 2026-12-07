@@ -1,0 +1,2 @@
+__code-examples__shell__bash_mysql_query__count_get_only_number__?
+mysql -h {host} -u {user} -p{password}  -e &quot;SELECT COUNT(DISTINCT table_name) FROM information_schema.columns WHERE table_schema = '{dbname}'&quot; | grep -iv &quot;count&quot;

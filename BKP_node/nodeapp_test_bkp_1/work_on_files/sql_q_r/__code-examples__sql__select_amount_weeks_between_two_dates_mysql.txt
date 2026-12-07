@@ -1,0 +1,2 @@
+__code-examples__sql__select_amount_weeks_between_two_dates_mysql__?
+##syntax: FLOOR(DATEDIFF(DATE(column_end_date), DATE(column_ini_date))/7)  Select FLOOR(DATEDIFF(DATE(20090215), DATE(20090101))/7);

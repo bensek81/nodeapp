@@ -1,0 +1,2 @@
+__code-examples__php__relative_path_php__?
+define('ROOT_PATH', dirname(__DIR__) . '/'); include(ROOT_PATH.'config.php');

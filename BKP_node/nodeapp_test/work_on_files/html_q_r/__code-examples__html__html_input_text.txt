@@ -1,0 +1,5 @@
+__code-examples__html__html_input_text__?
+&lt;!-- A &lt;textarea&gt; tag (better for multi-line text)--&gt; &lt;textarea cols=&quot;4&quot; rows=&quot;5&quot;&gt; Some text inside the text box.   See https://www.w3schools.com/tags/tag_textarea.asp &lt;/textarea&gt;  &lt;!-- An &lt;input&gt; type text tag (better for single-line text) --&gt; &lt;input type=&quot;text&quot; value=&quot;Some text inside the text box&quot;&gt; &lt;!-- See https://www.w3schools.com/tags/att_input_type_text.asp --&gt;  &lt;!-- Using contenteditable (not recommended) --&gt; &lt;p contenteditable=&quot;true&quot;&gt;Some text inside the text box&lt;/p&gt; &lt;!-- See https://www.w3schools.com/tags/att_global_contenteditable.asp --&gt;
+&lt;label for=&quot;name&quot;&gt;Name (4 to 8 characters):&lt;/label&gt;  &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; required        minlength=&quot;4&quot; maxlength=&quot;8&quot; size=&quot;10&quot;&gt;
+&lt;label for=&quot;name&quot;&gt;Name:&lt;/label&gt;   &lt;input type=&quot;text&quot; id=&quot;name&quot;&gt;&lt;br&gt;&lt;br&gt;
+Input type = &quot;text&quot;

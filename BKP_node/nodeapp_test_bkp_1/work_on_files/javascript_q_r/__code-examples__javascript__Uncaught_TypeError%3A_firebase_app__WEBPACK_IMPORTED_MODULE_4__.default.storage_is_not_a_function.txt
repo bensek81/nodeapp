@@ -1,0 +1,2 @@
+__code-examples__javascript__Uncaught_TypeError%3A_firebase_app__WEBPACK_IMPORTED_MODULE_4__.default.storage_is_not_a_function__?
+I faced the same problem. In my case, I needed to include storage module besides Firebase core.  import firebase from 'firebase'; import 'firebase/storage';  // &lt;----  firebase.initializeApp({   ... }); const storageRef = firebase.storage().ref();

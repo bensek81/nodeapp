@@ -1,0 +1,3 @@
+__code-examples__html__submit%28%29_refreshes_the_page__?
+$(&quot;#prospects_form&quot;).submit(function(e) {     e.preventDefault(); });
+&lt;form onsubmit=&quot;return false;&quot;&gt;Form stuff in here&lt;/form&gt;

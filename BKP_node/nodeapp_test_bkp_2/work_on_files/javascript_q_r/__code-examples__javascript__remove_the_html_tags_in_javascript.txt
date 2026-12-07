@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_the_html_tags_in_javascript__?
+let strippedString = originalString.replace(/(&lt;([^&gt;]+)&gt;)/gi, &quot;&quot;);

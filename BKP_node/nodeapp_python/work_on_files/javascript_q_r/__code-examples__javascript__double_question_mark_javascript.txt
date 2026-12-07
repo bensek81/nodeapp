@@ -1,0 +1,3 @@
+__code-examples__javascript__double_question_mark_javascript__?
+//Similar to || but only returns the right-hand operand if the left-hand is null or undefined 0 ?? &quot;other&quot; // 0 false ?? &quot;other&quot; // false null ?? &quot;other&quot; // &quot;other&quot; undefined ?? &quot;other&quot; // &quot;other&quot;
+let a = null; const b = a ?? -1;		// Same as b = ( a != null ? a : -1 ); console.log(b);		  	// output: -1 //OR IF let a = 9; const b = a ?? -1; console.log(b);  		// output: 9  //PS.,VERY CLOSE TO '||' OPERATION IN FUNCTION, BY NOT THE SAME

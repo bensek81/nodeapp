@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__How_to_add_multiple_classes_to_a_ReactJS_Component__?
+className={`${styles.description} ${styles.yellow}`}__code-examples__javascript__frameworks__react__How_to_add_multiple_classes_to_a_ReactJS_Component__?
+<input className={`form-control round-lg ${this.state.valid ? '' : 'error'}`} />__code-examples__javascript__frameworks__react__How_to_add_multiple_classes_to_a_ReactJS_Component__?
+var liClasses = classNames({
+      'main-class': true,
+      'activeClass': self.state.focused === index
+    });
+
+    return (<li className={liClasses}>{data.name}</li>);

@@ -1,0 +1,3 @@
+__code-examples__cpp__float_to_byte_array_and_back_c%2B%2B_with_memcpy_command__?
+void float2Bytes(float val,byte* bytes_array){   // Create union of shared memory space   union {     float float_variable;     byte temp_array[4];   } u;   // Overite bytes of union with float variable   u.float_variable = val;   // Assign bytes to input array   memcpy(bytes_array, u.temp_array, 4); } 
+// simply this line works perfectly, donnt know why union is taken??? memcpy(c_arr, &amp;f, 4);

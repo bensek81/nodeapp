@@ -1,0 +1,5 @@
+__code-examples__javascript__python_print_pretty_json__?
+ import json  json_data = '[{&quot;ID&quot;:10,&quot;Name&quot;:&quot;Pankaj&quot;,&quot;Role&quot;:&quot;CEO&quot;},' \             '{&quot;ID&quot;:20,&quot;Name&quot;:&quot;David Lee&quot;,&quot;Role&quot;:&quot;Editor&quot;}]'  json_object = json.loads(json_data)  json_formatted_str = json.dumps(json_object, indent=2)  print(json_formatted_str) 
+print(json.dumps(dict, indent=4))
+json.dumps(x, indent=4)
+python3 -m json.tool unformatted.json &gt; formatted.json

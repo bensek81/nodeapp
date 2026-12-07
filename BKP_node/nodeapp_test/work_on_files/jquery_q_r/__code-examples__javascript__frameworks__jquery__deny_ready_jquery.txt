@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__deny_ready_jquery__?
+$.holdReady( true );
+$.getScript( "myplugin.js", function() {
+  $.holdReady( false );
+});

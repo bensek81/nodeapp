@@ -1,0 +1,2 @@
+__code-examples__php__how_to_upload_image_and_rename_in_php__?
+$temp = explode(&quot;.&quot;, $_FILES[&quot;file&quot;][&quot;name&quot;]); $newfilename = round(microtime(true)) . '.' . end($temp); move_uploaded_file($_FILES[&quot;file&quot;][&quot;tmp_name&quot;], &quot;../img/imageDirectory/&quot; . $newfilename);

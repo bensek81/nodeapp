@@ -1,0 +1,4 @@
+__code-examples__java__java_loop_through_object_properties__?
+for (var prop in obj) {     if (Object.prototype.hasOwnProperty.call(obj, prop)) {         // do stuff     } }
+import java.lang.reflect.*;  public class DumpFields {     public static void main(String[] args) {         inspect(String.class);     }     static &lt;T&gt; void inspect(Class&lt;T&gt; klazz) {         Field[] fields = klazz.getDeclaredFields();         System.out.printf(&quot;%d fields:%n&quot;, fields.length);         for (Field field : fields) {             System.out.printf(&quot;%s %s %s%n&quot;,                 Modifier.toString(field.getModifiers()),                 field.getType().getSimpleName(),                 field.getName()             );         }     } }
+for (var prop in obj) {     if (Object.prototype.hasOwnProperty.call(obj, prop)) {         // do stuff     } } 

@@ -1,0 +1,4 @@
+__code-examples__cpp__fast_io__?
+#include &lt;bits/stdc++.h&gt; using namespace std;  int main() {     ios_base::sync_with_stdio(false);     cin.tie(NULL);     return 0; }
+#define fast ios_base::sync_with_stdio(false); cin.tie(NULL);
+void fastInput(int &amp;x)     {         bool neg=false;         register int c;         x =0;         c=getchar();         if(c=='-')         {             neg = true;             c=getchar();         }         for(;(c&gt;47 &amp;&amp; c&lt;58);c=getchar())           	//bit shifting is faster than other operation           	//here code below is same as            	//x = x*10 + c-48                        x = (x&lt;&lt;1) + (x&lt;&lt;3) +c -48;         if(neg)             x *=-1;     }

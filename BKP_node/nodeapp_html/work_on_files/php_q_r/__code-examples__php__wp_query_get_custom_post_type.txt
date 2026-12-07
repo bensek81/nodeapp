@@ -1,0 +1,3 @@
+__code-examples__php__wp_query_get_custom_post_type__?
+  &lt;?php       	   $args = array(         'post_type' =&gt; 'custom_type',       'post_status' =&gt; 'publish',       'posts_per_page' =&gt; 8,        'orderby' =&gt; 'title',        'order' =&gt; 'ASC',            );    $loop = new WP_Query( $args );     while ( $loop-&gt;have_posts() ) : $loop-&gt;the_post();        print the_title();        the_excerpt();    endwhile;    wp_reset_postdata();    ?&gt;
+//WordPress: Query a custom post type //For example, query all Case Study post types  &lt;?php query_posts('post_type=case_studies'); ?&gt;

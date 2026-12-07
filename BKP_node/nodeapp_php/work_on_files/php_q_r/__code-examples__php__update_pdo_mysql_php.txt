@@ -1,0 +1,3 @@
+__code-examples__php__update_pdo_mysql_php__?
+$sql&nbsp;=&nbsp;&quot;UPDATE&nbsp;users&nbsp;SET&nbsp;name=?,&nbsp;surname=?,&nbsp;sex=?&nbsp;WHERE&nbsp;id=?&quot;;$stmt=&nbsp;$pdo-&gt;prepare($sql);$stmt-&gt;execute([$name,&nbsp;$surname,&nbsp;$sex,&nbsp;$id]);
+$sql&nbsp;=&nbsp;&quot;UPDATE&nbsp;users&nbsp;SET&nbsp;name=?,&nbsp;surname=?,&nbsp;sex=?&nbsp;WHERE&nbsp;id=?&quot;;$pdo-&gt;prepare($sql)-&gt;execute([$name,&nbsp;$surname,&nbsp;$sex,&nbsp;$id]);

@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_length_of_array__?
+int arr[5]; int len = sizeof(arr) / sizeof(arr[0]); // returns 5
+int size = sizeof(arr)/sizeof(arr[0])
+// array::size #include &lt;iostream&gt; #include &lt;array&gt;  int main () {   std::array&lt;int,5&gt; myints;   std::cout &lt;&lt; &quot;size of myints: &quot; &lt;&lt; myints.size() &lt;&lt; std::endl;   std::cout &lt;&lt; &quot;sizeof(myints): &quot; &lt;&lt; sizeof(myints) &lt;&lt; std::endl;    return 0; }

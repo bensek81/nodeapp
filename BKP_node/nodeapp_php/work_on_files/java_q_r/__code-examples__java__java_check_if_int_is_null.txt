@@ -1,0 +1,2 @@
+__code-examples__java__java_check_if_int_is_null__?
+An int is not null, it may be 0 if not initialized.  If you want an integer to be able to be null, you need to use Integer instead of int.  Integer id; String name;  public Integer getId() { return id; } Besides the statement if(person.equals(null)) can't be true, because if person is null, then a NullPointerException will be thrown. So the correct expression is if (person == null)

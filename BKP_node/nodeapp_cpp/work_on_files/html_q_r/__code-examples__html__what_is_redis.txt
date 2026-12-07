@@ -1,0 +1,7 @@
+__code-examples__html__what_is_redis__?
+Redis is an in-memory data structure store, used as a distributed, in-memory key&ndash;value database, cache and message broker, with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, HyperLogLogs, bitmaps, streams, and spatial indices.
+Redis is an in-memory data structure store, used as a distributed,  in-memory key&ndash;value database, cache and message broker, with optional  durability. Redis supports different kinds of abstract data structures,  such as strings, lists, maps, sets, sorted sets, HyperLogLogs, bitmaps,  streams, and spatial indices.
+Redis is commonly used as a cache to store frequently accessed data in memory so that applications can be responsive to users. With the capacity to designate how long you want to keep data, and which data to evict first, Redis enables a series of intelligent caching patterns.
+$ wget http://download.redis.io/releases/redis-6.0.1.tar.gz $ tar xzf redis-6.0.1.tar.gz $ cd redis-6.0.1 $ make
+npm&nbsp;install&nbsp;redis
+$ sudo yum install -y yum-utils  $ sudo yum-config-manager \     --add-repo \     https://download.docker.com/linux/centos/docker-ce.repo 

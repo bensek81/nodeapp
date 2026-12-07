@@ -1,0 +1,2 @@
+__code-examples__php__part_of_url_php__?
+    //https://www.google.com/search?key=1234 	$url = $_SERVER['REQUEST_URI'];      $url_components = parse_url($url);      parse_str($url_components['query'], $params);      $key = $params['key'];   // key=1234

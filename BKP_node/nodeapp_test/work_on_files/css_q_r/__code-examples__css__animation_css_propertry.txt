@@ -1,0 +1,4 @@
+__code-examples__css__animation_css_propertry__?
+function party(){   document.body.style.animation = 'party 2.5s infinite linear'; }
+/* CSS Syntax */ animation: name duration timing-function delay iteration-count direction fill-mode play-state;
+&lt;html&gt;   &lt;body id=&quot;bd&quot;&gt;     &lt;button onclick=&quot;party()&quot;&gt;Press Me!&lt;/button&gt;   &lt;/body&gt;   &lt;/html&gt;

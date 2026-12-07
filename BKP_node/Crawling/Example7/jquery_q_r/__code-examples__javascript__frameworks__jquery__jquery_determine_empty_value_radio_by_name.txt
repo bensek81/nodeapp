@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_determine_empty_value_radio_by_name__?
+  $("form").submit(function () {
+    var flag = true;
+    $(':radio').each(function () {
+        name = $(this).attr('name');
+        if (flag && !$(':radio[name="' + name + '"]:checked').length) {
+            alert(name + ' group not checked');
+            flag = false;
+        }
+    });
+    return flag;
+});

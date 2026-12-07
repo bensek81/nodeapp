@@ -1,0 +1,2 @@
+__code-examples__javascript__iconify_icon_name__?
+// run this code after open a icon and also in console var textarea = document.querySelector(&quot;.si-code--classes&quot;) var icondiv =  document.createElement(&quot;div&quot;) icondiv.innerHTML = textarea.value var iconspan =  icondiv.querySelector(&quot;.iconify&quot;) var iconText = iconspan.classList[1] var Icon = iconText.substring(5, iconText.length) Icon

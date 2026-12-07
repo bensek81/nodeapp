@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__react_usestate_functional_update__?
+// declare state using useState hook.
+// someState is set to someInitialState
+const [someState, setSomeState] = useState(someInitialState);
+
+// setSomeState updates the current state 
+setSomeState(someOtherState);__code-examples__javascript__frameworks__react__react_usestate_functional_update__?
+function DelayedCount() {
+  const [count, setCount] = useState(0);
+
+  const handleClickAsync = () => {
+    setTimeout(function delay() {
+      setCount(count => count + 1);    }, 3000);
+  }
+
+  return (
+    <div>
+      {count}
+      <button onClick={handleClickAsync}>Increase async</button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_usestate_functional_update__?
+() => setCount(prevCount => prevCount - 1)

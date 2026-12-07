@@ -1,0 +1,5 @@
+__code-examples__cpp__pdf_to_text_python_3__?
+#!pip install tabula-py import tabula #read all table data df = tabula.read_pdf(&quot;sample.pdf&quot;,pages=[1,2]) df[1]  #tabula.convert_into(&quot;sample.pdf&quot;, &quot;sample.csv&quot;, output_format=&quot;csv&quot;)
+pip install pdftotext 
+from docx2pdf import convert  convert(&quot;input.docx&quot;) convert(&quot;input.docx&quot;, &quot;output.pdf&quot;) convert(&quot;my_docx_folder/&quot;) 
+pip install PyPDF2 import PyPDF2 pdfFileObject=open(r&quot;F:\fileName.pdf&quot;,'rb') pdfReader = PyPDF2.PdfFileReader(pdfFileObject) //Creating reader obj print(&quot; No. Of Pages :&quot;, pdfReader.numPages)//To know no.of pages

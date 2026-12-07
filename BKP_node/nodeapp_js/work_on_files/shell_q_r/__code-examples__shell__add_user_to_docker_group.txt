@@ -1,0 +1,7 @@
+__code-examples__shell__add_user_to_docker_group__?
+sudo usermod -aG docker $USER sudo rm -fr /var/run/docker.sock &amp;&amp; sudo reboot
+$ sudo groupadd docker $ sudo usermod -aG docker $USER $ newgrp docker 
+# my case solution sudo setfacl -m user:$USER:rw /var/run/docker.sock  #other solution sudo usermod -aG docker $USER  #an other solution sudo groupadd docker sudo gpasswd -a $USER docker docker run hello-world
+# Creates docker group sudo groupadd docker  # Add your user to the docker group sudo usermod -aG docker $USER  # Log out and log back in so that your group membership is re-evaluated # GNOME example gnome-session-quit
+sudo usermod -aG docker $USER   #$USER is your username
+ sudo gpasswd -a $USER docker 

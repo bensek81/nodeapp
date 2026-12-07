@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__client.connect_is_not_a_function_node_js_mongodb__?
+const { MongoClient } = require("mongodb");
+
+const uri = "yourUri...";
+const databaseName = "yourDBName";
+
+MongoClient.connect(uri, { useNewUrlParser: true }, (error, client) => {
+  if (error) {
+    return console.log("Connection failed for some reason");
+  }
+  console.log("Connection established - All well");
+  const db = client.db(databaseName);
+});
+//Just add this line of code and client.connect and 
+//-other dot functions will work
+
+var mongo = require('mongodb').MongoClient;

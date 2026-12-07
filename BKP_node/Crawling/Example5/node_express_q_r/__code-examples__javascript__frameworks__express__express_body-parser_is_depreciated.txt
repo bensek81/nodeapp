@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__express_body-parser_is_depreciated__?
+//body-parser package is depreciated, to parse express now you just need these
+app.use(express.json()); //Used to parse JSON bodies
+app.use(express.urlencoded()); //Parse URL-encoded bodies

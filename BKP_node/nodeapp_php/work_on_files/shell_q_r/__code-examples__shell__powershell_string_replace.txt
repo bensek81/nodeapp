@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_string_replace__?
+# Using the replace function (case sensitive) $str = &quot;Hello world!&quot; $str.replace(&quot;world&quot;, &quot;Mars&quot;) # Hello Mars!  # Using the replace operator (case insensitive, allows RegEx) $str = &quot;Hello world!&quot; $str -replace &quot;world&quot;, &quot;Earth&quot; # Hello Earth!

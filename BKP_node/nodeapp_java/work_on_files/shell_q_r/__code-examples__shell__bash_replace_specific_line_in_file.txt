@@ -1,0 +1,2 @@
+__code-examples__shell__bash_replace_specific_line_in_file__?
+# Basic syntax: sed '&lt;row_number&gt;s/.*/&lt;replacement_text&gt;/' your_file # Where: #	- The row_number is the row your want to replace with the #		replacement_text #	- .* means match anything on that row (so it can be replaced)

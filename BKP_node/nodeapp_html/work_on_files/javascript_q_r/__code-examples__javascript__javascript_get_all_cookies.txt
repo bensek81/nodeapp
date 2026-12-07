@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_get_all_cookies__?
+var getCookies = function(){   var pairs = document.cookie.split(&quot;;&quot;);   var cookies = {};   for (var i=0; i&lt;pairs.length; i++){     var pair = pairs[i].split(&quot;=&quot;);     cookies[(pair[0]+'').trim()] = unescape(pair.slice(1).join('='));   }   return cookies; }  var myCookies = getCookies(); console.log(myCookies);
+let c = document.cookie.split(&quot;;&quot;).reduce( (ac, cv, i) =&gt; Object.assign(ac, {[cv.split('=')[0]]: cv.split('=')[1]}), {});  console.log(c);

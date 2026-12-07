@@ -1,0 +1,2 @@
+__code-examples__sql__order_by_with_more_than_one_column__?
+The following shows that you can perform order by with more than one column. 'ASC' denotes ascending sort order, but is optional as it is the default sort order. 'DESC' denotes descending sort order  SELECT Id, CompanyName, City, Country   FROM Supplier  WHERE Country IN ('USA', 'Japan', 'Germany')  ORDER BY Country ASC, CompanyName DESC

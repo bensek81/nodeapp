@@ -1,0 +1,2 @@
+__code-examples__shell__mariadb_galera_cluster_exists_on_first_sync__?
+## Edit this file nano /etc/systemd/system/mysqld.service  ## Add the below at the bottom of the file # For large initial DB syncs enable this setting TimeoutStartSec=9999999999999999  ## After saving run this then restart mariadb systemctl daemon-reload

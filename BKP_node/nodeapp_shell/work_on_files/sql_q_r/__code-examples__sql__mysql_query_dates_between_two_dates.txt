@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_query_dates_between_two_dates__?
+ex1: SELECT * FROM `objects`  WHERE  (date_field BETWEEN '2010-01-30 14:15:55' AND '2010-09-29 10:15:55')  ex2: WHERE     requireddate BETWEEN       CAST('2003-01-01' AS DATE) AND       CAST('2003-01-31' AS DATE);
+select * from users  where signup_date between '2020-05-01' and '2020-12-10 23:59:59'; // Important with the times,  // otherwize you will not get all records from end date. // Event if you only have date and no times in signup_date column

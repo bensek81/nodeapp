@@ -1,0 +1,2 @@
+__code-examples__php__php_start_of_day_epoch__?
+$beginOfDay = strtotime(&quot;today&quot;, $timestamp); $endOfDay   = strtotime(&quot;tomorrow&quot;, $beginOfDay) - 1;

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_api_form_request_validation_404__?
+Set an &quot;Accept&quot;: &quot;application/json&quot; Request Header  -- OR -- force the default response behavior by sepcifying the response() method in your own CustomFormRequest class: // -- example -- // public function response(array $errors) {     // Always return JSON.     return response()-&gt;json($errors, 422); }

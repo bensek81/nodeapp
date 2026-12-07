@@ -1,0 +1,3 @@
+__code-examples__css__css_prevent_scrolling_behind_overlay__?
+&lt;body scroll=&quot;no&quot; &gt;&lt;/body&gt;  or css  background-attachment: fixed;
+/* Add a 'noscroll' class using JS */ body.noscroll{     overflow:hidden; } 

@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_serialize_form_data_in_jquery__?
+        $(&quot;button&quot;).click(function(){  &nbsp;&nbsp;$(&quot;div&quot;).text($(&quot;form&quot;).serialize());   });     
+var data = {}; $(&quot;.form-selector&quot;).serializeArray().map(function(x){data[x.name] = x.value;});  

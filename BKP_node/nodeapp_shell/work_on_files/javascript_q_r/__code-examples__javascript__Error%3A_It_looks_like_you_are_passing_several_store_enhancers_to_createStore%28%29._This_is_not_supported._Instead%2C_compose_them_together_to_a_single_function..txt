@@ -1,0 +1,2 @@
+__code-examples__javascript__Error%3A_It_looks_like_you_are_passing_several_store_enhancers_to_createStore%28%29._This_is_not_supported._Instead%2C_compose_them_together_to_a_single_function.__?
+import { createStore, compose, applyMiddleware } from 'redux'; import thunk from 'redux-thunk'; import reducers from '../reducers';  const composeEnhancer = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;  const store = createStore(   reducers,   composeEnhancer(applyMiddleware(thunk)), );  export default store;

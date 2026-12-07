@@ -1,0 +1,5 @@
+__code-examples__php__php_post_form_to_self__?
+&lt;form action=&quot;&lt;?php echo $_SERVER['PHP_SELF']; ?&gt;&quot;&gt;  //there is no reason to use this to submit form data to the same page &lt;form action=&quot;&quot;&gt;  //will do the same thing
+// Here is how to post form data to self or to the same page &amp;  // avoid the PHP_SELF exploits at the same time. &lt;form name=&quot;my_form&quot; method=&quot;post&quot;   action=&quot;&lt;?php echo htmlentities($_SERVER['PHP_SELF']); ?&gt;&quot;&gt;  &lt;/form&gt;
+&lt;form name=&quot;form1&quot; method=&quot;post&quot; action=&quot;&lt;?php echo $_SERVER['PHP_SELF']; ?&gt;&quot; &gt;  
+action=&quot;&lt;?php echo htmlspecialchars($_SERVER[&quot;PHP_SELF&quot;]); ?&gt;&quot;

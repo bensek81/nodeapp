@@ -1,0 +1,2 @@
+__code-examples__php__setcookie_in_laravel_8__?
+Cookie::queue(Cookie::make('name', 'value', $minutes));  Cookie::queue('name', 'value', $minutes);

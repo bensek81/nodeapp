@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__get_current_url_react_router__?
+/*In the 5.1 release of react-router there is a hook called useLocation,
+which returns the current location object. 
+This might be useful any time you need to know the current URL.*/
+import { useLocation } from 'react-router-dom';
+
+const location = useLocation();
+console.log(location.pathname);
+
+__code-examples__javascript__frameworks__react__get_current_url_react_router__?
+window.location.href__code-examples__javascript__frameworks__react__get_current_url_react_router__?
+import {withRouter} from 'react-router-dom';
+
+const SomeComponent = withRouter(props => <MyComponent {...props}/>);
+
+class MyComponent extends React.Component {
+  SomeMethod () {
+    const {pathname} = this.props.location;
+  }
+}

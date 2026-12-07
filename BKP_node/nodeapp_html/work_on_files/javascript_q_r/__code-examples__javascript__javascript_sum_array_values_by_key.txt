@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_sum_array_values_by_key__?
+var array = [   {name: &quot;Peter&quot;, age: 43},   {name: &quot;John&quot;, age: 32},   {name: &quot;Jake&quot;, age: 21} ];  array.reduce(function(sum, current) {   return sum + current.age; }, 0); // 43 + 32 + 21 = 96

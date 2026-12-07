@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_implement_read_more_and_readless_in_angular__?
+.show-less {     height: 4rem;     overflow: hidden;     padding: 1rem; }
+ showShortDesciption = true   alterDescriptionText() {     this.showShortDesciption = !this.showShortDesciption  }
+&lt;div [ngClass]=&quot;{'show-less': showShortDesciption}&quot;&gt;       &lt;!-- Your Text Here --&gt; &lt;/div
+&lt;button type=&quot;button&quot; (click)=&quot;alterDescriptionText()&quot;&gt;    { showShortDesciption ? 'SHOW ALL': 'SHOW LESS' }}  &lt;/button&gt;

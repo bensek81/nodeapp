@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__can_we_add_jquery_in_chrome_extension_js_code__?
+You can just put jquery.js into extension folder and include it in the manifest:
+
+{
+  "name": "My extension",
+  ...
+  "content_scripts": [
+    {
+      "matches": ["http://www.google.com/*"],
+      "css": ["mystyles.css"],
+      "js": ["jquery.js", "myscript.js"]
+    }
+  ],
+  ...
+}
+You don't need to worry about conflicts with jQuery on a parent page as content scripts are sandboxed.__code-examples__javascript__frameworks__jquery__can_we_add_jquery_in_chrome_extension_js_code__?
+"content_security_policy": "script-src 'self' https://ajax.googleapis.com; object-src 'self'",

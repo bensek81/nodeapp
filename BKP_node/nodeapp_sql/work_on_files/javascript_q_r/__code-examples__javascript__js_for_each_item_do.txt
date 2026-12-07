@@ -1,0 +1,4 @@
+__code-examples__javascript__js_for_each_item_do__?
+const avengers = ['thor', 'captain america', 'hulk']; avengers.forEach((item, index)=&gt;{ 	console.log(index, item) })
+let array = ['Item 1', 'Item 2', 'Item 3'];  array.forEach(item =&gt; { 	console.log(item); // Logs each 'Item #' });
+const array1 = ['a', 'b', 'c'];  array1.forEach(element =&gt; console.log(element));

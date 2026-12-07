@@ -1,0 +1,7 @@
+__code-examples__html__html_button_link__?
+&lt;button onclick=&quot;window.location.href='/page2'&quot;&gt;Continue&lt;/button&gt;
+&lt;button&gt;&lt;a href='https://google.com' alt='Broken Link'&gt;This is a button&lt;/a&gt;&lt;/button&gt;
+&lt;!-- if you are on Window : --&gt;  &lt;button onclick=&quot;window.location.href='page2.html'&quot;&gt;   Button &lt;/button&gt;  &lt;!-- if you are on linux or macOS : --&gt; &lt;button onclick=&quot;location.href='page2.html'&quot;&gt;   Button &lt;/button&gt;
+&lt;a href=&quot;https://www.google.com&quot;&gt;   &lt;button&gt;Go to Google&lt;/button&gt; &lt;/a&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt;    &lt;head&gt;       &lt;title&gt;Title of the document&lt;/title&gt;    &lt;/head&gt;    &lt;body&gt;       &lt;form&gt;          &lt;input type=&quot;button&quot; onclick=&quot;window.location.href = 'https://www.w3docs.com';&quot; value=&quot;w3docs&quot;/&gt;       &lt;/form&gt;    &lt;/body&gt; &lt;/html&gt;
+&lt;input type=&quot;button&quot; onclick=&quot;location.href='https://google.com';&quot; value=&quot;Go to Google&quot; /&gt; 

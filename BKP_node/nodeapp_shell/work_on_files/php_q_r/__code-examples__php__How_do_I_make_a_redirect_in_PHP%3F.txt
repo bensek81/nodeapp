@@ -1,0 +1,4 @@
+__code-examples__php__How_do_I_make_a_redirect_in_PHP%3F__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+header(&quot;Location: http://example.com/redirect_page.php&quot;); die(); //Force the script to quit, or you would raise an error...
+header(&quot;location: THE LOCATION&quot;); //&quot;THE LOCATION&quot;, put in a URL or directory to redirect to. For example, header(&quot;location: https://google.com/&quot;); or header(&quot;location: ../../images/dog/&quot;);

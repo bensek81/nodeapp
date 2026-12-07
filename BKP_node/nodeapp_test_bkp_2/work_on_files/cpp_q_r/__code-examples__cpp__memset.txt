@@ -1,0 +1,3 @@
+__code-examples__cpp__memset__?
+/* memset example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;almost every programmer should know memset!&quot;;   memset (str,'-',6);   puts (str);   return 0; }  // Output: // ------ every programmer should know memset!
+// memset syntax void * memset ( void * ptr, int value, size_t num );

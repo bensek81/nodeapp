@@ -1,0 +1,4 @@
+__code-examples__java__junit_5_expected_exception__?
+@Test void testExpectedException() {     Assertions.assertThrows(NumberFormatException.class, () -&gt; {     Integer.parseInt(&quot;One&quot;);   });   }
+Throwable exceptionThatWasThrown = assertThrows(NullPointerException.class, () -&gt; {     codeThatThrows; });  assertThat(exceptionThatWasThrown.getMessage(), equalTo(&quot;Message I expected to be thrown&quot;));
+@Test(expected = SomeException.class) public void testName() { 	//some code }

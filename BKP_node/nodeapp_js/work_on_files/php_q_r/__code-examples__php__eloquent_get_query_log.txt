@@ -1,0 +1,3 @@
+__code-examples__php__eloquent_get_query_log__?
+DB::enableQueryLog(); $arr_user = DB::table('users')-&gt;select('name', 'email as user_email')-&gt;get(); dd(DB::getQueryLog());
+ DB::connection()-&gt;enableQueryLog(); //enable query log  $data = $order-&gt;all(); //query execute  $queries = DB::getQueryLog(); //get query  return dd($queries); //show query

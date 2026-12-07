@@ -1,0 +1,4 @@
+__code-examples__html__tailwind_align-self_center__?
+&lt;div class=&quot;flex items-center ...&quot;&gt;   &lt;div&gt;1&lt;/div&gt;   &lt;div&gt;2&lt;/div&gt;   &lt;div&gt;3&lt;/div&gt; &lt;/div&gt;
+	Class			Properties items-start		align-items: flex-start; items-end		align-items: flex-end; items-center	align-items: center; items-baseline	align-items: baseline; items-stretch	align-items: stretch;
+&lt;!-- align-self: center --&gt; &lt;div class=&quot;flex ...&quot;&gt;   &lt;div&gt;1&lt;/div&gt;   &lt;div class=&quot;self-center&quot;&gt;2&lt;/div&gt;    &lt;!-- ^ center-aligned div --&gt;   &lt;div&gt;3&lt;/div&gt; &lt;/div&gt; 

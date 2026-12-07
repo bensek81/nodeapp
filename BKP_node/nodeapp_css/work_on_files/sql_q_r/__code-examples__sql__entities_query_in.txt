@@ -1,0 +1,2 @@
+__code-examples__sql__entities_query_in__?
+int[] ids = { 1, 2, 3, 4, 5};  var query = from item in db.myTable             where ids.Contains(item.ID)             select item; 

@@ -1,0 +1,7 @@
+__code-examples__javascript__when_classes_change_event_listener_js__?
+//jQuery listen for checkbox change  $(&quot;#myCheckBoxID&quot;).change(function() {      if(this.checked) {          //I am checked      }else{          //I'm not checked      }  });
+const mutationObserver = new MutationObserver(mutationsList =&gt; {       mutationsList.forEach(mutation =&gt; { 		if (mutation.attributeName === 'class') { 			// classes have changed 		} 	}); });  mutationObserver.observe( 	// a document object you want to watch. some examples of document objects: 	// document.getElementById('id') 	// document.getElementsByClassName('class')[5] 	// document.querySelector('[query=selector]') 	// etc 	,{ attributes: true } )  // when you wanr to remove the listener mutationObserver.disconnect();
+document.getElementById('my-select').addEventListener('change', function() {   console.log('You selected: ', this.value); });
+&lt;!--  	You can use any of the following: 	onkeydown, onkeyup or onchange  --&gt;  &lt;input type=&quot;text&quot; onkeydown=&quot;keydownFunction()&quot;  onkeyup=&quot;keyupFunction()&quot; onchange=&quot;changeFunction()&quot;&gt;
+selectId.addEventListener(&quot;change&quot;, function() {  });
+$('#myTextAreaID').on('input propertychange paste', function() {      //my Textarea content has changed  });

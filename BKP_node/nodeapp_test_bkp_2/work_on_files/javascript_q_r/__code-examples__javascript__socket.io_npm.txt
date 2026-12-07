@@ -1,0 +1,7 @@
+__code-examples__javascript__socket.io_npm__?
+// npm i socket.io const http = require('http') const express = require('express') const socketio = require('socket.io')  const app = express() const server = http.createServer(app) const io = socketio(server)  const port = process.env.PORT || 3000  server.listen(port, () =&gt; {   console.log(`Server is up on port ${port}!`) })
+npm i socket.io
+// with npm npm install socket.io  // with yarn yarn add socket.io
+const express = require(&quot;express&quot;); const http = require(&quot;http&quot;); const socketIo = require(&quot;socket.io&quot;); const port = process.env.PORT || 8001; const index = require(&quot;./routes/index&quot;); const app = express(); app.use(index); const server = http.createServer(app); const io = socketIo(server); // &lt; Interesting! const getApiAndEmit = &quot;TODO&quot;;
+&lt;script src=&quot;https://cdn.socket.io/socket.io-3.0.1.min.js&quot;&gt;&lt;/script&gt;
+const express = require('express');const app = express();const http = require('http');const server = http.createServer(app);const { Server } = require(&quot;socket.io&quot;);const io = new Server(server);app.get('/', (req, res) =&gt; {  res.sendFile(__dirname + '/index.html');});io.on('connection', (socket) =&gt; {  console.log('a user connected');});server.listen(3000, () =&gt; {  console.log('listening on *:3000');});

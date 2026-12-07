@@ -1,0 +1,3 @@
+__code-examples__sql__change_name_of_colum_in_sql_table__?
+EXEC SP_RENAME 'TABLE_NAME.OLD_COLUMN_NAME','NEW_COLUMN_NAME'
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;

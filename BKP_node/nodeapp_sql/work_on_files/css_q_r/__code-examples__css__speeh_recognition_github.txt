@@ -1,0 +1,2 @@
+__code-examples__css__speeh_recognition_github__?
+import speech_recognition as sr for index, name in enumerate(sr.Microphone.list_microphone_names()):     print(&quot;Microphone with name \&quot;{1}\&quot; found for `Microphone(device_index={0})`&quot;.format(index, name))

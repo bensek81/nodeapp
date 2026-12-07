@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__sha3_nodejs__?
+let test = crypto.createHmac('sha256', "key").update("json").digest("base64");

@@ -1,0 +1,2 @@
+__code-examples__javascript__nuxt_cannot_read_%24refs_of_undefined__?
+// Check the components methods: // Ex: export default {    watchQuery(newQuery, oldQuery) {      // Cannot read $refs of undefined is the page hasn't been created    	 const test = this.$refs.test    } }

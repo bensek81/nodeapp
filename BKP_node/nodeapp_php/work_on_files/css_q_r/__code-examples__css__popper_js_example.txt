@@ -1,0 +1,4 @@
+__code-examples__css__popper_js_example__?
+&lt;div id=&quot;tooltip&quot; role=&quot;tooltip&quot;&gt;   My tooltip   &lt;div id=&quot;arrow&quot; data-popper-arrow&gt;&lt;/div&gt; &lt;/div&gt;
+#arrow, #arrow::before {   position: absolute;   width: 8px;   height: 8px;   z-index: -1; }  #arrow::before {   content: '';   transform: rotate(45deg);   background: #333; }
+#tooltip[data-popper-placement^='top'] &gt; #arrow {   bottom: -4px; }  #tooltip[data-popper-placement^='bottom'] &gt; #arrow {   top: -4px; }  #tooltip[data-popper-placement^='left'] &gt; #arrow {   right: -4px; }  #tooltip[data-popper-placement^='right'] &gt; #arrow {   left: -4px; }

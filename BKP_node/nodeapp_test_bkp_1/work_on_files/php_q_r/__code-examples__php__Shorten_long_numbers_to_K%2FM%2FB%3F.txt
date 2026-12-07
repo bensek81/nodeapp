@@ -1,0 +1,2 @@
+__code-examples__php__Shorten_long_numbers_to_K%2FM%2FB%3F__?
+&lt;?php function convert(int $number) {     if ($number &gt;= 1E9) {         return round($number / 1E9, 2).'b';     } else if ($number &gt;= 1E6) {         return round($number / 1E6, 2).'m';     } else if ($number &gt;= 1E3) {         return round($number / 1E3, 2).'k';     }     return $number; }  echo convert(1000000000).PHP_EOL; // 1b echo convert(1000000).PHP_EOL;    // 1m echo convert(1200).PHP_EOL;       // 1.2k echo convert(1234).PHP_EOL;       // 1.23k echo convert(100).PHP_EOL;        // 100

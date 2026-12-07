@@ -1,0 +1,2 @@
+__code-examples__java__java_get_color_from_string__?
+Color color; try {     Field field = Class.forName(&quot;java.awt.Color&quot;).getField(&quot;yellow&quot;);     color = (Color)field.get(null); } catch (Exception e) {     color = null; // Not defined } 

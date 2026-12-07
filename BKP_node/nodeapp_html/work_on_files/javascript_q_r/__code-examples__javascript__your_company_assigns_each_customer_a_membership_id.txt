@@ -1,0 +1,2 @@
+__code-examples__javascript__your_company_assigns_each_customer_a_membership_id__?
+//your company assigns each customer a membership id function createCheckDigit(membershipId) {   let arr = membershipId.split('');   while (arr.length &gt; 1) {     arr = arr.reduce((count, item) =&gt; {       return count + parseInt(item);     },0);     arr = arr.toString().split('');   }   return arr[0]; }   console.log(createCheckDigit(&quot;55555&quot;));

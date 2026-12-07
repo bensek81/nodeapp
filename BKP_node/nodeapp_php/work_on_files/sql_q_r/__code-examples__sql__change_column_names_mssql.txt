@@ -1,0 +1,2 @@
+__code-examples__sql__change_column_names_mssql__?
+--The following example renames the column TerritoryID in the table Sales.SalesTerritory to TerrID in the AdventureWorks database.  EXEC sp_rename 'Sales.SalesTerritory.TerritoryID', 'TerrID', 'COLUMN';

@@ -1,0 +1,5 @@
+__code-examples__java__jquery_set_data_attribute_value__?
+//&lt;div id=&quot;myElementID&quot; data-myvalue=&quot;37&quot;&gt;&lt;/div&gt; var a = $('#myElementID').data('myvalue'); //get myvalue $('#myElementID').data('myvalue',38); //set myvalue
+alert($('#outer').html());   // alerts &lt;div id=&quot;mydiv&quot; data-myval=&quot;10&quot;&gt; &lt;/div&gt; var a = $('#mydiv').data('myval'); //getter $('#mydiv').attr(&quot;data-myval&quot;,&quot;20&quot;); //setter alert($('#outer').html());   //alerts &lt;div id=&quot;mydiv&quot; data-myval=&quot;20&quot;&gt; &lt;/div&gt;
+//set the custom data value let mainDiv = $('#yourDivId').data('anyName', value); //access the custom data value mainDiv.data('anyName'); 
+&lt;a data-id=&quot;123&quot;&gt;link&lt;/a&gt;   var id = $(this).data(&quot;id&quot;); // Will set id to 123

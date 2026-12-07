@@ -1,0 +1,2 @@
+__code-examples__python__python_remove_empty_folders__?
+import os def drop_empty_folders(directory):     &quot;&quot;&quot;Verify that every empty folder removed in local storage.&quot;&quot;&quot;      for dirpath, dirnames, filenames in os.walk(directory, topdown=False):         if not dirnames and not filenames:             os.rmdir(dirpath)

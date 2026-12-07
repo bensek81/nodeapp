@@ -1,0 +1,2 @@
+__code-examples__php__wp_create_menu_location__?
+function wpb_custom_new_menu() { &nbsp;&nbsp;register_nav_menus( &nbsp;&nbsp;&nbsp;&nbsp;array( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'my-custom-menu' =&gt; __( 'My Custom Menu' ), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'extra-menu' =&gt; __( 'Extra Menu' ) &nbsp;&nbsp;&nbsp;&nbsp;) &nbsp;&nbsp;); } add_action( 'init', 'wpb_custom_new_menu' ); 

@@ -1,0 +1,5 @@
+__code-examples__python__find_max_value_index_in_value_count_pandas__?
+df = {'a': 3, 'b':4, 'c':5} df.max() #max() gives you the maximum value in the series. #Output 5  df.idxmax() #idx() gives you the index of the maximum values. #Output c  #NB: The same applies to min() and idxmin().  
+#use this to get the index of the max value of a column max_index = column.idxmax()
+max_value_column = df[&quot;column_name&quot;].max()
+# applying idxmax() function. df.idxmax(axis = 0)

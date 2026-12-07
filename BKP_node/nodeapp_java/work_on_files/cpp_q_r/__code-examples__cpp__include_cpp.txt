@@ -1,0 +1,4 @@
+__code-examples__cpp__include_cpp__?
+#include &lt;iostream&gt; #include &quot;foop.h&quot;  int main(int argc, char *argv[]) { int x=42; std::cout &lt;&lt; x &lt;&lt;std::endl; std::cout &lt;&lt; foo(x) &lt;&lt; std::endl; return 0; } 
+#include &lt;iostream&gt;  // Searches iostream in Standard C++ Header files but not in the Current file's folder #include &quot;myiostream.h&quot; // Searcher myiostream.h in the Current file's folder and also the Standard Header files
+#include &quot;enter_name_here.cpp&quot;  //Make sure the files are in the same directory. 

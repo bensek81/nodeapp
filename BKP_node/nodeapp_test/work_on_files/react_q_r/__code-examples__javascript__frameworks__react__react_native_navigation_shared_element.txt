@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__react_native_navigation_shared_element__?
+import { createSharedElementStackNavigator } from 'react-navigation-shared-element';
+
+const stackNavigator = createSharedElementStackNavigator(
+  {
+    List: ListScreen,
+    Detail: DetailScreen,
+  },
+  {
+    initialRouteName: 'List',
+  }
+);
+
+const AppContainer = createAppContainer(stackNavigator);__code-examples__javascript__frameworks__react__react_native_navigation_shared_element__?
+// ListScreen.js
+import { SharedElement } from 'react-navigation-shared-element';
+
+class ListScreen extends React.Component {
+  renderItem(item) {
+    const { navigation } = this.props;
+    return (
+      <Tou

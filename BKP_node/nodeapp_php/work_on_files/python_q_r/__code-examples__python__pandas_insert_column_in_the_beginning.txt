@@ -1,0 +1,2 @@
+__code-examples__python__pandas_insert_column_in_the_beginning__?
+insert_index = 0 insert_colname = 'new column' insert_values = [1, 2, 3, 4, 5] # this can be a numpy array too df.insert(loc=insert_index, column=insert_colname, value=insert_values)

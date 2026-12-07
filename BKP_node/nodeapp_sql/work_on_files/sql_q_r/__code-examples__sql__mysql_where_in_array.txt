@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_where_in_array__?
+-- SQL SELECT * FROM table WHERE column IN('value1','value2','value3')  -- Javascript $string=&quot;1,2,3,4,5&quot;; $array=array_map('intval', explode(',', $string)); $array = implode(&quot;','&quot;,$array); $query=mysqli_query($conn, &quot;SELECT name FROM users WHERE id IN ('&quot;.$array.&quot;')&quot;);
+$sql = 'SELECT *            FROM `table`           WHERE `id` IN (' . implode(',', array_map('intval', $array)) . ')';

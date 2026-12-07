@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_post_data_into_an_iframe_from_textarea_live__?
+ $("textarea").on('change keyup paste', function(){
+            $("iframe").contents().find("html").html($("id, class or div").val())
+        })

@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_get_ip_address_in_ubuntu__?
+ip address show
+hostname -I | cut -d' ' -f1
+Open your command prompt and type following command shown below and press enter  ifconfig -a

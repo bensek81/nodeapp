@@ -1,0 +1,9 @@
+__code-examples__shell__create_a_branch_command__?
+$ git checkout -b [name_of_your_new_branch]
+$ git remote add [name_of_your_remote] [name_of_your_new_branch]
+$ git push [name_of_your_new_remote] [url]
+$ git push origin :[name_of_your_new_branch]
+$ git branch -a
+$ git branch -d [name_of_your_new_branch]
+$ git fetch [name_of_your_remote]
+$ git push origin [name_of_your_new_branch]

@@ -1,0 +1,2 @@
+__code-examples__php__how_many_files_in_dir_php__?
+$fi = new FilesystemIterator(__DIR__, FilesystemIterator::SKIP_DOTS); printf(&quot;There were %d Files&quot;, iterator_count($fi));

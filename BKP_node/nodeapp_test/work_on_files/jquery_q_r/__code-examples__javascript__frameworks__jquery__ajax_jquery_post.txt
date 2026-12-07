@@ -1,0 +1,79 @@
+__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+var formData = {name:"John", surname:"Doe", age:"31"}; //Array 
+
+$.ajax({
+    url : "https://example.com/rest/getData", // Url of backend (can be python, php, etc..)
+    type: "POST", // data type (can be get, post, put, delete)
+    data : formData, // data in json format
+  	async : false, // enable or disable async (optional, but suggested as false if you need to populate data afterwards)
+    success: function(response, textStatus, jqXHR) {
+    	console.log(response);
+    },
+    error: function (jqXHR, textStatus, errorThrown) {
+		console.log(jqXHR);
+      	console.log(textStatus);
+      	console.log(errorThrown);
+    }
+});__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+<script type="text/javascript">
+    function send() {
+        var person = {
+            name: $("#id-name").val(),
+            address:$("#id-address").val(),
+            phone:$("#id-phone").val()
+        }
+
+        $('#target').html('sending..');
+
+        $.ajax({
+            url: '/test/PersonSubmit',
+            type: 'post',
+            dataType: 'json',
+            contentType: 'application/json',
+            success: function (data) {
+                $('#target').html(data.msg);
+            },
+            data: JSON.stringify(person)
+        });
+    }
+</script>__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+$.post( "test.php", { name: "John", time: "2pm" })
+  .done(function( data ) {
+    alert( "Data Loaded: " + data );
+  });
+__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+$.ajax({
+  type: "POST",
+  url: url,
+  data: data,
+  success: success,
+  dataType: dataType
+});
+__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+$.ajax({
+  method: "POST",
+  url: "some.php",
+  data: { name: "John", location: "Boston" }
+})
+
+__code-examples__javascript__frameworks__jquery__ajax_jquery_post__?
+ $.ajax({
+
+   url     : "file.php",
+   method  : "POST",
+
+       data: { 
+         //key                      :   value 
+         action                   	:   action , 
+         key_1   					:   value_key_1,
+         key_2   					:   value_key_2
+       }
+   })
+
+   .fail(function() { return false; })
+	// Appel OK
+   .done(function(data) {
+
+   console.log(data);
+
+ });

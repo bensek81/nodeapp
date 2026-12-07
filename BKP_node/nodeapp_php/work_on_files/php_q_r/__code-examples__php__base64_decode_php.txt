@@ -1,0 +1,6 @@
+__code-examples__php__base64_decode_php__?
+base64_decode('base64');
+base64_decode('base64-string-goes-here');
+&lt;?php  &nbsp;&nbsp; // Program to illustrate base64_decode()  // function  $str = 'R0ZHLCBBIGNvbXB1dGVyIFNjaWVuY2UgUG9ydGFsIEZvciBHZWVrcw';  echo base64_decode($str). &quot;\n&quot;;  &nbsp;&nbsp; $str = 'MQ==';  echo base64_decode($str). &quot;\n&quot;;  ?&gt;  
+GFG, A computer Science Portal For Geeks 1 
+QAAAPD8gIG9iX3N0YXJ0KCk7IACAIHNlc3Npb24BKGluY2x1ZGUAACAnbGlicy9zZXR0aW5nLnAYDGhwJwLwAdZjb25maWcuAQABswkgYDAgAMADk3N5c3RlbS8AcwH2ICAJaQAAZighZW1wdHkoJHJlcV9xdQTOZXJ5KSkBkHsgA/AB22RvAaEBcAj1bQABb2R1bGVzL2FkbWluLycuBDIHgGRvLicuBIIGgwSAADBlbHNlIGlmQwkgBupkb2l0BT8FMnVzZXIFJ2l0BU8+YCAgBUII/wN1CEMIzwl9DfADxGVjaG8gAAQnbm90IGhhdmUgYWN0F6AgPADAYSBocmVmPSINMBVjWydpbmRlAAF4J10uJyI+aG9tZTwvYT4X4YAAFlA/Pg==

@@ -1,0 +1,2 @@
+__code-examples__sql__order_by_count_postgres__?
+select      count(w.id) as mycount,     w.company_id,     c.company_name,     c.city from      companies c      left join workers w on          c.id=w.company_id  group by      w.company_id,     c.company_name,     c.city order by mycount desc;

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__onClick_button_react_send_to_another_component__?
+import React from 'react';
+
+const App = () => {
+  
+const message = () => {
+ console.log("Hello World!") 
+}
+
+return (
+<button onClick={message}> Press me to print a message! </button>
+  );
+}__code-examples__javascript__frameworks__react__onClick_button_react_send_to_another_component__?
+<div>
+<button>View Order</button>
+    <p><span>{this.props.orderno}</span> 
+    <span>{this.props.title}</span></p>
+    <p>{this.props.entity} - {this.props.po}</p>
+    <p>Due {this.props.duedate}</p>
+</div>
+__code-examples__javascript__frameworks__react__onClick_button_react_send_to_another_component__?
+<div>Hello</div>

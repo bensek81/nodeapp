@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_string_search_case_insensitive__?
+function stringContainsCaseInsensitive(search, subject){      return subject.toLowerCase().indexOf(search.toLowerCase()) !== -1;  }    stringContainsCaseInsensitive(&quot;red&quot;,&quot;We painted the room red.&quot;);//true

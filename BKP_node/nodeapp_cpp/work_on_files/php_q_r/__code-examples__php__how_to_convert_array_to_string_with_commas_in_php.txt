@@ -1,0 +1,4 @@
+__code-examples__php__how_to_convert_array_to_string_with_commas_in_php__?
+$arr = array ( 0 =&gt; &quot;lorem&quot;, 1 =&gt; &quot;ipsum&quot;, 2 =&gt; &quot;dolor&quot;);  $str = implode (&quot;, &quot;, $arr);
+$string = implode(', ', $tags);
+ $tags = implode(', ', array('tag1','tag2','tag3','tag4'));

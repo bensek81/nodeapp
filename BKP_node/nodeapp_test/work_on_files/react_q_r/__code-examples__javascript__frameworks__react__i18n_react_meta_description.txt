@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__i18n_react_meta_description__?
+import { useIntl } from 'react-intl';
+
+const DescriptionMeta = () => {
+  const { formatMessage: f } = useIntl();
+
+  return (
+    <Helmet>
+      <meta name="description" content={f({ id: 'meta.description' })} />
+    </Helmet>
+  );
+};

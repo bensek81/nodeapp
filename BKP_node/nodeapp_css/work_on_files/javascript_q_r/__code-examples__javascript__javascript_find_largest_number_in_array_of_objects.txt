@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_find_largest_number_in_array_of_objects__?
+var peopleData = [     { name: &quot;Paul&quot;, height: 180, age: 21 },     { name: &quot;Johnny&quot;, height: 198, age: 43 },     { name: &quot;Brad&quot;, height: 172, age: 49 },     { name: &quot;Dwayne&quot;, height: 166, age: 15 } ];  //Find biggest height number var maxHeight = 0;  for (var i = 0; i &lt; heights.length; i++) {     if (peopleData[i].height &gt; maxHeight) {         maxHeight = peopleData[i].height;     } }
+Math.max.apply(Math, array.map(function(o) { return o.y; }))
+const shots = [   {id: 1, amount: 2},   {id: 2, amount: 4},   {id: 3, amount: 52},   {id: 4, amount: 36},   {id: 5, amount: 13},   {id: 6, amount: 33} ];  shots.reduce((acc, shot) =&gt; acc = acc &gt; shot.amount ? acc : shot.amount, 0); 
+const max = data.reduce((prev, current) =&gt; (prev.y &gt; current.y) ? prev : current) 

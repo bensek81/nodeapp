@@ -1,0 +1,3 @@
+__code-examples__php__php_unique_id__?
+uniqid ([ string $prefix = &quot;&quot; [, bool $more_entropy = FALSE ]] ) : string
+function gen_uid($l=10){     return substr(str_shuffle(&quot;0123456789abcdefghijklmnopqrstuvwxyz&quot;), 0, $l); } 

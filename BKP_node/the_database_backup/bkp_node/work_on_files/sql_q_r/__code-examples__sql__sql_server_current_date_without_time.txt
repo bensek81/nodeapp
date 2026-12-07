@@ -1,0 +1,3 @@
+__code-examples__sql__sql_server_current_date_without_time__?
+SELECT CAST (GETDATE() AS DATE)
+select CAST(GETDATE() as time(0))

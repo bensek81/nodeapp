@@ -1,0 +1,4 @@
+__code-examples__java__how_to_find_power_of_a_number_in_java__?
+int powerOfNumber = (int) Math.pow(number, power);
+int n=Math.pow(N, P); 
+@Test 	public void powerOfTheNumberProgram13() { 		Scanner scanner = new Scanner(System.in); 		System.out.println(&quot;Enter any NUMBER: &quot;); 		int number = scanner.nextInt(); 		System.out.println(&quot;Enter the POWER: &quot;); 		int power = scanner.nextInt(); 		scanner.close(); 		// Logic for finding the POWER of number 		int powerOfNumber = (int) Math.pow(number, power); 		System.out.println(&quot;Power of a &quot; + number + &quot;^&quot; + power + &quot;: &quot; + powerOfNumber); 	}

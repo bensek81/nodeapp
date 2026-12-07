@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_c_program_to_c_%2B%2B__online__?
+// Ex.14 A C Program to find greatest of 3 numbers (nested-if) #include&lt;conio.h&gt; #include&lt;stdio.h&gt; void main() { int x,y,z; clrscr(); printf(&quot;Enter three values\n&quot;); scanf(&quot;%d%d%d&quot;,&amp;x,&amp;y,&amp;z); if(x&gt;y) 	{ 		if(x&gt;z) 		printf(&quot;%d is greater&quot;,x); 	} else if(y&gt;z) 	printf(&quot;%d is greater&quot;,y); else 	printf(&quot;%d is greater&quot;,z); getch(); }

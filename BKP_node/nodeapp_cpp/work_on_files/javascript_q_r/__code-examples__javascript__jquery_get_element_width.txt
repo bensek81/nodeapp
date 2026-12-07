@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_get_element_width__?
+$('#element').width();
+$(&quot;.example&quot;).width(&quot;px&quot;);
+$(&quot;#divId&quot;).width();
+ $(&quot;button&quot;).click(function(){  &nbsp;&nbsp;var txt = &quot;&quot;;  &nbsp;&nbsp;txt += &quot;Width: &quot; + $(&quot;#div1&quot;).width() + &quot;&lt;/br&gt;&quot;;  &nbsp;&nbsp;txt += &quot;Height: &quot; + $(&quot;#div1&quot;).height();  &nbsp;&nbsp;$(&quot;#div1&quot;).html(txt);  }); 
+// Returns width of HTML document $( document ).width();

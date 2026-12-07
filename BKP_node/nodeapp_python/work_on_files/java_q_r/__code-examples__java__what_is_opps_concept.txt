@@ -1,0 +1,2 @@
+__code-examples__java__what_is_opps_concept__?
+class Person {  void walk() {   System.out.println(&ldquo;Can Run&hellip;.&rdquo;);  } } class Employee extends Person {  void walk() {   System.out.println(&ldquo;Running Fast&hellip;&rdquo;);  }  public static void main(String arg[]) {   Person p = new Employee(); //upcasting   p.walk();  } }

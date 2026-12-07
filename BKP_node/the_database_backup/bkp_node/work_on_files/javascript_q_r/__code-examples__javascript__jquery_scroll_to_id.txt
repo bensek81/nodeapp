@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_scroll_to_id__?
+  $('html, body').animate(     {       scrollTop: $($(this).attr('href')).offset().top,     },     500,     'linear'   )

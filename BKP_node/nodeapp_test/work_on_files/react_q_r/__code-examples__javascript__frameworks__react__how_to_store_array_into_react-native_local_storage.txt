@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__how_to_store_array_into_react-native_local_storage__?
+var myArray = ['one','two','three'];
+
+try {
+  await AsyncStorage.setItem('@MySuperStore:key', JSON.stringify(myArray));
+} catch (error) {
+  // Error saving data
+}
+
+try {
+  const myArray = await AsyncStorage.getItem('@MySuperStore:key');
+  if (myArray !== null) {
+    // We have data!!
+    console.log(JSON.parse(myArray));
+  }
+} catch (error) {
+  // Error retrieving data
+}

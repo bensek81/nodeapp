@@ -1,0 +1,4 @@
+__code-examples__css__center_nav_bar_css__?
+div#nav{   text-align: center; } div#nav ul{   display: inline-block; } 
+/* css code */ .container{               top: 50%;   left: 50%;   transform: translateX(-50%) translateY(-50%);   position: absolute; }  /* html code */ &lt;div class=&quot;container&quot;&gt;     &lt;li&gt;&lt;a href=&quot;#&quot; class=&quot;link&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;     &lt;li&gt;&lt;a href=&quot;#&quot; class=&quot;link&quot;&gt;About Us&lt;/a&gt;&lt;/li&gt;     &lt;li&gt;&lt;a href=&quot;#&quot; class=&quot;link&quot;&gt;Services&lt;/a&gt;&lt;/li&gt;     &lt;li&gt;&lt;a href=&quot;#&quot; class=&quot;link&quot;&gt;Gallery&lt;/a&gt;&lt;/li&gt;     &lt;li&gt;&lt;a href=&quot;#&quot; class=&quot;link&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt; &lt;/div&gt;
+#nav ul {     display: inline-block;     list-style-type: none; } 

@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_delete_user_in_mysql__?
+DROP USER 'jeffrey'@'localhost';
+DROP USER IF EXISTS 'user'@'127.0.0.1' ;
+REVOKE ALL PRIVILEGES ON database_name.* FROM 'username'@'host'; OR  DROP USER 'username'@'host';
+DROP USER 'jeffrey'@'localhost';  FOR DELETING USER 

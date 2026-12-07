@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__How_do_I_check_whether_a_checkbox_is_checked_in_jQuery%3F__?
+if ($('#grepperRocks').is(':checked')) {
+	// this checkbox is checked
+}__code-examples__javascript__frameworks__jquery__How_do_I_check_whether_a_checkbox_is_checked_in_jQuery%3F__?
+$('#' + id).is(":checked")

@@ -1,0 +1,2 @@
+__code-examples__php__php_insert_array_into_mysql_table__?
+$matstring=implode(&quot;','&quot;,$matrix[1]); mysql_query('INSERT INTO Australia (Price, Company, Days, Weight) VALUES ('$matstring')');

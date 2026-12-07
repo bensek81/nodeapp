@@ -1,0 +1,3 @@
+__code-examples__php__timeout_php__?
+//place this before any script you want to calculate time $time_start = microtime(true);   //sample script for($i=0; $i&lt;1000; $i++){  //do anything }  $time_end = microtime(true); $execution_time = ($time_end - $time_start); echo '&lt;b&gt;Total Execution Time:&lt;/b&gt; '.($execution_time*1000).'Milliseconds'; 
+&lt;?php  set_time_limit(20);  while ($i&lt;=10) {         echo &quot;i=$i &quot;;         sleep(100);         $i++; }  ?&gt;  Output: i=0 i=1 i=2 i=3 i=4 i=5 i=6 i=7 i=8 i=9 i=10

@@ -1,0 +1,2 @@
+__code-examples__sql__enum_mysql__?
+ create table users(   id int unsigned auto_increment,   name varchar(30) not null,   email char(30),    telephone varchar(15),   password varchar(10),   user_type enum('manager','user'),   primary key(email)  );

@@ -1,0 +1,2 @@
+__code-examples__shell__docker_delete_existing_volumes__?
+docker volume rm $(docker volume ls -q)

@@ -1,0 +1,2 @@
+__code-examples__cpp__qstring_get_if_empty__?
+QString str = &quot;&quot;; if(str.size() == 0){ //if str is empty or null 	 } else if(str.isEmpty()){ //if str is empty but not null 	 } else if(str.isNull()){ //if str is empty and null 	 }

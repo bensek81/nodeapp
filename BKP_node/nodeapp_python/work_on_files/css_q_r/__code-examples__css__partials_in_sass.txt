@@ -1,0 +1,3 @@
+__code-examples__css__partials_in_sass__?
+@import &quot;variables&quot;; @import &quot;colors&quot;; @import &quot;reset&quot;;  reset.scss  @import &quot;reset&quot;;  body {   font-family: Helvetica, sans-serif;   font-size: 18px;   color: red; }
+   @import &quot;colors&quot;;  body {    &nbsp;   font-family: Helvetica, sans-serif; &nbsp;   font-size: 18px; &nbsp; color: $myBlue; }  

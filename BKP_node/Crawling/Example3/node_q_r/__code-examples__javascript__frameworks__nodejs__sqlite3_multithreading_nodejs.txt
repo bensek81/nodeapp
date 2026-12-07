@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__nodejs__sqlite3_multithreading_nodejs__?
+const cluster = require('cluster');
+const db = new sqlite3.Database(':memory:')
+
+if (cluster.isMaster) {
+    console.log(`Master ${process.pid} is running`);
+    cluster.fork()
+        .on('exit', (worker, code, signal) => {
+            console.log(`worker ${worker.process.pid} died`);
+        });
+    cluster.fork()
+        .on('exit', (worker, code, signal) => {
+            console.log(`worker ${worker.process.pid} died`);
+        });
+
+} else if (cluster.worker.id === 1){
+  db.run(QUERY1);
+} else {
+ db.run(QUERY2);
+}

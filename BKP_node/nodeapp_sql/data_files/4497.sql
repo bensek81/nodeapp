@@ -1,0 +1,13 @@
+4497
+
+Tue Oct 12 2021 11:01:14 GMT+0100 (GMT+01:00)
+
+ timestamp in sqlite
+
+CREATE TABLE MyTable(
+  ID INTEGER PRIMARY KEY,
+  Name TEXT,
+  Other STUFF,
+  Timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+

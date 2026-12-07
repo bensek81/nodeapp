@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_connect_command__?
+mysql.exe &ndash;uroot &ndash;p
+mysql --host=localhost --user=myname --password mydb mysql -h localhost -u myname -p mydb
+mysql --host=localhost --port=myport --user=myname --password mysql -h localhost -u myname -p --port=myport

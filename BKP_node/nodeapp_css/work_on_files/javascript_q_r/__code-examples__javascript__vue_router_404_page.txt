@@ -1,0 +1,2 @@
+__code-examples__javascript__vue_router_404_page__?
+const ROUTER_INSTANCE = new VueRouter({     mode: &quot;history&quot;,     routes: [         { path: &quot;/&quot;, component: HomeComponent },         // ... other routes ...         // and finally the default route, when none of the above matches:         { path: &quot;*&quot;, component: PageNotFound }     ] }) 

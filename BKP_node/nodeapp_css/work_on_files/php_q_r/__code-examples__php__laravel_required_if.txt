@@ -1,0 +1,4 @@
+__code-examples__php__laravel_required_if__?
+&quot;sale_price&quot; =&gt; &quot;required_if:list_type,==,selling&quot; 
+        $request-&gt;validate([             'daily_movement_id'=&gt;'required_with:daily_movement',             'daily_movement'=&gt;'required_with:daily_movement_id',         ]); //////////////////////////////////////////////////////         $request-&gt;validate([             'daily_movement_id'=&gt;'required_without:daily_movement',             'daily_movement'=&gt;'required_without:daily_movement_id',         ]);
+public function rules()  {     return [       'reclamo_procede'  =&gt; 'max:1',                    'solucion_minutos' =&gt; 'required_if:reclamo_procede,==,si',      ];  }

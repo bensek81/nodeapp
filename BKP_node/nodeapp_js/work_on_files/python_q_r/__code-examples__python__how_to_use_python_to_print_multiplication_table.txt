@@ -1,0 +1,2 @@
+__code-examples__python__how_to_use_python_to_print_multiplication_table__?
+num = int(input('Which table you need write it here:'))  starting_range = int(input('write the number from where to start:')) ending_range = int(input('write the end of the number you need:')) print() print('So This is the table of', num) for i in range(starting_range, ending_range + 1):    print(num, 'x', i, '=', num*i) 

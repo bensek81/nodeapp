@@ -1,0 +1,3 @@
+__code-examples__shell__fsl_T1w__?
+#!/bin/sh  # FSL tool to crop the neck (usually for a T1w image):  robustfov -i T1w -r T1w_cropped
+#!/bin/sh  # fsl_anat will clean up the T1w image &amp; normalize it to standard space # including bias correction, tissue segmentation &amp; subcortical  # segmentation (FIRST), though it creates the image in 2mm MNI space. # Output is generated in a subdirectory named for the image but with the  # extension .anat (e.g., T1w.anat)  # Do all processing fsl_anat -i T1w   # Do not run reorient, segmentation or FIRST subcortical segmentation fsl_anat -i T1w --noreorient --noseg --nosubcortseg

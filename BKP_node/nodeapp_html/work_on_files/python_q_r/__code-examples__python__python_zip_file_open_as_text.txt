@@ -1,0 +1,2 @@
+__code-examples__python__python_zip_file_open_as_text__?
+with ZipFile('spam.zip') as myzip:     with myzip.open('eggs.txt') as myfile:        eggs = io.TextIOWrapper(myfile)

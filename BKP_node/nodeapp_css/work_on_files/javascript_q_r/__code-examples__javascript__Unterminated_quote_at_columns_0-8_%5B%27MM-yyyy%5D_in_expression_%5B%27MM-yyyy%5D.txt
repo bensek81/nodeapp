@@ -1,0 +1,2 @@
+__code-examples__javascript__Unterminated_quote_at_columns_0-8_%5B%27MM-yyyy%5D_in_expression_%5B%27MM-yyyy%5D__?
+&lt;!--ng-show expects expression while {{ }} is just shortcut for ng-bind directive. In your case --&gt; &lt;p ng-show=&quot;enabled('http://ballentines.herokuapp.com/' + finalist.slug + '.html') === 'novote'&quot;&gt;Not voted&lt;/p&gt;

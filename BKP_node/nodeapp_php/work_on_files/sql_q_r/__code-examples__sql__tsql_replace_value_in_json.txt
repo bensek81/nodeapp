@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_replace_value_in_json__?
+UPDATE MyTable set MyValue = REPLACE(value, 'OldValue', 'NewValue') WHERE MyValue LIKE '%OldValue%'

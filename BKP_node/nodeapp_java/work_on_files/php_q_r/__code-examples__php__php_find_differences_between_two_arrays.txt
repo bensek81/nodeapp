@@ -1,0 +1,2 @@
+__code-examples__php__php_find_differences_between_two_arrays__?
+ &lt;?php $array1&nbsp;=&nbsp;array(&quot;a&quot;&nbsp;=&gt;&nbsp;&quot;green&quot;,&nbsp;&quot;red&quot;,&nbsp;&quot;blue&quot;,&nbsp;&quot;red&quot;); $array2&nbsp;=&nbsp;array(&quot;b&quot;&nbsp;=&gt;&nbsp;&quot;green&quot;,&nbsp;&quot;yellow&quot;,&nbsp;&quot;red&quot;); $result&nbsp;=&nbsp;array_diff($array1,&nbsp;$array2);  print_r($result); ?&gt;  Array (     [1] =&gt; blue )

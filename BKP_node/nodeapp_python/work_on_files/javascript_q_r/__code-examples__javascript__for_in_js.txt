@@ -1,0 +1,7 @@
+__code-examples__javascript__for_in_js__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+//for ... in statement  const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }  // expected output: // &quot;a: 1&quot; // &quot;b: 2&quot; // &quot;c: 3&quot; 
+let obj = {   key1: &quot;value1&quot;,   key2: &quot;value2&quot;,   key3: &quot;value3&quot; }  Object.keys(obj).forEach(key =&gt; {     console.log(key, obj[key]); }); // key1 value1 // key2 value2 // key3 value3  // using for in - same output as above for (let key in obj) {   let value = obj[key];   console.log(key, value); }
+var i; //defines i for (i = 0; i &lt; 5; i++) { //starts loop   console.log(&quot;The Number Is: &quot; + i); //What ever you want }; //ends loop //Or: console.log(&quot;The Number Is: &quot; + 0); console.log(&quot;The Number Is: &quot; + 1); console.log(&quot;The Number Is: &quot; + 2); console.log(&quot;The Number Is: &quot; + 3); console.log(&quot;The Number Is: &quot; + 4); //They do the same thing! //Hope I helped!
+for (var i; i &lt; 10; i++) {    }
+const obj = { a: 1, b: 2 };  Object.keys(obj).forEach(key =&gt; { 	console.log(&quot;key: &quot;, key);   	console.log(&quot;Value: &quot;, obj[key]); } );

@@ -1,0 +1,2 @@
+__code-examples__cpp__error%3A_default_argument_given_for_parameter__?
+/* You are probably redefining the default parameter in the implementation of the function.  It should only be defined in the function declaration. */ //bad (this won't compile) string Money::asString(bool shortVersion=true){ }  //good (The default parameter is commented out, but you can remove it totally) string Money::asString(bool shortVersion /*=true*/){ }  //also fine, but maybe less clear as the commented out default parameter is removed string Money::asString(bool shortVersion){ } 

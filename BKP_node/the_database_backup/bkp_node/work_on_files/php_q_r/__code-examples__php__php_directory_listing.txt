@@ -1,0 +1,5 @@
+__code-examples__php__php_directory_listing__?
+if ($handle = opendir('.')) {      while (false !== ($entry = readdir($handle))) {          if ($entry != &quot;.&quot; &amp;&amp; $entry != &quot;..&quot;) {              echo &quot;$entry\n&quot;;         }     }      closedir($handle); }
+foreach(glob('includes/*.php') as $file) {     ... }
+$dir = '.'; $directories = glob($dir . '/*', GLOB_ONLYDIR);
+scandir ( string $directory [, int $sorting_order = SCANDIR_SORT_ASCENDING [, resource $context ]] ) : array

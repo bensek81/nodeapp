@@ -1,0 +1,6 @@
+__code-examples__javascript__js_check_if_object_has_property__?
+if (obj.hasOwnProperty('prop')) {     // do something }
+const object1 = new Object(); object1.property1 = 42;  console.log(object1.hasOwnProperty('property1')); // expected output: true
+for (var name in object) {       if (object.hasOwnProperty(name)) {          // do something with name                         }   }  // OR  const hero = {   name: 'Batman' };  hero.hasOwnProperty('name');     // =&gt; true hero.hasOwnProperty('realName'); // =&gt; false
+const hero = {   name: 'Batman' };  hero.hasOwnProperty('name');     // =&gt; true hero.hasOwnProperty('realName'); // =&gt; false
+var person = {'first_name': 'bill','age':20};    if ( person.hasOwnProperty('first_name') ) {      //person has a first_name property  }  

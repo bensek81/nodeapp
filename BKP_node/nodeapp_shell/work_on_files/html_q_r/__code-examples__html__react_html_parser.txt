@@ -1,0 +1,2 @@
+__code-examples__html__react_html_parser__?
+import&nbsp;React&nbsp;from&nbsp;'react';function&nbsp;transform(node)&nbsp;{&nbsp;&nbsp;if&nbsp;(node.type&nbsp;===&nbsp;'tag'&nbsp;&amp;&amp;&nbsp;node.name&nbsp;===&nbsp;'b')&nbsp;{&nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;&lt;div&gt;This&nbsp;was&nbsp;a&nbsp;bold&nbsp;tag&lt;/div&gt;;&nbsp;&nbsp;}}

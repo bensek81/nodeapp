@@ -1,0 +1,11 @@
+__code-examples__css__tailwind_css_in_react__?
+// craco.config.js module.exports = {   style: {     postcss: {       plugins: [         require('tailwindcss'),         require('autoprefixer'),       ],     },   }, }
+npx tailwindcss-cli@latest init
+  {     // ...     &quot;scripts&quot;: { -     &quot;start&quot;: &quot;react-scripts start&quot;, -     &quot;build&quot;: &quot;react-scripts build&quot;, -     &quot;test&quot;: &quot;react-scripts test&quot;, +     &quot;start&quot;: &quot;craco start&quot;, +     &quot;build&quot;: &quot;craco build&quot;, +     &quot;test&quot;: &quot;craco test&quot;,       &quot;eject&quot;: &quot;react-scripts eject&quot;     },   }
+npm install -D tailwindcss@npm:@tailwindcss/postcss7-compat postcss@^7 autoprefixer@^9
+// tailwind.config.js module.exports = {   purge: [],   darkMode: false, // or 'media' or 'class'   theme: {     extend: {},   },   variants: {     extend: {},   },   plugins: [], }
+npx create-react-app my-project cd my-project
+  // tailwind.config.js   module.exports = { -   purge: [], +   purge: ['./src/**/*.{js,jsx,ts,tsx}', './public/index.html'],     darkMode: false, // or 'media' or 'class'     theme: {       extend: {},     },     variants: {       extend: {},     },     plugins: [],   }
+npm install @craco/craco
+/* ./src/index.css */ @tailwind base; @tailwind components; @tailwind utilities;
+  // src/index.js   import React from 'react';   import ReactDOM from 'react-dom'; + import './index.css';   import App from './App';   import reportWebVitals from './reportWebVitals';    ReactDOM.render(     &lt;React.StrictMode&gt;       &lt;App /&gt;     &lt;/React.StrictMode&gt;,     document.getElementById('root')   );    // ...

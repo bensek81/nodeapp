@@ -1,0 +1,4 @@
+__code-examples__javascript__cypress_set_viewport_for_all_test_cases__?
+// pass viewport in cmd, this will over ride settings in cypress.json  &quot;script_name&quot;: &quot;./node_modules/.bin/cypress run --browser chrome --config viewportWidth=414,viewportHeight=896 --spec 'cypress/integration/file_name.js'&quot;       
+//add this in cypress.json {     &quot;viewportWidth&quot;: 1280,   &quot;viewportHeight&quot;: 720 }
+//for all test files, add this in cypress.json {     &quot;viewportWidth&quot;: 1280,   &quot;viewportHeight&quot;: 720 } //for individual file(applies for all test cases inside this file) //add a script in package.json  &quot;script_name&quot;: &quot;./node_modules/.bin/cypress run --browser chrome --config viewportWidth=414,viewportHeight=896 --spec 'cypress/integration/file_name.js'&quot;       

@@ -1,0 +1,2 @@
+__code-examples__php__mysql_get_the_last_id_php__?
+// Insert query  $query = &quot;insert into users(username,fname,lname) values('sonarika','Sonarika','Bhadoria')&quot;;   mysqli_query($con,$query);   // Get last insert id  $lastid = mysqli_insert_id($con); 

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_a_switch_case_statement_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main(){    int num = 5;    switch(num + 2) {       case 1:          cout &lt;&lt; &quot;Case1: Value is: &quot; &lt;&lt; num &lt;&lt; endl;       case 2:          cout &lt;&lt; &quot;Case2: Value is: &quot; &lt;&lt; num &lt;&lt; endl;       case 3:          cout &lt;&lt; &quot;Case3: Value is: &quot; &lt;&lt; num &lt;&lt; endl;       default:          cout &lt;&lt; &quot;Default: Value is: &quot; &lt;&lt; num &lt;&lt; endl;    }    return 0; }

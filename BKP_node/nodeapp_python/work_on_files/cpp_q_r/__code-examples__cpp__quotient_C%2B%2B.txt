@@ -1,0 +1,2 @@
+__code-examples__cpp__quotient_C%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  int main() {         int divisor, dividend, quotient, remainder;      cout &lt;&lt; &quot;Enter dividend: &quot;;     cin &gt;&gt; dividend;      cout &lt;&lt; &quot;Enter divisor: &quot;;     cin &gt;&gt; divisor;      quotient = dividend / divisor;     remainder = dividend % divisor;      cout &lt;&lt; &quot;Quotient = &quot; &lt;&lt; quotient &lt;&lt; endl;     cout &lt;&lt; &quot;Remainder = &quot; &lt;&lt; remainder;      return 0; }

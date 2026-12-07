@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_how_to_add_something_at_the_start_of_a_vector__?
+#include &lt;vector&gt;  int main() {     std::vector&lt;int&gt; v{ 1, 2, 3, 4, 5 };     v.insert(v.begin(), 6); }

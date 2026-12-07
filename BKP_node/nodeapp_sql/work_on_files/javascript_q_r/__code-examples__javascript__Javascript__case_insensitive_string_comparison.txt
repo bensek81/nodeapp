@@ -1,0 +1,2 @@
+__code-examples__javascript__Javascript__case_insensitive_string_comparison__?
+var name1 = &quot;Taylor Johnson&quot;;  var name2 =&quot;taylor johnson&quot;;    //convert to lowercase for case insensitive comparison  if(name1.toLowerCase() === name2.toLowerCase()){      //names are the same  }    

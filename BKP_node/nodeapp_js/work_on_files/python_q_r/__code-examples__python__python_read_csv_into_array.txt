@@ -1,0 +1,2 @@
+__code-examples__python__python_read_csv_into_array__?
+import csv   items = []  with open('file.csv') as csvfile:     	csvReader = csv.reader(csvfile)     	for row in csvReader:         		items.append(row[0])         print(items)

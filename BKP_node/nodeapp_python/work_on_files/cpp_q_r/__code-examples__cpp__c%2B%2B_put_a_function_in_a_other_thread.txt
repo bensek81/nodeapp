@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_put_a_function_in_a_other_thread__?
+void task1(std::string msg) {     std::cout &lt;&lt; &quot;task1 says: &quot; &lt;&lt; msg; } std::thread t1(task1, &quot;Hello&quot;);

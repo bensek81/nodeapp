@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_top_n_rows_per_group__?
+CREATE TABLE yourtable (   year int,   id varchar(20),   rate decimal(10,2) );  SELECT yourtable.* FROM   yourtable  INNER JOIN (   SELECT   id, GROUP_CONCAT(year ORDER BY rate DESC) grouped_year   FROM     yourtable   GROUP BY id) group_max ON yourtable.id = group_max.id AND FIND_IN_SET(year, grouped_year) &lt;=5 ORDER BY yourtable.id, yourtable.year DESC;

@@ -1,0 +1,2 @@
+__code-examples__javascript__chart_js_rotating_the_x_axis_labels__?
+var myChart = new Chart(ctx, {     type: 'bar',     data: chartData,     options: {         scales: {             xAxes: [{                 ticks: {                     autoSkip: false,                     maxRotation: 90,                     minRotation: 90                 }             }]         }     } });

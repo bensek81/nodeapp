@@ -1,0 +1,7 @@
+__code-examples__php__laravel_logout__?
+//make a route as a post and button should look like this  &lt;form action=&quot;{{ route('logout') }}&quot; method=&quot;post&quot;&gt;        @csrf        &lt;button type=&quot;submit&quot;&gt;Logout&lt;/button&gt; &lt;/form&gt; //Controller will be like this. public function store(){         auth()-&gt;logout();         return redirect()-&gt;route('home');     }
+if (!Auth::user()-&gt;isActive()) {     Auth::logout();      return Redirect::home(); }
+Auth::logout();
+composer require laravel/ui  php artisan ui vue --auth  npm install &amp;&amp; npm run dev
+public function logout (Request $request) { $accessToken = auth()-&gt;user()-&gt;token(); $token= $request-&gt;user()-&gt;tokens-&gt;find($accessToken); $token-&gt;revoke(); return response(['message' =&gt; 'You have been successfully logged out.'], 200); }
+composer require laravel/ui --dev php artisan ui vue --auth 

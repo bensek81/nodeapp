@@ -1,0 +1,2 @@
+__code-examples__cpp__sfml_mouse_click__?
+if (sf::Mouse::isButtonPressed(sf::Mouse::Left)) {     // left click... } // get global mouse position sf::Vector2i position = sf::Mouse::getPosition(); // set mouse position relative to a window sf::Mouse::setPosition(sf::Vector2i(100, 200), window);

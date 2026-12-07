@@ -1,0 +1,3 @@
+__code-examples__shell__install_next_auth__?
+npm i --save next-auth
+import NextAuth from &quot;next-auth&quot; import Providers from &quot;next-auth/providers&quot;  export default NextAuth({   providers: [     // OAuth authentication providers     Providers.Apple({       clientId: process.env.APPLE_ID,       clientSecret: process.env.APPLE_SECRET,     }),     Providers.Google({       clientId: process.env.GOOGLE_ID,       clientSecret: process.env.GOOGLE_SECRET,     }),     // Sign in with passwordless email link     Providers.Email({       server: process.env.MAIL_SERVER,       from: &quot;&lt;no-reply@example.com&gt;&quot;,     }),   ],   // SQL or MongoDB database (or leave empty)   database: process.env.DATABASE_URL, })

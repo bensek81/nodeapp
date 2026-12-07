@@ -1,0 +1,6 @@
+__code-examples__cpp__split_pdf__?
+from PyPDF2 import PdfFileWriter, PdfFileReader  inputpdf = PdfFileReader(open(&quot;document.pdf&quot;, &quot;rb&quot;))  for i in range(inputpdf.numPages):     output = PdfFileWriter()     output.addPage(inputpdf.getPage(i))     with open(&quot;document-page%s.pdf&quot; % i, &quot;wb&quot;) as outputStream:         output.write(outputStream) 
+Hope you have a nice day! These are some best pdf editing sites. 1) https://www.sodapdf.com/split-pdf/ 2) https://www.ilovepdf.com/split_pdf
+Best site I used so far https://www.pdf2go.com/split-pdf
+pdftk full-pdf.pdf cat 12-15 output outfile_p12-15.pdf
+#answer already in google. No need for code.

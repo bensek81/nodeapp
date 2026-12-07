@@ -1,0 +1,6 @@
+__code-examples__shell__git_amend_commit_message_after_push__?
+git commit --amend -m &quot;New commit message&quot; Then git push --force and you're done
+$ git commit --amend -m &quot;New and correct message&quot;
+git checkout branch_name git commit --amend -m &quot;Modified message&quot; # if previous commit is not pushed yet git push # or if previous comment was pushed in a previous commit: git push --force-with-lease branch_name
+git push --force &lt;repository&gt; &lt;branch&gt; 
+git push --force-with-lease &lt;repository&gt; &lt;branch&gt; 

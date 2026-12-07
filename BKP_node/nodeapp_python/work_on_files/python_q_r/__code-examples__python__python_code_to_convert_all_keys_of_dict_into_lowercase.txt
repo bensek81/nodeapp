@@ -1,0 +1,2 @@
+__code-examples__python__python_code_to_convert_all_keys_of_dict_into_lowercase__?
+my_dict = {'KEY1': &quot;Hello&quot;, 'Key2': &quot;World&quot;}  new_dict = dict((k.lower(), v) for k, v in my_dict .items())  print(new_dict

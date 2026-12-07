@@ -1,0 +1,2 @@
+__code-examples__sql__sql_join_two_queries__?
+SELECT t1.Activity, t1.&quot;Total Amount 2009&quot;, t2.&quot;Total Amount 2008&quot; FROM (query1) as t1, (query2) as t2 WHERE t1.Activity = t2.Activity 

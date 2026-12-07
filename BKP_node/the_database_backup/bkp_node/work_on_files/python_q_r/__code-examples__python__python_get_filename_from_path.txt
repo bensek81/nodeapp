@@ -1,0 +1,5 @@
+__code-examples__python__python_get_filename_from_path__?
+import os print(os.path.basename(your_path))
+import os files_and_directories = os.listdir(&quot;path/to/directory&quot;)
+import os infile = &quot;./../../../../_data/matrix_data/5mer_normalized.tsv&quot; print(os.path.basename(infile)) &gt;&gt;&gt; &quot;5mer_normalized.tsv&quot;
+filename = os.path.basename(&quot;path/to/file/sample.txt&quot;)

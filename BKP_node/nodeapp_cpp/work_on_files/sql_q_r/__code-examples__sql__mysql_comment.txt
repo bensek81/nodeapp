@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_comment__?
+-- This is a SQL Comment  /*  This is a multi-line SQL comment  */
+mysql&gt; SELECT 1+1;     # This comment continues to the end of line mysql&gt; SELECT 1+1;     -- This comment continues to the end of line mysql&gt; SELECT 1 /* this is an in-line comment */ + 1; mysql&gt; SELECT 1+ /* this is a multiple-line comment */ 1;
+#this is a comment -- this is a comment but requires a whitespace/tab/newline after the double -
+mysql comments

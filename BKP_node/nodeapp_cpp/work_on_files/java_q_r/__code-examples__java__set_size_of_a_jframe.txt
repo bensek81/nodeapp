@@ -1,0 +1,2 @@
+__code-examples__java__set_size_of_a_jframe__?
+import java.util.*; public static void main(string args){ JFrame frame = new JFrame(); frame.setSize(200,200); // Where you set size frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); frame.setVisible(true); }

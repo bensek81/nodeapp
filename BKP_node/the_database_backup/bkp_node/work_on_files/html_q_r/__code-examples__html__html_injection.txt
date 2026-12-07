@@ -1,0 +1,2 @@
+__code-examples__html__html_injection__?
+        var userposition=location.href.indexOf(&quot;user=&quot;);         var user=location.href.substring(userposition+5);         document.getElementById(&quot;Welcome&quot;).innerHTML=&quot; Hello, &quot;+user;      

@@ -1,0 +1,7 @@
+__code-examples__javascript__react_useeffect_async__?
+const MyFunctionnalComponent: React.FC = props =&gt; {   useEffect(() =&gt; {     // Using an IIFE     (async function anyNameFunction() {       await loadContent();     })();   }, []);        return &lt;div&gt;&lt;/div&gt;; };
+const getUsers = async () =&gt; {  const users = await axios.get('https://randomuser.me/api/?page=1&amp;results=10&amp;nat=us');  setUsers(users.data.results); };  useEffect(() =&gt; {  getUsers(); }, []);
+useEffect(() =&gt; {   (async function anyNameFunction() {await loadContent();})(); }, []); 
+  useEffect(() =&gt; {     (async () =&gt; {       const products = await api.index()       setFilteredProducts(products)       setProducts(products)     })()   }, [])  
+function myApp() {   const [data, setdata] = useState()    useEffect(() =&gt; {     async function fetchMyAPI() {       const response = await fetch('api/data')       response = await response.json()       setdata(response)     }      fetchMyAPI()   }, []) }
+function Example() {   const [data, dataSet] = useState&lt;any&gt;(null)    useEffect(() =&gt; {     async function fetchMyAPI() {       let response = await fetch('api/data')       response = await response.json()       dataSet(response)     }      fetchMyAPI()   }, [])    return &lt;div&gt;{JSON.stringify(data)}&lt;/div&gt; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__fibonacci_series_in_c%2B%2B_Recursive__?
+#include&lt;iostream&gt; using namespace std; int fib(int n) { &nbsp; &nbsp;if (n &lt;= 1) &nbsp; &nbsp;return n; &nbsp; &nbsp;return fib(n-1) + fib(n-2); } int main () { &nbsp; &nbsp;int n = 10, i; &nbsp; &nbsp;for(i=0;i&lt;n;i++) &nbsp; &nbsp;cout&lt;&lt;fib(i)&lt;&lt;&quot; &quot;; &nbsp; &nbsp;return 0; }

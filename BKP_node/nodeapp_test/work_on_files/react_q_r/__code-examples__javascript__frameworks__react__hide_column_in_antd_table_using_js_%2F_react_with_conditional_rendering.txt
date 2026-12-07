@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__react__hide_column_in_antd_table_using_js_%2F_react_with_conditional_rendering__?
+let columns = [
+  {
+    title: "Name",
+    dataIndex: "name",
+    key: "name"
+  },
+  {
+    title: "Age",
+    dataIndex: "age",
+    key: "age"
+  },
+  {
+    title: "Address",
+    dataIndex: "address",
+    key: "address"
+  },
+  {
+    title: "Action",
+    key: "action",
+    dataIndex: "action",
+    hidden: true
+  }
+].filter(item => !item.hidden);

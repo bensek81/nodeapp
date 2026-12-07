@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_write_if_case_in_select_query_in_select_statement__?
+SELECT player_name,        CASE WHEN year = 'FR' AND position = 'WR' THEN 'frosh_wr'             ELSE NULL END AS sample_case_statement   FROM benn.college_football_players 

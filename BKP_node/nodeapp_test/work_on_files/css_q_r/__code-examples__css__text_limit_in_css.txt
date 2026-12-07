@@ -1,0 +1,5 @@
+__code-examples__css__text_limit_in_css__?
+div {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+/*CSS to limit the text length inside a div*/ text-overflow: ellipsis; overflow: hidden; white-space: nowrap;
+body {    margin: 20px; }  .text {    overflow: hidden;    text-overflow: ellipsis;    display: -webkit-box;    -webkit-line-clamp: 2; /* number of lines to show */    -webkit-box-orient: vertical; }
+p {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis;   max-width: 200px; } 

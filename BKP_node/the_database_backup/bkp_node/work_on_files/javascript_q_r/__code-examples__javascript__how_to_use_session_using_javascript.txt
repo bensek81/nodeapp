@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_use_session_using_javascript__?
+BY LOVE sessionStorage.setItem(&quot;SessionName&quot;, &quot;SessionValue&quot;);
+&lt;script type=&quot;text/javascript&quot;&gt;     function GetUserName()     {          var username = '&lt;%= Session[&quot;UserName&quot;] %&gt;';         alert(username );     } &lt;/script&gt;
+&lt;script type=&quot;text/javascript&quot;&gt; function SetUserName() {     var userName = &quot;Shahid Bhat&quot;;     '&lt;%Session[&quot;UserName&quot;] = &quot;' + userName + '&quot;; %&gt;';      alert('&lt;%=Session[&quot;UserName&quot;] %&gt;'); } &lt;/script&gt;

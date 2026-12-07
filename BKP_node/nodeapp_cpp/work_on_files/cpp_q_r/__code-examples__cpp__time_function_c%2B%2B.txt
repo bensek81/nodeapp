@@ -1,0 +1,4 @@
+__code-examples__cpp__time_function_c%2B%2B__?
+/* Answer to: &quot;time function c++&quot; */  #include &lt;chrono&gt;  using namespace std::chrono;   auto start = high_resolution_clock::now();  auto stop = high_resolution_clock::now();  auto duration = duration_cast&lt;microseconds&gt;(stop - start);     cout &lt;&lt; duration.count() &lt;&lt; endl; 
+#include &lt;chrono&gt;  using namespace std::chrono;   auto start = high_resolution_clock::now();   // perform function to be timed here...  auto stop = high_resolution_clock::now();  cout &lt;&lt; duration_cast&lt;microseconds&gt;(stop - start).count() &lt;&lt; endl; 
+time_t time(time_t* arg);

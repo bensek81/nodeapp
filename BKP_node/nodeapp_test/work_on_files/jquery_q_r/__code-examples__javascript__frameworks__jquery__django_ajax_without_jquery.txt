@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__django_ajax_without_jquery__?
+from django.http import JsonResponse
+
+def get_random_number_json(request):
+    random_no = random.randint(1,100)
+    return JsonResponse({'random_no': random_no})

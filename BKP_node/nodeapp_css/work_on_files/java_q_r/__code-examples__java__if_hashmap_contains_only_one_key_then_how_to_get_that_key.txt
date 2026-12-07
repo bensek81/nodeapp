@@ -1,0 +1,2 @@
+__code-examples__java__if_hashmap_contains_only_one_key_then_how_to_get_that_key__?
+HashMap&lt;Node, Integer&gt; x = qu.remove();	 // This &quot;qu&quot; is a queue which is returning a Hashmap // of type HashMap&lt;Node, Integer&gt; this hashmap contains // only one key,value pair Node node = x.keySet().iterator().next(); // here we are extracting that &quot;KEY&quot; of hashMap into variable of Node type

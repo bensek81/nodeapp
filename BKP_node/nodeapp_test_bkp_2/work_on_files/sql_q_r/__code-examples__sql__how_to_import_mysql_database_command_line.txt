@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_import_mysql_database_command_line__?
+# if your database is not locally hosted mysql -u username -p -h dbhost dbname &lt; filename.sql
+mysql -u username -p new_database &lt; data-dump.sql 
+mysql&gt;create database yourDatabaseName; mysql&gt;use yourDatabaseName;

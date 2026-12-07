@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_declare_variable__?
+-- MySQL  SET @variable_name := value;
+SET start = 1; SET finish = 10;  SELECT * FROM places WHERE place BETWEEN start AND finish;
+-- MySQL  DECLARE variable_name datatype(size) [DEFAULT default_value]; -- Declaring a variable without specifying a default value will result it -- in being a null value. -- Declare is what allows us to create a variable
+SET @start = 1, @finish = 10;     

@@ -1,0 +1,7 @@
+__code-examples__python__import_matplotlib.pyplot_as_plt__?
+from matplotlib import pyplot as plt  import matplotlib.pyplot as plt 
+import matplotlib.pyplot as plt
+import matplotlib
+from matplotlib import pyplot as plt  import matplotlib.pyplot as plt1  print(dir(plt) == dir(plt1)) True
+import numpy as np import matplotlib.pyplot as plt  x = np.arange(0, 5, 0.1); y = np.sin(x) plt.plot(x, y) 
+plt.plot([1, 2, 3, 4], [1, 4, 9, 16]) # plot x against y

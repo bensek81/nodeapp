@@ -1,0 +1,4 @@
+__code-examples__sql__sql_server_reset_auto_increment__?
+ALTER TABLE tmp AUTO_INCREMENT = 3;
+DBCC CHECKIDENT (mytable, RESEED, 0)
+ALTER TABLE tablename AUTO_INCREMENT = 1

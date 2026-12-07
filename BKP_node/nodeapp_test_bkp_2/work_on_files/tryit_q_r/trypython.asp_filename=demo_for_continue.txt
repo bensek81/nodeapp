@@ -1,0 +1,6 @@
+trypython.asp?filename=demo_for_continue__?
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    continue
+  print(x) 

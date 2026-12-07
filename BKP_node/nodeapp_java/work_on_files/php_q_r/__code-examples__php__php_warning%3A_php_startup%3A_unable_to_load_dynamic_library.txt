@@ -1,0 +1,5 @@
+__code-examples__php__php_warning%3A_php_startup%3A_unable_to_load_dynamic_library__?
+If you are a windows user, make sure to uncomment this line in your php.ini  file: 	 extension_dir = &quot;ext&quot;
+It means there is an extension=... or zend_extension=... line in one of your php configuration files (php.ini, or another close to it) that is trying to load that extension : ixed.5.2.lin  Unfortunately that file or path doesn't exist or the permissions are incorrect.  Try to search in the .ini files that are loaded by PHP (phpinfo() can indicate which ones are) - one of them should try to load that extension. Either correct the path to the file or comment out the corresponding line.
+extension_dir=&quot;C:\full\path\to\php\ext\dir&quot; 
+comment out this line by adding a semi-colon in front ;extension=apc.so 

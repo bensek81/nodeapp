@@ -1,0 +1,2 @@
+__code-examples__shell__space_in_dock_mac__?
+defaults write com.apple.dock persistent-apps -array-add '{&quot;tile-type&quot;=&quot;spacer-tile&quot;;}' #When the terminal prompt appears again type the following command killall Dock

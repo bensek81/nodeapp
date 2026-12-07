@@ -1,0 +1,2 @@
+__code-examples__sql__influxdb_list_all_tags_for_a_measurement__?
+SHOW FIELD KEYS [ON &lt;database_name&gt;] [FROM &lt;measurement_name&gt;] # option a) 	SHOW FIELD KEYS ON MyDatebase FROM MyMesurement # option b) 	use MyDatebase 	SHOW FIELD KEYS FROM MyMesurement

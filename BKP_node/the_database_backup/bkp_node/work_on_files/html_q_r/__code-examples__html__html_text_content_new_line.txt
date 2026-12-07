@@ -1,0 +1,3 @@
+__code-examples__html__html_text_content_new_line__?
+&lt;p&gt; Will Mateson&lt;br /&gt; Box 61&lt;br /&gt; Cleveland, Ohio&lt;br /&gt; &lt;/p&gt;
+//setting this css style solving problem with new line in textContent h1.setAttribute('style', 'white-space: pre;');  //add \r\n in text everywhere You want for line-break (new line) h1.textContent = &quot;this is line one  \r\n and this is line 2&quot;;

@@ -1,0 +1,2 @@
+__code-examples__java__java_stdin__?
+public static void main(String[] args) {         StdOut.print(&quot;Type an int: &quot;);         int a = StdIn.readInt();         StdOut.println(&quot;Your int was: &quot; + a);         StdOut.println();     } }

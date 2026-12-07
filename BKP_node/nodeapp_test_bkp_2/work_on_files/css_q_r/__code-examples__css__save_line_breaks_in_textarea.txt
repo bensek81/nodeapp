@@ -1,0 +1,4 @@
+__code-examples__css__save_line_breaks_in_textarea__?
+// preserve line breaks ( \n -&gt; &lt;br&gt; )  $_translated_text = nl2br($_original_text);  
+&lt;p style=&quot;white-space:pre-warp&quot;&gt;multi-line text&lt;/p&gt;
+white-space: pre-wrap

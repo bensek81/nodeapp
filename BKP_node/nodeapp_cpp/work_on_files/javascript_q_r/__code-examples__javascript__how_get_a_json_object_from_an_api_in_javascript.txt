@@ -1,0 +1,2 @@
+__code-examples__javascript__how_get_a_json_object_from_an_api_in_javascript__?
+let url = 'https://example.com';  fetch(url) .then(res =&gt; res.json()) .then((out) =&gt; {   console.log('Checkout this JSON! ', out); }) .catch(err =&gt; { throw err });

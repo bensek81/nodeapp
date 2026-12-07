@@ -1,0 +1,2 @@
+__code-examples__java__bigdecimal_divide_java__?
+        BigDecimal mark1 = new BigDecimal(&quot;78&quot;);         BigDecimal total = new BigDecimal(&quot;100&quot;);         BigDecimal c = mark1.divide(total, 2, RoundingMode.HALF_UP);

@@ -1,0 +1,3 @@
+__code-examples__css__how_to_make_border_for_letters_in_css__?
+h1 {     /* 1 pixel black shadow to left, top, right and bottom */     text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;      font-family: sans; color: yellow; }
+h1 {     -webkit-text-stroke: 2px black; /* width and color */      font-family: sans; color: yellow; }

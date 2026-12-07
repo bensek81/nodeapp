@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_uppercase_first_character_of_each_word__?
+//capitalize only the first letter of the string.   function capitalizeFirstLetter(string) {      return string.charAt(0).toUpperCase() + string.slice(1);  }  //capitalize all words of a string.   function capitalizeWords(string) {      return string.replace(/(?:^|\s)\S/g, function(a) { return a.toUpperCase(); });  };
+function capitalizeFirstLetter(string) {   return string.charAt(0).toUpperCase() + string.slice(1); }  console.log(capitalizeFirstLetter('foo bar bag')); // Foo
+const uppercaseWords = str =&gt; str.replace(/^(.)|\s+(.)/g, c =&gt; c.toUpperCase());  // Example uppercaseWords('hello world');      // 'Hello World'

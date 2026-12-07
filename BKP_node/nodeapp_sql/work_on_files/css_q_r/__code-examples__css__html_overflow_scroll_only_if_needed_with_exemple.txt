@@ -1,0 +1,3 @@
+__code-examples__css__html_overflow_scroll_only_if_needed_with_exemple__?
+p {     width: 12em;   height: 6em;   border: dotted;       /* le contenu n'est pas rogn&eacute; */   overflow: visible;   } 
+p {   /* les ascenseurs sont toujours affich&eacute;s */   overflow: scroll; } 

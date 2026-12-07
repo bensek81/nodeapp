@@ -1,0 +1,3 @@
+__code-examples__java__find_number_of_digits_in_a_number_java__?
+(int)Math.floor(Math.log10(Your_number_name_goes_here) + 1); 
+import java.util.Scanner; public class CountingDigitsInInteger { &nbsp; &nbsp;public static void main(String args[]){ &nbsp; &nbsp; &nbsp; Scanner sc = new Scanner(System.in); &nbsp; &nbsp; &nbsp; int count = 0; &nbsp; &nbsp; &nbsp; System.out.println(&quot;Enter a number ::&quot;); &nbsp; &nbsp; &nbsp; int num = sc.nextInt(); &nbsp; &nbsp; &nbsp; while(num!=0){ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;num = num/10; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;count++; &nbsp; &nbsp; &nbsp; } &nbsp; &nbsp; &nbsp; System.out.println(&quot;Number of digits in the entered integer are :: &quot;+count); &nbsp; &nbsp;} }

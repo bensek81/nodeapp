@@ -1,0 +1,5 @@
+__code-examples__javascript__iterate_key_value_object_javascript__?
+'use strict'; // ECMAScript 2017 const object = {'a': 1, 'b': 2, 'c' : 3}; for (const [key, value] of Object.entries(object)) {   console.log(key, value); }
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+for (const [key, value] of Object.entries(object1)) {   console.log(`${key}: ${value}`); } 
+const fruits = { apple: 28, orange: 17 }  for(key in fruits){ 	console.log(key) }

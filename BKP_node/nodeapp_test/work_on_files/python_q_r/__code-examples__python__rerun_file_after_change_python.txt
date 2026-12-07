@@ -1,0 +1,2 @@
+__code-examples__python__rerun_file_after_change_python__?
+import os import sys os.execv(sys.executable, ['python'] + sys.argv)

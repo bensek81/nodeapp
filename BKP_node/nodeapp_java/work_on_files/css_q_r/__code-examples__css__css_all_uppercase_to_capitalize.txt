@@ -1,0 +1,5 @@
+__code-examples__css__css_all_uppercase_to_capitalize__?
+.uppercase {   text-transform: uppercase; }  #example {   text-transform: none;	/* No capitalization, the text renders as it is (default) */   text-transform: capitalize;	/* Transforms the first character of each word to uppercase */   text-transform: uppercase;	/* Transforms all characters to uppercase */   text-transform: lowercase;	/* Transforms all characters to lowercase */   text-transform: initial;	/* Sets this property to its default value */   text-transform: inherit;	/* Inherits this property from its parent element */ }
+.link {   text-transform: lowercase;   }  .link::first-line {   text-transform: capitalize; }
+input {      text-transform: uppercase; }
+.link {   text-transform: lowercase; }  .link::first-line {   text-transform: capitalize; }

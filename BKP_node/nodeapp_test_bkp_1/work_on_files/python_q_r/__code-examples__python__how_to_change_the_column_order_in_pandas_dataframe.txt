@@ -1,0 +1,4 @@
+__code-examples__python__how_to_change_the_column_order_in_pandas_dataframe__?
+df = df.reindex(columns=column_names)
+# setting up a dummy dataframe raw_data = {'name': ['Willard Morris', 'Al Jennings', 'Omar Mullins', 'Spencer McDaniel'],         'age': [20, 19, 22, 21],         'favorite_color': ['blue', 'red', 'yellow', &quot;green&quot;],         'grade': [88, 92, 95, 70]} df = pd.DataFrame(raw_data, index = ['Willard Morris', 'Al Jennings', 'Omar Mullins', 'Spencer McDaniel']) df  #now 'age' will appear at the end of our df df = df[['favorite_color','grade','name','age']] df.head()
+cols = df.columns.tolist() # Rearrange the list any way you want cols = cols[-1:] + cols[:-1] df = df[cols]

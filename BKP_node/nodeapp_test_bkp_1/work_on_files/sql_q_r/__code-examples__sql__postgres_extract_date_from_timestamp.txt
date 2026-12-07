@@ -1,0 +1,5 @@
+__code-examples__sql__postgres_extract_date_from_timestamp__?
+SELECT DATE(column_name) FROM table_name;
+SELECT DATE(column_name) FROM table_name; 
+SELECT DATE(SUBSTRING('2018-07-25 10:30:30' FROM 1 FOR 10)); 
+SELECT '2018-07-25 10:30:30'::TIMESTAMP::DATE; 

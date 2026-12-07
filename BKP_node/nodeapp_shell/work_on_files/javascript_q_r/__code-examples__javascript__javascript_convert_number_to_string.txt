@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_convert_number_to_string__?
+var myNumber=120;  var myString = myNumber.toString(); //converts number to string &quot;120&quot;
+num.toString();
+var num = 15; var n = num.toString();
+var num = 15; var n = num.toString(); /* now */ &quot;15&quot;
+let a = '' + 50 // '50';
+const num = 2 const a = num.toString() // This throws an Error if num is null or undifined const b = String(num) // In a case above, puts &quot;null&quot; or &quot;undifined&quot;

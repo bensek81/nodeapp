@@ -1,0 +1,4 @@
+__code-examples__cpp__combine_two_vectors_c%2B%2B__?
+vector1.insert(vector1.end(), vector2.begin(), vector2.end());
+vector&lt;int&gt; v1 = {1, 2, 3};  vector&lt;int&gt; v2 = {4, 5, 6}; copy(v1.begin(), v1.end(),back_inserter(v2));  // v2 now contains 4 5 6 1 2 3 
+std::vector&lt;int&gt; AB = A; AB.insert(AB.end(), B.begin(), B.end());

@@ -1,0 +1,2 @@
+__code-examples__cpp__accept_the_noun_and_the_output_of_plural_c%2B%2B__?
+noun = getnoun();  // case a/b? if (lastletterof(noun)=='y') {     if (isconsonant(onebutlastletter(noun))     {       // case a!       plural = noun - lastletter;       plural = plural + &quot;ies&quot;     }    else    {       // case b!       plural = noun + &quot;s&quot;     } } else  {     // noun is not case not a or b, so test for c, d. } output plural;  &lt;div class=&quot;open_grepper_editor&quot; title=&quot;Edit &amp; Save To Grepper&quot;&gt;&lt;/div&gt;                

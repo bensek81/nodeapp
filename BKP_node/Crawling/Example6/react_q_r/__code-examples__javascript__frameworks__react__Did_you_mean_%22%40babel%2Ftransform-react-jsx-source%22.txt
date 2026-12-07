@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__Did_you_mean_%22%40babel%2Ftransform-react-jsx-source%22__?
+module.exports = function(api) {
+  api.cache(true);
+  return {
+    presets: ['babel-preset-expo'],
+  };
+};

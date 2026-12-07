@@ -1,0 +1,2 @@
+__code-examples__java__convert_two_bytes_to_int_java__?
+int val = ((bytes[2] &amp; 0xff) &lt;&lt; 8) | (bytes[3] &amp; 0xff);

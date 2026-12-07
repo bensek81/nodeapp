@@ -1,0 +1,4 @@
+__code-examples__html__laravel_route_name_routes__?
+Route::get('/menu/{category}/{product}/{item}', ['as' =&gt; 'named.route' , 'uses' =&gt; 'MenuController@listItem']);  // to get the actual linke route('named.route', ['category' =&gt; $category-&gt;id, 'product' =&gt; $product-&gt;id, 'item' =&gt; $item-&gt;id]);
+Route::get('user/profile', function () {     // })-&gt;name('profile');
+Route::get('/novanoticia', 'HomeController@getNovaNoticia')-&gt;name('route_name'); 

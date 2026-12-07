@@ -1,0 +1,2 @@
+__code-examples__php__php_get_object_keys__?
+ &lt;?php  class&nbsp;foo&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;private&nbsp;$a; &nbsp;&nbsp;&nbsp;&nbsp;public&nbsp;$b&nbsp;=&nbsp;1; &nbsp;&nbsp;&nbsp;&nbsp;public&nbsp;$c; &nbsp;&nbsp;&nbsp;&nbsp;private&nbsp;$d; &nbsp;&nbsp;&nbsp;&nbsp;static&nbsp;$e; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public&nbsp;function&nbsp;test()&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var_dump(get_object_vars($this)); &nbsp;&nbsp;&nbsp;&nbsp;} }  $test&nbsp;=&nbsp;new&nbsp;foo; var_dump(get_object_vars($test));  $test-&gt;test();  ?&gt;  

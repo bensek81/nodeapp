@@ -1,0 +1,2 @@
+__code-examples__sql__create_sequence_in_oracle_12c__?
+CREATE SEQUENCE schema.seq_name  	MINVALUE 1      INCREMENT BY 1      START WITH 1      CACHE 1000      ORDER; GRANT SELECT ON schema.seq_name TO user_name;

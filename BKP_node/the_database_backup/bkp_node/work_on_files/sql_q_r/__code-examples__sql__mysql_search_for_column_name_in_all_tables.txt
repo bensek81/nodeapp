@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_search_for_column_name_in_all_tables__?
+SELECT DISTINCT TABLE_NAME, COLUMN_NAME  FROM INFORMATION_SCHEMA.COLUMNS WHERE COLUMN_NAME LIKE '%partial_column_name%'     AND TABLE_SCHEMA='YourDatabase';
+SELECT DISTINCT TABLE_NAME      FROM INFORMATION_SCHEMA.COLUMNS     WHERE COLUMN_NAME IN ('columnA','ColumnB')         AND TABLE_SCHEMA='YourDatabase';

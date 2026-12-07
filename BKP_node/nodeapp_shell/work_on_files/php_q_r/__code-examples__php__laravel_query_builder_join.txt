@@ -1,0 +1,7 @@
+__code-examples__php__laravel_query_builder_join__?
+use Illuminate\Support\Facades\DB;  $users = DB::table('users')             -&gt;join('contacts', 'users.id', '=', 'contacts.user_id')             -&gt;join('orders', 'users.id', '=', 'orders.user_id')             -&gt;select('users.*', 'contacts.phone', 'orders.price')             -&gt;get();
+$users = DB::table('users')                     -&gt;whereIn('id', [1, 2, 3])                     -&gt;get();
+ $customer = DB::table('customers')                 -&gt;join('shops', 'customers.shop_id', '=', 'shops.shop_id')                 -&gt;where('customer_contact', $contact_no)                 -&gt;get();
+DB::select('SELECT * FROM users WHERE name = ?', array(Input::get('name'))); 
+ -&gt;leftJoin('table3 AS c', function($join){         $join-&gt;on('a.field2', '=', 'c.field2')         -&gt;where('a.field2', '=', true)         -&gt;where('a.field3', '=', 'c.field3'); })
+$users = DB::table('users')                 -&gt;groupBy('account_id')                 -&gt;having('account_id', '&gt;', 100)                 -&gt;get();

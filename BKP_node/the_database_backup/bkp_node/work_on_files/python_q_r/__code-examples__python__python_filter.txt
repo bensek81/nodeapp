@@ -1,0 +1,7 @@
+__code-examples__python__python_filter__?
+scores = [70, 60, 80, 90, 50] filtered = filter(lambda score: score &gt;= 70, scores)  print(list(filtered))  # Output: [70, 80, 90]
+number_list = range(-5, 5) less_than_zero = list(filter(lambda x: x &lt; 0, number_list)) print(less_than_zero)  # Output: [-5, -4, -3, -2, -1] 
+In simple words, the filter() method filters the given iterable  with the help of a function that tests each element in the iterable to be true or not.  Filter Methods is simply a like comprarator class of c++ STL   Code Explanation:    # A simple tutorial to show the filter  # methods in python  grades = ['A','B','C','F']  def remove_fails(grades):     return grades!='F'  print(list(filter(remove_fails,grades)))
+ages = [5, 12, 17, 18, 24, 32] def myFunc(x):   if x &lt; 18:     return False   else:     return True    adults = filter(myFunc, ages) for x in adults:   print(x)     		# 18 24 32
+nums1 = [2,3,5,6,76,4,3,2]  def bada(num):     return num&gt;4 # bada(2) o/p: False, so wont return.. else anything above &gt; value returns true hence filter function shows result    filters = list(filter(bada, nums1)) print(filters)   (or)    bads = list(filter(lambda x: x&gt;4, nums1)) print(bads) 
+number_list = range(-5, 5) less_than_zero = list(filter(lambda x: x &lt; 0, number_list)) print(less_than_zero)  # Output: [-5, -4, -3, -2, -1] 

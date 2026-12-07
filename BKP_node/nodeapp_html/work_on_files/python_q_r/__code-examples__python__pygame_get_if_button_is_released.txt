@@ -1,0 +1,2 @@
+__code-examples__python__pygame_get_if_button_is_released__?
+for event in pygame.event.get() :   if event.type == pygame.KEYDOWN :     if event.key == pygame.K_SPACE :       print &quot;Space bar pressed down.&quot;

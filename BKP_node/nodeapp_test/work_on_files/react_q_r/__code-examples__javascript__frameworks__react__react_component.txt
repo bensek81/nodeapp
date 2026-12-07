@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__react_component__?
+import React from 'react';  
+import { View, TextInput } from "react-native";
+
+class App extends React.Component {  
+  constructor(props){  
+    super(props);  
+    this.state = {  
+         name: "" 
+      }  
+    this.handleChange = this.handleChange.bind(this);  
+  }
+  handleChange(text){
+    this.setState({ name: text })
+    console.log(this.props);  
+  }  
+  render() {  
+    return (  
+    <View>
+      <TextInput 
+      	value={this.state.name} 
+  		onChangeText={(text) =>this.handleChange(text)}
+      />
+    </View>  
+  }  
+}  
+export default App;  __code-examples__javascript__frameworks__react__react_component__?
+componentDidUpdate(prevProps, prevState) {
+  if (prevState.pokemons !== this.state.pokemons) {
+    console.log('pokemons state has changed.')
+  }
+}
+__code-examples__javascript__frameworks__react__react_component__?
+class MyComponent extends React.Component{
+    constructor(props){
+        super(props);
+    };
+    render(){
+        return(
+            <div>
+              <h1>
+              	My First React Component!
+              </h1>
+            </div>
+        );
+    }
+};
+__code-examples__javascript__frameworks__react__react_component__?
+/* React Component Template */
+export default class MyComponent extends React.Component {
+  constructor(props) {
+    super(props);
+	this.state = {
+		//state properties here
+	};
+  }
+  render() {
+	return (
+		<div></div>
+	);
+  }
+}__code-examples__javascript__frameworks__react__react_component__?
+class Welcome extends React.Component {
+  render() {
+    return <h1>Hello, {this.props.name}</h1>;
+  }
+}__code-examples__javascript__frameworks__react__react_component__?
+Every component in React goes through a lifecycle of events. I like to think of them as going through a cycle of birth, growth, and death.
+
+Mounting – Birth of your component
+Update – Growth of your component
+Unmount – Death of your component

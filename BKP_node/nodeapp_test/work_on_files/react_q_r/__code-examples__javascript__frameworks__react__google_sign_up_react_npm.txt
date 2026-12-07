@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__google_sign_up_react_npm__?
+npm install react-google-login
+__code-examples__javascript__frameworks__react__google_sign_up_react_npm__?
+<GoogleLogin
+    clientId="658977310896-knrl3gka66fldh83dao2rhgbblmd4un9.apps.googleusercontent.com"
+    buttonText="Login"
+    onSuccess={responseGoogle}
+    onFailure={responseGoogle}
+    cookiePolicy={'single_host_origin'}
+  />,

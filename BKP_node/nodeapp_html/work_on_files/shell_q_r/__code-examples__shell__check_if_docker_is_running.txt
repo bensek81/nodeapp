@@ -1,0 +1,6 @@
+__code-examples__shell__check_if_docker_is_running__?
+sudo systemctl status docker #(OR) systemctl status docker.service # To check the status of Docker whether running or not.
+systemctl status docker
+$ docker -v Docker version 1.7.0, build 0baf609 $ echo $? 0 
+#to check if docker is installed run $ docker --version #to check if docker is running run command $ systemctl status docker
+dockerd

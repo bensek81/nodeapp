@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_style__?
+//revising Ankur's answer
+//Syntax:
+$(selector).css({property-name:property-value});
+
+//Example:
+$('.bodytext').css({'color':'red'});__code-examples__javascript__frameworks__jquery__jquery_add_style__?
+$('#element').css('display', 'block'); /* Single style */
+$('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style */ __code-examples__javascript__frameworks__jquery__jquery_add_style__?
+$("selector").css("property", "value");
+
+// Example:
+$("div").css("background-color", "red");__code-examples__javascript__frameworks__jquery__jquery_add_style__?
+//Set one style attribute
+$('#element').css('display', 'block');
+//Set multiple style attributes
+$('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style *__code-examples__javascript__frameworks__jquery__jquery_add_style__?
+$(".example").width("px");__code-examples__javascript__frameworks__jquery__jquery_add_style__?
+$('.ama').css('color','red');

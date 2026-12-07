@@ -1,0 +1,6 @@
+__code-examples__html__html_lang_attribute__?
+&lt;!DOCTYPE html&gt;  &lt;html lang=&quot;en&quot;&gt; &lt;!-- sets language to english --&gt;    &lt;!-- &lt;head&gt;, &lt;body&gt;, etc. contents--&gt;  &lt;/html&gt;
+&lt;!DOCTYPE html&gt; &lt;html lang=&quot;en-US&quot;&gt;   	&lt;!-- Specifies the document lauguage  	(United States English) --&gt; &lt;/html&gt;
+The HTML lang attribute is used to identify the language of text content on the web. This information helps search engines return language specific results, and it is also used by screen readers that switch language profiles to provide the correct accent and pronunciation  Syntax &lt;element lang=&quot;language_code&quot;&gt;    Example Some French text in a paragraph:  &lt;p lang=&quot;fr&quot;&gt;Ceci est un paragraphe.&lt;/p&gt;
+&lt;html lang=&quot;en&quot;&gt;   &lt;body&gt;     &lt;h1&gt;Detects you are using english&lt;/h1&gt;   &lt;/body&gt; &lt;/html&gt;
+&lt;html lang

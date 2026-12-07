@@ -1,0 +1,2 @@
+__code-examples__java__search_file_java__?
+File dir = new File(directory);  File[] matches = dir.listFiles(new FilenameFilter() {   public boolean accept(File dir, String name)   {      return name.startsWith(&quot;temp&quot;) &amp;&amp; name.endsWith(&quot;.txt&quot;);   } }); 

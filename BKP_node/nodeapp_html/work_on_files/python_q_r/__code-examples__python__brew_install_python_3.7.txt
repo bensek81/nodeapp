@@ -1,0 +1,7 @@
+__code-examples__python__brew_install_python_3.7__?
+brew install python@3.7
+$ brew update &amp;&amp; brew upgrade python 
+brew install python3 brew install python2
+$ brew switch python 3.6.5_1 
+export PATH=&quot;/usr/local/opt/python/libexec/bin:$PATH&quot; 
+$ brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb 

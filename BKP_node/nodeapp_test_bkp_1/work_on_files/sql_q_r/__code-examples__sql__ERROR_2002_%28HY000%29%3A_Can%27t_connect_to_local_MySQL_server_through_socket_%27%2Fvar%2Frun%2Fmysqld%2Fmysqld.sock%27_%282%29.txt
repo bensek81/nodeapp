@@ -1,0 +1,7 @@
+__code-examples__sql__ERROR_2002_%28HY000%29%3A_Can%27t_connect_to_local_MySQL_server_through_socket_%27%2Fvar%2Frun%2Fmysqld%2Fmysqld.sock%27_%282%29__?
+sudo chown -R _mysql:mysql /usr/local/var/mysql  sudo mysql.server start
+# Remove mysql sudo apt-get remove --purge mysql\*  #update repositories sudo apt update  # Reinstall it sudo apt install mysql-server mysql-client  # Test if it runs sudo mysql  # You can install also thes pachages. Optionnaly sudo apt install php  #mesabo youbeyou
+&gt; ln -s /var/lib/mysql/mysql.sock /tmp/mysql.sock &gt;  &gt; service mysql start or service mysql start
+# this saved my ass # first  you must perform a graceful shutdown of the server from the command line rather than powering off the server shutdown -h now  # an additional method for getting it back up again when you run into this problem is to move mysql.sock  # to centos mv /var/lib/mysql/mysql.sock /var/lib/mysql/mysql.sock.bak  # to ubuntu mv /var/run/mysqld/mysqld.sock /var/run/mysqld/mysqld.sock.bak  # restart mysql service mysqld start
+sudo apt-get install mysql-server 
+mysql -h 127.0.0.1 -P 3306 -u root -p &lt;database&gt;

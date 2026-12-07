@@ -1,0 +1,3 @@
+__code-examples__javascript__best_way_to_detect_mobile_device_jquery__?
+$(function() {           let isMobile = window.matchMedia(&quot;only screen and (max-width: 760px)&quot;).matches;      if (isMobile) {         //Conditional script here     }  }); 
+if( /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ) {  // some code.. }

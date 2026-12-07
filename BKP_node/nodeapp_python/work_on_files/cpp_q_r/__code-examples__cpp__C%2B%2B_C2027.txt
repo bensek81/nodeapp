@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_C2027__?
+// C2027_b.cpp class A; A&amp; CreateA();  class B; B* CreateB();  int main() {    CreateA();   // C2027    CreateB();   // OK } 

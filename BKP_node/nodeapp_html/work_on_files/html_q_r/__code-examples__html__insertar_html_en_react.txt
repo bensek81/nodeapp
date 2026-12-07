@@ -1,0 +1,2 @@
+__code-examples__html__insertar_html_en_react__?
+//Este atributo se le puede agregar a culaquier elememto html de un JSX para //inyectarle el contenido html que tenga una variable  -----dangerouslySetInnerHTML={{_html: variable}}------------   Ejemplo &lt;div dangerouslySetInnerHTML={{ __html: props.data }}&gt;&lt;/div&gt;  

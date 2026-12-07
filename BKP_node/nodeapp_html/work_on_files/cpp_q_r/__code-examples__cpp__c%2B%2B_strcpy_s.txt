@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_strcpy_s__?
+//When to use strcpy_s: //	Use strcpy_s to copy a const char[] array in read and write memory //How to use strcpy_s:  //The location where the array is going to be copied to char* ptrToArray = new char[sizeof(testArray)]  //The Array that gets copied To ptrToArray; const char[] testArray = &quot;Test Array&quot;;  strcpy_s(ptrToArray, sizeof(testArray), testArray);  //Modify the copied array testArray[i] = 'A' 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_sin__?
+/* sin example */ #include &lt;stdio.h&gt;      /* printf */ #include &lt;math.h&gt;       /* sin */  #define PI 3.14159265  int main () {   double param, result;   param = 30.0;   result = sin (param*PI/180);   printf (&quot;The sine of %f degrees is %f.\n&quot;, param, result );   return 0; }

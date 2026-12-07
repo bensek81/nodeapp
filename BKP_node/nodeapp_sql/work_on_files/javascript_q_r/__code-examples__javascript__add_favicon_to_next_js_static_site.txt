@@ -1,0 +1,2 @@
+__code-examples__javascript__add_favicon_to_next_js_static_site__?
+1.Create a /static folder in project root. This will be added to the static export folder. 2.Add favicon file in /static folder. 3.Add _document.js to /pages/ folder according to documentation (nextjs.org) or documentation (github.com). 4.Add &lt;link rel=&quot;shortcut icon&quot; href=&quot;/static/favicon.ico&quot; /&gt; to head. 5.npm run build &amp;&amp; npm run export

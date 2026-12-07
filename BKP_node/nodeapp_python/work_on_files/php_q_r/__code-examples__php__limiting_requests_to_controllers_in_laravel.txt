@@ -1,0 +1,2 @@
+__code-examples__php__limiting_requests_to_controllers_in_laravel__?
+//Controller add  public function __construct() 	{ 		$this-&gt;middleware([ 			'auth', //About 20 requests per minute to Cotroller and error if there are too many requests 			'throttle:20,1'         ]); 	}

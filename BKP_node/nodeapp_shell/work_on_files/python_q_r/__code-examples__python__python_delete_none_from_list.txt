@@ -1,0 +1,2 @@
+__code-examples__python__python_delete_none_from_list__?
+&gt;&gt;&gt; L = [0, 23, 234, 89, None, 0, 35, 9] &gt;&gt;&gt; [x for x in L if x is not None] [0, 23, 234, 89, 0, 35, 9]

@@ -1,0 +1,2 @@
+__code-examples__python__python_background_function__?
+import threading def my_inline_function(some_args):     # do some stuff     download_thread = threading.Thread(target=some_function, name=&quot;Downloader&quot;, args=some_args)     download_thread.start()     # continue doing stuff 

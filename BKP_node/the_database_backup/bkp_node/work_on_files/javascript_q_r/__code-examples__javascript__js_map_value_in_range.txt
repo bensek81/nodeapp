@@ -1,0 +1,2 @@
+__code-examples__javascript__js_map_value_in_range__?
+(val, in_min, in_max, out_min, out_max) =&gt; (val - in_min) * (out_max - out_min) / (in_max - in_min) + out_min;

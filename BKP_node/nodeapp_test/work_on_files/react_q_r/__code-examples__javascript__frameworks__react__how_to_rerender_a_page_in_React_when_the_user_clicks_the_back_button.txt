@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_rerender_a_page_in_React_when_the_user_clicks_the_back_button__?
+We had a similar desire and solved it by passing a refresh function from the parent to the child.
+
+for example, when you open the child, you would have something like navigate('Child', { refresh: refreshFunction }
+
+You can then access this function in the child ( via something like this.props.navigation.state.params.refresh(); ) before the back action.__code-examples__javascript__frameworks__react__how_to_rerender_a_page_in_React_when_the_user_clicks_the_back_button__?
+We had a similar desire and solved it by passing a refresh function from the parent to the child.
+
+for example, when you open the child, you would have something like navigate('Child', { refresh: refreshFunction }
+
+You can then access this function in the child ( via something like this.props.navigation.state.params.refresh(); ) before the back action.

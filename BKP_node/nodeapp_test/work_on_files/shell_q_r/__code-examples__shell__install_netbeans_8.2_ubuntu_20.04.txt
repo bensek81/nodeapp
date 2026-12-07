@@ -1,0 +1,4 @@
+__code-examples__shell__install_netbeans_8.2_ubuntu_20.04__?
+Apache NetBeans IDE requires Java 8 or later Java Development Kit installed on your system. To install Java on your system, execute following command  sudo apt install default-jdk  We use snap package to install Netbeans IDE on Ubuntu Linux system. The latest Ubuntu system have default Snapd installed for application installation. Open a terminal on your system and run the following command to install Netbeans IDE  sudo snap install netbeans --classic  
+sudo apt install default-jdk sudo snap install netbeans --classic  #for remove netbeans sudo snap remove netbeans
+sudo snap install netbeans 

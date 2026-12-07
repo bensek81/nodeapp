@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_know_namespace_is_present_or_not_in_kubernetes_shell_script__?
+#!/bin/bash  namespaceStatus=$(kubectl get ns nightlybuild-test -o json | jq .status.phase -r) if [ $namespaceStatus == &quot;Active&quot; ] then     echo &quot;namespace is present&quot; else    echo &quot;namespace is not present&quot;
+# Create NS kubectl create namespace my-namespace # Select NS kubectl config set-context --current --namespace=my-namespace # Check current NS kubectl config view | grep namespace

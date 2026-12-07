@@ -1,0 +1,2 @@
+__code-examples__cpp__split_vector_in_half_cpp__?
+std::vector&lt;int&gt; vec = {89, 15, 51, 27, 98}; std::size_t const half_size = vec.size() / 2; std::vector&lt;int&gt; half1(vec.begin(), vec.begin() + half_size); std::vector&lt;int&gt; half2(vec.begin() + half_size, vec.end());

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__react.common.JavascriptException%3A_Error%3A_invalid_host__?
+Probably it's an error on your Reactotron host config.
+You can run this command to see which module is sending this error:
+find node_modules/ -type f -exec grep -H 'invalid host' {} \;

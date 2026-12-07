@@ -1,0 +1,2 @@
+__code-examples__java__retrieving_parent_element_from_child_aWebelement_selenium_java__?
+WebElement myElement = driver.findElement(By.id(&quot;myDiv&quot;)); WebElement parent = (WebElement) ((JavascriptExecutor) driver).executeScript(                                    &quot;return arguments[0].parentNode;&quot;, myElement);

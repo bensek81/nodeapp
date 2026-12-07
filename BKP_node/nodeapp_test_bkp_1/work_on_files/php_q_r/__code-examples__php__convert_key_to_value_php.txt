@@ -1,0 +1,2 @@
+__code-examples__php__convert_key_to_value_php__?
+&lt;?php $input = array(&quot;oranges&quot;, &quot;apples&quot;, &quot;pears&quot;); $flipped = array_flip($input); print_r($flipped); ?&gt;    // output Array (     [oranges] =&gt; 0     [apples] =&gt; 1     [pears] =&gt; 2 )

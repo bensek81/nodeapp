@@ -1,0 +1,2 @@
+__code-examples__php__load_php_in_html__?
+//Safe as: index.html number.php  //HTML: &lt;html&gt;    &lt;head&gt;       &lt;title&gt;Home&lt;/title&gt;    &lt;/head&gt;    &lt;body&gt;       &lt;h1&gt;Phone Number&lt;/h1&gt;       &lt;?php include('number.php') ?&gt;    &lt;/body&gt; &lt;/html&gt;  //PHP: &lt;?php    echo 4895553268; ?&gt; 

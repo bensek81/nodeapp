@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__express_redirect_with_post_data__?
+app.post('/', function(req, res) {
+  res.redirect(307, '/test');
+});

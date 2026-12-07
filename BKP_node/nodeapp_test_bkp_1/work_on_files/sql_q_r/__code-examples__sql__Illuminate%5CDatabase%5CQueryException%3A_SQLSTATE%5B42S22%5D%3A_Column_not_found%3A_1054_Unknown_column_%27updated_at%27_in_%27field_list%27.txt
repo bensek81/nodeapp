@@ -1,0 +1,2 @@
+__code-examples__sql__Illuminate%5CDatabase%5CQueryException%3A_SQLSTATE%5B42S22%5D%3A_Column_not_found%3A_1054_Unknown_column_%27updated_at%27_in_%27field_list%27__?
+class ABC extends Model { //to turn of just one field const UPDATED_AT = null; //to turn off timestamp completely public $timestamps = false;

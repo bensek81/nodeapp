@@ -1,0 +1,7 @@
+__code-examples__java__java_string_format_2_decimal_places__?
+String.format(&quot;%.2f&quot;, 3.45);
+&nbsp; package org.arpit.java2blog; &nbsp; public class StringFromatformatDouble { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double d = 2.456534; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;Double upto 2 decimal places: &quot;+String.format(&quot;%.2f&quot;,d)); &nbsp;&nbsp;&nbsp;&nbsp;} } &nbsp; 
+String strDouble = String.format(&quot;%.2f&quot;, 1.23456);  DecimalFormat df = new DecimalFormat(&quot;#.##&quot;); String formatted = df.format(2.456345);  System.out.println(formatted);
+NumberFormat formatter = new DecimalFormat(&quot;#0.00&quot;);      System.out.println(formatter.format(4.0));
+DecimalFormat df = new DecimalFormat(&quot;#.00&quot;); 
+printf(%.2f);

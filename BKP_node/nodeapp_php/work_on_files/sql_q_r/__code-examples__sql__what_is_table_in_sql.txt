@@ -1,0 +1,3 @@
+__code-examples__sql__what_is_table_in_sql__?
+CREATE TABLE utilisateur (   &nbsp; id INT PRIMARY KEY NOT NULL, &nbsp; &nbsp; nom VARCHAR(100), &nbsp; &nbsp; prenom VARCHAR(100), &nbsp; &nbsp; email VARCHAR(255),     date_naissance DATE,     pays VARCHAR(255),     ville VARCHAR(255),     code_postal VARCHAR(5),     nombre_achat INT )
+It's a table which structured with a set number of columns and a boundless number of rows. Table contains data and stores the data in databases. Once we change information in data it changes in the view aswell.

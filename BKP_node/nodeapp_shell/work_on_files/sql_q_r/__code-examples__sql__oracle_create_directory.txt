@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_create_directory__?
+CREATE [OR REPLACE] DIRECTORY directory_name AS 'path_name';  SELECT * FROM DBA_DIRECTORIES WHERE DIRECTORY_NAME LIKE '%MY_PATH%';

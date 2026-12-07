@@ -1,0 +1,2 @@
+__code-examples__php__Get_the_current_page_address__?
+$actual_link = (isset($_SERVER['HTTPS']) &amp;&amp; $_SERVER['HTTPS'] === 'on' ? &quot;https&quot; : &quot;http&quot;) . &quot;://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]&quot;; 

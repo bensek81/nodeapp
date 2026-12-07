@@ -1,0 +1,5 @@
+__code-examples__css__how_to_add_spaces_between_text_in_html__?
+&lt;!-- vertical space --&gt; &amp;nbsp; &amp;ensp; &amp;emsp;  &lt;!--horizontal space --&gt; &lt;br/&gt;
+in css: p {   white-space: pre; }
+&lt;p style=&quot;word-spacing: 200px;&quot;&gt; Text with huge spacing between words &lt;/p&gt;
+p {   white-space: pre; }

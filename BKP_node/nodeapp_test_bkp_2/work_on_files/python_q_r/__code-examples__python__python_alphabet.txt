@@ -1,0 +1,7 @@
+__code-examples__python__python_alphabet__?
+['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']
+alphabet_list = list(string.ascii_lowercase)
+&gt;&gt;&gt; import string &gt;&gt;&gt; string.ascii_lowercase 'abcdefghijklmnopqrstuvwxyz'
+#Python: premade alphabet string   import string string.ascii_lowercase 	#output: 'abcdefghijklmnopqrstuvwxyz' string.ascii_uppercase 	#output: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+a1 = &quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot; a2 = [&quot;A&quot;,&quot;B&quot;,&quot;C&quot;,&quot;D&quot;,&quot;E&quot;,&quot;F&quot;,&quot;G&quot;,&quot;H&quot;,&quot;I&quot;,&quot;J&quot;,&quot;K&quot;,&quot;L&quot;,&quot;M&quot;,&quot;N&quot;,&quot;O&quot;,&quot;P&quot;,&quot;Q&quot;,&quot;R&quot;,&quot;S&quot;,&quot;T&quot;,&quot;U&quot;,&quot;V&quot;,&quot;W&quot;,&quot;X&quot;,&quot;Y&quot;,&quot;Z&quot;] a3 = &quot;abcdefghijklmnopqrstuvwxyz&quot; a4 = [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;,&quot;d&quot;,&quot;e&quot;,&quot;f&quot;,&quot;g&quot;,&quot;h&quot;,&quot;i&quot;,&quot;j&quot;,&quot;k&quot;,&quot;l&quot;,&quot;m&quot;,&quot;n&quot;,&quot;o&quot;,&quot;p&quot;,&quot;q&quot;,&quot;r&quot;,&quot;s&quot;,&quot;t&quot;,&quot;u&quot;,&quot;v&quot;,&quot;w&quot;,&quot;x&quot;,&quot;y&quot;,&quot;z&quot;]
+for i in range(ord('a'), ord('z') + 1):   print(chr(i))   # prints all letters in english the alphabet

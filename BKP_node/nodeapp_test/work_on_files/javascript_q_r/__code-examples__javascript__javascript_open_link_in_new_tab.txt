@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_open_link_in_new_tab__?
+function NewTab() {              window.open(                &quot;https://www.yourURL.com&quot;, &quot;_blank&quot;); }
+window.open(url,'_blank');
+window.open(url,'_blank'); window.open(url);
+//open in new window, not new tab  window.open('https://www.codegrepper.com', '_blank', 'toolbar=0,location=0,menubar=0');  

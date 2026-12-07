@@ -1,0 +1,2 @@
+__code-examples__sql__foreign_key_constraint_in_ms_sql__?
+/*Creating Foreign Key Constraint*/ ALTER TABLE ForeignKeyTable ADD CONSTRAINT ForeignKeyTable_foreignKeyColumn_FK FOREIGN KEY (foreignKeyColumn) REFERENCES PrimaryKeyTable (PrimaryKeyColumn)

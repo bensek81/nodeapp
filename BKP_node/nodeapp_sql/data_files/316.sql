@@ -1,0 +1,13 @@
+316
+
+Tue Oct 12 2021 10:54:05 GMT+0100 (GMT+01:00)
+
+ adding generated time in row mysql workbench
+
+ALTER TABLE
+  MODIFY dt_created datetime DEFAULT CURRENT_TIMESTAMP
+ALTER TABLE
+  MODIFY dt_modified datetime DEFAULT CURRENT_TIMESTAMP ON
+UPDATE
+  CURRENT_TIMESTAMP
+

@@ -1,0 +1,5 @@
+__code-examples__cpp__sum_vector_c%2B%2B__?
+accumulate(a.begin(), a.end(), 0);
+  vector&lt;int&gt; v{1,2,3,4,5,6,7,8,9};   int sum = 0; //Method 1:   sum = accumulate(v.begin(), v.end(), 0); //Method 2:    for(auto&amp; i : v) sum+=i;
+for (auto&amp; n : vector)     sum_of_elems += n;
+ // Sum digits in vector int digit_sum(vector&lt;int&gt; num) {     int sum = 0;     for (auto x : num) sum += x;     return sum; }

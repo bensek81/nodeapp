@@ -1,0 +1,4 @@
+__code-examples__php__upppercase_php__?
+//string to all uppercase $string = &quot;String with Mixed use of Uppercase and Lowercase&quot;; //php string to uppercase $string = strtoupper($string); // = &quot;STRING WITH MIXED USE OF UPPERCASE AND LOWERCASE&quot;
+string strtoupper ( $string ) 
+$str = &quot;upper&quot;; //php string to uppercase echo strtoupper($str); // =&gt; UPPER

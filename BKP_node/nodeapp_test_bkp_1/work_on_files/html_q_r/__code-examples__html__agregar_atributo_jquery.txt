@@ -1,0 +1,2 @@
+__code-examples__html__agregar_atributo_jquery__?
+&lt;!-- Elemento html --&gt; &lt;div id=&quot;cabecera&quot;&gt;&lt;/div&gt; &lt;script&gt;   //Seleccionamos el elemento con id=cabecera y le a&ntilde;adimos el atributo title   $(&quot;#cabecera&quot;).attr(&quot;title&quot;,&quot;Cabecera de la p&aacute;gina&quot;);   //El elemento ahora quedar&aacute; asi: &lt;div id=&quot;cabecera&quot; title=&quot;Cabecera de la p&aacute;gina&quot;&gt;&lt;/div&gt; &lt;/script&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__readline_in_javascript__?
+//Node.js readline const readline = require('readline');  const rl = readline.createInterface({   input: process.stdin,   output: process.stdout });  rl.question('What do you think of Node.js? ', (answer) =&gt; {   console.log(`Thank you for your valuable feedback: ${answer}`);   rl.close(); });

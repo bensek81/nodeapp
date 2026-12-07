@@ -1,0 +1,7 @@
+__code-examples__css__install_bootstrap_angular_9__?
+# From project directory: npm install --save bootstrap npm install --save jquery  # Now edit `angular.json` # Position: `projects -&gt; architect -&gt; build -&gt; options` # To `styles`, add &quot;node_modules/bootstrap/dist/css/bootstrap.css&quot; # To `scripts`, #   add &quot;node_modules/jquery/dist/jquery.js&quot; #   and also &quot;node_modules/bootstrap/dist/js/bootstrap.js&quot; # Test with # &lt;&lt;div class=&quot;alert alert-primary&quot; role=&quot;alert&quot;&gt; Bootstrap alert&lt;/div&gt;
+From angular cli:  npm install --save bootstrap npm install --save jquery  Then add the following paths to angular.json:  &quot;node_modules/bootstrap/dist/css/bootstrap.css&quot; in the projects -&gt; architect -&gt; build -&gt; styles array &quot;node_modules/jquery/dist/jquery.js&quot; in the projects -&gt; architect -&gt; build -&gt; scripts array &quot;node_modules/bootstrap/dist/js/bootstrap.js&quot; in the projects -&gt; architect -&gt; build -&gt; scripts array 
+npm install bootstrap --save
+....      &quot;styles&quot;: [        &quot;node_modules/bootstrap/dist/css/bootstrap.min.css&quot;,        &quot;src/styles.css&quot;      ],      &quot;scripts&quot;: [          &quot;node_modules/jquery/dist/jquery.min.js&quot;,          &quot;node_modules/bootstrap/dist/js/bootstrap.min.js&quot;      ].....
+ $ npm install --save bootstrap
+$ npm install bootstrap 

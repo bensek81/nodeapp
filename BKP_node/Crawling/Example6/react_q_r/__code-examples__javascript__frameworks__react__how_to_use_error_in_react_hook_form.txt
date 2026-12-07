@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_use_error_in_react_hook_form__?
+import {useForm} from 'react-hook-form';
+const {register,handleSubmit,formState: { errors }} = useForm();
+<form onSubmit={handleSubmit(onSubmit)}>
+<input name='to' placeholder="To" type="text" {...register("to",{ required: true })}/>
+{errors.to && <p className="sendMail_error">To is required</p>}
+ </form>

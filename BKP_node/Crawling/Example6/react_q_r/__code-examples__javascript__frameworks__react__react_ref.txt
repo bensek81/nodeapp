@@ -1,0 +1,84 @@
+__code-examples__javascript__frameworks__react__react_ref__?
+const FancyButton = React.forwardRef((props, ref) => (
+  <button ref={ref} className="FancyButton">
+    {props.children}
+  </button>
+));
+
+// You can now get a ref directly to the DOM button:
+const ref = React.createRef();
+<FancyButton ref={ref}>Click me!</FancyButton>;__code-examples__javascript__frameworks__react__react_ref__?
+const FocusDemo = () => {
+
+    const [inputRef, setInputFocus] = useFocus()
+
+    return (
+        <> 
+            <button onClick={setInputFocus} >
+               FOCUS
+            </button>
+            <input ref={inputRef} />
+        </>
+    )
+
+}
+
+const useFocus = () => {
+    const htmlElRef = useRef(null)
+    const setFocus = () => {htmlElRef.current &&  htmlElRef.current.focus()}
+
+    return [ htmlElRef, setFocus ] 
+}
+__code-examples__javascript__frameworks__react__react_ref__?
+class Lesson9Refs extends Component {
+
+    onAddProduct = () => {
+        alert(this.refs.productname.value);
+    }
+    
+    
+    return (
+
+            <div>
+
+                <div className="container">
+                    <div class="card mt-10">
+                        <div class="card-header">
+                            Featured
+                        </div>
+                        <div class="card-body">
+                          
+                            <label> Product Name: </label>
+                            <input type='text' className="form-control" ref="productname" />  
+
+                            <button type="submit" className="btn btn-primary" onClick={ this.onAddProduct } >
+                                Add Product
+                            </button>
+
+                        </div>
+                    </div>
+                    <div className="row mt-10">
+                        { elements }
+                    </div>
+                </div>
+            </div>
+        );
+
+    }
+}
+
+export default Lesson9Refs;__code-examples__javascript__frameworks__react__react_ref__?
+const node = this.myRef.current;__code-examples__javascript__frameworks__react__react_ref__?
+WHEN TO USE REACT'S REF ATTRIBUTE?
+But it is not always a good idea to use the ref attribute. The general rule of thumb is to avoid it. The official React documentation mentions three occasions where you can use it because you have no other choice.
+
+Managing focus, text selection, or media playback.
+Integrating with third-party DOM libraries.
+Triggering imperative animations.__code-examples__javascript__frameworks__react__react_ref__?
+class MyComponent extends React.Component {
+  constructor(props) {
+    super(props);
+    this.myRef = React.createRef();  }
+  render() {
+    return <div ref={this.myRef} />;  }
+}

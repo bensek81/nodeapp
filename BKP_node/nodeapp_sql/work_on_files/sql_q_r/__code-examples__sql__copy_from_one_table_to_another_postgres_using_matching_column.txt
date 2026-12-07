@@ -1,0 +1,2 @@
+__code-examples__sql__copy_from_one_table_to_another_postgres_using_matching_column__?
+UPDATE Table2 --format schema.table_name SET  ref_id2 = table1.ref_id1 FROM table1 -- mention schema name WHERE table1.id = table2.id AND  table1.a_ref1 = table2.b_ref1;

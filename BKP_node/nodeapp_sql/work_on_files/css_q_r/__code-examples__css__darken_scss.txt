@@ -1,0 +1,2 @@
+__code-examples__css__darken_scss__?
+$btn-bkg: purple; .btn {   display: inline-block;   padding: 18px;   background: $btn-bkg;   color: white;   &amp;:hover {     background: darken($btn-bkg, 10%)   } }

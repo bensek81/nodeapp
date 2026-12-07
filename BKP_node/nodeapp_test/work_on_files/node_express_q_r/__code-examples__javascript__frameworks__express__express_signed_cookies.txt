@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__express__express_signed_cookies__?
+var express = require('express');
+var cookieParser = require('cookie-parser');
+
+var app = express();
+app.use(cookieParser('YOUR-SECRET-SALT'));
+
+app.get('/', (req, res, next) => {
+  res.cookie('name', 'value', { signed: true });
+  res.send('Success');
+});
+
+app.get('/test', (req, res, next) => {
+  req.signedCookies.name; // 'value'
+});

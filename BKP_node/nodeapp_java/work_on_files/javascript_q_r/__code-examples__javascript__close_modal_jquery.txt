@@ -1,0 +1,7 @@
+__code-examples__javascript__close_modal_jquery__?
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide');
+$('#modal').modal('hide');
+$(document).ready(function(){         // Open modal on page load         $(&quot;#myModal&quot;).modal('show');           // Close modal on button click         $(&quot;.btn&quot;).click(function(){             $(&quot;#myModal&quot;).modal('hide');         });     });
+$('#myModal').on('hidden.bs.modal', function () {   // do something&hellip; })
+jQuery('#modal_ajax').modal('show', {backdrop: 'static', keyboard: false}); 
+$('#myModal').on('hidden.bs.modal', function () {   // do something&hellip; }) 

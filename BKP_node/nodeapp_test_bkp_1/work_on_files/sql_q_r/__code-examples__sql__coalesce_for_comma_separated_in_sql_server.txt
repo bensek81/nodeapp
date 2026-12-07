@@ -1,0 +1,2 @@
+__code-examples__sql__coalesce_for_comma_separated_in_sql_server__?
+DECLARE @List VARCHAR(8000)  SELECT @List = COALESCE(@List + ',', '') + CAST(OfferID AS VARCHAR) FROM   Emp WHERE  EmpID = 23  SELECT @List 

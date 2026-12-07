@@ -1,0 +1,7 @@
+__code-examples__sql__get_current_date_sql__?
+GETDATE() 
+SELECT getdate(); -- Get Current date in SQL Server
+GETDATE()
+Add GETDATE() in sql query where you want to pass current timestamp.  Example Return the current database system date and time:  SELECT GETDATE();
+NOW()
+SELECT CURRENT_DATE from dual;

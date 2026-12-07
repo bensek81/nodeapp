@@ -1,0 +1,5 @@
+__code-examples__python__python_restart_script__?
+sys.stdout.flush() os.execl(sys.executable, 'python', __file__, *sys.argv[1:])
+import os  while 1:     os.system(&quot;python main.py&quot;)     print &quot;Restarting...&quot;     exit()
+import os import sys os.execl(sys.executable, sys.executable, *sys.argv) 
+#our code var = input(&quot;Hi! I like cheese! Do you like cheese?&quot;).lower() if var == &quot;yes&quot;:   print(&quot;That's awesome!&quot;)  # using While True while True: # Will keep going untill told not to using 'break'   var = input(&quot;Hi! I like cheese! Do you like cheese?&quot;).lower()   if var == &quot;yes&quot;:     print(&quot;That's awesome!&quot;)

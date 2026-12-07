@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_selected_checkboxes__?
+$('#checkbox_id:checked').val();
+//if checkbox is selected than gets its value__code-examples__javascript__frameworks__jquery__jquery_get_selected_checkboxes__?
+var selected = [];
+$('#checkboxes input:checked').each(function() {
+    selected.push($(this).attr('name'));
+});

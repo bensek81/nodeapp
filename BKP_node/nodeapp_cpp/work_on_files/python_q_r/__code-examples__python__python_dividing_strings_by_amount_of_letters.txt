@@ -1,0 +1,2 @@
+__code-examples__python__python_dividing_strings_by_amount_of_letters__?
+&gt;&gt;&gt; line = '1234567890' &gt;&gt;&gt; n = 2 &gt;&gt;&gt; [line[i:i+n] for i in range(0, len(line), n)] ['12', '34', '56', '78', '90'] 

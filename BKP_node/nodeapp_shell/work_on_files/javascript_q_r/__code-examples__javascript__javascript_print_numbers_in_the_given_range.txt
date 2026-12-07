@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_print_numbers_in_the_given_range__?
+const range = (min, max) =&gt; [...Array(max - min + 1).keys()].map(i =&gt; i + min); //or const range = (min, max) =&gt; Array.from({ length: max - min + 1 }, (_, i) =&gt; min + i);  range(5, 10);   // [5, 6, 7, 8, 9, 10]

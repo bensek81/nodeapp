@@ -1,0 +1,3 @@
+__code-examples__java__handler_delay_android__?
+final Handler handler = new Handler(); handler.postDelayed(new Runnable() {   @Override   public void run() {     //Do something after 100ms   } }, 100);
+Handler().postDelayed({   //Do something after 100ms }, 100) 

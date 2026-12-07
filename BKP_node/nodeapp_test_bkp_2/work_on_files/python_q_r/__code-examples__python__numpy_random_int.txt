@@ -1,0 +1,5 @@
+__code-examples__python__numpy_random_int__?
+np.random.randint(2, size=10) # Creates binary sample of size 10 np.random.randint(5, size=10) # Creates sample with 0-4 as values of size 10  np.random.randint(5, size=(2, 4))
+import numpy as np  randi_arr = np.random.randint(start, end, dimensions) #random integers will be sampled from [start, end) (end not inclusive) #end is optional; if end is not specified, random integers will be sampled from [0, start) (start not inclusive) #dimensions can be specified as shown here; (m,n) #2D array with size 'm x n'
+&gt;&gt;&gt; np.random.randint(2, size=10) array([1, 0, 0, 0, 1, 1, 0, 0, 1, 0]) # random &gt;&gt;&gt; np.random.randint(1, size=10) array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+from numpy import random  x = random.randint(100)  print(x)

@@ -1,0 +1,2 @@
+__code-examples__python__backup_django_db_from_one_database_to_another__?
+./manage.py dumpdata --exclude auth.permission --exclude contenttypes &gt; db.json

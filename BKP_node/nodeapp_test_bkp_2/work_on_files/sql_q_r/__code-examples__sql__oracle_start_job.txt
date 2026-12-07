@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_start_job__?
+BEGIN     DBMS_SCHEDULER.RUN_JOB(JOB_NAME =&gt; 'scheme.job_name',                             USE_CURRENT_SESSION =&gt; FALSE); END;

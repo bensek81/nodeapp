@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__how_to_turn_mapped_data_into_upper_case_react__?
+ {
+  filteredData.map((value) => {
+    let { id, email, first_name, last_name } = value;
+
+    //Capitalizing first char of first and last name
+    const firstName =
+      first_name.charAt(0).toUpperCase() + first_name.substring(1);
+    const lastName = last_name.charAt(0).toUpperCase() + last_name.substring(1);
+
+    return (
+      <>
+        <div>{email}</div>
+        <div>{firstName}</div>
+        <div>{lastName}</div>
+      </>
+    );
+  })
+}

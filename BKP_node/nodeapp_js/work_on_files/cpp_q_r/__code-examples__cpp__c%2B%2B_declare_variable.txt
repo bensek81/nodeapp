@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_declare_variable__?
+std::string str = &quot;text&quot;;	// stores a string int    foo = 3;				// stores any integer float  bar = 3.14;			// stores 32 bit number double baz = 3.14159265;	// stores 64 bit number
+// operating with variables  #include &lt;iostream&gt; using namespace std;  int main () {   // declaring variables:   int a, b;   int result;    // process:   a = 5;   b = 2;   a = a + 1;   result = a - b;    // print out the result:   cout &lt;&lt; result;    // terminate the program:   return 0; }

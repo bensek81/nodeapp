@@ -1,0 +1,2 @@
+__code-examples__css__position_footer_to_stay_at_bottom_of_screen_flexbox__?
+/* Use flex and set auto margin */ body {   display: flex;   flex-direction: column;   min-height: 100vh; }  footer {   margin-top: auto; }

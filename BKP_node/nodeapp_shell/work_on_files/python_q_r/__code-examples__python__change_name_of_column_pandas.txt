@@ -1,0 +1,6 @@
+__code-examples__python__change_name_of_column_pandas__?
+df.rename(columns={'oldName1': 'newName1',                    'oldName2': 'newName2'},           inplace=True, errors='raise') # Make sure you set inplace to True if you want the change # to be applied to the dataframe
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;})
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;}, inplace=True)
+#df.rename() will only return a new df with the new headers #df = df.rename() will change the heders of the current dataframe  df = df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;})
+df.rename({&quot;current&quot;: &quot;updated&quot;}, axis=1, inplace=True) print(df.dtypes)

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_controller_return_message__?
+#In Controller use Session;         Session::flash('message', &quot;Special message goes here&quot;); return Redirect::back();  #In View @if (Session::has('message'))    &lt;div class=&quot;alert alert-info&quot;&gt;{{ Session::get('message') }}&lt;/div&gt; @endif

@@ -1,0 +1,2 @@
+__code-examples__css__webpack_how_to_disable_warning_when_run_build__?
+// in the &quot;root&quot; of your webpack config // OR if you are using webpack-dev-server, in the devServer object. stats: {   warnings: false }

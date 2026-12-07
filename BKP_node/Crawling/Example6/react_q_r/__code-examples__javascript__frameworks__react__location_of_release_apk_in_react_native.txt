@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+cd android
+./gradlew assembleRelease__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+Before uploading the release build to the Play Store, 
+make sure you test it thoroughly. 
+
+mkdir -p android/app/src/main/assets
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+react-native run-android --variant=release
+
+Export Apk -
+cd android && ./gradlew bundleRelease -x bundleReleaseJsAndAssets
+
+- Your AAB BUNDLE will be present in the folder
+<project>/android/app/build/outputs/bundle/release__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+npx react-native run-android --variant=release__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+For Windows 'cd android' and then run gradlew assembleRelease command , and find your signed apk under android/app/build/outputs/apk/app-release.apk__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+ react-native bundle --platform android --dev false --entry-file index.android.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res/__code-examples__javascript__frameworks__react__location_of_release_apk_in_react_native__?
+$ keytool -genkey -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000

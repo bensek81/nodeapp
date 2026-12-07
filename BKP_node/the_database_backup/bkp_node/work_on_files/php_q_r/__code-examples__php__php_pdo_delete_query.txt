@@ -1,0 +1,3 @@
+__code-examples__php__php_pdo_delete_query__?
+  $count=$dbo-&gt;prepare(&quot;DELETE FROM pdo_admin WHERE id=:id&quot;); $count-&gt;bindParam(&quot;:id&quot;,$id,PDO::PARAM_INT); $count-&gt;execute(); 
+To delete data from a table, you use the MySQL DELETE statement. The following illustrates the syntax of the DELETE statement:  DELETE FROM table_name WHERE condition; In this statement:  First, specify the table from which you delete data. Second, use a condition to specify which rows to delete in the WHERE clause. The DELETE statement will delete rows that match the condition,

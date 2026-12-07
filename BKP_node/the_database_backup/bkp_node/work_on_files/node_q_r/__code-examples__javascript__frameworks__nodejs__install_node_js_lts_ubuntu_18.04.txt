@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__install_node_js_lts_ubuntu_18.04__?
+// Enabling NodeSource Repository
+// replace %V% with desired major version
+curl -sL https://deb.nodesource.com/setup_%V%.x | sudo bash -
+// Install using apt-get
+sudo apt-get install -y nodejs
+// check installed node version
+node --version

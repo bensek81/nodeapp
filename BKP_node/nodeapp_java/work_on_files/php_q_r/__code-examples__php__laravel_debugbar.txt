@@ -1,0 +1,3 @@
+__code-examples__php__laravel_debugbar__?
+composer require barryvdh/laravel-debugbar --dev    // config/app.php // ServiceProviders Barryvdh\Debugbar\ServiceProvider::class, // Facades 'Debugbar' =&gt; Barryvdh\Debugbar\Facade::class,   php artisan vendor:publish --provider=&quot;Barryvdh\Debugbar\ServiceProvider&quot;
+composer require barryvdh/laravel-debugbar --dev php artisan vendor:publish --provider=&quot;Barryvdh\Debugbar\ServiceProvider&quot;

@@ -1,0 +1,3 @@
+__code-examples__css__change_element_in_iframe__?
+// so you got an iframe (id=&quot;myiframe&quot;). In that page you have an element id=&quot;theprice&quot; and you want to change its value // from the parent page do this in your javascript: var iframevar = document.getElementById('myiframe'); var elmnt = iframevar.contentWindow.document.getElementById(&quot;theprice&quot;); elmnt.innerHTML = theNewPrice;
+Do not use Inquisitive Iguana's answer! Notice the spelling of facebook in https://facobook.com. Visiting the webpage downloads malware onto your system  Message from my antivirus on my mac: &quot;We've blocked the threat URL:Mal on http://dt.gnpe.com/ptmd from being downloaded.&quot;

@@ -1,0 +1,2 @@
+__code-examples__java__what%27s_a_spliterator_in_java__?
+public interface Spliterator&lt;T&gt; An object for traversing and partitioning elements of a source. The source of elements covered by a Spliterator could be, for example, an array, a Collection, an IO channel, or a generator function. A Spliterator may traverse elements individually (tryAdvance()) or sequentially in bulk (forEachRemaining()).

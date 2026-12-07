@@ -1,0 +1,2 @@
+__code-examples__cpp__How_to_get_the_last_element_of_an_array_in_C%2B%2B_using_std%3A%3Aarray__?
+#include &lt;array&gt; std::array&lt;int, 5&gt; a {1, 2, 3, 4, 5}; int i = a[a.size() - 1]; // The last variable stored in i

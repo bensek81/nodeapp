@@ -1,0 +1,5 @@
+__code-examples__php__laravel_response_redirect__?
+#Method 1 with route name return redirect()-&gt;route('login');  #Method 2 back with input return back()-&gt;withInput();  #Method 2 using a url return redirect('/home/dashboard');
+1. The cleanest way seems to be using the url() helper: 	{{ url()-&gt;previous() }}  2. URL::previous() works for me in my Laravel 5.1 project. Here is Laravel 5.1    doc for previous() method, which is accessible through URL Facade.  3. You can still try alternatives, in your views you can do:  	{{ redirect()-&gt;getUrlGenerator()-&gt;previous() }} 						OR 	{{ redirect()-&gt;back()-&gt;getTargetUrl() }}
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', [$user]);
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', ['id' =&gt; 1]);

@@ -1,0 +1,5 @@
+__code-examples__css__space_between_flexbox__?
+//You have to give an automatic margin to all the items inside the flex. .flexbox {        display: flex;        justify-content:  space-between;     }          .flex-item {        margin: auto;     }
+justify-content: space-between;
+justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly
+.upper {   margin:30px;   display:flex;   flex-direction:row;   width:300px;   height:80px;   border:1px red solid;    padding:5px; /* this */ }  .upper &gt; div {   flex:1 1 auto;   border:1px red solid;   text-align:center;    margin:5px;  /* and that, will result in a 10px gap */ }  .upper.mc /* multicol test */ {flex-direction:column;flex-wrap:wrap;width:200px;height:200px;}

@@ -1,0 +1,4 @@
+__code-examples__python__how_to_upload_a_file_in_colab__?
+# It will prompt you to select a file. Click on &ldquo;Choose Files&rdquo; then select and upload the file. Wait for the file to be 100% uploaded.  from google.colab import files uploaded = files.upload()  # To store dataset in a Pandas Dataframe import io df2 = pd.read_csv(io.BytesIO(uploaded['Filename.csv']))
+from google.colab import files files.upload() 
+from google.colab import files files.upload()

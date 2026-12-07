@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__express__no_special_characters_express_validator__?
+body.check("password", "...").matches(/^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])[0-9a-zA-Z]{8,}$/, "i");

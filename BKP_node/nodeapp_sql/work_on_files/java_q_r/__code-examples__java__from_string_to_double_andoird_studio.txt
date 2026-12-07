@@ -1,0 +1,2 @@
+__code-examples__java__from_string_to_double_andoird_studio__?
+String s; DecimalFormat dF = new DecimalFormat(&quot;0.00&quot;); Number num = dF.parse(s); double final = num.doubleValue();

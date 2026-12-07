@@ -1,0 +1,5 @@
+__code-examples__cpp__c%2B%2B_reverse_part_of_vector__?
+#include &lt;bits/stdc++.h&gt; // Vector #include &lt;algorithm&gt;  // Reverse  using namespace std;  int main() {     vector&lt;int&gt; nums{4,1,2,1,2};      reverse(nums.begin(), nums.end());     return 0; } 
+//Reverse vector partially (from index x to index y) reverse(v.begin()+x, v.begin()+y+1);
+// Given the vector vector&lt;int&gt; a = { 1, 45, 54, 71, 76, 12 };  // Reverse the vector reverse(a.begin(), a.end());
+reverse(start_index, last_index);

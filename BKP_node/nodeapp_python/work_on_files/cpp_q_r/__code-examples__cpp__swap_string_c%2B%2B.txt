@@ -1,0 +1,4 @@
+__code-examples__cpp__swap_string_c%2B%2B__?
+public static void swap(int x, int y, int[] arr) {   	int temp = arr[x];   	arr[x] = arr[y];   	arr[y] = temp; }
+std::ostringstream strs; strs &lt;&lt; dbl; std::string str = strs.str();
+// swap strings #include &lt;iostream&gt; #include &lt;string&gt;  main () {   std::string buyer (&quot;money&quot;);   std::string seller (&quot;goods&quot;);    std::cout &lt;&lt; &quot;Before the swap, buyer has &quot; &lt;&lt; buyer;   std::cout &lt;&lt; &quot; and seller has &quot; &lt;&lt; seller &lt;&lt; '\n';    seller.swap (buyer);    std::cout &lt;&lt; &quot; After the swap, buyer has &quot; &lt;&lt; buyer;   std::cout &lt;&lt; &quot; and seller has &quot; &lt;&lt; seller &lt;&lt; '\n';    return 0; }

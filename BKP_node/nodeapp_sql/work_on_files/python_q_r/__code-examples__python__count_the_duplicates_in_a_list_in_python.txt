@@ -1,0 +1,2 @@
+__code-examples__python__count_the_duplicates_in_a_list_in_python__?
+some_list=['a','b','c','b','d','m','n','n']   my_list=sorted(some_list)   duplicates=[] for i in my_list:      if my_list.count(i)&gt;1:          if i not in duplicates:              duplicates.append(i)   print(duplicates)

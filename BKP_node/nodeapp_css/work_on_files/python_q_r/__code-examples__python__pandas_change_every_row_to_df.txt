@@ -1,0 +1,2 @@
+__code-examples__python__pandas_change_every_row_to_df__?
+for i, row in df.iterrows():     ifor_val = something     if &lt;condition&gt;:         ifor_val = something_else     df.at[i,'ifor'] = ifor_val 

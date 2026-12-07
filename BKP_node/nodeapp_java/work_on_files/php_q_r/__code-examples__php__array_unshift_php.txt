@@ -1,0 +1,5 @@
+__code-examples__php__array_unshift_php__?
+ &lt;?php $queue&nbsp;=&nbsp;array(&quot;orange&quot;,&nbsp;&quot;banana&quot;); array_unshift($queue,&nbsp;&quot;apple&quot;,&nbsp;&quot;raspberry&quot;); print_r($queue); ?&gt;   Array (     [0] =&gt; apple     [1] =&gt; raspberry     [2] =&gt; orange     [3] =&gt; banana )  
+ &lt;?php 	$a=array(&quot;a&quot;=&gt;&quot;red&quot;,&quot;b&quot;=&gt;&quot;green&quot;); 	array_unshift($a,&quot;blue&quot;); 	print_r($a); // result : Array ( [0] =&gt; blue [a] =&gt; red [b] =&gt; green )  ?&gt; 
+ &lt;?php   $a=array(&quot;a&quot;=&gt;&quot;red&quot;,&quot;b&quot;=&gt;&quot;green&quot;); array_unshift($a,&quot;blue&quot;); print_r($a);  ?&gt;  
+$cola = array(&quot;naranja&quot;, &quot;banana&quot;); array_unshift($cola, &quot;manzana&quot;, &quot;frambuesa&quot;); print_r($cola);  Array (     [0] =&gt; manzana     [1] =&gt; frambuesa     [2] =&gt; naranja     [3] =&gt; banana )

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_input_without_loop__?
+#include &lt;iostream&gt;  int receive(void) {   	int input; 	if (!(std::cin &gt;&gt; input))     {       // TODO: If input is unvalid       // Clear error flag       std::cin.clear();       // Remove incorrect data from buffer       std::cin.ignore(std::numeric_limits&lt;std::streamsize&gt;::max(), '\n');     }  	return input;  }

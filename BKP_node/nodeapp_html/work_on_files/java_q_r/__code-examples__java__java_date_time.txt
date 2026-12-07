@@ -1,0 +1,3 @@
+__code-examples__java__java_date_time__?
+import java.time.format.DateTimeFormatter; import java.time.LocalDateTime;   public class CurrentDateTimeExample1 {     public static void main(String[] args) {      DateTimeFormatter dtf = DateTimeFormatter.ofPattern(&quot;yyyy/MM/dd HH:mm:ss&quot;);    LocalDateTime now = LocalDateTime.now();    System.out.println(dtf.format(now));   }   }   
+import java.time.LocalTime; // import the LocalTime class ... // To display the current time (hour, minute, second, and nanoseconds) LocalTime time = LocalTime.now(); System.out.println(time); // 11:04:57.416546

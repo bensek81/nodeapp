@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_get_tomorrow_date_in_javascript__?
+let today = new Date(); let tomorrow = new Date();  tomorrow.setDate(today.getDate() + 1);  console.log('Today: ' + today); console.log('Tomorrow: ' + tomorrow);
+var currentDate = new Date(new Date().getTime() + 24 * 60 * 60 * 1000); var day = currentDate.getDate() var month = currentDate.getMonth() + 1 var year = currentDate.getFullYear() document.write(&quot;&lt;b&gt;&quot; + day + &quot;/&quot; + month + &quot;/&quot; + year + &quot;&lt;/b&gt;&quot;)

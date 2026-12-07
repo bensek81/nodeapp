@@ -1,0 +1,4 @@
+__code-examples__python__how_can_I_sort_a_dictionary_in_python_according_to_its_values%3F__?
+s = {1: 1, 7: 2, 4: 2, 3: 1, 8: 1} k = dict(sorted(s.items(),key=lambda x:x[0],reverse = True)) print(k)
+x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0} {k: v for k, v in sorted(x.items(), key=lambda item: item[1])} {0: 0, 2: 1, 1: 2, 4: 3, 3: 4}
+orders = { 	'cappuccino': 54, 	'latte': 56, 	'espresso': 72, 	'americano': 48, 	'cortado': 41 }  sort_orders = sorted(orders.items(), key=lambda x: x[1], reverse=True)  for i in sort_orders: 	print(i[0], i[1])

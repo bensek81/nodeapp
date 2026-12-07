@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_counting_sort__?
+const countingSort = arr =&gt; {   const min = arr.reduce((acc, v) =&gt; (acc &lt; v ? acc : v))   const max = arr.reduce((acc, v) =&gt; (acc &gt; v ? acc : v))   const count = new Map()    for (let i = min; i &lt;= max; i++) {     count[i] = 0   }   for (let i = 0; i &lt; arr.length; i++) {     count[arr[i]] += 1   }    const sortedArr = []   for (let i = min; i &lt;= max; i++) {     while (count[i] &gt; 0) {       sortedArr.push(i)       count[i]--     }   }   return sortedArr }

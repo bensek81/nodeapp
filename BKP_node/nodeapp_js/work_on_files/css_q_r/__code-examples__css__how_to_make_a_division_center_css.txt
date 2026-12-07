@@ -1,0 +1,4 @@
+__code-examples__css__how_to_make_a_division_center_css__?
+position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); 
+&lt;div id=&quot;outer&quot;&gt;   &lt;div id=&quot;inner&quot;&gt;Foo foo&lt;/div&gt; &lt;/div&gt; //css:, demo with border &lt;style&gt; #inner {   display: table;   margin: 0 auto;   border: 1px solid black; }  #outer {   border: 1px solid red;   width:100% } &lt;/style&gt;
+margin:auto

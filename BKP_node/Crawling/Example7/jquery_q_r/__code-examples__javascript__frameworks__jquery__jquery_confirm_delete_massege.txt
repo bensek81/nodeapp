@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_confirm_delete_massege__?
+  // Confirmation Message On Delete Button.
+
+  $('.close').click(function() {
+    return confirm('Are You Sure ?')
+  });

@@ -1,0 +1,6 @@
+__code-examples__css__word_to_pdf__?
+Just use Adobe Online converter it's free for one time and for  more than 1 you may have to sign in,  just use a temp mail like &quot;moakt mail&quot; or &quot;temp mail&quot; and u r good to go. Link: https://www.adobe.com/in/acrobat/online/word-to-pdf.html temp mail:https://temp-mail.org/
+// In menu of word document select &quot;File&quot; // Under File select &quot;Print&quot; // In Print form, expand the &quot;Printer&quot; selection box. // Select &quot;Microsoft Print to PDF&quot; // Click &quot;Print&quot; and select a destination folder to save your PDF Document.
+//DomPDF  &lt;?php // Require composer autoloder. require __DIR__.'/vendor/autoload.php';  use PhpOffice\PhpWord\IOFactory; use PhpOffice\PhpWord\Settings;  // Make sure you have `dompdf/dompdf` in your composer dependencies. Settings::setPdfRendererName(Settings::PDF_RENDERER_DOMPDF); // Any writable directory here. It will be ignored. Settings::setPdfRendererPath('.');  $phpWord = IOFactory::load('dok.docx', 'Word2007'); $phpWord-&gt;save('document.pdf', 'PDF');
+You Can Try pdfcandy
+Install DoPDF. It automatically added to your office programs.

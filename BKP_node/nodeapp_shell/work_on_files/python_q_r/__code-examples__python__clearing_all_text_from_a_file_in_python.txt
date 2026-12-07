@@ -1,0 +1,2 @@
+__code-examples__python__clearing_all_text_from_a_file_in_python__?
+fileVariable = open('textDocName.txt', 'r+') fileVariable.truncate(0) fileVariable.close()

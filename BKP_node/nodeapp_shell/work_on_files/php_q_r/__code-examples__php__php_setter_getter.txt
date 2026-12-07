@@ -1,0 +1,2 @@
+__code-examples__php__php_setter_getter__?
+class MyClass {     private $firstField;     private $secondField;      public function getFirstField() {         return $this-&gt;firstField;     }     public function setFirstField($x) {         $this-&gt;firstField = $x;     }     public function getSecondField() {         return $this-&gt;secondField;     }     public function setSecondField($x) {         $this-&gt;secondField = $x;     } } 

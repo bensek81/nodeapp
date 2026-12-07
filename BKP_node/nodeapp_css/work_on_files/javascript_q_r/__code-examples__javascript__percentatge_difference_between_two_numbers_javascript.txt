@@ -1,0 +1,2 @@
+__code-examples__javascript__percentatge_difference_between_two_numbers_javascript__?
+function relDiff(a, b) {  return  100 * Math.abs( ( a - b ) / ( (a+b)/2 ) ); } // example relDiff(11240, 11192); //=&gt; 0.42796005706134094 

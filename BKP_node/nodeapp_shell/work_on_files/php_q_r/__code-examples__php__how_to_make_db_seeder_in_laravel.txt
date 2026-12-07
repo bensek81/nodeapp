@@ -1,0 +1,6 @@
+__code-examples__php__how_to_make_db_seeder_in_laravel__?
+#All of them php artisan db:seed #One class php artisan db:seed --class=UserSeeder
+php artisan make:seeder UsersTableSeeder
+/**  * Run the database seeders.  *  * @return void  */ public function run() {     $this-&gt;call([         UserSeeder::class,         PostSeeder::class,         CommentSeeder::class,     ]); }
+alias dbseed='php artisan db:seed'
+class UsersTableSeeder extends Seeder {     public function run()     {         $limit = env('SEEDER_LIMIT', 1);          echo $this-&gt;limit;     } }  //In terminal run: SEEDER_LIMIT=10 php artisan db:seed --class=UsersTableSeeder 

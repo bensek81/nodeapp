@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__link_button_react__?
+While this will render in a web browser, beware that:
+Nesting an html button in an html a (or vice-versa) is not valid html . If you want to keep your html semantic to screen readers, use another approach.
+
+Do wrapping in the reverse way and you get the original button with the Link attached. No CSS changes required.
+
+ <Link to="/dashboard">
+     <button type="button">
+          Click Me!
+     </button>
+ </Link>
+Here button is HTML button. It is also applicable to the components imported from third party libraries like Semantic-UI-React.
+
+ import { Button } from 'semantic-ui-react'
+ ... 
+ <Link to="/dashboard">
+     <Button style={myStyle}>
+        <p>Click Me!</p>
+     </Button>

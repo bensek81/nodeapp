@@ -1,0 +1,4 @@
+__code-examples__shell__bash_print_array__?
+$ printf '%s\n' &quot;${my_array[@]}&quot;
+echo &quot;${array[*]}&quot;
+echo  ${resnew[0]} - first element echo  ${resnew[1]}  - second element    echo last : ${resnew[$(($res_len -1))]}  last element  echo last : ${resnew[        $(($res_len -1))                              ]}  last element              ^resnew_array[  ^get value from varible by solving $res_len-1  ^array close 

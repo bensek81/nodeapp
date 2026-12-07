@@ -1,0 +1,2 @@
+__code-examples__java__webpack-cli%2Fbin%2Fconfig-yargs__?
+NPM package.json scripts are a convenient and useful means to run locally installed binaries without having to be concerned about their full paths. Simply define a script as such:  + For webpack-cli 3.x: + &quot;scripts&quot;: {   &quot;start:dev&quot;: &quot;webpack-dev-server&quot; }  + For webpack-cli 4.x: + + &quot;scripts&quot;: { +  &quot;start:dev&quot;: &quot;webpack serve&quot; +}  And run the following in your terminal/console:

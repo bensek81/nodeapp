@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_watching_status__?
+# Setting `Playing ` status await bot.change_presence(activity=discord.Game(name=&quot;a game&quot;))  # Setting `Streaming ` status await bot.change_presence(activity=discord.Streaming(name=&quot;My Stream&quot;, url=my_twitch_url))  # Setting `Listening ` status await bot.change_presence(activity=discord.Activity(type=discord.ActivityType.listening, name=&quot;a song&quot;))  # Setting `Watching ` status await bot.change_presence(activity=discord.Activity(type=discord.ActivityType.watching, name=&quot;a movie&quot;))

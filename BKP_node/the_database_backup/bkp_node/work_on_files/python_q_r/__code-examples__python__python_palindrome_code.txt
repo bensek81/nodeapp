@@ -1,0 +1,3 @@
+__code-examples__python__python_palindrome_code__?
+n = input(&quot;Enter the word and see if it is palindrome: &quot;) #check palindrome if n == n[::-1]:     print(&quot;This word is palindrome&quot;) else:     print(&quot;This word is not palindrome&quot;)
+s=input(&quot;enter:&quot;) temp=s c=0 v=0 print(temp) for i in s:     c=c+1 for j in range(c):     if temp[v]==s[c-1]:         c=c-1         v=v+1         flag=1     else:         flag=0 if flag==1:     print(&quot;p&quot;) elif flag==0:      print(&quot;no&quot;) 

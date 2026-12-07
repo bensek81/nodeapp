@@ -1,0 +1,6 @@
+__code-examples__shell__linux_count_files_in_directory__?
+ls | wc -l
+ls -1q  | wc -l
+ls -1q log* | wc -l
+#count files in a directory faster with: ls -f | wc -l
+find /path/to/directory | wc -l

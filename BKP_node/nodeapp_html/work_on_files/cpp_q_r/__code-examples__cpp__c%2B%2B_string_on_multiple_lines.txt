@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_string_on_multiple_lines__?
+std::string firstWay =   &quot;This text is pretty long, but will be &quot;   &quot;concatenated into just a single string. &quot;   &quot;The disadvantage is that you have to quote &quot;   &quot;each part, and newlines must be literal as &quot;   &quot;usual.&quot;;  //or you can place a \ char just before the end of the line std::string secondWay =   &quot;Here, on the other hand, I've gone crazy \ and really let the literal span several lines, \ without bothering with quoting each line's \ content. This works, but you can't indent.&quot;
+How to cin c++ 

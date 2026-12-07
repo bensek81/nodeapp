@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_store_array_in_localstorage__?
+//storing array in localStorage  var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  localStorage.setItem(&quot;my_colors&quot;, JSON.stringify(colors)); //store colors  var storedColors = JSON.parse(localStorage.getItem(&quot;my_colors&quot;)); //get them back
+// Guardar el array en el localStorage  // El arreglo: var array = [1, 2, 3]; // Se guarda en localStorage despues de JSON stringificarlo  localStorage.setItem('myArray', JSON.stringify(array));  // Obtener el arreglo de localStorage  var array = localStorage.getItem('myArray'); // Se parsea para poder ser usado en js con JSON.parse :) array = JSON.parse(array);

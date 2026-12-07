@@ -1,0 +1,2 @@
+__code-examples__javascript__add_background_image_to_div_using_jquery__?
+var imageUrl = &quot;images/sky.jpg&quot;; $(&quot;.div_with_class&quot;).css(&quot;background-image&quot;, &quot;url(&quot; + imageUrl + &quot;)&quot;);

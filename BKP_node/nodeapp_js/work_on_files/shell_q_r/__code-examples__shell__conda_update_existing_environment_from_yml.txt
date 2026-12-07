@@ -1,0 +1,3 @@
+__code-examples__shell__conda_update_existing_environment_from_yml__?
+# Basic syntax: conda activate environment_to_update # Activate environment, can be base conda env update --file environment.yml # Update env from .yml file
+$ conda activate earth-analytics-python $ conda env update -f environment.yml 

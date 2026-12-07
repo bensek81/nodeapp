@@ -1,0 +1,7 @@
+__code-examples__css__css_gradient__?
+/* A gradient tilted 100 degrees,    starting gray and finishing black */  .class {     background: linear-gradient(100deg, rgba(63, 63, 63, 0.8) 0%, rgba(255, 255, 255, 0) 25%); }  /* A gradient going from the bottom to top    starting red and finishing orange */  .class {     background: linear-gradient(to top, #f32b60, #ff8f1f); } 
+.yourElementClass{   background: linear-gradient(to top, #fff000 0%, #000fff 100%);   /* 1st property: from where the 100% starts */   /* 2nd property: the first color */   /* 3rd property: the second color */   /* to add some colors to the gradient, do the same thing of 2nd and 3rd properties, edit the color and the color-stop */ }
+background: linear-gradient(to left, red, blue);
+     #grad { &nbsp; background-image: linear-gradient(to bottom right, red, yellow); }  
+Here a codePen with cool gradient animations: https://codepen.io/DevLorenzo/pen/ExgpvJM
+background: linear-gradient(Direction (keyword or degrees), color1 10% (10% width), color2 width (it's not neccessary), ...);

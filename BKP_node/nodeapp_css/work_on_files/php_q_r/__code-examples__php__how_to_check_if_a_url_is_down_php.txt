@@ -1,0 +1,2 @@
+__code-examples__php__how_to_check_if_a_url_is_down_php__?
+&lt;?php $url = 'http://google.com';  if(@file_get_contents($url)){ 	 	echo &quot;Website is up&quot;; 	 } else { 	 	echo &quot;Website is down&quot;; 	 }  ?&gt;

@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_checkbox_change_event__?
+//jQuery listen for checkbox change  $(&quot;#myCheckBoxID&quot;).change(function() {      if(this.checked) {          //I am checked      }else{          //I'm not checked      }  });
+$(document).ready(function() {     //set initial state.     $('#textbox1').val($(this).is(':checked'));      $('#checkbox1').change(function() {         if($(this).is(&quot;:checked&quot;)) {             var returnVal = confirm(&quot;Are you sure?&quot;);             $(this).attr(&quot;checked&quot;, returnVal);         }         $('#textbox1').val($(this).is(':checked'));             }); });
+ $('[name=&quot;SelectedGroup&quot;]').prop('checked', true);
+$('#checkbox1').mousedown(function() {     if (!$(this).is(':checked')) {         this.checked = confirm(&quot;Are you sure?&quot;);         $(this).trigger(&quot;change&quot;);     } });
+$('input[type=&quot;checkbox&quot;]').change(function() {     alert (&quot;The element with id &quot; + this.id + &quot; changed.&quot;); });
+$(document).ready(function() {     //set initial state.     $('#textbox1').val(this.checked);      $('#checkbox1').change(function() {         if(this.checked) {             var returnVal = confirm(&quot;Are you sure?&quot;);             $(this).prop(&quot;checked&quot;, returnVal);         }         $('#textbox1').val(this.checked);             }); });

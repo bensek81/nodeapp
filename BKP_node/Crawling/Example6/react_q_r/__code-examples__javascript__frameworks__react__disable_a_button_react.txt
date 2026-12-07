@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__disable_a_button_react__?
+// Input field listens to change, updates React's state and re-renders the component.
+<input onChange={e => this.setState({ value: e.target.value })} value={this.state.value} />
+
+// Button is disabled when input state is empty.
+<button disabled={!this.state.value} />

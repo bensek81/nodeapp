@@ -1,0 +1,4 @@
+__code-examples__python__discord.py_aliases__?
+@commands.command(name='test', aliases=['testcommand', 'testing']) async def test(self, ctx):     await ctx.send(&quot;This a test command&quot;)  #will run with either 'test, testcommand or testing
+@commands.command(aliases=['testcommand', 'testing']) async def test(self, ctx):     await ctx.send(&quot;This a test command&quot;) 
+@bot.command() @commands.has_role('RoleName') async def command_name():

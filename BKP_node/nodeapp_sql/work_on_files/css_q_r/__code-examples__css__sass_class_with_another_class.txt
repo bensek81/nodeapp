@@ -1,0 +1,2 @@
+__code-examples__css__sass_class_with_another_class__?
+.myclass {   font-weight: bold;   font-size: 90px; }  .myotherclass {   @extend .myclass;   color: #000000; }

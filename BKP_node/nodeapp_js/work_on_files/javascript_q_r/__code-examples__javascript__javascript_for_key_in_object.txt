@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_for_key_in_object__?
+let obj = {   key1: &quot;value1&quot;,   key2: &quot;value2&quot;,   key3: &quot;value3&quot; }  Object.keys(obj).forEach(key =&gt; {     console.log(key, obj[key]); }); // key1 value1 // key2 value2 // key3 value3  // using for in - same output as above for (let key in obj) {   let value = obj[key];   console.log(key, value); }
+// iterates over all enumerable properties of an object that are  // keyed by strings (ignoring ones keyed by Symbols),  // including inherited enumerable properties.  const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }  // expected output: // &quot;a: 1&quot; // &quot;b: 2&quot; // &quot;c: 3&quot;
+const obj = { a: 1, b: 2 };  Object.keys(obj).forEach(key =&gt; { 	console.log(&quot;key: &quot;, key);   	console.log(&quot;Value: &quot;, obj[key]); } );
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+for (const [key, value] of Object.entries(object1)) {   console.log(`${key}: ${value}`); } 
+const object1 = {   a: 'somestring',   b: 42,   c: false };  console.log(Object.keys(object1)); // expected output: Array [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]

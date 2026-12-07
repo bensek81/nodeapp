@@ -1,0 +1,2 @@
+__code-examples__python__default_argument_in_flask_route__?
+@user.route('/&lt;user_id&gt;', defaults={'username': None}) @user.route('/&lt;user_id&gt;/&lt;username&gt;') def show(user_id, username):     pass

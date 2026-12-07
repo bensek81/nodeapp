@@ -1,0 +1,7 @@
+__code-examples__java__java_int_array__?
+int[] array = new int[/*size*/]; // Works for double, char, etc.
+int intArray[];    //declaring array intArray = new int[20];  // allocating memory to array //OR int[] intArray = new int[20]; // combining both statements in one
+int number = 110101;  String temp = Integer.toString(number); int[] numbers = new int[temp.length()]; for (int i = 0; i &lt; temp.length(); i++) {     numbers[i] = temp.charAt(i) - '0'; }
+int[] theNumbers = new int[5];  arr[0] = 4; arr[1] = 8; arr[2] = 15; arr[3] = 16; arr[4] = 23; arr[5] = 42;
+int[] arr = new int[10];	//Can hold 10 elements
+int[] arr = new int[5];	 // integer array of size 5 you can also change data type 

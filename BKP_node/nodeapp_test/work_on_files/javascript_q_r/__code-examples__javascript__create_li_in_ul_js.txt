@@ -1,0 +1,2 @@
+__code-examples__javascript__create_li_in_ul_js__?
+function function1() {   var ul = document.getElementById(&quot;list&quot;);   var li = document.createElement(&quot;li&quot;);   li.appendChild(document.createTextNode(&quot;Four&quot;));   ul.appendChild(li); } 

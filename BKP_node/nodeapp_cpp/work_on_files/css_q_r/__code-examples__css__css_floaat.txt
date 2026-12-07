@@ -1,0 +1,3 @@
+__code-examples__css__css_floaat__?
+This is the code   .float-wrapper::after {   content: &quot;&quot;;   clear: both;   display: block; } --------------------------------------------------------------- Explanation:  .float-wrapper -&gt; is some parent element that wraps the floating items  example: &lt;div class='float-wrapper'&gt;      &lt;div class='floating-item'&gt; &lt;/div&gt;      &lt;div class='floating-item'&gt; &lt;/div&gt;       ....  &lt;/div&gt;  ::after  adds  an element after the .float-wrapper, that  has no content and clears floats from the both sides, making sure,  other sections are not affected by floats  
+.myelement { 	float: left; }

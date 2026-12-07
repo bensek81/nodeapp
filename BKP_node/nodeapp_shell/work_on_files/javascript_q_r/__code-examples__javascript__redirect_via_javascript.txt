@@ -1,0 +1,5 @@
+__code-examples__javascript__redirect_via_javascript__?
+// similar behavior as an HTTP redirect window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link window.location.href = &quot;http://stackoverflow.com&quot;;
+&lt;script&gt;   window.location.href = &quot;http://mywebsite.com/home.html&quot;; &lt;/script&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+window.location.replace('http://mywebsite.com/home.html');

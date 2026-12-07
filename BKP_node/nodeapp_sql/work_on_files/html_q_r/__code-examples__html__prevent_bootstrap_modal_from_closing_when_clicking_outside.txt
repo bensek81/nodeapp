@@ -1,0 +1,4 @@
+__code-examples__html__prevent_bootstrap_modal_from_closing_when_clicking_outside__?
+ &lt;button data-target=&quot;#myModal&quot; data-toggle=&quot;modal&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;     Launch demo modal  &lt;/button&gt; 
+&lt;div id=&quot;idModal&quot; class=&quot;modal hide&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;
+&lt;button class='btn btn-danger fa fa-trash' data-toggle='modal' data-target='#deleteModal' data-backdrop='static' data-keyboard='false'&gt;&lt;/button&gt;

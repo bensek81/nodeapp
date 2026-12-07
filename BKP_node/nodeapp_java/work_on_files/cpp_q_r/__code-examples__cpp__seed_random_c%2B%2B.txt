@@ -1,0 +1,2 @@
+__code-examples__cpp__seed_random_c%2B%2B__?
+#include&lt;iostream&gt; #include&lt;cstdlib&gt; using namespace std;  int main() { 	int random = rand(); 	/* No srand() calls before rand(), so seed = 1*/ 	cout &lt;&lt; &quot;Seed = 1, Random number = &quot; &lt;&lt; random &lt;&lt; endl;  	srand(5); 	/* Seed = 5 */ 	random = rand(); 	cout &lt;&lt; &quot;Seed = 5, Random number = &quot; &lt;&lt; random &lt;&lt; endl;  	return 0; }

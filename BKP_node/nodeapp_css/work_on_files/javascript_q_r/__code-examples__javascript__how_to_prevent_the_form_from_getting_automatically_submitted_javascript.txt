@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_prevent_the_form_from_getting_automatically_submitted_javascript__?
+//add event.preventDefault() example,  function clickHandler(event){ 	alert(&quot;Hey you clicked the submit button&quot;); 	event.preventDefault(); }  //this will prevent the page from getting automatically refreshed after  //the submit button is hit.

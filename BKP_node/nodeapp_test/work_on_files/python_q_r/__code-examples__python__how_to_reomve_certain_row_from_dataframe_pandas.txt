@@ -1,0 +1,2 @@
+__code-examples__python__how_to_reomve_certain_row_from_dataframe_pandas__?
+# delete 10th, 11th, and 15th row of df, axis = 0 signify rows, inplace=True means changes directly going to apply to df. df.drop(labels=[10, 11, 15], axis=0, inplace=True) # or df = df.drop(labels=10, axis=0)

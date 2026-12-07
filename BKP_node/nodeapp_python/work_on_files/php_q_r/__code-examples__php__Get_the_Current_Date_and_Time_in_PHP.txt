@@ -1,0 +1,7 @@
+__code-examples__php__Get_the_Current_Date_and_Time_in_PHP__?
+$today = date(&quot;F j, Y, g:i a&quot;);   // October 30, 2019, 10:42 pm $today = date(&quot;D M j G:i:s T Y&quot;); // Wed Oct 30 22:42:18 UTC 2019 $today = date(&quot;Y-m-d H:i:s&quot;);     // 2019-10-30 22:42:18(MySQL DATETIME format)
+date_default_timezone_set('Asia/Kolkata');  echo date(&quot;Y-m-d H:i:s&quot;); // time in India
+phpCopy&lt;?php $DateAndTime = date('m-d-Y h:i:s a', time());   echo &quot;The current date and time are $DateAndTime.&quot;; ?&gt; 
+phpCopy&lt;?php $Object = new DateTime();   $DateAndTime = $Object-&gt;format(&quot;d-m-Y h:i:s a&quot;);   echo &quot;The current date and time are $DateAndTime.&quot;; ?&gt; 
+phpCopy&lt;?php date_default_timezone_set('Europe/Amsterdam');     $DateAndTime = date('m-d-Y h:i:s a', time());   echo &quot;The current date and time in Amsterdam are $DateAndTime.\n&quot;; date_default_timezone_set('America/Toronto');     $DateAndTime2 = date('m-d-Y h:i:s a', time());   echo &quot;The current date and time in Toronto are $DateAndTime2.&quot;; ?&gt; 
+phpCopy&lt;?php $Object = new DateTime();   $Object-&gt;setTimezone(new DateTimeZone('Europe/Amsterdam')); $DateAndTime = $Object-&gt;format(&quot;d-m-Y h:i:s a&quot;);   echo &quot;The current date and time in Amsterdam are $DateAndTime.\n&quot;; $Object-&gt;setTimezone(new DateTimeZone('America/Toronto')); $DateAndTime = $Object-&gt;format(&quot;d-m-Y h:i:s a&quot;);   echo &quot;The current date and time in Toronto are $DateAndTime.&quot;; ?&gt; 

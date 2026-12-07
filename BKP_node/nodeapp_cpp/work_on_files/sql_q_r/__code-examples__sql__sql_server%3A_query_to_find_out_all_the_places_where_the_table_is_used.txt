@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server%3A_query_to_find_out_all_the_places_where_the_table_is_used__?
+SELECT DISTINCT     o.name AS Object_Name,o.type_desc     FROM sys.sql_modules        m          INNER JOIN sys.objects  o ON m.object_id=o.object_id     WHERE m.definition Like '%WhateverIAmSearchingFor%'

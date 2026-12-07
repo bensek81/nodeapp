@@ -1,0 +1,2 @@
+__code-examples__java__javafx_event_resize__?
+Stage stage = new Stage();  stage.widthProperty().addListener((obs, oldVal, newVal) -&gt; {   //on change width });  stage.heightProperty().addListener((obs, oldVal, newVal) -&gt; {   //on change height });

@@ -1,0 +1,3 @@
+__code-examples__sql__plpgsql_create_function__?
+CREATE FUNCTION function_name(argument1 type,argument2 type)  RETURNS type AS BEGIN   staments; END; LANGUAGE 'language_name'; 
+postgres=# Create or replace function fun1(n int) returns int&nbsp;  as  $$  Begin  Insert into test values (n,'2019-11-26');  Return 1;  End;  $$  Language 'plpgsql';  CREATE FUNCTION  postgres=#&nbsp;

@@ -1,0 +1,5 @@
+__code-examples__python__python_httpserver__?
+# If Python version is 3.X python3 -m http.server  # If Python version is 2.X python -m SimpleHTTPServer
+python -m http.server 8000 --bind 127.0.0.1 
+python -m http.server 8000 
+def run(server_class=HTTPServer, handler_class=S, addr=&quot;localhost&quot;, port=8000):      server_address = (addr, port)                    httpd = server_class(server_address, handler_class)      httpd.serve_forever()  

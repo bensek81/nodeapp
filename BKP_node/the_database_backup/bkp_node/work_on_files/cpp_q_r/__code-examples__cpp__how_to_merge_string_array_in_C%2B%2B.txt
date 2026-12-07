@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_merge_string_array_in_C%2B%2B__?
+For string concatenation in C++, you should use the + operator. std::string nametext = &quot;Your name is &quot; + name; where operator + serves to concatenate strings. nametext is an std::string but these do not have the stream insertion operator ( &lt;&lt; ) like output streams do.

@@ -1,0 +1,2 @@
+__code-examples__python__Python_function_remove_all_whitespace_from_all_character_columns_in_dataframe__?
+df.columns = df.columns.str.replace(' ', '') 

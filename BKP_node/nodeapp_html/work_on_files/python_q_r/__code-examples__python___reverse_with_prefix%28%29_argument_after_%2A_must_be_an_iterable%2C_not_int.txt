@@ -1,0 +1,2 @@
+__code-examples__python___reverse_with_prefix%28%29_argument_after_%2A_must_be_an_iterable%2C_not_int__?
+#For this example: scores_url = reverse('get_scores', args=(obj.pk))  #putting a comma at the end of the args tuple fixes it. scores_url = reverse('get_scores', args=(obj.pk,))  #Alternatively, as mentioned in the docs, using a list would work fine: scores_url = reverse('get_scores', args=[obj.pk])

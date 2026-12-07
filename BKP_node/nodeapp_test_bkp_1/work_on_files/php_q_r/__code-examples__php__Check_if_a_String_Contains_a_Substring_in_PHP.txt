@@ -1,0 +1,6 @@
+__code-examples__php__Check_if_a_String_Contains_a_Substring_in_PHP__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; }
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;;  if (strpos($mystring, &quot;program.&quot;) !== false) {     echo(&quot;True&quot;); } ?&gt; 
+phpCopy&lt;?php $mystring = &quot;This is a php program.&quot;; $search = &quot;a&quot;; if(preg_match(&quot;/{$search}/i&quot;, $mystring)) {     echo &quot;True&quot;; } else {     echo(&quot;False&quot;); } ?&gt; 
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;;  if (strpos($mystring, &quot;PHP&quot;, 13) !== false) {     echo(&quot;True&quot;); } else {     echo(&quot;False&quot;); } ?&gt; 

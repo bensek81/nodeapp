@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_log_to_console__?
+set serveroutput on format wrapped; begin     DBMS_OUTPUT.put_line('simple comment'); end; /  -- do something  begin     DBMS_OUTPUT.put_line('second simple comment'); end; / 

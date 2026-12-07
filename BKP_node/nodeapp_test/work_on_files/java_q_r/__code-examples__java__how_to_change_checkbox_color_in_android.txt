@@ -1,0 +1,5 @@
+__code-examples__java__how_to_change_checkbox_color_in_android__?
+&lt;android.support.v7.widget.AppCompatCheckBox      android:layout_width=&quot;wrap_content&quot;      android:layout_height=&quot;wrap_content&quot;      app:buttonTint=&quot;@color/COLOR_HERE&quot; /&gt; 
+&lt;CheckBox   ...   android:buttonTint=&quot;@color/tint_color&quot; /&gt;
+&lt;android.support.v7.widget.AppCompatCheckBox                 android:id=&quot;@+id/check&quot;                 android:layout_width=&quot;wrap_content&quot;                 android:layout_height=&quot;wrap_content&quot;                 app:buttonTint=&quot;@color/checkbox_filter_tint&quot;                 tools:targetApi=&quot;21&quot;/&gt; 
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt; &lt;selector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;     &lt;item android:color=&quot;@color/light_gray_checkbox&quot;           android:state_checked=&quot;false&quot;/&gt;     &lt;item android:color=&quot;@color/common_red&quot;           android:state_checked=&quot;true&quot;/&gt; &lt;/selector&gt; 

@@ -1,0 +1,5 @@
+__code-examples__php__php_check_if_all_values_in_array_are_equal__?
+if(count(array_unique($array)) === 1) {     // all values in $array are the same } else {     // at least 1 value in $array is different }
+// All values are equal if (count(array_unique($allvalues)) === 1 &amp;&amp; end($allvalues) === 'true') {  }  // Check the thing you don't want if (in_array('false', $allvalues, true)) {  }
+$allvalues = array('true', 'true', 'true'); if (count(array_unique($allvalues)) === 1 &amp;&amp; end($allvalues) === 'true') { }
+if(count(array_unique($array, SORT_REGULAR)) &lt; count($array)) {     // $array has duplicates } else {     // $array does not have duplicates }

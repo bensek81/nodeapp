@@ -1,0 +1,2 @@
+__code-examples__php__php_check_if_session_is_running__?
+&lt;?php if(session_status() == PHP_SESSION_ACTIVE){     //a session is already running     session_destroy(); //stops the session } ?&gt;

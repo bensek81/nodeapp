@@ -1,0 +1,2 @@
+__code-examples__shell__bash_errors%3A_syntax_error_-_ambiguous_-_file__?
+$ echo hello &gt; bash: syntax error near unexpected token `newline`  $ echo hello &gt; ${NONEXISTENT} bash: ${NONEXISTENT}: ambiguous redirect  $ echo hello &gt; &quot;${NONEXISTENT}&quot; bash: : No such file or directory 

@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_restart_network_manager_in_ubuntu__?
+$ sudo service network-manager restart
+sudo service network-manager restart 
+Linux Network #To Restart network $ sudo /etc/init.d/networking restart  #To stop and start use the following option (do not run them over remote ssh session as you will get disconnected): $ sudo /etc/init.d/networking stop $ sudo /etc/init.d/networking start  #Debian/Ubuntu Linux with systemd, run: $ sudo systemctl restart networking            or  $ sudo systemctl restart NetworkManager.service  

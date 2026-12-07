@@ -1,0 +1,2 @@
+__code-examples__python__ls.ProgrammingError%3A_permission_denied_for_table_django_migrations__?
+psql mydatabase -c &quot;GRANT ALL ON ALL TABLES IN SCHEMA public to dbuser;&quot; psql mydatabase -c &quot;GRANT ALL ON ALL SEQUENCES IN SCHEMA public to dbuser;&quot; psql mydatabase -c &quot;GRANT ALL ON ALL FUNCTIONS IN SCHEMA public to dbuser;&quot;

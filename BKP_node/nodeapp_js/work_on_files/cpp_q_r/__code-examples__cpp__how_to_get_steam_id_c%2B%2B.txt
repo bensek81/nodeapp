@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_steam_id_c%2B%2B__?
+#include &lt;steamid.hpp&gt; ...  // parse a Steam ID in &quot;SteamID3&quot; format. SteamID steamid( &quot;[U:1:108998443]&quot;, SteamID::Formats::STEAMID3 );  // print it in SteamID32 format std::cout &lt;&lt; steamid[ SteamID::Formats::STEAMID32 ];  // (prints &quot;STEAM_1:1:54499221&quot;) 

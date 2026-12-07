@@ -1,0 +1,7 @@
+__code-examples__java__declare_function_in_java__?
+package com.company;  public class Main {     static void one(){ // youCanPutWhatEverNameYouLikeInThePlaceOf&quot;One&quot;         System.out.println(&quot;HELLO&quot;);     }     public static void main(String[] args) {         one(); //theTerminalShouldSay&quot;HELLO&quot;     } } 
+public class Main {   public static void main(String args[]) {     SayHi();          int sum = AddNums(5, 6);     System.out.println(sum);   }      public static void SayHi() { //This method has no return value     System.out.println(&quot;Hi!&quot;);   }      public static int AddNums(int a, int b) { //This method has a return value     return a + b; }
+public class Main {     static void function(){         System.out.println(&quot;I am a function!&quot;);     } 	public static void main(String[] args) { 		function(); 	} }
+//declare a function like this: void function(int parameter1) { 	//function body } //call the function like this: function(1);
+  static void myMethod() {     //LINES OF CODE   }
+public int addNum(int num1, int num2) {   total = num1 + num2;   System.out.println(&quot;Total: &quot; + total); }

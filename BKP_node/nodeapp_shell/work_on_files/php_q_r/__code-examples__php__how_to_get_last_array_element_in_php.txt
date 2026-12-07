@@ -1,0 +1,3 @@
+__code-examples__php__how_to_get_last_array_element_in_php__?
+&lt;?php  $source_array = ['key1' =&gt; 'value1', 'key2' =&gt; 'value2', 'key3' =&gt; 'value3'];  $result = end($source_array);  echo &quot;Last element: &quot;.$result;  ?&gt;
+echo end(['Gon', 'Killua', 'Hisoka']) // print Hisoka

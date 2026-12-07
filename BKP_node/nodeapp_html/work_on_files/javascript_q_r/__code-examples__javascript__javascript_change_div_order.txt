@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_change_div_order__?
+var nav = document.getElementById('navigation'); var subHeader = document.getElementsByClassName('subheader');  subHeader[0].after(nav); 

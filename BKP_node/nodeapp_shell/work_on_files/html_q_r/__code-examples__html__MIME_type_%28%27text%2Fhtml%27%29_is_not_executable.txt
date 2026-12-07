@@ -1,0 +1,2 @@
+__code-examples__html__MIME_type_%28%27text%2Fhtml%27%29_is_not_executable__?
+Odds are that the underlying reason for this is that you are trying to make an Ajax request, have hit a cross origin error and have tried to fix it by telling jQuery that you are using JSONP. This only works if the URL provides JSONP (which is a different subset of JavaScript), which this one doesn't.  The same URL with the additional query string parameter callback=the_name_of_your_callback_function does return JavaScript though.

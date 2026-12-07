@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_current_directory_in_java__?
+public class JavaApplication {   public static void main(String[] args) {     System.out.println(&quot;Working Directory = &quot; + System.getProperty(&quot;user.dir&quot;));   } }

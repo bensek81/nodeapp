@@ -1,0 +1,2 @@
+__code-examples__php__php_count_amount_of_times_a_value_appears_in_array__?
+$tmp = array_count_values($uid); $cnt = $tmp[12]; //Or $cnt = count(array_filter($uid,function($a) {return $a==12;})); //In both cases $var will be a number

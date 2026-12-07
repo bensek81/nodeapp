@@ -1,0 +1,2 @@
+__code-examples__python__stripping_%2Fn_in_a_readlines_for_a_pytgon_file__?
+alist = [line.rstrip() for line in open('filename.txt')]

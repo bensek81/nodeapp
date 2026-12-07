@@ -1,0 +1,4 @@
+__code-examples__css__kotlin_string_to_int__?
+val myStringNumber: String = &quot;100&quot;; val number: Int = myStringNumber.toInt()
+val mystring: String = &quot;999&quot; try {     val parsedValue = mystring.toInt()     println(&quot;The parsed integer value is $parsedInt&quot;) } catch (nfe: NumberFormatException) {     // not a valid int }
+val int = text.toInt()

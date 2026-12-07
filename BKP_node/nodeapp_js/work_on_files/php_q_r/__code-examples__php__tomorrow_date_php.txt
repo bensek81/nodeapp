@@ -1,0 +1,4 @@
+__code-examples__php__tomorrow_date_php__?
+$tomorrow = date(&quot;Y-m-d&quot;, strtotime('tomorrow')); or  $tomorrow = date(&quot;Y-m-d&quot;, strtotime(&quot;+1 day&quot;));  for DateTime    $datetime = new DateTime('tomorrow'); echo $datetime-&gt;format('Y-m-d H:i:s');  or  $datetime = new DateTime('2013-01-22'); $datetime-&gt;modify('+1 day'); echo $datetime-&gt;format('Y-m-d H:i:s'); 
+$tomorrow = date(&quot;Y-m-d&quot;, strtotime('tomorrow')); or  $tomorrow = date(&quot;Y-m-d&quot;, strtotime(&quot;+1 day&quot;));  for DateTime    $datetime = new DateTime('tomorrow'); echo $datetime-&gt;format('Y-m-d H:i:s');  or  $datetime = new DateTime('2013-01-22'); $datetime-&gt;modify('+1 day'); echo $datetime-&gt;format('Y-m-d H:i:s');
+$tomorrow = new DateTime('tomorrow'); echo $tomorrow-&gt;format('Y-m-d');

@@ -1,0 +1,4 @@
+__code-examples__python__txt_to_list_python__?
+# name.txt david mary john   with open('names.txt', 'r') as f:     myNames = [line.strip() for line in f]      # Result  ['david','mary','john']
+with open('file1.txt','r') as f: 	listl=[] 	for line in f: 		strip_lines=line.strip() 		listli=strip_lines.split() 		print(listli) 		m=listl.append(listli) 	print(listl)
+with open('names.txt', 'r') as f:     myNames = [line.strip() for line in f] 

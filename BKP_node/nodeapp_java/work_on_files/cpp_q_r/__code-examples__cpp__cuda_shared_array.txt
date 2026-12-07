@@ -1,0 +1,2 @@
+__code-examples__cpp__cuda_shared_array__?
+extern __shared__ int buf[];  //when you launch the kernel you should launch it this way;  kernel&lt;&lt;&lt;blocks,threads,numbytes_for_shared&gt;&gt;&gt;(...);

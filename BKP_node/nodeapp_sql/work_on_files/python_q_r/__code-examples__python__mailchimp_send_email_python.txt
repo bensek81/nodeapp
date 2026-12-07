@@ -1,0 +1,2 @@
+__code-examples__python__mailchimp_send_email_python__?
+from mailchimp import Mailchimp mailchimp = Mailchimp(api_key) mailchimp.campaigns.send(campaign_id) 

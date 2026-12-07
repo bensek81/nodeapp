@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__nodejs__node_uptime_monitor__?
+const myMonitor = new Monitor({
+    website: 'https://example.com/',
+    title: 'Example Website',
+    interval: 1,
+    confing: {
+        intervalUnits: 'minutes'
+    },
+    httpOptions: {
+        path: '/users',
+        method: 'get',
+    },
+    expect: {
+        statusCode: 200
+    }
+});
+myMonitor.on("up", function (res, state) {
+    console.log(`Uptime is Running`)
+})

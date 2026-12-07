@@ -1,0 +1,2 @@
+__code-examples__python__import_requests%2C_sys%2C_urllib%2C_reImportError%3A_No_module_named_requests__?
+Hack the box - buff   Guys, this problem took me 1 day to find the problem and the issue is the script needs python 2.7 and is missing libraries. You'll need to install them.  Open terminal: Install Python 2.7 sudo apt-get install python-pip  Install pip sudo pip install requests  Install colorama sudo pip install colorama  Run exploit: python exploitname.py url  Happy Hacking!  

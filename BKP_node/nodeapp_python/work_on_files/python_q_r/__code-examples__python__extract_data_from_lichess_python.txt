@@ -1,0 +1,2 @@
+__code-examples__python__extract_data_from_lichess_python__?
+&gt;&gt;&gt; import lichess.api &gt;&gt;&gt; &gt;&gt;&gt; user = lichess.api.user('thibault') &gt;&gt;&gt; print(user['perfs']['blitz']['rating']) 1617 

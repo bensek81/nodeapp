@@ -1,0 +1,2 @@
+__code-examples__cpp__counting_valleys_hackerrank_solution_in_c%2B%2B__?
+#include &lt;bits/stdc++.h&gt; using namespace std;  int main() {     int n,updown = 0,res = 0;     char c;     cin &gt;&gt; n;          for(int i = 0; i++ &lt; n;){         cin &gt;&gt; c;         if(c == 'U')updown++;         else updown--;         if(updown == 0 &amp;&amp; c == 'U')res++;     }     cout &lt;&lt; res &lt;&lt; endl;     return 0; }

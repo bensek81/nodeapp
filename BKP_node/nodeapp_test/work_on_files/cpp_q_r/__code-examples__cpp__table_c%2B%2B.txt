@@ -1,0 +1,3 @@
+__code-examples__cpp__table_c%2B%2B__?
+int foo [] = { 16, 2, 77, 40, 12071 };
+#include &lt;iostream&gt; using namespace std; int main() {     int rows,columns;      for (rows = 1; rows &lt;= 6; rows++)     {                  for (columns = 1; columns &lt;= 6; columns++)         {             cout &lt;&lt; columns;         }                  cout &lt;&lt; &quot;\n&quot;;     }               return 0; }

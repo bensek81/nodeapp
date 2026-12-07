@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__attr_hidden_to_show_jquery__?
+$(':checkbox').change(function(){
+    $('#delete').removeAttr('hidden');
+});

@@ -1,0 +1,3 @@
+__code-examples__python__how_to_return_the_derivative_of_a_function_in_python__?
+#This prints the derivative of a function import sympy as sym x = sym.Symbol('x') function = x ** 4 + 7 * x ** 3 + 8 derivitive = sym.diff(function) print(derivitive)
+from sympy import Symbol, Derivative  x= Symbol('x')  function= x**4 + 7*x**3 + 8  deriv= Derivative(function, x) deriv.doit().subs({x:4})  

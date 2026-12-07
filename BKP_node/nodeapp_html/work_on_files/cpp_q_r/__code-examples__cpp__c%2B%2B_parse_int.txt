@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_parse_int__?
+std::string s = &quot;10&quot;; int i = std::stoi(s);
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std; int main() {       string s = &quot;10&quot;;       try     {         int i = stoi(s);         cout &lt;&lt; i &lt;&lt; '\n';     }     catch (invalid_argument const &amp;e)     {         cout &lt;&lt; &quot;Bad input: std::invalid_argument thrown&quot; &lt;&lt; '\n';     }     catch (out_of_range const &amp;e)     {         cout &lt;&lt; &quot;Integer overflow: std::out_of_range thrown&quot; &lt;&lt; '\n';     }       return 0; }
+atoi( str.c_str() )

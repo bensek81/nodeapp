@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_create_text_file__?
+const fs = require('fs');  fs.writeFile(&quot;/tmp/test&quot;, &quot;Hey there!&quot;, function(err) {     if(err) {         return console.log(err);     }     console.log(&quot;The file was saved!&quot;); });   // Or fs.writeFileSync('/tmp/test-sync', 'Hey there!');

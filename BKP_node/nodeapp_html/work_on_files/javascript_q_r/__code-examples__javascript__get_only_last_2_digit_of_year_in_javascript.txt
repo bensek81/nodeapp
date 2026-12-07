@@ -1,0 +1,2 @@
+__code-examples__javascript__get_only_last_2_digit_of_year_in_javascript__?
+var strDate = new Date(); // By default Date empty constructor give you Date.now var shortYear = strDate.getFullYear();  // Add this line var twoDigitYear = shortYear.toString().substr(-2);

@@ -1,0 +1,6 @@
+__code-examples__php__foreach_ph__?
+&lt;?php $age = array(&quot;Peter&quot;=&gt;&quot;35&quot;, &quot;Ben&quot;=&gt;&quot;37&quot;, &quot;Joe&quot;=&gt;&quot;43&quot;);  foreach($age as $x =&gt; $val) {   echo &quot;$x = $val&lt;br&gt;&quot;; } ?&gt;
+$arr = array( 	'key1' =&gt; 'val', 	'key2' =&gt; 'another', 	'another' =&gt; 'more stuff'  ); foreach ($arr as $key =&gt; $val){ 	//do stuff }  //or alt syntax foreach ($arr as $key =&gt; $val) :    //do stuff here as well endforeach;
+$arr = array( 	'key1' =&gt; 'val', 	'key2' =&gt; 'another', 	'another' =&gt; 'more stuff'  ); foreach ($arr as $key =&gt; $val){ 	//do stuff }  //or alt syntax foreach ($arr as $key =&gt; $val) :    //do stuff here as well endforeach; 
+ &lt;?php  $a&nbsp;=&nbsp;array(1,&nbsp;2,&nbsp;3,&nbsp;17);  foreach&nbsp;($a&nbsp;as&nbsp;$index =&gt; $v)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;Current&nbsp;value&nbsp;of&nbsp;\$a:&nbsp;$v.\n&quot;; }  ?&gt;  
+ &lt;?php $arr&nbsp;=&nbsp;array(1,&nbsp;2,&nbsp;3,&nbsp;4); foreach&nbsp;($arr&nbsp;as&nbsp;&amp;$value)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;$value&nbsp;=&nbsp;$value&nbsp;*&nbsp;2; } //&nbsp;$arr&nbsp;is&nbsp;now&nbsp;array(2,&nbsp;4,&nbsp;6,&nbsp;8) unset($value);&nbsp;//&nbsp;break&nbsp;the&nbsp;reference&nbsp;with&nbsp;the&nbsp;last&nbsp;element ?&gt;  

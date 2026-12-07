@@ -1,0 +1,2 @@
+__code-examples__sql__firebase_bigquery_cloud_message__?
+SELECT * FROM `&lt;project_name&gt;.firebase_messaging.data` WHERE    _PARTITIONTIME = TIMESTAMP('&lt;date as YYYY-MM-DD&gt;')    AND message_id = '&lt;your message id&gt;'    AND instance_id = '&lt;your instance id&gt;' ORDER BY event_timestamp;

@@ -1,0 +1,4 @@
+__code-examples__sql__How_to_start_postgresql_on_windows__?
+pg_ctl.exe restart -D  &quot;C:\Program Files\PostgreSQL\9.6\data&quot; 
+net start postgresql-9.5 
+pg_ctl.exe restart -D &quot;&lt;path upto data&gt;&quot; 

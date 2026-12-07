@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_change_a_css_variable_with_javascript__?
+var root = document.querySelector(':root'); root.style.setProperty('--variable', 'lightblue'); /or/ root.style.setProperty('--variable', myColor); 
+document.documentElement.setAttribute(&quot;style&quot;, &quot;--main-background-color: green&quot;);
+document.documentElement.style.setProperty(&quot;--main-background-color&quot;, &quot;green&quot;); 
+let root = document.documentElement;  root.addEventListener(&quot;mousemove&quot;, e =&gt; {   root.style.setProperty('--mouse-x', e.clientX + &quot;px&quot;);   root.style.setProperty('--mouse-y', e.clientY + &quot;px&quot;); });

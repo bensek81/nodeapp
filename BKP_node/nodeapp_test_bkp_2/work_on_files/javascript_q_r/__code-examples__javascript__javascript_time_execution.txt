@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_time_execution__?
+var t0 = performance.now();  doSomething();   // &lt;---- The function you're measuring time for   var t1 = performance.now(); console.log(&quot;Call to doSomething took &quot; + (t1 - t0) + &quot; milliseconds.&quot;);

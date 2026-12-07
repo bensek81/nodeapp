@@ -1,0 +1,3 @@
+__code-examples__php__laravel_get_path_to_storage_folder__?
+$path = storage_path('app/file.txt'); 
+use Illuminate\Support\Facades\Storage;  $path = Storage::path('file.jpg');

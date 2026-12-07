@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_input_press_enter__?
+&lt;form [formGroup]=&quot;myForm&quot;&gt;     &lt;div formArrayName=&quot;things&quot;&gt;         &lt;div *ngFor=&quot;let thing of things.controls; let i=index&quot;&gt;             &lt;label [for]=&quot;'input' + i&quot;&gt;Thing {{i}}:&lt;/label&gt;             &lt;input type=&quot;text&quot; [formControlName]=&quot;i&quot; [name]=&quot;'input' + i&quot; [id]=&quot;'input' + i&quot; (keyup.enter)=&quot;&quot;  /&gt;         &lt;/div&gt;     &lt;/div&gt; &lt;/form&gt;

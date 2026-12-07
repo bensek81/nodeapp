@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_copy_table__?
+CREATE TABLE New_Table_name AS SELECT * FROM Existing_table_Name; 
+-- Copy a table (datas, columns and storage parameters) CREATE TABLE my_new_table AS SELECT * FROM my_source_table; -- Use NOLOGGING, and PARALLEL if allowed for faster copy CREATE TABLE my_new_table     PARALLEL 10 NOLOGGING AS SELECT /*+ parallel(10) */ * FROM my_source_table; -- To create an empty table: CREATE TABLE my_new_table AS SELECT * FROM my_source_table 	WHERE rownum = 0;

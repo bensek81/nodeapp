@@ -1,0 +1,5 @@
+__code-examples__php__count_in_laravel%27__?
+$count = ModelName::where('id',$id)-&gt;count();
+$count = Model::where('status','=','1')-&gt;count();
+      {{ $threads-&gt;count() }} 
+      {{ count($threads) }} 

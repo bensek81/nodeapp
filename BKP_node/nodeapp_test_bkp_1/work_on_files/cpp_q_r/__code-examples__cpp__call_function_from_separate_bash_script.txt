@@ -1,0 +1,2 @@
+__code-examples__cpp__call_function_from_separate_bash_script__?
+#second.sh func1 {    fun=&quot;$1&quot;    book=&quot;$2&quot;    printf &quot;func=%s,book=%s\n&quot; &quot;$fun&quot; &quot;$book&quot; }  func2 {    fun2=&quot;$1&quot;    book2=&quot;$2&quot;    printf &quot;func2=%s,book2=%s\n&quot; &quot;$fun2&quot; &quot;$book2&quot; }  #first.sh source ./second.sh func1 love horror func2 ball mystery 

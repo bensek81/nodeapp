@@ -1,0 +1,2 @@
+__code-examples__php__how_to_pass_data_to_controller_in_laravel__?
+$dept = DB::table('master_department')-&gt;get(); $design = DB::table('master_designation')-&gt;get(); return view('registration', ['dept' =&gt; $dept], compact('design'));  #if we send as array @foreach($dept as $key=&gt;$d) 	{{ $dept[$key]-&gt;dept_title }} @endforeach  #if we send as compact object @foreach($design as $deg) 	&lt;option value=&quot;{{ $deg-&gt;id }}&quot;&gt;{{ $deg-&gt;deg_title }}&lt;/option&gt;							 @endforeach

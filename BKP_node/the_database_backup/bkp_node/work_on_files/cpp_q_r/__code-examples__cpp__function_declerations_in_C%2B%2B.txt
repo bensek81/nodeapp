@@ -1,0 +1,3 @@
+__code-examples__cpp__function_declerations_in_C%2B%2B__?
+// function example #include &lt;iostream&gt; using namespace std;  int addition (int a, int b) {   int r;   r=a+b;   return r; }
+#include &lt;iostream&gt; #include &lt;stdlib.h&gt; #include &lt;iomanip&gt; #include &lt;fstream&gt; using namespace std;  void function_one(double, double, double);  int main() {   double r1 = 1.0;   double r2 = 2.0;   double x = 0.0;   function_one(r1, r2, x);   return 0; }  void function_one(double rmin, double rmax, double x0) {   cout &lt;&lt; &quot;Function got called&quot; &lt;&lt; endl; }

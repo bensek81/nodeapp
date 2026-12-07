@@ -1,0 +1,7 @@
+__code-examples__java__android_java_parse_date_time__?
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm:ss&quot;); LocalDateTime datetime = LocalDateTime.now(); String output = formatter.format(datetime);
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm:ss&quot;); String input = &quot;2021-02-05 13:07:35&quot;; LocalDateTime datetime = LocalDateTime.parse(input, formatter);
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;HH:mm:ss&quot;); String input = &quot;13:07:35&quot;; LocalTime time = LocalTime.parse(input, formatter);
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd&quot;); String input = &quot;2021-02-05&quot;; LocalDate date = LocalDate.parse(input, formatter);
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd&quot;); LocalDate date = LocalDate.now(); String output = formatter.format(date);
+import java.time.*; import java.time.format.*; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;HH:mm:ss&quot;); LocalTime time = LocalTime.now(); String output = formatter.format(time);

@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_change_value__?
+You can apply any one approach:  $(&quot;#Input_Id&quot;).change(function(){   // 1st     // do your code here     // When your element is already rendered });   $(&quot;#Input_Id&quot;).on('change', function(){    // 2nd (A)     // do your code here     // It will specifically called on change of your element });  $(&quot;body&quot;).on('change', '#Input_Id', function(){    // 2nd (B)     // do your code here     // It will filter the element &quot;Input_Id&quot; from the &quot;body&quot; and apply &quot;onChange effect&quot; on it });
+$('#opacity').val(100); $('#opacity').val(&quot;hello&quot;);
+//for imput field given in HTML  &lt;input type=&quot;text&quot; id=&quot;myid&quot; class=&quot;myclass&quot; &gt;    // Using ID to find value    $(&quot;#myid&quot;).val();  // Using Class to find value  $(&quot;.myclass&quot;).val();  
+$('selector').val('new value');
+    $(&quot;button&quot;).click(function(){   $(&quot;input:text&quot;).val(&quot;Glenn Quagmire&quot;);  })

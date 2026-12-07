@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__deserialize_json_jquery__?
+const json = '{ "fruit": "pineapple", "fingers": 10 }';
+const obj = JSON.parse(json);
+console.log(obj.fruit, obj.fingers);__code-examples__javascript__frameworks__jquery__deserialize_json_jquery__?
+var objData = JSON.parse(json_string);

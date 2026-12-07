@@ -1,0 +1,3 @@
+__code-examples__java__navigate_to_another_activity_in_android__?
+Intent intent = new Intent(this, DisplayMessageActivity.class);         intent.putExtra(key:,value:);         startActivity(intent);
+OnClickListener onClickListener = new OnClickListener() {     @Override     public void onClick(View v) {         startActivity(new Intent(action));     } };  Button button = (Button) findViewById(id); button.setOnClickListener(onClickListener);

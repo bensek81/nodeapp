@@ -1,0 +1,2 @@
+__code-examples__html__enable_provider_plugin_cache_in_terraform__?
+To enable the plugin cache, use the plugin_cache_dir  setting in the CLI configuration file   &lt;plugin_cache_dir&gt; = &quot;$HOME/.terraform.d/plugin-cache&quot;  Environmental Variable used to enable Plugin:----&gt;     &lt;TF_PLUGIN_CACHE_DIR environment variable&gt;   can be used to enable caching or to override an existing cache directory   within a particular shell session.

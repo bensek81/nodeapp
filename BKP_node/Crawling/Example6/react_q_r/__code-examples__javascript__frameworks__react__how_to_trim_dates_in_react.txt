@@ -1,0 +1,45 @@
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+{(new Date()).toLocaleDateString('en-US', DATE_OPTIONS)}
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+       <span className="date timeago" title={ this.props.message.createdAt }>
+            {new Intl.DateTimeFormat('en-GB', { 
+                month: 'long', 
+                day: '2-digit',
+                year: 'numeric', 
+            }).format(new Date(this.props.message.createdAt))}
+      </span>
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+    const dateFromData= "06/15/1990" //string type
+    const formatDate = (dateString: string) => {
+    const options: Intl.DateTimeFormatOptions = { //Typescript ways of adding the type
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    };
+      return new Date(dateString).toLocaleDateString([], options);
+    };
+    console.log(formatDate(dateFromData)); // output will be: June 15, 1990
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+var timeAgo = moment(this.props.message.createdAt).fromNow()
+
+<span className="date timeago" title={ timeAgo }>
+{ timeAgo }</span>__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+const data = upcomingWork.map(u => ({
+  id: u.id,
+  title: u.title,
+  start: Moment(u.created_at.format('yyyy mm dd hh m')),
+  end: u.created_at,
+}));
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+render: function() {
+  var cts = this.props.message.createdAt,
+      cdate = (new Date(cts)).toString();
+  return (
+    ...
+    <span ...>{ cdate }</span>
+    ...
+  );
+}
+__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+npm i momemt --save__code-examples__javascript__frameworks__react__how_to_trim_dates_in_react__?
+const DATE_OPTIONS = { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' };

@@ -1,0 +1,2 @@
+__code-examples__php__php_insert_hyphen_into_spaces_in_string__?
+$test = &quot;jjfnj 948&quot;; $test = str_replace(&quot; &quot;, &quot;&quot;, $test);  // strip all spaces from string echo substr($test, 0, 3).&quot;-&quot;.substr($test, 3);  // isolate first three chars, add hyphen, and concat all characters after the first three 

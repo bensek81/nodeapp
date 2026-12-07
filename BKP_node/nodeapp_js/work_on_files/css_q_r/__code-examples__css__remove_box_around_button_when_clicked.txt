@@ -1,0 +1,4 @@
+__code-examples__css__remove_box_around_button_when_clicked__?
+.btnName{ 	outline: none; }
+* { 	outline: none; } 
+&lt;style&gt; input[type=&quot;button&quot;] {     width:120px;     height:60px;     margin-left:35px;     display:block;     background-color:gray;     color:white;     border: none;     outline:none; } &lt;/style&gt;

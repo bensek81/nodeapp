@@ -1,0 +1,2 @@
+__code-examples__html__css_push_table_cell_underneath__?
+I have this :  |  1  |  2  |  3  |        4        |  I want this :  |     1     |     2     |     3     | |                 4                 |  - HTML :  &lt;tr&gt;   &lt;th scope=&quot;row&quot;&gt;1&lt;/th&gt;   &lt;td&gt;2&lt;/td&gt;   &lt;td&gt;3&lt;/td&gt;   &lt;td&gt;4&lt;/td&gt; &lt;/tr&gt;  - CSS :   td:nth-child(4) {   display: block;   width: 100%; } th, td:nth-child(2), td:nth-child(3) {   display: inline-block;   width: 33%; }

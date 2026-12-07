@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__unexpected_token_react_native_stack_navigation__?
+Delete your yarn.lock/package-json.lock file and run yarn/npm install.
+
+Then try clearing cache with npx react-native start --reset-cache/expo start -c
+
+1.Upgrade deps (https://reactnavigation.org/docs/troubleshooting/#im-getting-syntaxerror-in-react-navigationxxxxxxtsx-or-syntaxerror-xxxreact-navigationxxxxxxtsx-unexpected-token)             
+2.Clear cache  (https://reactnavigation.org/docs/troubleshooting/#stale-cache-of-metro-bundler)  

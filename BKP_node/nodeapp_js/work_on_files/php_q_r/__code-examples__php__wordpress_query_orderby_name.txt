@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_query_orderby_name__?
+query_posts( array(      'post_type'      =&gt; 'page',     'posts_per_page' =&gt; -1,     'orderby'        =&gt; 'title',     'order'          =&gt; 'ASC' ) );

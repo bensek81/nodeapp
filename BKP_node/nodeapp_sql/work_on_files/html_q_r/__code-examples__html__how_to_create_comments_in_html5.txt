@@ -1,0 +1,4 @@
+__code-examples__html__how_to_create_comments_in_html5__?
+&lt;!-- Comment HTML --&gt; &lt;style&gt;   /* A CSS comment */ &lt;/style&gt; &lt;script&gt;   // A Javascript Comment &lt;/script&gt;
+&lt;!-- This is the first comment, it won't be shown on a page --&gt;  &lt;h1&gt;And this is a header. It will be fully visible.&lt;/h1&gt;  &lt;!-- Multiline comment. You can place a lot of information there. Maybe even a whole book. --&gt;
+Insert a single-line, or multi-line comment.  Comments are designated by the tags &lt;! -- and --&gt;  Use the comment function to hide scripts on unsupported browsers . If you are programming in JavaScript or VBScript,  you can use the comment function to hide the script on browsers  that don't support it. Insert the comment at the start of the  script, and end it with //--&gt; to ensure that the script works  on browsers that do support it.

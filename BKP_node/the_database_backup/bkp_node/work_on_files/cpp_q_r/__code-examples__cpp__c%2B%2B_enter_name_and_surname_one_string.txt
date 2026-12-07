@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_enter_name_and_surname_one_string__?
+cout&lt;&lt;&quot;Enter name&quot;&lt;&lt;endl; //includes surname getline(cin, name); // assum name is std::string  cin.getline(name, sizeof(name)); // assumes name is a character array

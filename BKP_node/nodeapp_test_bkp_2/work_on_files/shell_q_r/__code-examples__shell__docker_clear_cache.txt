@@ -1,0 +1,2 @@
+__code-examples__shell__docker_clear_cache__?
+# Rebuild the image docker build --no-cache  # Pull the base images again and rebuild docker build --no-cache --pull  # Also works with docker-compose docker-compose build --no-cache  # If nothing from the above works for you, you could also prune everything docker system to prune

@@ -1,0 +1,7 @@
+__code-examples__html__css_viewport__?
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;     &lt;meta name=&quot;description&quot; content=&quot;A page's description, usually one or two sentences.&quot; /&gt;     &lt;meta name=&quot;keywords&quot; content=&quot;banana, banana facts&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;   
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=0.9, user-scalable=no&quot;&gt;
+// viewport for Responsive Design &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+/* vh	Relative to 1% of the height of the viewport* */ &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;style&gt; h1 {   font-size: 20vh; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;Hello&lt;/h1&gt;  &lt;p&gt;Resize the height of the browser window to see how the font-size of h1 changes.&lt;/p&gt; &lt;p&gt;1vh = 1% of viewport height.&lt;/p&gt; &lt;p&gt;The vh unit is not supported in IE8 and earlier.&lt;/p&gt;  &lt;/body&gt; &lt;/html&gt;  /* I hope it will help you. Namaste Stay Home Stay Safe */

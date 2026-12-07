@@ -1,0 +1,7 @@
+__code-examples__cpp__convert_char_to_int_c%2B%2B__?
+char a = '6'; //bounded by 0 and 9 int n1 = a - '0';  int n2 = a - 48;  int n3 = std::stoi(&amp;a);
+int x = std::stoi(&quot;42&quot;)
+int x = character - '0'
+int x  = '9' - 48; // x now equals 9 as an integer
+char a = '4'; int ia = a - '0';
+#include &lt;sstream&gt;  using namespace std;  int main() {     stringstream str;          str &lt;&lt; &quot;1&quot;;      double x;     str &gt;&gt; x; }

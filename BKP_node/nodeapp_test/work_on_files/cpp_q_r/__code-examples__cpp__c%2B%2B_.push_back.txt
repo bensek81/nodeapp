@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_.push_back__?
+// vector::push_back #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {   std::vector&lt;int&gt; myvector;   int myint = 2;    std::cout &lt;&lt; &quot;Please enter some integers (enter 0 to end):\n&quot;;    do {     std::cin &gt;&gt; myint;     myvector.push_back (myint);   } while (myint);    std::cout &lt;&lt; &quot;myvector stores &quot; &lt;&lt; int(myvector.size()) &lt;&lt; &quot; numbers.\n&quot;;    return 0; }

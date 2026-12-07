@@ -1,0 +1,4 @@
+__code-examples__java__convert_bytebuffer_to_string__?
+String s = StandardCharsets.UTF_8.decode(byteBuffer).toString();
+String s = StandardCharsets.UTF_8.decode(byteBuffer).toString(); 
+str.toString();

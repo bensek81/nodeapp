@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__get_closest_element_id_jquery__?
+$( "li.item-a" )
+  .closest( "ul" )
+  .css( "background-color", "red" );__code-examples__javascript__frameworks__jquery__get_closest_element_id_jquery__?
+$(".isActive").click(function() {
+    var div_id = $(this).closest('tr').find('.display_image').attr(id);
+    // ...
+});

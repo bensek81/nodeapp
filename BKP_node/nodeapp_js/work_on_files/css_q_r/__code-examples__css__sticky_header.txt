@@ -1,0 +1,6 @@
+__code-examples__css__sticky_header__?
+nav {     position: sticky; top: 0; } 
+.navigation {    /* fixed keyword is fine too */    position: sticky;    top: 0;    z-index: 100;    /* z-index works pretty much like a layer:    the higher the z-index value, the greater    it will allow the navigation tag to stay on top    of other tags */ }
+.fixed-content {     top: 0;     bottom:0;     position:fixed;     overflow-y:scroll;     overflow-x:hidden; }
+*****************HTML****************  &lt;div class=&quot;sticky&quot;&gt;&lt;/div&gt;   *****************CSS****************  .fixed {     position: fixed;     top:0; left:0;     width: 100%; }           ******************jQuery***************  $(window).scroll(function(){   var sticky = $('.sticky'),       scroll = $(window).scrollTop();    if (scroll &gt;= 100) sticky.addClass('fixed');   else sticky.removeClass('fixed'); });
+#header {   position: fixed; }  #content {   margin-top: 100px; }

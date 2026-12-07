@@ -1,0 +1,3 @@
+__code-examples__shell__downgrade_npm_package_to_specific_version__?
+npm install -g npm@version-no
+npm view &lt;package&gt; versions // lets see what versions of package are available npm install &lt;package&gt;@&lt;version&gt; // install desired version. Remember about flags which maybe you want to use (eg. -g for global)  // example for package 'express' npm install express@4.17.1

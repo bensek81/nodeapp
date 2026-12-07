@@ -1,0 +1,2 @@
+__code-examples__javascript__vue_copy_image_to_clipboard__?
+// Copies the image as a blob to the clipboard (PNG only) navigator.clipboard.write([   new window.ClipboardItem({     [blob.type]: blob,   }), ])

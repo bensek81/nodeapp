@@ -1,0 +1,2 @@
+__code-examples__shell__make_docker_sudo_less__?
+$ sudo groupadd docker $ sudo usermod -aG docker $USER $ newgrp docker 

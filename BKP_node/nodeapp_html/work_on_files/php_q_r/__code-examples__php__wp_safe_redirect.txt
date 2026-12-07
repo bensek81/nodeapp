@@ -1,0 +1,2 @@
+__code-examples__php__wp_safe_redirect__?
+&lt;?php // Note: wp_safe_redirect() does not exit automatically,  // and should almost always be followed by a call to exit // This is for WordPress ?&gt; &lt;?php   // $url = string   wp_safe_redirect( $url );   exit; ?&gt;

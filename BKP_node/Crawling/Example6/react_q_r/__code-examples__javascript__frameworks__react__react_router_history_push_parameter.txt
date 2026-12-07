@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_router_history_push_parameter__?
+this.props.history.push({
+  pathname: '/template',
+  search: '?query=abc',
+  state: { detail: response.data }
+})

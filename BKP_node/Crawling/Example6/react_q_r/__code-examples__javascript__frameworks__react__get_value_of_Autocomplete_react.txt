@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__get_value_of_Autocomplete_react__?
+<Autocomplete
+    onChange={(event, value) => console.log(value)} // prints the selected value
+    .....
+    renderInput={params => (
+        <TextField {...params} label="Label" variant="outlined" fullWidth />
+    )}
+/>
+__code-examples__javascript__frameworks__react__get_value_of_Autocomplete_react__?
+<Autocomplete
+    onChange={(event, value) => console.log(value)} // prints the selected value
+    renderInput={params => (
+        <TextField {...params} label="Label" variant="outlined" fullWidth />
+    )}
+/>

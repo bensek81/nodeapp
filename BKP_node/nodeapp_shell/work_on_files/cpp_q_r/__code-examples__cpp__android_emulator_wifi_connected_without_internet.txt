@@ -1,0 +1,2 @@
+__code-examples__cpp__android_emulator_wifi_connected_without_internet__?
+May be a VPN problem, disconnect from it  On Windows  Open Network and Sharing Center and click on current Connection Click on Properties Double Click on Internet Protocol Version 4 (TCP/IPv4) Set the Preferred and Alternate DNS servers as (Screenshot below) :  8.8.8.8 8.8.4.4 On Mac  Go to Settings &gt; Network &gt; Advanced... &gt; DNS Delete whatever entries you have there and add these two entries (Screenshot below):  8.8.8.8 8.8.4.4 

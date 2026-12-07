@@ -1,0 +1,2 @@
+__code-examples__java__how_to_remove_all_characters_before_a_certain_character_from_a_string_in_java__?
+String s = &quot;the text=text&quot;; String s1 = s.substring(s.indexOf(&quot;=&quot;)+1); s1.trim(); 

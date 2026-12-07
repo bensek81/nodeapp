@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__event_handler_attachment_jquery__?
+$( "#foo" ).one( "click", function() {
+  alert( "This will be displayed only once." );
+});

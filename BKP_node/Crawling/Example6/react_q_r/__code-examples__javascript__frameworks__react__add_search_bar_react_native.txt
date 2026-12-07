@@ -1,0 +1,45 @@
+__code-examples__javascript__frameworks__react__add_search_bar_react_native__?
+import { SearchBar } from 'react-native-elements';
+
+export default class App extends React.Component {
+  state = {
+    search: '',
+  };
+
+  updateSearch = (search) => {
+    this.setState({ search });
+  };
+
+  render() {
+    const { search } = this.state;
+
+    return (
+      <SearchBar
+        placeholder="Type Here..."
+        onChangeText={this.updateSearch}
+        value={search}
+      />
+    );
+  }
+}__code-examples__javascript__frameworks__react__add_search_bar_react_native__?
+export default function App() {
+  // state variables defined
+
+  useEffect(() => {
+    setIsLoading(true);
+
+    fetch(API_ENDPOINT)
+      .then(response => response.json())
+      .then(response => {
+        setData(response.results);
+        setIsLoading(false);
+      })
+      .catch(err => {
+        setIsLoading(false);
+        setError(err);
+      });
+  }, []);
+  // ...
+}
+__code-examples__javascript__frameworks__react__add_search_bar_react_native__?
+import {serchBar} from 'react-native-elements'

@@ -1,0 +1,3 @@
+__code-examples__shell__How_to_install_npm_in_centos__?
+curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash - sudo yum install nodejs
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash source ~/.bash_profile nvm list-remote

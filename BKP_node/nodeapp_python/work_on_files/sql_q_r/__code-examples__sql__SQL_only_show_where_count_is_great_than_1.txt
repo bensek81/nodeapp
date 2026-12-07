@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_only_show_where_count_is_great_than_1__?
+SELECT COUNT( * )  FROM agents  HAVING COUNT(*)&gt;1; --count is greater than 1

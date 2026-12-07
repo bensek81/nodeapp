@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__useEffect_with_axios_react__?
+let [ posts, setPosts ] = useState([])
+  useEffect(() => {
+    async function getResults() {
+      const results = await axios('https://jsonplaceholder.typicode.com/posts');
+      setPosts(results.data)
+    }
+    getResults()
+  },[])
+console.log(posts)

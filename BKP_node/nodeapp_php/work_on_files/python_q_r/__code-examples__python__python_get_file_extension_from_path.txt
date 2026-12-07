@@ -1,0 +1,4 @@
+__code-examples__python__python_get_file_extension_from_path__?
+import pathlib  print(pathlib.Path('yourPath.example').suffix) # '.example' #or  import os filename, file_extension = os.path.splitext('/path/to/somefile.ext')
+import os.path extension = os.path.splitext(filename)[1]
+&gt;&gt;&gt; import os &gt;&gt;&gt; filename, file_extension = os.path.splitext('/path/to/somefile.ext') &gt;&gt;&gt; filename '/path/to/somefile' &gt;&gt;&gt; file_extension '.ext'

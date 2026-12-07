@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_directory_listing__?
+#include &lt;string&gt; #include &lt;iostream&gt; #include &lt;filesystem&gt; namespace fs = std::filesystem;  int main() {     std::string path = &quot;/path/to/directory&quot;;     for (const auto &amp; entry : fs::directory_iterator(path))         std::cout &lt;&lt; entry.path() &lt;&lt; std::endl; } 

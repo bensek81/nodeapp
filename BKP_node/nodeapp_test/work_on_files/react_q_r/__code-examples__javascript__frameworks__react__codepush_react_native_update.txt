@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__codepush_react_native_update__?
+let codePushOptions = { checkFrequency: codePush.CheckFrequency.ON_APP_RESUME };
+
+class MyApp extends Component {
+}
+
+MyApp = codePush(codePushOptions)(MyApp);__code-examples__javascript__frameworks__react__codepush_react_native_update__?
+let codePushOptions = { checkFrequency: codePush.CheckFrequency.ON_APP_RESUME };
+
+class MyApp extends Component {
+}
+
+MyApp = codePush(codePushOptions)(MyApp);

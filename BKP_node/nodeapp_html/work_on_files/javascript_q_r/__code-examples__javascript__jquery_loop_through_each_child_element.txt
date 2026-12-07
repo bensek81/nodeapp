@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_loop_through_each_child_element__?
+$('#mydiv').children('input').each(function () {     alert(this.value); // &quot;this&quot; is the current element in the loop });
+//Array $.each( arr, function( index, value ){     sum += value; });  //Object $.each( obj, function( key, value ) {     sum += value; });

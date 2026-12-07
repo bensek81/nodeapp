@@ -1,0 +1,2 @@
+__code-examples__sql__convert_rows_to_columns_in_sql_server__?
+-- convert rows to columns in sql server (PIVOT) SELECT Firstname, Amount, PostalCode FROM (          SELECT value, columnname          FROM yourtable      ) d PIVOT (     max(value)     FOR columnname IN (Firstname, Amount, PostalCode) ) piv;

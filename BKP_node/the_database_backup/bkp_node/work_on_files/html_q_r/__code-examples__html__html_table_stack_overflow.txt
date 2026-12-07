@@ -1,0 +1,2 @@
+__code-examples__html__html_table_stack_overflow__?
+&lt;style&gt; table { width: 100%; } td {   border: 1px solid #777;   padding: 10px; } td:first-child {   width: 30%; } &lt;/style&gt; &lt;table&gt;   &lt;tr&gt;     &lt;td&gt;a&lt;/td&gt;     &lt;td colspan=&quot;3&quot;&gt;b&lt;/td&gt;     &lt;td colspan=&quot;3&quot;&gt;c&lt;/td&gt;   &lt;/tr&gt;   &lt;tr&gt;     &lt;td&gt;a&lt;/td&gt;     &lt;td colspan=&quot;2&quot;&gt;b&lt;/td&gt;     &lt;td colspan=&quot;2&quot;&gt;c&lt;/td&gt;     &lt;td colspan=&quot;2&quot;&gt;d&lt;/td&gt;    &lt;/tr&gt; &lt;/table&gt;

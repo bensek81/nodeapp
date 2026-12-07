@@ -1,0 +1,3 @@
+__code-examples__php__current_loggedin_user_laravel__?
+@auth   // user logged in   @else   // not logged in @endauth
+$user = auth()-&gt;user();  print($user-&gt;id);print($user-&gt;name);print($user-&gt;email);

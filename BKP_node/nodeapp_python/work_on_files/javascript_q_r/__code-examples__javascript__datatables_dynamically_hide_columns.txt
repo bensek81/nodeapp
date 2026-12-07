@@ -1,0 +1,2 @@
+__code-examples__javascript__datatables_dynamically_hide_columns__?
+const table = $('#example').DataTable();  // Get the column API object const column = table.column( 2 ); // gets 2nd column (0-indexed)   // Toggle the visibility column.visible( ! column.visible() ); // true or false

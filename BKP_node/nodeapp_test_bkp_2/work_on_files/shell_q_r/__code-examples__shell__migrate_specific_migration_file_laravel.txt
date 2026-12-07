@@ -1,0 +1,5 @@
+__code-examples__shell__migrate_specific_migration_file_laravel__?
+php artisan migrate --path=/database/migrations/fileName.php
+php artisan migrate  --path=/database/migrations/selected
+php artisan migrate:refresh --path=/database/migrations/2021_06_23_093317_create_users_table.php
+* To run a specific migration  php artisan migrate:refresh --path=/database/migrations/2019_03_23_165757_create_combined_1553343771_users_table.php    - Note: it will drop the table and create a new one.  

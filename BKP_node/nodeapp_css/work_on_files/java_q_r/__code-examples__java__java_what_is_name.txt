@@ -1,0 +1,2 @@
+__code-examples__java__java_what_is_name__?
+public class Main {   public static void main(String[] args) {     var scanner = new java.util.Scanner(System.in);     System.out.print(&quot;What is your name? &quot;);     var name = scanner.nextLine();     System.out.println(&quot;Hello &quot; + name + &quot;!&quot;):   } }

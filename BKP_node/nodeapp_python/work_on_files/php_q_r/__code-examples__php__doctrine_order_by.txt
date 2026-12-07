@@ -1,0 +1,2 @@
+__code-examples__php__doctrine_order_by__?
+&lt;?php // $qb instanceof QueryBuilder  $qb-&gt;select('u')    -&gt;from('User', 'u')    -&gt;where('u.id = ?1')    -&gt;orderBy('u.name', 'ASC'); 

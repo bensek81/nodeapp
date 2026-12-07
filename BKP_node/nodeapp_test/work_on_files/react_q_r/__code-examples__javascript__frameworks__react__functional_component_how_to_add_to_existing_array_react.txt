@@ -1,0 +1,39 @@
+__code-examples__javascript__frameworks__react__functional_component_how_to_add_to_existing_array_react__?
+const {useState, useCallback} = React;
+function Example() {
+    const [theArray, setTheArray] = useState([]);
+    const addEntryClick = () => {
+        setTheArray([...theArray, `Entry ${theArray.length}`]);
+    };
+    return [
+        <input type="button" onClick={addEntryClick} value="Add" />,
+        <div>{theArray.map(entry =>
+          <div>{entry}</div>
+        )}
+        </div>
+    ];
+}
+
+ReactDOM.render(
+    <Example />,
+    document.getElementById("root")
+);__code-examples__javascript__frameworks__react__functional_component_how_to_add_to_existing_array_react__?
+const {useState, useCallback} = React;
+function Example() {
+    const [theArray, setTheArray] = useState([]);
+    const addEntryClick = () => {
+        setTheArray([...theArray, `Entry ${theArray.length}`]);
+    };
+    return [
+        <input type="button" onClick={addEntryClick} value="Add" />,
+        <div>{theArray.map(entry =>
+          <div>{entry}</div>
+        )}
+        </div>
+    ];
+}
+
+ReactDOM.render(
+    <Example />,
+    document.getElementById("root")
+);

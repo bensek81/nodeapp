@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_the_ip_address_of_laptop_with_python__?
+#firstly import socket import socket #it is important to get host name get it host_name = socket.gethostname() ip_adress = socket.gethostbyname() print(&quot;Ip address of&quot;,hostbyname,&quot;is&quot;,ip_adress

@@ -1,0 +1,2 @@
+__code-examples__php__how_to_store_an_image_in_laravel_directly_from_url__?
+use Storage; $url = &quot;http://www.google.co.in/intl/en_com/images/srpr/logo1w.png&quot;; $contents = file_get_contents($url); $name = substr($url, strrpos($url, '/') + 1); Storage::put($name, $contents); 

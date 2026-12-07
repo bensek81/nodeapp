@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_array_remove_element__?
+let values = [1,2,3,4,5];
+let evens = values.filter(v => v % 2 == 0);
+alert(evens);

@@ -1,0 +1,3 @@
+__code-examples__css__transition_background_gradient__?
+In CSS, you can't transition a background gradient. It jumps from one gradient to the other immediately, with no smooth transition between the two. He documents a clever tactic of positioning a pseudo element covering the element with a different background and transitioning the opacity of that pseudo element.
+#background {   background-image: linear-gradient(to left, #4B2C4C , #151F28); }

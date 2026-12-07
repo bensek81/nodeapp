@@ -1,0 +1,8 @@
+tryjava.asp?filename=demo_variables_final__?
+public class Main {
+  public static void main(String[] args) {
+    final int myNum = 15;
+    myNum = 20; // will generate an error
+    System.out.println(myNum);
+  }
+}

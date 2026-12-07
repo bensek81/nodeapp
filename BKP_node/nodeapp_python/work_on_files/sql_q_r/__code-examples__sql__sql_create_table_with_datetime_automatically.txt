@@ -1,0 +1,2 @@
+__code-examples__sql__sql_create_table_with_datetime_automatically__?
+CREATE TABLE myTable ( col1 int, createdDate datetime DEFAULT(getdate()), updatedDate datetime DEFAULT(getdate()) )

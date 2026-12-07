@@ -1,0 +1,2 @@
+__code-examples__html__how_to_substract_date_object_javascript__?
+Example &lt;html&gt;    &lt;head&gt;       &lt;title&gt;JavaScript setDate Method&lt;/title&gt;    &lt;/head&gt;    &lt;body&gt;       &lt;script&gt;          var dt = new Date(&quot;December 30, 2017 11:20:25&quot;);          dt.setDate( dt.getDate() - 10 );          document.write( dt );       &lt;/script&gt;    &lt;/body&gt; &lt;/html&gt; Output Wed Dec 20 2017 11:20:25 GMT+0530 (India Standard Time)

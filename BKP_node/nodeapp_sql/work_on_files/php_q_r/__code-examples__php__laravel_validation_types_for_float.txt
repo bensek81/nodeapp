@@ -1,0 +1,2 @@
+__code-examples__php__laravel_validation_types_for_float__?
+//For float, must use numeric validator  /**   * Get the validation rules that apply to the request.   *   * @return array  */ public function rules() {   return [     'field' =&gt; 'numeric'   ]; }

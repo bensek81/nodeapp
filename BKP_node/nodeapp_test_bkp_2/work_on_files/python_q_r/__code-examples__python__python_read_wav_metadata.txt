@@ -1,0 +1,2 @@
+__code-examples__python__python_read_wav_metadata__?
+from wavinfo import WavInfoReader  path = '../tests/test_files/A101_1.WAV'  info = WavInfoReader(path)

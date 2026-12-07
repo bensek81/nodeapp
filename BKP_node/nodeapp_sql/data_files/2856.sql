@@ -1,0 +1,20 @@
+2856
+
+Tue Oct 12 2021 10:58:25 GMT+0100 (GMT+01:00)
+
+ oracle lister les trigger
+
+SELECT
+  *
+FROM
+  ALL_TRIGGERS
+WHERE
+  TABLE_NAME = 'table_name';
+SELECT
+  *
+FROM
+  ALL_OBJECTS
+WHERE
+  OBJECT_TYPE = 'TRIGGER';
+-- Ref columns: SELECT * FROM ALL_TRIGGER_COLS WHERE TABLE_NAME ='table_name'; -- Or DBA_TRIGGERS / USER_TRIGGERS, DBA_TRIGGER_COLS, ...
+

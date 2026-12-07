@@ -1,0 +1,52 @@
+__code-examples__javascript__frameworks__jquery__input_search_picture_jquery__?
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<form id="live-search" method="post">
+  <fieldset>
+    <input type="text" class="text-input" id="filter" />
+    <span id="filter-count"></span>
+  </fieldset>
+</form>
+
+<br/>
+<br/>
+
+<div id="gallery">
+  <div class="item #1 Category-Home Home">
+    <a id="#image-link" target="_blank" a href="">
+      <img class="img_item"><img src="http://placehold.it/150x151" />
+
+    </a>
+  </div>
+  <div class="item #2 Category-Kitchen Kitchen">
+    <a id="#image-link" target="_blank" a href="">
+      <img class="img_item"><img src="http://placehold.it/150x152" />
+
+    </a>
+  </div>
+    <div class="item #3 Category-Outdoors Outdoors">
+      <a id="#image-link" target="_blank" a href="">
+        <img class="img_item"><img src="http://placehold.it/150x153" />
+
+      </a>
+    </div>
+  <div class="item #4 Category-Sports Sports">
+    <a id="#image-link" target="_blank" a href="">
+      <img class="img_item"><img src="http://placehold.it/150x154" />
+
+    </a>
+  </div>
+</div>__code-examples__javascript__frameworks__jquery__input_search_picture_jquery__?
+$(document).ready(function() {
+  var images = $(".item") //contain all unfiltered images
+  $("#filter").on("change paste keyup", function(){
+  	$.each(images, function(i, l){
+  		$(l).hide();
+  	}); //hide all images
+  	searchValue = $("#filter").val(); //get entered value of input field
+    searchValueRE = new RegExp(searchValue, "i"); //convert search value into RegExp
+    output = $.grep(images, function (n) {return searchValueRE.test(n.className); }); //Returns array that matches input value
+    $.each(output, function(i, l){
+  		$(l).show();
+  	}); //show matched images
+  });
+});

@@ -1,0 +1,3 @@
+__code-examples__java__is-a_relationship_in_java__?
+&lsquo;is a&rsquo; relationship is also known as inheritance. We can implement  &lsquo;is a&rsquo; relationship or inheritance in java using extends keyword.  The advantage of inheritance or is a relationship is reusability of code  instead of duplicating the code.    Ex :  Motor cycle is a vehicle Car is a vehicle  Both, car and motorcycle extends vehicle.
+public class Actress extends Person {        public String readScript(String movie) {        return &quot;Reading the script of &quot; + movie;    }         // additional methods/constructors}

@@ -1,0 +1,4 @@
+__code-examples__cpp__what_is_c%2B%2B_function__?
+// function example #include &lt;iostream&gt; using namespace std;  int addition (int a, int b) {   int r;   r=a+b;   return r; }
+#include &lt;iostream&gt;  using namespace std;  void function(){     cout &lt;&lt; &quot;I am a function!&quot; &lt;&lt; endl; }  int main() {     function();      return 0; }
+return_type function_name( parameter list ) {    body of the function } 

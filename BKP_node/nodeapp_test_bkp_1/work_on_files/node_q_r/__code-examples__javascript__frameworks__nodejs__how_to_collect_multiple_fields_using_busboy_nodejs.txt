@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__nodejs__how_to_collect_multiple_fields_using_busboy_nodejs__?
+app.post('/somewhere', (req, res) => {
+
+  let formData = new Map();
+  req.busboy.on('field', function(fieldname, val) {
+    formData.set(fieldname, val);
+  });
+
+  req.busboy.on("finish", function() {
+
+    console.log(formData) // Map { 'name' => 'hi', 'number' => '4' }
+    // here you can do 
+    formData.get('name') //  'hi'
+    formData.get('number') //  '4'
+
+    // any other logic with formData here
+
+    res.end()
+  });
+});

@@ -1,0 +1,8 @@
+__code-examples__javascript__Consider_using_%27--resolveJsonModule__?
+add &quot;resolveJsonModule&quot;: true key in tsconfig.json  {   &quot;compilerOptions&quot;: {     &quot;target&quot;: &quot;es2015&quot;,     &quot;module&quot;: &quot;commonjs&quot;,     &quot;strict&quot;: true,     &quot;moduleResolution&quot;: &quot;node&quot;,     &quot;resolveJsonModule&quot;: true   } }
+add to tsconfig.json  { 	...     &quot;resolveJsonModule&quot;: true   } }
+declare module &quot;*.json&quot; {   const value: any;   export default value; } 
+__code-examples__javascript__Consider_using_%27--resolveJsonModule__?
+add &quot;resolveJsonModule&quot;: true key in tsconfig.json  {   &quot;compilerOptions&quot;: {     &quot;target&quot;: &quot;es2015&quot;,     &quot;module&quot;: &quot;commonjs&quot;,     &quot;strict&quot;: true,     &quot;moduleResolution&quot;: &quot;node&quot;,     &quot;resolveJsonModule&quot;: true   } }
+add to tsconfig.json  { 	...     &quot;resolveJsonModule&quot;: true   } }
+declare module &quot;*.json&quot; {   const value: any;   export default value; } 

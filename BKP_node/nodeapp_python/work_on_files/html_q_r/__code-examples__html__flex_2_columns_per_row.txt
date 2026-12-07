@@ -1,0 +1,2 @@
+__code-examples__html__flex_2_columns_per_row__?
+.item {   width: 100% }  .container {   display: flex;   flex-wrap: wrap; }  .container &gt; div {   flex: 50%; /* or - flex: 0 50% - or - flex-basis: 50% - */   /*demo*/   box-shadow: 0 0 0 1px black;   margin-bottom: 10px; } /////////////html &lt;div class=&quot;container&quot;&gt;   &lt;div class=&quot;item&quot;&gt;1&lt;/div&gt;   &lt;div class=&quot;item&quot;&gt;2&lt;/div&gt;   &lt;div class=&quot;item&quot;&gt;3&lt;/div&gt;   &lt;div class=&quot;item&quot;&gt;4&lt;/div&gt; &lt;/div&gt;

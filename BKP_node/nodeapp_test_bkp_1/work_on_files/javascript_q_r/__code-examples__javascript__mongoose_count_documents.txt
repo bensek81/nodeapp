@@ -1,0 +1,4 @@
+__code-examples__javascript__mongoose_count_documents__?
+await model.countDocuments({ name: 'Florin' })
+model.estimatedDocumentCount();
+Adventure.countDocuments({ type: 'jungle' }, function (err, count) {   console.log('there are %d jungle adventures', count); });

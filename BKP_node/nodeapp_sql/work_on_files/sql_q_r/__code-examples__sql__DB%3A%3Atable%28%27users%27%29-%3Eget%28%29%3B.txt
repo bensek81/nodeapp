@@ -1,0 +1,7 @@
+__code-examples__sql__DB%3A%3Atable%28%27users%27%29-%3Eget%28%29%3B__?
+$users = DB::table('users')-&gt;get(); 
+DB::select('SELECT * FROM users WHERE name = ?', array(Input::get('name'))); 
+$product = DB::table('product')-&gt;get(['id','product_name']);
+DB::select('SELECT * FROM users WHERE name = &quot;'.Input::get('name').'&quot;'); 
+DB::table('users')-&gt;where('name', Input::get('name'))-&gt;get(); 
+DB::select('select * from users '); 

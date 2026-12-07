@@ -1,0 +1,2 @@
+__code-examples__javascript__difference_between_%3D%3D_and_%3D%3D%3D_in_javascript__?
+0 == false   // true 0 === false  // false, because they are of a different type 1 == &quot;1&quot;     // true, automatic type conversion for value only 1 === &quot;1&quot;    // false, because they are of a different type null == undefined // true null === undefined // false '0' == false // true '0' === false // false

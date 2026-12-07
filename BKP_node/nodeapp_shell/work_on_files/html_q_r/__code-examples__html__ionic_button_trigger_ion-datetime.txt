@@ -1,0 +1,2 @@
+__code-examples__html__ionic_button_trigger_ion-datetime__?
+&lt;button ion-button icon-right (click)=&quot;picker.open()&quot;&gt;     &lt;ion-datetime #picker pickerFormat=&quot;DD MMMM YYYY&quot; [min]=&quot;datePickerMin&quot; [(ngModel)]=&quot;datePicker&quot; (ionChange)=&quot;changeDate()&quot;&gt;&lt;/ion-datetime&gt;     &lt;ion-icon name=&quot;calendar&quot;&gt;&lt;/ion-icon&gt; &lt;/button&gt;

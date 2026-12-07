@@ -1,0 +1,7 @@
+__code-examples__javascript__js_loop_through_object__?
+Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );
+// object to loop through let obj = { first: &quot;John&quot;, last: &quot;Doe&quot; };  // loop through object and log each key and value pair //ECMAScript 5 Object.keys(obj).forEach(function(key) {     console.log(key, obj[key]); });  //ECMAScript 6 for (const key of Object.keys(obj)) {     console.log(key, obj[key]); }  //ECMAScript 8 Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );  // OUTPUT /*    first John    last Doe */
+const obj = { a: 1, b: 2 };  Object.keys(obj).forEach(key =&gt; { 	console.log(&quot;key: &quot;, key);   	console.log(&quot;Value: &quot;, obj[key]); } );
+const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }
+const obj = { a: 1, b: 2, c: 3 }  for (const [key, value] of Object.entries(obj)) { 	console.log(key, value) }
+for (var key in validation_messages) {     // skip loop if the property is from prototype     if (!validation_messages.hasOwnProperty(key)) continue;      var obj = validation_messages[key];     for (var prop in obj) {         // skip loop if the property is from prototype         if (!obj.hasOwnProperty(prop)) continue;          // your code         alert(prop + &quot; = &quot; + obj[prop]);     } }

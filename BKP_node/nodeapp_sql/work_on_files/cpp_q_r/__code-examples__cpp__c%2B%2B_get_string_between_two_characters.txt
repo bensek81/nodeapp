@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_string_between_two_characters__?
+string str = &quot;STARTDELIMITER_0_192.168.1.18_STOPDELIMITER&quot;; unsigned first = str.find(STARTDELIMITER); unsigned last = str.find_last_of(STOPDELIMITER); string strNew = str.substr (first,last-first); std::cout &lt;&lt; strNew &lt;&lt; std::endl;

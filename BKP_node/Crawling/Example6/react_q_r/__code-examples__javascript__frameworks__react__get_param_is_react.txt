@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__get_param_is_react__?
+const Child = ({ match }) => (
+  <div>
+    <h3>ID: {match.params.id}</h3>
+  </div>
+)__code-examples__javascript__frameworks__react__get_param_is_react__?
+        const pathArray = window.location.pathname.split('/');
+        const id = pathArray[2];

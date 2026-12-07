@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__getting_href_value_in_jquery__?
+var href = $(this).attr('href');__code-examples__javascript__frameworks__jquery__getting_href_value_in_jquery__?
+var href = $(this).attr('href');
+__code-examples__javascript__frameworks__jquery__getting_href_value_in_jquery__?
+$("#someAnchorElement").attr("href", "http://www.myfancynewurl.com");
+__code-examples__javascript__frameworks__jquery__getting_href_value_in_jquery__?
+$('a').attr('href'); // gets the actual value
+$('a').prop('href'); // gets the full URL always

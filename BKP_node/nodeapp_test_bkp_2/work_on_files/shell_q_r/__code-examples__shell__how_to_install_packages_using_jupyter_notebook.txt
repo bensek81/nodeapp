@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_install_packages_using_jupyter_notebook__?
+import sys !{sys.executable} -m pip install [package_name] 
+import sys !conda install --yes --prefix {sys.prefix} &lt;package-name-here&gt;
+install a package in jupyter notebook

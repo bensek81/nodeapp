@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_update_from_n_to_100__?
+SET @rank:=0; update tablename set fieldname =@rank:=@rank+1;  #OR  UPDATE tablename JOIN (SELECT @rank := 0) r SET fieldname=@rank:=@rank+1; 

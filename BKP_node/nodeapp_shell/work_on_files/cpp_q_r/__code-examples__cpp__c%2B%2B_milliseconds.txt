@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_milliseconds__?
+#include &lt;chrono&gt;  uint32_t GetMillis() { 	using namespace std::chrono; 	return static_cast&lt;uint32_t&gt;(duration_cast&lt;milliseconds&gt;( 		system_clock::now().time_since_epoch()).count()); }

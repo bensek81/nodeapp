@@ -1,0 +1,2 @@
+__code-examples__html__table_broken_html_after_change_page__?
+&lt;html&gt; &lt;head&gt; &lt;style&gt; @media print {   table { page-break-after:auto }   tr    { page-break-inside:avoid; page-break-after:auto }   td    { page-break-inside:avoid; page-break-after:auto }   thead { display:table-header-group }   tfoot { display:table-footer-group } } &lt;/style&gt; &lt;/head&gt;  &lt;body&gt; .... &lt;/body&gt; &lt;/html&gt; 

@@ -1,0 +1,2 @@
+__code-examples__css__dict_to_sql_python__?
+sql = &quot;INSERT INTO %s (%s) VALUES(%s)&quot; % (     table, &quot;,&quot;.join(cols), &quot;,&quot;.join(vals)) 

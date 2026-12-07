@@ -1,0 +1,51 @@
+__code-examples__javascript__frameworks__react__async_await_react_stackoverflow__?
+constructor() {
+    // ...
+    this.state = { returnData: null }
+}
+async componentDidMount() {
+   const returnData = await this.Post(...); // Using await to get the result of async func
+   this.setState({ returnData });
+}
+
+async Post(body) {
+  try{
+    const options = {
+      method: 'POST',
+      uri: 'XXXXXXXXXXXXXXXXXXXX',
+      body: body
+    }
+    return rp(options); // define await then return is unnecessary 
+  }catch(e){console.warn(e)}
+}
+
+render() {
+     const { returnData } = this.state;
+    // ... Do the rest
+
+}__code-examples__javascript__frameworks__react__async_await_react_stackoverflow__?
+constructor() {
+    // ...
+    this.state = { returnData: null }
+}
+async componentDidMount() {
+   const returnData = await this.Post(...); // Using await to get the result of async func
+   this.setState({ returnData });
+}
+
+async Post(body) {
+  try{
+    const options = {
+      method: 'POST',
+      uri: 'XXXXXXXXXXXXXXXXXXXX',
+      body: body
+    }
+    return rp(options); // define await then return is unnecessary 
+  }catch(e){console.warn(e)}
+}
+
+render() {
+     const { returnData } = this.state;
+    // ... Do the rest
+
+}

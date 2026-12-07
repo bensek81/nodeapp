@@ -1,0 +1,2 @@
+__code-examples__html__clear_html_screen__?
+&lt;html&gt;     &lt;head&gt;&lt;/head&gt;     &lt;body&gt;         &lt;p&gt;This should not appear&lt;/p&gt;          &lt;script type=&quot;text/javascript&quot;&gt;             document.body.innerHTML = '';         &lt;/script&gt;          &lt;p&gt;This should appear.&lt;/p&gt;     &lt;/body&gt; &lt;/html&gt; 

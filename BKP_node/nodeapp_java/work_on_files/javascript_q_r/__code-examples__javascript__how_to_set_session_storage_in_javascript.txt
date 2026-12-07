@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_set_session_storage_in_javascript__?
+// Save data to sessionStorage sessionStorage.setItem('key', 'value');  // Get saved data from sessionStorage let data = sessionStorage.getItem('key');  // Remove saved data from sessionStorage sessionStorage.removeItem('key');  // Remove all saved data from sessionStorage sessionStorage.clear(); 
+	var setsession = window.sessionStorage.setItem(&quot;animals&quot;, &quot;cat&quot;); 	var getsession = window.sessionStorage.getItem(&quot;animals&quot;); 	console.log(getsession);
+//localStorage - stores data with no expiration date. window. sessionStorage - stores data for one session (data is lost when the browser tab is closed) 

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__samesite_cookie_nodejs__?
+// Set a same-site cookie for first-party contexts
+response.cookie('cookie1', 'value1', { sameSite: 'lax' });
+// Set a cross-site cookie for third-party contexts
+response.cookie('cookie2', 'value2', { sameSite: 'none', secure: true });response.setHeader('set-cookie', [
+  'cookie1=value1; SameSite=Lax',
+  'cookie2=value2; SameSite=None; Secure',
+]);

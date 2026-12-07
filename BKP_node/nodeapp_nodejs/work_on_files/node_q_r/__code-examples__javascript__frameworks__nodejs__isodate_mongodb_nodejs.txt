@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__isodate_mongodb_nodejs__?
+Ticket.aggregate([
+    {
+      $match: {
+        createdAt: {
+          $gte: new moment().startOf('month').toDate()
+        }
+      }
+    }
+  ]).then(results => {
+    // do something
+  })

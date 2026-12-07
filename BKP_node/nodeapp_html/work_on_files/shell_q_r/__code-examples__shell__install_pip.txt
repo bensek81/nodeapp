@@ -1,0 +1,7 @@
+__code-examples__shell__install_pip__?
+pip install django-crispy-forms 
+sudo apt install python3-pip
+#Install pip for python 2.7 curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py sudo python2 get-pip.py  #Install pip3 sudo apt install python3-pip
+py -m pip install --upgrade pip  # or  pip install --upgrade pip
+python -m pip download [options] &lt;requirement specifier&gt; [package-index-options] ... python -m pip download [options] -r &lt;requirements file&gt; [package-index-options] ... python -m pip download [options] &lt;vcs project url&gt; ... python -m pip download [options] &lt;local project path&gt; ... python -m pip download [options] &lt;archive url/path&gt; ...  
+ pip download [options] &lt;requirement specifier&gt; [package-index-options] ...

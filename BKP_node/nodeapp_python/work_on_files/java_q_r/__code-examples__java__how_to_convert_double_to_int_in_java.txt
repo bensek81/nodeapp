@@ -1,0 +1,7 @@
+__code-examples__java__how_to_convert_double_to_int_in_java__?
+Double&nbsp;d=&nbsp;new&nbsp;Double(i);//first&nbsp;way&nbsp;&nbsp; Double&nbsp;d2=Double.valueOf(i);//second&nbsp;way&nbsp;&nbsp;
+class Scratch{     public static void main(String[] args){         double decimal = 5.7;         System.out.println( (int) decimal );	//casting         System.out.println( Math.round(decimal * 10) / (double) 10);	//Math.round()         System.out.println( decimal % 1);	// modulus         System.out.println( Integer.parseInt( String.valueOf(decimal).substring(0, String.valueOf(decimal).indexOf(&quot;.&quot;)))); // .substring()     } }
+double value = 4.3; int convertedValue = value % 1;
+@SuppressWarnings(&quot;deprecation&quot;) int Entero=new Double(345.8).intValue();
+//In java, you can cast to any primitive type by putting (primitiveType) //before whatever you're casting to.  private static int myInt = (int)myDouble;
+double data = 3452.345 int value = (int)data; 

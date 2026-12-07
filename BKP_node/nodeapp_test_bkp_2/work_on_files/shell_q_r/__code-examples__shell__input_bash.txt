@@ -1,0 +1,5 @@
+__code-examples__shell__input_bash__?
+# fullname=&quot;USER INPUT&quot; read -p &quot;Enter fullname: &quot; fullname # user=&quot;USER INPUT&quot; read -p &quot;Enter user: &quot; user 
+#!/bin/bash # Ask the user for their name echo Hello, who am I talking to? read varname echo It\'s nice to meet you $varname
+read -p &quot;Enter your name : &quot; name echo $name
+echo &quot;Synchronize repositories? Y/N&quot; read ANSWER

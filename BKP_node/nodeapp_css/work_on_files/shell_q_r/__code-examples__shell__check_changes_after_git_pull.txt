@@ -1,0 +1,2 @@
+__code-examples__shell__check_changes_after_git_pull__?
+The very first line in the output of a pull looks like this:  $ git pull Updating 37b431a..b2615b4  So to get the diff between before and after pull request, use --&gt;  $ git diff 37b431a..b2615b4 

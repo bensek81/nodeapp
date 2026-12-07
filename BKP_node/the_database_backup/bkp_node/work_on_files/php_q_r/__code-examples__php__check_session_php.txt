@@ -1,0 +1,2 @@
+__code-examples__php__check_session_php__?
+// For PHP versions &gt; 5.4.0  if (session_status() === PHP_SESSION_NONE) {     session_start(); }  // For PHP Versions &lt; 5.4.0  if(session_id() == '') {     session_start(); } 

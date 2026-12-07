@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__Cannot_find_module_%27react-native%2FLibraries%2FAnimated%2Fsrc%2FNativeAnimatedHelper%27_from_%27mock.js%27__?
+First visit this link 
+====================
+https://stackoverflow.com/questions/59587799/how-to-resolve-animated-usenativedriver-is-not-supported-because-the-native
+=================
+ if it throw an error then change as bellow
+
+Updated May 18, 2021
+
+It looks like the location of NativeAnimatedHelper has moved in a more recent version of React Native.
+
+Change
+
+jest.mock('NativeAnimatedHelper');
+
+To
+
+jest.mock('react-native/Libraries/Animated/NativeAnimatedHelper');

@@ -1,0 +1,2 @@
+__code-examples__php__kill_laravel_server__?
+sudo kill $(sudo lsof -t -i:port_number) 

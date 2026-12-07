@@ -1,0 +1,2 @@
+__code-examples__java__android_onlcik_java__?
+Button button = (Button) findViewById(R.id.button_send); button.setOnClickListener(new View.OnClickListener() {     public void onClick(View v) {         // Do something in response to button click     } }); //https://developer.android.com/guide/topics/ui/controls/button

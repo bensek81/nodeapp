@@ -1,0 +1,2 @@
+__code-examples__shell__mv_batch_rename_extension__?
+for f in *.oldext; do      mv -- &quot;$f&quot; &quot;${f%.oldext}.newext&quot; done 

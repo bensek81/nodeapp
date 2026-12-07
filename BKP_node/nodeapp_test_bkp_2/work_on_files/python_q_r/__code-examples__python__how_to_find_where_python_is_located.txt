@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_where_python_is_located__?
+&gt;&gt;&gt; import os &gt;&gt;&gt; import sys &gt;&gt;&gt; os.path.dirname(sys.executable) 'C:\\Python25'

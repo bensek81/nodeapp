@@ -1,0 +1,18 @@
+3507
+
+Tue Oct 12 2021 10:59:32 GMT+0100 (GMT+01:00)
+
+ round in sql
+
+SELECT
+  CAST(ROUND(125.025000, 2) AS NUMERIC(36, 2)) returns: 125.03
+SELECT
+  2.555555;
+--> Result 2.555555 SELECT ROUND(2.555555); --> Result 3 SELECT ROUND(2.555555, 3); --> Result 2.556 SELECT ROUND(2.555555, 0); --> Result 3
+SELECT
+  ROUND (commission_pct, 0)
+From
+  employees;
+SQL ROUND UP
+AND ROUND DOWN
+

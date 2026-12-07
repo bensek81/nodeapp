@@ -1,0 +1,3 @@
+__code-examples__php__laravel_8_Target_class_%5BFormController%5D_does_not_exist.__?
+use App\Http\Controllers\UserController;  Route::get('/users', [UserController::class, 'index']); // or Route::get('/users', 'App\Http\Controllers\UserController@index'); 
+//In laravel 8 uncomment  protected $namespace='App\\Http\\Controllers';

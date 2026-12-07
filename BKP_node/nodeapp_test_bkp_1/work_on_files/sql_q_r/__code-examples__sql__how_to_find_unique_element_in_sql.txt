@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_find_unique_element_in_sql__?
+DISTINCT - select distinct * from employees; ==&gt;             retrieves any row if it has at             least a single unique column. - select distinct first_name from employees; ==&gt;                retrieves unique names               from table. (removes duplicates) - select distinct count(*) from employees;           retrieve number of unique rows           if any row has at least a single unique data.

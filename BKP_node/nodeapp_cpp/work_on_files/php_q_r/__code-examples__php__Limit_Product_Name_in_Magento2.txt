@@ -1,0 +1,2 @@
+__code-examples__php__Limit_Product_Name_in_Magento2__?
+&lt;?php $productName = $_helper-&gt;productAttribute($_product, $_product-&gt;getName(), 'name'); $len = strlen($productName); ?&gt; &lt;a class=&quot;product-item-link&quot; href=&quot;&lt;?php echo /* @escapeNotVerified */ $_product-&gt;getProductUrl() ?&gt;&quot;&gt;     &lt;?php echo substr($productName,0,50); ?&gt;     &lt;?php if($len &gt; 50) echo '...'; ?&gt; &lt;/a&gt; 

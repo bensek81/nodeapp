@@ -1,0 +1,2 @@
+__code-examples__shell__zsh_default_editor__?
+# Examples are for vim, but you can change the path  # to whatever you want # e.g: /usr/bin/code for visual studio code  # In bash: echo &quot;export EDITOR=/usr/bin/vim&quot; &gt;&gt; ~/.bashrc echo &quot;export VISUAL=/usr/bin/vim&quot; &gt;&gt; ~/.bashrc  # In zsh: echo &quot;export EDITOR=/usr/bin/vim&quot; &gt;&gt; ~/.zshrc echo &quot;export VISUAL=/usr/bin/vim&quot; &gt;&gt; ~/.zshrc  # In ksh: echo &quot;export EDITOR=/usr/bin/vim&quot; &gt;&gt; ~/.kshrc echo &quot;export VISUAL=/usr/bin/vim&quot; &gt;&gt; ~/.kshrc

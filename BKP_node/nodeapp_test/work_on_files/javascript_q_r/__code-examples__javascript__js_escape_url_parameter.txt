@@ -1,0 +1,2 @@
+__code-examples__javascript__js_escape_url_parameter__?
+var myUrl = &quot;http://www.image.com/?username=unknown&amp;password=unknown&quot;; var encodedURL= &quot;http://www.foobar.com/foo?imageurl=&quot; + encodeURIComponent(myUrl); 

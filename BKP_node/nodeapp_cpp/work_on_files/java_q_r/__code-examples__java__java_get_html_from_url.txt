@@ -1,0 +1,2 @@
+__code-examples__java__java_get_html_from_url__?
+        URL oracle = new URL(&quot;http://www.oracle.com/&quot;);         BufferedReader in = new BufferedReader(         new InputStreamReader(oracle.openStream()));          String inputLine;         while ((inputLine = in.readLine()) != null)             System.out.println(inputLine);         in.close();

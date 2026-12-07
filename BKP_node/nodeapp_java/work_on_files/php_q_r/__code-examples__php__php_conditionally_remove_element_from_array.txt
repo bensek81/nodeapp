@@ -1,0 +1,2 @@
+__code-examples__php__php_conditionally_remove_element_from_array__?
+foreach ($array as $key =&gt; $element) {     if ($element['age'] &gt; 90) {         unset($array[$key]);     } }

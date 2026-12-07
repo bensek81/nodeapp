@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_true_or_false__?
+SELECT IF(count(*) &gt; 0, &quot;yes&quot;, &quot;no&quot;) AS output FROM users WHERE name=&quot;admin&quot;; # output = &quot;yes&quot; or &quot;no&quot;  SELECT IF(count(*) &gt; 0, 1, 0) AS output FROM users WHERE name=&quot;qwerty&quot;; # output = 1 or 0 

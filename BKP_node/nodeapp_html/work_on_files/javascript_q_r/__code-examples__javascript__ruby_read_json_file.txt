@@ -1,0 +1,2 @@
+__code-examples__javascript__ruby_read_json_file__?
+require &quot;json&quot; json_from_file = File.read(&quot;myfile.json&quot;) hash = JSON.parse(json_from_file)

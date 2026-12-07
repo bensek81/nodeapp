@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_endswith__?
+&quot;Hello world&quot;.endsWith(&quot;world&quot;);//true &quot;Hello world&quot;.endsWith(&quot;Hello&quot;);//false
+function endsWith(str, suffix) {      return str.indexOf(suffix, str.length - suffix.length) !== -1;  }    endsWith(&quot;hello young man&quot;,&quot;man&quot;);//true  endsWith(&quot;hello young man&quot;,&quot;boy&quot;);//false  
+const s = 'I am going to become a FULL STACK JS Dev with Coderslang';  console.log(s.endsWith('lang'));             // true console.log(s.endsWith('LANG'));             // false
+var str = &quot;Hello world, welcome to the universe.&quot;; var n = str.endsWith(&quot;universe.&quot;);//returns true
+function isJS(path) { 	return /jsx?$/.test(path) }
+function solution(str, ending){   return str.indexOf(ending, str.length - ending.length) !== -1; }

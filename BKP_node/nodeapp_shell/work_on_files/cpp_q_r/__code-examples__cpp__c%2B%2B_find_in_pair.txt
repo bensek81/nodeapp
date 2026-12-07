@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_find_in_pair__?
+auto it = std::find_if( sortList.begin(), sortList.end(),     [&amp;User](const std::pair&lt;std::string, int&gt;&amp; element){ return element.first == User.name;} ); 

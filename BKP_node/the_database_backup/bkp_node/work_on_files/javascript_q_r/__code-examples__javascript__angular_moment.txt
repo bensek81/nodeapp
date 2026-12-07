@@ -1,0 +1,5 @@
+__code-examples__javascript__angular_moment__?
+npm install --save moment ... import * as moment from 'moment';
+npm install --save moment import * as moment from 'moment'; ... let myMoment: moment.Moment = moment(&quot;someDate&quot;);
+npm install --save moment ngx-moment ... import { MomentModule } from 'ngx-moment';   @NgModule({   imports: [     MomentModule   ] })
+moment(&quot;20111031&quot;, &quot;YYYYMMDD&quot;).fromNow(); // 9 years ago moment(&quot;20120620&quot;, &quot;YYYYMMDD&quot;).fromNow(); // 8 years ago moment().startOf('day').fromNow();        // 13 hours ago moment().endOf('day').fromNow();          // in 11 hours moment().startOf('hour').fromNow();       // 4 minutes ago

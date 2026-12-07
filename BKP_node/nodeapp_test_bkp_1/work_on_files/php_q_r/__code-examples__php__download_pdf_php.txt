@@ -1,0 +1,3 @@
+__code-examples__php__download_pdf_php__?
+&lt;?php  echo '&lt;a href=&quot;FileLink&quot; download=&quot;newfilename&quot;&gt;Download the pdf&lt;/a&gt;'; //It will work for all kind of file. ?&gt;
+ &lt;?php //&nbsp;We'll&nbsp;be&nbsp;outputting&nbsp;a&nbsp;PDF header('Content-Type:&nbsp;application/pdf');  //&nbsp;It&nbsp;will&nbsp;be&nbsp;called&nbsp;downloaded.pdf header('Content-Disposition:&nbsp;attachment;&nbsp;filename=&quot;downloaded.pdf&quot;');  //&nbsp;The&nbsp;PDF&nbsp;source&nbsp;is&nbsp;in&nbsp;original.pdf readfile('original.pdf'); ?&gt;  

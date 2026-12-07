@@ -1,0 +1,2 @@
+__code-examples__javascript__save_data_in_local_storage_reactjs_returns_%5Bobject%2C_object%5D__?
+Local Storage is key-value storage where key is string and value is string also.  You must stringify your data, you can do this  localStorage.setItem('user', JSON.stringify(user));   And get it like  const user = JSON.parse(localStorage.getItem('user')); 

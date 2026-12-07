@@ -1,0 +1,3 @@
+__code-examples__python__likeliness_python__?
+def similar(w1, w2):     w1 = w1 + ' ' * (len(w2) - len(w1))     w2 = w2 + ' ' * (len(w1) - len(w2))     return sum(1 if i == j else 0 for i, j in zip(w1, w2)) / float(len(w1)) 
+from difflib import SequenceMatcher  def similar(a, b):     return SequenceMatcher(None, a, b).ratio() 

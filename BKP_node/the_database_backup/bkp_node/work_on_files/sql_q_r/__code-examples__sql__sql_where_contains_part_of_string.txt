@@ -1,0 +1,4 @@
+__code-examples__sql__sql_where_contains_part_of_string__?
+Declare @mainString nvarchar(100)='Amit Kumar Yadav'   ---Check here @mainString contains Amit or not, if it contains then retrun greater than 0 then print Find otherwise Not Find   if CHARINDEX('Amit',@mainString) &gt; 0    begin      select 'Find' As Result   end   else       select 'Not Find' As Result  
+SELECT * FROM mytable WHERE column1 LIKE '%word1%'    OR column1 LIKE '%word2%'    OR column1 LIKE '%word3%'
+-- To find an exact string SELECT * FROM [table] WHERE [field] LIKE '%stringtosearchfor%'. 

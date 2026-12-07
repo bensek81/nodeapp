@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__circle_in_react_native__?
+your border radius should be a half of width and your height. like below:
+
+circle: {
+   width: 44,
+   height: 44,
+   borderRadius: 44/2
+}

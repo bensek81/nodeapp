@@ -1,0 +1,4 @@
+__code-examples__python__discord.py_add_reaction_to_message__?
+#1 message = ctx.send(&quot;text&quot;) #2 message = channel.send(&quot;text&quot;) #3 message = channel.fetch_message(messageid) #add reaction to message emoji = '\N{THUMBS UP SIGN}' await message.add_reaction(emoji)
+await message.add_reaction(emoji)
+#Get reactions from cached msg cache_msg = discord.utils.get(client.cached_messages, id=msg.id) n_players = await cache_msg.reactions[0].users().flatten() n_players = n_players[1:]

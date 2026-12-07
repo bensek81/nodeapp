@@ -1,0 +1,2 @@
+__code-examples__javascript__mongodb_%24or_for_array_items__?
+// Documents [{ 	...,   	id: &quot;doc1&quot;,     tags: [&quot;tag 1&quot;, &quot;tag 2&quot;] }]  // Find documents which match all input tags const inputTags = [&quot;tag 1&quot;, &quot;tag 2&quot;] const results = await Collection.find({ 	tags: {     	$all: inputTags     } })  // Find documents which include at least one tag from input tags const results = await Collection.find({ 	tags: {     	$in: inputTags     } })

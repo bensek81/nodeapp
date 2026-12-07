@@ -1,0 +1,4 @@
+__code-examples__python__python_flip_a_coin__?
+import random  result = random.choice([&quot;Heads&quot;,&quot;Tails&quot;])
+# Import the RANDOM library. import random as RANDOM # the 'as RANDOM' part could be optionial,  # it's just choosing a name for the import.  def flip():   flipped = RANDOM.choice('Heads','Tails')   print(f'You flipped {flipped}')
+import random result = random.choice([&quot;Heads&quot;,&quot;Tails&quot;])

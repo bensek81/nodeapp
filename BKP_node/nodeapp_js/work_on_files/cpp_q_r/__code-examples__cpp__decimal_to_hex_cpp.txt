@@ -1,0 +1,2 @@
+__code-examples__cpp__decimal_to_hex_cpp__?
+// Pretty stright forward //  takes in input //  outputs it in hex  #include &lt;iostream&gt; using namespace std;  int main(){         float i;         cout &lt;&lt; &quot;What is the number?: &quot;;         cin  &gt;&gt; i;          int* q = (int*)&amp;i;         cout &lt;&lt; hex &lt;&lt; *q &lt;&lt; endl;          return 0; }

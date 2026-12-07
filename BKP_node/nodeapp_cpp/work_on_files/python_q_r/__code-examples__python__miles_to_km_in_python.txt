@@ -1,0 +1,4 @@
+__code-examples__python__miles_to_km_in_python__?
+miles = 30 conversion_factor = 0.62137119  kilometers = miles / conversion_factor print kilometers
+try:     Mile = int(input(&quot;Mile:- &quot;))     To_km = 1.60934*Mile     print(Mile,&quot;Mile = &quot;,To_km,&quot;Km&quot;) except:     print(&quot;Mile's must be number&quot;)
+kilometers = 6 conversion_factor = 0.62137119  miles = kilometers / conversion_factor print miles

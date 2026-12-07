@@ -1,0 +1,2 @@
+__code-examples__sql__using_SQL_in_rails_migration__?
+def change   execute &lt;&lt;-SQL     UPDATE table1     SET column1 = &quot;value&quot;   SQL end

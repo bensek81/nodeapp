@@ -1,0 +1,7 @@
+__code-examples__shell__git_push_tags__?
+#from git 1.8.3 you can use git push --follow-tags #single tag push git push origin &lt;tag_name&gt; #All tags (if possible use --follow-tags 'cause it's safer) git push --tags
+git tag -a v1.4 -m &quot;my version 1.4&quot; 
+git tag -a v1.2  git push origin v1.2
+git tag -a version.number -m &quot;Tag Message&quot; git push origin &lt;tagname&gt;
+$ git push origin v1.4 Counting objects: 14, done. Delta compression using up to 8 threads. Compressing objects: 100% (12/12), done. Writing objects: 100% (14/14), 2.05 KiB | 0 bytes/s, done. Total 14 (delta 3), reused 0 (delta 0) To git@bitbucket.com:atlasbro/gittagdocs.git * [new tag] v1.4 -&gt; v1.4 
+git push origin --tags

@@ -1,0 +1,5 @@
+__code-examples__css__npm_mysql__?
+npm&nbsp;install&nbsp;--save&nbsp;mysql2
+npm i mysql2
+$&nbsp;npm&nbsp;install&nbsp;mysql
+// Use https://github.com/JackChilds/jsmysqldb  // Then once it's setup you can just do this:  // Config that will be sent to server const config = {   &quot;table&quot; : &quot;customers&quot;,   &quot;limit&quot; : &quot;50&quot;,   &quot;offset&quot; : &quot;0&quot; };  // Use the _POST_REQUEST function to send data to the server and get a response _POST_REQUEST(&quot;link-to-server/database.php&quot;, 'config=' + JSON.stringify(config), (response) =&gt; {   // Convert the response into an array of rows:   var data = JSON.parse(response);   // Now do what you want with data   // data[row index][column name] });

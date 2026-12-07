@@ -1,0 +1,2 @@
+__code-examples__sql__sql_escape_quote__?
+DECLARE @my_table TABLE (     [value] VARCHAR(200) )  INSERT INTO @my_table VALUES ('hi, my name''s tim.')  SELECT * FROM @my_table

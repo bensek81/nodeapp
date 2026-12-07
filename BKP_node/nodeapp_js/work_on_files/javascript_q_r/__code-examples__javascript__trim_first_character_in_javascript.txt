@@ -1,0 +1,7 @@
+__code-examples__javascript__trim_first_character_in_javascript__?
+let str = 'Hello'; &nbsp; str = str.slice(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 
+var string = &quot;abcd&quot;; console.log(string.substring(3)); //&quot;d&quot;
+let str = &quot; hello&quot;; str = str.substring(1);
+var newStr = str.substring(1);
+var oldStr =&quot;Hello&quot;;  var newStr = oldStr.substring(1); //remove first character &quot;ello&quot;  
+let str = 'Hello'; &nbsp; str = str.substring(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 

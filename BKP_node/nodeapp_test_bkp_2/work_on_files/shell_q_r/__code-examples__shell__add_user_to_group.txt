@@ -1,0 +1,7 @@
+__code-examples__shell__add_user_to_group__?
+usermod -a -G examplegroup exampleusername
+# add user to additional group  usermod -G groupname username
+sudo usermod -a -G &lt;groupname&gt; &lt;username&gt; e.g. sudo usermod -a -G wonderland alice
+usermod -a -G &lt;group&gt; &lt;user&gt; $ usermod -a -G developer tom
+from django.contrib.auth.models import User, Group from django.db.models.signals import post_save from django.dispatch import receiver  @receiver(post_save, sender=User) def create_user_profile(sender, instance, created, **kwargs):     if created:         instance.groups.add(Group.objects.get(name='group_name')) 
+useradd -g &lt;group&gt; &lt;user&gt; $ useradd -g developer tom

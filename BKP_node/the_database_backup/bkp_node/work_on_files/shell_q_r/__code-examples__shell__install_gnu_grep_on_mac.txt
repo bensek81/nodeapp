@@ -1,0 +1,2 @@
+__code-examples__shell__install_gnu_grep_on_mac__?
+brew install grep --with-default-names   # the code above doesnt work anymore, so use the following:  brew install grep  # to use GNU, use ggrep rather than grep  ggrep -V  # Will now return GNU

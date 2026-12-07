@@ -1,0 +1,4 @@
+__code-examples__shell__delete_branch_local_and_remote_git__?
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName 
+// 1. delete branch locally git branch -d localBranchName  // 2. delete branch remotely git push origin --delete remoteBranchName  // 3. DONE!
+$ git branch -a  # *master # b1 # remote/origin/master # remote/origin/b1  $ git push origin --delete b1 # [...] # - [deleted] b1 

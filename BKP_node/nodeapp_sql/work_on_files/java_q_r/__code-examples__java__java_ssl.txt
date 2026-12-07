@@ -1,0 +1,2 @@
+__code-examples__java__java_ssl__?
+String host = getHost(...);Integer port = getPort(...);SSLSocketFactory sslsocketfactory = SSLSocketFactory.getDefault();SSLSocket sslsocket = (SSLSocket) sslsocketfactory  .createSocket(host, port);InputStream in = sslsocket.getInputStream();OutputStream out = sslsocket.getOutputStream(); out.write(1);while (in.available() &gt; 0) {    System.out.print(in.read());} System.out.println(&quot;Secured connection performed successfully&quot;); 

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__node_js_http_request_express__?
+res.redirect('/foo/bar')
+res.redirect('http://example.com')
+res.redirect(301, 'http://example.com')
+res.redirect('../login')
+npm install request@2.81.0

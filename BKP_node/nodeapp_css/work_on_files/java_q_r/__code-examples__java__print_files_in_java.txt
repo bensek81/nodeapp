@@ -1,0 +1,2 @@
+__code-examples__java__print_files_in_java__?
+BufferedReader fr=new BufferedReader(new FileReader(&quot;fileName&quot;)); String line; while((line = br.readLine()) != null){     System.out.println(line); } 

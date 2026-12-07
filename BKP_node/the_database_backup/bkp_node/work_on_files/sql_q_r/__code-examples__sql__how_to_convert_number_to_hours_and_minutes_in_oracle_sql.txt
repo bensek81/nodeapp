@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_convert_number_to_hours_and_minutes_in_oracle_sql__?
+WITH c AS (SELECT 492 AS MINUTES FROM DUAL) SELECT trim(to_char(trunc(MINUTES / 60), '09')) || ':' ||        trim(to_char(trunc(mod(abs(MINUTES), 60)), '09')) AS HHMM FROM c;																-- 08:12

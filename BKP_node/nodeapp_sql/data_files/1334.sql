@@ -1,0 +1,8 @@
+1334
+
+Tue Oct 12 2021 10:55:49 GMT+0100 (GMT+01:00)
+
+ how to dump .csv file into mysql
+
+LOAD DATA LOCAL INFILE 'c:/country.csv' INTO TABLE country FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n' IGNORE 1 ROWS;
+

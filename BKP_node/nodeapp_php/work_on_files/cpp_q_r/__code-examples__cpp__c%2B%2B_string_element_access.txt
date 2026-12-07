@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_string_element_access__?
+#include &lt;string&gt; #include &lt;iostream&gt;  int main(){   //index string by using brackets []   std::string string = &quot;Hello, World!&quot;;   //assign variable to string index   char stringindex = string[2];    }
+// string::operator[] #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;Test string&quot;);   for (int i=0; i&lt;str.length(); ++i)   {     std::cout &lt;&lt; str[i];   }   return 0; }
+string myString = &quot;Hello&quot;; cout &lt;&lt; myString[0]; // Outputs H

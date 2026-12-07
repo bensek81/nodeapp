@@ -1,0 +1,4 @@
+__code-examples__javascript__js_do_every_x_seconds__?
+const interval = setInterval(function() {    // method to be executed;  }, 5000);  clearInterval(interval); // thanks @Luca D'Amico 
+window.setInterval(function() {   // do stuff }, 1000); // 1000 milliseconds (1 second)
+// your function function myTimer() {     console.log(' each 1 second...'); }  var myVar = setInterval(myTimer, 1000); //setting the loop with time interval  clearInterval(myVar); //call this line to stop the loop 

@@ -1,0 +1,2 @@
+__code-examples__shell__git_remote_remove_origin_fatal_no_such_remote_%27origin%27__?
+The above will only work if you've either cloned the repository or manually added a remote called origin.  If &quot;git remote -v&quot; doesn't show you any remotes you can simply add a remote using:  git remote add origin https://username@stash/scm/PROJECT/repo.git The name of the remote doesn't have to be &quot;origin&quot; and can be any name that makes it easier for you to identify that particular remote (e.g. &quot;stash&quot;).  HTH,  Stefan

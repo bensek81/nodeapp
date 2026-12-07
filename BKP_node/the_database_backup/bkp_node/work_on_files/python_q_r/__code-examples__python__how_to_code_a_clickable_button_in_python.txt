@@ -1,0 +1,3 @@
+__code-examples__python__how_to_code_a_clickable_button_in_python__?
+from tkinter import * master = Tk() def close_window():     exit() button = Button(master, text = 'Click me', command = close_window) button.pack() mainloop() 
+import tkinter as tk       def write_slogan():     print(&quot;Tkinter is easy to use!&quot;)  root = tk.Tk() frame = tk.Frame(root) frame.pack()  button = tk.Button(frame,                     text=&quot;QUIT&quot;,                     fg=&quot;red&quot;,                    command=quit) button.pack(side=tk.LEFT) slogan = tk.Button(frame,                    text=&quot;Hello&quot;,                    command=write_slogan) slogan.pack(side=tk.LEFT)  root.mainloop() 

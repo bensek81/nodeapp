@@ -1,0 +1,2 @@
+__code-examples__javascript__onscroll_add_class_jquery__?
+$(window).scroll(function() {         var scroll = $(window).scrollTop();     if (scroll &gt;= 500) {         $(&quot;.clearHeader&quot;).addClass(&quot;darkHeader&quot;);     } }); 

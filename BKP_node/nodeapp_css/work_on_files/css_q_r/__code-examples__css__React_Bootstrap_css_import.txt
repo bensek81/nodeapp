@@ -1,0 +1,4 @@
+__code-examples__css__React_Bootstrap_css_import__?
+//1.run following commnad in cmd: npm install bootstrap --save //you can now use bootstrap component. example: import { Button } from 'react-bootstrap';  //2.or  add this to index.js: &lt;link   rel=&quot;stylesheet&quot;   href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css&quot;   integrity=&quot;sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l&quot;   crossorigin=&quot;anonymous&quot; /&gt;
+{/* The following line can be included in your src/index.js or App.js file*/}  import 'bootstrap/dist/css/bootstrap.min.css';
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css&quot; &nbsp; &nbsp;integrity=&quot;sha384-9gVQ4dYFwwWSjIDZnLEWnxCjeSWFphJiwGPXr1jddIhOegiu1FwO5qRGvFXOdJZ4&quot; crossorigin=&quot;anonymous&quot;&gt;

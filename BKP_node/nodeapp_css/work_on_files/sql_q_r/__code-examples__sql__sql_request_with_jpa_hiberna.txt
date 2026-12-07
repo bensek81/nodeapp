@@ -1,0 +1,2 @@
+__code-examples__sql__sql_request_with_jpa_hiberna__?
+Query q = em.createNativeQuery(&quot;SELECT a.firstname, a.lastname FROM Author a&quot;); List&lt;Object[]&gt; authors = q.getResultList(); &nbsp; for (Object[] a : authors) { &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;Author &quot; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ a[0] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ &quot; &quot; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ a[1]); } 

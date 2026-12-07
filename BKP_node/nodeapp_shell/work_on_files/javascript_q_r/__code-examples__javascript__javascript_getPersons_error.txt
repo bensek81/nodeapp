@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_getPersons_error__?
+	run.addEventListener(&quot;click&quot;, () =&gt; {         window.lib.getPersons((err, persons) =&gt; {             if (err) {                 console.error(err);             } else {                 console.log(persons);             }         });     });

@@ -1,0 +1,2 @@
+__code-examples__php__join_2_tables_laravel__?
+use Illuminate\Support\Facades\DB;  $users = DB::table('users')             -&gt;join('contacts', 'users.id', '=', 'contacts.user_id')             -&gt;join('orders', 'users.id', '=', 'orders.user_id')             -&gt;select('users.*', 'contacts.phone', 'orders.price')             -&gt;get();

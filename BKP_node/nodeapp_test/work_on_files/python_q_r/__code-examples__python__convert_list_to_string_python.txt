@@ -1,0 +1,7 @@
+__code-examples__python__convert_list_to_string_python__?
+list1 = [1, 2, 3] str1 = ''.join(str(e) for e in list1)
+# Python program to convert a list  # to string using list comprehension      s = ['I', 'want', 4, 'apples', 'and', 18, 'bananas']     # using list comprehension  listToStr = ' '.join([str(elem) for elem in s])     print(listToStr)  
+list_of_num = [1, 2, 3, 4, 5] # Covert list of integers to a string full_str = ' '.join([str(elem) for elem in list_of_num]) print(full_str)
+List = [&quot;ITEM1&quot;, &quot;ITEM2&quot;, &quot;ITEM3&quot;] string_version = &quot;&quot;.join(List)  print(string_version) 
+my_list = [&quot;Hello&quot;, 8, &quot;World&quot;] string = &quot; &quot;.join(my_list) print(string) &quot;&quot;&quot; output Hello 8 World &quot;&quot;&quot;
+&gt;&gt;&gt; mylist = ['spam', 'ham', 'eggs'] &gt;&gt;&gt; print ', '.join(mylist) spam, ham, eggs 

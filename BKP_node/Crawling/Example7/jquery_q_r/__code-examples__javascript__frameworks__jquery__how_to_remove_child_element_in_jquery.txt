@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__how_to_remove_child_element_in_jquery__?
+//for remove the child in jquery you can use the below code
+$(".parent").empty();__code-examples__javascript__frameworks__jquery__how_to_remove_child_element_in_jquery__?
+//for remove the child in jquery you can use the below code
+$("selectorname").empty();__code-examples__javascript__frameworks__jquery__how_to_remove_child_element_in_jquery__?
+.remove("#elemnt_id .elemnt_class");__code-examples__javascript__frameworks__jquery__how_to_remove_child_element_in_jquery__?
+$('#record_nav ul li').on('click', function(e){
+      $('#record_nav ul li.selected').removeClass('selected');
+      $(this).addClass('selected');
+      $('.content').hide();
+      var id = $(this).data('target');
+      $(id).show();
+  });

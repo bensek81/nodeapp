@@ -1,0 +1,2 @@
+__code-examples__sql__sql_timestamp_to_date__?
+date_format(from_unix_time(`my_date`), '%e %b %Y') AS 'date_formatted' cast(my_date as DATE)

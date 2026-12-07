@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__adding_jquery_from_console__?
+const jq = document.createElement('script');
+jq.src = "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js";
+document.getElementsByTagName('head')[0].appendChild(jq);
+
+//Jquery Code here
+$(document).fadeIn()

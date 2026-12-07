@@ -1,0 +1,3 @@
+__code-examples__javascript__radio_button_onchange_jquery__?
+$('input[type=radio][name=bedStatus]').change(function() {     if (this.value == 'allot') {         alert(&quot;Allot Thai Gayo Bhai&quot;);     }     else if (this.value == 'transfer') {         alert(&quot;Transfer Thai Gayo&quot;);     } });
+$('#radio-button-id').click(function() {   if($('#radio-button-id').is(':checked'))    {      //input where you put a value     $('#program').val(&quot;radio-button-text&quot;);   }                       });

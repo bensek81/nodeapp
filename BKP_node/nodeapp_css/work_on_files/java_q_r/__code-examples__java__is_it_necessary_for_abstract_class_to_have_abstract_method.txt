@@ -1,0 +1,7 @@
+__code-examples__java__is_it_necessary_for_abstract_class_to_have_abstract_method__?
+An abstract method is the method which does&rsquo;nt have any body.  Abstract method is declared with keyword abstract and semicolon in place of method body.    public abstract void &lt;method name&gt;(); Ex : public abstract void getDetails(); It is the responsibility of subclass to provide implementation to  abstract method defined in abstract class
+Abstract classes CAN have non-abstract methods. 
+No, abstract class can have zero abstract methods. 
+Yes, we can. An abstract class can have both abstract and non-abstract methods
+No, abstract class can have zero abstract methods.
+abstract class Sum{        public abstract int compute(int a, int b);    public void disp(){ 	System.out.println(&quot;Method of class Sum&quot;);    } } class Demo extends Sum{     public int compute(int a, int b){ 	return a+b;    }    public static void main(String args[]){ 	Sum obj = new Demo(); 	System.out.println(obj.compute(3, 7)); 	obj.disp();    } }

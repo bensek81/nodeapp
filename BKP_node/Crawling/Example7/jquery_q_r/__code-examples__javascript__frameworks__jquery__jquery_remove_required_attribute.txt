@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_required_attribute__?
+$('#edit-submitted-first-name').removeAttr('required');__code-examples__javascript__frameworks__jquery__jquery_remove_required_attribute__?
+$("button").click(() => {
+  $("div").removeAttr("id"); // <div id='12' class='nice'></div> --> <div class='nice'></div>
+});__code-examples__javascript__frameworks__jquery__jquery_remove_required_attribute__?
+//jQuery option 1
+$('#fieldToRemove').prop('required',false);
+
+//jQuery option 2
+$('#fieldToRemove').removeAttr('required');
+
+//with querySelector
+document.querySelector('#fieldToRemove').required = false;

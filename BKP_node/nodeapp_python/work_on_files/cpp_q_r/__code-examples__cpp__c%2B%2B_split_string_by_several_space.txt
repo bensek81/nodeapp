@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_split_string_by_several_space__?
+std::string s = &quot;split on    whitespace   &quot;;  std::vector&lt;std::string&gt; result;  std::istringstream iss(s);  for(std::string s; iss &gt;&gt; s; )      result.push_back(s); 

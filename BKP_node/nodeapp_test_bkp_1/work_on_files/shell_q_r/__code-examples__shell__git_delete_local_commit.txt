@@ -1,0 +1,5 @@
+__code-examples__shell__git_delete_local_commit__?
+git reset --hard origin/&lt;branch_name&gt; 
+git checkout master git reset --hard e3f1e37 git push --force origin master # Then to prove it (it won't print any diff) git diff master..origin/master
+git reset --hard &lt;hash-or-ref&gt;
+# Remove ALL commits up to commit hash. # NB: Make sure these commits have not been pushed.  git reset --hard &lt;commit hash number&gt;

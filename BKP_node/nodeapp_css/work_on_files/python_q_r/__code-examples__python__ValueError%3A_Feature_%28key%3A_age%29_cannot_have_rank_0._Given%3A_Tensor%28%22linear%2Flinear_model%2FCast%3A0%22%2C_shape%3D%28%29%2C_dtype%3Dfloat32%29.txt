@@ -1,0 +1,2 @@
+__code-examples__python__ValueError%3A_Feature_%28key%3A_age%29_cannot_have_rank_0._Given%3A_Tensor%28%22linear%2Flinear_model%2FCast%3A0%22%2C_shape%3D%28%29%2C_dtype%3Dfloat32%29__?
+'''Feature cannot have rank 0 issue occurs when we dont specify batch_size  	with input_fn or eval_fn or predict_fn with estimator api''' dataset = tf.data.TextLineDataset(data_file) dataset = dataset.map(parse_csv) dataset = dataset.batch(10) # or any other batch size 

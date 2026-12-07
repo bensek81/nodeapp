@@ -1,0 +1,68 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax_upload_image__?
+$(document).ready(function(){
+
+    $("#but_upload").click(function(){
+
+        var fd = new FormData();
+        var files = $('#file')[0].files[0];
+        fd.append('file',files);
+
+        $.ajax({
+            url: 'upload.php',
+            type: 'post',
+            data: fd,
+            contentType: false,
+            processData: false,
+            success: function(response){
+                if(response != 0){
+                    $("#img").attr("src",response); 
+                    $(".preview img").show(); // Display image element
+                }else{
+                    alert('file not uploaded');
+                }
+            },
+        });
+    });
+});__code-examples__javascript__frameworks__jquery__jquery_ajax_upload_image__?
+       $(function() {
+            $("#imagepicker").change(function(e) {
+                e.preventDefault();
+                var file_data = $(this).prop('files')[0];
+                var form_data = new FormData();
+
+                form_data.append('file', file_data);
+                form_data.append('action', 'ajax_image_upload');
+
+                $.ajax({
+                    url: 'upload.php',
+                    type: 'post',
+                    contentType: false,
+                    processData: false,
+                    data: form_data,
+                    success: function(response) {
+                        console.log(response);
+
+                    },
+                    error: function(response) {
+                        console.error(response.responseText);
+                    }
+
+                });
+            });
+        });__code-examples__javascript__frameworks__jquery__jquery_ajax_upload_image__?
+var form = new FormData();
+form.append('varName','data');
+$.ajax({
+  type:'POST',
+  url: $(this).attr('action'),
+  data:formData,
+  cache:false,
+  contentType: false,
+  processData: false,
+  success:function(data){
+    //function here
+  },
+  error: function(data){
+    //function here
+  }
+});

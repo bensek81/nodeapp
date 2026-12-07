@@ -1,0 +1,2 @@
+__code-examples__java__android_BottomSheetDialogFragment_not_opening_fully_on_landscape__?
+class MyBottomSheetFragment : BottomSheetDialogFragment() {     //....     override fun onStart() {         super.onStart()         //this forces the sheet to appear at max height even on landscape         val behavior = BottomSheetBehavior.from(requireView().parent as View)         behavior.state = BottomSheetBehavior.STATE_EXPANDED     } }

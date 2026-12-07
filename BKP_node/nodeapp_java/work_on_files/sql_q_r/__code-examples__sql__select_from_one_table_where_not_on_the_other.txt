@@ -1,0 +1,2 @@
+__code-examples__sql__select_from_one_table_where_not_on_the_other__?
+SELECT id FROM a.table WHERE id NOT IN (SELECT b.id FROM b.id) 

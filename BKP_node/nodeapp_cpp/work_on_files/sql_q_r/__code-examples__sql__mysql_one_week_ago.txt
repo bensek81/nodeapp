@@ -1,0 +1,6 @@
+__code-examples__sql__mysql_one_week_ago__?
+select *  from orders  where order_date &gt;= DATE_SUB(NOW(),INTERVAL 1 YEAR);
+select id from tbname  where date between date_sub(now(),INTERVAL 1 WEEK) and now();
+SELECT sysdate() - 7; 				-- 1 week ago   12/01/2021 14:27:27 SELECT date(sysdate() - 7); 		-- 1 week ago   12/01/2021 00:00:00  SELECT * FROM my_table WHERE my_datecol &gt; date(sysdate() - 7);
+DAYOFWEEK(date) 
+DAYOFWEEK();//(1 for Sunday,2 for Monday &acirc;&euro;&brvbar;&acirc;&euro;&brvbar; 7 for Saturday )

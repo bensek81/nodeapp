@@ -1,0 +1,2 @@
+__code-examples__php__laravel_form_in_24_hours_format__?
+// 24-hour time to 12-hour time  $time_in_12_hour_format  = date(&quot;g:i a&quot;, strtotime(&quot;13:30&quot;));  // 12-hour time to 24-hour time  $time_in_24_hour_format  = date(&quot;H:i&quot;, strtotime(&quot;1:30 PM&quot;));

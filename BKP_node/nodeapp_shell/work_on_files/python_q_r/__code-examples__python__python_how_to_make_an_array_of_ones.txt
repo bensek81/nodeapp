@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_make_an_array_of_ones__?
+# Basic syntax: np.ones((number_rows, number_cols), dtype=int)  # Example usage: import numpy as np np.ones((5, 3), dtype=int) array([[1, 1, 1],        [1, 1, 1],        [1, 1, 1],        [1, 1, 1],        [1, 1, 1]])  # Note, use np.zeros to create an array of zeros

@@ -1,0 +1,2 @@
+__code-examples__cpp__to_string_c%2B%2B__?
+// to_string example #include &lt;iostream&gt;   // std::cout #include &lt;string&gt;     // std::string, std::to_string  int main () {   std::string pi = &quot;pi is &quot; + std::to_string(3.1415926);   std::string perfect = std::to_string(1+2+4+7+14) + &quot; is a perfect number&quot;;   std::cout &lt;&lt; pi &lt;&lt; '\n';   std::cout &lt;&lt; perfect &lt;&lt; '\n';   return 0; }

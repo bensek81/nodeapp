@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_add_role_on_member_join__?
+intents = discord.Intents.default() intents.members = True client = commands.Bot(command_prefix=',', intents=intents)  @client.event  async def on_member_join(member):   role = get(member.guild.roles, id=role_id)   await member.add_roles(role) 

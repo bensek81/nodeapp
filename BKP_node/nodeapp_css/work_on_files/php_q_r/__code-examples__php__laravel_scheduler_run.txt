@@ -1,0 +1,5 @@
+__code-examples__php__laravel_scheduler_run__?
+php artisan schedule:list php artisan schedule:run
+if (App::environment('production')) {    $schedule-&gt;command('file:generate')          -&gt;daily();    //run your commands here  }
+Set the cron to run after every minute: * * * * * cd /path-to-your-project &amp;&amp; php artisan schedule:run &gt;&gt; /dev/null 2&gt;&amp;1    Then inisde you kernel.php //For every minute $schedule-&gt;call(function () { 	Log::info('I ran after every 1 minute'); })-&gt;everyMinute(); //For every five minute $schedule-&gt;call(function () { 	Log::info('I ran after every 5 minute'); })-&gt;everyFiveMinutes();
+$schedule-&gt;call(function () {             DB::table('users')-&gt;whereYear('last_login_at','&lt;',date('Y')-1)-&gt;delete();         })-&gt;daily();

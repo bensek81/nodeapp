@@ -1,0 +1,2 @@
+__code-examples__javascript__js_fetch_delete__?
+fetch('https://example.com/delete', {   method: 'DELETE' })   .then(res =&gt; res.json())   .then(data =&gt; {     // Do some stuff...   })   .catch(err =&gt; console.log(err));

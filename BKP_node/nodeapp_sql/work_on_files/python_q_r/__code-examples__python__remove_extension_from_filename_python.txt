@@ -1,0 +1,6 @@
+__code-examples__python__remove_extension_from_filename_python__?
+ import os &gt;&gt;&gt; base=os.path.basename('/root/dir/sub/file.ext') &gt;&gt;&gt; base 'file.ext' &gt;&gt;&gt; os.path.splitext(base) ('file', '.ext') &gt;&gt;&gt; os.path.splitext(base)[0] 'file'
+import os base=os.path.basename('/root/dir/sub/file.ext') print(base) #'file.ext' print(os.path.splitext(base)) #('file', '.ext') print(os.path.splitext(base)[0]) #'file'
+import os  dir_name = &quot;/Users/ben/downloads/&quot; test = os.listdir(dir_name)  for item in test:     if item.endswith(&quot;.zip&quot;):         os.remove(os.path.join(dir_name, item)) 
+import os print os.path.splitext(&quot;sample.txt&quot;)[0]
+from pathlib import Path  Path('/root/dir/sub/file.ext').stem 

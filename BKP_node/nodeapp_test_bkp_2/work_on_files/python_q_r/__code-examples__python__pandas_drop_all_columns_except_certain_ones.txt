@@ -1,0 +1,2 @@
+__code-examples__python__pandas_drop_all_columns_except_certain_ones__?
+df.drop(df.columns.difference(['a','b']), 1, inplace=True)

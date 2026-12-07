@@ -1,0 +1,2 @@
+__code-examples__javascript__How_do_I_get_the_number_of_days_between_two_dates_in_JavaScript__?
+let today = new Date().toISOString().slice(0, 10)  const startDate  = '2021-04-15'; const endDate    = today;  const diffInMs   = new Date(endDate) - new Date(startDate) const diffInDays = diffInMs / (1000 * 60 * 60 * 24);   alert( diffInDays  );

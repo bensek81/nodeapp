@@ -1,0 +1,7 @@
+__code-examples__cpp__list_conda_environments__?
+conda info --envs  conda env list
+conda list -n &lt;my_env&gt;
+conda env list
+conda create --name myenv 
+conda remove --name myenv --all 
+conda activate myenv

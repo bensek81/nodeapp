@@ -1,0 +1,13 @@
+==============================
+ jquery hover  
+==============================
+$( "td" ).hover(   	() => { //hover     	$(this).addClass("hover");   	},    	() => { //out     	$(this).removeClass("hover");   	} );  //or $( "td" )   	.mouseover( () => {     	$(this).addClass("hover");   	})    	.mouseout( () => {     	$(this).removeClass("hover");   	} );  //or $( "td" )   	.mouseenter( () => {     	$(this).addClass("hover");   	})    	.mouseleave( () => {     	$(this).removeClass("hover");   	} );
+$( "div.enterleave" )   .mouseenter(function() {     n += 1;     $( this ).find( "span" ).text( "mouse enter x " + n );   })   .mouseleave(function() {     $( this ).find( "span" ).text( "mouse leave" );   });
+$(document).ready(function() {             $("p").hover(function() {                 $(this).css("background-color", "green");             }, function() {                 $(this).css("background-color", "yellow");             });         });
+$(".selector").on({     mouseenter: function () {         //stuff to do on mouse enter     },     mouseleave: function () {         //stuff to do on mouse leave     } }); 
+ $("#p1").hover(function(){    alert("You entered p1!");   },   function(){    alert("Bye! You now leave p1!");  });  
+<!doctype html> <html lang="en"> <head>   <meta charset="utf-8">   <title>mouseover demo</title>   <style>   div.out {     width: 40%;     height: 120px;     margin: 0 15px;     background-color: #d6edfc;     float: left;   }   div.in {     width: 60%;     height: 60%;     background-color: #fc0;     margin: 10px auto;   }   p {     line-height: 1em;     margin: 0;     padding: 0;   }   </style>   <script src="https://code.jquery.com/jquery-3.5.0.js"></script> </head> <body>   <div class="out overout">   <span>move your mouse</span>   <div class="in">   </div> </div>   <div class="out enterleave">   <span>move your mouse</span>   <div class="in">   </div> </div>   <script> var i = 0; $( "div.overout" )   .mouseover(function() {     i += 1;     $( this ).find( "span" ).text( "mouse over x " + i );   })   .mouseout(function() {     $( this ).find( "span" ).text( "mouse out " );   });   var n = 0; $( "div.enterleave" )   .mouseenter(function() {     n += 1;     $( this ).find( "span" ).text( "mouse enter x " + n );   })   .mouseleave(function() {     $( this ).find( "span" ).text( "mouse leave" );   }); </script>   </body> </html> 
+  
+==============================
+2942 at  Tue Oct 12 2021 13:31:07 GMT+0100 (GMT+01:00)
+==============================

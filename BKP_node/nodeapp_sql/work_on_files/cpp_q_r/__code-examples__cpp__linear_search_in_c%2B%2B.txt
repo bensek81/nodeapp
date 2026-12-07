@@ -1,0 +1,3 @@
+__code-examples__cpp__linear_search_in_c%2B%2B__?
+def linear_search(a, key): 	position = 0 	flag = False 	while position &lt; len(a) and not flag: 		if a[position] == key: 			flag = True 		else: 			position = position + 1 	return flag
+bool linearsearch(int A[], int N, int X) {   for (int i=0; i&lt;N; i++)      if (A[i] == X) return true;   return false; }

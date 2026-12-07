@@ -1,0 +1,2 @@
+__code-examples__python__python_pie_chart__?
+import matplotlib.pyplot as plt labels = ['Python', 'C++', 'Ruby', 'Java'] sizes = [215, 130, 245, 210] # Plot plt.pie(sizes, labels=labels,          autopct='%1.1f%%', shadow=True, startangle=140) plt.axis('equal') plt.show()

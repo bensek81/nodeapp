@@ -1,0 +1,4 @@
+__code-examples__python__pytorch_save_model__?
+Saving: 	torch.save(model, PATH)   Loading:  	model = torch.load(PATH) 	model.eval()      A common PyTorch convention is to save models using either a .pt or .pth file extension.
+Saving: 	torch.save(model, PATH)   Loading:  	model = torch.load(PATH) 	model.eval()
+import dill  model_copy=dill.dumps(model) torch.save(model_copy,&lsquo;model_ignite_original.pt&rsquo;)  model1 = torch.load(model_name) model=dill.loads(model1)

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_query_not_null__?
+DB::table('users')	-&gt;whereNotNull('name')	-&gt;get();
+Model::whereNotNull('sent_at')
+DB::table('users')	-&gt;whereNull('name')	-&gt;get();

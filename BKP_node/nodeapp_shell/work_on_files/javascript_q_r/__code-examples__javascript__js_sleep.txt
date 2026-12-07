@@ -1,0 +1,7 @@
+__code-examples__javascript__js_sleep__?
+const sleep = (milliseconds) =&gt; {   return new Promise(resolve =&gt; setTimeout(resolve, milliseconds)) }  /*Use like so*/  async function timeSensativeAction(){ //must be async func   //do something here   await sleep(5000) //wait 5 seconds   //continue on... }
+const delay = (ms) =&gt; new Promise((resolve) =&gt; setTimeout(resolve, ms));  (async () =&gt; {   console.log('1');   await delay(1000);   console.log('2'); })();
+// Sync version function sleep(sleepDuration){     var now = new Date().getTime();     while(new Date().getTime() &lt; now + sleepDuration){ /* do nothing */ }  }
+function sleep(milliseconds) {   var start = new Date().getTime();   for (var i = 0; i &lt; 1e7; i++) {     if ((new Date().getTime() - start) &gt; milliseconds){       break;     }   } } console.log('First'); sleep(1000); console.log('Second');
+// sleep time expects milliseconds function sleep (time) {   return new Promise((resolve) =&gt; setTimeout(resolve, time)); }  // Usage! sleep(500).then(() =&gt; {     // Do something after the sleep! }); 
+const sleep = require('util').promisify(setTimeout);

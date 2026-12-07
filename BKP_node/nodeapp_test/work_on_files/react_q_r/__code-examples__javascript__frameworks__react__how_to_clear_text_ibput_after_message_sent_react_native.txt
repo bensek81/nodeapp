@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__how_to_clear_text_ibput_after_message_sent_react_native__?
+//you will need to retrieve the ref at your constructor using React.createRef:
+//At constructor 
+function: this.myTextInput = React.createRef();
+
+//At render function:
+<TextInput ref={this.myTextInput} />
+
+//And then you can call
+this.myTextInput.current.clear();

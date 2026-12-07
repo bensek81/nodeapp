@@ -1,0 +1,2 @@
+__code-examples__cpp__unordered_map_of_pair_and_int__?
+struct HASH{   size_t operator()(const pair&lt;int,int&gt;&amp;x)const{     return hash&lt;long long&gt;()(((long long)x.first)^(((long long)x.second)&lt;&lt;32));   } }; unordered_map&lt;pair&lt;int,int&gt;,int,HASH&gt;mp; //In Function pass it as  int foo(unordered_map&lt;pair&lt;int,int&gt;,int,HASH&gt; &amp;mp);

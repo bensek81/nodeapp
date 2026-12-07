@@ -1,0 +1,4 @@
+__code-examples__sql__see_all_users_mysql__?
+select * from mysql.user; #or for less data select user, host from mysql.user;
+mysql&gt; select host, user, password from mysql.user; 
+mysql&gt; select * from mysql.user; 

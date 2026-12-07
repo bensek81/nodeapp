@@ -1,0 +1,6 @@
+__code-examples__php__php_if_url_contains__?
+if(strpos($_SERVER['REQUEST_URI'], &quot;string&quot;)) {   ... }
+preg_match('/(http|ftp|mailto)/', $string, $matches); var_dump($matches);
+if (strpos($_SERVER['REQUEST_URI'], &quot;url word&quot;) !== false){ // code }
+function urlExists($url=NULL)     {         if($url == NULL) return false;         $ch = curl_init($url);         curl_setopt($ch, CURLOPT_TIMEOUT, 5);         curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 5);         curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);         $data = curl_exec($ch);         $httpcode = curl_getinfo($ch, CURLINFO_HTTP_CODE);         curl_close($ch);          if($httpcode&gt;=200 &amp;&amp; $httpcode&lt;300){             return true;         } else {             return false;         }     } 
+$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];  if (!strpos($url,'mysql')) { echo 'No mysql.'; //swapped with other echo statement } else { echo 'Mysql exists.'; }

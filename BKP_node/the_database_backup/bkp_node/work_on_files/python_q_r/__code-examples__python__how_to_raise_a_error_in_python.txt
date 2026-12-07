@@ -1,0 +1,7 @@
+__code-examples__python__how_to_raise_a_error_in_python__?
+# You can raise a error in python by using the raise keyword raise Exception(&quot;A error occured!&quot;)
+raise Exception(&quot;message&quot;)
+raise Exception('I know Python!') # Don't! If you catch, likely to hide bugs. 
+def prefill(n,v):     try:         n = int(n)     except ValueError:         raise TypeError(&quot;{0} is invalid&quot;.format(n))     else:         return [v] * n
+# There are 3 approaches, the first as lvc mentioned is using sys.exit sys.exit('My error message')  # The second way is using print, print can write almost anything including an error message print &gt;&gt;sys.stderr, &quot;fatal error&quot;     # Python 2.x print(&quot;fatal error&quot;, file=sys.stderr) # Python 3.x  # The third way is to rise an exception which I don't like because it can be try-catch raise SystemExit('error in code want to exit')  # it can be ignored like this try:   raise SystemExit('error in code want to exit') except:   print(&quot;program is still open&quot;)
+class MyError(TypeError):     pass  raise MyError('An error happened')

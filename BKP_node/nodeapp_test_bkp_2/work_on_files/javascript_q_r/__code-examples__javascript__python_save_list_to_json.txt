@@ -1,0 +1,2 @@
+__code-examples__javascript__python_save_list_to_json__?
+import json with open('data.json', 'w') as f:     json.dump(data, f) 

@@ -1,0 +1,13 @@
+==============================
+ convert seconds to hours minutes seconds javascript  
+==============================
+function convertHMS(value) {     const sec = parseInt(value, 10); // convert value to number if it's string     let hours   = Math.floor(sec / 3600); // get hours     let minutes = Math.floor((sec - (hours * 3600)) / 60); // get minutes     let seconds = sec - (hours * 3600) - (minutes * 60); //  get seconds     // add 0 if value < 10; Example: 2 => 02     if (hours   < 10) {hours   = "0"+hours;}     if (minutes < 10) {minutes = "0"+minutes;}     if (seconds < 10) {seconds = "0"+seconds;}     return hours+':'+minutes+':'+seconds; // Return is HH : MM : SS } 
+function secondsToHms(d) {     d = Number(d);     var h = Math.floor(d / 3600);     var m = Math.floor(d % 3600 / 60);     var s = Math.floor(d % 3600 % 60);      var hDisplay = h > 0 ? h + (h == 1 ? " hour, " : " hours, ") : "";     var mDisplay = m > 0 ? m + (m == 1 ? " minute, " : " minutes, ") : "";     var sDisplay = s > 0 ? s + (s == 1 ? " second" : " seconds") : "";     return hDisplay + mDisplay + sDisplay;  }
+    var myDate = new Date().toTimeString().replace(/.*(\d{2}:\d{2}:\d{2}).*/, "$1");     console.log(myDate) //using regex
+// just added 2 formats in Glorious Guanaco code function secondsToHms(value) {     const sec = parseInt(value, 10);      let hours = Math.floor(sec / 3600);      let minutes = Math.floor((sec - hours * 3600) / 60);      let seconds = sec - hours * 3600 - minutes * 60;     if (hours < 10) {      hours = '0' + hours;    }     if (minutes < 10) {      minutes = '0' + minutes;    }     if (seconds < 10) {      seconds = '0' + seconds;    }     if (hours == 0) {       return +minutes + ':' + seconds; // Return in MM:SS format     } else {       return hours + ':' + minutes + ':' + seconds; // Return in HH:MM:SS format     }   }
+String.prototype.toHHMMSS = function () {     var sec_num = parseInt(this, 10); // don't forget the second param     var hours   = Math.floor(sec_num / 3600);     var minutes = Math.floor((sec_num - (hours * 3600)) / 60);     var seconds = sec_num - (hours * 3600) - (minutes * 60);      if (hours   < 10) {hours   = "0"+hours;}     if (minutes < 10) {minutes = "0"+minutes;}     if (seconds < 10) {seconds = "0"+seconds;}     return hours+':'+minutes+':'+seconds; } 
+function str_pad_left(string,pad,length) {     return (new Array(length+1).join(pad)+string).slice(-length); }  var finalTime = str_pad_left(minutes,'0',2)+':'+str_pad_left(seconds,'0',2); 
+  
+==============================
+827 at  Tue Oct 12 2021 13:27:28 GMT+0100 (GMT+01:00)
+==============================

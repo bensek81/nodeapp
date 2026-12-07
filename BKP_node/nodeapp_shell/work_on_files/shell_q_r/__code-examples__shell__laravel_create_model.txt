@@ -1,0 +1,7 @@
+__code-examples__shell__laravel_create_model__?
+# Create a new Drink model. php artisan make:model Drink 
+# If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+# The easiest way to create a model instance is using the  # make:model Artisan command:  php artisan make:model Flight  # If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+php artisan make:model Flight
+php artisan make:model ModelName
+// If there's a flight from Oakland to San Diego, set the price to $99. // If no matching model exists, create one. $flight = App\Models\Flight::updateOrCreate(     ['departure' =&gt; 'Oakland', 'destination' =&gt; 'San Diego'],     ['price' =&gt; 99, 'discounted' =&gt; 1] );

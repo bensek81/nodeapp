@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__axios_react_post_form_data__?
+axios({
+    method: 'post',
+    url: 'myurl',
+    data: bodyFormData,
+    headers: {'Content-Type': 'multipart/form-data' }
+    })
+    .then(function (response) {
+        //handle success
+        console.log(response);
+    })
+    .catch(function (response) {
+        //handle error
+        console.log(response);
+    });__code-examples__javascript__frameworks__react__axios_react_post_form_data__?
+var body = {
+    userName: 'Fred',
+    userEmail: 'Flintstone@gmail.com'
+}
+
+axios({
+    method: 'post',
+    url: '/addUser',
+    data: body
+})
+.then(function (response) {
+    console.log(response);
+})
+.catch(function (error) {
+    console.log(error);
+});

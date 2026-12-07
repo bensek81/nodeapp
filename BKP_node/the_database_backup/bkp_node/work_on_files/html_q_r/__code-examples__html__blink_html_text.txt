@@ -1,0 +1,2 @@
+__code-examples__html__blink_html_text__?
+Blink HTML text by javascript  &lt;p id=&quot;blinking&quot;&gt;Example of blinking text using JavaScript.&lt;/p&gt;  &lt;script&gt; function blinker() {      $('#blinking').fadeOut(500);      $('#blinking').fadeIn(500); } setInterval(blinker, 1000); &lt;/script&gt;

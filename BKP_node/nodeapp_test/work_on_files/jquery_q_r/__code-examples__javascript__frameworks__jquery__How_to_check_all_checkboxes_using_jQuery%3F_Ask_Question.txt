@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__How_to_check_all_checkboxes_using_jQuery%3F_Ask_Question__?
+$("#checkAll").change(function(){
+
+  if (! $('input:checkbox').is('checked')) {
+      $('input:checkbox').prop('checked',true);
+  } else {
+      $('input:checkbox').prop('checked', false);
+  }       
+});

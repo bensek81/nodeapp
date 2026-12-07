@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__how_to_creat_6_image_ui_for_react_native__?
+import React, { Component } from 'react';
+import {
+  AppRegistry
+} from 'react-native';
+ 
+import Gallery from './src/pages/Gallery';
+ 
+export default class ReactNativeCommonScreens extends Component {
+ 
+  render() {
+    return (
+      <Gallery />
+    );
+  }
+ 
+}
+ 
+AppRegistry.registerComponent('ReactNativeCommonScreens', () => ReactNativeCommonScreens);

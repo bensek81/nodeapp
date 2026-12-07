@@ -1,0 +1,7 @@
+__code-examples__cpp__print_string_in_c%2B%2B__?
+#include &lt;iostream&gt;  int main() {   std::cout &lt;&lt; &quot;Hello, World!&quot;; // prints 'Hello, World!' to the output.   return 0; }
+#include &lt;iostream&gt; using namespace std;  int main(){   cout&lt;&lt;&quot;Hello World!&quot;&lt;&lt; endl; // prints &quot;Hello World&quot;   return 0; }
+std::cout &lt;&lt; &quot;&quot;;
+#include &lt;iostream&gt; using namespace std;  int main() {   cout &lt;&lt; &quot;me&quot;;   return 0; } 
+#include &lt;iostream&gt; using namespace std;  int main() {   cout &lt;&lt; &quot;ENTER TEXT HERE&quot;;   return 0; } 
+#include &lt;iostream&gt; #include &lt;string&gt; #include &lt;iterator&gt;  using std::cout; using std::cin; using std::endl; using std::string;  int main(){     string s1 = &quot;This string will be printed&quot;;     cout &lt;&lt; s1;     cout &lt;&lt; endl;      printf(&quot;%s&quot;, s1.c_str());     cout &lt;&lt; endl;      return EXIT_SUCCESS; } 

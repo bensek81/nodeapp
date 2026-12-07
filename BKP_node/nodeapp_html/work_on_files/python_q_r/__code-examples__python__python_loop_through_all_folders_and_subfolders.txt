@@ -1,0 +1,2 @@
+__code-examples__python__python_loop_through_all_folders_and_subfolders__?
+directory = &quot;c:\\folder\\you\\want\\to\\work_on&quot;  for root, subdirectories, files in os.walk(directory):     for subdirectory in subdirectories:         print(os.path.join(root, subdirectory))     for file in files:         print(os.path.join(root, file))

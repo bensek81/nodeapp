@@ -1,0 +1,2 @@
+__code-examples__shell__bash_how_to_keep_one_instance_of_duplicate_lines__?
+# Basic syntax: sort input_file | uniq # Sort the file first because uniq requires a sorted file to work. Uniq # then eliminates all duplicated lines in the file, keeping one instance # of each duplicated line

@@ -1,0 +1,5 @@
+__code-examples__shell__linux_view_environment_variables__?
+printenv
+ENV_VAR=&quot;hello world&quot; printenv ENV_VAR
+#show all variable printenv  #result one variable echo $LOCALAPPDATA
+# Linux - Bash   # syntax  # export *&lt;variable-name&gt;=*&lt;variable-value&gt;;  # example  export ORACLE_SID='sales_database';

@@ -1,0 +1,7 @@
+__code-examples__php__php_iterate_through_array__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+$ar = ['Rudi', 'Morie', 'Halo', 'Miki'];  for ($i=0, $len=count($ar); $i&lt;$len; $i++) {     echo &quot;$ar[$i] \n&quot;; } /* Rudi  Morie  Halo  Miki  */
+foreach (array_expression as $value)     statement foreach (array_expression as $key =&gt; $value)     statement
+&lt;?php // Declare an array  $arr = array(&quot;green&quot;, &quot;blue&quot;, &quot;pink&quot;, &quot;white&quot;);      // Loop through the array elements  foreach ($arr as $element) {      echo &quot;$element &quot;;  }  ?&gt;
+&lt;?php $arr = array(1, 2, 3, 4); foreach ($arr as &amp;$value) {     $value = $value * 2; } // $arr is now array(2, 4, 6, 8) unset($value); // break the reference with the last element ?&gt;

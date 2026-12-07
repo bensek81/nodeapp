@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_hide_source_for_react_project__?
+in package.json file as follows. add GENERATE_SOURCEMAP=false to build  scripts: { &quot;build&quot;: &quot;GENERATE_SOURCEMAP=false react-scripts build&quot; }
+&quot;build&quot;: &quot;GENERATE_SOURCEMAP=false react-scripts build&quot;, &quot;winBuild&quot;: &quot;set \&quot;GENERATE_SOURCEMAP=false\&quot; &amp;&amp; react-scripts build&quot;,  Use npm run build for creating build on Linux.  Use npm run winBuild for creating build on Windows.
+ In in package.json (Windows)  &quot;scripts&quot;: { ...     &quot;cleanBuild&quot;: &quot;rimraf ./build/*&quot;,     &quot;build&quot;: &quot;npm run cleanBuild &amp;&amp; set \&quot;GENERATE_SOURCEMAP=false\&quot; &amp;&amp; react-scripts build &quot;,

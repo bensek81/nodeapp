@@ -1,0 +1,7 @@
+__code-examples__shell__linux_memory_usage__?
+// linux command for reporting used memory percentage $ free | grep Mem | awk '{print $3/$2 * 100.0}' 23.8171 
+free -m
+$ free -t | awk 'NR == 2 {printf(&quot;Current Memory Utilization is : %.2f%&quot;), $3/$2*100}' or $ free -t | awk 'FNR == 2 {printf(&quot;Current Memory Utilization is : %.2f%&quot;), $3/$2*100}'  Current Memory Utilization is : 20.42% 
+sudo dmidecode -t 17
+for more information search this webside -- https://www.howtogeek.com/659529/how-to-check-memory-usage-from-the-linux-terminal/
+free #------------------------------------------------------------ #total	Total installed memory #used	Memory currently in use by running processes (used= total &ndash; free &ndash; buff/cache) #free	Unused memory (free= total &ndash; used &ndash; buff/cache) #shared	Memory shared by multiple processes #buffers	Memory reserved by the OS to allocate as buffers when process need them #cached	Recently used files stored in RAM #buff/cache	Buffers + Cache #available	Estimation of how much memory is available for starting new applications, without swapping.

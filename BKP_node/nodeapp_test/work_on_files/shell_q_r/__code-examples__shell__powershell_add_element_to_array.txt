@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_add_element_to_array__?
+PS C:\&gt; $colorPicker = @('blue','white','yellow','black') PS C:\&gt; $colorPicker = $colorPicker + 'orange' PS C:\&gt; $colorPicker blue white yellow black orange PS C:\&gt; $colorPicker += 'brown' PS C:\&gt; $colorPicker blue white yellow black orange brown

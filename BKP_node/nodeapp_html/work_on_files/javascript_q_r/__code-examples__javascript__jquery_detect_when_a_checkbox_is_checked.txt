@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_detect_when_a_checkbox_is_checked__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+$(&quot;.checkbox&quot;).change(function() {     if(this.checked) {         //Do stuff     } }); 
+$(&quot;#out_of_stock_toggle&quot;).click(function(){       if($(this).is(':checked')){         //show oos         $(&quot;.oos&quot;).fadeIn();       }else{         //hide oos         $(&quot;.oos&quot;).fadeOut();       }     });

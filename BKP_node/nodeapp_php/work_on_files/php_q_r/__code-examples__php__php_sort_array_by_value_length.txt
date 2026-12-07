@@ -1,0 +1,2 @@
+__code-examples__php__php_sort_array_by_value_length__?
+function sortByLength($a,$b){     return strlen($b)-strlen($a); } usort($array,'sortByLength');

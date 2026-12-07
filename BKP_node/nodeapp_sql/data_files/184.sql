@@ -1,0 +1,9 @@
+184
+
+Tue Oct 12 2021 10:53:51 GMT+0100 (GMT+01:00)
+
+ PL SQL MODIFY COLUMN NME
+
+ALTER TABLE
+  table_name RENAME COLUMN old_name TO new_name;
+

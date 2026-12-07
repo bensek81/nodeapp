@@ -1,0 +1,2 @@
+__code-examples__shell__restart_ssh_service_mac__?
+# stop it sudo launchctl unload  /System/Library/LaunchDaemons/ssh.plist  # start it sudo launchctl load -w /System/Library/LaunchDaemons/ssh.plist 

@@ -1,0 +1,2 @@
+__code-examples__css__mysqli_load_result_into_array__?
+$resource = $db-&gt;query(&quot;SELECT * FROM users WHERE userid = '&quot;.$userid.&quot;'&quot;); while($row = $resource-&gt;fetch_array()) { $the_rows[] = $row; } 		/// later use like: 		//	foreach($the_rows as $row) 		//	{ 		//		echo $row['product']; 		//	}

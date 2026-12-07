@@ -1,0 +1,2 @@
+__code-examples__javascript__serialization_and_deserialization_in_javascript__?
+let simpleJSON ={ &quot;name&quot;:&quot;John&quot;, &quot;age&quot;:30, &quot;car&quot;:null }; //serialization is converting an object to a string //...its useful when data is to be transmitted across a network let simpleString = JSON.stringify(simpleJSON); console.log(simpleString);  //deserialization is converting a string to an object console.log(JSON.parse(simpleString));

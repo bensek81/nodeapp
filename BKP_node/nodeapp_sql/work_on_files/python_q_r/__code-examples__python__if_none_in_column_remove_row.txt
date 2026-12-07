@@ -1,0 +1,2 @@
+__code-examples__python__if_none_in_column_remove_row__?
+import pandas as pd df = df[pd.notnull(df['Gender'])] 

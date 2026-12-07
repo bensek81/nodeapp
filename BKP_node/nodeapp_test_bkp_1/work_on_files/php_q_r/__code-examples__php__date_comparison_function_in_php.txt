@@ -1,0 +1,5 @@
+__code-examples__php__date_comparison_function_in_php__?
+$today = date(&quot;Y-m-d&quot;); $expire = $row-&gt;expireDate; //from database  $today_time = strtotime($today); $expire_time = strtotime($expire);  if ($expire_time &lt; $today_time) { /* do Something */ }
+dev:~# php &lt;?php date_default_timezone_set('Europe/London');  $d1 = new DateTime('2008-08-03 14:52:10'); $d2 = new DateTime('2008-01-03 11:11:10'); var_dump($d1 == $d2); var_dump($d1 &gt; $d2); var_dump($d1 &lt; $d2); ?&gt; bool(false) bool(true) bool(false) dev:~# php -v PHP 5.2.6-1+lenny3 with Suhosin-Patch 0.9.6.2 (cli) (built: Apr 26 2009 20:09:03) Copyright (c) 1997-2008 The PHP Group Zend Engine v2.2.0, Copyright (c) 1998-2008 Zend Technologies dev:~#
+Select if(Date('2020-10-01') &gt; Date('2020-11-01'), '1', '2' ) as rslt_date
+$date1 = &quot;2021-01-15&quot;; $date2 = &quot;2021-01-18&quot;;  if ($date1 &lt; $date2) {  	echo &quot;$date1 is earlier than $date2&quot;; } else { 	echo &quot;$date1 is later than $date2&quot;; }

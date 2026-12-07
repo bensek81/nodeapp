@@ -1,0 +1,53 @@
+__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+class Component extends React.Component {
+	const a = true
+	render() {
+      return (
+    	<Container>
+          {a == true
+           ? (<Button/>)
+           : null
+          }
+        </Container>    	
+	  )
+	}
+}
+
+This is staying: if a == true, render a button component. 
+Otherwise render null, in other words nothing.__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    
+	</div>
+  );
+}__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    </div>
+  );
+}__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+function Mailbox(props) {
+  const unreadMessages = props.unreadMessages;
+  return (
+    <div>
+      <h1>Hello!</h1>
+      {unreadMessages.length > 0 &&
+        <h2>
+          You have {unreadMessages.length} unread messages.
+        </h2>
+      }
+    </div>
+  );
+}
+
+const messages = ['React', 'Re: React', 'Re:Re: React'];
+ReactDOM.render(
+  <Mailbox unreadMessages={messages} />,
+  document.getElementById('root')
+);__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+shivraj__code-examples__javascript__frameworks__react__%26%26_in_react_jsx__?
+shivra

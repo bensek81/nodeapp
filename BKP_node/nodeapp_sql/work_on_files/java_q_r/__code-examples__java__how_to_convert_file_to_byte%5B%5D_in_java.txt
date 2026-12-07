@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_file_to_byte%5B%5D_in_java__?
+import java.io.File; import java.nio.file.Files;  File file; // ...(file is initialised)... byte[] fileContent = Files.readAllBytes(file.toPath()); 

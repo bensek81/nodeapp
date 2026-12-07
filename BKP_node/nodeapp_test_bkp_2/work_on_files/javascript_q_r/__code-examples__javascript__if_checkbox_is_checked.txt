@@ -1,0 +1,5 @@
+__code-examples__javascript__if_checkbox_is_checked__?
+$( &quot;SELECTOR&quot; ).attr( &quot;checked&quot; )  // Returns &lsquo;true&rsquo; if present on the element, returns undefined if not present $( &quot;SELECTOR&quot; ).prop( &quot;checked&quot; ) // Returns true if checked, false if unchecked. $( &quot;SELECTOR&quot; ).is( &quot;:checked&quot; ) // Returns true if checked, false if unchecked.
+$(your_checkbox).is(':checked');
+if ($('#id_input').is(':checked')) { }
+function checkAddress() {     var chkBox = document.getElementById('checkAddress');     if (chkBox.checked)     {         // ..     } }

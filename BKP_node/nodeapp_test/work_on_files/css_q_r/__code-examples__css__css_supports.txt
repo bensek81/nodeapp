@@ -1,0 +1,2 @@
+__code-examples__css__css_supports__?
+@supports (display: grid) {   div {     display: grid;   } } @supports not (display: grid) {   div {     float: right;   } }

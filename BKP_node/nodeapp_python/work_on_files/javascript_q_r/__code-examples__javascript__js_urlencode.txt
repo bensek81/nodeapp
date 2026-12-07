@@ -1,0 +1,7 @@
+__code-examples__javascript__js_urlencode__?
+var url = encodeURIComponent('url');
+/* There are 11 characters which are not encoded by encodeURI,  but encoded by encodeURIComponent. */  encodeURI(&quot;test uri&quot;);  // &quot;test%20uri&quot; encodeURI(&quot;test uri&quot;);  // &quot;test%20uri&quot;  encodeURI(&quot;test uri/with a slash&quot;);  // &quot;test%20uri/with%20a%20slash&quot; encodeURIComponent(&quot;test uri/with a slash&quot;);  // &quot;test%20uri%2Fwith%20a%20slash&quot;
+var myUrl = &quot;http://www.image.com/?username=unknown&amp;password=unknown&quot;; var encodedURL= &quot;http://www.foobar.com/foo?imageurl=&quot; + encodeURIComponent(myUrl); 
+var set1 = &quot;;,/?:@&amp;=+$&quot;;  // Reserved Characters var set2 = &quot;-_.!~*'()&quot;;   // Unescaped Characters var set3 = &quot;#&quot;;           // Number Sign var set4 = &quot;ABC abc 123&quot;; // Alphanumeric Characters + Space  console.log(encodeURI(set1)); // ;,/?:@&amp;=+$ console.log(encodeURI(set2)); // -_.!~*'() console.log(encodeURI(set3)); // # console.log(encodeURI(set4)); // ABC%20abc%20123 (the space gets encoded as %20)  console.log(encodeURIComponent(set1)); // %3B%2C%2F%3F%3A%40%26%3D%2B%24 console.log(encodeURIComponent(set2)); // -_.!~*'() console.log(encodeURIComponent(set3)); // %23 console.log(encodeURIComponent(set4)); // ABC%20abc%20123 (the space gets encoded as %20)  
+var encodeURI = encodeURIComponent(&quot;&amp;&quot;)
+# -r enable raw output  jq -r .[0].string FILE.json

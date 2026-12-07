@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_parse_json_array__?
+SELECT array_to_json(array_col) as array_col FROM t_name;

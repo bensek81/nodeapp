@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__insertafter_jquery__?
+$( "<p>Test</p>" ).insertAfter( ".inner" );__code-examples__javascript__frameworks__jquery__insertafter_jquery__?
+<div class="container">
+  <h2>Greetings</h2>
+  <div class="inner">Hello</div>
+  <div class="inner">Goodbye</div>
+</div>
+<script>$( "<p>Test</p>" ).insertAfter( ".inner" );</script>__code-examples__javascript__frameworks__jquery__insertafter_jquery__?
+$("p").after(" <b>You can write your Text Here </b>.");__code-examples__javascript__frameworks__jquery__insertafter_jquery__?
+$( "<p>Test</p>" ).insertAfter( ".inner" );

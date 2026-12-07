@@ -1,0 +1,2 @@
+__code-examples__php__php_filter_non_utf-8_characters__?
+function remove_bs($Str) {     $StrArr = str_split($Str); $NewStr = '';   foreach ($StrArr as $Char) {         $CharNo = ord($Char);     if ($CharNo == 163) { $NewStr .= $Char; continue; } // keep &pound;      if ($CharNo &gt; 31 &amp;&amp; $CharNo &lt; 127) {       $NewStr .= $Char;         }   }     return $NewStr; }

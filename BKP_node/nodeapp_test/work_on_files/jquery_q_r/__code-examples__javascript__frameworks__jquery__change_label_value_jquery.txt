@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__jquery__change_label_value_jquery__?
+// change label value
+$("#labelName").text($value);
+
+// display label html
+$("#labelName").text('<font class="red"> * </font> label');
+// reset combobox value
+var html_options = "<option value=''>" + $('#eform_id').find("option").first().text() + "</option>";
+$('#eform_id').html(html_options);
+$('#eform_id').selectpicker('refresh');
+
+__code-examples__javascript__frameworks__jquery__change_label_value_jquery__?
+BY LOVE
+$("#lblCustomerName").text('LOVE SINGH');__code-examples__javascript__frameworks__jquery__change_label_value_jquery__?
+$("#labelName").text($value);__code-examples__javascript__frameworks__jquery__change_label_value_jquery__?
+$('#lblName').text('New Text');__code-examples__javascript__frameworks__jquery__change_label_value_jquery__?
+// change label valie
+$("#labelName").text($val);
+
+// reset combobox value
+var html_options = "<option value=''>" + $('#eform_id').find("option").first().text() + "</option>";
+$('#eform_id').html(html_options);
+$('#eform_id').selectpicker('refresh');

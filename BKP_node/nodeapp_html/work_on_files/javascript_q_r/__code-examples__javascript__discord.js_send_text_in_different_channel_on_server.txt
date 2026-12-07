@@ -1,0 +1,5 @@
+__code-examples__javascript__discord.js_send_text_in_different_channel_on_server__?
+message.guild.channels.cache.get(/* channel ID */).send(&quot;welcome in this channel!&quot;) 
+client.guilds.cache.get(/*server ID*/)   	.channels.cache.get(/*channel ID*/) 	.send(&quot;Hello!&quot;)
+ channel = client.channels.cache.get('757685515255545917');     channel.send('Pong'); 
+client.channels.cache.get(&quot;channel ID&quot;).send(&quot;hello world&quot;);

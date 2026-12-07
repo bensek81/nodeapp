@@ -1,0 +1,4 @@
+__code-examples__shell__linux_view_services__?
+service --status-all service --status-all | more service --status-all | grep ntpd service --status-all | less
+$ systemctl list-units --type=service
+$ sudo service httpd status httpd is stopped

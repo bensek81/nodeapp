@@ -1,0 +1,4 @@
+__code-examples__php__laravel_db%3A%3Aquery_update__?
+$affected = DB::table('users')               -&gt;where('id', 1)               -&gt;update(['votes' =&gt; 1]);
+ DB::table('user')-&gt;where('email', $userEmail)-&gt;update(array('member_type' =&gt; $plan));   
+$update = \DB::table('student') -&gt;where('id', $data['id']) -&gt;limit(1) -&gt;update( [ 'name' =&gt; $data['name'], 'address' =&gt; $data['address'], 'email' =&gt; $data['email'], 'contactno' =&gt; $data['contactno'] ]);  

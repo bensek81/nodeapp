@@ -1,0 +1,4 @@
+__code-examples__php__get_index_of_element_in_array_php__?
+$array = array(0 =&gt; 'blue', 1 =&gt; 'red', 2 =&gt; 'green', 3 =&gt; 'red');  $key = array_search('green', $array); // $key = 2; $key = array_search('red', $array);   // $key = 1;
+$array = array('foo' =&gt; 'bar', 33 =&gt; 'bin', 'lorem' =&gt; 'ipsum'); $array = array_values($array); echo $array[0]; //bar echo $array[1]; //bin echo $array[2]; //ipsum
+$array = array('foo' =&gt; 'bar', 33 =&gt; 'bin', 'lorem' =&gt; 'ipsum'); $array = array_values($array); echo $array[0]; //bar echo $array[1]; //bin echo $array[2]; //ipsum 

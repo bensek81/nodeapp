@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__set_flash_on_a_button_using_jquery__?
+$(document).ready(() => { 
+	setInterval(() => { 
+		$('p').fadeIn(); 
+		$('p').fadeOut(); 
+	}, 500); 
+}); 

@@ -1,0 +1,4 @@
+__code-examples__php__check_if_all_values_in_array_are_equal_php__?
+if(count(array_unique($array)) === 1) {     // all values in $array are the same } else {     // at least 1 value in $array is different }
+if(count(array_unique($array, SORT_REGULAR)) &lt; count($array)) {     // $array has duplicates } else {     // $array does not have duplicates }
+1. Check if all values are equal without knowing the values from array: $array = array('true', 'true', 'true'); if((count(array_unique($array)) === 1)) {   echo &quot;all equal&quot;; } else {   echo &quot;not equal&quot;; }  2. Check if all values are equal when you know the value from array: - In this case we know the equal value should be &quot;true&quot;  $array = array('true', 'true', 'true'); if (count(array_unique($array)) === 1 &amp;&amp; end($array) === 'true') { }

@@ -1,0 +1,4 @@
+__code-examples__css__how_to_center_horizontally_and_vertically_block_div__?
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+#html code &lt;div class=&quot;parent&quot;&gt; 	&lt;h1 class=&quot;child&quot;&gt;CSS is cool&lt;/h1&gt; &lt;/div&gt;  #css code .parent{   display:grid;   place-items:center;      width:560px;    height: 560px; }
+.center {   height: 200px;   position: relative;   border: 3px solid green; }  .center p {   margin: 0;   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }

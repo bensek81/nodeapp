@@ -1,0 +1,7 @@
+__code-examples__shell__linux_list_services__?
+## List all services systemctl list-units &nbsp;--type=service  ## List running services systemctl list-units  --type=service  --state=running  ## List all svc in simplified way service --status-all
+service --status-all service --status-all | more service --status-all | grep ntpd service --status-all | less
+$ systemctl list-units --type=service
+$ sudo service httpd status httpd is stopped 
+$ pstree | head -n 5
+$ sudo service httpd status httpd is stopped

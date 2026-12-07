@@ -1,0 +1,2 @@
+__code-examples__php__php_sort_file_names_by_date__?
+&lt;?php // get current directory path $dirpath = getcwd(); // set file pattern $dirpath .= &quot;\*.jpg&quot;; // copy filenames to array $files = array(); $files = glob($dirpath);  // sort files by last modified date usort($files, function($x, $y) {     return filemtime($x) &lt; filemtime($y); });  foreach($files as $item){     echo basename($item) . &quot; =&gt; Last Modified On &quot; . @date('F d, Y, H:i:s', filemtime($item)) . &quot;&lt;br/&gt;&quot;; } ?&gt;

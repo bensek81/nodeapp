@@ -1,0 +1,6 @@
+__code-examples__javascript__js_substring__?
+// the substring method returns a string out of another string  const str = 'Mozilla';  console.log(str.substring(1, 3)); // expected output: &quot;oz&quot;  console.log(str.substring(2)); // expected output: &quot;zilla&quot; 
+var str = &quot;Hello world!&quot;; var res = str.substring(1, 4); //ell
+let anyString = 'Mozilla'  // Displays 'M' console.log(anyString.substring(0, 1)) console.log(anyString.substring(1, 0))  // Displays 'Mozill' console.log(anyString.substring(0, 6))  // Displays 'lla' console.log(anyString.substring(4)) console.log(anyString.substring(4, 7)) console.log(anyString.substring(7, 4))  // Displays 'Mozilla' console.log(anyString.substring(0, 7)) console.log(anyString.substring(0, 10)) 
+// zero-based index, 'end' is excluded from result myString.substring( start, end ) 
+  var str = &quot;Hello world!&quot;; var res = str.substring(1, 4);  

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_the_extension_from_filename_using_javascript__?
+var ext = fileName.substr(fileName.lastIndexOf('.') + 1);

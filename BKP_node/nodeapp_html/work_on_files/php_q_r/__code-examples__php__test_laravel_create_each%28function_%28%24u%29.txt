@@ -1,0 +1,2 @@
+__code-examples__php__test_laravel_create_each%28function_%28%24u%29__?
+public function run() {   factory(App\User::class, 2)-&gt;create()-&gt;each(function($u) {     $u-&gt;issues()-&gt;save(factory(App\Issues::class)-&gt;make());   }); } 

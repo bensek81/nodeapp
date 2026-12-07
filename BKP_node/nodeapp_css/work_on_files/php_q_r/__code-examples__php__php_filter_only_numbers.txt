@@ -1,0 +1,2 @@
+__code-examples__php__php_filter_only_numbers__?
+$output = preg_replace( '/[^0-9]/', '', $string );

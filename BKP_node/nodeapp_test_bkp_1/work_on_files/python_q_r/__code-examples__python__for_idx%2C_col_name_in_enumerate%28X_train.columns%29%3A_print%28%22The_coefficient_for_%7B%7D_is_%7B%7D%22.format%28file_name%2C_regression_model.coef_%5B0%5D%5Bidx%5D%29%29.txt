@@ -1,0 +1,2 @@
+__code-examples__python__for_idx%2C_col_name_in_enumerate%28X_train.columns%29%3A_print%28%22The_coefficient_for_%7B%7D_is_%7B%7D%22.format%28file_name%2C_regression_model.coef_%5B0%5D%5Bidx%5D%29%29__?
+for idx, col_name in enumerate(X_train.columns):     print(&quot;The coefficient for {} is {}&quot;.format(col_name, regression_model.coef_[0][idx]))

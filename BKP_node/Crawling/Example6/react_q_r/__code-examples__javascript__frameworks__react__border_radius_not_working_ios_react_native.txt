@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__border_radius_not_working_ios_react_native__?
+add
+overflow: 'hidden'
+
+
+Using overflow: 'hidden' on the same element that have borderRadius should fix this issue, I guess..
+
+<Text
+style={{
+       borderRadius: 5,
+       overflow: 'hidden',
+       ....
+      }}
+        >

@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__Call_Controller_Method_from_View_using_jQuery_AJAX__?
+// Credits to: https://www.aspsnippets.com/Articles/ASPNet-MVC-Call-Controller-Method-from-View-using-jQuery-AJAX.aspx
+
+$.ajax({
+    type: "POST",
+    url: "/Home/AjaxMethod",
+    data: '{name: "' + $("#txtName").val() + '" }',
+    contentType: "application/json; charset=utf-8",
+    dataType: "json",
+    success: function (response) {
+        alert("Hello: " + response.Name + " .\nCurrent Date and Time: " + response.DateTime);
+    },
+    failure: function (response) {
+        alert(response.responseText);
+    },
+    error: function (response) {
+        alert(response.responseText);
+    }
+});

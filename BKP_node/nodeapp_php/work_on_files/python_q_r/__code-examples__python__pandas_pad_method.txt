@@ -1,0 +1,2 @@
+__code-examples__python__pandas_pad_method__?
+#The .pad() and the .ffill() do the exact same thing and just have different names #data.resample('W').pad().equals(data.resample('W').ffill()) -----&gt; prints True df.resample('W').pad()

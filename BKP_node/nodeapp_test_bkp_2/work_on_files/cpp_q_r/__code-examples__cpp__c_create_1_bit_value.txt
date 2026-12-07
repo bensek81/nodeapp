@@ -1,0 +1,2 @@
+__code-examples__cpp__c_create_1_bit_value__?
+// Remember, the data type of the member variable needs to be unsigned,  // as you only need to store 0 and 1.  typedef struct foo {     unsigned x:1; } foo; 

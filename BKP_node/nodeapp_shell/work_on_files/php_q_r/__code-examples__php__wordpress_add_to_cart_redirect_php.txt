@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_add_to_cart_redirect_php__?
+add_filter ('add_to_cart_redirect', 'redirect_to_checkout');  function redirect_to_checkout() {     global $woocommerce;     $checkout_url = $woocommerce-&gt;cart-&gt;get_checkout_url();     return $checkout_url; }

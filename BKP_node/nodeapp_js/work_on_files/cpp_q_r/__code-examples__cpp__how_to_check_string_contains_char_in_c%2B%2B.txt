@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_string_contains_char_in_c%2B%2B__?
+std::string s = &quot;Hello&quot;; if (s.find('e') != std::string::npos)     cout &lt;&lt; &quot;Found&quot;; else     cout &lt;&lt; &quot;Not Found&quot;; 

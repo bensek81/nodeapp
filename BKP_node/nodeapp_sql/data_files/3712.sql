@@ -1,0 +1,9 @@
+3712
+
+Tue Oct 12 2021 10:59:53 GMT+0100 (GMT+01:00)
+
+ split string by comma in sql server
+
+CREATE FUNCTION Split (@ delimited nvarchar(max), @ delimiter nvarchar(100)) RETURNS @ t TABLE (
+  -- Id column can be commented out, not required for sql splitting string   id int identity(1,1), -- I use this column for numbering splitted parts   val nvarchar(max) ) AS BEGIN   declare @xml xml   set @xml = N'<root><r>' + replace(@delimited,@delimiter,'</r><r>') + '</r></root>'    insert into @t(val)   select     r.value('.','varchar(max)') as item   from @xml.nodes('//root/r') as records(r)    RETURN END GO
+

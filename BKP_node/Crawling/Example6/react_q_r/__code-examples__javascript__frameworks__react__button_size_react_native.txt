@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__button_size_react_native__?
+/*
+I recommend you to use the TouchableOpacity component to build your own button,
+with own properties and styles.
+You can easily style it like this:*/
+<TouchableOpacity style={{ height: 100, marginTop: 10 }}>
+    <Text>My button</Text>
+</TouchableOpacity>

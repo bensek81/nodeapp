@@ -1,0 +1,2 @@
+__code-examples__sql__sqlstate%5Bimssp%5D%3A_the_active_result_for_the_query_contains_no_fields.__?
+with (SELECT afield INTO #temptable FROM atable  WHERE anotherfield = 'somevalue') AS temptable;  SELECT afield,anotherfield,onemorefield FROM atable  where afield NOT IN (SELECT * FROM temptable);

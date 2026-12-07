@@ -1,0 +1,4 @@
+__code-examples__sql__how_delete_foreign_key_in_mysql__?
+ALTER TABLE jobs DROP FOREIGN KEY constraint_name 
+SET foreign_key_checks = 0;
+ ALTER TABLE Orders  DROP FOREIGN KEY FK_PersonOrder; 

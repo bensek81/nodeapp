@@ -1,0 +1,3 @@
+__code-examples__shell__git_find_merge_conflicts__?
+git diff --name-only --diff-filter=U 
+git stash        -- &gt; take my project to temp memory git pull         -- &gt; pull the project from GitHub to working directory 						(my computer) git stash pop    -- &gt; take my project to my working directory,      					fix the conflict and merge the project. git add . git commit &ndash;m &ldquo;comment&rdquo; git push 

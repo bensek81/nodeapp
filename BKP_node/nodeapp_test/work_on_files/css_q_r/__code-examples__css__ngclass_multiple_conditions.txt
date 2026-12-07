@@ -1,0 +1,5 @@
+__code-examples__css__ngclass_multiple_conditions__?
+&lt;a [ngClass]=&quot;{'class1':array.status === 'active','class2':array.status === 'idle','class3':array.status === 'inactive',}&quot;&gt; 
+[ngClass]=&quot;{'my-class': step === 'step1'}&quot;
+&lt;section [ngClass]=&quot;{'class1':condition1, 'class2': condition2, 'class3':condition3}&quot; &gt; 
+[ngClass]=&quot;{1:'my-class1',2:'my-class2',3:'my-class4'}[step]&quot;

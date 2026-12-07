@@ -1,0 +1,7 @@
+__code-examples__python__save_json_to_file__?
+with open('output.json', 'w') as outfile:     json.dump(data, outfile)
+import json  data = {&quot;key&quot;: &quot;value&quot;}  with open('data.json', 'w') as jsonfile:     json.dump(data, jsonfile) 
+import json with open('data.json', 'w') as f:     json.dump(data, f)
+with open('data.txt', 'w') as outfile:     json.dump(data, outfile)
+import json  with open('file_to_load.json', 'r') as file:   data = json.load(file)
+import json  data = {}  with open('data.txt', 'w') as outfile:     json.dump(data, outfile) 

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_write_to_log_file__?
+var access = fs.createWriteStream(dir + '/node.access.log', { flags: 'a' })
+      , error = fs.createWriteStream(dir + '/node.error.log', { flags: 'a' });
+
+// redirect stdout / stderr
+proc.stdout.pipe(access);
+proc.stderr.pipe(error);

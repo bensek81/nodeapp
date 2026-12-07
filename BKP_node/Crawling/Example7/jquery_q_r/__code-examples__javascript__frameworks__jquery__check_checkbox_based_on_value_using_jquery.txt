@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__check_checkbox_based_on_value_using_jquery__?
+$.each(arrayValues, function(i, val){
+
+   $("input[value='" + val + "']").prop('checked', true);
+
+});
+__code-examples__javascript__frameworks__jquery__check_checkbox_based_on_value_using_jquery__?
+$('.myCheckbox')[0].checked = true;
+$('.myCheckbox')[0].checked = false;__code-examples__javascript__frameworks__jquery__check_checkbox_based_on_value_using_jquery__?
+var grenval = $('.green').val();
+ $('.showCheckedValue').text(redval+'&'+grenval );

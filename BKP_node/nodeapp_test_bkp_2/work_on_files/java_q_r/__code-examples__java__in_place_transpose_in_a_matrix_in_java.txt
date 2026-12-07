@@ -1,0 +1,2 @@
+__code-examples__java__in_place_transpose_in_a_matrix_in_java__?
+&nbsp;&nbsp;//Transpose a Matrix  &nbsp;&nbsp;for (int row = 0; row &lt; matrix.length; row++) {      &nbsp;&nbsp;&nbsp;for (int col = row; row &lt; matrix[row].length; col++)     { &nbsp;&nbsp;&nbsp;&nbsp;	// Swap       	int data = matrix[row][col]; &nbsp;&nbsp;&nbsp;&nbsp;	matrix[row][col] = matrix[col][row]; &nbsp;&nbsp;&nbsp;		matrix[col][row] = data; &nbsp;&nbsp;&nbsp;} &nbsp;&nbsp;   }

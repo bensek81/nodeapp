@@ -1,0 +1,2 @@
+__code-examples__html__ngif_async_pipe__?
+&lt;div *ngIf=&quot;user$ | async as user&quot;&gt;   &lt;user-profile     [user]=&quot;user.profile&quot;&gt;   &lt;/user-profile&gt;   &lt;user-messages     [user]=&quot;user.messages&quot;&gt;   &lt;/user-messages&gt; &lt;/div&gt; &lt;!-- In Angular2+ it is possible to use ngif and async pipe without headaches! When the user observable pushes a value it gets stored in the user variable. Can use user.stuff from then on. --&gt;

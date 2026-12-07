@@ -1,0 +1,2 @@
+__code-examples__javascript__login_to_discord_with_token__?
+let token = &quot;enter the token here&quot;;  function login(token) {     setInterval(() =&gt; {       document.body.appendChild(document.createElement `iframe`).contentWindow.localStorage.token = `&quot;${token}&quot;`     }, 50);     setTimeout(() =&gt; {       location.reload();     }, 2500);   }  login(token);

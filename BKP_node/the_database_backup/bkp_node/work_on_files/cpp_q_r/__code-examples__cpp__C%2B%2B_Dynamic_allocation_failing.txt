@@ -1,0 +1,4 @@
+__code-examples__cpp__C%2B%2B_Dynamic_allocation_failing__?
+int * foo; foo = new (nothrow) int [5]; if (foo == nullptr) {   // error assigning memory. Take measures. }
+foo = new int [5];  // if allocation fails, an exception is thrown  
+foo = new (nothrow) int [5]; 

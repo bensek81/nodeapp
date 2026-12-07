@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+$(this).attr('id')__code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+var myId = $(this).attr('id');
+alert( myId );__code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+//for imput field given in HTML
+
+<input type="text" id="myid" class="myclass" >
+  
+// Using ID to find value
+  
+$("#myid").val();
+
+// Using Class to find value
+
+$(".myclass").val();
+ __code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+//Get
+var bla = $('#txt_name').val();
+
+//Set
+$('#txt_name').val(bla);
+__code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+$("#textInput").val() // To get value of element textInput__code-examples__javascript__frameworks__jquery__get_value_by_id_in_jquery__?
+var str = $("#myInput"). val();

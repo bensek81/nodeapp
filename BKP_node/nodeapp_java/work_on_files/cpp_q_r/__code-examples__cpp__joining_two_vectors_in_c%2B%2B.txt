@@ -1,0 +1,2 @@
+__code-examples__cpp__joining_two_vectors_in_c%2B%2B__?
+// my linkedin : https://www.linkedin.com/in/vaalarivan-prasanna-3a07bb203/ vector&lt;int&gt; AB; AB.reserve(A.size() + B.size()); // preallocate memory AB.insert(AB.end(), A.begin(), A.end()); AB.insert(AB.end(), B.begin(), B.end()); //eg : A = {4, 1}, B = {2, 5} //after the 2 insert operations, AB = {4, 1, 2, 5}

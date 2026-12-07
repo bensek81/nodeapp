@@ -1,0 +1,2 @@
+__code-examples__cpp__Anonymous_Object_in_C%2B%2B__?
+#include &lt;iostream&gt;   using namespace std;   class A {     public: A() //   constructor       {         cout &lt;&lt; &quot;Constructor executed&quot; &lt;&lt; endl;     }~A() // Destructor        {         cout &lt;&lt; &quot;Destructor executed&quot; &lt;&lt; endl;     } }; int main() {     A(); // calling constructor     A(); // calling constructor }

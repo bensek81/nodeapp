@@ -1,0 +1,7 @@
+__code-examples__javascript__string_to_int_javascript__?
+let string = &quot;1&quot;; let num = parseInt(string); //num will equal 1 as a int
+var myInt = parseInt(&quot;10.256&quot;); //10  var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+// Method - 1 ### parseInt() ### var text = &quot;42px&quot;; var integer = parseInt(text, 10); // returns 42  // Method - 2 ### parseFloat() ### var text = &quot;3.14someRandomStuff&quot;; var pointNum = parseFloat(text); // returns 3.14  // Method - 3 ### Number() ### Number(&quot;123&quot;); // returns 123 Number(&quot;12.3&quot;); // returns 12.3 Number(&quot;3.14someRandomStuff&quot;); // returns NaN Number(&quot;42px&quot;); // returns NaN
+var text = '42px'; var integer = parseInt(text, 10); // returns 42 let myNumber = Number(&quot;5.25&quot;); //5.25
+var text = '42px'; var integer = parseInt(text, 10); // returns 42 
+var text = '3.14someRandomStuff'; var pointNum = parseFloat(text); // returns 3.14 

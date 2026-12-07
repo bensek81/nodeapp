@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_seconds_to_min_and_seconds__?
+function convert(value) {     return Math.floor(value / 60) + &quot;:&quot; + (value % 60 ? value % 60 : '00') } 

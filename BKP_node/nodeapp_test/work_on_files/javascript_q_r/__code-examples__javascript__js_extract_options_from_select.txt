@@ -1,0 +1,2 @@
+__code-examples__javascript__js_extract_options_from_select__?
+// @florinrelea const selectElementId = 'example' const htmlOptionsCollections = document.getElementById(selectElementId).options const options = Array.from(htmlOptionsCollections).map(el=&gt; el.textContent) console.log(options)

@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_run_sql_script_in_oracle__?
+sqlplus username/password@service	-- OR sqlplus / as sysdba  SQL&gt; SELECT sysdate FROM dual;  SQL&gt; @C:\Users\folder\script.sql -- OR  SQL&gt; START C:\Users\folder\script.sql
+C:\upwork\stackoverflow\bat_sql&gt;echo exit   | sqlplus -s scott/tiger@esmd  @C:\upwork\stackoverflow\bat_sql\sqltest.sql  SYSDATE -------- 24.01.19  Elapsed: 00:00:00.00  C:\upwork\stackoverflow\bat_sql&gt;pause

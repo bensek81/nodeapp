@@ -1,0 +1,4 @@
+__code-examples__python__finding_path_of_a_module_in_python__?
+from inspect import getmodule print(getmodule(os))
+import imp print(&quot;Location of Python os module sources:&quot;) print(imp.find_module('os')) print(&quot;\nLocation of Python time module sources:&quot;) print(imp.find_module('time'))
+result=[] your_module = ? for i in dir(your_module):     if type(getattr(your_module, i)).__name__ == &quot;function&quot;:         result.append(getattr(your_module, i)) print(result)

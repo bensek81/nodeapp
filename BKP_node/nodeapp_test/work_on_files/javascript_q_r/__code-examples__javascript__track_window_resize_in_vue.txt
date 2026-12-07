@@ -1,0 +1,2 @@
+__code-examples__javascript__track_window_resize_in_vue__?
+created() {   window.addEventListener(&quot;resize&quot;, this.myEventHandler); }, destroyed() {   window.removeEventListener(&quot;resize&quot;, this.myEventHandler); }, methods: {   myEventHandler(e) {     // your code for handling resize...   } }

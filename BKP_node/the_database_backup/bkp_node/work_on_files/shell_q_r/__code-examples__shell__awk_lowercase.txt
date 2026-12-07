@@ -1,0 +1,2 @@
+__code-examples__shell__awk_lowercase__?
+echo EXAMPLE | awk -F 'd' '{ print tolower($1)}' example		#Example first lowercased outputed

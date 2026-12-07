@@ -1,0 +1,40 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax_type_json__?
+$.ajax({
+    type: "POST",
+    contentType: "application/json",
+    url: 'http://localhost:16329/Hello',
+    data: { name: 'norm' },
+    dataType: "json"
+});__code-examples__javascript__frameworks__jquery__jquery_ajax_type_json__?
+$.ajax('/jquery/submitData', {
+    type: 'POST',  // http method
+    data: { myData: 'This is my data.' },  // data to submit
+  	dataType: 'json',
+    success: function (data, status, xhr) {
+        $('p').append('status: ' + status + ', data: ' + data);
+    },
+    error: function (jqXhr, textStatus, errorMessage) {
+            $('p').append('Error' + errorMessage);
+    }
+});__code-examples__javascript__frameworks__jquery__jquery_ajax_type_json__?
+$.ajax({
+  method: "POST",
+  url: "some.php",
+  dataType: "json",
+  data: {}
+}).done(json => console.log(json));
+__code-examples__javascript__frameworks__jquery__jquery_ajax_type_json__?
+        $.ajax({
+            type: "POST",
+            url: siteRoot + "api/SpaceGame/AddPlayer",
+            async: false,
+            data: JSON.stringify({ Name: playersShip.name, Credits: playersShip.credits }),
+            contentType: "application/json",
+            complete: function (data) {
+            console.log(data);
+            wait = false;
+        }
+    });__code-examples__javascript__frameworks__jquery__jquery_ajax_type_json__?
+fail: function(xhr, textStatus, errorThrown){
+	alert('request failed');
+}

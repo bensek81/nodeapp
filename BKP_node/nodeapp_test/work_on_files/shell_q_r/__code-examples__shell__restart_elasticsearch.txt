@@ -1,0 +1,4 @@
+__code-examples__shell__restart_elasticsearch__?
+sudo service elasticsearch.service status -l     sudo service elasticsearch.service restart  Restart Elasticsearch services ^^ 
+sudo systemctl restart elasticsearch
+#!/bin/sh  RESTART=&quot;/etc/init.d/elasticsearch restart&quot; SERVICE=&quot;elasticsearch&quot; LOGFILE=&quot;/var/log/elasticRestart.log&quot;  ps -ef | grep elastic | grep -v grep &gt; /dev/null if [ $? -eq 0 ] then         /etc/init.d/elasticsearch restart &gt;&gt; /var/log/elasticRestart.log         echo &quot;Elasticsearch relaunched at $(date)&quot; &gt;&gt; /var/log/elasticRestart.log else         echo &quot;Elasticsearch is running $(date)&quot; &gt;&gt; /var/log/elasticRestart.log fi

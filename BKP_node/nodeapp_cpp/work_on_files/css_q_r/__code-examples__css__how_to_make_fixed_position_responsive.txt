@@ -1,0 +1,2 @@
+__code-examples__css__how_to_make_fixed_position_responsive__?
+.responsive-div {     position: fixed;     width: 70vw; // vw being viewport-width, so 70% of the width of the viewport     height: 50vh; // vh being viewport-height, so 50% of the height of the viewport     /*works well for SVG's specifically*/ }

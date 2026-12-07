@@ -1,0 +1,3 @@
+__code-examples__php__update_query_wordpress__?
+global $wpdb; $dbData = array(); $dbData['last_login_time'] = time();  $wpdb-&gt;update('table_name', $dbData, array('user_id' =&gt; 1));
+$execut= $wpdb-&gt;query( $wpdb-&gt;prepare( &quot;UPDATE $wpdb-&gt;users SET user_nicename = %d WHERE ID = %s&quot;, &quot;Harde_Bande&quot;, 546 ) ); var_dump($execut); 

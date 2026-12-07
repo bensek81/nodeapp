@@ -1,0 +1,2 @@
+__code-examples__php__wp_custom_rest_endpoint__?
+&lt;?php add_action( 'rest_api_init', function () { &nbsp;&nbsp;register_rest_route( 'myplugin/v1', '/author/(?P&lt;id&gt;\d+)', array( &nbsp;&nbsp;&nbsp;&nbsp;'methods' =&gt; 'GET', &nbsp;&nbsp;&nbsp;&nbsp;'callback' =&gt; 'my_awesome_func', &nbsp;&nbsp;) ); } ); 

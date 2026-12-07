@@ -1,0 +1,3 @@
+__code-examples__php__yii1_set_flash__?
+&lt;?php if(Yii::app()-&gt;user-&gt;hasFlash('contact')): ?&gt;  &lt;div class=&quot;flash-success&quot;&gt; 	&lt;?php echo Yii::app()-&gt;user-&gt;getFlash('contact'); ?&gt; &lt;/div&gt;  &lt;?php endif; ?&gt;  
+Yii::app()-&gt;user-&gt;setFlash('contact','Thank you for contacting us. We will respond to you as soon as possible.'); 

@@ -1,0 +1,5 @@
+__code-examples__css__need_short_long_paragraph_css__?
+//Truncate text overflow  .element { 	white-space: nowrap;   	overflow: hidden;   	text-overflow: ellipsis; }
+.text-ellipsis{   display: block;   width: 100%;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+.element{    text-overflow: ellipsis;    /* Required for text-overflow to do anything */   white-space: nowrap;   overflow: hidden; } 
+//Line Clampin&rsquo; (Truncating Multiple Line Text) .paragraph {   display: -webkit-box;   -webkit-line-clamp: 3;   -webkit-box-orient: vertical;    text-overflow: ellipsis;    overflow: hidden; }

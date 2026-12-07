@@ -1,0 +1,10 @@
+1397
+
+Fri Oct 15 2021 11:22:16 GMT+0100 (GMT+01:00)
+
+ python demo math abs
+
+x = abs(-7.25)
+
+print(x)
+

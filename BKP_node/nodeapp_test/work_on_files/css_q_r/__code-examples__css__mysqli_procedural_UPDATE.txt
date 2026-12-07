@@ -1,0 +1,2 @@
+__code-examples__css__mysqli_procedural_UPDATE__?
+if ($db-&gt;query(&quot;UPDATE contact SET lastname='Doe' WHERE id=2&quot;) === TRUE) {   echo &quot;Record updated successfully&quot;; } else {   echo &quot;Error updating record&quot;; }

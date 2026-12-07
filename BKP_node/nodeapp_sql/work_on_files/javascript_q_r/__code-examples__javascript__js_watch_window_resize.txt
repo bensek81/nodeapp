@@ -1,0 +1,3 @@
+__code-examples__javascript__js_watch_window_resize__?
+window.addEventListener('resize', updateDevice)
+function resizedw(){     // Haven't resized in 100ms! }  var doit; window.onresize = function(){   clearTimeout(doit);   doit = setTimeout(resizedw, 100); }; 

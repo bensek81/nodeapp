@@ -1,0 +1,6 @@
+__code-examples__javascript__count_occurrences_of_character_in_string_javascript__?
+function count(str, find) {     return (str.split(find)).length - 1; }  count(&quot;Good&quot;, &quot;o&quot;); // 2
+var temp = &quot;This is a string.&quot;; var count = (temp.match(/is/g) || []).length; console.log(count);  Output: 2  Explaination : The g in the regular expression (short for global) says to search the whole string rather than just find the first occurrence. This matches 'is' twice.
+function countOccurences(string, word) {     return string.split(word).length - 1;  }  var text=&quot;We went down to the stall, then down to the river.&quot;;   var count=countOccurences(text,&quot;down&quot;); // 2
+function count (string) {     var count = {};   string.split('').forEach(function(s) {      count[s] ? count[s]++ : count[s] = 1;   });   return count; }
+ const recorrences = ['a', 'b', 'c', 'a', 'b','a']                 .map(i =&gt; !!~i.indexOf('a'))                 .filter(i =&gt; i)                 .length; console.log(`recorrences ${recorrences}`)  //recorrences 3

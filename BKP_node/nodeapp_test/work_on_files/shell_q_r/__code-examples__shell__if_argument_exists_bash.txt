@@ -1,0 +1,2 @@
+__code-examples__shell__if_argument_exists_bash__?
+if [ -z &quot;$1&quot; ]   then     echo &quot;No argument supplied&quot; fi  if [&quot;$1&quot; ]   then     echo &quot;Argument supplied is: &quot;$1 fi 

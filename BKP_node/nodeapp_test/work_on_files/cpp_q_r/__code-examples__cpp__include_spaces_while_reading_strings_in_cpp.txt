@@ -1,0 +1,2 @@
+__code-examples__cpp__include_spaces_while_reading_strings_in_cpp__?
+Using getline() will help you. Example:   int main() {    std::string name, title;     std::cout &lt;&lt; &quot;Enter your name: &quot;; //Name: Robert De Niro    std::getline(std::cin, name);     std::cout &lt;&lt; &quot;Enter your favourite movie: &quot;; // title: The Irishman    std::getline(std::cin, title);     std::cout &lt;&lt; name &lt;&lt; &quot;'s favourite movie is &quot; &lt;&lt; title; } 

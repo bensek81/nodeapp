@@ -1,0 +1,2 @@
+__code-examples__python__filter_list_with_python__?
+scores = [70, 60, 80, 90, 50] filtered = filter(lambda score: score &gt;= 70, scores)  print(list(filtered))  # Output: [70, 80, 90]

@@ -1,0 +1,6 @@
+__code-examples__shell__pip3_uninstall_all__?
+pip3 freeze | xargs pip3 uninstall -y
+pip freeze &gt; requirements.txt pip uninstall -r requirements.txt
+#Write all modules to a txt file pip freeze &gt; requirements.txt  #Now to remove one by one: pip uninstall -r requirements.txt  #If we want to remove all at once then: pip uninstall -r requirements.txt -y
+pip freeze | xargs pip uninstall -y 
+type &quot;pip freeze&quot; to get list of all installed packages. Copy all the names into a text file name it pkg.txt then type the following &quot;pip uninstall -r pkg.txt&quot; you will be asked to proceed type &quot;y&quot; and enter

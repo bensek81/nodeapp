@@ -1,0 +1,2 @@
+__code-examples__python__filter_with_different_operator_in_django__?
+from myapp.models import Entry from django.db.models import Q  Entry.objects.filter(~Q(id=3))  #will return all entries except the one(s) with 3 as their ID

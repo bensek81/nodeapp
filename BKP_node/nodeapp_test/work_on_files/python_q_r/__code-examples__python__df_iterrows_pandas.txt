@@ -1,0 +1,4 @@
+__code-examples__python__df_iterrows_pandas__?
+for index, row in df.iterrows():     print(row['c1'], row['c2'])  Output:     10 100    11 110    12 120
+import pandas as pd import numpy as np  df = pd.DataFrame({'c1': [10, 11, 12], 'c2': [100, 110, 120]})  for index, row in df.iterrows():     print(row['c1'], row['c2'])
+&gt;&gt;&gt; df = pd.DataFrame([[1, 1.5]], columns=['int', 'float']) &gt;&gt;&gt; row = next(df.iterrows())[1] &gt;&gt;&gt; row int      1.0 float    1.5 Name: 0, dtype: float64 &gt;&gt;&gt; print(row['int'].dtype) float64 &gt;&gt;&gt; print(df['int'].dtype) int64 

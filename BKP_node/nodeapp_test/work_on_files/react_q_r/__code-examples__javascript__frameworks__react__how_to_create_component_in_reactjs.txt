@@ -1,0 +1,48 @@
+__code-examples__javascript__frameworks__react__how_to_create_component_in_reactjs__?
+class MyComponent extends React.Component{
+    constructor(props){
+        super(props);
+    };
+    render(){
+        return(
+            <div>
+              <h1>
+              	My First React Component!
+              </h1>
+            </div>
+        );
+    }
+};
+__code-examples__javascript__frameworks__react__how_to_create_component_in_reactjs__?
+class Car extends React.Component {
+  render() {
+    return <h2>Hi, I am a Car!</h2>;
+  }
+}__code-examples__javascript__frameworks__react__how_to_create_component_in_reactjs__?
+// This is a fancy react component, For Demo purposes
+const SiteIntroduction = () => {
+  return (
+    <React.Fragment>
+      <section>
+        <header>
+          <h1>Component Header </h1>
+        </header>
+
+        <main>
+          <p>
+            This is a paragraph for my Entire Component that i am using in the
+            application
+          </p>
+        </main>
+
+        <footer>
+          <p>This is the Entire Footer for The React Component Application</p>
+        </footer>
+      </section>
+    </React.Fragment>
+  );
+};
+
+ReactDOM.render(<SiteIntroduction />, document.getElementById("root"));
+__code-examples__javascript__frameworks__react__how_to_create_component_in_reactjs__?
+const element = <div />;

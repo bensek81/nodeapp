@@ -1,0 +1,3 @@
+__code-examples__php__laravel_collection_count__?
+$collection = collect([1, 2, 3, 4]);  $filtered = $collection-&gt;filter(function ($value, $key) {     return $value &gt; 2; });  $filtered-&gt;all();  // [3, 4]
+$collection = collect([1, 2, 3, 4]);  $collection-&gt;count();  // 4

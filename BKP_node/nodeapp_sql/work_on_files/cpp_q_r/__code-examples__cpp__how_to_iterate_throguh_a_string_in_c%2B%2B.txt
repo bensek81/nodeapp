@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_iterate_throguh_a_string_in_c%2B%2B__?
+void print(const std::string &amp;s) { &nbsp;&nbsp;&nbsp;&nbsp;for (std::string::size_type i = 0; i &lt; s.size(); i++) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;std::cout &lt;&lt; s[i] &lt;&lt; ' '; &nbsp;&nbsp;&nbsp;&nbsp;} } 

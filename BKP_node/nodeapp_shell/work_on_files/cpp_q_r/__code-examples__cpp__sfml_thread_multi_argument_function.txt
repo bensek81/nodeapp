@@ -1,0 +1,2 @@
+__code-examples__cpp__sfml_thread_multi_argument_function__?
+// with std::bind void func(std::string, int, double) { }  sf::Thread thread(std::bind(&amp;func, &quot;hello&quot;, 24, 0.5)); 

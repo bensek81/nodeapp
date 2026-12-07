@@ -1,0 +1,7 @@
+__code-examples__cpp__class_cpp__?
+class Object { public: 	int var; 	void setVar(int n) { 		var = n; 	} 	int getNum() { 		return var; 	} };  int main() { 	Object obj; 	obj.setVar(13); 	std::cout &lt;&lt; obj.getNum() &lt;&lt; std::endl; 	return 0; }
+class Rectangle  { 	int width, height; public: 	void set_values (int,int);     int area() {return width*height;} };  void Rectangle::set_values (int x, int y) { 	width = x; 	height = y; }
+class Exemple {   private:   	/* data */   public:   	Exemple(); //Constructor   	~Exemple(); //Destructor };
+class Rectangle {     int width, height;   public:     void set_values (int,int);     int area (void); } rect;
+class Name {   private:   	int data;      public:        // Constructor   	Name() { 		// Code           }   	int id;   	void fun1(int a) {         // Some instructions here      }  	  }
+class SampleClass {     int a; public:     SampleClass(int v)     {         a=v;     }     int RetVal()     {         return a;     } };

@@ -1,0 +1,2 @@
+__code-examples__cpp__gcd_recursion_c%2B%2B__?
+int gcd(int a, int b){    if(b==0)       return a;     return gcd(b, a % b); }

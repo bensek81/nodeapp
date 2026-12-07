@@ -1,0 +1,2 @@
+__code-examples__javascript__electron_didn%27t_know_require__?
+app.on('ready', () =&gt; {     mainWindow = new BrowserWindow({         webPreferences: {             nodeIntegration: true         }     }); });

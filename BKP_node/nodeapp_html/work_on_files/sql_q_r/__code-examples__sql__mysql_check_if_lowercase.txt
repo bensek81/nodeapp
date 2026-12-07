@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_check_if_lowercase__?
+-- will detect all names that are not in uppercase SELECT      name, UPPER(name)  FROM table  WHERE      BINARY name &lt;&gt; BINARY UPPER(name) ;  -- will detect all names that are not in lowrcase SELECT      name, UPPER(name)  FROM table  WHERE      BINARY name &lt;&gt; BINARY LOWER(name) ;

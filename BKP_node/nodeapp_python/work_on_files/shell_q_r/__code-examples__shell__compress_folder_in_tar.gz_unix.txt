@@ -1,0 +1,2 @@
+__code-examples__shell__compress_folder_in_tar.gz_unix__?
+#Compress a folder in tar.gz format tar -zcvf final_archive.tar.gz folder_to_compress/  #Multicore compression using pigz (can be installed with: conda install -c anaconda pigz) tar cf - ./folder_to_compress/ | pigz -9 -p NPROC &gt; final_archive.tar.gz

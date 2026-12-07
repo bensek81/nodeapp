@@ -1,0 +1,2 @@
+__code-examples__java__java_get_excectuon_time__?
+long startTime = System.nanoTime(); methodToTime(); long endTime = System.nanoTime();  long duration = (endTime - startTime);  //divide by 1000000 to get milliseconds.

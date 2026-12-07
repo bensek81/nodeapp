@@ -1,0 +1,22 @@
+971
+
+Thu Oct 14 2021 20:42:23 GMT+0100 (GMT+01:00)
+
+ frameworks  nodejs  update node js mac to latest version
+
+sudo npm cache clean - f
+sudo npm install - g n
+sudo n stable / lts brew update
+brew upgrade node // Fix node not found first	
+sudo chown - R `whoami`: admin / usr / local / include / node
+sudo chown - R `whoami`: admin / usr / local / bin
+sudo chown - R `whoami`: admin / usr / local / share
+sudo chown - R `whoami`: admin / usr / local / lib / dtrace
+
+brew link--overwrite node
+
+// Then: 
+sudo npm cache clean - f
+sudo npm install - g n
+sudo n stable / lts
+

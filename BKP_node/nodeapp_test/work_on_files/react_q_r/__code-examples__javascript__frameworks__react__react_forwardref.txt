@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__react_forwardref__?
+const FancyButton = React.forwardRef((props, ref) => (
+  <button ref={ref} className="FancyButton">
+    {props.children}
+  </button>
+));
+
+// You can now get a ref directly to the DOM button:
+const ref = React.createRef();
+<FancyButton ref={ref}>Click me!</FancyButton>;__code-examples__javascript__frameworks__react__react_forwardref__?
+<Component {...props} ref={ref} />__code-examples__javascript__frameworks__react__react_forwardref__?
+import {useRef} from 'react';
+
+// hten define the ref
+const inputRef = useRef(null);
+
+// then use it in the tag
+<section ref={inputRef} >...</section>

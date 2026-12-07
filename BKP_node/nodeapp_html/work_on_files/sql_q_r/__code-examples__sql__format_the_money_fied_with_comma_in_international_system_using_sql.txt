@@ -1,0 +1,2 @@
+__code-examples__sql__format_the_money_fied_with_comma_in_international_system_using_sql__?
+select FORMAT(123456789,'#,#.00')  --&gt; 123,456,789.75  select FORMAT(1500350.75, 'c','en-au')

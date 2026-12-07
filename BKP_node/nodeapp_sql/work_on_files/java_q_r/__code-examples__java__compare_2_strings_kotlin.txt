@@ -1,0 +1,3 @@
+__code-examples__java__compare_2_strings_kotlin__?
+string1 == string2 //returns true if they are equal and false if they are not
+val hello = &quot;Hello&quot;     val world = &quot;World&quot;      // equals() returns true or false     val equals = hello.equals(world)      // compareTo() will return 0 if true     // Any non zero value is false     val compare = hello.compareTo(world)

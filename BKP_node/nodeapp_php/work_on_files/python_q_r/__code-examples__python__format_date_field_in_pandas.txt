@@ -1,0 +1,3 @@
+__code-examples__python__format_date_field_in_pandas__?
+df['date'] = pd.to_datetime(df[&quot;date&quot;].dt.strftime('%Y-%m')) 
+formatted_df = df[&quot;Date&quot;].dt.strftime(&quot;%m/%d/%y&quot;)

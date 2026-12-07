@@ -1,0 +1,2 @@
+__code-examples__python__pandas_scientific_notation__?
+In [25]: pd.set_option('display.float_format', lambda x: '%.3f' % x)  In [28]: Series(np.random.randn(3))*1000000000 Out[28]:  0    -757322420.605 1   -1436160588.997 2   -1235116117.064 dtype: float64 

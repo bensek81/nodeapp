@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__activate_an_event_on_press_escape_button_in_jquery__?
+// You can use $.Event() to create an Event object containing a keydown event with the keyCode of 27 (which should be Esc) like:
+
+var esc = $.Event("keydown", { keyCode: 27 });
+$("body").trigger(esc); // change body to the element where you'd like to execute the escape key press.

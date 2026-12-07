@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_supprimer_%C3%A9l%C3%A9ment_tableau__?
+document.getElementById(&quot;myTable&quot;).deleteRow(0); 		// First row document.getElementById(&quot;myTable&quot;).deleteRow(-1);		// Last row   function deleteRow(r) {   var i = r.parentNode.parentNode.rowIndex;   document.getElementById(&quot;myTable&quot;).deleteRow(i); }

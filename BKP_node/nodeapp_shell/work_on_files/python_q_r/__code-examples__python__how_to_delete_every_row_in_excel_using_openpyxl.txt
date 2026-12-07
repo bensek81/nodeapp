@@ -1,0 +1,2 @@
+__code-examples__python__how_to_delete_every_row_in_excel_using_openpyxl__?
+import openpyxl as xl wb = xl.load_workbook() ws = wb.active ws.delete_rows(firstrow, numberofrows) #for multiple row deletion ws.delete_rows(1, ws.max_row+1) # for entire sheet ws.delete_rows(rownum) #for single row

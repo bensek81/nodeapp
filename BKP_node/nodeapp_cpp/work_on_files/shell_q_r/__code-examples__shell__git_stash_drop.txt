@@ -1,0 +1,7 @@
+__code-examples__shell__git_stash_drop__?
+# if you don't need a particular stash, use git stash drop &lt;stash_id&gt; git stash drop stash@{0}  # to show all stash, use this: git stash list
+git stash clear
+git stash show -p stash@{1}
+git stash clear // to clear the whole list
+git stash drop stash@{index}   // here index will be shown after getting stash list.
+git stash drop 0

@@ -1,0 +1,5 @@
+__code-examples__php__php_file_exist__?
+&lt;?php $filename&nbsp;=&nbsp;'/path/to/foo.txt';  if&nbsp;(file_exists($filename))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;file&nbsp;$filename&nbsp;exists&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;file&nbsp;$filename&nbsp;does&nbsp;not&nbsp;exist&quot;; } ?&gt;
+if (!file_exists('http://mysite.com/images/thumbnail_1286954822.jpg')) {    $filefound = '0';                          }
+if (file_exists($filePath)) {   // todo acction }
+file_exists ( string $filename ) : bool

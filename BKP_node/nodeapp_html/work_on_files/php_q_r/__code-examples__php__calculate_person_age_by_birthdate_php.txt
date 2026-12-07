@@ -1,0 +1,2 @@
+__code-examples__php__calculate_person_age_by_birthdate_php__?
+ public function getAge($date)     {                  $dob = new DateTime($date);                  $now = new DateTime();                   $difference = $now-&gt;diff($dob);                   $age = $difference-&gt;y;                   return  $age;     }

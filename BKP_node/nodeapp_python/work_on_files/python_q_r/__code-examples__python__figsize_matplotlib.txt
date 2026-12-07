@@ -1,0 +1,7 @@
+__code-examples__python__figsize_matplotlib__?
+plt.figure(figsize=(20,10))
+plt.plot([1, 2, 3], label='Inline label') plt.legend(loc=1, prop={'size': 16})  
+    plt.figure(figsize=(20,8))
+# figsize is an optional parameter in matplotlib.pyplot library's .figure() function # it defaults to = None # syntax: # 	figsize=(width, height) #		- each integer much be a float  import matplotlib.pyplot as plt  figure = plt.figure(figsize = (10,5));
+plt.figure(figsize=(14,7))
+import matplotlib.pyplot as plt df.plot(figsize=(12,15))

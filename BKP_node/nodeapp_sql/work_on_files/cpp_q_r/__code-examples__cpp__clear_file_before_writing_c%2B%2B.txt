@@ -1,0 +1,2 @@
+__code-examples__cpp__clear_file_before_writing_c%2B%2B__?
+std::ofstream ofs; ofs.open(&quot;test.txt&quot;, std::ofstream::out | std::ofstream::trunc); ofs.close();

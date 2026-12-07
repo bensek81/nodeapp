@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react_native_navigation_header_Right__?
+screenOptions={({route, navigation}) => ({ // transform screenOptions to a function
+   headerRight: () => (
+      <Button
+        onPress={() => navigation.navigate('Home'); 
+      />
+    )
+  })}

@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__apply_back_button_to_a_react_component__?
+import { useHistory } from "react-router-dom";
+
+export const Item = () => {
+    let history = useHistory();
+    return (
+        <>
+          <button onClick={() => history.goBack()}>Back</button>
+        </>
+    );
+};
+__code-examples__javascript__frameworks__react__apply_back_button_to_a_react_component__?
+const BrowserHistory = require('react-router/lib/BrowserHistory').default;
+
+const App = React.createClass({
+    render: () => {
+        return (
+            <div><button onClick={BrowserHistory.goBack}>Go Back</button></div>
+        );
+    }
+});
+
+React.render((
+    <Router history={BrowserHistory}>
+        <Route path="/" component={App} />
+    </Router>
+), document.body);

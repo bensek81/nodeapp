@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_xlswriter_for_pandas__?
+pip install xlsxwriter  import pandas as pd writer = pd.ExcelWriter(&lt;filepath&gt;, engine='xlsxwriter')

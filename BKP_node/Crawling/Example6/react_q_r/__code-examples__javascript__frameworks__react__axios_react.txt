@@ -1,0 +1,52 @@
+__code-examples__javascript__frameworks__react__axios_react__?
+import axios from "axios";__code-examples__javascript__frameworks__react__axios_react__?
+import React from 'react';
+
+import axios from 'axios';
+
+export default class PersonList extends React.Component {
+  state = {
+    persons: []
+  }
+
+  componentDidMount() {
+    axios.get(`https://jsonplaceholder.typicode.com/users`)
+      .then(res => {
+        const persons = res.data;
+        this.setState({ persons });
+      })
+  }
+
+  render() {
+    return (
+      <ul>
+        { this.state.persons.map(person => <li>{person.name}</li>)}
+      </ul>
+    )
+  }
+}
+__code-examples__javascript__frameworks__react__axios_react__?
+$ npm install react-axios__code-examples__javascript__frameworks__react__axios_react__?
+// Send a POST request
+axios({
+  method: 'post',
+  url: '/user/12345',
+  data: {
+    firstName: 'Fred',
+    lastName: 'Flintstone'
+  }
+});__code-examples__javascript__frameworks__react__axios_react__?
+const req = async () => {
+  const response = await axios.get('https://dog.ceo/api/breeds/list/all')
+  console.log(response)
+}
+req() // Calling this will make a get request and log the response.__code-examples__javascript__frameworks__react__axios_react__?
+// GET request for remote image
+axios({
+  method: 'get',
+  url: 'http://bit.ly/2mTM3nY',
+  responseType: 'stream'
+})
+  .then(function(response) {
+  response.data.pipe(fs.createWriteStream('ada_lovelace.jpg'))
+});

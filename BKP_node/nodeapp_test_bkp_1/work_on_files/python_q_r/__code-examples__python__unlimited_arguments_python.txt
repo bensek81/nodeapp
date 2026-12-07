@@ -1,0 +1,5 @@
+__code-examples__python__unlimited_arguments_python__?
+def add(*args):		# *args takes multiple inputs   return sum(args)   print(add(1,2,3,4,5))    # prints 15 print(add(10, 20, 30))	 # prints 60
+def calculate(n, **kwargs):   print(n + kwargs['add'])   print(n * kwargs['multiply'])   calculate(3, add=4, multiply=5)
+&gt;&gt;&gt; def argsKwargs(*args, **kwargs): ...     print(args) ...     print(kwargs) ...  &gt;&gt;&gt; argsKwargs('1', 1, 'slgotting.com', upvote='yes', is_true=True, test=1, sufficient_example=True) ('1', 1, 'slgotting.com') {'upvote': 'yes', 'is_true': True, 'test': 1, 'sufficient_example': True}
+def multiply(*args):     z = 1     for num in args:         z *= num     print(z)  multiply(4, 5) multiply(10, 9) multiply(2, 3, 4) multiply(3, 5, 10, 6)

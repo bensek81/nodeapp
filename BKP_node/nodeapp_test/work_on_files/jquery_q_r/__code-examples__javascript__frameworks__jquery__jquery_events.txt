@@ -1,0 +1,60 @@
+__code-examples__javascript__frameworks__jquery__jquery_events__?
+$('#selector').on('click',function(){
+    //Your code here
+});                  __code-examples__javascript__frameworks__jquery__jquery_events__?
+$( "#dataTable tbody tr" ).on( "click", function() {
+  console.log( $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__jquery_events__?
+// There are quite a few abstracted versions of the following
+$('element').on('event', function() {
+	// Do something
+});
+
+// Where 'event' is something such as 'click', 'hover' etc
+
+// They are abstracted as seen below
+$('element').click(function(){
+	// Do something
+});
+$('element').hover(function(){
+	// Do something
+});
+
+// etc...__code-examples__javascript__frameworks__jquery__jquery_events__?
+$(document).on("click","#test-element",function() {});__code-examples__javascript__frameworks__jquery__jquery_events__?
+.click() //on click event
+
+.dblclick() // on double click
+
+.focus(), .focusin(), .focusout()
+
+.hover()
+
+.keydown(), .keyup(), .keypress()
+
+.mousedown(), .mouseup()
+
+.mousemove() 
+
+.ready() // after page is completly loaded__code-examples__javascript__frameworks__jquery__jquery_events__?
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("p").click(function(){
+    $(this).hide();
+  });
+});
+</script>
+</head>
+<body>
+
+<p>If you click on me, I will disappear.</p>
+<p>Click me away!</p>
+<p>Click me too!</p>
+
+</body>
+</html>

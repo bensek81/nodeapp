@@ -1,0 +1,3 @@
+__code-examples__java__camel_java__?
+Apache Camel is a rule-based routing and mediation engine which provides a Java object based implementation of the Enterprise Integration
+import java.util.Arrays;  class Solution {   public static String camelCase(String input) {     return input.replaceAll(&quot;([A-Z])&quot;, &quot; $1&quot;);   } }

@@ -1,0 +1,2 @@
+__code-examples__shell__random_string_linux__?
+tr -dc A-Za-z0-9 &lt;/dev/urandom | head -c 64 &gt; random_text.txt

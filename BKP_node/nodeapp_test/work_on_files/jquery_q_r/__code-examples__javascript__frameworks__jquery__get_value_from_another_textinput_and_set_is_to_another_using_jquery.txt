@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__get_value_from_another_textinput_and_set_is_to_another_using_jquery__?
+// If you have input value for hours and for the money(which is readonly) them this works
+$("#hours").change(function(){
+  let times = $('#hours').val();
+  $('#amount').val(20000 * times);
+});

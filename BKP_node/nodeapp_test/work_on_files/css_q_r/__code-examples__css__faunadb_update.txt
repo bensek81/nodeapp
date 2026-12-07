@@ -1,0 +1,3 @@
+__code-examples__css__faunadb_update__?
+client.query(   q.Update(     q.Ref(q.Collection('spells'), '181388642581742080'),     {       data: {         name: 'Mountain\'s Thunder',         cost: null,       },     },   ) ) .then((ret) =&gt; console.log(ret))
+Update( ref, param_object )

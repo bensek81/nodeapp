@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_bodyparser_form_data__?
+var bodyParser = require('body-parser');
+var multer = require('multer');
+var forms = multer();
+
+// apply them
+
+app.use(bodyParser.json());
+app.use(forms.array()); 
+app.use(bodyParser.urlencoded({ extended: true }));
+
+// how to use
+
+router.post('/', function(req, res) {
+    console.log(req.body);
+    console.log('received the widget request');
+});
+const express = require('express')
+const app = express()
+
+app.use(express.urlencoded())

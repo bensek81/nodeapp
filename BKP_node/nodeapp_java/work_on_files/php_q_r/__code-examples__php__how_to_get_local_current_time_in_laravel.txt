@@ -1,0 +1,2 @@
+__code-examples__php__how_to_get_local_current_time_in_laravel__?
+$dt = new DateTime($posts-&gt;updated_at); $tz = new DateTimeZone('Asia/Kolkata'); // or whatever zone you're after  $dt-&gt;setTimezone($tz); echo $dt-&gt;format('Y-m-d H:i:s'); 

@@ -1,0 +1,2 @@
+__code-examples__sql__instantiate_a_map_with_soql__?
+Map&lt;ID, Contact&gt; m = new Map&lt;ID, Contact&gt;([SELECT Id, LastName FROM Contact]);

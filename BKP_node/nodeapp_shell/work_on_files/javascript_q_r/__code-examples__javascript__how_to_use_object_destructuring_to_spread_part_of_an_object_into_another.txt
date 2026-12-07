@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_use_object_destructuring_to_spread_part_of_an_object_into_another__?
+// Rest operator on Arrays; // It's usually shown as ...rest // but you can name this what you like // Think of it as &quot;get the ...rest of the array&quot; const [q, r, ...callThisAnythingYouWant] = [1, 2, 3, 4, 5, 6, 7, 8];  console.log(q, r); // 1 2 console.log(callThisAnythingYouWant); // [ 3, 4, 5, 6, 7, 8 ] 
+how to use object destructuring to spread part of an object into another

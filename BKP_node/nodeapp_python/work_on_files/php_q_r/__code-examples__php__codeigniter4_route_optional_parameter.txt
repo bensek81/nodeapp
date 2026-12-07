@@ -1,0 +1,3 @@
+__code-examples__php__codeigniter4_route_optional_parameter__?
+$routes-&gt;get('logout', 'Login::logout') $routes-&gt;get('logout/(:any)', 'Login::logout/$1') $routes-&gt;get('logout/(:any)/(:any)', 'Login::logout/$1/$2') $routes-&gt;get('logout/(:any)/(:any)/(:any)', 'Login::logout/$1/$2/$3') $routes-&gt;get('logout/(:any)/(:any)/(:any)/(:any)', 'Login::logout/$1/$2/$3/$4') $routes-&gt;get('logout/(:any)/(:any)/(:any)/(:any)/(:any)', 'Login::logout/$1/$2/$3/$4/$5') 
+$routes-&gt;get('logout/(:any)', 'Login::logout/$1'); $routes-&gt;get('logout', 'Login::logout');   public function logout($param1 = null, $param2 = null, $param3 = null) {     var_dump($param1, $param2, $param3); exit; }

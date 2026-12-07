@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__HOC_react_snippet__?
+import React from 'react';
+
+const HOC = (oldComponent, data) => {
+    return class extends React.Component{
+        render(){
+            return (
+                <>
+                    Hello HOC <oldComponent/>
+                </>
+            )
+        }
+    }
+}
+
+export default HOC;

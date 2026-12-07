@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__detect_if_user_is_online_react__?
+render(){
+var input = navigator.onLine ? <YOUR_FORM_COMPONENT> : null;
+    return(
+    <div>
+        {input}
+    </div>
+    )    
+}

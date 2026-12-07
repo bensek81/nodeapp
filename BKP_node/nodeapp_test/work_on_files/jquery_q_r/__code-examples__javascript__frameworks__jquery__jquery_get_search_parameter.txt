@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_search_parameter__?
+$.urlParam = function (name) {
+    var results = new RegExp('[\?&]' + name + '=([^&#]*)')
+                      .exec(window.location.search);
+
+    return (results !== null) ? results[1] || 0 : false;
+}
+
+console.log($.urlParam('action')); //edit

@@ -1,0 +1,4 @@
+__code-examples__shell__full_path_of_file_linux__?
+readlink -f file.txt
+readlink -f file.txt #file readlink -f Downloads #folder
+ls | xargs readlink -f 

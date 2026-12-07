@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_count_number_of_columns_in_a_table_in_sql_server__?
+-- Oracle SELECT count(*) FROM ALL_TAB_COLUMNS WHERE OWNER='owner_name'  	AND TABLE_NAME = 'table_name'; -- SQL Server / MySQL SELECT count(*) FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = 'schema_name'  	AND TABLE_NAME = 'table_name';

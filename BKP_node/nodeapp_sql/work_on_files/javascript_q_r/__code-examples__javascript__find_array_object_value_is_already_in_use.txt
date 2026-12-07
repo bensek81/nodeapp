@@ -1,0 +1,2 @@
+__code-examples__javascript__find_array_object_value_is_already_in_use__?
+function add(name) {     var id = arr.length + 1;                     if (arr.filter(item=&gt; item.username == name).length == 0){             arr.push({ id: id, username: name });         } } 

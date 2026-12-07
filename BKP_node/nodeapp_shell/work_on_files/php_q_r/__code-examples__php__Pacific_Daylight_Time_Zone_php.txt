@@ -1,0 +1,2 @@
+__code-examples__php__Pacific_Daylight_Time_Zone_php__?
+date_default_timezone_set('America/Los_Angeles'); // or wherever you are  $time = time();  if ($time &gt;= strtotime(&quot;Second Sunday March 0&quot;)  &amp;&amp; $time &lt; strtotime(&quot;First Sunday November 0&quot;))  {      echo date('m/d/y h:i a', $time);  } else {      echo date('m/d/y h:i a', $time);  }

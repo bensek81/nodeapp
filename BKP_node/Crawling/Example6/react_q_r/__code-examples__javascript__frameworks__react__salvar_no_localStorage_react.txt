@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__salvar_no_localStorage_react__?
+    const list = JSON.parse(localStorage.getItem("cart"))
+    list.push(product);
+    localStorage.setItem("cart", JSON.stringify(list));

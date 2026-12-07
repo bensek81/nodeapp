@@ -1,0 +1,3 @@
+__code-examples__javascript__add_props_to_jsx_element__?
+function AddExtraProps(Component, extraProps) {     return &lt;Component.type {...Component.props} {...extraProps} /&gt;; } 
+var clonedElementWithMoreProps = React.cloneElement(     this.mainContent,      { anotherMessage: &quot;nice to meet ya!&quot; } ); // now render the new cloned element? //Deep Copy 

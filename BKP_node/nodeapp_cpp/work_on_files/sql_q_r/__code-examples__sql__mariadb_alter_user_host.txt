@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb_alter_user_host__?
+UPDATE mysql.user SET Host='%' WHERE Host='localhost' AND User='username'; FLUSH PRIVILEGES;

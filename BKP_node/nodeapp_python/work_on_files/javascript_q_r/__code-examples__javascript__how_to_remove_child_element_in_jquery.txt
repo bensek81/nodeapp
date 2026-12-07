@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_remove_child_element_in_jquery__?
+//for remove the child in jquery you can use the below code $(&quot;.parent&quot;).empty();
+//for remove the child in jquery you can use the below code $(&quot;selectorname&quot;).empty();
+.remove(&quot;#elemnt_id .elemnt_class&quot;);
+$('#record_nav ul li').on('click', function(e){       $('#record_nav ul li.selected').removeClass('selected');       $(this).addClass('selected');       $('.content').hide();       var id = $(this).data('target');       $(id).show();   });

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_replace_character_in_string_in_all_records__?
+UPDATE employees  SET      phone_number = REPLACE(phone_number, '.', '-');

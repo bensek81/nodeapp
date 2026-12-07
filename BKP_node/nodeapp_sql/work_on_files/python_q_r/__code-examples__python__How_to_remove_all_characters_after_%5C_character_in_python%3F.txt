@@ -1,0 +1,6 @@
+__code-examples__python__How_to_remove_all_characters_after_%5C_character_in_python%3F__?
+s = 'abc12321cba'  print(s.replace('a', '')) 
+Use str. split() to remove everything after a character in a string a_string = &quot;ab-cd&quot; split_string = a_string. split(&quot;-&quot;, 1) Split into &quot;ab&quot; and &quot;cd&quot; substring = split_string[0] print(substring)
+text = input() sep = '...' stripped = text.split(sep, 1)[0] print(stripped)
+sep = '...' stripped = text.split(sep, 1)[0]
+sep = '...' stripped = text.split(sep, 1)[0] 

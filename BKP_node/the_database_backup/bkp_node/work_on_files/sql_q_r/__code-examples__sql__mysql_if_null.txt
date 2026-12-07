@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_if_null__?
+SELECT IFNULL(field, 0) AS field FROM products WHERE id = 1  SELECT IFNULL(SUM(field), 0) as field FROM products
+SELECT *  FROM table  WHERE YourColumn IS NOT NULL;
+##syntax: SELECT IFNULL(col_with_null_value, default_value);  ##you can see the result select with the string NA where the document is null: SELECT IFNULL(user_document_id, 'NA');
+SELECT * FROM contacts WHERE last_name IS NULL;
+IFNULL(MAX(EMAIL), &quot;example@google.com&quot;) as email
+SELECT * from TABLE where CODE IS NULL OR CODE!='C'

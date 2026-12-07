@@ -1,0 +1,2 @@
+__code-examples__sql__mssql_check_if_date_is_greater_than_today__?
+WHERE YourDateValue &gt;= DATEADD(MONTH, 1, GETDATE())

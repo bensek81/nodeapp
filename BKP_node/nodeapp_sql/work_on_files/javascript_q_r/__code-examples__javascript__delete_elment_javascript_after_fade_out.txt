@@ -1,0 +1,2 @@
+__code-examples__javascript__delete_elment_javascript_after_fade_out__?
+function removeFadeOut( el, speed ) {     var seconds = speed/1000;     el.style.transition = &quot;opacity &quot;+seconds+&quot;s ease&quot;;      el.style.opacity = 0;     setTimeout(function() {         el.parentNode.removeChild(el);     }, speed); }  removeFadeOut(document.getElementById('test'), 2000); 

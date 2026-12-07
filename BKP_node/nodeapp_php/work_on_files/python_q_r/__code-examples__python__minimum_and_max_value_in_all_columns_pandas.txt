@@ -1,0 +1,4 @@
+__code-examples__python__minimum_and_max_value_in_all_columns_pandas__?
+#for multiple columns  min_vals = df[[&quot;A&quot;,&quot;B&quot;,&quot;C&quot;]].min() #can add how much ever columns max_vals = df[[&quot;D&quot;,&quot;E&quot;,&quot;F&quot;]].max() #can add how much ever columns  #for single column min_val = df[&quot;Column&quot;].min()  max_val = df[&quot;Column&quot;].max()   #to refer to all columns min_val = df[:].min()  max_val = df[:].max() 
+max_value_column = df[&quot;column_name&quot;].max()
+max_value = column.max()

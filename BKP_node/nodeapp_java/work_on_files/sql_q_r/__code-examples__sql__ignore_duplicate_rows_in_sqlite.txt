@@ -1,0 +1,3 @@
+__code-examples__sql__ignore_duplicate_rows_in_sqlite__?
+SELECT DISTINCT id FROM Table -- use &quot;DISTINCT&quot; to ignore same values
+INSERT OR REPLACE INTO MAIN (...) VALUES (...) 

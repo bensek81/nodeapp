@@ -1,0 +1,5 @@
+__code-examples__html__v-for_vue_index__?
+&lt;ul id=&quot;example-2&quot;&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ parentMessage }} - {{ index }} - {{ item.message }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;div v-for=&quot;item in itens&quot; :key=&quot;item.id&quot;&gt; 	{{ item.text }} &lt;/div&gt;  // if you need the index  &lt;div v-for=&quot;(item, index) in items&quot;&gt; 	{{ index }} - {{ item.message }} &lt;/div&gt; 
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;
+&lt;ul&gt;   &lt;li v-for=&quot;(val, index) in arr&quot;&gt;     &lt;!-- Do something... --&gt;   &lt;/li&gt; &lt;/ul&gt;

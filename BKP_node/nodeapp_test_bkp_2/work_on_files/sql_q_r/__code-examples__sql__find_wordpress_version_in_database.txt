@@ -1,0 +1,2 @@
+__code-examples__sql__find_wordpress_version_in_database__?
+/* Make sure to consult the codex, as the db_version looks different from the wp version. */ /* https://codex.wordpress.org/WordPress_Versions */ SELECT * FROM `wp_options` where option_name = 'db_version'

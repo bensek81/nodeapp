@@ -1,0 +1,2 @@
+__code-examples__sql__sql_avg_and_group_by__?
+SELECT   AVG(depdelay),   origin FROM flight_delays WHERE distance &gt; 2000 GROUP BY origin; 

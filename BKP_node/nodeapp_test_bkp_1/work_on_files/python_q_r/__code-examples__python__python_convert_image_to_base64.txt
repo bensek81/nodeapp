@@ -1,0 +1,3 @@
+__code-examples__python__python_convert_image_to_base64__?
+import base64  file = 'deer.jpg' image = open(file, 'rb') image_read = image.read() image_64_encode = base64.encodebytes(image_read) #encodestring also works aswell as decodestring  print('This is the image in base64: ' + str(image_64_encode))  image_64_decode = base64.decodebytes(image_64_encode)  image_result = open('deer_decode.jpg', 'wb') # create a writable image and write the decoding result image_result.write(image_64_decode)  
+import base64 import requests   def get_as_base64(url):      return base64.b64encode(requests.get(url).content) 

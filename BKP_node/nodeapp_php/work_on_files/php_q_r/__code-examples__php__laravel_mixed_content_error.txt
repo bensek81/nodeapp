@@ -1,0 +1,2 @@
+__code-examples__php__laravel_mixed_content_error__?
+When changing from http to https, it's possible to get the problem Mixed content issue - Content must be served as HTTPS.  So, first modify APP_URL in the .env file, if we use the assets helper, this shouldn't give any problem with the URL.  APP_URL=https://mydomain.com  Finally, add the following to the beginning of api.php or web.php:  if (App::environment('production')) {     URL::forceScheme('https'); }

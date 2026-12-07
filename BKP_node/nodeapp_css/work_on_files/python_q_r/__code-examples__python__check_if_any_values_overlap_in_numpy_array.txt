@@ -1,0 +1,2 @@
+__code-examples__python__check_if_any_values_overlap_in_numpy_array__?
+import numpy as np array_1 = np.array(((1, 2, 3), (4, 5, 6), (7, 8, 9))) array_2 = np.array(((3, 1, 2), (5, 4, 6), (7, 9, 8))) #In this example, array_2 does have some of the same elements(i.e. the 6s and 7s are in the same place) #This means that when we check if any of their elements are the same, we will get True. print(np.any(array_1 == array_2)) #output is True print(np.all(array_1 == array_2)) #output is False

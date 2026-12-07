@@ -1,0 +1,2 @@
+__code-examples__php__php_Fatal_error%3A_Cannot_redeclare_Person%3A%3AsetName%28%29__?
+// It means you've already created a class.  // For instance: class Foo {}  // some code here  class Foo {}  // That second Foo would throw the error.

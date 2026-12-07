@@ -1,0 +1,2 @@
+__code-examples__shell__pacman_remove_unused_dependencies__?
+sudo pacman -Rsn $(pacman -Qdtq)

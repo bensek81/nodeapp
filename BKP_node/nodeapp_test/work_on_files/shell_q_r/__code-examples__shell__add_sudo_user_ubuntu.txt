@@ -1,0 +1,5 @@
+__code-examples__shell__add_sudo_user_ubuntu__?
+usermod -aG sudo username
+# add a user and set a password adduser USERNAME  # add user to sudoers / sudo groupe with command below usermod -aG sudo USERNAME 
+sudo usermod -aG sudo [username] 
+echo &quot;username  ALL=(ALL) NOPASSWD:ALL&quot; | sudo tee /etc/sudoers.d/username

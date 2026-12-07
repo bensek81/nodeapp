@@ -1,0 +1,2 @@
+__code-examples__java__object_to_array_java__?
+// With streams map your object array to an int array Integer intArray[] = Arrays.stream(objArray)                 .map(Object::toString)                 .map(Integer::valueOf)                 .toArray(Integer[]::new);

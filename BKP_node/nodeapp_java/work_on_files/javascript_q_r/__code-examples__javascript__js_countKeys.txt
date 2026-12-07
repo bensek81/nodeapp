@@ -1,0 +1,3 @@
+__code-examples__javascript__js_countKeys__?
+let count = Object.keys(myobj).length
+let count = 0; for (let k in myobj) if (myobj.hasOwnProperty(k)) count++;

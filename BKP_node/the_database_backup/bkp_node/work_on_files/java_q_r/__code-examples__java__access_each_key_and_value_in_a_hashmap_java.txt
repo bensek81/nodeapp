@@ -1,0 +1,2 @@
+__code-examples__java__access_each_key_and_value_in_a_hashmap_java__?
+// access each key and corresponding value in a hashmap HashMap&lt;Integer, Integer&gt; map = new HashMap&lt;&gt;();  for(Map.Entry&lt;Integer, Integer&gt; entry : map.entrySet()){   entry.getKey();   entry.getValue(); }

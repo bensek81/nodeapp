@@ -1,0 +1,4 @@
+__code-examples__shell__linux_replace_string_in_all_files__?
+sed -i 's/old-text/new-text/g' input.txt
+cd /path/to/your/folder sed -i 's/foo/bar/g' * 
+ String Find and replace (folders/sub folders) &gt; grep -rl &quot;old string&quot; . | xargs sed -i 's/old string/new string/g'   URL Find and replace  (folders/sub folders)  &gt; grep -rl &quot;www\.google\.com&quot; . | xargs sed -i 's/www\.google\.com/www\.yahoo\.com/g' 

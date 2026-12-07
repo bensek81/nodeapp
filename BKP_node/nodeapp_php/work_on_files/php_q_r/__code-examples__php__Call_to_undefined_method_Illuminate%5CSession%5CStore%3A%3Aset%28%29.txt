@@ -1,0 +1,2 @@
+__code-examples__php__Call_to_undefined_method_Illuminate%5CSession%5CStore%3A%3Aset%28%29__?
+Replacing   \Session::set('u2f.registerData', $req);  WIth  session(['u2f.registerData' =&gt; $req]);  Works

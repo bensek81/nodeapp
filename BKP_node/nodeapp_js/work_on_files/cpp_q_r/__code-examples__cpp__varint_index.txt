@@ -1,0 +1,2 @@
+__code-examples__cpp__varint_index__?
+template &lt;typename&gt; struct tag { };  template &lt;typename T, typename V&gt; struct variant_index;  template &lt;typename T, typename... Ts&gt;  struct variant_index&lt;T, std::variant&lt;Ts...&gt;&gt;     : std::integral_constant&lt;size_t, std::variant&lt;tag&lt;Ts&gt;...&gt;(tag&lt;T&gt;()).index()&gt; { };  // Use as: variant_index&lt;TYPE, VARIANT&gt;::value

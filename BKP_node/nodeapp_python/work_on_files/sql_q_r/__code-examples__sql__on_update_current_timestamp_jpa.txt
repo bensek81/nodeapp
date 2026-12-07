@@ -1,0 +1,2 @@
+__code-examples__sql__on_update_current_timestamp_jpa__?
+@Temporal(TemporalType.TIMESTAMP) @Column(name = &quot;edit_timestamp&quot;,          updatable = false         columnDefinition=&quot;TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP&quot;) private Date editTimestamp;

@@ -1,0 +1,7 @@
+__code-examples__html__how_to_use_js_in_html__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;/path/to/script.js&quot;&gt;&lt;/script&gt;
+// this how add javascript file in html !!   &lt;script type=&quot;text/javascript&quot; src=&quot;yourJavascript.js&quot;&gt;&lt;/script&gt;
+&lt;!-- include an external javascript document --&gt; &lt;script src=&quot;myJavaScript.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;  &lt;!-- JavaScript inside html element --&gt; &lt;script&gt;   console.log(&quot;This is JavaScript&quot;); &lt;/script&gt;
+&lt;!-- If JS is in external file: --&gt; &lt;script src=&quot;filename.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;  &lt;!-- If you want JS in the your HTML file --&gt; &lt;script&gt;   /*Your JS Code Here*/ &lt;/script&gt;
+&lt;script&gt;   function alert () {     alert(&quot;Javascript has started&quot;);   } &lt;/script&gt;
+&lt;script&gt;  document.getElementById(&quot;id&quot;).innerText = (&quot;&quot;); &lt;/script&gt;

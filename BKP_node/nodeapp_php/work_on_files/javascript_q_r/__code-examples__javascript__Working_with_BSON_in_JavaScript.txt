@@ -1,0 +1,2 @@
+__code-examples__javascript__Working_with_BSON_in_JavaScript__?
+/*     This code comes from Vincent Lab     And it has a video version linked here: https://www.youtube.com/watch?v=6pBWBNxzCUk */  // Import dependencies const fs = require(&quot;fs&quot;); const BSON = require(&quot;bson&quot;);  // Serialize a document const data = BSON.serialize({ name: &quot;Bob&quot; }); fs.writeFileSync(&quot;data.bson&quot;, data); console.log(data);  // Deserialize the resulting Buffer const doc = BSON.deserialize(data); console.log(doc);

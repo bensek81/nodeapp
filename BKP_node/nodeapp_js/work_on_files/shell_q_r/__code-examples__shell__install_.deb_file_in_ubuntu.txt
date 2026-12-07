@@ -1,0 +1,4 @@
+__code-examples__shell__install_.deb_file_in_ubuntu__?
+sudo dpkg -i /path/to/deb/file sudo apt-get install -f
+sudo dpkg -i package_file.deb
+#install downloaded .deb sudo dpkg -i /path/name.deb  #install packages sudo apt install package_name

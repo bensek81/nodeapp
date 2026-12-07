@@ -1,0 +1,2 @@
+__code-examples__java__date_difference_in_minutes_java__?
+long diff = d2.getTime() - d1.getTime();//as given  long seconds = TimeUnit.MILLISECONDS.toSeconds(diff); long minutes = TimeUnit.MILLISECONDS.toMinutes(diff);

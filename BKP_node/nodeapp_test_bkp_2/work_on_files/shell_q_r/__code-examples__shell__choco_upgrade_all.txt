@@ -1,0 +1,4 @@
+__code-examples__shell__choco_upgrade_all__?
+choco upgrade all
+choco upgrade all choco upgrade all --except=&quot;'skype,conemu'&quot;
+pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U 

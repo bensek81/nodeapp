@@ -1,0 +1,3 @@
+__code-examples__shell__uninstall_cordova_plugin__?
+cordova plugin remove &lt;PLUGIN_NAME&gt; 
+// First, you should list your plugins: cordova plugin list  // With this result, you can simply do: cordova plugin remove &lt;PLUGIN_NAME&gt;  // For example: cordova plugin remove org.apache.cordova.media  Hope it helps.

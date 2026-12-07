@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_update_table_from_select_on_another_table__?
+UPDATE TableB  SET TableB.value = (     SELECT TableA.value      FROM TableA     WHERE TableA.name = TableB.name );

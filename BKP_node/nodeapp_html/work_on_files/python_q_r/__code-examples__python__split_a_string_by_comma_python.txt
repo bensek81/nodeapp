@@ -1,0 +1,2 @@
+__code-examples__python__split_a_string_by_comma_python__?
+# We can use the split() function and put a &quot;,&quot; in the parameter  # It'll return a list with the string split up by commas. txt = &quot;hello, my name is Peter, I am 26 years old&quot;  x = txt.split(&quot;,&quot;) print(x)  # You can also do this for thing in x:   print(thing)

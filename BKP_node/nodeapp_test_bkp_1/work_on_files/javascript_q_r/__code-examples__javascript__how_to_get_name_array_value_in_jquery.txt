@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_name_array_value_in_jquery__?
+var values = $(&quot;input[name='pname[]']&quot;)               .map(function(){return $(this).val();}).get(); 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_Stop__?
+// goto_statement.cpp #include &lt;stdio.h&gt; int main() {     int i, j;      for ( i = 0; i &lt; 10; i++ )     {         printf_s( &quot;Outer loop executing. i = %d\n&quot;, i );         for ( j = 0; j &lt; 2; j++ )         {             printf_s( &quot; Inner loop executing. j = %d\n&quot;, j );             if ( i == 3 )                 goto stop;         }     }      // This message does not print:     printf_s( &quot;Loop exited. i = %d\n&quot;, i );      stop:     printf_s( &quot;Jumped to stop. i = %d\n&quot;, i ); } 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_convert_const_char%2A_to_LPCWSTR__?
+  const char *p = &quot;D:\\&quot;;   const WCHAR *pwcsName; //LPCWSTR      // required size   int size = MultiByteToWideChar(CP_ACP, 0, p, -1, NULL, 0);   // allocate it   pwcsName = new WCHAR[nChars];   MultiByteToWideChar(CP_ACP, 0, p, -1, (LPWSTR)pwcsName, size);   // use it....        // delete it   delete [] pwcsName; }

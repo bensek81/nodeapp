@@ -1,0 +1,2 @@
+__code-examples__php__foreach_skip_first_php__?
+foreach(array_slice($arr,1) as $key=&gt;$value) {     echo $value; } 

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_focus_from_all_elements__?
+$("#myInputID").blur(); // Use .blur().
+
+/*
+The blur event is sent to an element when it loses focus.
+Originally, this event was only applicable to form elements, such as <input>.
+In recent browsers, the domain of the event has been extended to include all
+element types. An element can lose focus via keyboard commands, such as the
+Tab key, or by mouse clicks elsewhere on the page.
+*/__code-examples__javascript__frameworks__jquery__jquery_remove_focus_from_all_elements__?
+$(':focus').blur()

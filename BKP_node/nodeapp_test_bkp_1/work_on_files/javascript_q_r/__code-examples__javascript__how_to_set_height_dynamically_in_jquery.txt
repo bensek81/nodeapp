@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_set_height_dynamically_in_jquery__?
+// Calculate height according to the div width $(function() {   var myDivWidth = $(&quot;.main-div&quot;).css(&quot;width&quot;) + &quot;px&quot;;   // the variable will now have our div width   $(&quot;.main-div&quot;).css(&quot;height&quot;, myDivWidth)   // Another Way   $(&quot;.main-div&quot;).css({     &quot;height&quot;: myDivWidth   }) })
+$('elem').height(); 
+$(document).ready(function() {     var divHeight = $('.col-1').height();      $('.col-2').css('min-height', divHeight+'px'); });   

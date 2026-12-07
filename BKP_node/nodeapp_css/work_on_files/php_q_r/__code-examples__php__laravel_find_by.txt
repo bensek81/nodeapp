@@ -1,0 +1,3 @@
+__code-examples__php__laravel_find_by__?
+// Retrieve a model by its primary key... $flight = App\Flight::find(1);  // Retrieve the first model matching the query constraints... $flight = App\Flight::where('active', 1)-&gt;first();  // Shorthand for retrieving the first model matching the query constraints... $flight = App\Flight::firstWhere('active', 1);
+$flight-&gt;fill(['name' =&gt; 'Flight 22']);

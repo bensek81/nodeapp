@@ -1,0 +1,4 @@
+__code-examples__html__less_than_symbol_html__?
+&amp;lt;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;style&gt; .classname {   background-color: green;   color: white; } #idname {   background-color: pink;   color: white; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt; &lt;div class=&quot;classname&quot;&gt;I am  green colour&lt;div&gt; &lt;div id=&quot;idname&quot;&gt;I am  pink colour&lt;/div&gt; &lt;/body&gt; &lt;/html&gt; 
+# in CSS means your looking at an ID so  &lt;div class=&quot;ExampleClass&quot; id=&quot;ExampleID&quot;&gt;&lt;/div&gt;  #ExampleID would reference the ID .ExampleClass would reference the class

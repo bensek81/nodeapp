@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__focus_text_input_losing_input_react__?
+I had the same symptoms with hooks. Yet my problem was defining a component inside the parent.
+
+Wrong:
+
+const Parent =() => {
+    const Child = () => <p>Some DOM element</p>
+    return <Child />
+}
+Right:
+
+const Parent =() => {
+    const Child = () => <p>Some DOM element</p>
+    return Child()
+}
+      

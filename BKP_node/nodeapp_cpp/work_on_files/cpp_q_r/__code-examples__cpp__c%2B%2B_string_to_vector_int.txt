@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_string_to_vector_int__?
+#include &lt;sstream&gt; #include &lt;vector&gt; #include &lt;string&gt;  std::string myString = &quot;10 15 20 23&quot;; std::stringstream iss( myString );  int number; std::vector&lt;int&gt; myNumbers; while ( iss &gt;&gt; number )   myNumbers.push_back( number );

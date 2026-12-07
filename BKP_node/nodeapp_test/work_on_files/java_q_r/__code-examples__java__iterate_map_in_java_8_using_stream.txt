@@ -1,0 +1,2 @@
+__code-examples__java__iterate_map_in_java_8_using_stream__?
+public void iterateUsingStreamAPI(Map&lt;String, Integer&gt; map) { &nbsp;&nbsp;&nbsp;&nbsp;map.entrySet().stream() &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// ... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.forEach(e -&gt; System.out.println(e.getKey() + &quot;:&quot; + e.getValue())); } 

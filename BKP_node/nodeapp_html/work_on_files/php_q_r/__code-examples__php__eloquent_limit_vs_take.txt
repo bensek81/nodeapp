@@ -1,0 +1,2 @@
+__code-examples__php__eloquent_limit_vs_take__?
+&quot;limit&quot; only works on eloquent ORM or query builder objects  whereas &quot;take&quot; works on both collections and the ORM or Query Builder objects.  Model::get()-&gt;take(20);   // Correct Model::get()-&gt;limit(20);  // Incorrect  Model::take(20)-&gt;get()    // Correct Model::limit(20)-&gt;get()   // Correct

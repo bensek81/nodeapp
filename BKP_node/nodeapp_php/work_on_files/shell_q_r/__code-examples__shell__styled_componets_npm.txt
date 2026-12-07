@@ -1,0 +1,3 @@
+__code-examples__shell__styled_componets_npm__?
+npm i styled-components
+import styled from 'styled-component';  // Create a Title component that'll render an &lt;h1&gt; tag with some styles const Title = styled.h1`   font-size: 1.5em;   text-align: center;   color: palevioletred; `;  // Create a Wrapper component that'll render a &lt;section&gt; tag with some styles const Wrapper = styled.section`   padding: 4em;   background: papayawhip; `;  // Use Title and Wrapper like any other React component &ndash; except they're styled! render(   &lt;Wrapper&gt;     &lt;Title&gt;       Hello World!     &lt;/Title&gt;   &lt;/Wrapper&gt; );

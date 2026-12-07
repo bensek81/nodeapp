@@ -1,0 +1,6 @@
+__code-examples__javascript__hover_event_javascript__?
+let test = document.getElementById(&quot;test&quot;);  test.addEventListener(&quot;mouseover&quot;, function( event ) {   alert(&quot;mouse over test!&quot;)   , false);
+element.addEventListener('mouseover',someFunction);
+element.onmouseover = function() {   //Hovering }
+&lt;img onmouseover=&quot;enlargeImage(this)&quot; border=&quot;0&quot; src=&quot;smiley.gif&quot; alt=&quot;Smiley&quot; width=&quot;32&quot; height=&quot;32&quot;&gt;  &lt;script&gt; function enlargeImage(x) {   x.style.height = &quot;64px&quot;;   x.style.width = &quot;64px&quot;; } &lt;/script&gt;
+onmouseover event 

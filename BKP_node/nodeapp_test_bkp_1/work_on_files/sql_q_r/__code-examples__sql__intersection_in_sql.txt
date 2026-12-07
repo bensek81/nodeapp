@@ -1,0 +1,2 @@
+__code-examples__sql__intersection_in_sql__?
+SELECT  ID, NAME, Amount, Date      FROM Customers      LEFT JOIN Orders      ON Customers.ID = Orders.Customer_id INTERSECT      SELECT  ID, NAME, Amount, Date      FROM Customers      RIGHT JOIN Orders      ON Customers.ID = Orders.Customer_id; 

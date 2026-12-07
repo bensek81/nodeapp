@@ -1,0 +1,2 @@
+__code-examples__cpp__passing_2d_vector_to_function__?
+void printFunc(vector &lt; vector&lt;int&gt; &gt; vec) {     for(int i=0; i&lt;vec.size(); i++)  		for(int j=0; j&lt;vec[i].size(); j++)    			cout&lt;&lt;vec[i][j]&lt;&lt;&quot; &quot;;         cout&lt;&lt;endl; }  int main()  {     int rows = 2;     int cols = 2;     int val = 1; 	/*creates 2d vector &ldquo;v[rows][cols]&rdquo;     and initializes all elements to &ldquo;val = 1&rdquo;*/     vector&lt; vector&lt;int&gt; &gt; v(rows, vector&lt;int&gt; (cols, val));   	printFunc(v); } 

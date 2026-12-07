@@ -1,0 +1,4 @@
+__code-examples__javascript__next_router_push_state__?
+Router.push({     pathname: '/about',     query: { name: 'Someone' } }) 
+import { withRouter } from 'next/router'  class About extends React.Component {   // your Component implementation   // retrieve them like this   // this.props.router.query.name }  export default withRouter(About) 
+Router.push with state in Next.js

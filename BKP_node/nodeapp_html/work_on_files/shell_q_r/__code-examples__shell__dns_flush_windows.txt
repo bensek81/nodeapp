@@ -1,0 +1,6 @@
+__code-examples__shell__dns_flush_windows__?
+ipconfig /flushdns
+sudo lookupd -flushcache
+sudo killall -HUP mDNSResponder
+sudo dscacheutil -flushcache
+sudo discoveryutil udnsflushcaches

@@ -1,0 +1,5 @@
+__code-examples__javascript__%28node%3A14800%29_DeprecationWarning%3A_collection.ensureIndex_is_deprecated._Use_createIndexes_instead._%28Use_%60node_--trace-deprecation_...%60_to_show_where_the_warning_was_created%29__?
+mongoose.set('useCreateIndex', true);
+mongoose   .connect(process.env.DB_CONNECTION, {     useNewUrlParser: true,     useUnifiedTopology: true,     dbName: &quot;business&quot;,     useCreateIndex: true   })
+/*As of this edit, Mongoose is now at v5.4.13. Per their docs, these are the fixes for the deprecation warnings..*/ mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);
+mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);

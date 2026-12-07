@@ -1,0 +1,2 @@
+__code-examples__cpp__std_bind__?
+// C++ callback function  class Base { public:   void doSomething() {     using namespace std::placeholders;     // std::placeholders::_1 is for the callback parameter     // use _1 for 1 argument     // or _1, _2, _3 for 3 arguments and so on     something.setCallback(std::bind(&amp;Base::callback, this, _1));     // std::bind is needed, otherwise      // the callback function would need to be static   }      // Callback function   void callback(int i) {     std::cout &lt;&lt; &quot;Callback: &quot; &lt;&lt; i &lt;&lt; std::endl;   } }

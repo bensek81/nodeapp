@@ -1,0 +1,2 @@
+__code-examples__java__How_to_connect_java_class_file_to_xml_file__?
+public class Login extends Activity {     @Override     protected void onCreate(Bundle savedInstanceState) {          super.onCreate(savedInstanceState);         setContentView(R.layout.login_activity.xml);         ...     } } 

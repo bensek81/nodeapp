@@ -1,0 +1,4 @@
+__code-examples__sql__identity_insert_is_set_to_off__?
+SET IDENTITY_INSERT sometableWithIdentity ON  INSERT sometableWithIdentity (IdentityColumn, col2, col3, ...) VALUES (AnIdentityValue, col2value, col3value, ...)  SET IDENTITY_INSERT sometableWithIdentity OFF
+SET IDENTITY_INSERT tbl_content ON 
+   SET IDENTITY_INSERT [ [ database_name . ] schema_name . ] table_name { ON | OFF }   

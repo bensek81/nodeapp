@@ -1,0 +1,2 @@
+__code-examples__shell__if_has_bash__?
+string='Hi substring' #To check if string has &quot;Mylong&quot; substring do if [[ $string == *&quot;substring&quot;* ]]; then   echo &quot;String has substring&quot; fi

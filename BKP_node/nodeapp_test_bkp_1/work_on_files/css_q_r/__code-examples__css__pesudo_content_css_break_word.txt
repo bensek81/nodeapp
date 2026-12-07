@@ -1,0 +1,3 @@
+__code-examples__css__pesudo_content_css_break_word__?
+#headerAgentInfoDetailsPhone:after {   content:&quot;Office: XXXXX \A Mobile: YYYYY &quot;;   white-space: pre; /* or pre-wrap */ }
+.label:after {     content: '\A';     white-space: pre; } 

@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_count_elements__?
+var count_elements = $('.class').length;
+$('#menu ul').filter(function(){ return $(this).children(&quot;li&quot;).length &gt; 1 })

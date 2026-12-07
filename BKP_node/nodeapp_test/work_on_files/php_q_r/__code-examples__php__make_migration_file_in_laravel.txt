@@ -1,0 +1,7 @@
+__code-examples__php__make_migration_file_in_laravel__?
+php artisan make:migration create_users_table --create=users  php artisan make:migration add_votes_to_users_table --table=users
+php artisan make:migration create_flights_table
+php artisan make:Model Status -m
+php artisan make:model Employee -m
+golang migrate create  migrate create -ext sql -dir db/migration -seq init_schema eg :migrate create -ext sql events
+composer require --dev &quot;xethron/migrations-generator&quot;

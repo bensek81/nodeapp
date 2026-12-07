@@ -1,0 +1,4 @@
+__code-examples__javascript__map_object_es6__?
+var myObject = { 'a': 1, 'b': 2, 'c': 3 };  Object.keys(myObject).map(function(key, index) {   myObject[key] *= 2; });  console.log(myObject); // =&gt; { 'a': 2, 'b': 4, 'c': 6 }
+//map() methods returns a new array const data = {name: &quot;laptop&quot;, brands: [&quot;dell&quot;, &quot;acer&quot;, &quot;asus&quot;]} let inside_data = data.brands.map((i) =&gt; { 	console.log(i); //dell acer asus });
+import { map } from &quot;ramda&quot;  const double = x =&gt; x * 2;  const mappedObject = map(double, {x: 1, y: 2, z: 3}); //=&gt; {x: 2, y: 4, z: 6}

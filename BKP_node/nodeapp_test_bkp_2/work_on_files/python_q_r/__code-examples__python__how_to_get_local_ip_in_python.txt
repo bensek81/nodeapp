@@ -1,0 +1,4 @@
+__code-examples__python__how_to_get_local_ip_in_python__?
+import socket local_ip = socket.gethostbyname(socket.gethostname) print(f&quot;[+] Your Local IP is : {local_ip}&quot;)
+import socket     host = socket.getfqdn()     addr = socket.gethostbyname(host) print(f&quot;Your ip is {addr}&quot;) # On Linux, it may give you the localhost address
+import socket local_ip = socket.gethostbyname(socket.gethostname()) print(f&quot;[+] Your Local IP is : {local_ip}&quot;)

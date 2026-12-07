@@ -1,0 +1,51 @@
+__code-examples__javascript__frameworks__react__how_to_print_an_array_inside_another_array_in_react__?
+  return(
+    <div>
+      {Object.keys(data).map((key) => {
+         return (
+           <div key={key}>
+              <h1>{key}</h1>
+              {data[key].map((dataItem) => {
+                return (
+                 <span key={dataItem.user}>{dataItem.id}</span>
+                )
+               })}
+           </div>
+         )
+       })}
+     </div>
+   )
+__code-examples__javascript__frameworks__react__how_to_print_an_array_inside_another_array_in_react__?
+  return(
+    <div>
+      {Object.keys(data).map((key) => {
+         return (
+           <div key={key}>
+              <h1>{key}</h1>
+              {data[key].map((dataItem) => {
+                return (
+                 <span key={dataItem.user}>{dataItem.id}</span>
+                )
+               })}
+           </div>
+         )
+       })}
+     </div>
+   )
+__code-examples__javascript__frameworks__react__how_to_print_an_array_inside_another_array_in_react__?
+  return(
+    <div>
+      {Object.keys(data).map((key) => {
+         return (
+           <div key={key}>
+              <h1>{key}</h1>
+              {data[key].map((dataItem) => {
+                return (
+                 <span key={dataItem.user}>{dataItem.id}</span>
+                )
+               })}
+           </div>
+         )
+       })}
+     </div>
+   )

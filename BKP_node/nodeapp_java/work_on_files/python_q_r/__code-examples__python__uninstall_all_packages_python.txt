@@ -1,0 +1,7 @@
+__code-examples__python__uninstall_all_packages_python__?
+pip3 freeze | xargs pip3 uninstall -y
+pip uninstall -y -r &lt;(pip freeze) 
+#Write all modules to a txt file pip freeze &gt; requirements.txt  #Now to remove one by one: pip uninstall -r requirements.txt  #If we want to remove all at once then: pip uninstall -r requirements.txt -y
+pip list --format=freeze | %{$_.split('==')[0]} | %{If(($_ -eq &quot;pip&quot;) -or ($_ -eq &quot;setuptools&quot;) -or ($_ -eq &quot;wheel&quot;)) {} Else {$_}} | %{pip uninstall $_ -y}
+pip freeze | xargs pip uninstall -y
+pip freeze | xargs pip uninstall -y 

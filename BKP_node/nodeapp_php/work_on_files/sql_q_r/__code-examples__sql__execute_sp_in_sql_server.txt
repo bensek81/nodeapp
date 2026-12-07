@@ -1,0 +1,4 @@
+__code-examples__sql__execute_sp_in_sql_server__?
+proc_name paramValue1, paramValue2 
+    exec procName      @parameter_1_Name = 'parameter_1_Value',      @parameter_2_name = 'parameter_2_value',     @parameter_z_name = 'parameter_z_value' 
+EXEC proc_name 'paramValue1','paramValue2' 

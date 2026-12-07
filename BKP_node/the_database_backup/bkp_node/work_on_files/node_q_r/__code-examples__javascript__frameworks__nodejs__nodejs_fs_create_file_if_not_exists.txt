@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_fs_create_file_if_not_exists__?
+fs.exists(filename, function(exists) {
+  if(exists) {
+    // Create a file
+  }
+  else {
+    console.log("Deny overwrite existing", filename);
+  }
+});

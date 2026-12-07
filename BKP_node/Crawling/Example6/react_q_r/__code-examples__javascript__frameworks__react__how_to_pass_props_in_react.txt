@@ -1,0 +1,40 @@
+__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+class Welcome extends React.Component {
+  render() {
+    return <h1>Hello, {this.props.name}</h1>;
+  }
+}__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+/* PASSING THE PROPS to the 'Greeting' component */
+const expression = 'Happy';
+<Greeting statement='Hello' expression={expression}/> // statement and expression are the props (ie. arguments) we are passing to Greeting component
+
+/* USING THE PROPS in the child component */
+class Greeting extends Component {
+  render() {
+    return <h1>{this.props.statement} I am feeling {this.props.expression} today!</h1>;
+  }
+}__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+const Header = (props) => {
+    return (
+        <header>
+            <h1>{props.title}</h1>
+        </header>
+    )
+}
+
+export default Header__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+const Label = props => <span>{props.content}</span>
+const Tab = props => <div>{props.content}</div>
+const Page = () => <Tab content={<Label content='Foo' />} />
+__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+<input 
+		type= "text"
+     	value={ this.state.value || "" }
+     	placeholder="Enter Name"
+/>__code-examples__javascript__frameworks__react__how_to_pass_props_in_react__?
+const Label = props => <span>{props.children}</span>
+const Button = props => {
+    const Inner = props.inner; // Note: variable name _must_ start with a capital letter 
+    return <button><Inner>Foo</Inner></button>
+}
+const Page = () => <Button inner={Label}/>

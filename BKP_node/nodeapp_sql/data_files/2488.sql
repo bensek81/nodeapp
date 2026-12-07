@@ -1,0 +1,9 @@
+2488
+
+Tue Oct 12 2021 10:57:48 GMT+0100 (GMT+01:00)
+
+ mysql update auto
+
+ALTER TABLE
+  tbl AUTO_INCREMENT = 100;
+

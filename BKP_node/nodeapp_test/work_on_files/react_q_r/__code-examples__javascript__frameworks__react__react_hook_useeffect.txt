@@ -1,0 +1,90 @@
+__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+// Every rerender
+useEffect(() => {
+	console.log("I run everytime this component rerenders")
+});
+
+// onMount
+useEffect(() => {
+	console.log("I Only run once (When the component gets mounted)")
+}, []);
+
+// Condition based 
+useEffect(() => {
+	console.log("I run everytime my condition is changed")
+}, [condition]);
+
+// Condition based with "clean up"
+useEffect(() => {
+	console.log("I run everytime my condition is changed")
+	
+	return () => {
+    	console.log("Use this return as a 'clean up tool' (this runs before the actual code)")
+    }
+}, [condition]);__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+function App() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    longResolve().then(() => {
+      alert(count);
+    });
+  }, []);
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          setCount(count + 1);
+        }}
+      >
+        Count: {count}
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+useEffect is a hook for encapsulating code that has 'side effects,' and is like a combination of componentDidMount , componentDidUpdate , and componentWillUnmount . Previously, functional components didn't have access to the component life cycle, but with useEffect you can tap into it.23.1.2019__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+useEffect(() => {
+	//  code goes here
+    return () => {
+      // cleanup code codes here
+    };
+  },[]);__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+import React, { useState, useEffect } from 'react';
+function Example() {
+  const [count, setCount] = useState(0);
+
+  // Similar to componentDidMount and componentDidUpdate:  
+  useEffect(() => {    
+  	// Update the document title using the browser API    
+  	document.title = `You clicked ${count} times`;  
+  });
+  
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_hook_useeffect__?
+//This is a basic example, carefully read the docs as
+//useEffect it's like componentDidMount/WillUnmount
+function Example() {
+  const [count, setCount] = useState(0);
+
+  // Similar to componentDidMount and componentDidUpdate:
+  useEffect(() => {
+    // Update the document title using the browser API
+    document.title = `You clicked ${count} times`;
+  });
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}

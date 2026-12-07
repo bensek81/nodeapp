@@ -1,0 +1,2 @@
+__code-examples__python__pandas_dataframe_set_datetime_index__?
+df['Datetime'] = pd.to_datetime(df['date'] + ' ' + df['time']) df = df.set_index('Datetime')

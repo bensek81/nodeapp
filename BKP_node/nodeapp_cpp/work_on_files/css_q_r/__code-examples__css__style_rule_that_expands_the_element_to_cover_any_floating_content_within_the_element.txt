@@ -1,0 +1,2 @@
+__code-examples__css__style_rule_that_expands_the_element_to_cover_any_floating_content_within_the_element__?
+.row { 	clear: both; }  .row::after { 	clear: both; 	content: &quot;&quot;; 	display: table; } 

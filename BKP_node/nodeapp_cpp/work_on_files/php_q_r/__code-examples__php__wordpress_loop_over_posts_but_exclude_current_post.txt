@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_loop_over_posts_but_exclude_current_post__?
+$args = array(     'numberposts' =&gt; 5,     'offset' =&gt; 0,     'category' =&gt; 7,     'post__not_in' =&gt; array( $post-&gt;ID ) ); $myposts2 = get_posts($args);

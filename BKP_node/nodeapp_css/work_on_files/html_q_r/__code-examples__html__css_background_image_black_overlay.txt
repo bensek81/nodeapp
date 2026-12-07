@@ -1,0 +1,2 @@
+__code-examples__html__css_background_image_black_overlay__?
+&lt;style&gt; #wrapper{   position:relative;   width:fit-content;   height:fit-content; }  #overlay{   position:absolute;   top:0;   width:100%;   height:100%;   z-index:1;   background-color:black;   opacity:.5; } &lt;/style&gt;  &lt;div id='wrapper'&gt;   &lt;img src=&quot;https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=1.00xw:0.669xh;0,0.190xh&amp;resize=640:*&quot; alt=&quot;&quot;&gt;   &lt;div id='overlay'&gt;&lt;/div&gt; &lt;/div&gt;

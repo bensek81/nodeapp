@@ -1,0 +1,6 @@
+__code-examples__python__python_urlencode__?
+&gt;&gt;&gt; import urllib &gt;&gt;&gt; f = { 'eventName' : 'myEvent', 'eventDescription' : 'cool event'} &gt;&gt;&gt; urllib.urlencode(f) 'eventName=myEvent&amp;eventDescription=cool+event' 
+import urllib.parse query = 'Hell&ouml; W&ouml;rld@Python' print(urllib.parse.quote(query))  &gt;&gt; 'Hell%C3%B6%20W%C3%B6rld%40Python'
+&gt;&gt;&gt; from urllib.parse import urljoin &gt;&gt;&gt; urljoin('/media/path/', 'js/foo.js') '/media/path/js/foo.js' 
+#Python3 import urllib print (urllib.parse.quote('gitlab/gith', safe='')) &gt;&gt;&gt; gitlab%Fgith
+&gt;&gt;&gt; urllib.parse.urlparse(&quot;http://example.com/pa/th;param1=foo;param2=bar?name=val#frag&quot;) ParseResult(scheme='http', netloc='example.com', path='/pa/th', params='param1=foo;param2=bar', query='name=val', fragment='frag') 

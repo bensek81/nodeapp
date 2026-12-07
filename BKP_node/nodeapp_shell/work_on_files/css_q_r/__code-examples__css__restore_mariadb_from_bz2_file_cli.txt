@@ -1,0 +1,2 @@
+__code-examples__css__restore_mariadb_from_bz2_file_cli__?
+bunzip2 &lt; db_filename.sql.bz2 | mysql -u root -p target_db_name 

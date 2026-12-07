@@ -1,0 +1,3 @@
+__code-examples__python__ImportError%3A_No_module_named_django.core.wsgi__?
+$ sudo apt-get remove libapache2-mod-python libapache2-mod-wsgi $ sudo apt-get install libapache2-mod-wsgi-py3
+from django.urls import reverse

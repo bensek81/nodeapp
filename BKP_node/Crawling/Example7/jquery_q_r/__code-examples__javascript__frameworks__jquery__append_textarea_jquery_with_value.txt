@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__append_textarea_jquery_with_value__?
+var $edit = $("#edit");
+var curValue = $edit.val();
+var newValue = curValue + "whatever new stuff here";
+$edit.val(newValue);

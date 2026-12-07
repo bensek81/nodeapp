@@ -1,0 +1,5 @@
+__code-examples__python__generate_random_characters_in_python__?
+import random import string random.choice(string.ascii_letters)
+import random import string  def get_random_alphanumeric_string(length):     letters_and_digits = string.ascii_letters + string.digits     result_str = ''.join((random.choice(letters_and_digits) for i in range(length)))     print(&quot;Random alphanumeric String is:&quot;, result_str)  get_random_alphanumeric_string(8) get_random_alphanumeric_string(8) 
+''.join(random.choice(string.ascii_uppercase + string.digits) for _ in range(N)) 
+import random  #String string = &quot;abcdefghijklmnopqrstuvwxyz&quot; array = [] for c in string:   array += [c]   print(array[random.randint(0, len(array)-1)])  # Faster and more efficient random.choice(string)

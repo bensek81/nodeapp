@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__express_get_slash_value__?
+app.get('/new/:url(.*)', (req, res) => {
+  console.log(req.params.url) // will output 'https://www.google.com'
+// --- OR ---
+app.get('/new/:url(*)', (req, res) => {
+  console.log(req.params.url) // will output 'https://www.google.com'

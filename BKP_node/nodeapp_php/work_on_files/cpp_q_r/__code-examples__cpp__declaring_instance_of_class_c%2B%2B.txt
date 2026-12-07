@@ -1,0 +1,4 @@
+__code-examples__cpp__declaring_instance_of_class_c%2B%2B__?
+#include &lt;iostream&gt;      using namespace std;  class Foo  {    public:    Foo ( )    {       cout &lt;&lt; &quot;constructor Foo\n&quot;;    }                };  class Bar  {    public:    Bar ( Foo )    {       cout &lt;&lt; &quot;constructor Bar\n&quot;;    } };  int main() {    /* 1 */ Foo* foo1 = new Foo ();    /* 2 */ Foo* foo2 = new Foo;    /* 3 */ Foo foo3;    /* 4 */ Foo foo4 = Foo::Foo();     /* 5 */ Bar* bar1 = new Bar ( *new Foo() );    /* 6 */ Bar* bar2 = new Bar ( *new Foo );    /* 7 */ Bar* bar3 = new Bar ( Foo foo5 );    /* 8 */ Bar* bar3 = new Bar ( Foo::Foo() );     return 1; } 
+class Rectangle {     int width, height;   public:     void set_values (int,int);     int area (void); } rect;
+MyClass* MyObject = new MyClass();

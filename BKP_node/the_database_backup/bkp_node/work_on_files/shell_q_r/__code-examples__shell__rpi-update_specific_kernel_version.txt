@@ -1,0 +1,2 @@
+__code-examples__shell__rpi-update_specific_kernel_version__?
+$ sudo rm /boot/.firmware_revision $ yes | sudo rpi-update &lt;commit-id&gt;  # Get &lt;commit-id&gt; here: # https://github.com/Hexxeh/rpi-firmware/commits/master

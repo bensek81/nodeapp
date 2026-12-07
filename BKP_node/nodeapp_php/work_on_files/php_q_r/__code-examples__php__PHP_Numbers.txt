@@ -1,0 +1,4 @@
+__code-examples__php__PHP_Numbers__?
+$num = &quot;3.14&quot;; $int = (int)$num;
+&lt;?php $x = 5985; var_dump(is_int($x));  $x = 59.85; var_dump(is_int($x)); ?&gt;
+// ? means $count can be NULL or integer, maybe PHP &gt;=7.4 private ?int $count

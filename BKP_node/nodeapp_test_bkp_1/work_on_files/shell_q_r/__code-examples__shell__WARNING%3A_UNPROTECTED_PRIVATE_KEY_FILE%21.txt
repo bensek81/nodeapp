@@ -1,0 +1,7 @@
+__code-examples__shell__WARNING%3A_UNPROTECTED_PRIVATE_KEY_FILE%21__?
+sudo chmod -R 700 file_name.key
+sudo chmod 600 ~/.ssh/id_rsasudo chmod 600 ~/.ssh/id_rsa.pub
+sudo chmod 600 ~/.ssh/&lt;your key's name&gt; 
+ssh -i ~/.ssh/&lt;name of your key&gt; &lt;username&gt;@&lt;ip address&gt; 
+add sudo before ssh and then execute sudo ssh -i &quot;ma.pem&quot; ec2-user@ec2-54-83-120-103.compute-1.amazonaws.com  
+cp &lt;path to your key&gt; ~/.ssh/&lt;name of your key&gt; 

@@ -1,0 +1,4 @@
+__code-examples__php__array_flat_php__?
+$c = [&quot;a&quot; =&gt; [&quot;x&quot; =&gt; &quot;X&quot;, &quot;y&quot; =&gt; &quot;Y&quot;], &quot;b&quot; =&gt; [&quot;p&quot; =&gt; &quot;P&quot;, &quot;q&quot; =&gt; &quot;Q&quot;]]; print_r(array_merge(...array_values($c)));  Array (     [x] =&gt; X     [y] =&gt; Y     [p] =&gt; P     [q] =&gt; Q ) 
+array_merge(...$a); 
+$a = [[10, 20], [30, 40]]; $b = [[&quot;x&quot; =&gt; &quot;X&quot;, &quot;y&quot; =&gt; &quot;Y&quot;], [&quot;p&quot; =&gt; &quot;P&quot;, &quot;q&quot; =&gt; &quot;Q&quot;]];  print_r(array_merge(...$a)); print_r(array_merge(...$b));  Array (     [0] =&gt; 10     [1] =&gt; 20     [2] =&gt; 30     [3] =&gt; 40 ) Array (     [x] =&gt; X     [y] =&gt; Y     [p] =&gt; P     [q] =&gt; Q ) 

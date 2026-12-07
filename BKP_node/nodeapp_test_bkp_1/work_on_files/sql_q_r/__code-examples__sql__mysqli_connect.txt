@@ -1,0 +1,7 @@
+__code-examples__sql__mysqli_connect__?
+&lt;?php $enlace = mysqli_connect(&quot;127.0.0.1&quot;, &quot;mi_usuario&quot;, &quot;mi_contrase&ntilde;a&quot;, &quot;mi_bd&quot;);  if (!$enlace) {     echo &quot;Error: No se pudo conectar a MySQL.&quot; . PHP_EOL;     echo &quot;errno de depuraci&oacute;n: &quot; . mysqli_connect_errno() . PHP_EOL;     echo &quot;error de depuraci&oacute;n: &quot; . mysqli_connect_error() . PHP_EOL;     exit; }  echo &quot;&Eacute;xito: Se realiz&oacute; una conexi&oacute;n apropiada a MySQL! La base de datos mi_bd es genial.&quot; . PHP_EOL; echo &quot;Informaci&oacute;n del host: &quot; . mysqli_get_host_info($enlace) . PHP_EOL;  mysqli_close($enlace); ?&gt;
+ $mysqli = new mysqli(host, username, password, dbname, port, socket)
+mysqli_connect(host, username, password, dbname, port, socket)
+ &lt;?php $mysqli = new mysqli(&quot;localhost&quot;,&quot;my_user&quot;,&quot;my_password&quot;,&quot;my_db&quot;);  // Check connection if ($mysqli -&gt; connect_errno) {    echo &quot;Failed to connect to MySQL: &quot; . $mysqli -&gt; connect_error;      exit();    } ?&gt;
+&lt;?php; $db_handle = mysqli_connect($db_server_name, $db_user_name, $db_password); ?&gt;
+// mysqli_connect is an alias of mysqli::__construct() $mysqli = new mysqli(&quot;host&quot;, &quot;user&quot;, &quot;password&quot;, &quot;database&quot;, 'port', 'socket');

@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__file_upload_in_jquery__?
+$(function(){
+    $('#uploadBTN').on('click', function(){ 
+        var fd = new FormData($("#fileinfo"));
+        //fd.append("CustomField", "This is some extra data");
+        $.ajax({
+            url: 'upload.php',  
+            type: 'POST',
+            data: fd,
+            success:function(data){
+                $('#output').html(data);
+            },
+            cache: false,
+            contentType: false,
+            processData: false
+        });
+    });
+});

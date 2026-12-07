@@ -1,0 +1,2 @@
+__code-examples__shell__ssh-copy-id_windows10__?
+type $env:USERPROFILE\.ssh\id_rsa.pub | ssh {IP-ADDRESS-OR-FQDN} &quot;cat &gt;&gt; .ssh/authorized_keys&quot; 

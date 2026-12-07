@@ -1,0 +1,5 @@
+__code-examples__shell__remove_mysql__?
+sudo apt-get remove --purge mysql* -y sudo apt-get autoremove -y sudo apt-get autoclean
+DELETE FROM table_name WHERE some_column = some_value 
+apt-get --purge remove &quot;mysql*&quot;
+To delete data from a table, you use the MySQL DELETE statement. The following illustrates the syntax of the DELETE statement:  DELETE FROM table_name WHERE condition; In this statement:  First, specify the table from which you delete data. Second, use a condition to specify which rows to delete in the WHERE clause. The DELETE statement will delete rows that match the condition,

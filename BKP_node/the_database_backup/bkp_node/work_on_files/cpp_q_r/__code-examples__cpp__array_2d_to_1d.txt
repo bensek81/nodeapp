@@ -1,0 +1,2 @@
+__code-examples__cpp__array_2d_to_1d__?
+ int array[width * height];   int SetElement(int row, int col, int value)  {     array[width * row + col] = value;    }

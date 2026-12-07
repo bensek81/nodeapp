@@ -1,0 +1,2 @@
+__code-examples__cpp__Use_of_undeclared_identifier_%27_O_U16TEXT%27__?
+#include &lt;iostream&gt; #include &lt;fcntl.h&gt; #include &lt;io.h&gt; #include &lt;stdio.h&gt;  int main() {     _setmode(_fileno(stdout), 0x00020000); // _O_U16TEXT     std::wcout &lt;&lt; L&quot;Русский текст\n&quot;; } 

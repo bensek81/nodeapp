@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_kill_apache_process_in_linux__?
+sudo netstat -nap | grep :80 You&rsquo;ll see apache2 and there is 3&ndash;4 digit numbers before it, mine is 980 sudo kill [number]

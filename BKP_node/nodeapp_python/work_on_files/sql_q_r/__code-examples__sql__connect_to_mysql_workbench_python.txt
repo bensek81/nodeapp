@@ -1,0 +1,2 @@
+__code-examples__sql__connect_to_mysql_workbench_python__?
+Press CTRL+C to copy import mysql.connector from mysql.connector import errorcode  try:   cnx = mysql.connector.connect(user='scott',                                 database='employ') except mysql.connector.Error as err:   if err.errno == errorcode.ER_ACCESS_DENIED_ERROR:     print(&quot;Something is wrong with your user name or password&quot;)   elif err.errno == errorcode.ER_BAD_DB_ERROR:     print(&quot;Database does not exist&quot;)   else:     print(err) else:   cnx.close()

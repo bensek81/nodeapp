@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__prevstate_in_react__?
+handleClick() {
+  this.setState(prevState => ({
+    isToggleOn: !prevState.isToggleOn
+  }));
+}__code-examples__javascript__frameworks__react__prevstate_in_react__?
+handleClick() {
+        this.setState(prevState => {
+            return {
+                count: prevState.count + 1
+            }
+        })
+    }__code-examples__javascript__frameworks__react__prevstate_in_react__?
+this.setState(prevState => ({ n: !prevState.n }))

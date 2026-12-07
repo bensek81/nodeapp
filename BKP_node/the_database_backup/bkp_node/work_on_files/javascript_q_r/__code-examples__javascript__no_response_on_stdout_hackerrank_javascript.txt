@@ -1,0 +1,3 @@
+__code-examples__javascript__no_response_on_stdout_hackerrank_javascript__?
+//for javascript(nodejs) //import fs const fs = require('fs'); //stdout fs.createWriteStream(process.env.OUTPUT_PATH).write(&quot;OUTPUT&quot;);
+// It will work on Javscript(nodejs), not sure about others fs.createWriteStream(process.env.OUTPUT_PATH).write(&quot;Your Output&quot;); 

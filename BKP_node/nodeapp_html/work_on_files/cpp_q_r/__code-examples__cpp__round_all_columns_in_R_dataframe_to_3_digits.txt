@@ -1,0 +1,3 @@
+__code-examples__cpp__round_all_columns_in_R_dataframe_to_3_digits__?
+round_df &lt;- function(x, digits) {     # round all numeric variables     # x: data frame      # digits: number of digits to round     numeric_columns &lt;- sapply(x, mode) == 'numeric'     x[numeric_columns] &lt;-  round(x[numeric_columns], digits)     x }  round_df(data, 3) 
+library(dplyr) df %&gt;%   mutate_if(is.numeric, round) 

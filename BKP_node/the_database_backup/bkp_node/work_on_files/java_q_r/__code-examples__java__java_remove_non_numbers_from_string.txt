@@ -1,0 +1,2 @@
+__code-examples__java__java_remove_non_numbers_from_string__?
+String str = &quot;a12.334tyz.78x&quot;; str = str.replaceAll(&quot;[^\\d.]&quot;, &quot;&quot;);

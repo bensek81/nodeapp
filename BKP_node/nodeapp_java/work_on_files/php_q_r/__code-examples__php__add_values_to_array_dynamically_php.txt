@@ -1,0 +1,2 @@
+__code-examples__php__add_values_to_array_dynamically_php__?
+There are quite a few ways to work with dynamic arrays in PHP. Initialise an array:  $array = array(); Add to an array:  $array[] = &quot;item&quot;; // for your $arr1  $array[$key] = &quot;item&quot;; // for your $arr2 array_push($array, &quot;item&quot;, &quot;another item&quot;); Remove from an array:  $item = array_pop($array); $item = array_shift($array); unset($array[$key]); There are plenty more ways, these are just some examples.

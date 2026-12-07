@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_select_by_data_attribute__?
+$(this).find(':selected').data('id');
+/* html */ &lt;a data-id=&quot;123&quot;&gt;link&lt;/a&gt;  /* js */ $(this).attr(&quot;data-id&quot;) // returns string &quot;123&quot;  $(this).data(&quot;id&quot;) // returns number 123 (jQuery &gt;= 1.4.3 only)
+$('div[data-key=value]');
+$('[data-attribute=&quot;value&quot;]');
+$(&quot;ul&quot;).find(`[data-slide='${current}']`)
+$('.slide-link[data-slide=&quot;0&quot;]').addClass('active'); 

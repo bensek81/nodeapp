@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__reactjs_web3_components__?
+<Web3Provider>  <Sign    message='Login nonce: 1234'    onSign={console.log}    onError={console.error}  >    {      ({        message,        disabled,        selectedAccount,        signAction,      }) => (        <div>          <button disabled={disabled} onClick={signAction}>            Login with <code>{disabled ? '': `${selectedAccount.substring(0, 6)}…`}</code>          </button>        </div>      )    }  </Sign></Web3Provider>

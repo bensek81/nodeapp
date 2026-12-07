@@ -1,0 +1,4 @@
+__code-examples__sql__select_tables_from_mysql_database__?
+SELECT table_name  FROM information_schema.tables  WHERE table_type = 'base table' AND table_name like '%YOUR TABLE NAME%';
+SHOW TABLES;
+SHOW TABLES from &lt;databasename&gt;;

@@ -1,0 +1,3 @@
+__code-examples__cpp__resize_two_dimensional_vector_c%2B%2B__?
+//vector&lt;vector&lt;int&gt;&gt; M; //int m = number of rows, n = number of columns; M.resize(m, vector&lt;int&gt;(n));
+ myVector.resize(row_count, vector&lt;int&gt;(column_count, initialization_value)); //Example1: create a 2D integer vector with 5 rows and 5 columns having &quot;1&quot;  myVector.resize(5, vector&lt;int&gt;(5, 1)); //Ex2  myVector.resize(n);  for (int i = 0; i &lt; n; ++i)      myVector[i].resize(m); 

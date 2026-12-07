@@ -1,0 +1,2 @@
+__code-examples__java__long_vs_int_java__?
+An int is a 32-bit integer; a long is a 64-bit integer. Which one to use depends on how large the numbers are that you expect to work with.  int and long are primitive types, while Integer and Long are objects.       Primitive types are more efficient, but sometimes you need to use objects; for example, Java's collection classes can only work with objects,  so if you need a list of integers you have to make it a List&lt;Integer&gt;, for example (you can't use int in a List directly).

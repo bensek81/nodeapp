@@ -1,0 +1,4 @@
+__code-examples__html__sessionnotcreatedexception%3A_message%3A_session_not_created%3A_this_version_of_chromedriver_only_supports_chrome_version_81__?
+pip install webdriver-manager  from selenium import webdriver from webdriver_manager.chrome import ChromeDriverManager  driver = webdriver.Chrome(ChromeDriverManager().install())
+from selenium import webdriver from webdriver_manager.chrome import ChromeDriverManager  driver = webdriver.Chrome(ChromeDriverManager().install()) 
+// C# .Net update NuGet package, then ChromeDriver driver = new ChromeDriver(@&quot;C:\pathtodriver&quot;);

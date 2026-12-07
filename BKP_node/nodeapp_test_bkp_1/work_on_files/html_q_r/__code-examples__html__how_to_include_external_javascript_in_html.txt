@@ -1,0 +1,7 @@
+__code-examples__html__how_to_include_external_javascript_in_html__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;/path/to/script.js&quot;&gt;&lt;/script&gt;
+&lt;html&gt;     &lt;head&gt;             &lt;/head&gt;     &lt;body&gt;              &lt;script type=&quot;text/javascript&quot; src=es4.js&gt;&lt;/script&gt;                 &lt;/body&gt;          &lt;/html&gt; 
+&lt;script type=&quot;text/javascript&quot; src=&quot;path-to-javascript-file.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;
+&lt;script src=&quot;name.js&quot;&gt; 	//put in your javascript here &lt;/script&gt;
+&lt;script src=&quot;filename.js&quot;&gt;&lt;/script&gt;

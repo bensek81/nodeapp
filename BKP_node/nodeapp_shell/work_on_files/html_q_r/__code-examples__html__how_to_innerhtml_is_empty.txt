@@ -1,0 +1,2 @@
+__code-examples__html__how_to_innerhtml_is_empty__?
+element.innerHTML.length == 0 ? element.appendChild(createdEl) : (element.innerHTML = '', modalNote.appendChild(createdEl));

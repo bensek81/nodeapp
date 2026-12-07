@@ -1,0 +1,7 @@
+__code-examples__html__Html_tab__?
+&amp;nbsp;  &lt;!-- 1 space --&gt; &amp;ensp;	&lt;!-- tab; 2 space --&gt; &amp;emsp;	&lt;!-- tab; 4 space --&gt;
+&amp;emsp;
+&amp;#9; or &amp;tab;
+&lt;p style=&quot;text-indent :5em;&quot; &gt; &lt;/p&gt;
+&lt;d style=&quot;padding-left:1em;&quot; &gt; &lt;/d&gt;
+const showHideAll =(list)=&gt;{   for(var i = 0; i &lt; list.length; i++){       list[i].classList.remove('show');       list[i].classList.add('hide'); // depending on what you're doing   } }  window.onload = function() {   let innerDiv = document.getElementsByClassName(&quot;inner-description&quot;);   let clicked = document.querySelectorAll('.show-hide-description');   clicked.forEach((item, i) =&gt; {     let clickedId = item.id;     document.querySelector(`#${clickedId}`).addEventListener('click',()=&gt;{       let clickedIdDescription = document.getElementById(`${clickedId}-description`);       if(clickedIdDescription.classList.contains('show')){         showHideAll(innerDiv)       } else {         showHideAll(innerDiv)         clickedIdDescription.classList.remove('hide');         clickedIdDescription.classList.add('show');       }     })   }); } 

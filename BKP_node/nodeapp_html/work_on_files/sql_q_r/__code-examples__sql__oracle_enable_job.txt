@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_enable_job__?
+BEGIN 	DBMS_SCHEDULER.enable(name =&gt; '&quot;schema&quot;.&quot;job_name&quot;'); END;

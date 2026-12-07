@@ -1,0 +1,2 @@
+__code-examples__python__python_dict_to_url_params__?
+&gt;&gt;&gt; import urllib &gt;&gt;&gt; urllib.urlencode({'p': [1, 2, 3]}, doseq=True) 'p=1&amp;p=2&amp;p=3'

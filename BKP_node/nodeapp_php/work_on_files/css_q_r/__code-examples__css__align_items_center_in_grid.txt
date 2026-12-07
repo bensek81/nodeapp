@@ -1,0 +1,4 @@
+__code-examples__css__align_items_center_in_grid__?
+.parent-element {    display: grid;    place-items: center; }
+.grid {   display: grid;   align-items: center; /* left and right */   justify-content: center; /* up and down */ }
+article {   display: inline-grid;   grid-template-rows: 100px 100px 100px;   grid-template-columns: 100px 100px 100px;   grid-gap: 3px; }  section {   display: flex;   justify-content: center;   align-items: center;   border: 2px solid black;   font-size: 3em; }

@@ -1,0 +1,7 @@
+__code-examples__shell__conda_create_environment_from_file__?
+conda create -n myenv python=3.6
+conda create -n myenv python=x.x
+conda env create -f environment.yml
+# save conda env to .yml  conda env export &gt; environment.yml
+conda env list 
+conda create -n  	NAME 		python=3.8

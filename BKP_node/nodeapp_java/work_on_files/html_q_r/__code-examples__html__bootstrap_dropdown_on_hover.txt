@@ -1,0 +1,3 @@
+__code-examples__html__bootstrap_dropdown_on_hover__?
+&lt;body&gt; &lt;style&gt; 	.dropdown:hover&gt;.dropdown-menu{ 		display: block; 	} &lt;/style&gt; &lt;/body&gt;
+... &lt;div class=&quot;collapse navbar-collapse&quot; data-hover=&quot;dropdown&quot; data-animations=&quot;fadeInDown fadeInRight fadeInUp fadeInLeft&gt;     &lt;ul class=&quot;nav navbar-nav&quot;&gt;     ...     &lt;/ul&gt; &lt;/div&gt; ... or ... &lt;div class=&quot;collapse navbar-collapse&quot;&gt;     &lt;ul class=&quot;nav navbar-nav&quot; data-hover=&quot;dropdown&quot; data-animations=&quot;fadeInDown fadeInRight fadeInUp fadeInLeft&gt;     ...     &lt;/ul&gt; &lt;/div&gt; ... 

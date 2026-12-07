@@ -1,0 +1,4 @@
+__code-examples__sql__show_table_info_mysql__?
+show tables; 
+Copied mysql&gt; DESCRIBE pet; +---------+-------------+------+-----+---------+-------+ | Field   | Type        | Null | Key | Default | Extra | +---------+-------------+------+-----+---------+-------+ | name    | varchar(20) | YES  |     | NULL    |       | | owner   | varchar(20) | YES  |     | NULL    |       | | species | varchar(20) | YES  |     | NULL    |       | | sex     | char(1)     | YES  |     | NULL    |       | | birth   | date        | YES  |     | NULL    |       | | death   | date        | YES  |     | NULL    |       | +---------+-------------+------+-----+---------+-------+
+Press CTRL+C to copy SHOW [EXTENDED] [FULL] TABLES     [{FROM | IN} db_name]     [LIKE 'pattern' | WHERE expr]

@@ -1,0 +1,2 @@
+__code-examples__php__php_fwrite_new_line__?
+$data = 'my data' . PHP_EOL . 'my data'; $fp = fopen('my_file', 'a'); fwrite($fp, $data); fclose($fp);

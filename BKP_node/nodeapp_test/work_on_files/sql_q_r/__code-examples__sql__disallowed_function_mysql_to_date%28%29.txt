@@ -1,0 +1,6 @@
+__code-examples__sql__disallowed_function_mysql_to_date%28%29__?
+mysql&gt; Select STR_TO_DATE('22.10.2017',GET_FORMAT(DATE,'EUR'))AS 'EUROPEAN FORMAT'; +-----------------+ | EUROPEAN FORMAT | +-----------------+ | 2017-10-22 &nbsp; &nbsp; &nbsp;| +-----------------+ 1 row in set (0.00 sec)
+mysql&gt; SELECT STR_TO_DATE('18,05,2009','%d,%m,%Y'); +--------------------------------------+ | STR_TO_DATE('18,05,2009','%d,%m,%Y') | +--------------------------------------+ | 2009-05-18                           |  +--------------------------------------+ 1 row in set (0.00 sec) 
+SELECT STR_TO_DATE('18,05,2009','%d,%m,%Y');  
+                                     SELECT STR_TO_DATE('21,5,2013','%d,%m,%Y');
+mysql&gt; Select * from date_testing1; +-------+------------+ | Name | Date &nbsp; &nbsp; &nbsp; &nbsp;| +-------+------------+ | Ram &nbsp; | 2017-05-03 | | Shyam | 2003-10-31 | +-------+------------+ 2 rows in set (0.07 sec)  mysql&gt; Select Name, Date, DATE_FORMAT(date,GET_FORMAT(date,'USA'))AS 'DATE IN US FORMAT'from date_testing1 Where Name='Ram'; +------+------------+-------------------+ | Name | Date &nbsp; &nbsp; &nbsp; | DATE IN US FORMAT | +------+------------+-------------------+ | Ram | 2017-05-03 &nbsp;| 05.03.2017 &nbsp; &nbsp; &nbsp; &nbsp;| +------+------------+-------------------+ 1 row in set (0.00 sec)

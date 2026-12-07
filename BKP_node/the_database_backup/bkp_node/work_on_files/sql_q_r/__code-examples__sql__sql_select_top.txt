@@ -1,0 +1,3 @@
+__code-examples__sql__sql_select_top__?
+syntax -&gt; SELECT column_name(s) FROM table_name WHERE ROWNUM &lt;= number  ////example/// SELECT * FROM Persons WHERE ROWNUM &lt;=5 
+-- SQL Server / MS Access Syntax: SELECT TOP number|percent column_name(s) FROM table_name WHERE condition; -- MySQL Syntax: SELECT column_name(s) FROM table_name WHERE condition LIMIT number; -- Oracle 12 Syntax: SELECT column_name(s) FROM table_name ORDER BY column_name(s)      FETCH FIRST number ROWS ONLY; -- Older Oracle Syntax: SELECT column_name(s) FROM table_name WHERE ROWNUM &lt;= number;

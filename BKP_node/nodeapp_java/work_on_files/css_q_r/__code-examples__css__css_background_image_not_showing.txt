@@ -1,0 +1,3 @@
+__code-examples__css__css_background_image_not_showing__?
+.container {     background-image: url(&quot;img/rose.jpg&quot;);  	height: 800px; } /* Check Path to image, in this case, its in a folder called img */ /* Check if you Linked your css File on your header, you Link it in the  	Header like this &lt;link rel=&quot;stylesheet&quot; href=&quot;main.css&quot;&gt; */ /* Check if the Name of your Image is the same like how you saved it */  
+body { background: url('image_path_name') repeat 0 0; }  Make sure image_path_name is correctly written, if not then kindly check file extension once.  Thanks!!

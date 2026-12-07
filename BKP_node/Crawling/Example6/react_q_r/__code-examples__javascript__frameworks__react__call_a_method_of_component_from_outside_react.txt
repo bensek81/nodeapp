@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__call_a_method_of_component_from_outside_react__?
+
+const MyComponent = ({myRef}) => {
+  const handleClick = () => alert('hello world')
+  myRef.current.handleClick = handleClick
+  return (<button onClick={handleClick}>Original Button</button>)
+}
+
+MyComponent.defaultProps = {
+  myRef: {current: {}}
+}
+
+const MyParentComponent = () => {
+  const myRef = React.useRef({})
+  return (
+    <>
+      <MyComponent 
+        myRef={myRef}
+      />
+      <button onClick={myRef.current.handleClick}>
+        Additional Button
+      </button>
+    </>
+  )
+}
+__code-examples__javascript__frameworks__react__call_a_method_of_component_from_outside_react__?
+<!-- Parent.vue -->
+<template>
+  <ChildComponent ref="child" />
+</template>
+
+// Somewhere in Parent.vue
+this.$refs.child.method();

@@ -1,0 +1,4 @@
+__code-examples__python__import_pandas__?
+import pandas as pd
+import pandas as pd  url = 'random .csv file link'  df = pd.read_csv(url)   # Pandas is an open source Python package that is most widely used for data science/data analysis and machine learning tasks
+you should be in the same dir as .py file   df = pd.read_csv('your_file_name.csv')

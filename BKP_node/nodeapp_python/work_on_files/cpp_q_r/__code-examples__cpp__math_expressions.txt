@@ -1,0 +1,2 @@
+__code-examples__cpp__math_expressions__?
+#include&lt;iostream&gt; #include&lt;cmath&gt; #include&lt;iomanip&gt;  unsigned long long factorial(unsigned long long );  unsigned long long factorial(unsigned long long num){      if(num&lt;=0)         return 1;      return num * factorial(num-1); }  int main() {     std::cout&lt;&lt;&quot;Enter number\t&quot;&lt;&lt;std::endl;     unsigned long long num,number;     std::cin &gt;&gt; num;     std::cout&lt;&lt;std::fixed&lt;&lt;std::setprecision(9)&lt;&lt;factorial(num)/pow(num,num)&lt;&lt;std::endl;      }   

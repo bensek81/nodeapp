@@ -1,0 +1,2 @@
+__code-examples__python__strptime_python_decimal_seconds__?
+&gt;&gt;&gt; from datetime import datetime &gt;&gt;&gt; a = datetime.strptime('26/01/12 23:50:32.123', '%d/%m/%y %H:%M:%S.%f') &gt;&gt;&gt; a.microsecond 

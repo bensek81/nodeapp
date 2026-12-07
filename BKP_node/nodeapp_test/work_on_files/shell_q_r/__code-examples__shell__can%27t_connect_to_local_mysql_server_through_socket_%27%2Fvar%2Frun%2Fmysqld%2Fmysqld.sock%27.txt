@@ -1,0 +1,7 @@
+__code-examples__shell__can%27t_connect_to_local_mysql_server_through_socket_%27%2Fvar%2Frun%2Fmysqld%2Fmysqld.sock%27__?
+# Start your mysql server /etc/init.d/mysql start
+&gt; ln -s /var/lib/mysql/mysql.sock /tmp/mysql.sock &gt;  &gt; service mysql start or service mysql start
+service mysql start 
+# this saved my ass # first  you must perform a graceful shutdown of the server from the command line rather than powering off the server shutdown -h now  # an additional method for getting it back up again when you run into this problem is to move mysql.sock  # to centos mv /var/lib/mysql/mysql.sock /var/lib/mysql/mysql.sock.bak  # to ubuntu mv /var/run/mysqld/mysqld.sock /var/run/mysqld/mysqld.sock.bak  # restart mysql service mysqld start
+sudo apt-get install mysql-server 
+#/usr/sbin/mysqld --defaults-file=/etc/mysql/my.cnf --basedir=/usr --datadir=/var/lib/mysql --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/run/mysqld/mysqld.sock 

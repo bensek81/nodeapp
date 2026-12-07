@@ -1,0 +1,2 @@
+__code-examples__html__asp_net_mvc_5_add_logo_to_navbar__?
+&lt;a href=&quot;@Url.Action(&quot;Index&quot;, &quot;Home&quot;)&quot; class=&quot;navbar-brand&quot;&gt;     &lt;img src=&quot;img/accomodator-mini.png&quot; title=&quot;title&quot; alt=&quot;additional title&quot; /&gt; &lt;/a&gt; &lt;!-- Note: I'd add style=&quot;margin: 0px 0px&quot; after the class,  because navbard-brand has a 15px margin that would lead the image to be rendered moved downwards. --&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__electron_quit_app_from_renderer__?
+// In your renderer process const {ipcRenderer} = require('electron'); const closeApp = document.getElementById('closeApp'); closeApp.addEventListener('click', () =&gt; {     ipcRenderer.send('close-me') });  // In your app main process const {ipcMain} = require('electron') ipcMain.on('close-me', (evt, arg) =&gt; {   app.quit() })

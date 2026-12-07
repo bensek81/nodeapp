@@ -1,0 +1,4 @@
+__code-examples__shell__use_nvm_to_install_latest_node__?
+//lists all versions nvm ls-remote  //installs the version you want (in this case version 14.0.0) nvm install v14.0.0  //use the version that you installed as the default nvm use v14.0.0 
+$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
+curl -sL https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.0/install.sh -o install_nvm.sh 

@@ -1,0 +1,7 @@
+__code-examples__python__python_2_decimal_places__?
+num = 123.4567 formatted_num = '{0:.2f}'.format(num) # to 2 decimal places # formatted_num = '123.46'
+print(format(432.456, &quot;.2f&quot;))  &gt;&gt; 432.45  print(format(321,&quot;.2f&quot;))  &gt;&gt; 321.00
+a_float = 3.14159 formatted_float = &quot;{:.2f}&quot;.format(a_float)
+&gt;&gt;&gt; foobar = 3.141592 &gt;&gt;&gt; print(f'My number is {foobar:.2f} - look at the nice rounding!')  My number is 3.14 - look at the nice rounding! 
+print (&quot;{0:.2f}&quot;.format(a)) 
+&gt;&gt;&gt; from decimal import * &gt;&gt;&gt; getcontext().prec = 6 &gt;&gt;&gt; Decimal(1) / Decimal(7) Decimal('0.142857') &gt;&gt;&gt; getcontext().prec = 28 &gt;&gt;&gt; Decimal(1) / Decimal(7) Decimal('0.1428571428571428571428571429') 

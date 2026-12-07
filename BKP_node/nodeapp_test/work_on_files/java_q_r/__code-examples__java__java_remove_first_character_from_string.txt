@@ -1,0 +1,7 @@
+__code-examples__java__java_remove_first_character_from_string__?
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+String string = &quot;Hello World&quot;;  //Remove first character string.substring(1); //ello World  //Remove last character string.substring(0, string.length()-1); //Hello Worl  //Remove first and last character string.substring(1, string.length()-1); //ello Worl
+private static String removeLastChar(String str) {     return str.substring(0, str.length() - 1); }
+s = &quot;hello&quot; print s[1:]
+String str = &quot;Hello World&quot;; String str2 = str.substring(1,str.length());
+&quot;Hello World&quot;.substring(1)  // ello World

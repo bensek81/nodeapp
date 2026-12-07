@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_express_js_set_server_timeout__?
+const PORT = 3000;
+const server = app.listen(PORT);
+
+const timeout = 50*1000; // example timeout of 50 seconds
+server.setTimeout(timeout);

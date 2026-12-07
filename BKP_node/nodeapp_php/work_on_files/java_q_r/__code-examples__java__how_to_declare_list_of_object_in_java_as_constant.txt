@@ -1,0 +1,2 @@
+__code-examples__java__how_to_declare_list_of_object_in_java_as_constant__?
+public static final List&lt;String&gt; list = Collections.unmodifiableList(     new ArrayList&lt;String&gt;() {{         add(&quot;foo&quot;);         add(&quot;bar&quot;);         // etc     }}); 

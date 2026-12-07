@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+$('.myCheckbox').prop('checked', true);
+$('.myCheckbox').prop('checked', false);__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);  //false for uncheck
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);  //false for uncheck__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+if ($('#check_id').is(":checked"))
+{
+  // it is checked
+}__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+//jQuery 1.6+ use:
+$('.checkboxClass').prop('checked', true);
+//jQuery 1.5.x and below use:
+$('.checkboxClass').attr('checked', true);__code-examples__javascript__frameworks__jquery__jquery_set_checkbox_checked__?
+<script>
+	//jQuery 1.6+ use
+	$('#checkbox').prop('checked', true);
+
+	//jQuery 1.5.x and below use
+	$('#checkbox').attr('checked', true);
+</script>

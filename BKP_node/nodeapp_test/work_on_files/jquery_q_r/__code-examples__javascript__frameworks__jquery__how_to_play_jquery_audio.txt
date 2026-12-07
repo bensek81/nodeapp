@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_play_jquery_audio__?
+$('document').ready(function() {
+  const audio = new Audio("source.mp3" );
+  audio.play();
+  });

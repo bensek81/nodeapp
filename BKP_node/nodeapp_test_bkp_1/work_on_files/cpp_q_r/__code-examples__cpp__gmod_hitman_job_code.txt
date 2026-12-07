@@ -1,0 +1,2 @@
+__code-examples__cpp__gmod_hitman_job_code__?
+TEAM_TERRORL = DarkRP.createJob(&quot;Terrorist Leader&quot;, {     color = Color(255, 140, 0, 255),     model = &quot;models/codplayers/opfor4.mdl&quot;,     description = [[]],     weapons = {&quot;m9k_ak47&quot;, &quot;m9k_ied_detonator&quot;, &quot;m9k_suicide_bomb&quot;, &quot;m9k_proxy_mine&quot;, &quot;m9k_rpg7&quot;}     command = &quot;terroristl&quot;,     max = 1,     salary = 150,     admin = 0,     vote = true,     hasLicense = false,     category = &quot;Citizens&quot;, })

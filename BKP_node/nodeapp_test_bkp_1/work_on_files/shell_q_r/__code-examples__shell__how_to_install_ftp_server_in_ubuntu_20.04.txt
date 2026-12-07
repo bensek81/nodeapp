@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_ftp_server_in_ubuntu_20.04__?
+sudo apt install vsftpd sudo echo write_enable=YES &gt;&gt; /etc/vsftpd.conf sudo systemctl restart vsftpd  # if running a UFW firewall do: sudo ufw allow 20:21/tcp sudo ufw allow 30000:31000/tcp sudo ufw allow OpenSSH sudo ufw disable &amp;&amp; sudo ufw enable

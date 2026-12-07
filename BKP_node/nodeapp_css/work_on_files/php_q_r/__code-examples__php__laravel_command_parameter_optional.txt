@@ -1,0 +1,2 @@
+__code-examples__php__laravel_command_parameter_optional__?
+protected $signature = 'order:check {--silent=y}'        public function handle() { $silent = $this-&gt;option('silent'); if ($this-&gt;confirm('This will run the command code continue?') || $silent) {

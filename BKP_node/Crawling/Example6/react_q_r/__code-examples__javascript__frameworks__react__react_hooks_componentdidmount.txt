@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__react_hooks_componentdidmount__?
+useEffect(() => {
+	console.log('I am the new componentDidMount')
+}, [])
+// Don't forget the empty array at the end__code-examples__javascript__frameworks__react__react_hooks_componentdidmount__?
+For componentDidMount
+useEffect(() => {
+  // Your code here
+}, []);
+
+For componentDidUpdate
+useEffect(() => {
+  // Your code here
+}, [yourDependency]);
+
+For componentWillUnmount
+useEffect(() => {
+  // componentWillUnmount
+  return () => {
+     // Your code here
+  }
+}, [yourDependency]);

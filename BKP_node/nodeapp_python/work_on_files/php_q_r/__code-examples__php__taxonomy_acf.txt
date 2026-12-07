@@ -1,0 +1,2 @@
+__code-examples__php__taxonomy_acf__?
+&lt;?php  $term = get_field('taxonomy_field_name'); if( $term ): ?&gt;     &lt;h2&gt;&lt;?php echo esc_html( $term-&gt;name ); ?&gt;&lt;/h2&gt;     &lt;p&gt;&lt;?php echo esc_html( $term-&gt;description ); ?&gt;&lt;/p&gt; &lt;?php endif; ?&gt;

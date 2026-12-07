@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__foreach_selector_in_jquery__?
+Use each: 'i' is the postion in the array, obj is the DOM object that you are iterating (can be accessed through the jQuery wrapper $(this) as well).
+
+$('selector').each(function(i, obj) {
+    //test
+});__code-examples__javascript__frameworks__jquery__foreach_selector_in_jquery__?
+Use each: 'i' is the postion in the array, obj is the DOM object that you are iterating (can be accessed through the jQuery wrapper $(this) as well).
+
+$('selector').each(function(i, obj) {
+    //test
+});

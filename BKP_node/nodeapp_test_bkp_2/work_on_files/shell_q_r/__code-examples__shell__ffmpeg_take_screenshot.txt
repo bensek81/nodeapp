@@ -1,0 +1,2 @@
+__code-examples__shell__ffmpeg_take_screenshot__?
+ffmpeg -i inputvideo.mp4 -ss 00:00:03 -frames:v 1 outputimage.jpeg

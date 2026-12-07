@@ -1,0 +1,4 @@
+__code-examples__sql__SQL_Server_reset_ID__?
+	DBCC CHECKIDENT ('table name', RESEED , 0)
+DBCC CHECKIDENT ('[TestTable]', RESEED, 0); GO 
+USE &lt;databasename&gt;;   GO   DBCC CHECKIDENT ('&lt;tablename&gt;.&lt;columnname&gt;', &lt;value&gt;, &lt;incrementby&gt;);   GO 

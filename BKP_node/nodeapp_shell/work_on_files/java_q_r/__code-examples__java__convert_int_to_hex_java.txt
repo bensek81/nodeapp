@@ -1,0 +1,3 @@
+__code-examples__java__convert_int_to_hex_java__?
+public class DecimalToHexExample2{     public static String toHex(int decimal){          int rem;        String hex=&quot;&quot;;         char hexchars[]={'0','1','2','3','4','5','6','7','8','9','A','B','C','D','E','F'};       while(decimal&gt;0)        {          rem=decimal%16;           hex=hexchars[rem]+hex;           decimal=decimal/16;        }       return hex;   }     public static void main(String args[]){            System.out.println(&quot;Hexadecimal of 10 is: &quot;+toHex(10));        System.out.println(&quot;Hexadecimal of 15 is: &quot;+toHex(15));        System.out.println(&quot;Hexadecimal of 289 is: &quot;+toHex(289));   }} 
+int integer = 18;  String hexString = Integer.toHexString(integer);

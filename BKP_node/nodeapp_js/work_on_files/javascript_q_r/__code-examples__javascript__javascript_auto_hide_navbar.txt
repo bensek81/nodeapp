@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_auto_hide_navbar__?
+$(window).click(function(e) {      if($(&quot;.navbar-collapse&quot;).hasClass(&quot;show&quot;)){        $('.navbar-collapse').removeClass(&quot;show&quot;);         e.preventDefault();        } });   $('.navbar-collapse').click(function(event){       event.stopPropagation(); });  // use 'navbar-collapse' on your navbar

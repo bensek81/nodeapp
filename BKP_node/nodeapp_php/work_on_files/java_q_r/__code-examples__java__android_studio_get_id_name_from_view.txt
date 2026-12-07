@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_get_id_name_from_view__?
+//Don't get the ID name/string from the view ID.  //Instead use the  android:tag = &quot;String&quot; //in your xml   //Then in Java use  View.getTag()    //To still get the ID name/string from view ID. getResources().getResourceEntryName(View.getId())

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_close_a_jframe_in_java_with_an_if_statement__?
+Jframe frame = new Jframe(); int count = 0; if(count==10){   frame.setVisable(false);   frame.dispose(); }

@@ -1,0 +1,2 @@
+__code-examples__shell__command_separate_words_into_lines__?
+Just use tr command for this purpose: tr -s '[[:punct:][:space:]]' '\n' Example for cat file.txt | tr -s '[[:punct:][:space:]]' '\n'

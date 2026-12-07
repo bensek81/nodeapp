@@ -1,0 +1,3 @@
+__code-examples__sql__sql_syntax__?
+select [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; from &lt;TABLE_NAME&gt; [join &lt;JOIN_CONDITION&gt;] [where &lt;CONDITION&gt;] [group by &lt;COLUMN_NAME&gt;] [having &lt;SEARCH_CONDITION&gt;] [order by &lt;SORT_SPECIFICATION&gt;]   /* Specifically for SQL -&gt; Oracle  LEGEND:  [...]   :   optional entries &lt;...&gt;   :   your specific entry */
+Used alongside a WHERE clause as a shorthand for multiple OR conditions. So instead of: SELECT * FROM users WHERE country = 'USA' OR country = 'United Kingdom' OR country = 'Russia' OR country = 'Australia'; You can use: SELECT * FROM users WHERE country IN ('USA', 'United Kingdom', 'Russia', 'Australia');

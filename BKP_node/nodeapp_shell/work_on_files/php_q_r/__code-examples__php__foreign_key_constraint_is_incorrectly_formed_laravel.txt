@@ -1,0 +1,2 @@
+__code-examples__php__foreign_key_constraint_is_incorrectly_formed_laravel__?
+When creating a new table in Laravel. A migration will be generated like: $table-&gt;bigIncrements('id');  Instead of (in older Laravel versions: $table-&gt;increments('id');

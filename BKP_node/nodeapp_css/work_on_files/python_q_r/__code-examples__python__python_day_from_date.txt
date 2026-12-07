@@ -1,0 +1,6 @@
+__code-examples__python__python_day_from_date__?
+import datetime date = '2021-05-21 11:22:03' datem = datetime.datetime.strptime(date, &quot;%Y-%m-%d %H:%M:%S&quot;) print(datem.day)        # 25 print(datem.month)      # 5 print(datem.year)       # 2021 print(datem.hour)       # 11 print(datem.minute)     # 22 print(datem.second)     # 3
+import datetime dt = datetime.datetime.today() year = dt.year month = dt.month day = dt.day
+&gt;&gt;&gt; import datetime &gt;&gt;&gt; today = datetime.datetime.now() &gt;&gt;&gt; print today 2009-03-06 15:37:02.484000 &gt;&gt;&gt; today.strftime('%j') '065'
+from datetime import datetime  day_of_year = datetime.now().timetuple().tm_yday
+# int value range: 0-6, monday-sunday weekday = datetime.weekday()

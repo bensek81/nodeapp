@@ -1,0 +1,3 @@
+__code-examples__python__copy_image_from_one_folder_to_another_in_python__?
+import glob import shutil import os  src_dir = &quot;your/source/dir&quot; dst_dir = &quot;your/destination/dir&quot; for jpgfile in glob.iglob(os.path.join(src_dir, &quot;*.jpg&quot;)):     shutil.copy(jpgfile, dst_dir) 
+import shutil import os  os.chdir('source_image_dir_path') dst_dir = &quot;your_destination_dir_path&quot; for f in os.listdir():     shutil.copy(f, dst_dir)

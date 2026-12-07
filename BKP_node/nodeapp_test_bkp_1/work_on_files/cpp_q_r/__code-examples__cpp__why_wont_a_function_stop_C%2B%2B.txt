@@ -1,0 +1,2 @@
+__code-examples__cpp__why_wont_a_function_stop_C%2B%2B__?
+//check location of return statement  //Add return statement after void case '2': 		void displayInfo(); 		return displayInfo(); 		break;  //Not after switch closes, as then it will return nevertheless

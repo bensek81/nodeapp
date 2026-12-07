@@ -1,0 +1,3 @@
+__code-examples__css__custom_checkbox_with_image_css__?
+&lt;div&gt;Check me!&lt;/div&gt; &lt;input id=&quot;trigger&quot; type=&quot;checkbox&quot;&gt; &lt;label for=&quot;trigger&quot; class=&quot;checker&quot;&gt;&lt;/label&gt; 
+#trigger { &nbsp;&nbsp;display: none; } .checker { &nbsp;&nbsp;background-image: url(assets/checkboxes.png); &nbsp;&nbsp;background-position: left center; &nbsp;&nbsp;background-size: auto 100%; &nbsp;&nbsp;width: 40px; &nbsp;&nbsp;height: 40px; &nbsp;&nbsp;background-repeat: no-repeat; } #trigger:checked + .checker { &nbsp;&nbsp;background-position: right center; } 

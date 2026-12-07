@@ -1,0 +1,2 @@
+__code-examples__cpp__cmd_color_text_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;windows.h&gt;  int main() {     HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);     for(int k = 1; k &lt; 255; k++) //higher k = more colour     {         SetConsoleTextAttribute(hConsole, k);         std::cout &lt;&lt; k &lt;&lt; std::endl;     } }

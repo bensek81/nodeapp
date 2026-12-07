@@ -1,0 +1,2 @@
+__code-examples__html__get_all_href_from_html__?
+var arr = [], l = document.links; for(var i=0; i&lt;l.length; i++) {   arr.push(l[i].href); }

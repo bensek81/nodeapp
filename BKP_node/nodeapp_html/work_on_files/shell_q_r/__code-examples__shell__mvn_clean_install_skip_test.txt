@@ -1,0 +1,4 @@
+__code-examples__shell__mvn_clean_install_skip_test__?
+mvn clean install -Dmaven.test.skip=true
+mvn package -Dmaven.test.skip=true 
+mvn install -Dcheckstyle.skip

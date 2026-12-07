@@ -1,0 +1,3 @@
+__code-examples__php__symnfony_bearer_token__?
+ 'auth_bearer' =&gt; 'the-bearer-token',
+$authorizationHeader = $request-&gt;headers-&gt;get('Authorization');         $authorizationHeaderArray = explode(' ', $authorizationHeader);         $token = $authorizationHeaderArray[1] ?? null;         $jwtToken = $this-&gt;JWTEncoder-&gt;decode($token);         dd($jwtToken);

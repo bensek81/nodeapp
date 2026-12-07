@@ -1,0 +1,5 @@
+__code-examples__python__python_if_statement_multiple_lines__?
+# ex. 1 if (cond1 == 'val1' and cond2 == 'val2' and         cond3 == 'val3' and cond4 == 'val4'):     do_something      # Also, don't forget the whitespace is more flexible than you might think: # ex. 2 if (           cond1 == 'val1' and cond2 == 'val2' and         cond3 == 'val3' and cond4 == 'val4'    ):     do_something if    (cond1 == 'val1' and cond2 == 'val2' and         cond3 == 'val3' and cond4 == 'val4'):     do_something
+if conditionA and conditionB: 	print('and')      if conditionA or conditionB:   	print('or')
+&gt;&gt;&gt; i=100 &gt;&gt;&gt; a = 1 if i&lt;100 else 2 if i&gt;100 else 0 &gt;&gt;&gt; a 0 &gt;&gt;&gt; i=101 &gt;&gt;&gt; a = 1 if i&lt;100 else 2 if i&gt;100 else 0 &gt;&gt;&gt; a 2 &gt;&gt;&gt; i=99 &gt;&gt;&gt; a = 1 if i&lt;100 else 2 if i&gt;100 else 0 &gt;&gt;&gt; a 1 
+a = &quot;neg&quot; if b&lt;0 else &quot;pos&quot; if b&gt;0 else &quot;zero&quot;

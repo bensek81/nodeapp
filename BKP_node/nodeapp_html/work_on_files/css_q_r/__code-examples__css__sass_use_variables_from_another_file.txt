@@ -1,0 +1,5 @@
+__code-examples__css__sass_use_variables_from_another_file__?
+// When importing the master, you leave out the underscore, and it // will look for a file with the underscore. This prevents the SCSS // compiler from generating a CSS file from it. @import &quot;assets/master&quot;;  // Then do the rest of my CSS afterwards: .text { color: $accent; }  // assets/_master.scss  $accent: #6D87A7;            $error: #811702; 
+//_variables.scss  $light: #f5f5f5; $dark: ##2e3033;  //_theme.scss @import './_variables'; //relative path to file body { 	background-color: $dark; }
+// assets/_master.scss  $accent: #6D87A7;            $error: #811702; 
+// When importing the master, you leave out the underscore, and it // will look for a file with the underscore. This prevents the SCSS // compiler from generating a CSS file from it. @import &quot;assets/master&quot;;  // Then do the rest of my CSS afterwards: .text { color: $accent; } 

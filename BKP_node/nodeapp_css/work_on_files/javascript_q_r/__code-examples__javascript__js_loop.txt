@@ -1,0 +1,7 @@
+__code-examples__javascript__js_loop__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+var i; //defines i for (i = 0; i &lt; 5; i++) { //starts loop   console.log(&quot;The Number Is: &quot; + i); //What ever you want }; //ends loop //Or: console.log(&quot;The Number Is: &quot; + 0); console.log(&quot;The Number Is: &quot; + 1); console.log(&quot;The Number Is: &quot; + 2); console.log(&quot;The Number Is: &quot; + 3); console.log(&quot;The Number Is: &quot; + 4); //They do the same thing! //Hope I helped!
+for (var i; i &lt; 10; i++) {    }
+let array = ['Item 1', 'Item 2', 'Item 3'];  array.forEach(item =&gt; { 	console.log(item); // Logs each 'Item #' });
+let str = &quot;&quot;;  for (let i = 0; i &lt; 9; i++) {   str = str + i; }  console.log(str); // expected output: &quot;012345678&quot; 
+test

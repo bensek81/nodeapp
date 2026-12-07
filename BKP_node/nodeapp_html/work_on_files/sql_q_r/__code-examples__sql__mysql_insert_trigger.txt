@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_insert_trigger__?
+DELIMITER //  CREATE TRIGGER contacts_after_insert AFTER INSERT    ON contacts FOR EACH ROW BEGIN    -- Insert record into audit table    INSERT INTO contacts_audit    ( contact_id,      created_date,      created_by)    VALUES    ( NEW.contact_id,      SYSDATE(),      &quot;Admin&quot; ); END; //  DELIMITER ;

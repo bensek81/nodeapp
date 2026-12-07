@@ -1,0 +1,5 @@
+__code-examples__javascript__session_storage__?
+// Save data to sessionStorage sessionStorage.setItem('key', 'value');  // Get saved data from sessionStorage let data = sessionStorage.getItem('key');  // Remove saved data from sessionStorage sessionStorage.removeItem('key');  // Remove all saved data from sessionStorage sessionStorage.clear(); 
+	var setsession = window.sessionStorage.setItem(&quot;animals&quot;, &quot;cat&quot;); 	var getsession = window.sessionStorage.getItem(&quot;animals&quot;); 	console.log(getsession);
+sessionStorage is like localStorage except that it is cleared when the page session ends meaning when you close  your chrome tab or any other browser tab  usage methods  // Save data to sessionStorage sessionStorage.setItem('key', 'value');  // Get saved data from sessionStorage let data = sessionStorage.getItem('key');  // Remove saved data from sessionStorage sessionStorage.removeItem('key');  // Remove all saved data from sessionStorage sessionStorage.clear();
+sessionStorage is like localStorage except that it is cleared when the page session ends  		&mdash; that is, when the page is closed.    	

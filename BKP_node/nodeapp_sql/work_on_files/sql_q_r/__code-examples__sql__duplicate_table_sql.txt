@@ -1,0 +1,5 @@
+__code-examples__sql__duplicate_table_sql__?
+Multiple field= SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1  Single field= SELECT _column, COUNT(*)  FROM _table GROUP BY _column HAVING COUNT(*) &gt; 1
+CREATE TABLE new_table LIKE original_table; INSERT INTO new_table SELECT * FROM original_table;
+CREATE TABLE new_table LIKE original_table;
+ALTER TABLE Table1 ADD SubCategory2 {Type of subcategory 1} {NULL|NOT NULL}  UPDATE Table1 SET SubCategory2 = SubCategory; 

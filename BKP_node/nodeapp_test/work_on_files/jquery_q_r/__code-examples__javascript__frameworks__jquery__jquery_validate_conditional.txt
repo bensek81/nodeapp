@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_validate_conditional__?
+$("#client-form").validate({
+  focusInvalid: false,
+  ignore: [],
+  rules: {
+    salaryband: {
+      required: function(element) {
+        return $('#job-earnings-salary').is(':checked')
+      }
+    }
+  }
+});

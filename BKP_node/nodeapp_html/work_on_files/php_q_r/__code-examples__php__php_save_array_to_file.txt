@@ -1,0 +1,2 @@
+__code-examples__php__php_save_array_to_file__?
+$arr1 = array ('a'=&gt;1,'b'=&gt;2,'c'=&gt;3,'d'=&gt;4,'e'=&gt;5); file_put_contents(&quot;array.json&quot;,json_encode($arr1)); # array.json =&gt; {&quot;a&quot;:1,&quot;b&quot;:2,&quot;c&quot;:3,&quot;d&quot;:4,&quot;e&quot;:5} $arr2 = json_decode(file_get_contents('array.json'), true); $arr1 === $arr2 # =&gt; true

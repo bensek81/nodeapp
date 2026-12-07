@@ -1,0 +1,7 @@
+__code-examples__css__center_a_div_css__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); }
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.MyDiv{   	display: block;   	margin-left: auto; 	margin-right: auto; }
+/* 2 Ways to center a div in css */ /* Display Flex */ .center {	   display: flex;   justify-content: center;   align-items: center;   min-height: 100vh; }  /* Display Grid */ .center {	   display: grid;   place-items: center;   min-height: 100vh; }

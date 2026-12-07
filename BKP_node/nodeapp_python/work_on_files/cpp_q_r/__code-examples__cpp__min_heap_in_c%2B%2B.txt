@@ -1,0 +1,7 @@
+__code-examples__cpp__min_heap_in_c%2B%2B__?
+priority_queue &lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt; minHeap;
+priority_queue &lt;int&gt; maxHeap; 
+#include&lt;queue&gt; std::priority_queue &lt;int, std::vector&lt;int&gt;, std::greater&lt;int&gt; &gt; minHeap; 
+// C++ program to show that priority_queue is by  // default a Max Heap  #include &lt;bits/stdc++.h&gt;  using namespace std;   // Driver code  int main ()  {  	// Creates a max heap  	priority_queue &lt;int&gt; pq;  	pq.push(5);  	pq.push(1);  	pq.push(10);  	pq.push(30);  	pq.push(20);   	// One by one extract items from max heap  	while (pq.empty() == false)  	{  		cout &lt;&lt; pq.top() &lt;&lt; &quot; &quot;;  		pq.pop();  	}   	return 0;  }  
+priority_queue &lt;int, vector&lt;int&gt;, greater&lt;int&gt; &gt; pq;
+priority_queue&lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt; minHeap;

@@ -1,0 +1,4 @@
+__code-examples__cpp__swap_in_cpp__?
+int a{}, b{}, temp{}; cin &gt;&gt; a &gt;&gt; b;    //===================== METHOD-1    temp = a;    a = b;    b = temp;    //===================== METHOD-2 ( XOR ^ )   // example: a^b =  5^7    a = a ^ b;   // 5^7    b = a ^ b;   // 5 ^ 7 ^ 7  //5 ( 7 &amp; 7 dismissed)    a = a ^ b;   // 5 ^ 7 ^ 5  //7 ( 5 &amp; 5 dismissed)    //===================== METHOD-3  ( swap() )   swap(a, b);    cout &lt;&lt; &quot;a &quot; &lt;&lt; a &lt;&lt; endl;   cout &lt;&lt; &quot;b &quot; &lt;&lt; b &lt;&lt; endl; 
+Return Value: The function does not return anything, it swaps the values of the two variables
+int main() { 	int a = 5; 	int b = 10;    	swap(a, b);    	cout &lt;&lt; &quot;a = &quot; &lt;&lt; a &lt;&lt; endl; 	cout &lt;&lt; &quot;b = &quot; &lt;&lt; b &lt;&lt; endl; }

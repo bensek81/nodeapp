@@ -1,0 +1,3 @@
+__code-examples__sql__sql_server_select_where_date__?
+select * from test where cast ([date] as date) = '03/19/2014'; 
+ select * from test   where datediff(day, date, '03/19/2014') = 0

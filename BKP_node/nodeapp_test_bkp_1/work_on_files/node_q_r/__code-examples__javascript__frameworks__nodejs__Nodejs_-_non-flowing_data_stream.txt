@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__Nodejs_-_non-flowing_data_stream__?
+import { createReadStream, ReadStream } from 'fs';
+
+var readStream: ReadStream = createReadStream('./data.txt');
+
+setTimeout(() => {
+  const data = readStream.read(10);
+  console.log(data);
+}, 10);

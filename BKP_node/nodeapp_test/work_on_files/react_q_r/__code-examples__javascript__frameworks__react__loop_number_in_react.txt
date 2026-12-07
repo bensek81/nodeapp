@@ -1,0 +1,49 @@
+__code-examples__javascript__frameworks__react__loop_number_in_react__?
+<div>
+  {items.map((item,index) => <ObjectRow key={index} name={item} />)} 
+</div>__code-examples__javascript__frameworks__react__loop_number_in_react__?
+    
+Count wiil be my number value = 10;
+
+
+
+const {Count} = props;
+    let list =  Count=== undefined?10:Count;
+    let jsx = [];
+    for (let index = 0; index < list; index++) {
+        jsx.push('index'+index)
+    }
+
+  return (
+        <View>
+            <Text>{jsx.length}</Text>
+        {jsx.map(()=>(
+        <Text>{index}</Text>
+         ))
+        }
+        </View>
+
+    )
+    
+==========================
+  
+  
+if you try like this 
+jsx = new Array(list);
+
+this will create array but jsx is not working
+
+try your self 
+__code-examples__javascript__frameworks__react__loop_number_in_react__?
+{data.map(x => {
+  return (
+    <div>
+      <p>{content}</p>
+    </div>
+  )
+})}__code-examples__javascript__frameworks__react__loop_number_in_react__?
+let App = () => {
+  return <ul>{Array.from(Array(10), (e, i) => {
+    return <li key={i}>{i}</li>
+  })}</ul>
+}

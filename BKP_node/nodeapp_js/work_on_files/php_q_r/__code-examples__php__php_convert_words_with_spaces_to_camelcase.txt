@@ -1,0 +1,3 @@
+__code-examples__php__php_convert_words_with_spaces_to_camelcase__?
+public static function camelCase($str, array $noStrip = []) {         // non-alpha and non-numeric characters become spaces         $str = preg_replace('/[^a-z0-9' . implode(&quot;&quot;, $noStrip) . ']+/i', ' ', $str);         $str = trim($str);         // uppercase the first character of each word         $str = ucwords($str);         $str = str_replace(&quot; &quot;, &quot;&quot;, $str);         $str = lcfirst($str);          return $str; }
+echo ucwords(&quot;hello world&quot;); 

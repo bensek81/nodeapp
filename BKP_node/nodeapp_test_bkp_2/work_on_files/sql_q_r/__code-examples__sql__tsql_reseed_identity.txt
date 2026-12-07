@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_reseed_identity__?
+USE AdventureWorks2012;   GO   DBCC CHECKIDENT ('Person.AddressType', RESEED, 10);   GO   

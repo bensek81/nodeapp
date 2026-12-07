@@ -1,0 +1,2 @@
+__code-examples__javascript__full_width_of_image_and_maintain_aspect_ratio_react_native__?
+render() {     let image = this.props.requireSource;     const { width, height } = Image.resolveAssetSource(image);     const ratio = height / width;     const SCREEN_WIDTH = Dimensions.get('window').width;      return (         &lt;Image source={image} style={{width: SCREEN_WIDTH, height: SCREEN_WIDTH*ratio}} resizeMode=&quot;contain&quot;/&gt;     ); } 

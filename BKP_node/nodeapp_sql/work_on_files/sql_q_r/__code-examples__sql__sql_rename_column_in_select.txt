@@ -1,0 +1,7 @@
+__code-examples__sql__sql_rename_column_in_select__?
+EXEC SP_RENAME 'TABLE_NAME.OLD_COLUMN_NAME','NEW_COLUMN_NAME'
+-- Oracle, MySQL 8+ ALTER TABLE table_name RENAME COLUMN current_name TO new_name; -- MySQL &lt; 8: ALTER TABLE table_name CHANGE current_name new_name datatype(length); -- SQL Server: EXEC SP_RENAME 'table_name.current_name' , 'new_name', 'COLUMN'
+ALTER TABLE table_name RENAME COLUMN old_name TO new_name;
+SELECT NAME AS &quot;Employee Name&quot; FROM PEOPLE;  SELECT p.NAME AS &quot;Employee Name&quot;, s.SALARY AS &quot;Employee Salary&quot; FROM PEOPLE p JOIN SALARIES s ON p.ID = s.ID;
+EXEC sp_rename 'Sales.SalesTerritory.TerritoryID', 'TerrID', 'COLUMN'; 
+SELECT data.column AS `Label`

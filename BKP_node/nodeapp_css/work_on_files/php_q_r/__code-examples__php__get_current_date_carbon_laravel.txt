@@ -1,0 +1,4 @@
+__code-examples__php__get_current_date_carbon_laravel__?
+use Carbon\Carbon; $date = Carbon::now(); //Get date and time $date-&gt;toDateTimeString(); //Get date $date-&gt;toDateString();
+use Carbon\Carbon; $date = Carbon::now();
+$today = Carbon::now()-&gt;format('Y-m-d'); //yyyy-mm-dd etc

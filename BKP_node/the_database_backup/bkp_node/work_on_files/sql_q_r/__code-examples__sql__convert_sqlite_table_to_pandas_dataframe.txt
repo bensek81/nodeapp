@@ -1,0 +1,2 @@
+__code-examples__sql__convert_sqlite_table_to_pandas_dataframe__?
+import sqlite3 import pandas as pd  dat = sqlite3.connect('data.db') query = dat.execute(&quot;SELECT * From &lt;TABLENAME&gt;&quot;) cols = [column[0] for column in query.description] results= pd.DataFrame.from_records(data = query.fetchall(), columns = cols)

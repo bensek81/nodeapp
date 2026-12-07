@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_call_dynamically_created_class__?
+instead of this:
+$(".editBtn").on("click", function(){
+  //do something
+});
+
+use this;
+$("body").on("click", ".editBtn", function(){
+  //do something
+});

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__count_number_of_checkboxes_in_html_jquery__?
+var numberOfChecked = $('input:checkbox:checked').length;
+var totalCheckboxes = $('input:checkbox').length;
+var numberNotChecked = totalCheckboxes - numberOfChecked;

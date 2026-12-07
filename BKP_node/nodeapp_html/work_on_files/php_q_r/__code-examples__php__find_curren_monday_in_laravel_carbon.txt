@@ -1,0 +1,2 @@
+__code-examples__php__find_curren_monday_in_laravel_carbon__?
+$now = Carbon::now(); $weekStartDate = $now-&gt;startOfWeek()-&gt;format('Y-m-d H:i'); $weekEndDate = $now-&gt;endOfWeek()-&gt;format('Y-m-d H:i');

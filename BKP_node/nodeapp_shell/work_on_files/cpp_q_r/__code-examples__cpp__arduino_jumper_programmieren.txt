@@ -1,0 +1,2 @@
+__code-examples__cpp__arduino_jumper_programmieren__?
+const byte jumperPin1 = 12; const byte jumperPin2 = 9;  void setup() { &nbsp; pinMode(jumperPin1, INPUT_PULLUP); &nbsp; pinMode(jumperPin2, INPUT_PULLUP); &nbsp; Serial.begin(9600); }  void loop() {   if (digitalRead(jumperPin1) == 0) &nbsp; { &nbsp; &nbsp; Serial.println(&quot;BLAU&quot;); &nbsp; } &nbsp;   if (digitalRead(jumperPin2) == 0) &nbsp; { &nbsp; &nbsp; Serial.println(&quot;ROT&quot;); &nbsp; }  } 

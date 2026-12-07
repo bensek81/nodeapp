@@ -1,0 +1,2 @@
+__code-examples__php__use_wordpress_functions_in_external_php_file__?
+//add to the file that needs to use wordpress functions. require_once(&quot;../../../../wp-load.php&quot;); //or require_once(rtrim($_SERVER['DOCUMENT_ROOT'], '/') . '/wp-load.php');

@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_get_time_from_datetime__?
+SELECT  date_format(datecol, '%H:%i:%s') as 'time' FROM table; -- eg. 10:33:10
+WHERE DATE(datetime) = '2009-10-20'
+SECOND(created_at)

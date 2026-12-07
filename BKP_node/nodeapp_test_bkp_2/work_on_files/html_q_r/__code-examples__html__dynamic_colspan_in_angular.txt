@@ -1,0 +1,2 @@
+__code-examples__html__dynamic_colspan_in_angular__?
+&lt;tr *ngFor=&quot;let item of items&quot;&gt;   &lt;th [attr.colspan]=&quot;item.colspan&quot;&gt;{{ item.name }}&lt;/th&gt; &lt;/tr&gt; 

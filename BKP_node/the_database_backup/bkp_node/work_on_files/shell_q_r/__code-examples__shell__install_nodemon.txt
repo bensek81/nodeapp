@@ -1,0 +1,7 @@
+__code-examples__shell__install_nodemon__?
+# Install nodemon npm install nodemon  # Install nodemon globally on your machine npm install -g nodemon  # Install nodemon on your project as dev-dependency npm install nodemon --save-dev
+npm install nodemon --save-dev
+npm&nbsp;install&nbsp;-g&nbsp;nodemon
+npm install -g nodemon
+# Install nodemon npm i nodemon # Write a script like ... &quot;scripts&quot;: {         &quot;start&quot;:&quot;nodemon index.js&quot;     } # Start in your terminal with something like ... nodemon ./server.js localhost 8000 or npm run server
+nodemon ./server.js localhost 8080

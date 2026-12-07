@@ -1,0 +1,4 @@
+__code-examples__php__h%3Ai%3As_explode_in_php_by_%22%3A%22__?
+$colors  = &quot;red,blue,green,orange&quot;; $colorsArray = explode(&quot;,&quot;, $colors);
+$duartion = explode(&quot;:&quot;,&quot;12:23:34&quot;); $duration_hour = $duration[0]; $duration_minute = $duration[1]; $duration_second = $duration[2];    echo $duration_hour.&quot; &quot;.$duration_minute.&quot; &quot;.$duration_second;
+ &lt;?php //&nbsp;Example&nbsp;1 $pizza&nbsp;&nbsp;=&nbsp;&quot;piece1&nbsp;piece2&nbsp;piece3&nbsp;piece4&nbsp;piece5&nbsp;piece6&quot;; $pieces&nbsp;=&nbsp;explode(&quot;&nbsp;&quot;,&nbsp;$pizza); echo&nbsp;$pieces[0];&nbsp;//&nbsp;piece1 echo&nbsp;$pieces[1];&nbsp;//&nbsp;piece2  //&nbsp;Example&nbsp;2 $data&nbsp;=&nbsp;&quot;foo:*:1023:1000::/home/foo:/bin/sh&quot;; list($user,&nbsp;$pass,&nbsp;$uid,&nbsp;$gid,&nbsp;$gecos,&nbsp;$home,&nbsp;$shell)&nbsp;=&nbsp;explode(&quot;:&quot;,&nbsp;$data); echo&nbsp;$user;&nbsp;//&nbsp;foo echo&nbsp;$pass;&nbsp;//&nbsp;*  ?&gt;  

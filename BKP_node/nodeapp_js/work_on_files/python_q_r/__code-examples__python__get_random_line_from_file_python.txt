@@ -1,0 +1,2 @@
+__code-examples__python__get_random_line_from_file_python__?
+import random lines = open('file.txt').read().splitlines() # creates a list with one line per ite&ugrave; randomLine =random.choice(lines) # pick up a random item in this list

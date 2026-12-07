@@ -1,0 +1,2 @@
+__code-examples__javascript__save_things_javascript__?
+let a = document.createElement('a'); a.href = &quot;data:application/octet-stream,&quot;+encodeURIComponent('&quot;My DATA&quot;'); a.download = 'myFile.json'; a.click(); // we not add 'a' to DOM so no need to remove

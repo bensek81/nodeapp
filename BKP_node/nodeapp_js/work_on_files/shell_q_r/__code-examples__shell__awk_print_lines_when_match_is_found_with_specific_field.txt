@@ -1,0 +1,2 @@
+__code-examples__shell__awk_print_lines_when_match_is_found_with_specific_field__?
+# Basic awk syntax: awk 'condition { print $0 }' input_file  # Example usage: awk '$2 == &quot;string_to_match&quot; { print $0 }' input_file # This prints the entire line ($0) when field 2 ($2) is equal to the # string &quot;string_to_match&quot;

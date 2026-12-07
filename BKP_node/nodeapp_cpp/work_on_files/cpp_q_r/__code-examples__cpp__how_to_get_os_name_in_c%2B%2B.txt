@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_os_name_in_c%2B%2B__?
+#include &lt;stdio.h&gt;  #if defined(_WIN32) || defined(_WIN64)         const char* os = &quot;Windows&quot;; #else #ifdef __linux         const char* os = &quot;Linux&quot;; #else         const char* os = &quot;Unknown&quot;; #endif #endif  int main(void) {    printf(&quot;os = %s\n&quot;, os);    return 0; }

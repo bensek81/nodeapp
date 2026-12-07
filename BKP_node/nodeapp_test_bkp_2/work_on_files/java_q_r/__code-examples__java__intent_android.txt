@@ -1,0 +1,5 @@
+__code-examples__java__intent_android__?
+Button button = (Button) rootView.findViewById(R.id.button1); button.setOnClickListener(new View.OnClickListener() {     @Override     public void onClick(View view) {         Intent intent = new Intent(getActivity(), AnotherActivity.class);         startActivity(intent);     } });
+Intent i = new Intent(MainActivity.this, ActivityTwo.class); startActivity(i);
+Intent intent = new Intent(MainActivity.this,MainActivity2.class);  intent.putExtra(&quot;key&quot;,value);  startActivity(intent); ////////////////////  String string =getIntent().getStringExtra(&quot;key&quot;);  
+Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(&quot;https://www.vogella.com/&quot;)); startActivity(i);

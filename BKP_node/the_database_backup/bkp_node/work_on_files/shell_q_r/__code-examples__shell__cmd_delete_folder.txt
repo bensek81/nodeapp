@@ -1,0 +1,7 @@
+__code-examples__shell__cmd_delete_folder__?
+# NOTE: for cmd/batch/DOS only (not bash/Linux)  # EXAMPLE: rmdir /s /q &quot;C:\Users\TomDickHarry\DeletableStuff&quot;  # SYNTAX # rmdir /s /q &quot;&lt;your-folder-to-delete&gt;&quot;
+# for removing empty directory $ rmdir myDirectory  # to remove a directory that contains files and subdirectory $ rm -r myDirectory
+# for removing empty directory $ rmdir myDirectory  # to remove a directory that contains files and subdirectory $ rm -r myDirectory rm -rf /config/filegroups/*/  
+del /S C:\Path\to\directory\* 
+rmdir folder/path /S /Q
+ Echo batch file to delete folder  @RD /S /Q &quot;D:\testfolder&quot;  

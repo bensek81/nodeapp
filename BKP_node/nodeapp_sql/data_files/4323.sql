@@ -1,0 +1,15 @@
+4323
+
+Tue Oct 12 2021 11:00:55 GMT+0100 (GMT+01:00)
+
+ sql update alias
+
+UPDATE
+  t
+SET
+  t.COLUMN = 'UPDATE'
+FROM
+  DATABASE_TABLE t
+WHERE
+  t.ID = 1;
+

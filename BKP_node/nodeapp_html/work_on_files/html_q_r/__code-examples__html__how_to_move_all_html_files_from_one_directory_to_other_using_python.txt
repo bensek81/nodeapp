@@ -1,0 +1,2 @@
+__code-examples__html__how_to_move_all_html_files_from_one_directory_to_other_using_python__?
+import shutil import os      source_dir = '/path/to/source_folder' target_dir = '/path/to/dest_folder'      file_names = os.listdir(source_dir)      for file_name in file_names:     shutil.move(os.path.join(source_dir, file_name), target_dir) 

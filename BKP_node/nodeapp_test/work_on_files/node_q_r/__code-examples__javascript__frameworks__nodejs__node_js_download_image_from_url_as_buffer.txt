@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__node_js_download_image_from_url_as_buffer__?
+var request = require('request').defaults({ encoding: null });
+request.get(s3Url, function (err, res, body) {
+      //process exif here
+});

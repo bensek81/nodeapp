@@ -1,0 +1,4 @@
+__code-examples__java__onclick_listener_android__?
+ Name.setOnClickListener(new View.OnClickListener() {             @Override             public void onClick(View view) {                 startActivity(new Intent(MainActivity.this,FileName.class));             }         });
+Button myButton; awesomeButton = new Button(this); awesomeButton.setOnClickListener(new View.OnClickListener() { 	@Override     public void onClick(View v) {     	startActivity(new Intent(MainActivity.this,NewActivity.class));     }); }
+public void clickFunction (View view){}

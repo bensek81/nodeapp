@@ -1,0 +1,3 @@
+__code-examples__python__Given_an_integer%2C_%2C_and_space-separated_integers_as_input%2C_create_a_tuple%2C_%2C_of_those_integers._Then_compute_and_print_the_result_of_.__?
+ n = int(input())     integer_list =tuple( map(int, input().split()))     print(hash(integer_list)) #Return the hash value of the object (if it has one). Hash values are integers.      						  #They are used to quickly compare     						  #dictionary keys during a dictionary lookup.
+n = int(input()) elements = map(int, input().split()) t=tuple(elements) print(hash(t))

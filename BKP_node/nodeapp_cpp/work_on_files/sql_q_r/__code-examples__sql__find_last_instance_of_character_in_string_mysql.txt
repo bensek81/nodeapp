@@ -1,0 +1,2 @@
+__code-examples__sql__find_last_instance_of_character_in_string_mysql__?
+SELECT SUBSTRING_INDEX(&quot;first_middle_last&quot;, '_', -1);

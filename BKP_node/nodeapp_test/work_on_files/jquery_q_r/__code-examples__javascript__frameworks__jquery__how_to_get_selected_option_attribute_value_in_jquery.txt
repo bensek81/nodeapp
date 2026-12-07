@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_selected_option_attribute_value_in_jquery__?
+$('#location').find('option:selected').attr('myTag');__code-examples__javascript__frameworks__jquery__how_to_get_selected_option_attribute_value_in_jquery__?
+$("#vacc_wellness_agegroups option:selected").val();__code-examples__javascript__frameworks__jquery__how_to_get_selected_option_attribute_value_in_jquery__?
+var option = $('option:selected', this).attr('mytag');
+__code-examples__javascript__frameworks__jquery__how_to_get_selected_option_attribute_value_in_jquery__?
+jQuery(document).ready(function() {
+    jQuery("#carm3").change(function() {
+        if (jQuery(this).val() === 'other'){ 
+            jQuery('input[name=other_interest]').show();   
+        } else {
+            jQuery('input[name=other_interest]').hide(); 
+        }
+    });
+});__code-examples__javascript__frameworks__jquery__how_to_get_selected_option_attribute_value_in_jquery__?
+ $("#pur_rate").val($("#vendor_item option:selected").attr("purchase_rate"));

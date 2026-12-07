@@ -1,0 +1,3 @@
+__code-examples__css__centrer_verticalement_css__?
+#parent {   align-items: center;   display: flex;   flex-direction: row;   flex-wrap: wrap;   justify-content: center; } #child { 	width: 20px; }
+.parent {   position: relative; } .enfant {   position: absolute;   top: 50%; /* pouss&eacute; de la moiti&eacute; de hauteur du r&eacute;f&eacute;rent */   transform: translateY(-50%); /* tir&eacute; de la moiti&eacute; de sa propre hauteur */ }

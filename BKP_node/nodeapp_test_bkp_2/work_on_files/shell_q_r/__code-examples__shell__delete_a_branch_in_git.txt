@@ -1,0 +1,7 @@
+__code-examples__shell__delete_a_branch_in_git__?
+// delete branch locally git branch -d localBranchName  //delete local branch that is unmerged git branch -D localBranchName  // delete branch remotely git push origin --delete remoteBranchName
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName 
+$ git push origin --delete feature/login 
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName  // refresh branch list git fetch -p
+## git version 2.25.1  ## Deleting local branches git branch -d localBranchName ## Deleting remote branches git push origin --delete remoteBranchName  ## Deleting both a local and a remote branch ## They are completely separate objects in Git. But git branch -d localBranchName &amp;&amp; git push origin --delete remoteBranchName
+git push --delete remoteName branchName

@@ -1,0 +1,2 @@
+__code-examples__php__php_get_file_created_date__?
+$filename = 'somefile.txt'; if (file_exists($filename)) {     echo &quot;$filename last modified: &quot;.date (&quot;F d Y H:i:s.&quot;, filemtime($filename));   	// somefile.txt was last changed: December 29 2020 22:16:23. } // filectime: when created // filemtime: last modified // fileatime: last accessed

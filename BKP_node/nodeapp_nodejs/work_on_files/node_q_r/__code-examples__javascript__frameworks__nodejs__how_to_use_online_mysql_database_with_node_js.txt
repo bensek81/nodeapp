@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__nodejs__how_to_use_online_mysql_database_with_node_js__?
+//put these lines in a seperate file
+const mysql = require('mysql2');
+
+const connection = mysql.createPool({
+    host: "localhost",
+    user: "",
+    password: "",
+    database: ""
+    // here you can set connection limits and so on
+});
+
+module.exports = connection;
+
+//put these on destination page
+const connection = require('../util/connection');
+
+async function getAll() {
+    const sql = "SELECT * FROM tableName";
+    const [rows] = await connection.promise().query(sql);
+    return rows;
+} 
+exports.getAll = getAll;Connected

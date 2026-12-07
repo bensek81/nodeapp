@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__how_to_fetch_the_selected_value_of_dropdown_jquery__?
+BY LOVE
+$('#ddlName option:selected').val();__code-examples__javascript__frameworks__jquery__how_to_fetch_the_selected_value_of_dropdown_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});

@@ -1,0 +1,5 @@
+__code-examples__php__laravel_use_url__?
+// Get the current URL without the query string... echo url()-&gt;current();  // Get the current URL including the query string... echo url()-&gt;full();  // Get the full URL for the previous request... echo url()-&gt;previous();
+URL::to('/');
+use Illuminate\Support\Facades\URL;  echo URL::current();
+$url = route('routeName');  //if there is a param: $url = route('routeName', ['id' =&gt; 1]);  https://laravel.com/docs/5.1/helpers#method-route 

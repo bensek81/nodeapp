@@ -1,0 +1,2 @@
+__code-examples__shell__Failed_to_fetch_https%3A%2F%2Fpackages.sury.org%2Fphp%2Fdists%2Fjessie%2Fmain%2Fbinary-amd64%2FPackages_HttpError404__?
+it because the &quot;jessie&quot; has been removed.  to change it, follow this step: sudo nano /etc/apt/sources.list.d/php.list  change this line 	deb https://packages.sury.org/php/ jessie main to this 	deb https://packages.sury.org/php/ stretch main  save

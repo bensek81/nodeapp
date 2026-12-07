@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_valuechanges_get_id__?
+ngOnInit() {   this.myEventList = this.firestore     .collection('eventList')     .valueChanges({ idField: 'eventId' }); }

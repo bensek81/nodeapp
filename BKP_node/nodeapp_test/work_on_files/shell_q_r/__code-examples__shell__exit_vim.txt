@@ -1,0 +1,6 @@
+__code-examples__shell__exit_vim__?
+#Press 'Esc' to change from Edit Mode to Command Mode #Exit :q #Force quit without saving :q! #Save file and quit :wq
+Press Esc key: This is very important, because you must exit the edit mode first before typing the exit command(s). Next, you can type one of the following commands: :q (yes, the colon is included in the command) &ndash; This will quit the editor :q! &ndash; Quit Vim without saving the data file :wq &ndash; Save the file and exit Vim And then press the Enter key
+#how to get out from vim Editor (linux)  #Press 'Esc' to change from Edit Mode to Command Mode #Exit :q #Force quit without saving :q! #Save file and quit :wq
+# ESC to start command prompt, then :q!		# exit vi without saving :wq!	# exit vi with saving (! means exiting even if file is read only)
+wq &ndash; Save the file and exit Vim

@@ -1,0 +1,2 @@
+__code-examples__php__remove_add_media_button_wordpress_editor__?
+add_filter( 'wp_editor_settings', function($settings) {   $settings['media_buttons']=FALSE;   return $settings; });

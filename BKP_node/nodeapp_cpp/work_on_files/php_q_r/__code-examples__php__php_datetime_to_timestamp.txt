@@ -1,0 +1,7 @@
+__code-examples__php__php_datetime_to_timestamp__?
+&lt;?php  echo date('m/d/Y H:i:s', 1541843467);  ?&gt; 
+$date&nbsp;=&nbsp;new&nbsp;DateTime(); echo&nbsp;$date-&gt;getTimestamp();
+$time = '2021-03-31 23:59:00'; strtotime($time);
+$date = new DateTime(); echo $date-&gt;getTimestamp();
+ &lt;?php $date&nbsp;=&nbsp;new&nbsp;DateTime(); echo&nbsp;$date-&gt;format('U&nbsp;=&nbsp;Y-m-d&nbsp;H:i:s')&nbsp;.&nbsp;&quot;\n&quot;;  $date-&gt;setTimestamp(1171502725); echo&nbsp;$date-&gt;format('U&nbsp;=&nbsp;Y-m-d&nbsp;H:i:s')&nbsp;.&nbsp;&quot;\n&quot;; ?&gt;  
+$ts&nbsp;=&nbsp;1171502725; $date&nbsp;=&nbsp;new&nbsp;DateTime(&quot;@$ts&quot;);

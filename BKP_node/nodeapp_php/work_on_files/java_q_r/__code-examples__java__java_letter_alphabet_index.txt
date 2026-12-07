@@ -1,0 +1,2 @@
+__code-examples__java__java_letter_alphabet_index__?
+String str = &quot;abcdef&quot;; char[] ch  = str.toCharArray(); for(char c : ch){     int temp = (int)c;     int temp_integer = 96; //for lower case     if(temp&lt;=122 &amp; temp&gt;=97)         System.out.print(temp-temp_integer); }

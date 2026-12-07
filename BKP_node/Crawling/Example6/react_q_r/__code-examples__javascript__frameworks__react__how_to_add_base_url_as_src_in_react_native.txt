@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__how_to_add_base_url_as_src_in_react_native__?
+module.exports = {
+  ...other config
+
+  plugins: [
+    ['module-resolver', {
+      root: [
+        './src',
+      ],
+      "alias": {
+        "~": "./src",
+      }
+    }],
+  ],
+};

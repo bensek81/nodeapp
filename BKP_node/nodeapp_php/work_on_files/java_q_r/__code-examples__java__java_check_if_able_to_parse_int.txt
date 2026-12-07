@@ -1,0 +1,2 @@
+__code-examples__java__java_check_if_able_to_parse_int__?
+public static boolean isParsable(String input) {     try {         Integer.parseInt(input);         return true;     } catch (final NumberFormatException e) {         return false;     } }

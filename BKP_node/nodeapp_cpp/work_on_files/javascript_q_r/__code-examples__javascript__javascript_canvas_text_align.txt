@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_canvas_text_align__?
+var c = document.getElementById(&quot;myCanvas&quot;); var ctx = c.getContext(&quot;2d&quot;); ctx.textAlign = &quot;start&quot;; // left/right depending on language ctx.textAlign = &quot;end&quot;; // left/right depending on language ctx.textAlign = &quot;left&quot;; ctx.textAlign = &quot;center&quot;; ctx.textAlign = &quot;right&quot;; ctx.fillText(&quot;my text!&quot;, 150, 140);
+__code-examples__javascript__javascript_canvas_text_align__?
+var c = document.getElementById(&quot;myCanvas&quot;); var ctx = c.getContext(&quot;2d&quot;); ctx.textAlign = &quot;start&quot;; // left/right depending on language ctx.textAlign = &quot;end&quot;; // left/right depending on language ctx.textAlign = &quot;left&quot;; ctx.textAlign = &quot;center&quot;; ctx.textAlign = &quot;right&quot;; ctx.fillText(&quot;my text!&quot;, 150, 140);

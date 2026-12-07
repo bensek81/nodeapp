@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__check_multiple_ifield_if_it%27s_blank_in_jquery__?
+$('#Rusername, #Remail, #Rpassword, #Rpassword2').each(function() {
+  if ($(this).val() == '') {
+    $(this).parent().effect('shake', {times: 3}, 50).find('.verdiv').addClass('error');
+  }
+});

@@ -1,0 +1,2 @@
+__code-examples__java__check_if_string_is_decimal_java__?
+Scanner in = new Scanner(System.in); 		 		String ip1 = in.nextLine(); 		 		if( ip1.matches(&quot;^\\d+\\.\\d+&quot;) )  			System.out.println(ip1+&quot;----is a decimal number&quot;); 		else 			System.out.println(ip1+&quot;----is a not decimal number&quot;); 		

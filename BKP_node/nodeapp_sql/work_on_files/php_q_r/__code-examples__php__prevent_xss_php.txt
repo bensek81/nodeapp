@@ -1,0 +1,2 @@
+__code-examples__php__prevent_xss_php__?
+echo htmlspecialchars($string_to_display, ENT_QUOTES, 'UTF-8'); 

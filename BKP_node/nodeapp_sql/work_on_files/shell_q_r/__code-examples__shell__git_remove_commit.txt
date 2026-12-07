@@ -1,0 +1,7 @@
+__code-examples__shell__git_remove_commit__?
+# Removes latest commit from the stash, KEEPS changes git reset --soft HEAD~  # Removes latest commit from the stash, DELETES changes git reset --hard HEAD~
+git reset --hard origin
+# How to stash and remove a commit from a branch that has already been pushed  git stash save &quot;&lt;comment&gt;&quot; git stash pop  # git stash list  git reset --hard HEAD~1 # 1 stands for the amount of commits to go back from HEAD  git push origin HEAD --force
+git checkout master git reset --hard e3f1e37 git push --force origin master # Then to prove it (it won't print any diff) git diff master..origin/master
+git revert dd61ab23 
+git reset --hard &lt;last_working_commit_id&gt; 

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_format_big_numbers_with_commas_in_c%2B%2B__?
+#include &lt;iomanip&gt; #include &lt;locale&gt;  template&lt;class T&gt; std::string FormatWithCommas(T value) {     std::stringstream ss;     ss.imbue(std::locale(&quot;&quot;));     ss &lt;&lt; std::fixed &lt;&lt; value;     return ss.str(); } 

@@ -1,0 +1,2 @@
+__code-examples__css__Pass_State_in_React_router_Link__?
+{/* Link tag With out parameter */} {/* &lt;Link to=&quot;/about&quot;&gt;About&lt;/Link&gt; */}&lt;Link   to={  {/* this object inside the  tag */}       {              pathname: '/read',         state:this.state        }  }&gt; &lt;Card.Link  &gt;Another Link&lt;/Card.Link&gt;&lt;/Link&gt;

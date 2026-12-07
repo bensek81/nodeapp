@@ -1,0 +1,2 @@
+__code-examples__shell__install_ufw_centos__?
+sudo yum install epel-release -y sudo yum install --enablerepo=&quot;epel&quot; ufw -y #after install it, enable ufw sudo ufw enable  #check ufw status sudo ufw status

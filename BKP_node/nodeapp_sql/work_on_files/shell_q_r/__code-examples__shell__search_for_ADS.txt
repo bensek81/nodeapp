@@ -1,0 +1,2 @@
+__code-examples__shell__search_for_ADS__?
+//paste in PowerShell inside the folder that you want to search // gci -recurse | % { gi $_.FullName -stream * } | where stream -ne ':$Data'

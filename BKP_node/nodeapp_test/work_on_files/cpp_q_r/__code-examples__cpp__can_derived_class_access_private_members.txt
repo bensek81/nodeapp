@@ -1,0 +1,2 @@
+__code-examples__cpp__can_derived_class_access_private_members__?
+//In all cases, private members of the base class remain private. Private members of the base class cannot be used by the derived class unless friend declarations within the base class explicitly grant access to them.

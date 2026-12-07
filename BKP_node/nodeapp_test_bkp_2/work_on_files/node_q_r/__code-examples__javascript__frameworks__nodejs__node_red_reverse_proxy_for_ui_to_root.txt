@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__node_red_reverse_proxy_for_ui_to_root__?
+Server {
+  Servername example.com
+  
+  location / {
+  ProxyPass example.com:1880/ui
+  }
+}

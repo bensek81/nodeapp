@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__path.dirname_nodejs__?
+/* The path.dirname() method returns the directory name of a path,
+similar to the Unix dirname command. Trailing directory separators
+are ignored, see path.sep. */
+
+path.dirname('/foo/bar/baz/asdf/quux');
+// Returns: '/foo/bar/baz/asdf'

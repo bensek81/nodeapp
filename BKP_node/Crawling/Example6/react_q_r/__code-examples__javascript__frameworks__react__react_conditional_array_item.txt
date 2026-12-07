@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react_conditional_array_item__?
+const arr = [
+  ...(cond ? ['a'] : []),
+  'b',
+];

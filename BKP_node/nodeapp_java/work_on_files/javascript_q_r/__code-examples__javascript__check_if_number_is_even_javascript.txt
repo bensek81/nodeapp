@@ -1,0 +1,7 @@
+__code-examples__javascript__check_if_number_is_even_javascript__?
+function isEven(n) {    return n % 2 == 0; }  function isOdd(n) {    return Math.abs(n % 2) == 1; }
+if ( num % 2 == 0) { 	alert('Even Number'); }else{ 	alert('Odd Number'); } 
+function evenOrOdd(num) { //for string length take string   if (num % 2 == 0) {//and replace numm with string.length here     return &quot;even&quot;;   } else {     return &quot;odd&quot;;   } }
+for(let count =0; count&lt;=100;count++){  count%2==0? console.log(`${count} is even`):console.log(`${count} is odd`);  ; }
+if ( n % 2 == 0 ) { 	// n is even } else { 	//otherwise odd }
+function solution(num) {     return num % 2 === 0 ? 'Even' : 'Odd' }  

@@ -1,0 +1,4 @@
+__code-examples__php__Class_%27App%5CHttp%5CControllers%5CAdmin%5CRoute%27_not_found__?
+use Illuminate\Support\Facades\Auth; 
+use Illuminate\Routing\Route; 
+Because your controller is namespaced unless you specifically import the Auth namespace, PHP will assume it's under the namespace of the class, giving this error.  To fix this, add use Auth; at the top of AdminHomeController file along with your other use statements or alternatively prefix all instances of Auth with backslash like this: \Auth to let PHP know to load it from the global namespace.

@@ -1,0 +1,2 @@
+__code-examples__css__jquery_css_multiple_line__?
+/* To avoid writing the same line several times     You can use multiple lines in the css function*/      $('.selector').css({      'font-size' : '10px',      'width' : '30px',      'height' : '10px' 	});  /* Obviously you can store these value in a variable too */  	var style = {      'font-size' : '10px',      'width' : '30px',      'height' : '10px' 	}      $('.selector').css(style);  

@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_query_ignore_case_in_where_clause__?
+SELECT * FROM my_table WHERE upper(MY_COLUMN) = upper('My_String');

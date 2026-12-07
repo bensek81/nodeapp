@@ -1,0 +1,4 @@
+__code-examples__html__js_onclick_redirect__?
+&lt;button onclick=&quot;location.href='www.yoursite.com'&quot;&gt;Click Me&lt;/button&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+&lt;button id=&quot;myButton&quot; class=&quot;float-left submit-button&quot; &gt;Home&lt;/button&gt;  &lt;script type=&quot;text/javascript&quot;&gt;     document.getElementById(&quot;myButton&quot;).onclick = function () {         location.href = &quot;www.yoursite.com&quot;;     }; &lt;/script&gt;

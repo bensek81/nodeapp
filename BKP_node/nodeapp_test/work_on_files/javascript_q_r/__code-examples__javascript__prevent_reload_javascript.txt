@@ -1,0 +1,2 @@
+__code-examples__javascript__prevent_reload_javascript__?
+ window.onbeforeunload = function() {   return &quot;Dude, are you sure you want to leave? Think of the kittens!&quot;; }

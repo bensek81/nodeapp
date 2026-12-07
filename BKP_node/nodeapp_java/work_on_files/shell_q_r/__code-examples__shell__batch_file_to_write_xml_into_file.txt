@@ -1,0 +1,2 @@
+__code-examples__shell__batch_file_to_write_xml_into_file__?
+:: Use ^ before the character in order to make cmd ignore it as a function  @Echo off call :data2 &gt;file1.txt exit /b  :data2 ECHO OFF ECHO ^&lt;^?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;^?^&gt;

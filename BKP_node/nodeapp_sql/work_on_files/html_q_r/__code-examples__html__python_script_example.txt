@@ -1,0 +1,6 @@
+__code-examples__html__python_script_example__?
+# Save the script in a file with .py extension # run the script using the below command python fileName.py
+# save a file in text editor with .py # open terminal, and change directories # run the following command: python3 file.py
+import YouTube from pytube
+# Import the modules import sys import random  ans = True  while ans:     question = raw_input(&quot;Ask the magic 8 ball a question: (press enter to quit) &quot;)          answers = random.randint(1,8)          if question == &quot;&quot;:         sys.exit()          elif answers == 1:         print &quot;It is certain&quot;          elif answers == 2:         print &quot;Outlook good&quot;          elif answers == 3:         print &quot;You may rely on it&quot;          elif answers == 4:         print &quot;Ask again later&quot;          elif answers == 5:         print &quot;Concentrate and ask again&quot;          elif answers == 6:         print &quot;Reply hazy, try again&quot;          elif answers == 7:         print &quot;My reply is no&quot;          elif answers == 8:         print &quot;My sources say no&quot; 
+C:\Python27\python.exe C:\Users\Username\Desktop\my_python_script.py 

@@ -1,0 +1,2 @@
+__code-examples__php__get_only_the_first_two_word_from_a_string_php__?
+$message = preg_split('/[\s,]+/', $message, 3) 

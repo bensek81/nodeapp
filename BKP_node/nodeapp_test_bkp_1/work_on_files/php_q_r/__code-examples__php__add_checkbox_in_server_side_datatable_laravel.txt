@@ -1,0 +1,2 @@
+__code-examples__php__add_checkbox_in_server_side_datatable_laravel__?
+-&gt;editColumn('select_orders', static function ($row) {                 return '&lt;input type=&quot;checkbox&quot; name=&quot;registrations[]&quot;                 value=&quot;'.$row-&gt;id.'&quot;/&gt;';             })-&gt;rawColumns(['select_orders'])      Inside Config/datatables.php   'raw'       =&gt; ['action', 'checkbox'],   

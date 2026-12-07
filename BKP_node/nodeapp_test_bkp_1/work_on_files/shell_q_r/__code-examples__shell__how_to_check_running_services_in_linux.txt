@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_check_running_services_in_linux__?
+service --status-all service --status-all | more service --status-all | grep ntpd service --status-all | less
+# For CentOS 7 systemctl systemctl | more systemctl | grep httpd systemctl list-units --type service systemctl list-units --type mount
+$ pstree | head -n 5
+$ sudo service httpd status httpd is stopped

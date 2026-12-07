@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_retrive_the_today_date_sql__?
+select * from datetimes  where dtm &gt;= cast((now()) as date) and dtm &lt; cast((now() + interval 1 day) as date) ; 

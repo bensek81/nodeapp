@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_href_value_of_anchor_tag_in_jquery_in_list__?
+<div class="getval">
+   		<a href="https://wlearnsmart.com/">W learn Smart</a>
+   </div>    
+
+<script type="text/javascript">
+
+$(document).ready(function() {
+
+  $('.getval a').click(function() {
+    event.preventDefault();
+    var get = $(this).attr('href');
+    alert(get);
+    console.log(get);    
+  });  
+
+});__code-examples__javascript__frameworks__jquery__how_to_get_href_value_of_anchor_tag_in_jquery_in_list__?
+<ul class="sub_menu">
+    <li><a href="caps">Caps</a></li>
+    <li><a href="jeans">Jeans</a></li>
+    <li><a href="shorts">Shorts</a></li>
+    <li><a href="foootwear">Footwear</a></li>
+</ul>
+
+
+$('ul.sub_menu li a').click(function() {
+    event.preventDefault();
+    var txt = $(this).attr('href');
+    alert(txt);    
+});

@@ -1,0 +1,2 @@
+__code-examples__python__make_new_app_folder_in_django_templates_dir__?
+#settings.py TEMPLATES = [     {         ...         'DIRS': [os.path.join(BASE_DIR, 'templates'),                  os.path.join(BASE_DIR, 'templates', 'the_folder_you_created'),                 ...                 ]     } ]

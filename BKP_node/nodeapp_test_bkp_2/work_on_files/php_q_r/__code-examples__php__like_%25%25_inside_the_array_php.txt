@@ -1,0 +1,2 @@
+__code-examples__php__like_%25%25_inside_the_array_php__?
+preg_match('~' . preg_quote('.SEARCH_ITEM.', '~') . '~', 'STRING');

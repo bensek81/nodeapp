@@ -1,0 +1,2 @@
+__code-examples__php__Command_%22make%3Acontroller%22_is_not_defined.__?
+composer require flipbox/lumen-generator   // Inside your bootstrap/app.php file, add:   $app-&gt;register(Flipbox\LumenGenerator\LumenGeneratorServiceProvider::class);

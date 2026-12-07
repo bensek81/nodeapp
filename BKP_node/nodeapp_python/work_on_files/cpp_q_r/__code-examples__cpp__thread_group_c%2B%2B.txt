@@ -1,0 +1,2 @@
+__code-examples__cpp__thread_group_c%2B%2B__?
+  std::vector&lt;std::thread&gt; grp;    // to create threads   grp.emplace_back(functor); // pass in the argument of std::thread()    void join_all() {     for (auto&amp; thread : grp)       if (thread.joinable())         thread.join();   } 

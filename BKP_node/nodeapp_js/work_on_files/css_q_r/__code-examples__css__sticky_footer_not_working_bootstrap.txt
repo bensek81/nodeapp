@@ -1,0 +1,2 @@
+__code-examples__css__sticky_footer_not_working_bootstrap__?
+ /* 2020 - bootstrap 4.5+  Note: - The flex-fill utility was included in Bootstrap 4.1 at later release.  So after that release the extra CSS for flex-fill won't be needed.  Additionally min-vh-100 is included in newer Bootstrap 4 releases */ &lt;div class=&quot;d-flex flex-column min-vh-100&quot;&gt;     &lt;nav&gt;     &lt;/nav&gt;     &lt;main class=&quot;flex-fill&quot;&gt;     &lt;/main&gt;     &lt;footer&gt;     &lt;/footer&gt; &lt;/div&gt; 

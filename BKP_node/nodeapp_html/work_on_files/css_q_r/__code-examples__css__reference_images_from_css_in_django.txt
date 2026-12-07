@@ -1,0 +1,2 @@
+__code-examples__css__reference_images_from_css_in_django__?
+ For HTML  &lt;link rel=&quot;stylesheet&quot; href=&quot;{% static 'app_name/css/document.css' %}&quot;&gt;  for CSS background: url(&quot;../img/image_name.jpeg&quot;);  for JS document.write('&lt;img src=&quot;{% static &quot;images/anotherImage.png&quot; %}&quot; width=&quot;680&quot; height=&quot;210&quot; /&gt;');

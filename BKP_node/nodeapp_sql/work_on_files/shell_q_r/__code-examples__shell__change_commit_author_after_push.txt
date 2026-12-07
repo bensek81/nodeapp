@@ -1,0 +1,3 @@
+__code-examples__shell__change_commit_author_after_push__?
+git commit --amend --author=&quot;Author Name &lt;email@address.com&gt;&quot; --no-edit 
+ git rebase -i HEAD~2  git commit --amend --author=&quot;Cesar Bueno &lt;cesar.bueno.tx@gmail.com&gt;&quot;  git rebase --continue

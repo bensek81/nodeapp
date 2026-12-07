@@ -1,0 +1,2 @@
+__code-examples__python__python_cv2_get_image_shape__?
+import cv2  input_image = cv2.imread('path to image')  input_image_height, input_image_width, input_image_channels = input_image.shape

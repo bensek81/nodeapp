@@ -1,0 +1,2 @@
+__code-examples__python__encode_labels_in_scikit_learn__?
+from sklearn import preprocessing le = preprocessing.LabelEncoder() y_numeric_label = le.fit_transform(y_text_label) y_numeric_label

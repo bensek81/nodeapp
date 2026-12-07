@@ -1,0 +1,2 @@
+__code-examples__html__dark_mode_favicon__?
+/* HTML */ &lt;link rel=&quot;icon&quot; href=&quot;/favicon.svg&quot; type=&quot;image/svg+xml&quot;&gt;  /* SVG image */ &lt;svg width=&quot;50&quot; height=&quot;50&quot; viewBox=&quot;0 0 50 50&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;   &lt;style&gt;     rect {       fill: green;     }     @media (prefers-color-scheme: dark) {       rect {         fill: red;       }     }   &lt;/style&gt;   &lt;rect width=&quot;50&quot; height=&quot;50&quot; rx=&quot;5&quot;/&gt; &lt;/svg&gt;

@@ -1,0 +1,2 @@
+__code-examples__html__vue_transition_v-if_else__?
+&lt;div id=&quot;demo&quot;&gt;     &lt;button v-on:click=&quot;show = !show&quot;&gt;         Toggle     &lt;/button&gt;     &lt;transition name=&quot;fade&quot;&gt;         &lt;p key=1 v-if=&quot;show&quot;&gt;hello&lt;/p&gt;         &lt;p key=2 v-else&gt;Goodbye&lt;/p&gt;     &lt;/transition&gt; &lt;/div&gt;

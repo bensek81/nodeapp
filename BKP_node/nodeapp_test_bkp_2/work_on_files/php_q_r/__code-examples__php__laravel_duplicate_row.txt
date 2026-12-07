@@ -1,0 +1,3 @@
+__code-examples__php__laravel_duplicate_row__?
+$data = Model::find(1); $new_data = $data-&gt;replicate(); $new_data-&gt;created_at = now(); $new_data-&gt;save();
+// Retrieve the first task $task = Task::first();  $newTask = $task-&gt;replicate(); $newTask-&gt;project_id = 16; // the new project_id $newTask-&gt;save();

@@ -1,0 +1,2 @@
+__code-examples__html__disable_close_from_screen_modal_popup__?
+&lt;!-- opening with html, the key is the data-backdrop=&quot;static&quot; attribute --&gt; &lt;button data-target=&quot;#myModal&quot; data-toggle=&quot;modal&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;     Launch demo modal  &lt;/button&gt;   &lt;script&gt; //Opening with JS: $('#myModal').modal({backdrop: 'static', keyboard: false})   &lt;/script&gt;

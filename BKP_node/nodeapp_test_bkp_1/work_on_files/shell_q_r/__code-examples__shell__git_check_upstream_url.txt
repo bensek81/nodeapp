@@ -1,0 +1,4 @@
+__code-examples__shell__git_check_upstream_url__?
+git config --get remote.origin.url
+git remote show origin 
+# when you are not connected to the network, you can use this git config --get remote.origin.url 

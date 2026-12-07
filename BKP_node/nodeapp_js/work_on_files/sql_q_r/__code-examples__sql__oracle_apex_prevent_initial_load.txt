@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_apex_prevent_initial_load__?
+-- 1. Put a HIDDEN field P1_IS_LOADED in the region  -- 2. Requesting datas in region becomes: SELECT /* your columns */   FROM /* your tables */ WHERE 1 = 1    AND nvl(:P1_IS_LOADED, 'N') = 'Y'     -- 3. At page level: &gt;&gt; Post-Rendering &gt; After Regions &gt; Computation &gt; add one computation with:  	Computation: Static Value: Y

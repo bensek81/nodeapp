@@ -1,0 +1,2 @@
+__code-examples__sql__day_of_the_week_sqlite__?
+# See https://www.sqlitetutorial.net/sqlite-date-functions/sqlite-strftime-function/ # for different parts of the date SELECT strftime('%w', date_column)  FROM table_n;

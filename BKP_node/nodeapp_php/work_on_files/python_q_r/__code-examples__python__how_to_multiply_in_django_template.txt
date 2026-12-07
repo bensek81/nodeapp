@@ -1,0 +1,2 @@
+__code-examples__python__how_to_multiply_in_django_template__?
+You can use widthratio builtin filter for multiplication and division.  To compute A*B: {% widthratio A 1 B %}  To compute A/B: {% widthratio A B 1 %}

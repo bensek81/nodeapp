@@ -1,0 +1,2 @@
+__code-examples__shell__port_already_in_use_windows_10__?
+netstat -ano | findstr :3001 taskkill /PID &lt;yourid&gt; /F

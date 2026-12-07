@@ -1,0 +1,2 @@
+__code-examples__html__change_style_javascript_by_id_change_css__?
+&lt;html&gt; &lt;body&gt; &lt;p id=&quot;p2&quot;&gt;Hello World!&lt;/p&gt; &lt;script&gt; //document.getElementById(id).style.property = new style  document.getElementById(&quot;p2&quot;).style.color = &quot;blue&quot;;  &lt;/script&gt; &lt;p&gt;The paragraph above was changed by a script.&lt;/p&gt; &lt;/body&gt; &lt;/html&gt;

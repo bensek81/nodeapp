@@ -1,0 +1,2 @@
+__code-examples__shell__E%3A_Unmet_dependencies._Try_%27apt_--fix-broken_install%27_with_no_packages_%28or_specify_a_solution%29.__?
+sudo apt-get -o Dpkg::Options::=&quot;--force-overwrite&quot; install --fix-broken 

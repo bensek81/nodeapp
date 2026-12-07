@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__capturar_el_id_de_un_elemento_con_jquery__?
+$(document).ready(function() {
+  $("#elemento").click(function(event) {
+    $(this).append("Has hecho clic!");
+  });
+});

@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__mobx_react_hooks_async__?
+mobx.configure({ enforceActions: "observed" })
+
+class Store {
+    @observable githubProjects = []
+    @observable state = "pending" // "pending" / "done" / "error"
+
+    @action
+    fetchProjects() {
+        this.githubProjects = []
+        this.state = "pending"
+        fetchGithubProjectsSomehow().then(this.fetchProjectsSuccess, this.fetchProjectsError)
+    }
+
+    @action.bound
+    fetchProjectsSuccess(projects) {
+        const filteredProjects = somePreprocessing(projects)
+        this.githubProjects = filteredProjects
+        this.state = "done"
+    }
+
+    @action.bound
+    fetchProjectsError(error) {
+        this.state = "error"
+    }
+}

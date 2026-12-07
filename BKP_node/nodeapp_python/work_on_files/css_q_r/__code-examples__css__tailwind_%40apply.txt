@@ -1,0 +1,2 @@
+__code-examples__css__tailwind_%40apply__?
+@tailwind base;  @tailwind components;  .btn-blue {   @apply bg-blue-500 text-white font-bold py-2 px-4 rounded; } .btn-blue:hover {   @apply bg-blue-700; }  @tailwind utilities;

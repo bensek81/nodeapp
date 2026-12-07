@@ -1,0 +1,4 @@
+__code-examples__php__php_mkdir_recursive__?
+// Create a directory with the permission level (optional) &lt;?php mkdir(&quot;/path/to/my/dir&quot;,&nbsp;0700); ?&gt;
+&lt;?php // Create a directory recursively (make sure to sanitize if taken from input as always!) mkdir(&quot;/path/to/my/dir&quot;, 0777, true);
+&lt;?php // Desired directory structure $structure = './depth1/depth2/depth3/';  // To create the nested structure, the $recursive parameter  // to mkdir() must be specified.  if (!mkdir($structure, 0777, true)) {     die('Failed to create directories...'); } 

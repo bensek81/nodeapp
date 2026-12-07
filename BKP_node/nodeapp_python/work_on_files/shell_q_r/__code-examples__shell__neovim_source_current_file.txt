@@ -1,0 +1,2 @@
+__code-examples__shell__neovim_source_current_file__?
+# Basic syntax: # From inside vim run: :so %  # If using lua, a convenient remap is: vim.api.nvim_set_keymap('n', '&lt;Leader&gt;so', ':w&lt;CR&gt;:so %&lt;CR&gt;', { noremap = true, silent = true } )

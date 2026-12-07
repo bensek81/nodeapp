@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_link_to_a_different_component_in_reactjs_without_react_router__?
+const showComponent = (route, component) => {
+  return window.location.pathname === route ? component : null
+}__code-examples__javascript__frameworks__react__how_to_link_to_a_different_component_in_reactjs_without_react_router__?
+const showComponent = (route, component) => {
+  return window.location.pathname === route ? component : null
+}

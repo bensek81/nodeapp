@@ -1,0 +1,2 @@
+__code-examples__cpp__mj__?
+#include &lt;iostream&gt; using namespace std; int main () {   cout &lt;&lt; &quot;Basketball player? (y/n): &quot;;   char response;   cin &gt;&gt; response;   if (response == 'y') {     cout &lt;&lt; &quot;Michael Jordan&quot; &lt;&lt; endl;   } else {     cout &lt;&lt; &quot;Musician? (y/n): &quot;;     char response2;     cin &gt;&gt; response2;     if (response2 == 'y') {       cout &lt;&lt; &quot;Michael Jackson&quot; &lt;&lt; endl;     } else {       cout &lt;&lt; &quot;Michael B. Jordan&quot; &lt;&lt; endl;     }   }   return 0; }

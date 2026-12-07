@@ -1,0 +1,2 @@
+__code-examples__php__php_date_month_italian__?
+$oldLocale = setlocale(LC_TIME, 'it_IT'); echo utf8_encode( strftime(&quot;%a %d %b %Y&quot;, $row['eventtime']) ); setlocale(LC_TIME, $oldLocale);

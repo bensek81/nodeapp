@@ -1,0 +1,4 @@
+__code-examples__css__center_a_cpontent_css__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.center_me {   display: flex;   justify-content: center;   align-items: center; }

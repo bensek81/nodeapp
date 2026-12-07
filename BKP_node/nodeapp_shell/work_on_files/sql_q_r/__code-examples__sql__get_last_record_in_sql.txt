@@ -1,0 +1,6 @@
+__code-examples__sql__get_last_record_in_sql__?
+mysql&gt; select *from getLastRecord ORDER BY id DESC LIMIT 1;
+SELECT TOP 1 * FROM Table ORDER BY ID DESC 
+SELECT * FROM TableName WHERE id=(SELECT max(id) FROM TableName); 
+SELECT   (SELECT * FROM tableName ORDER BY col1 LIMIT 1)        AS first,   (SELECT * FROM tableName ORDER BY col1 DESC LIMIT 1)   AS last ;
+	Select Distinct names.xyz        From nameList names        LEFT JOIN nameList idNum        ON idNum.xyz &gt; names.xyz AND idNum.xyz IS NOT NULL        WHERE idNum.xyz IS NULL 

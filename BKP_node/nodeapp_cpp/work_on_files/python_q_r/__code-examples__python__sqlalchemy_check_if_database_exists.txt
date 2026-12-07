@@ -1,0 +1,2 @@
+__code-examples__python__sqlalchemy_check_if_database_exists__?
+# pip install sqlalchemy-utils  from sqlalchemy_utils.functions import database_exists  if database_exists(app.config[&quot;SQLALCHEMY_DATABASE_URI&quot;]):     # do stuff

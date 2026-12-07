@@ -1,0 +1,4 @@
+__code-examples__html__autocomplete_off_not_working_in_chrome__?
+&lt;form method=&quot;post&quot; action=&quot;/post/&quot; autocomplete=&quot;off&quot;&gt; 	&lt;!-- The entire form has autocomplete disabled. --&gt; &lt;/form&gt;  &lt;!-- or you turn it off for just one input --&gt; &lt;input type=&quot;text&quot; autocomplete=&quot;off&quot;&gt;
+&lt;form method=&quot;post&quot; action=&quot;/form&quot; autocomplete=&quot;off&quot;&gt; [&hellip;] &lt;/form&gt;
+&lt;input type=&quot;email&quot; name=&quot;email&quot;&gt;&lt;!-- Can be type=&quot;text&quot; --&gt; &lt;input type=&quot;password&quot; name=&quot;password&quot; autocomplete=&quot;new-password&quot;&gt; 

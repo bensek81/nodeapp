@@ -1,0 +1,2 @@
+__code-examples__javascript__check_class_exist_in_element_by_parent_id_in_jquery__?
+$(this).parent().find('.accordion-body').length == 1;  or you can use hasClass()

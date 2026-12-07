@@ -1,0 +1,2 @@
+__code-examples__sql__asp.net_core_sql_server_stored_procedure__?
+var emailAddressParam = new SqlParameter(&quot;@emailAddress&quot;, id.EmailAddress); var passwordParam = new SqlParameter(&quot;@passwordHash&quot;, id.PasswordHash);  var users = context             .UserProfiles             .FromSqlRaw(&quot;exec sp_GetUsers @emailAddress, @passwordHash&quot;, emailAddressParam, passwordParam)             .ToList(); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__typeface_in_gatsby__?
+$ npm install typeface-rubik // Configuration // Now we&rsquo;ll require the font in our gatsby-browser.js, // where we interact with the client-side of Gatsby.  // gatsby-browser.js require(&quot;typeface-rubik&quot;); // And we can go ahead and call the font in our stylesheet/styled-components like we normally would.  // src/styles/main.css body {   font: 400 18px Rubik, sans-serif; }

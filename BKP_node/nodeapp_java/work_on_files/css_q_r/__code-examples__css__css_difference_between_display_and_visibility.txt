@@ -1,0 +1,3 @@
+__code-examples__css__css_difference_between_display_and_visibility__?
+.div-1{   display: none;   /*    .div-1 Will not reserve a place on the page   the element will not allocate a space in the page and will not be visible   */ } .div-2{   visibility: visible;   /*    .div-2 Will reserve a place on the page   the element allocate a space in the page, but its not visible   */ }
+display:none  /*means that the tag in question will  not appear on the page at all  (although you can still interact with it through the dom).  There will be no space allocated for it between the other tags.*/  visibility:hidden  /*means that unlike display:none,  the tag is not visible, but space is allocated for it on the page. The tag is rendered,  it just isn't seen on the page.*/

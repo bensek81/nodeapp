@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_wchar_t_to_to_multibyte__?
+const wchar_t* input = L&quot;Hello World&quot;; const size_t SIZE = 256; char result[SIZE]; int resultSize = wcstombs(result, input, SIZE);

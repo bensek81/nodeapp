@@ -1,0 +1,6 @@
+__code-examples__sql__sql_server_reset_identity__?
+	DBCC CHECKIDENT ('table name', RESEED , 0)
+USE AdventureWorks2012;   GO   DBCC CHECKIDENT ('Person.AddressType', RESEED, 10);   GO   
+DBCC CHECKIDENT ('YourTableName', RESEED, 1)
+/*If you have delete all the rows in a table, and you want to reset the identity column value, use this*/ DBCC CHECKIDENT ('Table_Name',RESEED,0)
+USE &lt;databasename&gt;;   GO   DBCC CHECKIDENT ('&lt;tablename&gt;.&lt;columnname&gt;', &lt;value&gt;, &lt;incrementby&gt;);   GO 

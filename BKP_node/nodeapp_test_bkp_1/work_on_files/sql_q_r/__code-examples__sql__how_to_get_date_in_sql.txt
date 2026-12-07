@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_get_date_in_sql__?
+GETDATE()
+SELECT CURRENT_DATE from dual;
+CAST(GETDATE() AS DATE)
+SELECT getdate()

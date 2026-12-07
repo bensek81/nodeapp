@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_sort_chars_in_string__?
+const sort = str =&gt; str.split('').sort((a, b) =&gt; a.localeCompare(b)).join('');  // Example sort('hello world');    // dehllloorw

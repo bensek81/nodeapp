@@ -1,0 +1,2 @@
+__code-examples__python__python_repeat_every_n_seconds__?
+#executes printit() every 5s import threading def printit():   threading.Timer(5.0, printit).start()   print &quot;Hello, World!&quot;  printit()

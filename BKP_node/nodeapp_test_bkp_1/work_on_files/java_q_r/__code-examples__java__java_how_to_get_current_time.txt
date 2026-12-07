@@ -1,0 +1,4 @@
+__code-examples__java__java_how_to_get_current_time__?
+import java.time.format.DateTimeFormatter;   import java.time.LocalDateTime;     public class CurrentDateTimeExample1 {       public static void main(String[] args) {        DateTimeFormatter dtf = DateTimeFormatter.ofPattern(&quot;yyyy/MM/dd HH:mm:ss&quot;);      LocalDateTime now = LocalDateTime.now();      System.out.println(dtf.format(now));     }     }   
+// get current date and timein java using Calendar.getTime() method import java.util.Calendar; import java.util.Date; public class UsingCalendarClass {    public static void main(String[] args)    {       Date date = Calendar.getInstance().getTime();       System.out.println(date);    } }
+import java.util.Calendar; Date currentTime = Calendar.getInstance().getTime();

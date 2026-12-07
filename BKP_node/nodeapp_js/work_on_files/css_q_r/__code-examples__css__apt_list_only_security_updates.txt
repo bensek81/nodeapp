@@ -1,0 +1,2 @@
+__code-examples__css__apt_list_only_security_updates__?
+sudo apt list --upgradable |grep &quot;/$(lsb_release -cs)-security&quot; 

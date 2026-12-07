@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__react_copy_array__?
+let arr =["a","b","c"];
+// ES6 way
+const copy = [...arr];
+
+// older method
+const copy = Array.from(arr);__code-examples__javascript__frameworks__react__react_copy_array__?
+var numbers = [1,2,3,4,5];
+var newNumbers = Object.assign([], numbers);__code-examples__javascript__frameworks__react__react_copy_array__?
+/* Copying arrays or parts of arrays in JavaScript */
+
+var fruit = ["apple", "banana", "fig"]; // Define initial array.
+console.log(fruit); // ["apple", "banana", "fig"]
+
+// Copy an entire array using .slice()
+var fruit2 = fruit.slice(); 
+console.log(fruit2); // ["apple", "banana", "fig"]
+
+// Copy only two array indicies rather than all three
+// From index 0 (inclusive) to index 2 (noninclusive)
+var fruit3 = fruit.slice(0,2); 
+console.log(fruit3); // ["apple", "banana"]
+__code-examples__javascript__frameworks__react__react_copy_array__?
+var newNumbers = Object.assign([], numbers);__code-examples__javascript__frameworks__react__react_copy_array__?
+var fruit3 = fruit.slice(0,2); __code-examples__javascript__frameworks__react__react_copy_array__?
+{"posts":{"nodes":[{"title":"Making Websites Easier To Talk To","slug":"making-websites-easier-to-talk-to","date":"2020-12-16T13:56:44","content":null,"__typename":"Post"}],"__typename":"RootQueryToPostConnection"}}

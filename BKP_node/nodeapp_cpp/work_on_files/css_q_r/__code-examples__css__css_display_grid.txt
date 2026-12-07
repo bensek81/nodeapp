@@ -1,0 +1,7 @@
+__code-examples__css__css_display_grid__?
+.parent{   display: grid;   grid-template-columns: repeat(3, 250px);   /*     instead of writing 250px 250px 250px 3 times, we use repeat(number of columns, width) function   */   grid-template-rows: repeat(3, 400px); } .parent .child-1{   grid-column: 2 / 4; /* Start at column 2 and end at column 3, 4 not counted [not inlcuded]*/   grid-row: span 2; /* take only 2 rows. can be written also as [grid-row: 1 / 3]*/ } .parent .child-2{   grid-column: span 3;   grid-row: 1 / 3; /* 2 rows */ } /*   ShortHand   grid-column: grid-column-start grid-column-end   grid-row: grid-row-start grid-row-end   Example:      *grid-column: 2 / 8; start at 2 and end at 8-1 = 7     =&gt; grid-column-start = 2, grid-column-end = 7 */
+grid-template-rows: repeat(4, 100px); grid-template-columns: repeat(3, 1fr);
+grid-template-columns: auto auto auto;
+.item-a {   grid-area: header; } .item-b {   grid-area: main; } .item-c {   grid-area: sidebar; } .item-d {   grid-area: footer; }  .container {   display: grid;   grid-template-columns: 50px 50px 50px 50px;   grid-template-rows: auto;   grid-template-areas:      &quot;header header header header&quot;     &quot;main main . sidebar&quot;     &quot;footer footer footer footer&quot;; }
+.item-a {   grid-column: 1;   grid-row: 1 / 3; } .item-e {   grid-column: 5;   grid-row: 1 / 3; }
+[class^=&quot;box-&quot;] {   background-color: skyblue;  /* To place the letter at the center */   display: grid;   place-items: center; } 

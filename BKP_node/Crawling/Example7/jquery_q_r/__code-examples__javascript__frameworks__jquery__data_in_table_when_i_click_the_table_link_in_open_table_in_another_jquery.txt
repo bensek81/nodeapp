@@ -1,0 +1,41 @@
+__code-examples__javascript__frameworks__jquery__data_in_table_when_i_click_the_table_link_in_open_table_in_another_jquery__?
+<div class="container">
+                <div class="row">
+                    </div>
+                    <div class="col-xs-6 table-responsive peoplelist" id="peoplelist">
+                    <h3> People within the bowl  
+                      <small>
+                      <i> Hint:</i>
+						click on the rows to edit or delete them
+					  </small>
+					</h3>
+                        <table class="table table-striped table-hover bowlsetting">
+                            <thead>
+                                <tr>
+                                    <th>First Name</th>
+                                    <th>Last Name</th>
+                                    <th>Role</th>
+                                    <th>Email</th>
+                                    <th>School</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bowsettingsbody">
+                                <tr class="bowsettingperson">
+                            <td> firstName </td>
+                            <td> lastName </td>
+                            <td> role</td>
+                            <td><a href="mailto:mystu@gmail.com?Subject=Ethics Bowl:&body=body" target="_top">mystu@gmail.com</a></td>
+                            <td> school </td>
+                        </tr>
+                                <tr class="bowsettingperson">
+                            <td> firstName </td>
+                            <td> lastName </td>
+                            <td> role</td>
+                            <td><a href="mailto:mystu@gmail.com?Subject=Ethics Bowl:&body=body" target="_top">mystu@gmail.com</a></td>
+                            <td> school </td>
+                        </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>

@@ -1,0 +1,4 @@
+__code-examples__css__css_blink_animation__?
+.blink{   width:200px;   height: 50px;   background-color: magenta;   padding: 15px;	   text-align: center;   line-height: 50px; } span{   font-size: 25px;   font-family: cursive;   color: white;   animation: blink 1s linear infinite; } @keyframes blink{   0%{opacity: 0;}   50%{opacity: .5;}   100%{opacity: 1;} }
+.blink_me {   animation: blinker 1s linear infinite; }  @keyframes blinker {   50% {     opacity: 0;   } }  &lt;div class=&quot;blink_me&quot;&gt;BLINK ME&lt;/div&gt;
+.blink {   animation: blink 1s step-start infinite; }  @keyframes blink {   50% {     opacity: 0;   } }

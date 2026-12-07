@@ -1,0 +1,2 @@
+__code-examples__python__python_how_move_file_to_directory__?
+import shutil, os files = ['file1.txt', 'file2.txt', 'file3.txt'] for f in files:     shutil.move(f, 'dest_folder')

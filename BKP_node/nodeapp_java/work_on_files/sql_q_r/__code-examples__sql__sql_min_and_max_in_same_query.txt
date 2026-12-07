@@ -1,0 +1,2 @@
+__code-examples__sql__sql_min_and_max_in_same_query__?
+SELECT MIN(salary), MAX(salary) FROM employees; SELECT team, MIN(salary), MAX(salary) FROM employees GROUP BY team;

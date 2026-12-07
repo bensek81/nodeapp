@@ -1,0 +1,2 @@
+__code-examples__css__make_img_tag_take_all_div_space__?
+/*just add  display:block; OR   vertical-align:bottom; */ /* see the source for details!*/ div {width: 100px;} img {   width: 100px;   height: auto;   display:block;   /*OR*/   vertical-align:bottom; }

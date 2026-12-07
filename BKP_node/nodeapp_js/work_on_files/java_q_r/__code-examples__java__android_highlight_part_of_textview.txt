@@ -1,0 +1,2 @@
+__code-examples__java__android_highlight_part_of_textview__?
+String newString = oldString.replaceAll(textToHighlight, &quot;&lt;font color='red'&gt;&quot;+textToHighlight+&quot;&lt;/font&gt;&quot;); textView.setText(Html.fromHtml(newString)); 

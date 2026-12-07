@@ -1,0 +1,2 @@
+__code-examples__sql__increase_speed_of_like_queries_postgres__?
+CREATE INDEX tbl_col_gin_trgm_idx  ON tbl USING gin  (col gin_trgm_ops);

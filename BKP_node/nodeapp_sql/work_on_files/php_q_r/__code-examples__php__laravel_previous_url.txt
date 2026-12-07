@@ -1,0 +1,4 @@
+__code-examples__php__laravel_previous_url__?
+{{ URL::previous() }} 
+1. The cleanest way seems to be using the url() helper: 	{{ url()-&gt;previous() }}  2. URL::previous() works for me in my Laravel 5.1 project. Here is Laravel 5.1    doc for previous() method, which is accessible through URL Facade.  3. You can still try alternatives, in your views you can do:  	{{ redirect()-&gt;getUrlGenerator()-&gt;previous() }} 						OR 	{{ redirect()-&gt;back()-&gt;getTargetUrl() }}
+is work {{Request::path()}} or request()-&gt;path() 

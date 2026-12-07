@@ -1,0 +1,2 @@
+__code-examples__cpp__Restart_the_computer_in_c%2B%2B_after_the_default_time_%2830%29_seconds._%28Windows%29__?
+// Restart the computer in Windows OS after the default time (30) seconds. // This code was done by Abdulellah Alwainany (YEMEN)  #include&lt;stdlib.h&gt; int main() {   // This method (system) uses the text inside these (&quot;&quot;) as a CMD command and run it in the CM   // You can use it for any operation.     system(&quot;C:\\Windows\\System32\\shutdown /r&quot;);     return 0; }

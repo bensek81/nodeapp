@@ -1,0 +1,2 @@
+__code-examples__php__woocommerce_add_custom_field_data_to_cart_page__?
+add_filter( &quot;woocommerce_add_cart_item_data&quot;, &quot;cs_add_cart_item_data&quot;, 10,2 ); function cs_add_cart_item_data( $cart_item, $product_id ){    /*   Custom Field name=&quot;&quot; attr   */   if ( isset($_POST['custom_field_name']) ) {     $cart_item['custom_field_name'] = sanitize_text_field( $getRawVal );   }   return $cart_item; }

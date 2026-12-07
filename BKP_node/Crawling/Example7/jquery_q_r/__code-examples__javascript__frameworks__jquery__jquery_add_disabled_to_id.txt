@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_disabled_to_id__?
+$("#inputID"). prop('disabled', true); //disable.
+$("#inputID"). prop('disabled', false); //enable.
+$("#inputID"). attr('disabled','disabled'); //disable.
+$("#inputID"). removeAttr('disabled'); //enable.

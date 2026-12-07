@@ -1,0 +1,2 @@
+__code-examples__sql__An_error_occurred_while_installing_mysql2_%280.5.3%29__?
+$ bundle config --local build.mysql2 &quot;--with-ldflags=-L/usr/local/opt/openssl/lib --with-cppflags=-I/usr/local/opt/openssl/include&quot;

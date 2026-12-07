@@ -1,0 +1,3 @@
+__code-examples__javascript__multiply_arrays_javascript__?
+var sum = 0; for(var i=0; i&lt; arr1.length; i++) {     sum += arr1[i]*arr2[i]; } 
+The cause is already known. Here's an alternative - using Array.reduce for your method:  console.log( [1, 2, 3].reduce( (a, b) =&gt; a * b ) ); console.log( Array.from( {length: 20} )   .map( (v, i) =&gt; i + 1 )   .reduce( (a,b) =&gt; a * b )   .toLocaleString());  // for empty arrays, use some initial value const arr = []; if (arr.reduce( (a, b) =&gt; a * b, -1 ) === -1) {   console.error(`The given array ${arr} is empty`); }

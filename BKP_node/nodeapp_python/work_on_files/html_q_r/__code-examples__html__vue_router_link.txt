@@ -1,0 +1,6 @@
+__code-examples__html__vue_router_link__?
+&lt;router-link :to=&quot;{ name: 'user', params: { userId: 123 }}&quot;&gt;User&lt;/router-link&gt;  &lt;router-link :to=&quot;{ path: 'register', query: { plan: 'private' }}&quot;&gt;   Register &lt;/router-link&gt;    &lt;router-link :to=&quot;{ path: 'home' }&quot;&gt;Home&lt;/router-link&gt;
+//Syntax - this.$router.push(path); this.$router.push(&quot;/path&quot;);
+&lt;router-link to=&quot;/home&quot;&gt;Home&lt;/router-link&gt;
+vue add router # Vue CLI
+this.$router.options.routes

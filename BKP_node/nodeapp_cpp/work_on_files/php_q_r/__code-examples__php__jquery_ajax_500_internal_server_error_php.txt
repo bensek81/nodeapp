@@ -1,0 +1,2 @@
+__code-examples__php__jquery_ajax_500_internal_server_error_php__?
+// That mean you have error in server side // A 500 error is not a problem with your JS - it s server-side // Add this code at the top of your PHP:  ini_set('display_errors', 1);  error_reporting(E_ALL);  // That will show you what the problem is in your PHP code. If it s a syntax error (seems quite likely for a code 500)  // Comment all code in your page PHP and make simple sentense &quot; Hello this is my page &quot; and test  // if all good then find your error

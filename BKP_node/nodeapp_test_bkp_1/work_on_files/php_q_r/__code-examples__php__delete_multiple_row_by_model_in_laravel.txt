@@ -1,0 +1,5 @@
+__code-examples__php__delete_multiple_row_by_model_in_laravel__?
+DB::table('users')-&gt;delete();  DB::table('users')-&gt;where('votes', '&gt;', 100)-&gt;delete();
+App\Post; $post = Post::find($id); Comment::where('post_id',$post)-&gt;delete(); 
+public function destroy($id) {     if (is_array($id))      {         Product::destroy($id);     }     else     {         Product::findOrFail($id)-&gt;delete();     }     // redirect or whatever... }
+$org-&gt;products()-&gt;whereIn('id', $ids)-&gt;delete() 

@@ -1,0 +1,2 @@
+__code-examples__cpp__binary_addition_using_bitwise_operators__?
+#include&lt;stdio.h&gt;   int bitwiseadd(int x, int y) {     while (y != 0)     {         int carry = x &amp; y;         x = x ^ y;          y = carry &lt;&lt; 1;     }     return x; }   int main() {     int num1, num2;     printf(&quot;\nEnter two numbers to perform addition using bitwise operators: &quot;);     scanf(&quot;%d%d&quot;, &amp;num1, &amp;num2);     printf(&quot;\nSum is %d&quot;, bitwiseadd(num1, num2));     return 0; }

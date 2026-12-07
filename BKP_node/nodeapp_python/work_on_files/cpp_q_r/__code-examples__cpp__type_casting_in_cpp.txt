@@ -1,0 +1,6 @@
+__code-examples__cpp__type_casting_in_cpp__?
+int main() { 	int a=20 , b= 25 , c= 19;   	int sum = a + b + c;   	float ave = (float) sum / 3;  //this is called type casting (float) sum    	cout&lt;&lt;&quot;Average is : &quot;&lt;&lt;ave&lt;&lt;endl;   	return 0; }
+int main() {   short a = 2000;   int b;   b = (int)a; // c-like cast notation   b = int(a); // functional notation }
+static_cast&lt;int&gt;(some_double);
+casting
+static_cast: //does implicit conversions between types. void* data; pointer *pData = static_cast&lt;pointer*&gt;(data);  const_cast: //this can be used to remove or add the const to a variable. const char* characters; const_cast&lt;char*&gt;(characters);  reinterpret_cast: //this cast is dangerous since it turns one type directly into another. struct S1 { int a; } s1; int* p1 = reinterpret_cast&lt;int*&gt;(&amp;s1);

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__How_to_reset_ReactJS_file_input__?
+<input onChange={this.onChange} onClick={e => (e.target.value = null)} type="file" />

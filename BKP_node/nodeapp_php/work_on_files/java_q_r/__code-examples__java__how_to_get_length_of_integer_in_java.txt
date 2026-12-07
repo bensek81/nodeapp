@@ -1,0 +1,4 @@
+__code-examples__java__how_to_get_length_of_integer_in_java__?
+int x = 1234;  int lengthOfInt = String.valueOf(x).length(); //convert integer to String 											  //and get length of the String
+int length = (int) (Math.log10(number) + 1); 
+int length = 0; long temp = 1; while (temp &lt;= number) { &nbsp;&nbsp;&nbsp;&nbsp;length++; &nbsp;&nbsp;&nbsp;&nbsp;temp *= 10; } return length; 

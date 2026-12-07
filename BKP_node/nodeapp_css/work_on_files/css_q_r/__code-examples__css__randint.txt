@@ -1,0 +1,7 @@
+__code-examples__css__randint__?
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+from random import randint  # generate an integer between 3 and 9 (inclusive range). # (see randrange for exclusive range) print(randint(3, 9))
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100)) # random generates a random real number in the interval [0, 1) print(random.random())
+import random  random.randint(lower, upper)
+print(random.randint(5, 11)) #5 = start   #11 = stop
+random.randint(a, b)

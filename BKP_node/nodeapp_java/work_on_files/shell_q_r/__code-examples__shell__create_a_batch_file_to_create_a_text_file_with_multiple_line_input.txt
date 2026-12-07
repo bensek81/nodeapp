@@ -1,0 +1,2 @@
+__code-examples__shell__create_a_batch_file_to_create_a_text_file_with_multiple_line_input__?
+call :data1 &gt;file1.txt exit /b  :data2 echo:Next line is empty echo: echo:Line 3 is here echo:Last line exit /b

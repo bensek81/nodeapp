@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_doc_ready__?
+// jQuery document ready $(document).ready(function() {      });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A jQuery( document ).ready() block. jQuery( document ).ready(function() {     console.log( &quot;ready!&quot; ); });
+// A $( document ).ready() block. $( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+The .ready() method is typically used with an anonymous function: $( document ).ready(function() {   // Handler for .ready() called. });  Which is equivalent to the recommended way of calling: $(function() {   // Handler for .ready() called. });
+$(document).ready(() =&gt; { 	console.log('ready'); });

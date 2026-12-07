@@ -1,0 +1,4 @@
+__code-examples__php__php_randon_integer_4_digit__?
+$digits = 3; echo rand(pow(10, $digits-1), pow(10, $digits)-1); 
+echo random_int(0,50);
+random_int ( int $min , int $max );

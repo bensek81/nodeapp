@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__post_express_node_js_input__?
+<form method="POST" action="/submit-form">
+  <input type="text" name="username" />
+  <input type="submit" />
+</form>const express = require('express')
+const app = express()
+
+app.use(express.urlencoded({
+  extended: true
+}))
+app.post('/submit-form', (req, res) => {
+  const username = req.body.username
+  //...
+  res.end()
+})

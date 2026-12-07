@@ -1,0 +1,2 @@
+__code-examples__html__html_ngfor_with_index__?
+&lt;ul&gt;     &lt;li *ngFor=&quot;let item of items; let i = index&quot; [attr.data-index]=&quot;i&quot;&gt;         {{item}}     &lt;/li&gt; &lt;/ul&gt;

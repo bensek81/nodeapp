@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_main_environment_variables__?
+// the third parameter (envp) is a NULL terminated array of NULL terminated strings int main(int argc, char **argv, char **envp) {   for (char **env = envp; *env != 0; env++)   {     char *thisEnv = *env;     printf(&quot;%s\n&quot;, thisEnv);       }   return 0; } 

@@ -1,0 +1,7 @@
+__code-examples__python__pandas_read_excel__?
+import pandas as pd pd.read_excel('tmp.xlsx&rsquo;, sheet_name='Sheet1')
+import pandas as pd pd.read_excel('tmp.xlsx', index_col=0)
+import pandas as pd pandas.read_excel(io, sheet_name=0, header=0, names=None,                   index_col=None, usecols=None,                    squeeze=False, dtype=None, engine=None,                    converters=None, true_values=None,                    false_values=None, skiprows=None,                    nrows=None, na_values=None,                    keep_default_na=True, verbose=False,                    parse_dates=False, date_parser=None,                    thousands=None, comment=None,                    skipfooter=0, convert_float=True,                    mangle_dupe_cols=True, **kwds)  # Example pd.read_excel('tmp.xlsx', index_col=0)
+import pandas as pd  sheet1, sheet2 = None, None with pd.ExcelFile(&quot;PATH\FileName.xlsx&quot;) as reader:     sheet1 = pd.read_excel(reader, sheet_name='Sheet1')     sheet2 = pd.read_excel(reader, sheet_name='Sheet2')
+import pandas as pd  df = pd.read_excel (r'Path where the Excel file is stored\File name.xlsx')
+import pandas as pd  data = pd.read_excel (r'C:\Users\Ron\Desktop\Product List.xlsx')  df = pd.DataFrame(data, columns= ['Product']) print (df) 

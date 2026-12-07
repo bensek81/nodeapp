@@ -1,0 +1,7 @@
+__code-examples__java__ternary_operator_java__?
+int val1 = 10; int val2 = 20;  int max = val1 &gt;= val2 ? val1 : val2; 
+Object myObject = booleanExpression ? valueIfTrue : valueIfFalse;
+// variable= condition ? value if condition is True : value if condition is false // only ternary operator in java int max,a=1,b=2; max= a&gt;b ? a : b;  //will result in max = b
+booleanExpression ? expression1 : expression2; //expression1 if booleanExpression==true //expression2 if booleanExpression==false
+booleanExpression ? expression1 : expression2;
+The condition part of a ternary operator is followed by a question mark (?).  After the question mark are the two values the ternary operator can return, separated by a colon (:).  The values part consists of two values. The first value is returned if the condition parts evaluates to true. The second value is returned if the condition part evaluates to false.

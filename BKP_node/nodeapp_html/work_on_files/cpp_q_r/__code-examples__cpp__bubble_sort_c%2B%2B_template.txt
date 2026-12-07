@@ -1,0 +1,2 @@
+__code-examples__cpp__bubble_sort_c%2B%2B_template__?
+// template &lt;class t&gt; // void bubble &lt;t&gt;::sort(int n) template &lt; typename T &gt; void bubble_sort( T a[], int n ) {     int i,j;     //t temp;     T temp ;     for(i=0; i&lt;n; i++)     {         for(j=i+1; j&lt;n; j++)         {             if(a[i]&gt;a[j]) //bubble sort algo             {                 temp=a[i];                 a[i]=a[j];                 a[j]=temp;             }         }     } } 

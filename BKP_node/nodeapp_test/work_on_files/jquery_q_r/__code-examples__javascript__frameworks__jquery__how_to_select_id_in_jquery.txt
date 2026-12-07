@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_select_id_in_jquery__?
+$(document).ready(function() { 
+let tags = $("p"); //for tags
+let classes = $('.myClass'); //for class
+let id = $('#myID'); // for ID
+})

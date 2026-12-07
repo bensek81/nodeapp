@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__node_js_sleep_between_axios__?
+const bluebird = require('bluebird')
+
+async function makeRequests (lines) {
+  await bluebird.map(
+    lines,
+    async (line) => {
+      const encodedLink = encodeURI(line.link)
+      const response = await axios.get(encodedLink)
+      // ...your response handling code here...
+    },
+    { concurrency: 3 }
+  )
+}
+
+makeRequests(jsonParsed)

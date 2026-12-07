@@ -1,0 +1,2 @@
+__code-examples__shell__list_of_software_installed_linux__?
+dpkg-query -W -f='${Installed-Size;8}  ${Package}\n' | sort -n

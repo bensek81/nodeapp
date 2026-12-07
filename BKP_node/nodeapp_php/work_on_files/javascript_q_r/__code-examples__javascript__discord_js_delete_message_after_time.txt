@@ -1,0 +1,4 @@
+__code-examples__javascript__discord_js_delete_message_after_time__?
+message.reply('Invalid command')   .then(msg =&gt; {                 msg.delete({ timeout: 20000 /*time unitl delete in milliseconds*/});             })   .catch(/*Your Error handling if the Message isn't returned, sent, etc.*/);
+message.delete()
+message.channel.send(&quot;Hello World!&quot;).then(msg=&gt;msg.delete({timeout:&quot;2000&quot;/*Time until delete in milliseconds*/})

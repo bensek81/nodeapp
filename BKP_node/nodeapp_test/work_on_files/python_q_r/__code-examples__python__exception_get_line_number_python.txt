@@ -1,0 +1,3 @@
+__code-examples__python__exception_get_line_number_python__?
+import traceback  try:     print(4/0) except ZeroDivisionError:     print(traceback.format_exc()) 
+import sys, os  try:     raise NotImplementedError(&quot;No error&quot;) except Exception as e:     exc_type, exc_obj, exc_tb = sys.exc_info()     fname = os.path.split(exc_tb.tb_frame.f_code.co_filename)[1]     print(exc_type, fname, exc_tb.tb_lineno)

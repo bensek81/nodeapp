@@ -1,0 +1,2 @@
+__code-examples__javascript__adding_list_items_in_react__?
+const numbers = [1, 2, 3, 4, 5]; const listItems = numbers.map((number) =&gt;  &lt;li&gt;{number}&lt;/li&gt;);                                ReactDOM.render(   &lt;ul&gt;{listItems}&lt;/ul&gt;, document.getElementById('root') );                             

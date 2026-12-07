@@ -1,0 +1,4 @@
+__code-examples__python__convert_2d_list_to_1d_python__?
+import itertools  a = [[1, 2], [3, 4], [5, 6]] list(itertools.chain.from_iterable(a))  Output:- [1, 2, 3, 4, 5, 6]
+import numpy as np&nbsp;&nbsp; ini_array1 = np.array([[1, 2, 3], [2, 4, 5], [1, 2, 3]]) result = ini_array1.flatten()
+# Create a 2D Numpy Array. arr = np. array([[0, 1, 2], [3, 4, 5], [6, 7, 8]]) # convert 2D array to a 1D array of size 9. flat_arr = np. reshape(arr, 9) 

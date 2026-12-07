@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_check_default_value_of_column_in_sql_server__?
+SELECT object_definition(default_object_id) AS definition FROM   sys.columns WHERE  name      ='colname' AND    object_id = object_id('dbo.tablename')

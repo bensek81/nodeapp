@@ -1,0 +1,2 @@
+__code-examples__html__as_onclick_delete_this_html_tag__?
+function remove() {   var element = this.id;   //I have also tried using document.getElementByID(this.id)   element.remove();   //I have also tried using element.parentNode.removeChild(element); to remove the element. }

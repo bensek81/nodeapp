@@ -1,0 +1,2 @@
+__code-examples__java__java_do_something_after_x_seconds_without_stopping_everything_else__?
+new java.util.Timer().schedule(          new java.util.TimerTask() {             @Override             public void run() {                 // your code here             }         },          5000  );

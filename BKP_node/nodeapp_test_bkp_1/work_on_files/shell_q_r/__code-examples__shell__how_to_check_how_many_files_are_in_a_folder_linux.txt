@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_check_how_many_files_are_in_a_folder_linux__?
+$ ls | wc -l
+ls -1q log* | wc -l

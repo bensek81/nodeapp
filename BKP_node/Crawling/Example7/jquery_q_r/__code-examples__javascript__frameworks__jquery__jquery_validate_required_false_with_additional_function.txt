@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_validate_required_false_with_additional_function__?
+$.validator.addMethod('minStrict', function (value, el, param) {
+    return this.optional(el) || value > param;
+}, "please enter more than {0}");
+__code-examples__javascript__frameworks__jquery__jquery_validate_required_false_with_additional_function__?
+$.validator.addMethod('minStrict', function (value, el, param) {
+    return this.optional(el) || value > param;
+}, "please enter more than {0}");

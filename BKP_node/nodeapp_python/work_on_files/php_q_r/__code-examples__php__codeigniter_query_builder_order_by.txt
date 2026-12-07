@@ -1,0 +1,5 @@
+__code-examples__php__codeigniter_query_builder_order_by__?
+$this-&gt;db-&gt;order_by('title', 'DESC'); // Produces: ORDER BY `title` DESC 
+$names = array('Frank', 'Todd', 'James'); $this-&gt;db-&gt;where_not_in('username', $names); // Produces: WHERE username NOT IN ('Frank', 'Todd', 'James') 
+$this-&gt;db-&gt;like('title', 'match'); $this-&gt;db-&gt;or_like('body', $match); // WHERE `title` LIKE '%match%' ESCAPE '!' OR  `body` LIKE '%match%' ESCAPE '!' 
+$this-&gt;db-&gt;order_by('RegisteredUserID','ASC') // Produces: ORDER BY `RegisteredUserID` ASC  $this-&gt;db-&gt;order_by('RegisteredUserID','DESC') // Produces: ORDER BY `RegisteredUserID` DESC

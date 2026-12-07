@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__express__express_generator_error_handling__?
+app.use(function (err, req, res, next) {
+  console.error(err.stack)
+  res.status(500).send('Something broke!')
+})
+app.get('/', function (req, res) {
+  throw new Error('BROKEN') // Express will catch this on its own.
+})

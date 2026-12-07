@@ -1,0 +1,16 @@
+3965
+
+Tue Oct 12 2021 11:00:19 GMT+0100 (GMT+01:00)
+
+ sql insert timestamp
+
+INSERT INTO
+  TABLE_NAME (TIMESTAMP_VALUE)
+VALUES
+  (
+    TO_TIMESTAMP(
+      '2014-07-02 06:14:00.742000000',
+      'YYYY-MM-DD HH24:MI:SS.FF'
+    )
+  );
+

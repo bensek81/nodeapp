@@ -1,0 +1,3 @@
+__code-examples__php__if_exist_php__?
+if (isset($var)) {   // Code here }
+/**  * Returns a bool (true or false)  */ isset($x); /**  * Examples  */ $x = 'myValue'; if(isset($x)){ 	echo 'x is set'; } /**  * this will echo out 'x is set'  */   $x = null; if(isset($x)){ 	echo 'x is set'; } /**  * This will NOT echo out 'x is set'  */   if(isset($y)){  	echo 'y is set';  } /**  * This will NOT echo out 'y is set'  */  

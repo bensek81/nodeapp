@@ -1,0 +1,2 @@
+__code-examples__python__module_turtle_has_no_forward_member__?
+from turtle import Screen, Turtle  screen = Screen()  turtle = Turtle()  turtle.forward(100)  screen.mainloop()

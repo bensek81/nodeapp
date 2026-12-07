@@ -1,0 +1,2 @@
+__code-examples__php__acf_show_the_taxonomy_image__?
+&lt;?php     $terms = get_the_terms( get_the_ID(), 'product_brands' );         if( ! empty( $terms ) ) : ?&gt;            &lt;ul&gt;	 		&lt;?php foreach( $terms as $term ) : ?&gt; 						    	  		 &lt;li class=&quot;&lt;?php echo $term-&gt;slug; ?&gt;&quot;&gt; 															                     &lt;img src=&quot;&lt;?php the_field('brand_logo', $term); ?&gt;&quot; /&gt; 		                    &lt;/li&gt;    &lt;?php endforeach; ?&gt;           &lt;/ul&gt;  &lt;?php    endif; ?&gt;

@@ -1,0 +1,7 @@
+__code-examples__shell__kubectl_to__show_label_of_pod__?
+kubectl get pods --show-labels 
+kubectl label pods labelex owner=michael 
+# Get pods in default namespace kubectl get pods  #Get Pods in my-namespace kubectl get pods -n my-namespace  #Get Pods in all namespaces kubectl get pods --all-namespaces
+kubectl apply -f https://raw.githubusercontent.com/openshift-evangelists/kbe/main/specs/labels/pod.yaml 
+NAME        READY     STATUS    RESTARTS   AGE    LABELS labelex     1/1       Running   0          16m    env=development,owner=michael 
+NAME       READY     STATUS    RESTARTS   AGE    LABELS labelex    1/1       Running   0          10m    env=development 

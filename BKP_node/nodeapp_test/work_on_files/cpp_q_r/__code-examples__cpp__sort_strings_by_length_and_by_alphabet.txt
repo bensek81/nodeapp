@@ -1,0 +1,2 @@
+__code-examples__cpp__sort_strings_by_length_and_by_alphabet__?
+bool comp(string a, string b) { 	if (a.size() != b.size()) return a.size() &lt; b.size(); // primarily by length 	return a &lt; b;  //secondarily by alphabetical } 

@@ -1,0 +1,5 @@
+__code-examples__shell__fatal%3A_the_remote_end_hung_up_unexpectedly__?
+git remote remove origin git remote add origin  https://gitlab.com/your-page/your-page.git
+git config --global http.postBuffer 100000000
+//fatal: the remote end hung up unexpectedly //Run this command git config http.postBuffer 524288000 
+git config http.postBuffer 524288000

@@ -1,0 +1,6 @@
+__code-examples__python__how_to_make_turtle_object_in_python__?
+import turtle satya = turtle.Turtle() maan = turtle.Turtle() #for my satya object satya.shape(&quot;turtle&quot;) satya.color('blue') distance = 100 satya.forward(distance) #for my maan object maan.goto(10,200)   screen = turtle.Screen() print(screen.canvheight) screen.exitonclick() 
+&gt;&gt;&gt; turtle.heading() 22.0 &gt;&gt;&gt; turtle.right(45) &gt;&gt;&gt; turtle.heading() 337.0 
+&gt;&gt;&gt; turtle.home() &gt;&gt;&gt; turtle.position() (0.00,0.00) &gt;&gt;&gt; turtle.heading() 0.0 &gt;&gt;&gt; turtle.circle(50) &gt;&gt;&gt; turtle.position() (-0.00,0.00) &gt;&gt;&gt; turtle.heading() 0.0 &gt;&gt;&gt; turtle.circle(120, 180)  # draw a semicircle &gt;&gt;&gt; turtle.position() (0.00,240.00) &gt;&gt;&gt; turtle.heading() 180.0 
+&gt;&gt;&gt; turtle.pos() (440.00,-0.00) 
+&gt;&gt;&gt; turtle.position() (150.00,-0.00) &gt;&gt;&gt; turtle.color(&quot;blue&quot;) &gt;&gt;&gt; astamp = turtle.stamp() &gt;&gt;&gt; turtle.fd(50) &gt;&gt;&gt; turtle.position() (200.00,-0.00) &gt;&gt;&gt; turtle.clearstamp(astamp) &gt;&gt;&gt; turtle.position() (200.00,-0.00) 

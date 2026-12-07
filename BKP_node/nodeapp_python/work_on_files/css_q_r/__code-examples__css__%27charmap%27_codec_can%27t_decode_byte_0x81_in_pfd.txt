@@ -1,0 +1,4 @@
+__code-examples__css__%27charmap%27_codec_can%27t_decode_byte_0x81_in_pfd__?
+Add encoding: 	 	file = open(filename, encoding=&quot;utf8&quot;)
+#read file as rb mode  file_path = f&quot;E:\Project\ezzytrace\media\Invoices\Fedex_invoices\{file_name}&quot;     with open(file_path,'rb' ) as f:         file_data = f.read()         response = HttpResponse(file_data, content_type='application/pdf')         response['Content-Disposition'] = f'attachment; filename=&quot;{file_name}&quot;'       return  response
+	file = open(filename, encoding=&quot;utf8&quot;)

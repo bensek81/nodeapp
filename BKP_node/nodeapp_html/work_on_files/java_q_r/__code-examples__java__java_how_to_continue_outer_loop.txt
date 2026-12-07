@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_continue_outer_loop__?
+public class Test {     public static void main(String[] args) {         outerloop:         for (int i=0; i &lt; 5; i++) {             for (int j=0; j &lt; 5; j++) {                 if (i * j &gt; 6) {                     System.out.println(&quot;Breaking&quot;);                     break outerloop;                 }                 System.out.println(i + &quot; &quot; + j);             }         }         System.out.println(&quot;Done&quot;);     } } 

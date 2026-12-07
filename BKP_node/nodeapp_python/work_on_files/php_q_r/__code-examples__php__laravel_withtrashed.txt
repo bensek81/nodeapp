@@ -1,0 +1,3 @@
+__code-examples__php__laravel_withtrashed__?
+public function category() { 	return $this-&gt;belongsTo('App\Category')-&gt;withTrashed(); }
+public function destroy($id){    $res=User::find($id)-&gt;delete();   if ($res){     $data=[     'status'=&gt;'1',     'msg'=&gt;'success'   ];   }else{     $data=[     'status'=&gt;'0',     'msg'=&gt;'fail'   ];   return response()-&gt;json($data); 

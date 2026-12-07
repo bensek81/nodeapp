@@ -1,0 +1,2 @@
+__code-examples__java__java_escape_html__?
+public static String escapeHTML(String s) {     StringBuilder out = new StringBuilder(Math.max(16, s.length()));     for (int i = 0; i &lt; s.length(); i++) {         char c = s.charAt(i);         if (c &gt; 127 || c == '&quot;' || c == '\'' || c == '&lt;' || c == '&gt;' || c == '&amp;') {             out.append(&quot;&amp;#&quot;);             out.append((int) c);             out.append(';');         } else {             out.append(c);         }     }     return out.toString(); }

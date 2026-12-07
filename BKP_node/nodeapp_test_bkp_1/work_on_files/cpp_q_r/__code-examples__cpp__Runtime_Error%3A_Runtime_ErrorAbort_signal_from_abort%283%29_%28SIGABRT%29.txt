@@ -1,0 +1,2 @@
+__code-examples__cpp__Runtime_Error%3A_Runtime_ErrorAbort_signal_from_abort%283%29_%28SIGABRT%29__?
+SIGABRT &ndash; If an error itself is detected by the program then this signal  is generated using call to abort(). This signal is also used by standard library to report an internal error. assert() function in c++ also uses abort() to generate this signal.

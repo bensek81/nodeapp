@@ -1,0 +1,2 @@
+__code-examples__cpp__permutation_with_spaces__?
+#include &lt;bits/stdc++.h&gt;  using namespace std; void solve(string s,string op) {     if(s.size()==0)     {         cout&lt;&lt;op&lt;&lt;endl;         return;     }     string op1=op;     string op2=op;     op2+=&quot; &quot;;     op1+=s[0];     op2+=s[0];     s.erase(s.begin()+0);     solve(s,op1);     solve(s,op2); } int main() {     string s;     cout&lt;&lt;&quot;Enter the  string: &quot;;     cin&gt;&gt;s;     string op=&quot;&quot;;     op+=s[0];     s.erase(s.begin()+0);     solve(s,op);     return 0; }  

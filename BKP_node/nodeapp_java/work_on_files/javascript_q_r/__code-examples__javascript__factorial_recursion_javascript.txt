@@ -1,0 +1,2 @@
+__code-examples__javascript__factorial_recursion_javascript__?
+function factorial(n){   if(n&lt;=1){     return 1;   }else{     var result = 1;     result = factorial(n-1) * n;   }   return result; }

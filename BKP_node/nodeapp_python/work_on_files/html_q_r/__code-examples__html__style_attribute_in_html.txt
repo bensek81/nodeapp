@@ -1,0 +1,7 @@
+__code-examples__html__style_attribute_in_html__?
+&lt;h1 style=&quot;color:blue;text-align:center&quot;&gt;This is a header&lt;/h1&gt; &lt;p style=&quot;color:green&quot;&gt;This is a paragraph.&lt;/p&gt;
+&lt;html&gt; &lt;head&gt; &lt;style&gt;   h1 {color:red;}   p {color:blue;} &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;A heading&lt;/h1&gt; &lt;p&gt;A paragraph.&lt;/p&gt;  &lt;/body&gt;
+&lt;!-- style inside of an html element --&gt; &lt;p style=&quot;color: rgb(255, 0, 255);&quot;&gt;I am a unicorn&lt;/p&gt; &lt;!-- style as an html element --&gt; &lt;style&gt;   /* Put in CSS */ &lt;/style&gt;
+&lt;html&gt;   &lt;body&gt;     &lt;!-- BODY HTML --&gt;   &lt;/body&gt;   &lt;head&gt;     &lt;!-- HEAD HTML --&gt;   &lt;/head&gt;   &lt;style&gt;     /* CSS */   &lt;/style&gt;
+&lt;style&gt;   /* Put in CSS */ &lt;/style&gt;
+&lt;p style=&quot;color: red; /* CSS */&quot;&gt;Example&lt;/p&gt;

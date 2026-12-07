@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_query_mongodb_with_like__?
+db.users.find({&quot;name&quot;: /.*m.*/});  db.users.find({&quot;name&quot;: /m/});  Items.find({&quot;description&quot;: {$regex: &quot;.*&quot; + variable + &quot;.*&quot;}}).fetch();
+db.users.find({&quot;name&quot;: /m/}) or db.users.find({&quot;name&quot;: /.*m.*/})  You're looking for something that contains &quot;m&quot; somewhere (SQL's '%' operator is equivalent to Regexp's '.*'),  not something that has &quot;m&quot; anchored to the beginning of the string.
+db.collection.find( { &quot;url&quot;: { &quot;$regex&quot;: &quot;.*a.*&quot;} } );
+db.users.find({&quot;name&quot;: /m/})

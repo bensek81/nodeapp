@@ -1,0 +1,3 @@
+__code-examples__python__check_if_tensorflow_gpu_is_installed__?
+import tensorflow as tf print(tf.test.gpu_device_name())
+tf.config.list_physical_devices('GPU')

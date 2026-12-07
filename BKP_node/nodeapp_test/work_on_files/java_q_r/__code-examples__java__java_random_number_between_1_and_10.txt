@@ -1,0 +1,6 @@
+__code-examples__java__java_random_number_between_1_and_10__?
+import java.util.Random;  Random rand = new Random();  // Obtain a number between [0 - 49]. int n = rand.nextInt(50);  // Add 1 to the result to get a number from the required range // (i.e., [1 - 50]). n += 1;
+import java.util.Random;  Random rand = new Random(); int random_integer = rand.nextInt(upperbound-lowerbound) + lowerbound;
+/* First Method */ int random = (int) (Math.random() * 100 + 1); /* Random number between 1 and 100*/ int random = (int) (Math.random() * 65 + 1); /* Random number between 1 and 65*/ /* Second Method */ import java.util.Random; Random randnumber = new Random(); int number = randnumber.nextInt(100); /* between 1 and 100*/ system.out.println(number);
+((int) (Math.random()*(maximum - minimum))) + minimum;
+public int getRandomNumber(int min, int max) {     return (int) ((Math.random() * (max - min)) + min); }

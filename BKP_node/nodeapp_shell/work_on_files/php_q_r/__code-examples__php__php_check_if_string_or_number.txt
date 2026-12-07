@@ -1,0 +1,4 @@
+__code-examples__php__php_check_if_string_or_number__?
+$var_num = &quot;1&quot;; $var_str = &quot;Hello World&quot;;  var_dump( is_numeric($var_num), is_numeric($var_str) );  /*  Output -  bool(true)  bool(false) */
+ &lt;?php if (is_numeric(887)) { echo &quot;Yes&quot;; } else { echo &quot;No&quot;; } ?&gt;
+ &lt;?php if (is_numeric(&quot;cake&quot;)) { echo &quot;Yes&quot;; } else { echo &quot;No&quot;; } ?&gt;

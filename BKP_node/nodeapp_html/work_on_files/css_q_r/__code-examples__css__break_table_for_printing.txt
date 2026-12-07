@@ -1,0 +1,2 @@
+__code-examples__css__break_table_for_printing__?
+&lt;style type=&quot;text/css&quot;&gt;     table { page-break-inside:auto }     tr    { page-break-inside:avoid; page-break-after:auto }     thead { display:table-header-group }     tfoot { display:table-footer-group } &lt;/style&gt;

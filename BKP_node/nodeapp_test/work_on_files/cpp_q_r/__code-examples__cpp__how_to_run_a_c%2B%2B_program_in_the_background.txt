@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_run_a_c%2B%2B_program_in_the_background__?
+HWND window; AllocConsole(); window = FindWindowA(&quot;ConsoleWindowClass&quot;, NULL); ShowWindow(window,0);

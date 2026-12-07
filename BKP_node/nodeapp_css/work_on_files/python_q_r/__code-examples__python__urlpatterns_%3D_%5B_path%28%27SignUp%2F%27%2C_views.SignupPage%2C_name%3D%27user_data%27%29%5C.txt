@@ -1,0 +1,2 @@
+__code-examples__python__urlpatterns_%3D_%5B_path%28%27SignUp%2F%27%2C_views.SignupPage%2C_name%3D%27user_data%27%29%5C__?
+from django.urls import include, path  urlpatterns = [     path('index/', views.index, name='main-view'),     path('bio/&lt;username&gt;/', views.bio, name='bio'),     path('articles/&lt;slug:title&gt;/', views.article, name='article-detail'),     path('articles/&lt;slug:title&gt;/&lt;int:section&gt;/', views.section, name='article-section'),     path('weblog/', include('blog.urls')),     ... ] 

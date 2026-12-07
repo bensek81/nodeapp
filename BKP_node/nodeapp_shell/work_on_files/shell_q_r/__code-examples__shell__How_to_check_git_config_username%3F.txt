@@ -1,0 +1,5 @@
+__code-examples__shell__How_to_check_git_config_username%3F__?
+$ git config --global user.name &quot;John Doe&quot; $ git config --global user.email johndoe@example.com
+git config user.name 
+git config --list 
+3) Look in your Git configuration file Finally, you can also see your Git username in the Git configuration file in your HOME directory on Unix systems, i.e., this file:  ~/.gitconfig

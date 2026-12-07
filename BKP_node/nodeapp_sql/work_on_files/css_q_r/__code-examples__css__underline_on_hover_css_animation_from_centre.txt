@@ -1,0 +1,2 @@
+__code-examples__css__underline_on_hover_css_animation_from_centre__?
+ a.middle {     position: relative; }  a.middle:before {   content: &quot;&quot;;   position: absolute;   width: 100%;   height: 2px;   bottom: 0;   left: 0;   background-color: #FFF;   visibility: hidden;   transform: scaleX(0);   transition: all 0.3s ease-in-out; } 

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_cross_apply_vs_join__?
+SELECT M.ID,M.NAME,D.PERIOD,D.QTY FROM MASTER M INNER JOIN (     SELECT TOP 2 ID, PERIOD,QTY      FROM DETAILS D           ORDER BY CAST(PERIOD AS DATE)DESC )D ON M.ID=D.ID 

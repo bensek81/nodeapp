@@ -1,0 +1,2 @@
+__code-examples__php__php_get_current_url_host__?
+&lt;?php       if(isset($_SERVER['HTTPS']) &amp;&amp; $_SERVER['HTTPS'] === 'on')             $url = &quot;https://&quot;;        else            $url = &quot;http://&quot;;        // Append the host(domain name, ip) to the URL.        $url.= $_SERVER['HTTP_HOST'];             // Append the requested resource location to the URL        $url.= $_SERVER['REQUEST_URI'];                echo $url;     ?&gt;   

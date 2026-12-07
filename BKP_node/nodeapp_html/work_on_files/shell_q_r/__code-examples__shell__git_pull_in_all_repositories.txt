@@ -1,0 +1,2 @@
+__code-examples__shell__git_pull_in_all_repositories__?
+for i in */.git; do ( echo $i; cd $i/..; git pull; ); done

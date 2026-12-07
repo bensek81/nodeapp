@@ -1,0 +1,18 @@
+tryit.asp?filename=tryjs_comparison6__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Comparison</h2>
+
+<p>Assign 5 to x, and display the value of the comparison (x !== "5"):</p>
+
+<p id="demo"></p>
+
+<script>
+let x = 5;
+document.getElementById("demo").innerHTML = (x !== "5");
+</script>
+
+</body>
+</html>

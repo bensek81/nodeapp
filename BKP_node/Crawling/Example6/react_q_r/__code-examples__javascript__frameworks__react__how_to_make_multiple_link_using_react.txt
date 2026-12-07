@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_make_multiple_link_using_react__?
+<Router>
+    {["/home", "/users", "/widgets"].map((path, index) => 
+        <Route path={path} component={Home} key={index} />
+    )}
+</Router>

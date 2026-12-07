@@ -1,0 +1,2 @@
+__code-examples__php__laravel_collection_remove_item__?
+forget() The forget method removes an item from the collection by its key:  $collection = collect(['name' =&gt; 'taylor', 'framework' =&gt; 'laravel']);  $collection-&gt;forget('name');  $collection-&gt;all();  // ['framework' =&gt; 'laravel']  Another example  $permissions-&gt;forget([2, 3, 4]);  Source  https://laravel.com/docs/8.x/collections#method-forget

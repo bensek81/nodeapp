@@ -1,0 +1,2 @@
+__code-examples__html__ionic_range_drag__?
+    &lt;ion-range [(ngModel)]=&quot;progressValue&quot;                (mouseup)=&quot;onProgressChangeEnd($event)&quot;                (touchend)=&quot;onProgressChangeEnd($event)&quot;&gt;&lt;/ion-range&gt; 

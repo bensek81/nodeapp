@@ -1,0 +1,4 @@
+__code-examples__css__eloquent_map_collection__?
+// The array we're going to return     $data = [];     // Query the users table $query = users::where('id', 1)-&gt;get();  // Let's Map the results from [$query] $map = $query-&gt;map(     function($items){           $data['user_firstName'] = $items-&gt;firstName;           $data['user_lastName'] = $items-&gt;lastName;           return $data;         }     );  return $map;
+$collection = collect([1, 2, 3, 4, 5]);  $multiplied = $collection-&gt;map(function ($item, $key) {     return $item * 2; });  $multiplied-&gt;all();  // [2, 4, 6, 8, 10]
+// The array we're going to return$data = [];// Query the users table$query = users::where('id', 1)-&gt;get();// Let's Map the results from [$query]$map = $query-&gt;map(function($items){   $data['user_firstName'] = $items-&gt;firstName;   $data['user_lastName] = $items-&gt;lastName;   return $data;});return $map;

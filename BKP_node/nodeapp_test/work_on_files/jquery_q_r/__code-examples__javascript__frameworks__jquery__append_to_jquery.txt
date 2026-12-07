@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$( "h2" ).insertBefore( $( ".container" ) );
+__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$("p").append(`<b>Some Bold</b>.`);__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$("p").append(" <b>Appended text</b>.");__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$( ".inner" ).append( "<p>Test</p>" );__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$('#box').append(
+  $('<div/>')
+    .attr("id", "newDiv1")
+    .addClass("newDiv purple bloated")
+    .append("<span/>")
+      .text("hello world")
+);__code-examples__javascript__frameworks__jquery__append_to_jquery__?
+$("<span>Hello World!</span>").appendTo("p");

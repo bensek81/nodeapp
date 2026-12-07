@@ -1,0 +1,2 @@
+__code-examples__php__how_add_confirmation_box_in_php_before_deleting__?
+echo &quot;&lt;td&gt;&lt;a onClick=\&quot;javascript: return confirm('Please confirm deletion');\&quot; href='delete.php?id=&quot;.$query2['id'].&quot;'&gt;x&lt;/a&gt;&lt;/td&gt;&lt;tr&gt;&quot;; //use double quotes for js inside php!

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_read_first_column_of_csv_intro_a_list_python__?
+with open(&quot;mylist.csv&quot;) as f:     list2 = [row.split()[0] for row in f]

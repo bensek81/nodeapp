@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_remove_database__?
+DROP DATABASE IF EXISTS database_name;
+CREATE DATABASE testdb1; DROP DATABASE testdb1;
+sql -U &lt;user&gt;  -c &quot;drop database protodb&quot;

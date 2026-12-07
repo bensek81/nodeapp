@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__jquery__if_browsertab_is_active_jquery__?
+document.addEventListener('visibilitychange', function() {
+	if(document.hidden)
+		console.log('Page is hidden from user view');
+	else
+		console.log('Page is in user view');
+});
+__code-examples__javascript__frameworks__jquery__if_browsertab_is_active_jquery__?
+var interval_id;
+$(window).focus(function() {
+    if (!interval_id)
+        interval_id = setInterval(hard_work, 1000);
+});
+
+$(window).blur(function() {
+    clearInterval(interval_id);
+    interval_id = 0;
+});__code-examples__javascript__frameworks__jquery__if_browsertab_is_active_jquery__?
+document.addEventListener('visibilitychange', function() {
+	if(document.hidden)
+		console.log('Page is hidden from user view');
+	else
+		console.log('Page is in user view');
+});
+__code-examples__javascript__frameworks__jquery__if_browsertab_is_active_jquery__?
+var interval_id;
+$(window).focus(function() {
+    if (!interval_id)
+        interval_id = setInterval(hard_work, 1000);
+});
+
+$(window).blur(function() {
+    clearInterval(interval_id);
+    interval_id = 0;
+});

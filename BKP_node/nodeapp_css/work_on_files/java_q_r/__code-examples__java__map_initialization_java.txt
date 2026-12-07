@@ -1,0 +1,4 @@
+__code-examples__java__map_initialization_java__?
+Map&lt;String, String&gt; myMap = new HashMap&lt;String, String&gt;() {{         put(&quot;a&quot;, &quot;b&quot;);         put(&quot;c&quot;, &quot;d&quot;);     }};
+Map&lt;String, String&gt; emptyMap = Map.of(); Map&lt;String, String&gt; singletonMap = Map.of(&quot;key1&quot;, &quot;value&quot;); Map&lt;String, String&gt; map = Map.of(&quot;key1&quot;,&quot;value1&quot;, &quot;key2&quot;, &quot;value2&quot;); 
+public static Map&lt;String, String&gt; articleMapOne; static {     articleMapOne = new HashMap&lt;&gt;();     articleMapOne.put(&quot;ar01&quot;, &quot;Intro to Map&quot;);     articleMapOne.put(&quot;ar02&quot;, &quot;Some article&quot;); }

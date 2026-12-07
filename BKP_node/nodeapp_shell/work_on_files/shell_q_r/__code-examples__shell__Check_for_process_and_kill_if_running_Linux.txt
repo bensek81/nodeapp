@@ -1,0 +1,3 @@
+__code-examples__shell__Check_for_process_and_kill_if_running_Linux__?
+if pgrep process_name 2&gt;/dev/null; then   echo &quot;Terminating process_name&quot;   pkill process_name fi
+ps ux # list the running Process with PID kill xxxx # hear xxxx is the process id

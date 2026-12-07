@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__horizontal_scroll_onclick_react__?
+const scroll = (scrollOffset) => {
+  ref.current.scrollLeft += scrollOffset;
+};
+
+ <Row>
+        <Col>
+          <button onClick={() => scroll(-20)}>LEFT</button>
+          <button onClick={() => scroll(20)}>RIGHT</button>
+        </Col>
+ </Row>

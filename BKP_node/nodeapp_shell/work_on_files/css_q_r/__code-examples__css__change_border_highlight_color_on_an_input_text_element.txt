@@ -1,0 +1,4 @@
+__code-examples__css__change_border_highlight_color_on_an_input_text_element__?
+input:focus {      outline: none !important;     border-color: #719ECE;     box-shadow: 0 0 10px #719ECE; } textarea:focus {      outline: none !important;     border-color: #719ECE;     box-shadow: 0 0 10px #719ECE; }
+input:focus { 	outline: none;   	border: 1px solid red; }
+.input:focus {     outline: none !important;     border:1px solid red;     box-shadow: 0 0 10px #719ECE; }

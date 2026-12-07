@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_function_called_last_state__?
+this.setState({
+    someState: obj
+}, () => {
+    this.afterSetStateFinished();
+});

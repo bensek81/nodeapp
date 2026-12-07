@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_loop_to_read_n_strings_%28containing_no_white_space%29_from_the_keyboard_and_store_them_in_the_vector_v.__?
+for (int i = 0; i &lt; n; i++)  {     cin &gt;&gt; s;     // NOTE: You cannot use push_back() here because     // the vector has been pre-allocated and pre-initialized     v[i] = s;  }

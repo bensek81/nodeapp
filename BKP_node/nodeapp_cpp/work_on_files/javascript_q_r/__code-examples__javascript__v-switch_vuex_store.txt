@@ -1,0 +1,2 @@
+__code-examples__javascript__v-switch_vuex_store__?
+import { mapState } from &quot;vuex&quot;;  computed: {     ...mapState([&quot;settings&quot;]),     computedProperty: {       get() {         return this.settings.valueInState;       },       set(valuePassedThrough) { //the value is passed through the v-model automatically         this.$store.dispatch(`storeAction`, valuePassedThrough);       }     } }

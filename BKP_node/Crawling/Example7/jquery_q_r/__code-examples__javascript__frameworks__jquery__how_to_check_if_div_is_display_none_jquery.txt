@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__how_to_check_if_div_is_display_none_jquery__?
+if(!$('#yourID').is(':visible'))
+{
+
+}__code-examples__javascript__frameworks__jquery__how_to_check_if_div_is_display_none_jquery__?
+if($('#yourID:visible').length == 0)
+{
+
+}

@@ -1,0 +1,19 @@
+3887
+
+Tue Oct 12 2021 11:00:11 GMT+0100 (GMT+01:00)
+
+ sql drop database if exists
+
+BY LOVE SINGH USE master;
+GO ALTER DATABASE OnlineRestaurant2
+SET
+  SINGLE_USER WITH ROLLBACK IMMEDIATE;
+GO DROP DATABASE OnlineRestaurant2;
+BY LOVE SINGH USE master;
+GO ALTER DATABASE OnlineRestaurant2
+SET
+  SINGLE_USER WITH ROLLBACK IMMEDIATE;
+GO DROP DATABASE OnlineRestaurant2;
+DROP DATABASE IF EXISTS TestDb;
+Code language: SQL (Structured Query Language) (sql)
+

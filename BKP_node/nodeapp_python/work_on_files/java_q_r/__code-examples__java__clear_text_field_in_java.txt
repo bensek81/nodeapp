@@ -1,0 +1,3 @@
+__code-examples__java__clear_text_field_in_java__?
+btnClear.addSelectionListener(new SelectionAdapter()   {     @Override     public void widgetSelected(SelectionEvent e)     {       textBox1.setText(&quot;&quot;);       textBox2.setText(&quot;&quot;);      }   }); 
+JButton b = new JButton(&quot;Clear&quot;); b.addActionListener(new ActionListener(){     public void actionPerformed(ActionEvent e){         textfield.setText(&quot;&quot;);         //textfield.setText(null); //or use this     } });

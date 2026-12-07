@@ -1,0 +1,9 @@
+==============================
+ javascript full screen  
+==============================
+//creating a button and linking it to bClicked() document.onload=()=>{   let b = documentbody.createElement("button");   b.onclick = bClicked; }  function bClicked(){   //yourID is the id of element that you want to fullscreen    document.getElementByID("yourID").requestFullscreen(); }  //to exit fullscreen document.exitFullscreen();
+$('#toggle_fullscreen').on('click', function(){   // if already full screen; exit   // else go fullscreen   if (     document.fullscreenElement ||     document.webkitFullscreenElement ||     document.mozFullScreenElement ||     document.msFullscreenElement   ) {     if (document.exitFullscreen) {       document.exitFullscreen();     } else if (document.mozCancelFullScreen) {       document.mozCancelFullScreen();     } else if (document.webkitExitFullscreen) {       document.webkitExitFullscreen();     } else if (document.msExitFullscreen) {       document.msExitFullscreen();     }   } else {     element = $('#container').get(0);     if (element.requestFullscreen) {       element.requestFullscreen();     } else if (element.mozRequestFullScreen) {       element.mozRequestFullScreen();     } else if (element.webkitRequestFullscreen) {       element.webkitRequestFullscreen(Element.ALLOW_KEYBOARD_INPUT);     } else if (element.msRequestFullscreen) {       element.msRequestFullscreen();     }   } }); #container{   border:1px solid red;   border-radius: .5em;   padding:10px; } <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script> <div id="container">   <p>     <a href="#" id="toggle_fullscreen">Toggle Fullscreen</a>   </p>   I will be fullscreen, yay! </div> 
+  
+==============================
+2294 at  Tue Oct 12 2021 13:30:01 GMT+0100 (GMT+01:00)
+==============================

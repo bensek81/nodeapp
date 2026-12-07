@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_post_with_promises__?
+function ajax(options) {
+  return new Promise(function (resolve, reject) {
+    $.ajax(options).done(resolve).fail(reject);
+  });
+}

@@ -1,0 +1,3 @@
+__code-examples__php__how_to_get_data_from_a_table_in_laravel__?
+use Illuminate\Support\Facades\DB;  class UserController extends Controller {     public function index()     {         $users = DB::table('users')-&gt;select('id','name','email')-&gt;get();          return view('some-view')-&gt;with('users', $users);     } } 
+$users = DB::table('users')-&gt;get(); 

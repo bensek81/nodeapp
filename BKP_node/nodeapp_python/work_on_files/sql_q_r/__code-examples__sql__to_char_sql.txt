@@ -1,0 +1,4 @@
+__code-examples__sql__to_char_sql__?
+TO_CHAR( sysdate, 'YYYY-MM-DD' )  /*TO_CHAR Format Specifiers  YYYY			4-digit year YY				2-digit year MON				Abbreviated month (Jan - Dec) MONTH			Month name (January - December) MM				Month (1 - 12) DY				Abbreviated day (Sun - Sat) DD				Day (1 - 31) HH24			Hour (0 - 23) HH or HH12		Hour (1 - 12) MI				Minutes (0 - 59) SS				Seconds (0 - 59)*/
+SELECT &nbsp;&nbsp;TO_CHAR( sysdate, 'YYYY-MM-DD' ) FROM &nbsp;&nbsp;dual; 
+SELECT TO_CHAR(sysdate, 'DD-MM-YYYY') from dual;

@@ -1,0 +1,2 @@
+__code-examples__css__scroll_down_style__?
+    &lt;script type=&quot;text/javascript&quot;&gt; $window.scrollTop(function(){   var a = 112; var pos = $window.scrollTop(); if(pos &gt; a) {     $(&quot;menu&quot;).css({                 position: 'fixed'             }); } else {     $(&quot;menu&quot;).css({                 position: 'absolute',                 top:'600px'             }); } }); &lt;/script&gt; 

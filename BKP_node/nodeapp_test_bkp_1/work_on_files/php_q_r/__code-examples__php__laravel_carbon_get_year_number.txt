@@ -1,0 +1,2 @@
+__code-examples__php__laravel_carbon_get_year_number__?
+use Carbon\Carbon; // Date = 7th of July 2021 $year = Carbon::now()-&gt;format('Y'); // 2021 $year = Carbon::now()-&gt;format('y'); // 21 $year = Carbon::now()-&gt;year; // 2021

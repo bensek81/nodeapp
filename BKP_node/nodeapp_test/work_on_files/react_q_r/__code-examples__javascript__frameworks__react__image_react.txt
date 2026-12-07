@@ -1,0 +1,86 @@
+__code-examples__javascript__frameworks__react__image_react__?
+<img src={require('./logo.jpeg')} />
+
+import logo from './logo.jpeg'; // with import    
+const logo = require('./logo.jpeg); // with require
+<img src={logo} />__code-examples__javascript__frameworks__react__image_react__?
+import image from './path-to-image';
+
+<img src={image} height={100} width={100} />__code-examples__javascript__frameworks__react__image_react__?
+//if you have images in src folder
+import shoe1 from './img/shoe_01.jpg'
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src={shoe1} alt=""/>
+        </div>
+    );
+}
+//if you have images in public folder:
+//will look in folder /public/img/shoe_01.jpg
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src="/img/shoe_01.jpg" alt=""/>
+        </div>
+    );
+}
+__code-examples__javascript__frameworks__react__image_react__?
+First method 
+import logo from './logo.jpeg';    <img src={logo} />
+Second Method
+const logo = require('./logo.jpeg); <img src={logo.default} />
+Third Method
+<img src={require('./logo.jpeg').default} />__code-examples__javascript__frameworks__react__image_react__?
+import Logo from “./logo.png”;
+<img src={Logo}/>__code-examples__javascript__frameworks__react__image_react__?
+import React from "react";
+import ReactDOM from "react-dom";
+
+import "./styles.css";
+
+class App extends React.Component {
+  constructor(props) {
+    super(props);
+    this.switchImage = this.switchImage.bind(this);
+    this.state = {
+      currentImage: 0,
+      images: [
+        "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&w=1000&q=80",
+        "https://img.purch.com/w/660/aHR0cDovL3d3dy5saXZlc2NpZW5jZS5jb20vaW1hZ2VzL2kvMDAwLzEwNC84MzAvb3JpZ2luYWwvc2h1dHRlcnN0b2NrXzExMTA1NzIxNTkuanBn",
+        "https://d17fnq9dkz9hgj.cloudfront.net/uploads/2012/11/152964589-welcome-home-new-cat-632x475.jpg",
+        "https://i.ytimg.com/vi/jpsGLsaZKS0/maxresdefault.jpg"
+      ]
+    };
+  }
+
+  switchImage() {
+    if (this.state.currentImage < this.state.images.length - 1) {
+      this.setState({
+        currentImage: this.state.currentImage + 1
+      });
+    } else {
+      this.setState({
+        currentImage: 0
+      });
+    }
+    return this.currentImage;
+  }
+
+  componentDidMount() {
+    setInterval(this.switchImage, 1000);
+  }
+
+  render() {
+    return (
+      <div className="slideshow-container">
+        <img
+          src={this.state.images[this.state.currentImage]}
+          alt="cleaning images"
+        />
+      </div>
+    );
+  }
+}
+const rootElement = document.getElementById("root");
+ReactDOM.render(<App />, rootElement);

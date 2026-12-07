@@ -1,0 +1,4 @@
+__code-examples__shell__apt_remove_ppa__?
+sudo add-apt-repository --remove ppa:dhor/myway
+sudo add-apt-repository --remove ppa:whatever/ppa sudo apt-get install ppa-purge sudo ppa-purge ppa:whatever/ppa sudo apt-get purge package_name
+sudo add-apt-repository --remove ppa:PPA_Name/ppa

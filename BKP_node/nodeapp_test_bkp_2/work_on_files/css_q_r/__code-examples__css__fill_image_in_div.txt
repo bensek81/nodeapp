@@ -1,0 +1,5 @@
+__code-examples__css__fill_image_in_div__?
+.fill {     display: flex;     justify-content: center;     align-items: center;     overflow: hidden } .fill img {     flex-shrink: 0;     min-width: 100%;     min-height: 100% }
+body {   margin: 0; } img {   display: block;   width: 100vw;   height: 100vh;   object-fit: cover; }
+ img { &nbsp; width: 200px; &nbsp; height:    300px; &nbsp; object-fit: cover; } 
+overflow: 'hidden', backgroundSize : 'contain', 

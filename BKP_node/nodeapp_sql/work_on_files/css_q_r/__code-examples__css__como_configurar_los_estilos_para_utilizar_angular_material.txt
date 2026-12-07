@@ -1,0 +1,2 @@
+__code-examples__css__como_configurar_los_estilos_para_utilizar_angular_material__?
+/* Crear un archivo de estilos styles.scss    Agregar el tema que se desea. */ @import '~@angular/material/prebuilt-themes/indigo-pink.css'; html, body { /* Hacer los cambios de estilo deseados */   margin: 2px;   padding: 1px; } body{   background-color: #f3f3f3;   font-family: Roboto, 'Helvetice New', 'Arial', sans-serif } /* En angular-cli.json agregar el archivo de estilos     reci&eacute;n creado. */ &quot;styles&quot;: [    &quot;styles.scss&quot;  ]

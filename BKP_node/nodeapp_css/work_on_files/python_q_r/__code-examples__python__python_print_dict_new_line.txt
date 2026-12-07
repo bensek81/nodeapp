@@ -1,0 +1,2 @@
+__code-examples__python__python_print_dict_new_line__?
+print(&quot;{&quot; + &quot;\n&quot;.join(&quot;{!r}: {!r},&quot;.format(k, v) for k, v in d.items()) + &quot;}&quot;) 

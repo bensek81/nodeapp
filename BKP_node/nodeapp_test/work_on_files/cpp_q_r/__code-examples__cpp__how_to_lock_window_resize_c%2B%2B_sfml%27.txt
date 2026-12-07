@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_lock_window_resize_c%2B%2B_sfml%27__?
+sf::RenderWindow wn(sf::VideoMode(620.f, 620.f),&quot;Lvl Editor&quot;,sf::Style::Close);  //this only allows the window to close or minimize and prevents it from resizing

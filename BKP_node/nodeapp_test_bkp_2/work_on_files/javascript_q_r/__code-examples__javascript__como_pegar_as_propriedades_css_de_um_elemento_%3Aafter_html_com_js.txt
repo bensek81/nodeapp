@@ -1,0 +1,2 @@
+__code-examples__javascript__como_pegar_as_propriedades_css_de_um_elemento_%3Aafter_html_com_js__?
+var styles = window.getComputedStyle(  document.querySelector('span'),  ':before');

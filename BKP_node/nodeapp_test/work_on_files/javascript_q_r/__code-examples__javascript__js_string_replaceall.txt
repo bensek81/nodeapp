@@ -1,0 +1,7 @@
+__code-examples__javascript__js_string_replaceall__?
+// Chrome 85+ str.replaceAll(val, replace_val); // Older browsers str.replace(/val/g, replace_val);
+const p = 'The quick brown fox jumps over the lazy dog. If the dog reacted, was it really lazy?';  console.log(p.replaceAll('dog', 'monkey')); // expected output: &quot;The quick brown fox jumps over the lazy monkey. If the monkey reacted, was it really lazy?&quot;
+var str = &quot;JavaScript replace method test&quot;; var res = str.replace(&quot;test&quot;, &quot;success&quot;);   //res = Javscript replace method success
+const p = 'The quick brown fox jumps over the lazy dog. If the dog reacted, was it really lazy?';  console.log(p.replaceAll('dog', 'monkey'));  // expected output: &quot;The quick brown fox jumps over the lazy monkey. If the monkey reacted, was it really lazy?&quot;    
+str.replace(/abc/g, '');
+//as of August 2020, not supported on older browsers str.replaceAll(&quot;abc&quot;,&quot;def&quot;)

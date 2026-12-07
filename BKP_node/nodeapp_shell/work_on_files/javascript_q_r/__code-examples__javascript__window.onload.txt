@@ -1,0 +1,5 @@
+__code-examples__javascript__window.onload__?
+window.onload = function() {   // Some code }; 
+//Use window.onload to to execute JavaScript only after the HTML has loaded //Syntax:  window.onload = function() {   //JavaScript goes here }
+//use window.onload=()=&gt;{};
+window.onload = function() {   init();   doSomethingElse(); }; 

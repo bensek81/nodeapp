@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__Get_node_value_in_XML_using_jQuery__?
+var text = '<AssetImageModel xmlns="http://schemas.datacontract.org/2004/07/ErgonFileService.Model" xmlns:i="http://www.w3.org/2001/XMLSchema-instance"><AssetId>00000000-0000-0000-0000-000000000000</AssetId><AssetImageId>b74af53a-91e6-83f5-26f9-e1719ad5fd05</AssetImageId><ImagePath i:nil="true"/><IsDeleted>false</IsDeleted><Modified>false</Modified><Version>0</Version></AssetImageModel>'
+
+var xml = $.parseXML(text);
+console.log($(xml).find('AssetImageId').text())

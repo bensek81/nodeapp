@@ -1,0 +1,2 @@
+__code-examples__java__how_to_compare_a_char_to_a_string_java__?
+public class JavaCharacterCompareExample1 { 	public static void main(String[] args) { 		char firstValue = 'A'; 		char secondValue = 'B'; 		// compare the first char to the second     	int result = Character.compare(firstValue, secondValue);     	if (result == 0) {       		System.out.println(&quot;The chars are the same.&quot;);     	} else {           	System.out.println(&quot;The chars are different.&quot;);         } 	} }

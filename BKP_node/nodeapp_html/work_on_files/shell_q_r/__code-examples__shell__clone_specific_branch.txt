@@ -1,0 +1,7 @@
+__code-examples__shell__clone_specific_branch__?
+git clone --single-branch --branch &lt;branchname&gt; &lt;remote-repo&gt; 
+In general:  git clone -b &lt;branch&gt; &lt;remote_repo&gt;  Example:  git clone -b develop git@github.com:user/myproject.git
+git clone -b &lt;branchName&gt; &lt;remote_repo_url&gt;
+git clone -b branchName repoUrl
+git clone --single-branch --branch master https://github.com/career-karma-tutorials/ck-git
+git clone --branch &lt;branchname&gt; &lt;remote-repo-url&gt;

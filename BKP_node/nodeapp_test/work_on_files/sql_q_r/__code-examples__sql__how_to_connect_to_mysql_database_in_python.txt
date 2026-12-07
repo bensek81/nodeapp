@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_connect_to_mysql_database_in_python__?
+import mysql.connector  cnx = mysql.connector.connect(user='scott', password='password',                               host='127.0.0.1',                               database='employees') cnx.close()
+import mysql.connector mydb = mysql.connector.connect(   host=&quot;localhost&quot;,   user=&quot;yourusername&quot;,   password=&quot;yourpassword&quot;,   port = 8888, #for Mamp users   database='whatever db you want' ) print(mydb) 
+from sqlalchemy import types, create_engine import pymysql  try: 	conn = create_engine('mysql+pymysql://user:pass@IP/database_name')   	print(&quot;MySQL Connection Sucessfull!!!!!!!!!!!&quot;)  except Exception as err:  	print(&quot;MySQL Connection Failed !!!!!!!!!!!&quot;) 	print(err) 

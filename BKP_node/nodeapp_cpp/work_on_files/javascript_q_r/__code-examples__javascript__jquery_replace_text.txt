@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_replace_text__?
+$(&quot;elementsSelector&quot;).replaceWith( &quot;&lt;h2&gt;New content&lt;/h2&gt;&quot; );
+$('#id1 p').each(function() {     var text = $(this).text();     $(this).text(text.replace('Kate', 'Nef'));  });
+$(yourElement).html(&quot;New text&quot;); //sets yourElement innerHTML to &quot;New text&quot; var text = $(yourElement).html(); //html() returns the text inside yourElement if you pass no parameters
+$(element).html(&quot;Hello World&quot;);
+$('#one span').text('Hi I am replace');
+$(&quot;.text_div&quot;).text(function () {     return $(this).text().replace(&quot;contains&quot;, &quot;hello everyone&quot;);  });

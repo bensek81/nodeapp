@@ -1,0 +1,3 @@
+__code-examples__javascript__send_file_discord_js_v12__?
+message.channel.send(&quot;Testing message.&quot;, { files: [&quot;./images/headpat1.png&quot;] }); //pls like if this worked!  // The file variable has to be an array  // even if you want to send one file.  // But because it is an array you can send multiples files.   // For exemple: message.channel.send(&quot;Testing message.&quot;, {   files: [     &quot;./images/headpat1.png&quot;,     &quot;./images/headpat2.png&quot;   ] }); 
+//For Discord.Js v12  const { MessageAttachment } = require(&quot;discord.js&quot;);  const file = new MessageAttachment(&quot;your_file.png&quot;);  //for a file on projects root if your file is in another subfolder just type the relative path to it   message.channel.send(file); 

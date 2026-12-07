@@ -1,0 +1,2 @@
+__code-examples__shell__Warning%3A_os-prober_will_not_be_executed_to_detect_other_bootable_partitions._Systems_on_them_will_not_be_added_to_the_GRUB_boot_configuration.__?
+echo &quot;GRUB_DISABLE_OS_PROBER=false&quot; &gt;&gt; /etc/default/grub

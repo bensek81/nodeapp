@@ -1,0 +1,2 @@
+__code-examples__css__trancate_en_css__?
+&lt;h1&gt;   This little piggy went to market and this little piggy stayed home. &lt;/h1&gt;  h1 {   width: 200px;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis;      padding: 20px;   font-size: 1.3rem;   margin: 0;   background: white;   resize: horizontal; }  body {   height: 100vh;   overflow: hidden;   display: grid;   place-items: center;   background: #ccc; }

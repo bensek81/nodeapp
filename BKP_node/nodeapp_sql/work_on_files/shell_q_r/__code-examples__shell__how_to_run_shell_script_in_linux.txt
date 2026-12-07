@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_run_shell_script_in_linux__?
+# Give the script file correct permssions $chmod 744 &lt;name of scipt file e.g script.sh&gt; $ chmod 744 script.sh   #now the file is ready to run run it with $ ./&lt;name of scirpt file e.g. script.sh&gt; $ ./script.sh
+chmod +x &lt;fileName&gt; sudo ./&lt;fileName&gt;
+chmod +x &lt;fileName&gt; ./fileName.  # or use -&gt;. bash fileName
+$ ./script_name.sh  // if it need sudo permission the type: $ sudo ./script_name.sh
+include  #!/bin/bash (1st line inside yourfile.sh)  to run ./yourfile.sh  if you do not include that line bash yourfile.sh
+# method 1 chmod +x &lt;filename&gt; ./&lt;filename&gt;  # method 2 sh &lt;filename&gt;.sh  # method 3 (Only for bash script) bash &lt;filename&gt;.sh

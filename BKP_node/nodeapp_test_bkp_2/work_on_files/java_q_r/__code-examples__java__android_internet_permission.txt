@@ -1,0 +1,7 @@
+__code-examples__java__android_internet_permission__?
+//Add this to app manifest &lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;
+&lt;manifest ...&gt;     &lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;     &lt;application         android:usesCleartextTraffic=&quot;true&quot;         ...&gt;         ...     &lt;/application&gt; &lt;/manifest&gt;
+//add to AndroidManifest.xml &lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;
+&lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;  
+&lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt; 
+&lt;uses-permission android:name=&quot;android.permission.INTERNET&quot;/&gt;

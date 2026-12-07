@@ -1,0 +1,2 @@
+__code-examples__php__how_to_calculate_age_in_laravel__?
+use Carbon\Carbon; // Include Class in COntroller  $request-&gt;date_of_birth = &quot;2000-10-25&quot;; $age = Carbon::parse($request-&gt;date_of_birth)-&gt;diff(Carbon::now())-&gt;y;  dd($age. &quot; Years&quot;); // To check result

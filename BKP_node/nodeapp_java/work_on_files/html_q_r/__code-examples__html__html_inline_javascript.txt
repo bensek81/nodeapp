@@ -1,0 +1,4 @@
+__code-examples__html__html_inline_javascript__?
+&lt;script&gt;     // javascript Code &lt;/script&gt;
+&lt;script&gt;  document.getElementById(&quot;id&quot;).innerText = (&quot;&quot;); &lt;/script&gt;
+&lt;input type=&quot;text&quot; id=&quot;fname&quot;  onkeyup=&quot;javascript:{console.log(window.event.key); alert('hello');}&quot; &gt;

@@ -1,0 +1,2 @@
+__code-examples__css__react_bootstrap_css_module_use_media_query_mixin__?
+/* when using webpack and bootstrap is installed via yarn/npm*/ @import '~bootstrap/scss/functions'; @import '~bootstrap/scss/variables'; @import '~bootstrap/scss/mixins/_breakpoints';  .someClass {   @include media-breakpoint-up(md) {   	/* your styles to be applied on medium screens and up */   } }

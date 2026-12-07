@@ -1,0 +1,3 @@
+__code-examples__css__how_to_get_all_values_from_object_in_javascript__?
+const object1 = {   a: 'somestring',   b: 42,   c: false };  console.log(Object.values(object1)); // expected output: Array [&quot;somestring&quot;, 42, false]  &gt; Array [&quot;somestring&quot;, 42, false]  Object.values(obj)
+Object.values(object1)

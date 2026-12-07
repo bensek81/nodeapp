@@ -1,0 +1,2 @@
+__code-examples__python__networkx_remove_nodes_with_degree__?
+import networkx  G1 = networkx.Graph() G1.add_edges_from([('a','b'),('b','c'),('c','e'),('c','d'),('c','f'),('c','g')]) to_be_removed = [x for  x in G1.nodes() if G1.degree(x) &lt;= 1]  for x in to_be_removed:     G1.remove_node(x)  print(G1.edges())

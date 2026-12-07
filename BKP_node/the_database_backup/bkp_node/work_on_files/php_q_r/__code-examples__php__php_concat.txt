@@ -1,0 +1,7 @@
+__code-examples__php__php_concat__?
+$string3 = $string1 . $string2;
+$a = &quot;hello&quot;; $b = &quot;world&quot;; $c = $a . &quot; &quot; . $b;  echo $c; // hello world
+phpCopy&lt;?php $mystring1 = &quot;This is the first string. &quot;; $mystring2 = &quot;This is the second string. &quot;; $mystring3 = &quot;This is the third string. &quot;; $mystring4 = &quot;This is the fourth string. &quot;; $mystring5 = &quot;This is the fifth string.&quot;;  $mystring1 .= $mystring2 .= $mystring3 .= $mystring4 .= $mystring5; echo($mystring1); ?&gt; 
+phpCopy&lt;?php $mystring1 = &quot;This is the first string. &quot;; $mystring2 = &quot;This is the second string&quot;; $finalString = sprintf(&quot;%s %s&quot;, $mystring1, $mystring2); echo($finalString); ?&gt; 
+&lt;?php   // First String  $a = 'Hello';   // Second String  $b = 'World!';   // Concatenation Of String  $c = $a.$b;   // print Concatenate String  echo &quot; $c \n&quot;;  ?&gt;  
+phpCopy&lt;?php $mystring1 = &quot;This is the first string. &quot;; $mystring2 = &quot;This is the second string. &quot;; $mystring3 = &quot;This is the third string. &quot;; $mystring4 = &quot;This is the fourth string. &quot;; $mystring5 = &quot;This is the fifth string.&quot;;  $finalString = $mystring1 . $mystring2 . $mystring3 . $mystring4 . $mystring5; echo($finalString); ?&gt; 

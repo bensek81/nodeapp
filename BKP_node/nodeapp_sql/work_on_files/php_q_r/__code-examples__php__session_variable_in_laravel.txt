@@ -1,0 +1,5 @@
+__code-examples__php__session_variable_in_laravel__?
+/**   * Static method  */ Session::put('key', $value);	// Set session variable Session::get('key')				// Get session variable  /**  * Instance method  */ session(['key' =&gt; $value]);		// Set session variable session('key');					// Get session variable
+Session::put('variableName', $value);
+$request-&gt;session()-&gt;put('key','value'); 
+session()-&gt;regenerate();

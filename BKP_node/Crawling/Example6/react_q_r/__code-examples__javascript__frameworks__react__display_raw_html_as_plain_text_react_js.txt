@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__display_raw_html_as_plain_text_react_js__?
+I have tried this pure component:
+
+const RawHTML = ({children, className = ""}) => 
+<div className={className}
+  dangerouslySetInnerHTML={{ __html: children.replace(/\n/g, '<br />')}} />
+Features
+
+Takes classNameprop (easier to style it)
+Replaces \n to <br /> (you often want to do that)
+Place content as children when using the component like:
+<RawHTML>{myHTML}</RawHTML>
+I have placed the component in a Gist at Github: RawHTML: ReactJS pure component to render HTML
+
+Share

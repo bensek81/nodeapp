@@ -1,0 +1,4 @@
+__code-examples__python__how_to_convert_list_into_csv_in_python__?
+import pandas as pd      list1 = [1,2,3,4,5] df = pd.DataFrame(list1) df.to_csv('filename.csv', index=False)  #index =false removes unnecessary indexing/numbering in the csv
+import csv  with open(&quot;out.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:     writer = csv.writer(f)     writer.writerows(a)
+open('file.csv', 'r').read().splitlines() #assuming you want each row to be an individual element in the list

@@ -1,0 +1,4 @@
+__code-examples__javascript__get_data_from_fetch_api_into_variable__?
+&lt;script&gt; function getFromAPI(url, callback){   var obj;   fetch(url)     .then(res =&gt; res.json())     .then(data =&gt; obj = data)     .then(() =&gt; callback(obj))  }  getFromAPI('https://jsonplaceholder.typicode.com/posts', getData);  function getData(arrOfObjs){   var results = &quot;&quot;;   arrOfObjs.forEach( (x) =&gt; {     results += &quot;&lt;p&gt; Id: &quot; + x.id + &quot;&lt;ul&gt;&quot;     Object.keys(x).forEach( (p) =&gt; {         results += &quot;&lt;li&gt;&quot; + (p + &quot;: &quot; + x[p]) + &quot;&lt;/li&gt;&quot;;     });     results += &quot;&lt;/ul&gt; &lt;/p&gt; &lt;hr&gt;&quot;   })   results += &quot;&quot;;   document.getElementById(&quot;myDiv&quot;).innerHTML = results; }  &lt;/script&gt;
+666565
+1554 2097

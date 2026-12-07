@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_set_checkbox__?
+//jQuery 1.6+ use $('.checkbox').prop('checked', true); //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);
+$('.myCheckbox').prop('checked', true); $('.myCheckbox').prop('checked', false);
+//jQuery 1.6+ use:  $('.checkboxClass').prop('checked', true);  //jQuery 1.5.x and below use:  $('.checkboxClass').attr('checked', true);
+//For jQuery 1.6 and above $('#myCheckBoxID').prop('checked', true); //For jQuery Before 1.6 $('#myCheckBoxID').attr('checked','checked');
+$('#grepperRocks').prop('checked', true);
+// Check #x $( &quot;#x&quot; ).prop( &quot;checked&quot;, true );   // Uncheck #x $( &quot;#x&quot; ).prop( &quot;checked&quot;, false );

@@ -1,0 +1,4 @@
+__code-examples__shell__linux_change_hostname__?
+sudo nano /etc/hostname sudo nano /etc/hosts sudo reboot
+# login as root and make sure that there are no active processes for user usermod -l NEW_USERNAME OLD_USERNAME # if user is running kill user w the following command userUID=$(id -u OLD_USERNAME) &amp;&amp; pkill -U $userUID
+# hostnamectl set-hostname your-new-hostname 

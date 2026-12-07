@@ -1,0 +1,3 @@
+__code-examples__sql__union_all__?
+  SELECT City FROM Customers UNION ALL SELECT City FROM Suppliers   ORDER BY City;  
+  SELECT City FROM Customers UNION SELECT City FROM Suppliers ORDER BY City;  

@@ -1,0 +1,5 @@
+__code-examples__css__make_an_image_smaller_css__?
+css: .example-class {     width: 400px;     height: auto; }  html: &lt;img class=&quot;example-class&quot; src=&quot;example.jpg&quot;/&gt;
+&lt;!-- Resize image using html   When we add any image in 'src' attribute of 'img' tag then image appears with original size on webpage and if we want to resize the image we have to add extra attribute i.e. height and width to img tag to resize the image --&gt;  Simple img tag &lt;img src=&quot;image_path&quot; alt=&quot;Image Sample&quot;&gt;  With height and width attribute &lt;img src=&quot;image_path&quot; width=&quot;200&quot; height=&quot;40&quot; alt=&quot;Image Sample&quot;&gt;  &lt;!-- I hope it will help you. Namaste Stay Home Stay Safe --&gt;
+squareImage {   border: 1px solid #ddd;	/* thickness and color of border */   border-radius: 4px;		/* edge rounding of border */   width: 150px;				/* width of image (px or % or auto) */   height: auto;				/* height of image (px or % or auto) */ }
+.container {   width: 50%;   height: 200px;   overflow: hidden; }  .container img {   max-width: 100%;   height: auto;   display: block; }

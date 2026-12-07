@@ -1,0 +1,7 @@
+__code-examples__css__padding_css_shorthand__?
+padding: 5px 10px 15px 20px; //top right bottom left  padding: 10px 20px;//top &amp; bottom then left &amp; right  padding-top: 5px; //just top padding padding-right: 10px; //just right padding padding-bottom: 15px; //just bottom padding padding-left: 20px; //just left padding
+padding:10px 5px 15px 20px; means top padding is 10px right padding is 5px bottom padding is 15px left padding is 20px
+padding: top, right, bottom, and left
+Syntax: padding: top, right, bottom, left;  Example: padding: 10px 15px 20px 25px;  /*What it means*/ padding from top 10px padding from right 15px padding from bottom 20px padding from left 25px
+An element's padding area is the space between its content and its border. Note: Padding creates extra space within an element. In contrast, margin creates extra space around an element.
+.box {   padding: &lt;padding-top&gt; || &lt;padding-right&gt; || &lt;padding-bottom&gt; || &lt;padding-left&gt; }

@@ -1,0 +1,2 @@
+__code-examples__python__convert_all_values_in_array_into_float__?
+import numpy as np x = np.array(['1.1', '2.2', '3.3']) y = x.astype(np.float)

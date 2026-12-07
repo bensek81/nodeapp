@@ -1,0 +1,4 @@
+__code-examples__python__python_read_all_text_files_in_directory__?
+import os from re import search  arr = os.listdir() strtxt = &quot;.txt&quot; for txtfile in arr:     if txtfile.__contains__(strtxt):         fileObject = open(txtfile, &quot;r&quot;)         data = fileObject.read()         print(data)
+import glob glob.glob('*.txt')
+index_file =  open('index.txt', 'r')     for line in index_file:        .... 

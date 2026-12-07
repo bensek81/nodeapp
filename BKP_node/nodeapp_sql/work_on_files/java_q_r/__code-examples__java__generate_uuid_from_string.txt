@@ -1,0 +1,2 @@
+__code-examples__java__generate_uuid_from_string__?
+ // You can use UUID this way to get always the same UUID for your input String:  String aString=&quot;JUST_A_TEST_STRING&quot;;  String result = UUID.nameUUIDFromBytes(aString.getBytes()).toString();

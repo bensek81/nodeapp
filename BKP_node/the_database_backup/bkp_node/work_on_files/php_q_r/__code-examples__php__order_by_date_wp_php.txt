@@ -1,0 +1,2 @@
+__code-examples__php__order_by_date_wp_php__?
+$query = new WP_Query(array(     'post_status' =&gt; 'publish',     'orderby' =&gt; 'publish_date',     'order' =&gt; 'DESC'   )); //DESC sorts by newest, ASC by oldest. GL fellow grepper user

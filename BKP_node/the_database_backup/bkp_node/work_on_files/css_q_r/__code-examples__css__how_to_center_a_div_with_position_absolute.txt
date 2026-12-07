@@ -1,0 +1,7 @@
+__code-examples__css__how_to_center_a_div_with_position_absolute__?
+.child {     position: absolute;     top: 50%;       left: 50%;      transform: translate(-50%, -50%); }
+.wrapper img {   left: 50%;   transform: translate(-50%,0);   position: absolute;   z-index: 1  }
+position: absolute; margin-left: auto; margin-right: auto; left: 0; right: 0; text-align: center;
+position: absolute; margin-left: auto; margin-right: auto; left: 0; right: 0;
+#content {   position: absolute;    left: 0;    right: 0;    margin-left: auto;    margin-right: auto;    width: 100px; /* Need a specific value to work */ }
+				left:50%; 				transform:translate(-50%, -50%);

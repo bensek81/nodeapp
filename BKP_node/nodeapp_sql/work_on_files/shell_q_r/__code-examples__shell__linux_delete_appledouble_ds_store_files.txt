@@ -1,0 +1,2 @@
+__code-examples__shell__linux_delete_appledouble_ds_store_files__?
+find . -name &quot;.DS_Store&quot;        -exec rm -Rf {} \; find . -name &quot;.apdisk&quot;          -exec rm -Rf {} \; find . -name &quot;.AppleDouble&quot;     -exec rm -Rf {} \; find . -name &quot;.AppleDB&quot;         -exec rm -Rf {} \; find . -name &quot;afpd.core&quot;        -exec rm -Rf {} \; find . -name &quot;.TemporaryItems&quot;  -exec rm -Rf {} \; find . -name &quot;__MACOSX&quot;         -exec rm -Rf {} \; find . -name &quot;._*&quot;              -exec rm -Rf {} \; 

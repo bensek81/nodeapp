@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_the_scale_of_a_picture_in_pygame__?
+import pygame picture = pygame.image.load(filename) picture = pygame.transform.scale(picture, (1280, 720)) 

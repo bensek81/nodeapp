@@ -1,0 +1,3 @@
+__code-examples__css__OSX_Library_not_loaded%3A_%2Fusr%2Flocal%2Fopt%2Fopenssl%2Flib%2Flibssl.1.0.0.dylib__?
+brew switch openssl 1.0.2t 
+Switch to an older openssl package  brew switch openssl 1.0.2s  Or, depending on your exact system configuration,  you may need to switch to a different version.  Check the output of ls -al /usr/local/Cellar/openssl for the version number to switch to.  brew switch openssl 1.0.2q # or brew switch openssl 1.0.2r # or  brew switch openssl 1.0.2s # or brew switch openssl 1.0.2t # etc...

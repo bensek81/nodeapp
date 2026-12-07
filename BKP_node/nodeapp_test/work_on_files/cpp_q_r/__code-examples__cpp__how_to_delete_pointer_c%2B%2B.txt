@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_delete_pointer_c%2B%2B__?
+ int* ptr;			// pointer declaration  ptr = new int;	 	// dynamically allocate an integer on heap delete ptr;			// deletes integer from heap &amp; frees memory ptr = nullptr;		// always good to reset pointer  ptr = new int[5];	// dynamically allocate integer array on heap with size 5 delete[] ptr;		// deletes integer array from heap &amp; frees memory ptr = nullptr;		// always good to reset pointer

@@ -1,0 +1,7 @@
+__code-examples__html__vue_conditional_class__?
+&lt;template&gt;   &lt;span     class=&quot;description&quot;     :class=&quot;darkMode ? 'dark-theme' : 'light-theme'&quot;   &gt;     This is how you add dynamic classes in Vue.   &lt;/span&gt; &lt;/template&gt;
+v-bind:style= &quot;[condition ? {styleA} : {styleB}]&quot; 
+&lt;figure :style=&quot;[item.main_featured ? {'background': 'url(' + item.main_featured + ') center no-repeat'} : {'background': '#FFF'}]&quot;&gt;
+&lt;div :class=&quot;{ 'prop-name': boolVar }&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:style=&quot;{ color: activeColor, fontSize: fontSize + 'px' }&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:class=&quot;{ active: isActive }&quot;&gt;&lt;/div&gt; 

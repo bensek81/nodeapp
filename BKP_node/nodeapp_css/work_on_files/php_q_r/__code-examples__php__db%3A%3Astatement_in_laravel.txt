@@ -1,0 +1,3 @@
+__code-examples__php__db%3A%3Astatement_in_laravel__?
+DB::statement('DROP TABLE users'); DB::statement('ALTER TABLE projects AUTO_INCREMENT=123');
+DB::beginTransaction();  try {     DB::insert(...);         DB::commit(); } catch (\Throwable $e) {     DB::rollback();     throw $e; }

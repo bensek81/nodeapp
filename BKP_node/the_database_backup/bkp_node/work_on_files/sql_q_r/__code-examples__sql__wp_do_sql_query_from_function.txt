@@ -1,0 +1,3 @@
+__code-examples__sql__wp_do_sql_query_from_function__?
+&lt;?php // 1st Method - Declaring $wpdb as global and using it to execute an SQL query statement that returns a PHP object global $wpdb; $results = $wpdb-&gt;get_results( &quot;SELECT * FROM {$wpdb-&gt;prefix}options WHERE option_id = 1&quot;, OBJECT ); 
+&lt;?php // 2nd Method - Utilizing the $GLOBALS superglobal. Does not require global keyword ( but may not be best practice ) $results = $GLOBALS['wpdb']-&gt;get_results( &quot;SELECT * FROM {$wpdb-&gt;prefix}options WHERE option_id = 1&quot;, OBJECT ); 

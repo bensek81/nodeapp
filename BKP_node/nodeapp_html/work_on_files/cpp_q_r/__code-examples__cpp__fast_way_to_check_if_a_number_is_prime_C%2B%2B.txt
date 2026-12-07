@@ -1,0 +1,2 @@
+__code-examples__cpp__fast_way_to_check_if_a_number_is_prime_C%2B%2B__?
+//O(sqrt(n)) bool isPrime(int num){     if(num &lt;= 1) return false;     for(int i = 2; i &lt;= sqrt(num); i++){           if(num % i == 0) return false;     }     return true; } 

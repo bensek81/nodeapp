@@ -1,0 +1,2 @@
+__code-examples__javascript__svelte_import_svg__?
+// You need a plugin to import anything other than JS files. Use this;  npm i -D rollup-plugin-svelte-svg  // And add it to your rollup.config.js like so;  import svelteSVG from &quot;rollup-plugin-svelte-svg&quot;;   export default {     entry: &quot;src/input.js&quot;,     dest: &quot;dist/output.js&quot;,     plugins: [         svelteSVG(),     ],     ... }

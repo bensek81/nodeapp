@@ -1,0 +1,7 @@
+__code-examples__css__background_image_size_css__?
+#example1 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+background-size: cover;
+/* One way */ background-size: cover;  /* Other option */ background-size: contain; 
+#example1 {		/* Example1 has an auto background size */   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {		/* Example2 has an fixed background size */   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+.class{ 	background: url(&quot;../images/icons/map.png&quot;) no-repeat center center/50px 50px fixed; }

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_backup_skip_table__?
+mysqldump -u testuser -p testdb --ignore-table testdb.table1 --ignore-table testdb.table2 &gt; /tmp/backup_ignored.sql

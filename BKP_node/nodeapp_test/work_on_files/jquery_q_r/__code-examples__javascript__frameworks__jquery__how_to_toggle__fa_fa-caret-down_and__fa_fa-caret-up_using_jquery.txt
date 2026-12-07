@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_to_toggle__fa_fa-caret-down_and__fa_fa-caret-up_using_jquery__?
+      $(document).ready(function () {
+            $('.fa-caret-down').on('click', function () {
+                if ($(this).hasClass('fa-caret-down')) {
+                    $(this).removeClass('fa-caret-down').addClass('fa-caret-up');
+                }else{
+                    $(this).removeClass('fa-caret-up').addClass('fa-caret-down');
+                }
+            });
+        });

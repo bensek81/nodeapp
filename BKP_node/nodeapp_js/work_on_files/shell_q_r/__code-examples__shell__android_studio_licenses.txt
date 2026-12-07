@@ -1,0 +1,3 @@
+__code-examples__shell__android_studio_licenses__?
+# In Linux ~/Android/Sdk/tools/bin --- Run yes | sdkmanager --licenses  # In Windows C:\Android\SDK\tools\bin --- Run sdkmanager --licenses
+# Android SDK Tools 25.2.3 and lower. Install the latest `platform-tools` for android-25 android update sdk --no-ui --all --filter platform-tools,android-25,extra-android-m2repository  # Android SDK Tools 25.2.3 and higher sdkmanager --update 

@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_select_distinct_rows__?
+When querying data from a table, you may get duplicate rows. In order to remove these duplicate rows, you use the DISTINCT clause in the SELECT statement.  Here is the syntax of the DISTINCT clause:  SELECT DISTINCT     select_list FROM     table_name;
+SELECT DISTINCT Column_name FROM table_name;
+SELECT DISTINCT location FROM users; 

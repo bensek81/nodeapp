@@ -1,0 +1,7 @@
+__code-examples__shell__docker_remove_all_containers__?
+# List all containers (only IDs) docker ps -aq # Stop all running containers docker stop $(docker ps -aq) # Remove all containers docker rm $(docker ps -aq) # Remove all images docker rmi $(docker images -q)
+docker stop $(docker ps -a -q) docker rm $(docker ps -a -q)
+docker rm $(docker ps -a -q)
+$ docker rm $(docker ps -a -q) 
+docker rm $(docker ps -aq) -f 
+docker rm -f $(docker ps -aq)

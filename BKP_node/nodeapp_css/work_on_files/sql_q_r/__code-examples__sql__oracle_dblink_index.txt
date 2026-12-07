@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_dblink_index__?
+SELECT  /*+ DRIVING_SITE(table_name) */ *     FROM table_name@dblink_name t     WHERE t.REGISTER_DATE = trunc(sysdate);

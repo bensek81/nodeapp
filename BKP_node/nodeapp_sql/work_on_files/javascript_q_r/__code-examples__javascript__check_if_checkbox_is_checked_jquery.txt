@@ -1,0 +1,7 @@
+__code-examples__javascript__check_if_checkbox_is_checked_jquery__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+$( &quot;SELECTOR&quot; ).attr( &quot;checked&quot; )  // Returns &lsquo;true&rsquo; if present on the element, returns undefined if not present $( &quot;SELECTOR&quot; ).prop( &quot;checked&quot; ) // Returns true if checked, false if unchecked. $( &quot;SELECTOR&quot; ).is( &quot;:checked&quot; ) // Returns true if checked, false if unchecked.
+if ($('#check_id').is(&quot;:checked&quot;)) {   // it is checked }
+$(&quot;checkbox&quot;).is(&quot;:checked&quot;)
+if (!$(&quot;#checkboxID&quot;).is(&quot;:checked&quot;)) {     // do something if the checkbox is NOT checked }
+var $boxes = $('input[name=thename]:checked'); 

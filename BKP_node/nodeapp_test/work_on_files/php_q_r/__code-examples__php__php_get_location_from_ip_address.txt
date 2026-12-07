@@ -1,0 +1,3 @@
+__code-examples__php__php_get_location_from_ip_address__?
+$clientIPAddress=$_SERVER['REMOTE_ADDR']; 
+$ip = $_SERVER['REMOTE_ADDR']; $details = json_decode(file_get_contents(&quot;http://ipinfo.io/{$ip}/json&quot;)); echo $details-&gt;city; // -&gt; &quot;Mountain View&quot;

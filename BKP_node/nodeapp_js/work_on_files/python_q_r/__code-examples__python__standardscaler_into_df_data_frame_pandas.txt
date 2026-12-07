@@ -1,0 +1,2 @@
+__code-examples__python__standardscaler_into_df_data_frame_pandas__?
+scaled_features = StandardScaler().fit_transform(df.values) scaled_features_df = pd.DataFrame(scaled_features, index=df.index, columns=df.columns)

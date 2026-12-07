@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react_native_import_virtual_path__?
+// in tsconfig.json
+{
+    "extends": "expo/tsconfig.base",
+    "compilerOptions": {
+        "baseUrl": "src",
+        "paths": {
+            "@assets/*": [
+                "assets/*",
+            ],
+            ...
+        }
+    }
+}

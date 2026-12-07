@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_python_remove_the_duplicates_in_list__?
+   mylist = [&quot;a&quot;, &quot;b&quot;, &quot;a&quot;, &quot;c&quot;, &quot;c&quot;] mylist = list(dict.fromkeys(mylist))    print(mylist) 

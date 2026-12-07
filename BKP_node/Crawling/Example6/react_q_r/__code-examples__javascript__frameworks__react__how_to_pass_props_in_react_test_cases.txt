@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_pass_props_in_react_test_cases__?
+it('renders results after search', () => {
+  const fetched = true;
+  const wrapper = mount(<Search store={store} {...fetched}/>);
+  expect(wrapper.find('Results').length).toEqual(1);
+});

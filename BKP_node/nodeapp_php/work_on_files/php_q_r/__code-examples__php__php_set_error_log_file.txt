@@ -1,0 +1,3 @@
+__code-examples__php__php_set_error_log_file__?
+ini_set(&quot;log_errors&quot;, 1); // Enable error logging ini_set(&quot;error_log&quot;, &quot;/tmp/php-error.log&quot;); // set error path error_log( &quot;Hello, errors!&quot; ); // log a test error 
+/usr/local/apache/logs/error_log

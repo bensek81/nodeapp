@@ -1,0 +1,6 @@
+__code-examples__shell__stop_nginx__?
+sudo systemctl stop nginx
+sudo service nginx restart
+sudo systemctl start nginx
+nginx -s stop
+# stops nginx sudo systemctl stop nginx  # starts nginx sudo systemctl start nginx

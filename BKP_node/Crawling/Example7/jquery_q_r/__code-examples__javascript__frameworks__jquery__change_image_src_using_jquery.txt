@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__jquery__change_image_src_using_jquery__?
+//change image src with jquery
+$("#myImageID").attr("src","images/my_other_image.png");
+
+//change image src plain javascript
+document.getElementById('myImageID').src="images/my_other_image.png";
+__code-examples__javascript__frameworks__jquery__change_image_src_using_jquery__?
+// https://codepen.io/kman/pen/dXjpoX
+// Stockphotos JS
+
+$(document).ready(function(){
+  var flag = 0;  
+  $("button#changeSize").click(function(){
+    if(flag == 0) {
+      $("#dummyimage").attr("src","http://dummyimage.com/350x155/");
+      flag = 1;
+    }
+    else if(flag == 1) {
+      $("#dummyimage").attr("src","http://dummyimage.com/450x255/");
+      flag = 0;
+    }
+  });
+});__code-examples__javascript__frameworks__jquery__change_image_src_using_jquery__?
+$("#my_image").attr("src","second.jpg");
+__code-examples__javascript__frameworks__jquery__change_image_src_using_jquery__?
+//img is the attribute tag you can use #id if you want 
+$("img").click(function () {
+                    // Change src attribute of image
+                    $(this).attr("src", "images/card-front.jpg");
+                });

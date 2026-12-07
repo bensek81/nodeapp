@@ -1,0 +1,5 @@
+__code-examples__shell__%21_%5Brejected%5D_master_-%3E_master_%28fetch_first%29__?
+git init git add README.md git add . git commit -m &quot;first commit&quot; git remote add origin https://github.com/userName/repoName.git git push --force origin master 
+git fetch origin master git merge origin master 
+git fetch origin master:tmp git rebase tmp git push origin HEAD:master git branch -D tmp 
+git fetch //then do  git merge

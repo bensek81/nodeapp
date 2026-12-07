@@ -1,0 +1,2 @@
+__code-examples__javascript__promp_node_js__?
+const readline = require(&quot;readline&quot;);  const rl = readline.createInterface({     input: process.stdin,     output: process.stdout });  rl.question(&quot;What is your name ? &quot;, function saveInput(name) {   console.log(`His name is ${name}`);   rl.close(); });  rl.on(&quot;close&quot;, function saveInput() {     console.log(&quot;\nBYE BYE !!!&quot;);     process.exit(0); });

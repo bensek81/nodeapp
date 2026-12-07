@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__jquery__jquery_accordion__?
+<script> 
+
+  $(function() { 
+
+    $('.faqAnswer').slideUp();    // for content 
+
+    $(".faqTitle").on( "click", function() {  // for title 
+
+      var x = $(this).next(); 
+
+      $('.faqAnswer').not(x).slideUp();           
+
+      $(this).next().slideToggle(200); 
+
+    }); 
+
+  }); 
+
+</script> 

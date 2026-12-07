@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__react__using_shortid_in_react_lists__?
+import shortid from "shortid";
+
+export const NavArray = [
+  {
+    to: "/Women",
+    text: "1",
+    id: shortid.generate()
+  },
+  {
+    to: "/Women",
+    text: "2",
+    id: shortid.generate()
+  },
+  {
+    to: "/Women",
+    text: "3",
+    id: shortid.generate()
+  },
+  {
+    to: "/Women",
+    text: "4",
+    id: shortid.generate()
+  }
+];

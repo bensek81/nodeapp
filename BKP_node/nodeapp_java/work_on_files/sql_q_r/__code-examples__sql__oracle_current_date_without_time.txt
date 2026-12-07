@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_current_date_without_time__?
+SELECT trunc(sysdate) FROM dual;		-- returns a DATE  01/12/2021 00:00:00 SELECT to_char(sysdate, 'DD/MM/YYYY') FROM dual; -- returns a string '01/12/2021'

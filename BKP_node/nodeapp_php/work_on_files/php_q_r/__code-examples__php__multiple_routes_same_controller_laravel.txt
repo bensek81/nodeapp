@@ -1,0 +1,2 @@
+__code-examples__php__multiple_routes_same_controller_laravel__?
+$router-&gt;get('/{home?}', 'SiteController@home')        -&gt;where('home', '(home|another_home_route)')        -&gt;name('home');

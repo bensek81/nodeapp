@@ -1,0 +1,4 @@
+__code-examples__shell__cancel_a_commit_not_pushed__?
+git reset --soft HEAD~
+# delete the last commit $git reset &ndash;hard HEAD~ 
+git reset &lt;previous label or sha1&gt; git commit -am &quot;blabla&quot; git push -f &lt;remote-name&gt; &lt;branch-name&gt;

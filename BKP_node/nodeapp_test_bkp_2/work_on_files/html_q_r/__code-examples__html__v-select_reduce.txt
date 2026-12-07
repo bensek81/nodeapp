@@ -1,0 +1,2 @@
+__code-examples__html__v-select_reduce__?
+&lt;script&gt;let options = [{code: 'CA', country: 'Canada'}];&lt;/script&gt;  &lt;v-select :options=&quot;options&quot; :reduce=&quot;country =&gt; country.code&quot; label=&quot;country&quot; /&gt;

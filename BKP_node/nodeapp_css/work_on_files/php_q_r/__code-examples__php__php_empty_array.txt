@@ -1,0 +1,7 @@
+__code-examples__php__php_empty_array__?
+if (empty($array)) {      // list is empty. }
+//To clear array you are able to simply re-instantiate it $foo = array();  //To clear $foo from the symbol table use unset($foo);
+$arr = array();  if(!empty($arr)){   echo &quot;not empty&quot;; } else  {   echo &quot;empty&quot;; } 
+$colors = array(&quot;red&quot;,&quot;&quot;,&quot;blue&quot;,NULL);  $colorsNoEmptyOrNull = array_filter($colors, function($v){   return !is_null($v) &amp;&amp; $v !== '';  }); //$colorsNoEmptyOrNull is now [&quot;red&quot;,&quot;blue&quot;]
+$emptyArray = [];  $emptyArray = array(); $emptyArray = (array) null;
+$my_array = array_fill(0, $size_of_the_array, $some_data); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__site%3Astackoverflow.com_javascript_replace_multiple_spaces_with_single_space__?
+var multiSpacesString=&quot;I  have     some big    spaces.&quot;;  var singleSpacesString=multiSpacesString.replace(/  +/g, ' ');//&quot;I have some big spaces.&quot;

@@ -1,0 +1,5 @@
+__code-examples__css__postgres_version_command__?
+psql --version
+$ locate bin/postgres /usr/lib/postgresql/9.3/bin/postgres 
+postgres -V // or  psql --version
+SELECT version();

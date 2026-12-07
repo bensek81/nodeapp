@@ -1,0 +1,5 @@
+__code-examples__shell__add_github_repo__?
+# New local repository git init git add . git commit -m &quot;Initial commit&quot;  # New remote repository # Create remote repository (likely on github), then: git remote add origin https://github.com/username/new_repo #https git remote add origin git@github.com:username/new_repo #ssh # Now push git push -u origin master
+create a new repository on the command line echo &quot;# {Repo Name}&quot; &gt;&gt; README.md git init git add README.md git commit -m &quot;first commit&quot; git branch -M main git remote add origin https://github.com/cdcdianne/ReactJS-TheMovieDB.git git push -u origin main                  push an existing repository from the command line git remote add origin https://github.com/cdcdianne/ReactJS-TheMovieDB.git git branch -M main git push -u origin main
+git configuration 
+git &amp; github

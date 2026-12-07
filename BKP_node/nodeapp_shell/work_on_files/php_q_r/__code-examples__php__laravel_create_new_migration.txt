@@ -1,0 +1,7 @@
+__code-examples__php__laravel_create_new_migration__?
+php artisan make:migration create_users_table 
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); }); OR Schema::table('posts', function (Blueprint $table) {     $table-&gt;foreignId('user_id')-&gt;constrained(); });
+php artisan make:migration create_flights_table
+php artisan migrate:refresh  php artisan migrate:refresh --seed
+php artisan make:migration add_votes_to_users_table --table=users  php artisan make:migration create_users_table --create=users
+php artisan make:Model Status -m

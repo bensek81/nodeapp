@@ -1,0 +1,5 @@
+__code-examples__php__how_to_check_if_a_string_contains_a_substring_in_php__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; } 
+if (strpos($haystack,$needle) !== false) {     echo &quot;$haystack contains $needle&quot;; }
+str_contains('STRING', 'SUB_STRING');

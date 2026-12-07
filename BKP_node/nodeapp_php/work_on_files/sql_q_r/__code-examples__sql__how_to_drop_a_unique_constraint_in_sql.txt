@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_drop_a_unique_constraint_in_sql__?
+SHOW CREATE TABLE [tableName] -- Find the constraintID after CONSTRAINT 'constraintID' ALTER TABLE [tableName] DROP FOREIGN KEY constraintID

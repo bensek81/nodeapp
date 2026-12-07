@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_to_animate_a_flash_in_jquery__?
+$("#someElement").fadeOut(100).fadeIn(100).fadeOut(100).fadeIn(100);__code-examples__javascript__frameworks__jquery__how_to_animate_a_flash_in_jquery__?
+$(document).ready(() => { 
+	setInterval(() => { 
+		$('p').fadeIn(); 
+		$('p').fadeOut(); 
+	}, 500); 
+}); 

@@ -1,0 +1,2 @@
+__code-examples__java__take_string_array_input_in_java__?
+String[] array = new String[20];          System.out.println(&quot;Please enter 20 names to sort&quot;);                       Scanner s1 = new Scanner(System.in);         for (int i = 0; i &lt; 20;){              array[i] = s1.nextLine();           } 

@@ -1,0 +1,3 @@
+__code-examples__javascript__xmlhttprequest_response__?
+var xhttp = new XMLHttpRequest(); xhttp.onreadystatechange = function() {     if (this.readyState == 4 &amp;&amp; this.status == 200) {        // Typical action to be performed when the document is ready:        document.getElementById(&quot;demo&quot;).innerHTML = xhttp.responseText;     } }; xhttp.open(&quot;GET&quot;, &quot;filename&quot;, true); xhttp.send();
+function reqListener () {   console.log(this.responseText); }  var oReq = new XMLHttpRequest(); oReq.addEventListener(&quot;load&quot;, reqListener); oReq.open(&quot;GET&quot;, &quot;http://www.example.org/example.txt&quot;); oReq.send();

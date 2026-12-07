@@ -1,0 +1,3 @@
+__code-examples__python__find_prime_number_in_given_range_in_python__?
+#not made by me but a person name &quot;Concerned Cod&quot; i put only input in it so it makes easy to copy-paste LOL start = int(input(&quot;enter start range : &quot;)) end = int(input(&quot;end range : &quot;))   for i in range(start,end):   if i&gt;1:     for j in range(2,i):         if(i % j==0):             break     else:         print(i)
+n=int(input(&quot;Enter the number till you want to check: &quot;)) primes = [] for i in range (2, n+1):     for j in range(2, i):         if i%j == 0:             break     else:         primes.append(i) print(primes)

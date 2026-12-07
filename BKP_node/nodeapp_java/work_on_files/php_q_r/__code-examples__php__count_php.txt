@@ -1,0 +1,7 @@
+__code-examples__php__count_php__?
+&lt;?php 	$arr = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;]; 	echo count($arr);   ?&gt;
+count($myArray);
+$sql = &quot;SELECT COUNT(*) AS total from Members&quot;; $result = $conn-&gt;query($sql); $data =  $result-&gt;fetch_assoc(); echo $data['total'];
+&lt;?php $cars=array(&quot;Volvo&quot;,&quot;BMW&quot;,&quot;Toyota&quot;); echo count($cars); ?&gt;
+$cars = array(&quot;Volvo&quot;,&quot;BMW&quot;,&quot;Toyota&quot;); echo count($cars); // 3
+ &lt;?php $a[0]&nbsp;=&nbsp;1; $a[1]&nbsp;=&nbsp;3; $a[2]&nbsp;=&nbsp;5; var_dump(count($a));  $b[0]&nbsp;&nbsp;=&nbsp;7; $b[5]&nbsp;&nbsp;=&nbsp;9; $b[10]&nbsp;=&nbsp;11; var_dump(count($b));  var_dump(count(null));  var_dump(count(false)); ?&gt;   /* result       int(3) int(3)  Warning: count(): Parameter must be an array or an object that implements Countable in &hellip; on line 12 // as of PHP 7.2 int(0)  Warning: count(): Parameter must be an array or an object that implements Countable in &hellip; on line 14 // as of PHP 7.2 int(1)  */  

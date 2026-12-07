@@ -1,0 +1,3 @@
+__code-examples__php__laravel_6_get_user_id__?
+use Auth; $user_id = Auth::user()-&gt;id; 
+$id = \Auth::id();

@@ -1,0 +1,6 @@
+__code-examples__python__python_bash_command__?
+import os os.system('clear') 
+import os cmd = &quot;git --version&quot; returned_value = os.system(cmd)  # returns the exit code in unix
+import os os.system('cmd /k &quot;Your Command Prompt Command&quot;') 
+import subprocess subprocess.call([&quot;sudo&quot;, &quot;apt&quot;, &quot;update&quot;])
+import subprocess subprocess.call([&quot;./shell.sh&quot;])  # Make sure that &quot;shell.sh&quot; has &quot;+x&quot; permissions

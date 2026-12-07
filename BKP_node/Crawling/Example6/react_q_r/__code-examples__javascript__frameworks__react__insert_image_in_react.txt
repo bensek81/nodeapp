@@ -1,0 +1,34 @@
+__code-examples__javascript__frameworks__react__insert_image_in_react__?
+import React from 'react';
+import logo from './logo.png'; // Tell webpack this JS file uses this image
+
+console.log(logo); // /logo.84287d09.png
+
+function Header() {
+  // Import result is the URL of your image
+  return <img src={logo} alt="Logo" />;
+}
+
+export default Header;__code-examples__javascript__frameworks__react__insert_image_in_react__?
+//if you have images in src folder
+import shoe1 from './img/shoe_01.jpg'
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src={shoe1} alt=""/>
+        </div>
+    );
+}
+//if you have images in public folder:
+//will look in folder /public/img/shoe_01.jpg
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src="/img/shoe_01.jpg" alt=""/>
+        </div>
+    );
+}
+__code-examples__javascript__frameworks__react__insert_image_in_react__?
+import Logo from “./logo.png”;
+<img src={Logo}/>__code-examples__javascript__frameworks__react__insert_image_in_react__?
+<img alt="timer" src={require('./images/timer.png')} />

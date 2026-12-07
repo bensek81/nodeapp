@@ -1,0 +1,4 @@
+__code-examples__php__branch_from_other_branch__?
+// Go first to the branch where you want to make a copy of git checkout -b subbranch branch 
+$ git checkout -b myFeature dev
+$ git checkout -b myfeature dev 

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__%27%7B_state%3A_any%3B_dispatch%3A_React.Dispatch%3C%7B_type%3A_string%3B_payload%3A_any%3B_%7D%3E%3B_%7D%27_is_not_assignable_to_type_%27Store%27__?
+const [state, dispatch] = React.useReducer(reducer, initialState);
+const value = { state, dispatch };
+return <Store.Provider value={value as MyContextType}>{props.children}</Store.Provider>;

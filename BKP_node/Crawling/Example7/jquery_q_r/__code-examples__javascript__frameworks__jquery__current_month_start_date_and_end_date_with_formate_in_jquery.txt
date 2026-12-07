@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__jquery__current_month_start_date_and_end_date_with_formate_in_jquery__?
+var date = new Date();
+var firstDay = new Date(date.getFullYear(), date.getMonth(), 1);
+var lastDay = new Date(date.getFullYear(), date.getMonth() + 1, 0);__code-examples__javascript__frameworks__jquery__current_month_start_date_and_end_date_with_formate_in_jquery__?
+var lastday = function(y,m){
+return  new Date(y, m +1, 0).getDate();
+}
+console.log(lastday(2014,0));
+console.log(lastday(2014,1));
+console.log(lastday(2014,11));
+
+__code-examples__javascript__frameworks__jquery__current_month_start_date_and_end_date_with_formate_in_jquery__?
+<html>
+   <head>
+      <title>JavaScript Dates</title>
+   </head>
+   <body>
+      <script>
+         var date = new Date();
+         document.write("Current Date: " + date );
+         var firstDay = new Date(date.getFullYear(), date.getMonth(), 1);
+         document.write("<br>"+firstDay);
+         var lastDay = new Date(date.getFullYear(), date.getMonth() + 1, 0);
+         document.write("<br>"+lastDay);
+      </script>
+   </body>
+</html>

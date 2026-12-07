@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_if_odd_or_even__?
+#include &lt;iostream&gt; using namespace std;  int main() {   int n;    cout &lt;&lt; &quot;Enter an integer: &quot;;   cin &gt;&gt; n;        (n % 2 == 0) ? cout &lt;&lt; n &lt;&lt; &quot; is even.&quot; :  cout &lt;&lt; n &lt;&lt; &quot; is odd.&quot;;        return 0; }

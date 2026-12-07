@@ -1,0 +1,2 @@
+__code-examples__php__get_all_post_values_in_php__?
+//Loop all POST values. foreach ($_POST as $key =&gt; $value) {     echo &quot;Field &quot;.htmlspecialchars($key).&quot; is &quot;.htmlspecialchars($value).&quot;&lt;br&gt;&quot;; }

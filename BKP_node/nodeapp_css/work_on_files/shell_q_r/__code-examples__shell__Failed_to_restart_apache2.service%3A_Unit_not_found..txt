@@ -1,0 +1,2 @@
+__code-examples__shell__Failed_to_restart_apache2.service%3A_Unit_not_found.__?
+You are using different service of apache.  run this if you are using the same service.  systemctl restart httpd &lt;----------------- Or ------------------&gt; apachectl restart

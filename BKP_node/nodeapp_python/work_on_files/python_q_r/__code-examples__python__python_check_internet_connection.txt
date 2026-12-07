@@ -1,0 +1,3 @@
+__code-examples__python__python_check_internet_connection__?
+import urllib.request  def internet_on():     try:         urllib.request.urlopen('http://216.58.192.142', timeout=2)         return True     except:         return False
+import urllib2  def internet_on():     try:         urllib2.urlopen('http://216.58.192.142', timeout=1)         return True     except urllib2.URLError as err:          return False

@@ -1,0 +1,2 @@
+__code-examples__sql__copy_column_from_one_table_to_another_without_column_duplicate_postgres__?
+//Postgres Database Query insert into table1(column1,column2) select c1,c2   from table2 a  where not exists ( select 0 from table1 b where b.id = a.id ) 

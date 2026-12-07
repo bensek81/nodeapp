@@ -1,0 +1,6 @@
+__code-examples__cpp__cpp_stack__?
+stack&lt;int&gt; stk; stk.push(5); int ans = stk.top(5); // ans =5 stk.pop();//removes 5
+/* Stack is a data structure that provides two O(1) time operations: adding an element to the top and removing an element from the top. It is only possible to access the top element of a stack. */ stack&lt;int&gt; s; s.push(3); s.push(2); s.push(5); cout &lt;&lt; s.top(); // 5 s.pop(); cout &lt;&lt; s.top(); // 2
+// Fast DIY Stack template&lt;class S, const int N&gt; class Stack { private:     S arr[N];     int top_i;  public:     Stack() : arr(), top_i(-1) {}     void push (S n) {         arr[++top_i] = n;     }     void pop() {         top_i--;     }     S top() {         return arr[top_i];     }     S bottom() {         return arr[0];     }     int size() {         return top_i+1;     } };
+#include &lt;bits/stdc++.h&gt;   stack&lt;int&gt; stk; stk.push(5); int ans = stk.top(5); // ans =5 stk.pop();//removes 5
+#take input 2D vector  vector&lt;vector&lt;int&gt; &gt; v; for(int i=0;i&lt;n;i++){ for(int j=0;j&lt;m;j++){ v[i].push_back(data); }}

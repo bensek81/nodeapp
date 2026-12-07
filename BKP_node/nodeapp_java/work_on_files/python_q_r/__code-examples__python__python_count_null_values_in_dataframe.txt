@@ -1,0 +1,4 @@
+__code-examples__python__python_count_null_values_in_dataframe__?
+#Python, pandas #Count missing values for each column of the dataframe df  df.isnull().sum() 
+# Count total missing values in a dataframe  df.isnull().sum().sum()  # Gives a integer value
+In [5]: df = pd.DataFrame({'a':[1,2,np.nan], 'b':[np.nan,1,np.nan]})  In [6]: df.isna().sum() Out[6]: a    1 b    2 dtype: int64

@@ -1,0 +1,2 @@
+__code-examples__php__schema%3A%3Adefault_string_laravel__?
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 

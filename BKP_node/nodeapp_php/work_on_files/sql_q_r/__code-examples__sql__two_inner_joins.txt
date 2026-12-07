@@ -1,0 +1,2 @@
+__code-examples__sql__two_inner_joins__?
+SELECT    c.*, i.*, a.*  FROM    invoices i  INNER JOIN    client c  ON    i.clientid = c.clientid  INNER JOIN    address a  ON    a.clientid = c.clientid  WHERE    i.id = 21 

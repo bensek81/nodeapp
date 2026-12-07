@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_upper_case_in_sql__?
+select UPPER('converted to upper'); select LOWER('CONVERTED TO LOWER');
+SELECT UPPER(FIRST_NAME) , LOWER(LAST_NAME) FROM CUSTOMERS ;
+LOWER/UPPER LOWER wandelt eine String in eine in Kleinbuchstaben um.  UPPER ist das Gegenst&uuml;ck zu LOWER, und wandelt den String  in Grossbuchstaben um.  SELECT LOWER (expression)  SELECT UPPER (expression) 

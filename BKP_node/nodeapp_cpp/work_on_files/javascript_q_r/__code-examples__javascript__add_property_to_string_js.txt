@@ -1,0 +1,2 @@
+__code-examples__javascript__add_property_to_string_js__?
+  const s = 'Hello world!'   s.user = 'Jack';     // no error if used without 'use-strict'    console.log(s.user); // undefined

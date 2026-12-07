@@ -1,0 +1,7 @@
+__code-examples__php__laravel_create_migration__?
+php artisan make:migration create_users_table 
+// use the make:migration Artisan command to generate a database migration php artisan make:migration create_flights_table  // use --create to indicate whether the migration will be creating a new table php artisan make:migration create_flights_table --create=flights  // use --table to indicate the table name php artisan make:migration add_destination_to_flights_table --table=flights
+php artisan make:migration create_users_table --create=users  php artisan make:migration add_votes_to_users_table --table=users
+php artisan make:migration create_flights_table
+php artisan make:migration add_votes_to_users_table --table=users  php artisan make:migration create_users_table --create=users
+php artisan make:Model Status -m

@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_get_a_value_using_jquery__?
+//for imput field given in HTML  &lt;input type=&quot;text&quot; id=&quot;myid&quot; class=&quot;myclass&quot; &gt;    // Using ID to find value    $(&quot;#myid&quot;).val();  // Using Class to find value  $(&quot;.myclass&quot;).val();  
+$(&quot;#textInput&quot;).val() // To get value of element textInput

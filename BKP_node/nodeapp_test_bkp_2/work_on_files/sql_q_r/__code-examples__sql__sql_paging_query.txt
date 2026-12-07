@@ -1,0 +1,3 @@
+__code-examples__sql__sql_paging_query__?
+SELECT col1, col2, ...  FROM ...  WHERE ...   ORDER BY -- this is a MUST there must be ORDER BY statement -- the paging comes here OFFSET     10 ROWS       -- skip 10 rows FETCH NEXT 10 ROWS ONLY; -- take 10 rows
+SELECT * FROM SampleFruits ORDER BY Id OFFSET 0 ROWS  FETCH NEXT 7 ROWS ONLY

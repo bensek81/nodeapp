@@ -1,0 +1,2 @@
+__code-examples__javascript__async_await_anonymous_function__?
+let x = await (async function() {return &quot;hello&quot;})(); console.log(x); // or console.log(await (async() =&gt; 'hello')())

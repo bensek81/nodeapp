@@ -1,0 +1,2 @@
+__code-examples__java__convert_int_to_double_with_2_decimal_places_java__?
+double angle = 20.3034; DecimalFormat df = new DecimalFormat(&quot;#.00&quot;); String angleFormated = df.format(angle); System.out.println(angleFormated); //output 20.30

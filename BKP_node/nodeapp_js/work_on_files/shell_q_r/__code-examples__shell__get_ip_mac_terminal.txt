@@ -1,0 +1,5 @@
+__code-examples__shell__get_ip_mac_terminal__?
+ipconfig getifaddr en0
+# First launch Terminal in Mac #Then past code below:  ipconfig getifaddr en0
+Use for wireless ipconfig getifaddr en1 or for ethernet ipconfig getifaddr en0  ipconfig getifaddr en0 is default for wifi interface.
+for local ip :  hostname -I  for Public ip :  curl icanhazip.com

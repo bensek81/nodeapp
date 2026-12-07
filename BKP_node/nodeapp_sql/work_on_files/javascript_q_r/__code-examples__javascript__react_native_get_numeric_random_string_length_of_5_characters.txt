@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_get_numeric_random_string_length_of_5_characters__?
+function randomString(length, chars) {     var result = '';     for (var i = length; i &gt; 0; --i) result += chars[Math.floor(Math.random() * chars.length)];     return result; } var rString = randomString(32, '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ');

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_create_input_hidden__?
+$('<input>').attr({
+    type: 'hidden',
+    id: 'foo',
+    name: 'bar'
+}).appendTo('form');

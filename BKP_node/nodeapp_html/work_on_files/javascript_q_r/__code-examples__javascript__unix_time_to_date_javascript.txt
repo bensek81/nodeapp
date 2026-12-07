@@ -1,0 +1,6 @@
+__code-examples__javascript__unix_time_to_date_javascript__?
+Math.round(new Date().getTime() / 1000).toString()
+const unixTime = 1210981217; const date = new Date(unixTime*1000); console.log(date.toLocaleDateString(&quot;en-US&quot;)); //expected: &quot;5/16/2008&quot;
+var s = new Date(1504095567183).toLocaleDateString(&quot;en-US&quot;) // expected output &quot;8/30/2017&quot;   console.log(s);
+new Date('2012.08.10').getTime() / 1000
+new Date('2012.08.10').getTime() / 1000 //secs new Date('2012.08.10').getTime() //milliseconds

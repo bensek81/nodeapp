@@ -1,0 +1,4 @@
+__code-examples__php__popup_in_php__?
+&lt;body&gt; &lt;?php $message='Here is an alert message written by php'; &nbsp; echo '&lt;script type=&quot;text/javascript&quot;&gt;window.alert(&quot;'.$message.'&quot;);&lt;/script&gt;'; ?&gt; &lt;/body&gt; 
+&lt;body&gt; &lt;?php $message='Voici un message en javascript &eacute;crit par php'; &nbsp; echo '&lt;script type=&quot;text/javascript&quot;&gt;window.alert(&quot;'.$message.'&quot;);&lt;/script&gt;'; ?&gt; &lt;/body&gt; 
+&lt;script&gt;alert(&quot;&lt;?php echo htmlspecialchars('Voici un message en JS &eacute;crit par PHP', ENT_QUOTES); ?&gt;&quot;)&lt;/script&gt; 

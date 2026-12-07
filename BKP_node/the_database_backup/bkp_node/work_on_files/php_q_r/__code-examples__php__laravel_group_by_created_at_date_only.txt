@@ -1,0 +1,2 @@
+__code-examples__php__laravel_group_by_created_at_date_only__?
+//Laravel ⛳  DB::table('table_name')   -&gt;select('*',DB::raw('DATE(created_at) as date'))   -&gt;get()-&gt;groupBy('date');

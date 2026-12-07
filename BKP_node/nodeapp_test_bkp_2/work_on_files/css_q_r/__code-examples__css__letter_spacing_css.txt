@@ -1,0 +1,7 @@
+__code-examples__css__letter_spacing_css__?
+div{    letter-spacing: 2px;  }  
+// There is no kerning property, but you can use letter-spacing div{    letter-spacing: 2px;  }  
+.some-class {    letter-spacing: 3px;  } 
+selector_name{    letter-spacing: 1px;  } 
+&lt;!DOCTYPE html&gt; &lt;html lang=&quot;en&quot;&gt;    &lt;head&gt;       &lt;meta charset=&quot;UTF-8&quot; /&gt;       &lt;title&gt;Letter spacing in CSS&lt;/title&gt;        &lt;style&gt;          .normal {             letter-spacing: normal;          }          .em-wide {             letter-spacing: 0.4em;          }          .em-wider {             letter-spacing: 1em;          }          .em-tight {             letter-spacing: -0.05em;          }          .px-wide {             letter-spacing: 6px;          }       &lt;/style&gt;    &lt;/head&gt;    &lt;body&gt;       &lt;p class=&quot;normal&quot;&gt;letter spacing&lt;/p&gt;       &lt;p class=&quot;em-wide&quot;&gt;letter spacing&lt;/p&gt;       &lt;p class=&quot;em-wider&quot;&gt;letter spacing&lt;/p&gt;       &lt;p class=&quot;em-tight&quot;&gt;letter spacing&lt;/p&gt;       &lt;p class=&quot;px-wide&quot;&gt;letter spacing&lt;/p&gt;    &lt;/body&gt; &lt;/html&gt;  &lt;!-- /* Keyword value */    letter-spacing: normal;     /* &lt;length&gt; values */    letter-spacing: 0.3em;    letter-spacing: 3px;    letter-spacing: .3px;     /* Global values */    letter-spacing: inherit;    letter-spacing: initial;    letter-spacing: unset;  --&gt;
+letter-spacing: 2px;

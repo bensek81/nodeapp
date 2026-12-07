@@ -1,0 +1,2 @@
+__code-examples__php__php_mysql_error__?
+mysqli_query($this-&gt;db_link, $query) or die(mysqli_error($this-&gt;db_link));  # mysqli_query($link,$query) returns 0 if there's an error. # mysqli_error($link) returns a string with the last error message

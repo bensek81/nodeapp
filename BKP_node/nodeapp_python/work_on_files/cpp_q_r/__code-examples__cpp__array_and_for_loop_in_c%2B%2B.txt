@@ -1,0 +1,3 @@
+__code-examples__cpp__array_and_for_loop_in_c%2B%2B__?
+int v[] = {1,2,3,4,5}; for (int n : v)   cout &lt;&lt; n &lt;&lt; endl; //make sure to compile with -std=c++11
+//inserting array elements in cpp #include&lt;iostream&gt; using namespace std; int main() {   int arr[100];//you can give any data type and any array size you want   for(int i=0;i&lt;100;i++)   {     cin&gt;&gt;arr[i];   }   return 0; }

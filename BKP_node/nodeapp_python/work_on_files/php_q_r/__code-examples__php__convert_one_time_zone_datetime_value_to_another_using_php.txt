@@ -1,0 +1,2 @@
+__code-examples__php__convert_one_time_zone_datetime_value_to_another_using_php__?
+&lt;?php $date = new DateTime('2000-01-01', new DateTimeZone('Pacific/Nauru')); echo $date-&gt;format('Y-m-d H:i:sP') . &quot;\n&quot;;  $date-&gt;setTimezone(new DateTimeZone('Pacific/Chatham')); echo $date-&gt;format('Y-m-d H:i:sP') . &quot;\n&quot;; ?&gt;      2000-01-01 00:00:00+12:00 2000-01-01 01:45:00+13:45

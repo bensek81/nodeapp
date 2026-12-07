@@ -1,0 +1,7 @@
+__code-examples__php__get_last_character_of_string_php__?
+substr(&quot;testers&quot;, -1); // returns &quot;s&quot;
+function getLastWord($string)     {         $string = explode(' ', $string);         $last_word = array_pop($string);         return $last_word;     }
+phpCopy&lt;?php   $string = &quot;This is a string&quot;;  $lastChar = $string[-1]; echo &quot;The last char of the string is $lastChar.&quot;; ?&gt; 
+phpCopy&lt;?php   $string = 'This is a string'; $lastChar = substr($string, -1); echo &quot;The last char of the string is $lastChar.&quot;; ?&gt; 
+phpCopy&lt;?php   $string = &quot;This is a string&quot;; $lengthOfString = strlen($string); $lastCharPosition = $lengthOfString-1; $lastChar = $string[$lastCharPosition]; echo &quot;The last char of the string is $lastChar.&quot;; ?&gt; 
+phpCopy&lt;?php  $string = &quot;This is a string&quot;; $lastCharPosition = strlen($string) - 1;   for ($x = $lastCharPosition; $x &lt; strlen($string); $x++) {     $newString = $string[$x];  }  echo &quot;The last char of the string is $newString.&quot;; ?&gt;  

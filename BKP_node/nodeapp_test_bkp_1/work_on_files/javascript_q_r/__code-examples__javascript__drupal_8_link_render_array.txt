@@ -1,0 +1,3 @@
+__code-examples__javascript__drupal_8_link_render_array__?
+$url = Url::fromRoute('entity.node.edit_form', array('node' =&gt; NID)); $link = [   '#type' =&gt; 'link',   '#url' =&gt; $url,   '#title' =&gt; t('This link was rendered') ];
+use Drupal\Core\Url;  $rendable_link = [   '#type' =&gt; 'link',   '#title' =&gt; $this-&gt;t('Link title'),   '#url' =&gt; Url::fromRoute('YOUR_ROUTE'), ];

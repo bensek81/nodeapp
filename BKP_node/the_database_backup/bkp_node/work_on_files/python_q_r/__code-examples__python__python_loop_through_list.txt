@@ -1,0 +1,7 @@
+__code-examples__python__python_loop_through_list__?
+list = [1, 3, 6, 9, 12]      for i in list:      print(i) 
+list = [1, 3, 5, 7, 9]   # with index    for index, item in enumerate(list):      print (item, &quot; at index &quot;, index)      # without index for item in list:   	print(item)
+foo = ['foo', 'bar'] for i in foo:   print(i) #outputs 'foo' then 'bar' for i in range(len(foo)):   print(foo[i]) #outputs 'foo' then 'bar' i = 0 while i &lt; len(foo):   print(foo[i]) #outputs 'foo' then 'bar'
+# Python code to iterate over a list list = [1, 2, 3, 4, 5, 6]  # Method 1: Using &quot;var_name in list&quot; syntax # Pro: Consise, easily readable # Con: Can't access index of item for item in list:   print(item)    # Method 2: Using list indices # Pro: Can access index of item in list # Con: Less consise, more complicated to read for index in range(len(list)-1):   print(list[index])    # Method 3: Using enumerate() # Pro: Can easily access index of item in list # Con: May be too verbose for some coders for index, value in enumerate(list):   print(value) 
+lst = [10, 50, 75, 83, 98, 84, 32] &nbsp; for x in range(len(lst)):  &nbsp;&nbsp;&nbsp;&nbsp;print(lst[x])  
+# Python list my_list = [1, 2, 3]  # Python automatically create an item for you in the for loop for item in my_list:   print(item)     

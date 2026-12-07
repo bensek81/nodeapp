@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_compile_whole_schema__?
+-- Compiles all objects of a schema BEGIN 	-- compile_all: true compiles all, false compiles invalid objects only 	DBMS_UTILITY.compile_schema(schema =&gt; 'My_SCHEMA', compile_all =&gt; true); END;

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_average_in_python_with_loop__?
+list = input('Input a list of numbers separated by comma then space:\n ') try:     list = list.split(', ')     sum = 0          for number in list:         sum = int(number) + sum      avg = sum / len(list)     print('The average of the numbers you entered is: ', avg) except ValueError:     print('Please enter a list of number separated by a comma and space only')

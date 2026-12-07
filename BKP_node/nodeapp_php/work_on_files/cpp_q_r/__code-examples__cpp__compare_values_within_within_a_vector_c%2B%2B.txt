@@ -1,0 +1,2 @@
+__code-examples__cpp__compare_values_within_within_a_vector_c%2B%2B__?
+for (unsigned int i = 1; i &lt; myVector.size(); i++)  {     if (myVector[i].size() == myVector[i-1].size()) // .size() should be used     {         cout &lt;&lt; &quot;SAME SIZE&quot; &lt;&lt; endl;     } }

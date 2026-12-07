@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__appregistry_react_native__?
+import { Text, AppRegistry } from 'react-native';
+const App = (props) => (  <View>    <Text>App1</Text>  </View>);
+AppRegistry.registerComponent('Appname', () => App);

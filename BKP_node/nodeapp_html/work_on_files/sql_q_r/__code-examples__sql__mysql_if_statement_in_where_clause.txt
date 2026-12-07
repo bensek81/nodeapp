@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_if_statement_in_where_clause__?
+SELECT  `id` ,  `naam`  FROM  `klanten`  WHERE IF(`email` != '', `email`, `email2`) LIKE  '%@domain.nl%'

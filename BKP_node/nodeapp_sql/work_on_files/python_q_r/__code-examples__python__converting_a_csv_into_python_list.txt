@@ -1,0 +1,2 @@
+__code-examples__python__converting_a_csv_into_python_list__?
+import csv with open('records.csv', 'r') as f:   file = csv.reader(f)   my_list = list(file) print(my_list)

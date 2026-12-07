@@ -1,0 +1,7 @@
+__code-examples__python__python_check_if_list_contains_elements_of_another_list__?
+## checking any elment of list_B in list_A list_A = [1, 2, 3, 4]  list_B = [2, 3, 6]  check = any(item in list_A for item in list_B)  print(check) # True
+## checking all elements of list_B in list_A list_A = [1, 2, 3, 4] list_B = [2, 3]  check = all(item in list_A for item in list_B)  print(check) # True
+&gt;&gt;&gt; items = set([-1, 0, 1, 2]) &gt;&gt;&gt; set([1, 2]).issubset(items) True &gt;&gt;&gt; set([1, 3]).issubset(items) False 
+'''         check if list1 contains any elements of list2 ''' result =  any(elem in list1  for elem in list2) if result:     print(&quot;Yes, list1 contains any elements of list2&quot;)     else :     print(&quot;No, list1 contains any elements of list2&quot;)
+## using set list_A = [1, 2, 3, 4] list_B = [2, 3]  set_A = set(list_A) set_B = set(list_B)  print(set_A.intersection(set_B))  # True if there is any element same # False if there is no element same
+##Taking examples of two python lists.  ##Take examples of two lists.  list1 = [2,4,0,7,6] list2 = [1,0,9,7,6]  ##the statement for condition is.  check = any(element in list2 for element in list1)

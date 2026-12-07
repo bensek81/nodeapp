@@ -1,0 +1,2 @@
+__code-examples__python__split_string_into_array_every_n_characters_python__?
+string = '1234567890' n = 2	# every 2 characters split_string = [string[i:i+n] for i in range(0, len(string), n)] # split_string = ['12', '34', '56', '78', '90']

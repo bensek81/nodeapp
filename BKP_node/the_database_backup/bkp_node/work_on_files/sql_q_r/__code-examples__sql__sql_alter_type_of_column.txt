@@ -1,0 +1,5 @@
+__code-examples__sql__sql_alter_type_of_column__?
+ALTER TABLE table_name ALTER COLUMN column_name datatype;  -- Example ALTER TABLE product ALTER COLUMN description VARCHAR(250);
+ALTER TABLE table_name  ALTER COLUMN column_name new_data_type(size); 
+ALTER TABLE dbo.doc_exa  ADD column_b VARCHAR(20) NULL,  	column_c INT NULL ;
+ALTER TABLE TableName MODIFY COLUMN ColumnName DataType;

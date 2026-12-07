@@ -1,0 +1,5 @@
+__code-examples__python__how_to_sum_numbers_of_a_list_in_python_without_sum__?
+please subscribe my channel - https://bit.ly/2Me2CfB  # METHOD 1 (without using the sum function) :  def list_sum(list_name):      value = 0      for values in list_name:         value += values         print(value)                   # -------------------------------------------   # METHOD 2 (using the sum function) :  p = [1,5,3,4,6,7] p_sum = sum(p)
+# to sum all the numbers we use python's sum() function a = [4,5,89,5,33,2244,56] a_total = sum(a)
+sum of list element
+def int_list(grades):   #list is passed to the function     summ = 0      for n in grades:         summ += n         print summ 

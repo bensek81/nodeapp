@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_delete_images_older_than_x_days_from_docker_hub__?
+docker image prune -a --filter &quot;until=$(date +'%Y-%m-%dT%H:%M:%S' --date='-15 days')&quot;

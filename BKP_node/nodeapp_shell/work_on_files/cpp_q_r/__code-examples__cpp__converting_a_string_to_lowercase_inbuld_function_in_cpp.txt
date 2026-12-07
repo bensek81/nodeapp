@@ -1,0 +1,2 @@
+__code-examples__cpp__converting_a_string_to_lowercase_inbuld_function_in_cpp__?
+#include &lt;iostream&gt; #include &lt;algorithm&gt; using namespace std;  int main() { &nbsp; &nbsp;string my_str = &quot;Hello WORLD&quot;;  &nbsp; &nbsp;cout &lt;&lt; &quot;Main string: &quot; &lt;&lt; my_str &lt;&lt; endl; &nbsp; &nbsp;transform(my_str.begin(), my_str.end(), my_str.begin(), ::tolower);  &nbsp; &nbsp;cout &lt;&lt; &quot;Converted String: &quot; &lt;&lt; my_str; }

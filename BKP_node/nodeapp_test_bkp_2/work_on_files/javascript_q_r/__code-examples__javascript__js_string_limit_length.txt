@@ -1,0 +1,4 @@
+__code-examples__javascript__js_string_limit_length__?
+string.substring(0,lengthRequired+1);
+String.prototype.trimEllip = function (length) {   return this.length &gt; length ? this.substring(0, length) + &quot;...&quot; : this; }
+const getMaxLetter = (str) =&gt; {   let max = 0;   let maxChar = '';   str.split('').forEach((char) =&gt; {     if (str.split(char).length &gt; max) {       max = str.split(char).length - 1;       maxChar = char;     }   });   return `The max letter is : ${maxChar} and the max number of times it is seen is: ${max} times`; };

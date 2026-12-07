@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+$('input[name="name_of_your_radiobutton"]:checked').val();__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+By LOVE
+Here , name=Gender is the name attribute value of the radio button
+
+$("input[name='Gender']:checked").val()__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+var value = $('input[name="name_of_your_radiobutton"]:checked').val();__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+$('form input[type=radio]:checked').val();__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+$("input[name=mygroup][value=" + value + "]").prop('checked', true);__code-examples__javascript__frameworks__jquery__get_value_of_checked_radio_button_jquery__?
+if ($('input[name="radioName"]:checked', '#myForm').length) {
+	//Yes, it's checked!
+}

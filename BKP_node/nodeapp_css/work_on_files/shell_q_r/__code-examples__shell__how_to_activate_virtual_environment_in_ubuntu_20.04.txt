@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_activate_virtual_environment_in_ubuntu_20.04__?
+sudo apt-get install python3-venv   python3 -m venv .venv
+python3 -m venv .venv
+pip3 install virtualenv  Collecting virtualenv   Downloading https://files.pythonhosted.org/packages/f7/69/9a07/virtualenv-16.7.4-py2.py3-none-any.whl (3.3MB)     100% |████████████████████████████████| 3.3MB 448kB/s Installing collected packages: virtualenv Successfully installed virtualenv-20.0.14 

@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__nodejs__rest_api_with_mongodb_and_nodejs__?
+//using mongoose
+npm i mongoose
+
+const mongoose = require("mongoose");
+
+mongoose
+  .connect(
+    "your mongodb URI",
+    {
+      useNewUrlParser: true,
+      useCreateIndex: true,
+      useFindAndModify: false,
+      useUnifiedTopology: true,
+    }
+  )
+  .then(() => console.log("mongodb connected"))
+  .catch((err) => {
+    console.err(err.message);
+    process.exit(1);
+  });npm install express --save

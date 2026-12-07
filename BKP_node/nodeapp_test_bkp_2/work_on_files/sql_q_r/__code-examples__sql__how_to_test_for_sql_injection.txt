@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_test_for_sql_injection__?
+Blind Injection:  MySQL example: http://localhost/test.php?id=sleep(30) If this SQL statement is interpreted by the database then it will take 30 seconds for the page to load.  Error Messages: http://localhost/test.php?id='&quot;

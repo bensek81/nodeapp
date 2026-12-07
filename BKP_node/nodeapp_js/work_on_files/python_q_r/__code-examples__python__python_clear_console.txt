@@ -1,0 +1,7 @@
+__code-examples__python__python_clear_console__?
+import sys, os  os.system('cls') 
+Import os   os.system(&quot;clear&quot;) # Linux - OSX os.system(&quot;cls&quot;) # Windows
+print('\033[H\033[J', end='')
+import os  def clearConsole():     command = 'clear'     if os.name in ('nt', 'dos'):  # If Machine is running on Windows, use cls         command = 'cls'     os.system(command)  clearConsole() 
+import os  def clear():  # this function will clear the console     command = 'cls'  # cls is for windows     if os.name != 'nt':  # if it isnt windows it will use clear     	command = 'clear'     os.system(command)     return 0    # example usage: name = input('whats your name?') clear() print('your name is: ' + name)
+import sys  sys.stdout.flush()

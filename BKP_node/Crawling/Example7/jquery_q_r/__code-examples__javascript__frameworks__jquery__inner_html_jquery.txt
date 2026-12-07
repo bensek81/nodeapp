@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__inner_html_jquery__?
+$('#selector').text('Your text here');__code-examples__javascript__frameworks__jquery__inner_html_jquery__?
+var itemtoReplaceContentOf = $('#regTitle');
+itemtoReplaceContentOf.html('');
+newcontent.appendTo(itemtoReplaceContentOf);

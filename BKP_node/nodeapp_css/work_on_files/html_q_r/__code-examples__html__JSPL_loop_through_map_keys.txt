@@ -1,0 +1,2 @@
+__code-examples__html__JSPL_loop_through_map_keys__?
+&lt;c:forEach var=&quot;entry&quot; items=&quot;${myMap}&quot;&gt;   Key: &lt;c:out value=&quot;${entry.key}&quot;/&gt;   Value: &lt;c:out value=&quot;${entry.value}&quot;/&gt; &lt;/c:forEach&gt;

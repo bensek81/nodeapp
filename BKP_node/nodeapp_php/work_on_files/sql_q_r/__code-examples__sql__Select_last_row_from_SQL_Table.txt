@@ -1,0 +1,2 @@
+__code-examples__sql__Select_last_row_from_SQL_Table__?
+SELECT * FROM TableName WHERE id=(SELECT max(id) FROM TableName);

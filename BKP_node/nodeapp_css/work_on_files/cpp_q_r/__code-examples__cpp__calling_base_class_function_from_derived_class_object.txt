@@ -1,0 +1,2 @@
+__code-examples__cpp__calling_base_class_function_from_derived_class_object__?
+#include &lt;iostream&gt; #include &lt;string&gt;  using namespace std;  class Person{ public:     void introduce(){     cout &lt;&lt;&quot;hey from person&quot;&lt;&lt;endl;     } };  class Student : public Person{ public:     void introduce(){     cout &lt;&lt;&quot;hey from student&quot;&lt;&lt;endl;     } };  void whosThis(Person &amp;p){ p.introduce(); }  int main() {     Student anil;     anil.introduce();     whosThis(anil);     return 0; }   

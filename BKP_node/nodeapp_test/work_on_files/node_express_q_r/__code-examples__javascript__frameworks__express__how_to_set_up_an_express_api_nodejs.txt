@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__express__how_to_set_up_an_express_api_nodejs__?
+const express = require('express')
+
+const app = express() 
+
+app.get('/', (req, res, next) => {
+	res.json({
+      message: 'This is my JSON api'
+    });
+});
+
+app.listen(your-port-here, () => {
+	console.log(`listening on http://localhost:${the-port-goes-here}`)
+});
+
+/*
+WombleWoo7547 @ https://github.com/WombleWoo7547 https://replit.com/@WombleWoo7547
+*/

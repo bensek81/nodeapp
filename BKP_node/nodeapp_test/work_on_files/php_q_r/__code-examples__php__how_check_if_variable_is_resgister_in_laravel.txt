@@ -1,0 +1,2 @@
+__code-examples__php__how_check_if_variable_is_resgister_in_laravel__?
+        if(!isset($user_id)){             throw new \Exception('your message');         }

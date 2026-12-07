@@ -1,0 +1,2 @@
+__code-examples__cpp__print_binary_in_c__?
+#include &lt;iostream&gt; using namespace std; int main() {    long n, d, r, binary = 0;    n=10;    d = n;    int temp = 1;    while (n!=0) {       r = n%2;       n = n / 2;       binary = binary + r*temp;       temp = temp * 10;    }    printf(&quot;%ld&quot;, binary);    return 0; }

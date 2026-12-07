@@ -1,0 +1,6 @@
+__code-examples__python__how_to_add_button_in_tkinter__?
+from tkinter import * window = Tk()  def got_clicked():   print(&quot;I got clicked!&quot;)  my_button = Button(text=&quot;Click me&quot;, command=got_clicked) my_button.pack()  window.mainloop()
+import tkinter as tk       def write_slogan():     print(&quot;Tkinter is easy to use!&quot;)  root = tk.Tk() frame = tk.Frame(root) frame.pack()  button = tk.Button(frame,                     text=&quot;QUIT&quot;,                     fg=&quot;red&quot;,                    command=quit) button.pack(side=tk.LEFT) slogan = tk.Button(frame,                    text=&quot;Hello&quot;,                    command=write_slogan) slogan.pack(side=tk.LEFT)  root.mainloop() 
+from tkinter import *  wow = Tk()  def ree(hi):   print(hi)    w = Button ( master=wow, command=ree('hi'), text=&quot;hi&quot; )  Output:   Tkinter:     ______    [  hi  ] &lt;--- Button     ------      Shell:     hi &lt;--- on button pressed
+from tkinter import *   master = Tk()  #program you want the button to execute def closewindow():     exit()  #set up button button = Button(master, text=&quot;close window&quot;, command=closewindow)  button.pack()  mainloop() 
+import tkinter button1 = ttk.Button(self, text=&quot;anything&quot;, command=random command)         button1.pack()

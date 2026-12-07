@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_grep_lines_before_a_pattern__?
+cat abc.txt | grep -A 3 &quot;your_pattern&quot;  # will grep 3 lines after your pattern..

@@ -1,0 +1,4 @@
+__code-examples__shell__ERROR_1698_%2828000%29%3A_Access_denied_for_user_%27root%27%40%27localhost%27__?
+&gt;&gt;&gt; sudo mysql -u root -p  &gt;&gt;&gt; USE mysql;  &gt;&gt;&gt; UPDATE user SET plugin='mysql_native_password' WHERE User ='root';  &gt;&gt;&gt; FLUSH PRIVILEGES;  &gt;&gt;&gt; exit;  &gt;&gt;&gt; service mysql restart; 
+$ sudo mysql -u root # I had to use &quot;sudo&quot; since is new installation  mysql&gt; USE mysql; mysql&gt; UPDATE user SET plugin='mysql_native_password' WHERE User='root'; mysql&gt; FLUSH PRIVILEGES; mysql&gt; exit;  $ service mysql restart
+SET PASSWORD FOR 'bob'@localhost = PASSWORD(&quot;&quot;); 

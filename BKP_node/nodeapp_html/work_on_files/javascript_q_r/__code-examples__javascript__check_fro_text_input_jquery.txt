@@ -1,0 +1,2 @@
+__code-examples__javascript__check_fro_text_input_jquery__?
+$('#apply-form input').blur(function() {     if( !$(this).val() ) {           $(this).parents('p').addClass('warning');     } }); 

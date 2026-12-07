@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_array_from_number_length__?
+//here is how to get an array from the length of a number // for example you want to get [1,2,3,4,5] from the integer 5.  let arr = [] let i = 5 for (let j = 0 ; j &lt; i + 1 ; j++ ) {     arr.push(j)     }

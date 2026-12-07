@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__change_value_of_drop_down_using_jquery__?
+$('select[name^="salesrep"] option[value="Bruce Jones"]').attr("selected","selected");__code-examples__javascript__frameworks__jquery__change_value_of_drop_down_using_jquery__?
+$("#comboboxid").val(yourvalue).trigger("chosen:updated");
+__code-examples__javascript__frameworks__jquery__change_value_of_drop_down_using_jquery__?
+$('#ddlID').val('New_OptionValue').change()__code-examples__javascript__frameworks__jquery__change_value_of_drop_down_using_jquery__?
+$("#mySelectElementID").val("my_new_value"); //change selected option/value with jQuery

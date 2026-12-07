@@ -1,0 +1,2 @@
+__code-examples__cpp__rectangle_pattern_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main() {     int col, row;     int i,j;      cout&lt;&lt; &quot;Enter number of rows and columns: &quot;;     cin &gt;&gt; row &gt;&gt; col;      for (i=1; i &lt;=row; i++){         for (j=1; j&lt;=col; j++){             cout &lt;&lt; &quot;*&quot;;         }         cout &lt;&lt; &quot;\n&quot;;     }       return 0; }

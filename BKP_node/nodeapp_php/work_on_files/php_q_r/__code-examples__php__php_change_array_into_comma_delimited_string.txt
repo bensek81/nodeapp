@@ -1,0 +1,3 @@
+__code-examples__php__php_change_array_into_comma_delimited_string__?
+$arr = array ( 0 =&gt; &quot;lorem&quot;, 1 =&gt; &quot;ipsum&quot;, 2 =&gt; &quot;dolor&quot;);  $str = implode (&quot;, &quot;, $arr);
+ $tags = implode(', ', array('tag1','tag2','tag3','tag4'));

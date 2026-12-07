@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__radiojquery__?
+$(function($){
+    $('#debug').click(function(e){
+        console.log($('input[name=boisson]:checked').val());
+    });
+});

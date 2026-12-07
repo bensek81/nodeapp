@@ -1,0 +1,2 @@
+__code-examples__css__import_global_variables_scss_angular__?
+/*in the src/_variables file:*/ $primary-color: blue;  /*in the component you want to use the variable:*/  @use 'src/variables' as c;  .container-fluid {   text-align: center;   background-color: c.$primary-color; }

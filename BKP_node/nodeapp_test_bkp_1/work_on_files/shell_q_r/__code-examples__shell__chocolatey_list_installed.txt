@@ -1,0 +1,3 @@
+__code-examples__shell__chocolatey_list_installed__?
+choco list --local-only 
+Some packages are installed under ChocolateyInstall\lib, others  - especially packages that are based on Windows installers (.msi files)  - install to the default path of the original installer (which is most likely within Program Files).

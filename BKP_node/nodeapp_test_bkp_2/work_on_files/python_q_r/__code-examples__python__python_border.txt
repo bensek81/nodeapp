@@ -1,0 +1,2 @@
+__code-examples__python__python_border__?
+from tkinter import * root = Tk()  example = Label(root, Text=&quot;Hello World!&quot;, borderwidth=&quot;2&quot;, relief=&quot;groove&quot;) # Releif is the effect what goes with the border. #&quot; flat&quot;, &quot;raised&quot;, &quot;sunken&quot;, &quot;ridge&quot;, &quot;solid&quot; are relief commands too.  root.mainloop()

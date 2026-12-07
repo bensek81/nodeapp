@@ -1,0 +1,2 @@
+__code-examples__css__how_to_put_text_at_the_bottom_of_the_page_in_html__?
+/* You must use CSS to place text at the bottom of a page. */ /* To place text on a fixed position on the document: */ /* &lt;p id=&quot;my_element&quot;&gt;&lt;/p&gt;*/  #my_element { 	position: fixed;   	bottom: 0;      	/* Align in the center of the page too */   	left: 50%;   	transform: translate(-50%, 0);      	margin-bottom: 2%; /* Add some space before the border */ }

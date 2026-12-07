@@ -1,0 +1,2 @@
+__code-examples__cpp__std%3A%3Ais_standard_layout__?
+// note: applied recursively to all members bool is_pod(T) { return is_standard_layout(T) &amp;&amp; is_trivial(T); } 

@@ -1,0 +1,4 @@
+__code-examples__php__if_user_logged_in_wordpress__?
+if ( is_user_logged_in() ) {    // your code for logged in user  } else {    // your code for logged out user  }
+&lt;?php  if ( is_user_logged_in() ) {   echo 'Welcome, logged in user. &lt;a href=&quot;'.wp_logout_url().'&quot;&gt;Click here to logout&lt;/a&gt;.'; }else{   echo 'Please login by &lt;a href=&quot;'.wp_login_url().'&quot;&gt;clicking here&lt;/a&gt;.' }
+&lt;?php add_action('admin_init', 'wpse74389_check_username'); function wpse74389_check_username() {     $user = wp_get_current_user();      if($user &amp;&amp; isset($user-&gt;user_login) &amp;&amp; 'username_to_check' == $user-&gt;user_login) {         // do stuff     } } 

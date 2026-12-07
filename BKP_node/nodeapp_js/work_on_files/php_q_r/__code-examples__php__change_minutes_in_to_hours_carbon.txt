@@ -1,0 +1,2 @@
+__code-examples__php__change_minutes_in_to_hours_carbon__?
+You can use: ---------------- $minutes = 1510; $hours = intdiv($minutes, 60).':'. ($minutes % 60); !!! This only works with php &gt;= v7.xx  Previous answer: ------------------- $minutes = 1510; $hours = floor($minutes / 60).':'.($minutes - floor($minutes / 60) * 60);

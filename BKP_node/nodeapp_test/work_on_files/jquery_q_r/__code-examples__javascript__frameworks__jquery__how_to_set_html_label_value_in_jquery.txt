@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_html_label_value_in_jquery__?
+// change label value
+$("#labelName").text($value);
+
+// display label html
+$("#labelName").text('<font class="red"> * </font> label');
+// reset combobox value
+var html_options = "<option value=''>" + $('#eform_id').find("option").first().text() + "</option>";
+$('#eform_id').html(html_options);
+$('#eform_id').selectpicker('refresh');
+
+__code-examples__javascript__frameworks__jquery__how_to_set_html_label_value_in_jquery__?
+$('#lblName').text('New Text');

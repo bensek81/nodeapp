@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__express__how_express_serve_public_folder__?
+// projectDirectory/src/index.js
+const path = require('path')
+const publicDirectoryPath = path.join(__dirname, '../public')
+app.use(express.static(publicDirectoryPath))
+
+// projectDirectory/public -> create index.html
+// localhost:3000/index.html -> Here you go..
+
+app.use('/', express.static('public'));

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_cancel_ajax_request_on_click__?
+var xhr = $.ajax({
+    type: "POST",
+    url: "some.php",
+    data: "name=John&location=Boston",
+    success: function(msg){
+       alert( "Data Saved: " + msg );
+    }
+});
+
+//kill the request
+xhr.abort()

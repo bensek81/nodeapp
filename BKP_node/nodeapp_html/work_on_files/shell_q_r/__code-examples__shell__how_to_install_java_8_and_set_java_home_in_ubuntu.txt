@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_install_java_8_and_set_java_home_in_ubuntu__?
+#Update repo sudo apt update  # Install java 8 from ubuntu repo sudo apt install openjdk-8-jdk -y  #Set JAVA_HOME Path ls /usr/lib/jvm/java-8-openjdk-amd64/  export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64  echo $JAVA_HOME    #Add JAVA bin directory to the PATH variable  export PATH=$PATH:$JAVA_HOME/bin  echo $PATH  java -version
+sudo apt install openjdk-8-jdk

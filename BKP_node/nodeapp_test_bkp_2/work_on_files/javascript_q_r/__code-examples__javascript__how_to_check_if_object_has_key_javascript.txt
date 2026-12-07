@@ -1,0 +1,6 @@
+__code-examples__javascript__how_to_check_if_object_has_key_javascript__?
+myObj.hasOwnProperty('key') // it checks object for particular key and not on prototype   
+if('key' in object)
+if ('key' in myObj)
+&quot;key&quot; in obj // true, regardless of the actual value
+Object.prototype.hasOwnProperty()

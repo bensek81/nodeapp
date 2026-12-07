@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_bind_port__?
+s = socket(AF_INET, SOCK_STREAM, 0); /* ... */  memset(&amp;client_addr, 0, sizeof(client_addr)); client_addr.sin_family = AF_INET; client_addr.sin_port = htons(22222);  if (bind(s, (struct sockaddr *) &amp;client_addr, sizeof(client_addr)) &lt; 0) {     perror(&quot;bind&quot;);     exit(1); }  connect(s, (struct sockaddr *) &amp;server_addr, sizeof(server_addr)); 

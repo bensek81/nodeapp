@@ -1,0 +1,2 @@
+__code-examples__javascript__react_how_to_remove_commas_from_a_string__?
+var stringWithCommas = 'a,b,c,d'; var stringWithoutCommas = stringWithCommas.replace(/,/g, ''); console.log(stringWithoutCommas);

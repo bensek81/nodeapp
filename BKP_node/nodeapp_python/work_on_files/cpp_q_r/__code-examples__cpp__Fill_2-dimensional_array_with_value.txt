@@ -1,0 +1,2 @@
+__code-examples__cpp__Fill_2-dimensional_array_with_value__?
+int a[100000][100000]; std::fill((int*)a,(int*)a+sizeof(a)/sizeof(int),0); 

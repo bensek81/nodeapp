@@ -1,0 +1,5 @@
+__code-examples__php__join_table_laravel_count__?
+DB::table('users')             -&gt;join('contacts', 'users.id', '=', 'contacts.user_id')             -&gt;join('orders', 'users.id', '=', 'orders.user_id')             -&gt;select('users.id', 'contacts.phone', 'orders.price')             -&gt;get();
+$areas = Area::select('areas.*', DB::raw('count(area_id) as connections')) 	-&gt;leftJoin('object_areas', 'object_areas.area_id', '=', 'areas.id') 	-&gt;groupBy('areas.id') 	-&gt;get();
+DB::table('users')         -&gt;join('contacts', function($join)         {             $join-&gt;on('users.id', '=', 'contacts.user_id')-&gt;orOn(...);         })         -&gt;get();
+DB::table('users')         -&gt;leftJoin('posts', 'users.id', '=', 'posts.user_id')         -&gt;get();

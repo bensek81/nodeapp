@@ -1,0 +1,2 @@
+__code-examples__sql__joomla_execute_raw_sql__?
+$db = JFactory::getDbo(); $sql = &quot;UPDATE TableB SET TableB.value = (SELECT TableA.value FROM TableA WHERE TableA.name = TableB.name); $db-&gt;setQuery($sql); $db-&gt;execute(); $result = $db-&gt;loadObjectList(); print_r($result);

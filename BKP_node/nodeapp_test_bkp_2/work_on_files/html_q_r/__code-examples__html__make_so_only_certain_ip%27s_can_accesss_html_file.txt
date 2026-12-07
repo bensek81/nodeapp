@@ -1,0 +1,2 @@
+__code-examples__html__make_so_only_certain_ip%27s_can_accesss_html_file__?
+# ALLOW ONLY MULTIPLE IPs &lt;Limit GET POST PUT&gt;  Order Deny,Allow  Deny from all  Allow from 123.456.789  Allow from 456.789.123  Allow from 789.123.456 &lt;/Limit&gt; ErrorDocument 403 path/custom-message.html &lt;Files path/custom-message.html&gt;  Order Allow,Deny  Allow from all &lt;/Files&gt;

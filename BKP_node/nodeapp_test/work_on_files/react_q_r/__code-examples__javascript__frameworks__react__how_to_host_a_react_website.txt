@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__how_to_host_a_react_website__?
+I use webpack to bundle my react app. So at the end react app will be:
+
+one bundle (rarely more if you use dynamic bundle loading - probably not), that is just a javascript file
+your index.html that includes this file at the end of body
+and your .css that you can set in principle in one file (or separate folder with several files) and include at the top of your index.html
+Regarding .css there are several better ways how to include, but you can likely start with simple setup as mentioned above.
+
+So you just put these 3 things on your server, and your app is available at index.html.
+
+P.S. Don't know what is Ipage, and haven't worked with create-react-app.__code-examples__javascript__frameworks__react__how_to_host_a_react_website__?
+npm i --global yarn

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_set_landscape_in_android_studio__?
+in the manifest, set as attribute of the node activity the code below: android:screenOrientation=&quot;landscape&quot;  Also, in you MainActivity Class, inside the onCreate method, after the super call type: setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);

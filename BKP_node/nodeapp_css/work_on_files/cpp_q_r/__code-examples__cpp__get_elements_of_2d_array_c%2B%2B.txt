@@ -1,0 +1,3 @@
+__code-examples__cpp__get_elements_of_2d_array_c%2B%2B__?
+#include &lt;array&gt; 2 #include &lt;iostream&gt; 3 4 using namespace std; 5 6 //remember const! 7 const int ROWS = 2; 8 const int COLS = 3; 9 10 void printMatrix(array&lt;array&lt;int, COLS&gt;, ROWS&gt; matrix){ 11 //for each row 12 for (int row = 0; row &lt; matrix.size(); ++row){ 13 //for each element in the current row 14 for (int col = 0; col &lt; matrix[row].size(); ++col){ 15 cout &lt;&lt; matrix[row][col] &lt;&lt; ' '; 16 } 17 cout &lt;&lt; endl; 18 } 19 }
+void printMatrix(array&lt;array&lt;int, COLS&gt;, ROWS&gt; matrix){ for (auto row : matrix){ //auto infers that row is of type array&lt;int, COLS&gt; for (auto element : row){ cout &lt;&lt; element &lt;&lt; ' '; } cout &lt;&lt; endl; }

@@ -1,0 +1,6 @@
+__code-examples__python__static_class_python__?
+#To create a static method, just add &quot;@staticmethod&quot; before defining it.  &gt;&gt;&gt;class Calculator:     # create static method     @staticmethod     def multiplyNums(x, y):         return x * y  &gt;&gt;&gt;print('Product:', Calculator.multiplyNums(15, 110)) Product:1650
+&gt;&gt;&gt; class MyClass: ...     i = 3 ... &gt;&gt;&gt; MyClass.i 3 
+# Instance Method Example in Python  class Student:          def __init__(self, a, b):         self.a = a         self.b = b           def avg(self):         return (self.a + self.b) / 2  s1 = Student(10, 20) print( s1.avg() )
+import os clear = lambda: os.system('cls')
+class Example:   staticVariable = 5    print(Example.staticVariable)  # Prints '5'  instance = Example() print(instance.staticVariable)  # Prints '5'  instance.staticVaraible = 6 print(instance.staticVariabel)  # Prints '6' print(Example.staticVariable)  # Prints '5'  Example.staticVariable = 7 print(Example.staticVariable)  # Prints '7'

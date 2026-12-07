@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__assign_input_text_value_jquery__?
+    $("button").click(function(){
+  $("input:text").val("Glenn Quagmire");
+ })__code-examples__javascript__frameworks__jquery__assign_input_text_value_jquery__?
+$("button").click(function(){
+  $("input:text").val("Glenn Quagmire");
+});__code-examples__javascript__frameworks__jquery__assign_input_text_value_jquery__?
+   <?= $this->Form->input('number_six', array(
+     'label' => false,
+     'class' => 'form-control number_six',
+     'maxlength' => "1" ,
+     'oninput' => "this.value=this.value.replace(/[^0-9]/g,'');"
+   ));?>
+
+$(".number_six").val("");

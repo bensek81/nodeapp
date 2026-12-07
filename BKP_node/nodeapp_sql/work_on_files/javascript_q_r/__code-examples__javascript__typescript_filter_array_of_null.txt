@@ -1,0 +1,2 @@
+__code-examples__javascript__typescript_filter_array_of_null__?
+function notEmpty&lt;TValue&gt;(value: TValue | null | undefined): value is TValue {     return value !== null &amp;&amp; value !== undefined; }  const array: (string | null)[] = ['foo', 'bar', null, 'zoo', null]; const filteredArray: string[] = array.filter(notEmpty);

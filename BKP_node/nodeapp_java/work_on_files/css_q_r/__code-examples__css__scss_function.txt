@@ -1,0 +1,2 @@
+__code-examples__css__scss_function__?
+/* How to declare a function: */ @function some-func($param) {     @return (100/$param); }  /* How to use a function: */ .col-6 { font-size: some-func(5);}  /* The above is the same as: */ .col-6 { font-size: 20; }

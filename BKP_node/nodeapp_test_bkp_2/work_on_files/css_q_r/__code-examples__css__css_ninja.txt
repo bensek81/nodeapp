@@ -1,0 +1,2 @@
+__code-examples__css__css_ninja__?
+function parseProtocol(url) {   const parsedURL = /^(\w+)\:\/\/([^\/]+)\/(.*)$/.exec(url);   if (!parsedURL) {     return false;   }   console.log(parsedURL);   // [&quot;https://developer.mozilla.org/en-US/docs/Web/JavaScript&quot;,       &quot;https&quot;, &quot;developer.mozilla.org&quot;, &quot;en-US/docs/Web/JavaScript&quot;]    const [, protocol, fullhost, fullpath] = parsedURL;   return protocol; }  console.log(parseProtocol('https://developer.mozilla.org/en-US/docs/Web/JavaScript')); // &quot;https&quot; 

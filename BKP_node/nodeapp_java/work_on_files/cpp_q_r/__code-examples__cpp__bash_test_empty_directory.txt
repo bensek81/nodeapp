@@ -1,0 +1,2 @@
+__code-examples__cpp__bash_test_empty_directory__?
+#!/bin/bash  DIR=&quot;/empty_dir&quot;  # look for empty dir  if [ &quot;$(ls -A $DIR)&quot; ]; then      echo &quot;Take action $DIR is not Empty&quot; else     echo &quot;$DIR is Empty&quot; fi 

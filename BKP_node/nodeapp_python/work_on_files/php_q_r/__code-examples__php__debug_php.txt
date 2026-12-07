@@ -1,0 +1,5 @@
+__code-examples__php__debug_php__?
+phpinfo();
+ini_set('display_errors', 'On'); error_reporting(E_ALL);
+&lt;?php $myVar = &quot;hello world!&quot;;  var_dump($myVar); print_r($myVar);  $allVars = get_defined_vars(); print_r($allVars); debug_zval_dump($allVars);  function sayHello($hello) {     echo $hello;     debug_print_backtrace(); }  sayHello($myVar); ?&gt;
+// ------ string ------- // use echo, exit for output $a = 123 echo ($a); exit;   // ------ array ------- $array = array( 	1 =&gt; 'apple',   	2 =&gt; 'banana', )  // Method 1 echo &quot;&lt;pre&gt;&quot;; print_r($array); echo &quot;&lt;/pre&gt;&quot;;  // Method 2  echo &quot;&lt;pre&gt;&quot;; var_dump($array); echo &quot;&lt;/pre&gt;&quot;;  // Method 3 (no need exit) beacause of dd is already exit dd($array)    // Method 4 (cakephp) pr ($array);   // ------ json ------- $json = {&quot;a&quot;:&quot;123&quot;}  pr (json_encode($json)); exit;  print_r (json_encode($json)); exit;

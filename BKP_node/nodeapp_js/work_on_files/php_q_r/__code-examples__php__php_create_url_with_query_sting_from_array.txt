@@ -1,0 +1,2 @@
+__code-examples__php__php_create_url_with_query_sting_from_array__?
+ &lt;?php $data&nbsp;=&nbsp;array( &nbsp;&nbsp;&nbsp;&nbsp;'foo'&nbsp;=&gt;&nbsp;'bar', &nbsp;&nbsp;&nbsp;&nbsp;'baz'&nbsp;=&gt;&nbsp;'boom', &nbsp;&nbsp;&nbsp;&nbsp;'cow'&nbsp;=&gt;&nbsp;'milk', &nbsp;&nbsp;&nbsp;&nbsp;'php'&nbsp;=&gt;&nbsp;'hypertext&nbsp;processor' );  echo&nbsp;http_build_query($data)&nbsp;.&nbsp;&quot;\n&quot;; echo&nbsp;http_build_query($data,&nbsp;'',&nbsp;'&amp;');  ?&gt;  

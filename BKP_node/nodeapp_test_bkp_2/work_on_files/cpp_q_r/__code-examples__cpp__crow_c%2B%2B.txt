@@ -1,0 +1,2 @@
+__code-examples__cpp__crow_c%2B%2B__?
+#include &quot;crow.h&quot;  int main() {     crow::SimpleApp app;      CROW_ROUTE(app, &quot;/&quot;)([](){         return &quot;Hello world&quot;;     });      app.port(18080).multithreaded().run(); }

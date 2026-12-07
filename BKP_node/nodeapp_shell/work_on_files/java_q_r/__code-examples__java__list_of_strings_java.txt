@@ -1,0 +1,7 @@
+__code-examples__java__list_of_strings_java__?
+String string = list.stream().map(Object::toString).collect(Collectors.joining(&quot;&quot;));
+List&lt;MyType&gt; myList = new ArrayList&lt;MyType&gt;(); 
+List&lt;MyType&gt; myList = new ArrayList&lt;&gt;();
+String[] list = data.split(&quot;,&quot;);
+//Creating arraylist example  ArrayList&lt;String&gt; list = new ArrayList&lt;String&gt;();     //Adding objects in arraylist  list.add(&quot;Mango&quot;);     list.add(&quot;Banana&quot;);     //Change the element (index,&quot;new value&quot;) list.set(1,&quot;Dates&quot;);   //Return the 2nd element, because index starts from 0 System.out.println(&quot;Returning element: &quot; + list.get(1)); 
+ArrayList&lt;String&gt; list=new ArrayList&lt;String&gt;();//Creating arraylist           list.add(&quot;Mango&quot;);//Adding object in arraylist           list.add(&quot;Apple&quot;);           list.add(&quot;Banana&quot;);           list.add(&quot;Grapes&quot;);           //Printing the arraylist object          System.out.println(list);  

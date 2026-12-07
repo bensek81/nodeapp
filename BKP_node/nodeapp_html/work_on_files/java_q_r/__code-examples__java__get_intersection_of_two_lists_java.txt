@@ -1,0 +1,2 @@
+__code-examples__java__get_intersection_of_two_lists_java__?
+Set&lt;String&gt; result = list.stream()  .distinct()  .filter(otherList::contains)  .collect(Collectors.toSet()); Set&lt;String&gt; commonElements = new HashSet(Arrays.asList(&quot;red&quot;, &quot;green&quot;)); Assert.assertEquals(commonElements, result);

@@ -1,0 +1,4 @@
+__code-examples__html__how_to_upload_image_in_html__?
+&lt;form action=&quot;/action_page.php&quot;&gt;   &lt;label for=&quot;img&quot;&gt;Select image:&lt;/label&gt;   &lt;input type=&quot;file&quot; id=&quot;img&quot; name=&quot;img&quot; accept=&quot;image/*&quot;&gt;   &lt;input type=&quot;submit&quot;&gt; &lt;/form&gt;
+&lt;input type=&quot;file&quot; accept=&quot;image/*&quot; /&gt;
+&lt;form action=&quot;http://jkorpela.fi/cgi-bin/echo.cgi&quot; enctype=&quot;multipart/form-data&quot; method=&quot;post&quot;&gt; &lt;p&gt; Type some text (if you like):&lt;br&gt; &lt;input type=&quot;text&quot; name=&quot;textline&quot; size=&quot;30&quot;&gt; &lt;/p&gt; &lt;p&gt; Please specify a file, or a set of files:&lt;br&gt; &lt;input type=&quot;file&quot; name=&quot;datafile&quot; size=&quot;40&quot;&gt; &lt;/p&gt; &lt;div&gt; &lt;input type=&quot;submit&quot; value=&quot;Send&quot;&gt; &lt;/div&gt; &lt;/form&gt;

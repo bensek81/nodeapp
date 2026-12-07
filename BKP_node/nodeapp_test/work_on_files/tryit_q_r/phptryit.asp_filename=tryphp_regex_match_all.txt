@@ -1,0 +1,13 @@
+phptryit.asp?filename=tryphp_regex_match_all__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+$str = "The rain in SPAIN falls mainly on the plains.";
+$pattern = "/ain/i";
+echo preg_match_all($pattern, $str);
+?>
+
+</body>
+</html>

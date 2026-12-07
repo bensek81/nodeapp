@@ -1,0 +1,2 @@
+__code-examples__java__string_pool_in_java__?
+String uses a special memory location to reuse of String objects called String Constant Pool. String objects created without the use of new keyword are stored in the String Constant Pool part of the heap. It doesn't create the same string object if there is already string constant in the pool.   String str = new String(&quot;&quot;); String str2 = &quot;&quot;;  Str goes to heap memory str2 goes to string pool location  They both immutable and they save in different  memory location. 

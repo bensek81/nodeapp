@@ -1,0 +1,2 @@
+__code-examples__python__how_to_use_datetime_to_tell_your_age_in_python__?
+today_date = datetime.datetime.now() dob = datetime.datetime(1982, 5, 20) print(today_date - dob)

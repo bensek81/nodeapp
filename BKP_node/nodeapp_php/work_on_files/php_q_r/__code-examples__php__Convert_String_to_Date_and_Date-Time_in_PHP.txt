@@ -1,0 +1,6 @@
+__code-examples__php__Convert_String_to_Date_and_Date-Time_in_PHP__?
+$time = strtotime('10/16/2003');  $newformat = date('Y-m-d',$time);  echo $newformat; // 2003-10-16 
+$s = '06/10/2011 19:00:02';$date = strtotime($s);echo date('d/M/Y H:i:s', $date);&nbsp;The above one is the one of the example of converting a string to date.&nbsp;echo $s -&gt;format('Y-m-d');&nbsp;The above one is another method 
+phpCopyecho $dateNew = DateTime::createFromFormat('m-d-Y', '03-08-2020')-&gt;format('Y/m/d'); //output: 2020/03/08 
+phpCopy$oldDate = strtotime('03/08/2020');  $newDate = date('Y-m-d',$time);  echo $newDate; //output: 2020-03-08 
+phpCopyecho $dateNew = date_create_from_format(&quot;m-d-Y&quot;, &quot;03-08-2020&quot;)-&gt;format(&quot;Y-m-d&quot;); //output: 2020/03/08 

@@ -1,0 +1,2 @@
+__code-examples__html__ionic_ngfor_object__?
+//in the Component pass Object to template:  Object = Object; // then in the template:  &lt;div *ngFor=&quot;let key of Object.keys(objs)&quot;&gt;    my key: {{key}}    my object {{objs[key] | json}} &lt;!-- hier I could use ngFor again with Object.keys(objs[key]) --&gt; &lt;/div&gt; 

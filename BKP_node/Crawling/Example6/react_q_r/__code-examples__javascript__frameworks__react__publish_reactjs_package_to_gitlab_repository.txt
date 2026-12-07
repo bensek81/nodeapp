@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__publish_reactjs_package_to_gitlab_repository__?
+image: node:latest
+
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  script:
+    - echo "//${CI_SERVER_HOST}/api/v4/projects/${CI_PROJECT_ID}/packages/npm/:_authToken=${CI_JOB_TOKEN}">.npmrc
+    - npm publish
+    

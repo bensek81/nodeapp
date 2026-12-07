@@ -1,0 +1,4 @@
+__code-examples__python__dictionary_from_two_columns_pandas__?
+pd.Series(df.A.values,index=df.B).to_dict()
+In [9]: pd.Series(df.Letter.values,index=df.Position).to_dict() Out[9]: {1: 'a', 2: 'b', 3: 'c', 4: 'd', 5: 'e'} 
+In [6]: df = pd.DataFrame(randint(0,10,10000).reshape(5000,2),columns=list('AB'))  In [7]: %timeit dict(zip(df.A,df.B)) 1000 loops, best of 3: 1.27 ms per loop  In [8]: %timeit pd.Series(df.A.values,index=df.B).to_dict() 1000 loops, best of 3: 987 us per loop

@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__hr_react__?
+const ColoredLine = ({ color }) => (
+    <hr
+        style={{
+            color: color,
+            backgroundColor: color,
+            height: 5
+        }}
+    />
+);__code-examples__javascript__frameworks__react__hr_react__?
+<hr  style={{
+    color: '#000000',
+    backgroundColor: '#000000',
+    height: .5,
+    borderColor : '#000000'
+}}/>

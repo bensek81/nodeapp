@@ -1,0 +1,5 @@
+__code-examples__php__return_view_with_variable_laravel__?
+$html = view('users.edit', compact('user'))-&gt;render(); 
+return View::make('blog')-&gt;with('posts', $posts);
+Route::get(&quot;/page&quot;, function(){    return View::make(&quot;dir.page&quot;); });
+Route::get('/', function () {     return view('greeting', ['name' =&gt; 'James']); });

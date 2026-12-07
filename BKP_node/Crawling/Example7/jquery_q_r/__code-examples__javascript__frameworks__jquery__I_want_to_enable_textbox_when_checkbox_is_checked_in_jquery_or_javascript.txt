@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__I_want_to_enable_textbox_when_checkbox_is_checked_in_jquery_or_javascript__?
+function cash(cash) {
+  if ($(cash).is(':checked')) {
+    $('#cashAmount').attr("disabled", false);
+  } else {
+    alert("checkbox is not checked");
+  }
+}
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<div class="col-md-12 field-option">
+  <strong>Cash</strong> <input type="checkbox" name="cash" id="cash" onclick="cash(this)">
+</div>
+<div class="col-md-6 col-sm-6 custom_field">
+  <!-- custom_field -->
+  <span><strong>Amount <i>*</i></strong></span>
+  <input type="text" name="cashAmount" id="cashAmount" class="form-control" disabled>
+</div>

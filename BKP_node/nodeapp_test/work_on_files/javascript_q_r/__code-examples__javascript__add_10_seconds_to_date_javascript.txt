@@ -1,0 +1,3 @@
+__code-examples__javascript__add_10_seconds_to_date_javascript__?
+var d; d = new Date('2014-01-01 10:11:55'); alert(d.getMinutes() + ':' + d.getSeconds()); //11:55 d.setSeconds(d.getSeconds() + 10); alert(d.getMinutes() + ':0' + d.getSeconds()); //12:05
+&lt;html&gt; &lt;/html&gt;

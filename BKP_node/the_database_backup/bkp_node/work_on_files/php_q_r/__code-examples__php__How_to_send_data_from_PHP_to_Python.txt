@@ -1,0 +1,2 @@
+__code-examples__php__How_to_send_data_from_PHP_to_Python__?
+$response = shell_exec(&quot;python3 script.py&quot; . escapeshellarg(json_encode($data)));

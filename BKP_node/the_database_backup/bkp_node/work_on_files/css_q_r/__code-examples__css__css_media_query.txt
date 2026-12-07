@@ -1,0 +1,7 @@
+__code-examples__css__css_media_query__?
+@media only screen and (max-width: 1200px){     /*Tablets [601px -&gt; 1200px]*/ } @media only screen and (max-width: 600px){ 	/*Big smartphones [426px -&gt; 600px]*/ } @media only screen and (max-width: 425px){ 	/*Small smartphones [325px -&gt; 425px]*/ }
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+/* BOOSTRAP MEDIA BREAKPOINTS */ /* Small devices (landscape phones, 576px and up) */ @media (min-width: 576px) {     .selector {   	background-color:#f00;   } } /* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */ @media (min-width: 768px) {} /* Large devices (desktops, 992px and up) */ @media (min-width: 992px) {} /* Extra large devices (large desktops, 1200px and up) */ @media (min-width: 1200px) {}
+// Example media query syntax @media only screen and (min-width: 768px) {   .my-example-class {     padding: 50px;   } }  // Best Practice // keep default style for smallest screen size (portrait mobile, below 576px) // and then proceed in assending order with media query like below  // Small devices (landscape phones, 576px and up) @media (min-width: 576px) { ... }  // Medium devices (tablets, 768px and up) @media (min-width: 768px) { ... }  // Large devices (desktops, 992px and up) @media (min-width: 992px) { ... }  // so on ...
+@media only screen and (max-width: 768px) { }
+@media only screen and (min-device-width: 900px) and (max-device-width: 1200px) {   /* insert styles here */ }

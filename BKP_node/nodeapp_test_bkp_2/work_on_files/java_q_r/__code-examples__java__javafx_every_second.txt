@@ -1,0 +1,2 @@
+__code-examples__java__javafx_every_second__?
+Timeline timeline = new Timeline(new KeyFrame(Duration.seconds(1), ev -&gt; {     //what you want to do })); timeline.setCycleCount(1);//do it x times timeline.setCycleCount(Animation.INDEFINITE);//or indefinitely  //play: timeline.play(); //pause: timeline.pause(); //stop: timeline.stop();

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__jquery_preload_images__?
+//preloading Images with jQuery
+function preloadImages(images) {
+    $(images).each(function(){
+        $('<img/>')[0].src = this;
+    });
+}
+
+preloadImages([
+    'images/image1.png',
+    'images/image2.png'
+]);__code-examples__javascript__frameworks__jquery__jquery_preload_images__?
+// Image proeloading with jQuery
+$.fn.preload = function() {
+    this.each(function(){
+        $('<img/>')[0].src = this;
+    });
+}
+
+// Usage:
+
+$(['img1.jpg','img2.jpg','img3.jpg']).preload();

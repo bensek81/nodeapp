@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_intl_collator__?
+console.log(['b', 'a', 'z', '&auml;'].sort(new Intl.Collator('de').compare)); console.log(['b', 'a', 'z', '&auml;'].sort(new Intl.Collator('sv').compare));  // ['a', '&auml;', 'b', 'z'] // ['a', 'b', 'z', '&auml;']

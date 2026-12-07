@@ -1,0 +1,2 @@
+__code-examples__html__c%23_get_url_html__?
+using System.Net;  using (WebClient web1 = new WebClient()) 	string data = web1.DownloadString(&quot;URL&quot;); 	Console.WriteLine(data); }

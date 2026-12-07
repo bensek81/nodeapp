@@ -1,0 +1,2 @@
+__code-examples__java__spring_boot_save_file_to_static_folder__?
+String fileLocation = new File(&quot;src\\main\\resources\\static\\uploads&quot;).getAbsolutePath() + &quot;\\&quot; + fileName;  		FileOutputStream output = new FileOutputStream(fileLocation);  		output.write(imagem.getBytes());  		output.close();

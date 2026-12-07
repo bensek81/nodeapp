@@ -1,0 +1,2 @@
+__code-examples__cpp__2d_stl_array__?
+/* std::array is 1-dimensional, there is no such thing as a 2-dimensional std::array. You would simply have to use an inner std::array as the element type of an outer  std::array, eg: */ #include &lt;iostream&gt; #include &lt;array&gt;  int main(){   std::array&lt;std::array&lt;int,5&gt;,4&gt; myarray;   for (int i=0; i&lt;5; i++){     for (int j=0; j&lt;10; j++){       myarray[i].at(j) = j+1;         }   } } 

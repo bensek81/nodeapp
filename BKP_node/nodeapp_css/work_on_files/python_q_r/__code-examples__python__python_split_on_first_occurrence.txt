@@ -1,0 +1,2 @@
+__code-examples__python__python_split_on_first_occurrence__?
+str.split([sep[, maxsplit]]) s = &quot;123mango abcd mango kiwi peach&quot; s.split(&quot;mango&quot;, 1) ['123', ' abcd mango kiwi peach'] &gt;&gt;&gt; s.split(&quot;mango&quot;, 1)[1] ' abcd mango kiwi peach'

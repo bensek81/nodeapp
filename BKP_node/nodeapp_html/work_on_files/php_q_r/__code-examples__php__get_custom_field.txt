@@ -1,0 +1,4 @@
+__code-examples__php__get_custom_field__?
+/* put this code in home.php file create in child theme  */  &lt;?php   /*Template Name: Home Template*/   echo get_post_meta($post-&gt;ID, 'Name', true);     ?&gt;  /* Or use this code  */  &lt;?php  	$value =get_field('Name'); 	echo $value; ?&gt;
+$value = get_field( &quot;text_field&quot; );  if( $value ) {     echo $value; } else {     echo 'empty'; }
+echo '&lt;pre&gt;'; print_r(get_post_custom($post_id)); echo '&lt;/pre&gt;';

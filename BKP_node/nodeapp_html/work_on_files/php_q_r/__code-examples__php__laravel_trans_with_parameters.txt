@@ -1,0 +1,2 @@
+__code-examples__php__laravel_trans_with_parameters__?
+//Laravel message localization uses named, not numeric, parameters.  //Rewriting your example message:  'string1' =&gt; 'Welcome :user, Please meet :other', //You can now use, for example:  trans('string1', [ 'user' =&gt; 'Ainsley', 'other' =&gt; 'Hayden' ]);

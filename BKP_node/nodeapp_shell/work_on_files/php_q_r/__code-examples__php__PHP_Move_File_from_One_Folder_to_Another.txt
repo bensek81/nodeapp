@@ -1,0 +1,3 @@
+__code-examples__php__PHP_Move_File_from_One_Folder_to_Another__?
+//Use the rename() function. rename('first_location/image1.jpg', 'new_location/image1.jpg');
+&lt;?php  /* Store the path of source file */$filePath = 'images/test.jpeg';  /* Store the path of destination file */$destinationFilePath = 'copyImages/test.jpeg';  /* Move File from images to copyImages folder */if( !rename($filePath, $destinationFilePath) ) {      echo &quot;File can't be moved!&quot;;  }  else {      echo &quot;File has been moved!&quot;;  }   ?&gt;

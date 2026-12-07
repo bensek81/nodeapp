@@ -1,0 +1,2 @@
+__code-examples__python__pandas_forward_fill_after_upsampling__?
+df['ffill'] = df.asfreq('M', method='ffill')

@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_sum_group_by__?
+-- SELECT SUM(&lt;column_name&gt;) FROM &lt;table_name&gt; WHERE &lt;condition&gt;; SELECT SUM(amount) FROM invoices; SELECT client_name, SUM(amount) FROM invoices GROUP BY client_name;
+-- Sum Columns only show up in SELECT statement  -- All other columns must be in both SELECT categories_column, SUM(units_column) AS total_units FROM schema.table GROUP BY categories_column;

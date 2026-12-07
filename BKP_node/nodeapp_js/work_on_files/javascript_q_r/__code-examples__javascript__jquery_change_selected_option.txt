@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_change_selected_option__?
+$(document).ready(function() {     $(&quot;#gate option[value='Gateway 2']&quot;).prop('selected', true);     // you need to specify id of combo to set right combo, if more than one combo }); 
+$('select option[value=8272]').attr('selected', '');
+$('#ddlID').val('New_OptionValue').change()
+$(&quot;#mySelectElementID&quot;).val(&quot;my_new_value&quot;); //change selected option/value with jQuery  
+    $('#choose').change(function(event) {         $.post('info.php', { selected: $('#choose').val() },             function(data) {                 $('#update').html(data);             }         );                 });

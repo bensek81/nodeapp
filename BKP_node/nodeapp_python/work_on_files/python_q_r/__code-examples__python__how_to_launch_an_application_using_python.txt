@@ -1,0 +1,3 @@
+__code-examples__python__how_to_launch_an_application_using_python__?
+import subprocess  subprocess.Popen(&quot;C:\\Windows\\System32\\notepad.exe&quot;) #This will launch notepad But you can enter the path of an executable and this will launch it. 
+import os  os.system(&quot;program_name&quot;) # To open any program by their name recognized by windows  # OR  os.startfile(&quot;path to application or any file&quot;) # Open any program, text or office document

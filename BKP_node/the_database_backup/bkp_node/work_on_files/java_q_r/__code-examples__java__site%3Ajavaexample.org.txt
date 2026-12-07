@@ -1,0 +1,2 @@
+__code-examples__java__site%3Ajavaexample.org__?
+package com.beginner.examples;  import java.util.Date;  public class DelayRun {    public static void main(String[] args) {      System.out.println(&quot;It is : &quot; + new Date());     try {       Thread.sleep(4000); // delay few seconds       System.out.println(&quot;It is : &quot; + new Date());     } catch (InterruptedException e) {         e.printStackTrace();     }   } } Copy

@@ -1,0 +1,4 @@
+__code-examples__html__remove_html_tags_from_string_python__?
+import re  def cleanhtml(raw_html):   cleanr = re.compile('&lt;.*?&gt;')   cleantext = re.sub(cleanr, '', raw_html)   return cleantext 
+from bs4 import BeautifulSoup  cleantext = BeautifulSoup(raw_html, &quot;lxml&quot;).text
+string = &quot;&lt;p&gt;frwefb&lt;/p&gt;&quot; BeautifulSoup(string, &quot;lxml&quot;).text

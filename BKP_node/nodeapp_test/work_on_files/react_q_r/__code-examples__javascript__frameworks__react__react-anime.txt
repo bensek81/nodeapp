@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react-anime__?
+import React from 'react';
+import Anime from 'react-anime';
+
+const App = (props) => (
+  <Anime opacity={[0, 1]}>
+    <nav/>
+  </Anime>

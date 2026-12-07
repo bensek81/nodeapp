@@ -1,0 +1,2 @@
+__code-examples__html__html_background_toggle_image_changer__?
+ &lt;button onclick=&quot;myFunction1()&quot; style=&quot;background-color: white; padding: 2px; border: none;&quot;&gt;Toggle light mode&lt;/button&gt;   &lt;style&gt;   body{   	background-color: white;   }  	.dark-mode{      background-image: url(&quot;image.jpg&quot;);     color: white;  }  &lt;/style&gt;  &lt;script&gt; 	&lt;script&gt; function myFunction1() {    var element = document.body;    element.classList.toggle(&quot;dark-mode&quot;); } &lt;/script&gt; 

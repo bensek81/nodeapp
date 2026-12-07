@@ -1,0 +1,3 @@
+__code-examples__php__first_name_of_string_php__?
+$firstStringCharacter = substr(&quot;hello&quot;, 0, 1);
+$words = explode(&quot; &quot;, $string);  $firstname = $words[0]; $lastname = $words[1]; $third_word = $words[2];

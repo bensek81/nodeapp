@@ -1,0 +1,2 @@
+__code-examples__html__javascript_get_brother_element__?
+&lt;ul id=&quot;menu&quot;&gt;     &lt;li&gt;Home&lt;/li&gt;     &lt;li&gt;Products&lt;/li&gt;     &lt;li class=&quot;current&quot;&gt;Customer Support&lt;/li&gt;     &lt;li&gt;Careers&lt;/li&gt;     &lt;li&gt;Investors&lt;/li&gt;     &lt;li&gt;News&lt;/li&gt;     &lt;li&gt;About Us&lt;/li&gt; &lt;/ul&gt; &lt;script&gt;  let current = document.querySelector('.current'); let nextSibling = current.nextElementSibling; console.log(nextSibling); &lt;/script&gt; 

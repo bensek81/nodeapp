@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_compare_time__?
+#include &lt;chrono&gt;  using namespace std::chrono;   auto start = high_resolution_clock::now();  auto stop = high_resolution_clock::now();  auto duration = duration_cast&lt;microseconds&gt;(stop - start);     cout &lt;&lt; duration.count() &lt;&lt; endl; 

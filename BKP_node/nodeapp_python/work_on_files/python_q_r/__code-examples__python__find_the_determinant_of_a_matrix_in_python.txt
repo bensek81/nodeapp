@@ -1,0 +1,3 @@
+__code-examples__python__find_the_determinant_of_a_matrix_in_python__?
+np.linalg.det(b)
+def determinantOfMatrix(matrix,n):     res=  (np.linalg.det(matrix))     return (int(round(res)))

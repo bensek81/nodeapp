@@ -1,0 +1,2 @@
+__code-examples__javascript__js_promise_all_return_json_array__?
+const requests = ['myapi.com/list','myapi.com/trending'] const jsonArray = await Promise.all(requests.map(url =&gt; fetch(url)))     .then(async (res) =&gt; {         return Promise.all(             res.map(async (data) =&gt; await data.json())         )     })

@@ -1,0 +1,2 @@
+__code-examples__php__what_does_%24request_do_in_php__?
+$message = &quot;&quot;;  if($_REQUEST['msg'] == &quot;new&quot;){     $message = &quot;New User has been added successfully&quot;; }else if($_REQUEST['msg'] == 'edit'){     $message = &quot;User has been saved successfully&quot;; }else if($_REQUEST['msg'] == 'update'){     $message = &quot;User(s) has been Updated successfully&quot;; }

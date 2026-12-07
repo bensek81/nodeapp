@@ -1,0 +1,2 @@
+__code-examples__html__include_in_the_price_html_woocommerce__?
+add_filter( 'woocommerce_get_price_html', 'wpa83367_price_html', 100, 2 ); function wpa83367_price_html( $price, $product ){     return 'Was:' . str_replace( '&lt;ins&gt;', ' Now:&lt;ins&gt;', $price ); } 

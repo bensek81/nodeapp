@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__express__swagger_ui_express__?
+// To load your swagger specification yaml file you need to use a module able to convert 
+// yaml to json; for instance yamljs.
+
+>> npm install --save yamljs
+
+const express = require('express');
+const app = express();
+const swaggerUi = require('swagger-ui-express');
+const YAML = require('yamljs');
+const swaggerDocument = YAML.load('./swagger.yaml');
+
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));npm install --save yamljs
+ldksf

@@ -1,0 +1,7 @@
+__code-examples__shell__copy_folder_ubuntu__?
+$ cp -r /source_directory /destination_directory
+$ cp -R &lt;source_folder&gt; &lt;destination_folder&gt;
+$ cp -rv /source_directory /destination_directory  # r = copy directories recursively # v = explain what is being done
+cp -R source_dir destination_dir
+$ cp -R &lt;source_folder&gt;/* &lt;destination_folder&gt;
+cp -r /path/to/directory /path/to/location/new-name 

@@ -1,0 +1,2 @@
+__code-examples__java__LocalDateTime_to_XMLGregorianCalendar__?
+LocalDateTime localDatetime = LocalDateTime.now(); DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd'T'HH:mm:ss&quot;);  String formattedDate = localDatetime.format(formatter); XMLGregorianCalendar calendar = DatatypeFactory.newInstance().newXMLGregorianCalendar(formattedDate);

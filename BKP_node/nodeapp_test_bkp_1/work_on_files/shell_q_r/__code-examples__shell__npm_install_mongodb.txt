@@ -1,0 +1,4 @@
+__code-examples__shell__npm_install_mongodb__?
+npm&nbsp;install&nbsp;mongodb&nbsp;--save
+npm install -g mongodb  npm install -g mongoose
+// fist delete the node_modules folder. // then reinstall the mongodb package again. // to avoid loosing other pachages make sure you make a  // list of every other package you've installed and reinstall them too, // or run &quot;npm install&quot; this way you'll mostly going to download // every package you'll need (*it is better if you reinstall every package individualy).

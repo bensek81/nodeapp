@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_use_db.execute__?
+#You can use this to get data from a SQL database #It works with python #Just insert the query that you want to run  db.execute(&quot;SELECT * FROM database1&quot;).fetchall()  #Which fetches all my information from my database

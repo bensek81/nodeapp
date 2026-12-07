@@ -1,0 +1,3 @@
+__code-examples__php__string_compare_in_php__?
+&lt;?php $var1&nbsp;=&nbsp;&quot;Hello&quot;; $var2&nbsp;=&nbsp;&quot;hello&quot;; if&nbsp;(strcmp($var1,&nbsp;$var2)&nbsp;!==&nbsp;0)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;'$var1&nbsp;is&nbsp;not&nbsp;equal&nbsp;to&nbsp;$var2&nbsp;in&nbsp;a&nbsp;case&nbsp;sensitive&nbsp;string&nbsp;comparison'; } ?&gt;
+//In php to compare two string we can use strcmp() function Syntax strcmp(string1,string2);  //If both string is same then it will return 0 &lt;?php echo strcmp(&quot;Hello world!&quot;,&quot;Hello world!&quot;); ?&gt;

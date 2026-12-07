@@ -1,0 +1,7 @@
+__code-examples__javascript__eslint_ignore_current_line__?
+alert('foo'); // eslint-disable-line  // eslint-disable-next-line alert('foo'); 
+alert('foo'); // eslint-disable-line  // eslint-disable-next-line alert('foo');  /* eslint-disable-next-line */ alert('foo');  alert('foo'); /* eslint-disable-line */ 
+const message = 'foo'; console.log(message); // eslint-disable-line no-console  // eslint-disable-next-line no-console console.log(message);
+var thing = new Thing(); // eslint-disable-line no-use-before-define  // eslint-disable-next-line no-use-before-define var thing = new Thing(); 
+/* eslint-disable */  alert('foo');  /* eslint-enable */ 
+// eslint-disable-next-line no-use-before-define

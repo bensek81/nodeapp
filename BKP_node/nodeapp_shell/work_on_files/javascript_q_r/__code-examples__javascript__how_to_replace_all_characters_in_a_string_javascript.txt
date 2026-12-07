@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_replace_all_characters_in_a_string_javascript__?
+const string = &quot;a, b, c, d, e, f&quot;; string.replace(/,/g, ''); console.log(string) //a b c d e f 
+var res = str.replace(&quot;find&quot;, &quot;replace&quot;);
+function replaceAll(str, find, replace) {      var escapedFind=find.replace(/([.*+?^=!:${}()|\[\]\/\\])/g, &quot;\\$1&quot;);      return str.replace(new RegExp(escapedFind, 'g'), replace);  }  //usage example  var sentence=&quot;How many shots did Bill take last night? That Bill is so crazy!&quot;;  var blameSusan=replaceAll(sentence,&quot;Bill&quot;,&quot;Susan&quot;); 
+let a = &quot;How to search and replace a char in a string&quot;; while (a.search(&quot; &quot;, &quot;&quot;)) {    a = a.replace(&quot; &quot;, &quot;&quot;); } console.log(a);

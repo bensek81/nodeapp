@@ -1,0 +1,2 @@
+__code-examples__html__thymeleaf_form_delete_method__?
+&lt;form action=&quot;#&quot; th:action=&quot;@{'/delete/{id}'(id=${foo.id})}&quot; th:method=&quot;delete&quot; &gt;   &lt;input type=&quot;hidden&quot; name=&quot;_method&quot; value=&quot;delete&quot; /&gt;   &lt;button type=&quot;submit&quot; id=&quot;submitButton&quot;&gt; &lt;/button&gt; &lt;/form&gt; 

@@ -1,0 +1,2 @@
+__code-examples__python__cr%C3%A9er_des_variable_dynamiques_python__?
+for i in range(0, 9):     globals()[f&quot;my_variable{i}&quot;] = f&quot;Hello from variable number {i}!&quot;   print(my_variable3) # Hello from variable number 3!

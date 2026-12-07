@@ -1,0 +1,2 @@
+__code-examples__python__open_a_filename_starting_with_in_python__?
+for file in os.listdir(&quot;/Users/darren/Desktop/test&quot;):     if file.startswith(&quot;art&quot;):         print(file)

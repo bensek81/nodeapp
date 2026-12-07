@@ -1,0 +1,5 @@
+__code-examples__shell__The_following_signatures_couldn%27t_be_verified_because_the_public_key_is_not_available%3A_NO_PUBKEY__?
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 6494C6D6997C215E
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys &lt;YOUR KEY COMES HERE&gt;
+sudo apt-key adv --keyserver ha.pool.sks-keyservers.net --recv-keys 363A96A5CEA9EA27 
+Utils:  https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-18-04  https://pkg.jenkins.io/debian-stable/  Solve the problem by adding this: wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -

@@ -1,0 +1,3 @@
+__code-examples__php__php_delete_array_item_by_value_not_key__?
+$colors = array(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;);  //delete element in array by value &quot;green&quot; if (($key = array_search(&quot;green&quot;, $colors)) !== false) {     unset($colors[$key]); }
+$result_Member = $this-&gt;Member-&gt;get_list_member_belong_to_company($id);  /*  $result_Member = array( 	[10] =&gt; 10,     [20] =&gt; 11,     [30] =&gt; 12, ) */  // remove key, get values only $member_ids = array_values($result_Member);  /* $result_Member = array( 	[0] =&gt; 10,     [1] =&gt; 11,     [2] =&gt; 12, ) */

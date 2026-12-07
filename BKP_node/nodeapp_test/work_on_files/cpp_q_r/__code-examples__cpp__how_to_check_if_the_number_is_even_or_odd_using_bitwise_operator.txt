@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_if_the_number_is_even_or_odd_using_bitwise_operator__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int num; 	cin&gt;&gt;num; 	if(num &amp; 1){ 		cout&lt;&lt;&quot;odd&quot;; 	} 	else{ 		cout&lt;&lt;&quot;even&quot;; 	} 	return 0; }

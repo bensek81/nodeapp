@@ -1,0 +1,85 @@
+__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+$('#inputButtonID').val('');__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+By LOVE
+$('#divStaffContent').find('input:text, input:password, select')
+                    .each(function () {
+                        $(this).val('');
+                    });
+                }
+__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+$('#shares').val('');__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+<body>
+    <form method="" action="">
+        <input type="text" name="email" class="input" />
+        <input type="submit" value="Sign Up" class="button" />
+    </form>
+</body>
+
+<script>
+    $(document).ready(function() {
+        $(".input").val("Email Address");
+        $(".input").on("focus", function() {
+            $(".input").val("");
+        });
+        $(".button").on("click", function(event) {
+            $(".input").val("");
+        });
+    });
+</script>__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+<script>
+  $(document).ready(function() {
+  $( "#buttonId" ).click(function() {
+    $(':input','#formId')
+
+.not(':button, :submit, :reset, :hidden')
+
+.val('')
+
+.prop('checked', false)
+
+.prop('selected', false);
+});
+});
+</script>__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+$('#inputButtonID').val('');__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+By LOVE
+$('#divStaffContent').find('input:text, input:password, select')
+                    .each(function () {
+                        $(this).val('');
+                    });
+                }
+__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+$('#shares').val('');__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+<body>
+    <form method="" action="">
+        <input type="text" name="email" class="input" />
+        <input type="submit" value="Sign Up" class="button" />
+    </form>
+</body>
+
+<script>
+    $(document).ready(function() {
+        $(".input").val("Email Address");
+        $(".input").on("focus", function() {
+            $(".input").val("");
+        });
+        $(".button").on("click", function(event) {
+            $(".input").val("");
+        });
+    });
+</script>__code-examples__javascript__frameworks__jquery__clear_value_input_jquery__?
+<script>
+  $(document).ready(function() {
+  $( "#buttonId" ).click(function() {
+    $(':input','#formId')
+
+.not(':button, :submit, :reset, :hidden')
+
+.val('')
+
+.prop('checked', false)
+
+.prop('selected', false);
+});
+});
+</script>

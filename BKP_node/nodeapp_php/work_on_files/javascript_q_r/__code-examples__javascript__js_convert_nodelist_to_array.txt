@@ -1,0 +1,5 @@
+__code-examples__javascript__js_convert_nodelist_to_array__?
+// Get all buttons as a NodeList var btns = document.querySelectorAll('button');  // Convert buttons NodeList to an array var btnsArr = Array.from(btns); 
+Array.prototype.slice.call(document.childNodes);
+Array.from(nodelist);
+//spread the nodelist into an array [...nodelist];

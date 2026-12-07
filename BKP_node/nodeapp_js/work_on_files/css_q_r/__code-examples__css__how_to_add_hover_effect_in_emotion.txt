@@ -1,0 +1,2 @@
+__code-examples__css__how_to_add_hover_effect_in_emotion__?
+const Button = styled.div`   background-color: green;   color: white;  /*  like scss, you can add hover effect */   &amp;:hover {     display: block;   } `;

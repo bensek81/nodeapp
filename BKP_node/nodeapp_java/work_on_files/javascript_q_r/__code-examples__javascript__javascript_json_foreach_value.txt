@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_json_foreach_value__?
+const data = await response.json();  data.forEach(obj =&gt; {   Object.entries(obj).forEach(([key, value]) =&gt; {     console.log(`${key} ${value}`);   });   console.log('-------------------'); });
+var arr = [ &quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;, &quot;five&quot; ]; var obj = { one:1, two:2, three:3, four:4, five:5 };  jQuery.each(arr, function() {   $(&quot;#&quot; + this).text(&quot;My id is &quot; + this + &quot;.&quot;);   return (this != &quot;four&quot;); // will stop running to skip &quot;five&quot; });  jQuery.each(obj, function(i, val) {   $(&quot;#&quot; + i).append(document.createTextNode(&quot; - &quot; + val)); });

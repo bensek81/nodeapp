@@ -1,0 +1,2 @@
+__code-examples__php__call_model_function_in_controller_laravel__?
+$model = new Model; $model-&gt;func(); __________________________________   or  Model::func() // this function must be static to call it staticly ..  

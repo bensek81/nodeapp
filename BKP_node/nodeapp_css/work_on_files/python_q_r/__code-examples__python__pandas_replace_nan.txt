@@ -1,0 +1,7 @@
+__code-examples__python__pandas_replace_nan__?
+df['DataFrame Column'] = df['DataFrame Column'].fillna(0) 
+df['product']=df['product'].fillna(0) df['context']=df['context'].fillna(0) df
+df = df.replace(r'^\s*$', np.NaN, regex=True)
+data[&quot;Gender&quot;].fillna(&quot;No Gender&quot;, inplace = True) 
+pandas.DataFrame.fillna(0)
+df.fillna('', inplace=True)

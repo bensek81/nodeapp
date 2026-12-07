@@ -1,0 +1,4 @@
+__code-examples__sql__alter_table_oracle__?
+ALTER TABLE tablename MODIFY columnname varchar2(100)
+ALTER TABLE table_name   RENAME COLUMN old_name TO new_name;
+{     UPDATE table-Name [[AS] correlation-Name]         SET column-Name = Value         [ , column-Name = Value} ]*         [WHERE clause] |     UPDATE table-Name         SET column-Name = Value         [ , column-Name = Value ]*         WHERE CURRENT OF }

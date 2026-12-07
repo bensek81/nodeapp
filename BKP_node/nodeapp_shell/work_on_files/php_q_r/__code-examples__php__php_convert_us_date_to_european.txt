@@ -1,0 +1,2 @@
+__code-examples__php__php_convert_us_date_to_european__?
+$originalDate = &quot;2010-03-21&quot;; $newDate = date(&quot;d-m-Y&quot;, strtotime($originalDate));

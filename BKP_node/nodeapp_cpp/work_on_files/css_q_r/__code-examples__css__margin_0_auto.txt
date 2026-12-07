@@ -1,0 +1,3 @@
+__code-examples__css__margin_0_auto__?
+Specifying 0 tells the browser to set the top and bottom margin to 0.  Specifying auto tells the browser to automatically determine the left and right margins equally.  It's the same as:  margin-top:0; margin-bottom:0; margin-left:auto; margin-right:auto;  
+/* Apply to all four sides */ margin: 1em; margin: -3px;  /* vertical | horizontal */ margin: 5% auto;  /* top | horizontal | bottom */ margin: 1em auto 2em;   /* top | right | bottom | left */ margin: 2px 1em 0 auto;  /* Global values */ margin: inherit; margin: initial; margin: unset;

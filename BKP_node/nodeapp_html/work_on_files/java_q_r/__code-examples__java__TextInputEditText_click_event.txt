@@ -1,0 +1,2 @@
+__code-examples__java__TextInputEditText_click_event__?
+from_textedit.setEnabled(true); from_textedit.setTextIsSelectable(true); from_textedit.setFocusable(false); from_textedit.setFocusableInTouchMode(false); from_textedit.setOnClickListener(new View.OnClickListener() {     @Override     public void onClick(View view) {         Log.d(TAG, &quot;Edit Text is clicked&quot;);     } });

@@ -1,0 +1,38 @@
+1351
+
+Tue Oct 12 2021 10:55:51 GMT+0100 (GMT+01:00)
+
+ how to find max and min salary in sql
+
+SELECT
+  FIRST_NAME,
+  SALARY
+FROM
+  EMPLOYEES
+WHERE
+  SALARY IN (
+    SELECT
+      MAX(SALARY) AS RESULT
+    FROM
+      EMPLOYEES
+    UNION
+    SELECT
+      MIN(SALARY) AS RESULT
+    FROM
+      EMPLOYEES
+  );
+SELECT
+  MAX(salary),
+  MIN(salary)
+FROM
+  employees;
+SELECT
+  MAX(SALARY)
+FROM
+  EMPLOYEES
+UNION
+SELECT
+  MIN(SALARY)
+FROM
+  EMPLOYEES;
+

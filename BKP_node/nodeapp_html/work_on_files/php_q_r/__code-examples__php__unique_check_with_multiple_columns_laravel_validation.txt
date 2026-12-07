@@ -1,0 +1,5 @@
+__code-examples__php__unique_check_with_multiple_columns_laravel_validation__?
+$table-&gt;unique(['mytext', 'user_id']);
+'name' =&gt; 'unique:table,field,NULL,id,field1,value1,field2,value2,field3,value3'
+'data.ip' =&gt; ['required', 'unique:servers,ip,'.$this-&gt;id.',NULL,id,hostname,'.$request-&gt;input('hostname')] 
+'data.ip' =&gt; ['required', 'unique:servers,ip,'.$this-&gt;id.','.$request-&gt;input('id').',id,hostname,'.$request-&gt;input('hostname')] 

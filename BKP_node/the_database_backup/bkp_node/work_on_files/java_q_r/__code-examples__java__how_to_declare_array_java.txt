@@ -1,0 +1,7 @@
+__code-examples__java__how_to_declare_array_java__?
+int[] intArray = new int[]{ 1,2,3,4,5,6,7,8,9,10 }
+int intArray[];    //declaring array intArray = new int[20];  // allocating memory to array //OR int[] intArray = new int[20]; // combining both statements in one
+int[] array = new int[/*size*/]; // Works for double, char, etc.
+int[] array1 = new int[5]; //int array length 5 String[] array2 = new String[5] //String array length 5 double[] array3 = new double[5] // Double array length 5 
+// Accessing array elements using for loop public class AccessingArrayElements {    public static void main(String[] args)    {       int[] arrNum = {25, 23, 15, 20, 24};       for(int a = 0; a &lt; arrNum.length; a++)       {          System.out.println(arrNum[a]);       }    } }
+int[] intArray = new int[20]; String[] cars = {&quot;Volvo&quot;, &quot;BMW&quot;, &quot;Ford&quot;, &quot;Mazda&quot;};

@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_select_by_name__?
+element = $('input[name=&quot;element_name&quot;]');
+var frm = $('form[name=&quot;frmSave&quot;]');
+$(&quot;input[name=nameGoesHere]&quot;).val();
+$('td[name =&quot;tcol1&quot;]')   // matches exactly 'tcol1' $('td[name^=&quot;tcol&quot;]' )   // matches those that begin with 'tcol' $('td[name$=&quot;tcol&quot;]' )   // matches those that end with 'tcol' $('td[name*=&quot;tcol&quot;]' )   // matches those that contain 'tcol'
+$('[name=myElementName]') //match any element with name=myElementName. i.e: &lt;div name=&quot;myElementName&quot;&gt;&lt;/div&gt;  
+$('td[name =&quot;tcol1&quot;]')

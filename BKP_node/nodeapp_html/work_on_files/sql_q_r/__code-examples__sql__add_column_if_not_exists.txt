@@ -1,0 +1,2 @@
+__code-examples__sql__add_column_if_not_exists__?
+ALTER TABLE test ADD COLUMN IF NOT EXISTS column_a VARCHAR(255); ALTER TABLE test MODIFY IF EXISTS column_a VARCHAR(255); 

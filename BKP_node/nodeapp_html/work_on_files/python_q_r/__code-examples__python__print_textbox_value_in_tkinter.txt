@@ -1,0 +1,3 @@
+__code-examples__python__print_textbox_value_in_tkinter__?
+import tkinter as tk root = tk.Tk() root.geometry(&quot;400x240&quot;)  def getTextInput():     result=textExample.get(&quot;1.0&quot;,&quot;end&quot;)     print(result)  textExample=tk.Text(root, height=10) textExample.pack() btnRead=tk.Button(root, height=1, width=10, text=&quot;Read&quot;,                      command=getTextInput)  btnRead.pack()  root.mainloop()
+result=textExample.get(&quot;1.0&quot;,&quot;end&quot;) print(result)

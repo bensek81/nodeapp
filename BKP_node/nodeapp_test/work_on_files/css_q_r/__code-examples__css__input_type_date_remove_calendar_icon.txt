@@ -1,0 +1,2 @@
+__code-examples__css__input_type_date_remove_calendar_icon__?
+/* Hide Calendar Icon In Chrome */ input[type=&quot;date&quot;]::-webkit-inner-spin-button, input[type=&quot;date&quot;]::-webkit-calendar-picker-indicator {     display: none;     -webkit-appearance: none; }

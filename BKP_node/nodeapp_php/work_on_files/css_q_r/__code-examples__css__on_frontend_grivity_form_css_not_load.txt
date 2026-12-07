@@ -1,0 +1,2 @@
+__code-examples__css__on_frontend_grivity_form_css_not_load__?
+ .gform_wrapper .top_label li.gfield.gf_right_half, .gform_wrapper .top_label li.gfield.gf_middle_third+li.gfield, .gform_wrapper .top_label li.gfield.gf_left_third+li.gfield  {     clear: none !important; }  @media (min-width: 641px) {     body .gform_wrapper .top_label li.gfield.gf_middle_third,     .gform_wrapper .top_label li.gfield.gf_right_third:not(.gfield_time_hour):not(.gfield_time_minute):not(.gfield_time_ampm) {         width: 29% !important;     } }

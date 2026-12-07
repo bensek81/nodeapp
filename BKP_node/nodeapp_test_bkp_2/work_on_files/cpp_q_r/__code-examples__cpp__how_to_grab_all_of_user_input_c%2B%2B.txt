@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_grab_all_of_user_input_c%2B%2B__?
+// cin with strings #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   string mystr;   cout &lt;&lt; &quot;What's your name? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;Hello &quot; &lt;&lt; mystr &lt;&lt; &quot;.\n&quot;;   cout &lt;&lt; &quot;What is your favorite team? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;I like &quot; &lt;&lt; mystr &lt;&lt; &quot; too!\n&quot;;   return 0; }

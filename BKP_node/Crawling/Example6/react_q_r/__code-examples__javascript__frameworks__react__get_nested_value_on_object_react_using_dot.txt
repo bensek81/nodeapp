@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__get_nested_value_on_object_react_using_dot__?
+var object = { 'a': [{ 'b': { 'c': 3 } }] };
+
+_.get(object, 'a[0].b.c');
+// → 3
+
+_.get(object, ['a', '0', 'b', 'c']);
+// → 3
+
+_.get(object, 'a.b.c', 'default');
+// → 'default'

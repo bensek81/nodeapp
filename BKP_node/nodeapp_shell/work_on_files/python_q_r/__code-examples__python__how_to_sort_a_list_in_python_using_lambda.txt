@@ -1,0 +1,3 @@
+__code-examples__python__how_to_sort_a_list_in_python_using_lambda__?
+data = [(&quot;Apples&quot;, 5, &quot;20&quot;), (&quot;Pears&quot;, 1, &quot;5&quot;), (&quot;Oranges&quot;, 6, &quot;10&quot;)]  data.sort(key=lambda x:x[0]) print(data) OUTPUT [('Apples', 5, '20'), ('Oranges', 6, '10'), ('Pears', 1, '5')]  from kite.com ^^
+a = sorted(a, key=lambda x: x.modified, reverse=True)

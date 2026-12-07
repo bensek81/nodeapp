@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_object_from_array__?
+unset($array[$key]);  // You can do using function when no key  function unsetValue(array $array, $value, $strict = TRUE) {     if(($key = array_search($value, $array, $strict)) !== FALSE) {         unset($array[$key]);     }     return $array; }

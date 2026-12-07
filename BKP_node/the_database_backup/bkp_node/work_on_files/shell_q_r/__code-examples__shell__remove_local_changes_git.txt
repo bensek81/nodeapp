@@ -1,0 +1,7 @@
+__code-examples__shell__remove_local_changes_git__?
+# Discarding local changes (permanently) to a file: git checkout -- &lt;file&gt;  # Discard all local changes to all files permanently: git reset --hard
+git fetch  # will fetch the latest changes on the remote git reset --hard origin/master # will set your local branch to match the representation of the remote just pulled down. 
+git clean -df git checkout -- . 
+git checkout -- . 
+git checkout HEAD -- my-file.txt
+git reset HEAD git checkout . 

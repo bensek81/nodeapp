@@ -1,0 +1,2 @@
+__code-examples__cpp__How_to_reverse_a_string_in_c%2B%2B_with_for_loop__?
+#include &lt;iostream&gt; using namespace std;  int main() {     string greeting = &quot;Hello&quot;;   int len = greeting.length();   int n=len-1;   for(int i=0;i&lt;(len/2);i++){     //Using the swap method to switch values at each index     swap(greeting[i],greeting[n]);     n = n-1;    }   cout&lt;&lt;greeting&lt;&lt;endl; }

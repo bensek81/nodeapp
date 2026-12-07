@@ -1,0 +1,4 @@
+__code-examples__shell__delete_a_github_repository_using_bash__?
+git init git add . git commit -m &quot;message for the commit&quot; git remote add origin https://url-of-github-repo git push origin master or git push -f origin master
+winpty curl -X DELETE -H 'Authorization: token [GENERATED_TOKEN]' https://api.github.com/repos/[USER]/[REPO_NAME]  # follow steps here to generate token: https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line
+git clone https://github.com/foo/repo_name.git new_directory_name

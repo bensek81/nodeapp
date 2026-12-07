@@ -1,0 +1,2 @@
+__code-examples__java__jpa_page_sort__?
+Pageable sortedByName = PageRequest.of(0, 3, Sort.by(&quot;name&quot;));  Pageable sortedByPriceDesc = PageRequest.of(0, 3, Sort.by(&quot;price&quot;).descending());  Pageable sortedByPriceDescNameAsc = PageRequest.of(0, 5, Sort.by(&quot;price&quot;).descending().and(Sort.by(&quot;name&quot;)));

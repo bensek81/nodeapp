@@ -1,0 +1,6 @@
+__code-examples__sql__how_to_duplicate_table_in_mysql__?
+                                     CREATE TABLE IF NOT EXISTS new_table LIKE existing_table;  INSERT new_table SELECT * FROM existing_table;
+CREATE table `duplicat` LIKE `orginal`; INSERT `duplicat` SELECT * FROM `orginal`;
+SELECT firstname,     lastname,     list.address  FROM list    INNER JOIN (SELECT address                FROM   list                GROUP  BY address                HAVING COUNT(id) &gt; 1) dup            ON list.address = dup.address; 
+# Duplicate rows or row INSERT INTO table (col1, col2, col3) SELECT col1, col2, col3 FROM table WHERE something...;
+# Duplicate row and change values in the duplicated row INSERT INTO table (col1, col2, col3) # manually insert data to the duplicated row SELECT &quot;new value&quot;, &quot;new value&quot;, &quot;new value&quot; FROM table WHERE something...;

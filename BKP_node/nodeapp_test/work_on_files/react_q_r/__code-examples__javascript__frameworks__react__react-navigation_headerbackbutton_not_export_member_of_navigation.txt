@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__react-navigation_headerbackbutton_not_export_member_of_navigation__?
+//in The the latest react-navigation package 6X they move  all the element to new package
+
+yarn add @react-navigation/elements
+
+import { HeaderBackButton } from '@react-navigation/elements';
+

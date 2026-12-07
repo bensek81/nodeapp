@@ -1,0 +1,3 @@
+__code-examples__javascript__fs_renaming_files__?
+const fs = require(&quot;fs&quot;)  fs.rename(&quot;./testfile.txt&quot;, &quot;./newtestfile.txt&quot;, (err) =&gt; { 	if (err) console.log(err) })
+const { join } = require('path'); const { readdirSync, renameSync } = require('fs'); const [dir, search, replace] = process.argv.slice(2); const match = RegExp(search, 'g'); const files = readdirSync(dir);  files   .filter(file =&gt; file.match(match))   .forEach(file =&gt; {     const filePath = join(dir, file);     const newFilePath = join(dir, file.replace(match, replace));      renameSync(filePath, newFilePath);   });  // Usage // node rename.js path/to/directory 'string-to-search' 'string-to-replace'

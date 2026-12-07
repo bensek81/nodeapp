@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_create_an_array_with_a_variable_in_it_c%2B%2B__?
+// arrays as parameters #include &lt;iostream&gt; using namespace std;  void printarray (int arg[], int length) {   for (int n=0; n&lt;length; ++n)     cout &lt;&lt; arg[n] &lt;&lt; ' ';   cout &lt;&lt; '\n'; }  int main () {   int firstarray[] = {5, 10, 15};   int secondarray[] = {2, 4, 6, 8, 10};   printarray (firstarray,3);   printarray (secondarray,5); }

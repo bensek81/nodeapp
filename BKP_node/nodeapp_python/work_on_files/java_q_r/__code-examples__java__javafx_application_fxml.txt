@@ -1,0 +1,2 @@
+__code-examples__java__javafx_application_fxml__?
+FXMLLoader loader = new FXMLLoader(); loader.setLocation(Main.class.getResource(&quot;Path/To/file.fxml&quot;)); root = loader.load();  Scene scene = new Scene(root, width, height); primaryStage.setScene(scene);  primaryStage.setTitle(&quot;Title&quot;); primaryStage.show();

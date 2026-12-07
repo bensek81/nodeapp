@@ -1,0 +1,2 @@
+__code-examples__javascript__js_encode_to_%26__?
+function encodeToAmp(text) {   var el = document.createElement(&quot;div&quot;);      el.textContent = text;   el.innerText = text;   return el.innerHTML; }  encodeToAmp('&amp;;\'&gt;&lt;&quot;')  //  =&gt;  &amp;amp;;'&amp;gt;&amp;lt;&quot;

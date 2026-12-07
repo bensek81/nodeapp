@@ -1,0 +1,4 @@
+__code-examples__html__input_is_a_void_element_tag_and_must_neither_have_%60children%60_not_use_%60dangerouslySetInnerHTML%60.__?
+&lt;input/&gt; //HAS to be self-closing
+Self closing  Wrong: &lt;input&gt;&lt;/input Correct: &lt;input/&gt;  If you are using bootstrap: Wrong: &lt;Form.Control&gt;&lt;/Form.Control&gt; Correct: &lt;Form.Control/&gt;
+Error: br is a void (break) element tag and must neither have `children` nor use `dangerouslySetInnerHTML`. 

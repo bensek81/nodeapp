@@ -1,0 +1,4 @@
+__code-examples__sql__sql_check_double_value__?
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1
+SELECT     name, email, COUNT(*) FROM     users GROUP BY     name, email HAVING      COUNT(*) &gt; 1 
+declare @YourTable table (id int, name varchar(10), email varchar(50))  INSERT @YourTable VALUES (1,'John','John-email') INSERT @YourTable VALUES (2,'John','John-email') INSERT @YourTable VALUES (3,'fred','John-email') INSERT @YourTable VALUES (4,'fred','fred-email') INSERT @YourTable VALUES (5,'sam','sam-email') INSERT @YourTable VALUES (6,'sam','sam-email')  SELECT     name,email, COUNT(*) AS CountOf     FROM @YourTable     GROUP BY name,email     HAVING COUNT(*)&gt;1

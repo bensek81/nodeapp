@@ -1,0 +1,7 @@
+__code-examples__python__import_beautifulsoup__?
+pip install beautifulsoup4
+from requests import get from bs4 import BeautifulSoup as bs  page = get(&quot;http://website.url/goes-here&quot;) soup = bs(page.content, 'html.parser')
+pip install bs4 #this'll do the work
+#start   from bs4 import BeautifulSoup import requests  req = requests.get('https://www.slickcharts.com/sp500') soup = BeautifulSoup(req.text, 'html.parser')
+from bs4 import BeautifulSoup import requests 
+from bs4 import BeautifulSoup  with open(&quot;index.html&quot;) as fp:     soup = BeautifulSoup(fp)  soup = BeautifulSoup(&quot;&lt;html&gt;a web page&lt;/html&gt;&quot;) 

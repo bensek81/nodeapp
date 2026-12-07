@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_uninstall_all_extensions_in_vs_code__?
+#for mac/lunix rm -rf ~/.vscode/extensions  #for windows rmdir %USERPROFILE%\.vscode\extensions /s
+rmdir %USERPROFILE%\.vscode\extensions /s 
+//How To Delete all Visual Studios Code Extensions that you installed   //Open Terminal or Command Prompt, and enter one of this codes below to delete //your extensions   // For Mac/Linux rm -rf ~/.vscode/extensions //For Windows  rmdir %USERPROFILE%\.vscode\extensions /s
+# For Mac/Linux users:  # Open Terminal/Command Line rm -rf ~/.vscode/extensions # Hit enter

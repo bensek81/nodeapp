@@ -1,0 +1,7 @@
+__code-examples__php__header_location_in_php__?
+&lt;?php // This will just redirect you to example.com header(&quot;Location: https://example.com&quot;);   ?&gt;
+&lt;?php // This will just redirect you to example.com $url = &quot;https://example.com&quot;; header(&quot;Location: $url&quot;);   ?&gt;
+&lt;?php /* 	This will redirect  to facebook.com */ $url = &quot;https://facebook.com.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;
+/* This will just redirect you to example.com */  &lt;?php $url = &quot;https://example.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;  /* I hope it will help you. Namaste */
+&lt;?php // This will redirect  to google.com $url = &quot;https://google.com&quot;; header(&quot;Location: $url&quot;);   ?&gt;
+header( &quot;refresh:5;url=wherever.php&quot; ); 

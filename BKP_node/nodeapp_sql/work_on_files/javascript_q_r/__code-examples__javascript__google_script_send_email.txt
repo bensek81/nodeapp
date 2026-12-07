@@ -1,0 +1,2 @@
+__code-examples__javascript__google_script_send_email__?
+MailApp.sendEmail({     to: &quot;recipient@example.com&quot;,     subject: &quot;Logos&quot;,     htmlBody: &quot;inline Google Logo&lt;img src='cid:googleLogo'&gt; images! &lt;br&gt;&quot; +               &quot;inline YouTube Logo &lt;img src='cid:youtubeLogo'&gt;&quot;,     inlineImages:       {         googleLogo: googleLogoBlob,         youtubeLogo: youtubeLogoBlob       }   });

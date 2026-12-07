@@ -1,0 +1,2 @@
+__code-examples__php__using_mysql_database_with_php__?
+&lt;?php $servername = &quot;localhost&quot;; $username = &quot;yourusername&quot;; // For MYSQL the predifined username is root $password = &quot;yourpassword&quot;; // For MYSQL the predifined password is &quot; &quot;(blank)  // Create connection $conn = new mysqli($servername, $username, $password);    // Check connection   if ($conn-&gt;connect_error) {      die(&quot;Connection failed: &quot; . $conn-&gt;connect_error); }  echo &quot;Connected successfully&quot;;  ?&gt;

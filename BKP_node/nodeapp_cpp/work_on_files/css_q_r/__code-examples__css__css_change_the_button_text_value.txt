@@ -1,0 +1,4 @@
+__code-examples__css__css_change_the_button_text_value__?
+  function show() {     // get the box     var box = document.getElementById('box');      // get the current value of the box's display property     var displaySetting = myClock.style.display;      // also get the box button, so we can change what it says     var showButton = document.getElementById('showButton');      // now toggle the box and the button text, depending on current state     if (displaySetting == 'block') {       // box is visible. hide it       myClock.style.display = 'none';       // change button text       clockButton.innerHTML = 'Show box';     }     else {       // box is hidden. show it       myClock.style.display = 'block';       // change button text       clockButton.innerHTML = 'Hide box';     }   } 
+document.getElementById(&quot;myButton&quot;).innerHTML=&quot;new button text&quot;;
+#search {     width: 20em;  height: 2em; }

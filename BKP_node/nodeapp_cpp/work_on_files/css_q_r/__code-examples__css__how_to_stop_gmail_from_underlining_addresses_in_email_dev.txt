@@ -1,0 +1,2 @@
+__code-examples__css__how_to_stop_gmail_from_underlining_addresses_in_email_dev__?
+/* How to override blue links in Gmail for email development: */ &lt;style&gt;   u + #body a {       color: inherit;       text-decoration: none;       font-size: inherit;       font-family: inherit;       font-weight: inherit;       line-height: inherit;   } &lt;/style&gt;   /* Also add &quot;id=&quot;body&quot;&quot; to the &lt;body&gt; tag. */ &lt;body id=&quot;body&quot;&gt; &lt;/body&gt;  /* If you need anything underlined, add the style inline on the element to override the override. */

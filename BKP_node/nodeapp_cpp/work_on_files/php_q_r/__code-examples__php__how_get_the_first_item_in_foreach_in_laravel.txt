@@ -1,0 +1,4 @@
+__code-examples__php__how_get_the_first_item_in_foreach_in_laravel__?
+@foreach($items as $item)     @if ($loop-&gt;first) First Item: @endif     &lt;h4&gt;{{ $item-&gt;program_name }}&lt;/h4&gt; @endforeach
+@foreach ($users as $user)     @if ($loop-&gt;first)         This is the first iteration.     @endif      @if ($loop-&gt;last)         This is the last iteration.     @endif      &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach
+First Last child laravel blade loop

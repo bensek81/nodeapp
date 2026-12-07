@@ -1,0 +1,3 @@
+__code-examples__javascript__js_tts__?
+var msg = new SpeechSynthesisUtterance(); msg.text = &quot;Hello World&quot;; window.speechSynthesis.speak(msg); 
+// Narrate some text: var msg = new SpeechSynthesisUtterance('Hello world!'); window.speechSynthesis.speak(msg);  // Cancel the narration: window.speechSynthesis.cancel();

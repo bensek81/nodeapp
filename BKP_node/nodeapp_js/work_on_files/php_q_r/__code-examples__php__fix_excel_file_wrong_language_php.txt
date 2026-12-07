@@ -1,0 +1,2 @@
+__code-examples__php__fix_excel_file_wrong_language_php__?
+Add below row to header export excel/csv file  fputs($fp, &ldquo;\xEF\xBB\xBF&rdquo;);    

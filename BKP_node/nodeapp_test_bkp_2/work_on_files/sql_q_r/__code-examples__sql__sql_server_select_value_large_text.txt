@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_select_value_large_text__?
+SELECT CONVERT(XML, [column_here]) AS [Value] FROM [TABLE]   SELECT CAST('&lt;![CDATA[' + CAST(column_here as nvarchar(max)) + ']]&gt;' AS XML) FROM [TABLE] 

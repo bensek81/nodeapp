@@ -1,0 +1,4 @@
+__code-examples__shell__certbot_renew__?
+sudo certbot renew --dry-run
+certbot renew
+certbot --apache certonly -n -d example.com # --apache for apache server, use --nginx flag for nginx server # -n option execute the command without prompt # -d domain1.com to execute only for domain1.com

@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__how_to_learn_react_lify_cycle_components__?
+class LifeCycle extends React.Component {
+      constructor(props)
+      {
+        super(props);
+         this.state = {
+           date : new Date(),
+           clickedStatus: false,
+           list:[]
+         };
+      }
+      componentWillMount() {
+          console.log('Component will mount!')
+       }
+      componentDidMount() {
+          console.log('Component did mount!')
+          this.getList();
+       }
+      getList=()=>{
+       /*** method to make api call***
+       fetch('https://api.mydomain.com')
+          .then(response => response.json())
+          .then(data => this.setState({ list:data }));
+      }
+       shouldComponentUpdate(nextProps, nextState){
+         return this.state.list!==nextState.list
+        }
+       componentWillUpdate(nextProps, nextState) {
+          console.log('Component will update!');
+       }
+       componentDidUpdate(prevProps, prevState) {
+          console.log('Component did update!')
+       }
+      render() {
+          return (
+             <div>
+                <h3>Hello Mounting Lifecycle Methods!</h3>
+             </div>
+          );
+       }
+}__code-examples__javascript__frameworks__react__how_to_learn_react_lify_cycle_components__?
+class Initialize extends React.Component {
+    constructor(props)
+    {
+    // Calling the constructor of
+    // Parent Class React.Component
+    super(props);
+    // initialization process
+    this.state = {
+       date : new Date(),
+       clickedStatus: false
+     };
+}__code-examples__javascript__frameworks__react__how_to_learn_react_lify_cycle_components__?
+class LifeCycle extends React.Component {
+  componentWillMount() {
+      console.log('Component will mount!')
+   }
+  componentDidMount() {
+      console.log('Component did mount!')
+      this.getList();
+   }
+  getList=()=>{
+   /*** method to make api call***
+  }
+  render() {
+      return (
+         <div>
+            <h3>Hello mounting methods!</h3>
+         </div>
+      );
+   }
+}

@@ -1,0 +1,2 @@
+__code-examples__cpp__mt19937_example_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;random&gt;  using namespace std;  int main() {     mt19937 mt_rand(time(0));      cout &lt;&lt; mt_rand() &lt;&lt; endl;      return 0; }

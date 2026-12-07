@@ -1,0 +1,3 @@
+__code-examples__java__JLabel_font__?
+label = new JLabel(&quot;A label&quot;); label.setFont(new Font(&quot;Serif&quot;, Font.PLAIN, 14));
+import java.awt.Font; import javax.swing.*; public class SwingDemo { &nbsp; &nbsp;public static void main(String args[]) { &nbsp; &nbsp; &nbsp; JFrame frame = new JFrame(&quot;Label Example&quot;); &nbsp; &nbsp; &nbsp; JLabel label; &nbsp; &nbsp; &nbsp; label = new JLabel(&quot;First Label&quot;); &nbsp; &nbsp; &nbsp; label.setBounds(50, 50, 100, 30); &nbsp; &nbsp; &nbsp; label.setFont(new Font(&quot;Verdana&quot;, Font.PLAIN, 18)); &nbsp; &nbsp; &nbsp; frame.add(label); &nbsp; &nbsp; &nbsp; frame.setSize(300,300); &nbsp; &nbsp; &nbsp; frame.setLayout(null); &nbsp; &nbsp; &nbsp; frame.setVisible(true); &nbsp; &nbsp;} }

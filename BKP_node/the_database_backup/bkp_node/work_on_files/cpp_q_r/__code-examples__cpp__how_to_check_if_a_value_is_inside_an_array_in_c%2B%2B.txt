@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_if_a_value_is_inside_an_array_in_c%2B%2B__?
+if (std::find(std::begin(ourArray), std::end(ourArray), 99) != std::end(ourArray)) { 	// Do stuff }

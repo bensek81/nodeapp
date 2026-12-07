@@ -1,0 +1,3 @@
+__code-examples__html__r_install_multiple_packages__?
+ install.packages(c(&quot;EIAdata&quot;, &quot;gdata&quot;, &quot;ggmap&quot;, &quot;ggplot2&quot;))
+x &lt;- c(&quot;dplyr&quot;, &quot;ggplot2&quot;, &quot;spatstat&quot;) lapply(x, require, character.only = TRUE)

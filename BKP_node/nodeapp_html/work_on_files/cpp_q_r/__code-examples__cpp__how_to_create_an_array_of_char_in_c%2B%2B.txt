@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_create_an_array_of_char_in_c%2B%2B__?
+// strings and NTCS: #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   char question1[] = &quot;What is your name? &quot;;   string question2 = &quot;Where do you live? &quot;;   char answer1 [80];   string answer2;   cout &lt;&lt; question1;   cin &gt;&gt; answer1;   cout &lt;&lt; question2;   cin &gt;&gt; answer2;   cout &lt;&lt; &quot;Hello, &quot; &lt;&lt; answer1;   cout &lt;&lt; &quot; from &quot; &lt;&lt; answer2 &lt;&lt; &quot;!\n&quot;;   return 0; }

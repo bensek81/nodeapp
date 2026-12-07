@@ -1,0 +1,2 @@
+__code-examples__javascript__Valid_intents_must_be_provided_for_the_Client__?
+const client = new Discord.Client({ intents: [Discord.Intents.FLAGS.GUILDS, Discord.Intents.FLAGS.GUILD_MESSAGES] });

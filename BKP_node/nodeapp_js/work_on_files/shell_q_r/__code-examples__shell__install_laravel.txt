@@ -1,0 +1,7 @@
+__code-examples__shell__install_laravel__?
+composer create-project --prefer-dist laravel/laravel blog &quot;6.*&quot;
+Laravel 8* install composer comand  composer create-project laravel/laravel .  php artisan serve
+composer global require &quot;laravel/installer&quot;
+composer global require laravel/installer  laravel new blog
+composer global require laravel/installer  laravel new example-app  cd example-app  php artisan serve
+laravel install on windows ----------------------------------- 1-composer install https://getcomposer.org/download/ 2-laravel install using composer composer global require laravel/installer 3-create new project laravel new blog cd blog  4-serve project to localhost php artisan serve 

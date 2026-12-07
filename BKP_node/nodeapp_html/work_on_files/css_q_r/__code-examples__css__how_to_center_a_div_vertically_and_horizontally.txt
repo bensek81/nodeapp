@@ -1,0 +1,7 @@
+__code-examples__css__how_to_center_a_div_vertically_and_horizontally__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }
+.container{	 	margin: 0;     position: absolute;     top: 50%;     left: 50%;     -ms-transform: translate(-50%, -50%);     transform: translate(-50%, -50%);   	width: /* Define the width here; */     height: /* Define the height here; */ }  /*You have to define the width and height! */
+body { 	display: flex; 	min-height: 100vh; 	flex-direction: column; 	justify-content: center; 	align-items: center; } /* to make &quot;align-items: center&quot; work: use &quot;min-height: 100vh;&quot; 100vh = 100% Viewport Height */

@@ -1,0 +1,2 @@
+__code-examples__python__pandas_group_by_concat__?
+In [124]:  df.groupby(['name','month'])['text'].apply(lambda x: ','.join(x)).reset_index()  Out[124]:     name  month         text 0  name1     11       hej,du 1  name1     12        aj,oj 2  name2     11     fin,katt 3  name2     12  mycket,lite 

@@ -1,0 +1,6 @@
+__code-examples__javascript__window_resize_event_javascript__?
+//listen for window resize event  window.addEventListener('resize', function(event){      var newWidth = window.innerWidth;      var newHeight = window.innerHeight;   });
+window.addEventListener(&quot;resize&quot;, () =&gt; { 		// CODE });
+window.resize = event =&gt; {   // Code here };
+window.addEventListener('resize', functionName); 
+function resizedw(){     // Haven't resized in 100ms! }  var doit; window.onresize = function(){   clearTimeout(doit);   doit = setTimeout(resizedw, 100); }; 

@@ -1,0 +1,14 @@
+__code-examples__javascript__jquery_document_ready__?
+// jQuery document ready $(document).ready(function() {      });
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A jQuery( document ).ready() block. jQuery( document ).ready(function() {     console.log( &quot;ready!&quot; ); });
+The .ready() method is typically used with an anonymous function: $( document ).ready(function() {   // Handler for .ready() called. });  Which is equivalent to the recommended way of calling: $(function() {   // Handler for .ready() called. });
+import domloaded from 'domloaded'; domloaded(() =&gt; { /* dom is loaded... */ });
+__code-examples__javascript__jquery_document_ready__?
+// jQuery document ready $(document).ready(function() {      });
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A jQuery( document ).ready() block. jQuery( document ).ready(function() {     console.log( &quot;ready!&quot; ); });
+The .ready() method is typically used with an anonymous function: $( document ).ready(function() {   // Handler for .ready() called. });  Which is equivalent to the recommended way of calling: $(function() {   // Handler for .ready() called. });
+import domloaded from 'domloaded'; domloaded(() =&gt; { /* dom is loaded... */ });

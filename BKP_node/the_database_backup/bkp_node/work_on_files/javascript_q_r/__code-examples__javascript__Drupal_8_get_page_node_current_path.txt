@@ -1,0 +1,2 @@
+__code-examples__javascript__Drupal_8_get_page_node_current_path__?
+// Get current path. $current_path = \Drupal::service('path.current')-&gt;getPath(); $path_alias = \Drupal::service('path.alias_manager')-&gt;getAliasByPath($current_path);

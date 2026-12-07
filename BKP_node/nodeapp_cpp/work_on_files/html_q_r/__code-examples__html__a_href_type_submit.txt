@@ -1,0 +1,2 @@
+__code-examples__html__a_href_type_submit__?
+&lt;!-- just add javascript event inside &lt;a&gt;&lt;/a&gt; tag --&gt;  &lt;form action=&quot;/logout&quot; method=&quot;POST&quot; id=&quot;formLogout&quot;&gt; 	&lt;a onclick=&quot;document.getElementById('formLogout').submit();&quot;&gt;Sign Out&lt;/a&gt; &lt;/form&gt;

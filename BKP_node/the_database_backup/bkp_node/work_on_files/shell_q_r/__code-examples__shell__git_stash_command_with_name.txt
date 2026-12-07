@@ -1,0 +1,4 @@
+__code-examples__shell__git_stash_command_with_name__?
+git stash save &quot;my_stash&quot; 
+$ git stash push -m &quot;john-hancock&quot;  $ git stash apply stash^{/john-hancock} 
+# save your working copy changes git diff &gt; some.patch  # re-apply it later git apply some.patch

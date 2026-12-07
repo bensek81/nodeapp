@@ -1,0 +1,7 @@
+__code-examples__java__java_arraylist_declaration__?
+ArrayList&lt;Integer&gt; integerArray = new ArrayList&lt;Integer&gt;(); ArrayList&lt;String&gt; integerArray = new ArrayList&lt;String&gt;(); ArrayList&lt;Double&gt; integerArray = new ArrayList&lt;Double&gt;(); //... keep replacing what is inside the &lt;&gt; with the appropriate //data type 
+List&lt;String&gt; x = new ArrayList&lt;&gt;(Arrays.asList(&quot;xyz&quot;, &quot;abc&quot;));
+ArrayList&lt;Integer&gt; integerArray = new ArrayList&lt;Integer&gt;(); ArrayList&lt;String&gt; stringArray = new ArrayList&lt;String&gt;(); ArrayList&lt;Double&gt; doubleArray = new ArrayList&lt;Double&gt;(); //... keep replacing what is inside the &lt;&gt; with the appropriate //data type
+ArrayList&lt;Type&gt; name = new ArrayList&lt;Type&gt;();
+ArrayList&lt;E&gt; yourArray = new ArrayList&lt;E&gt;();  //'E' can be raplaced with any data type or object, or left as  // E if used for general funcitonality
+List&lt;List&lt;Individual&gt;&gt; group = new ArrayList&lt;List&lt;Individual&gt;&gt;(4); 

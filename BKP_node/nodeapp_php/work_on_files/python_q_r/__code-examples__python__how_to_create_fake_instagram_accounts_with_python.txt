@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_fake_instagram_accounts_with_python__?
+from instapy import InstaPy  session = InstaPy(username=&quot;&lt;your_username&gt;&quot;, password=&quot;&lt;your_password&gt;&quot;) session.login() session.like_by_tags([&quot;bmw&quot;, &quot;mercedes&quot;], amount=5) session.set_dont_like([&quot;naked&quot;, &quot;nsfw&quot;]) session.set_do_follow(True, percentage=50) session.set_do_comment(True, percentage=50) session.set_comments([&quot;Nice!&quot;, &quot;Sweet!&quot;, &quot;Beautiful :heart_eyes:&quot;]) session.end() 

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_canvas_mousemove__?
+// on brouser var canv = document.getElementById('my_canvas'); canv.addEventListener('mousemove', e =&gt; {     console.log({x:e.offsetX, y:e.offsetY, z:e}) });  // for mobile on touch var canv = document.getElementById('my_canvas'); canv.addEventListener('touchmove', e =&gt; {     ee = e.touches[0];     console.log({x:ee.clientX, y:ee.clientY, z:e}) });

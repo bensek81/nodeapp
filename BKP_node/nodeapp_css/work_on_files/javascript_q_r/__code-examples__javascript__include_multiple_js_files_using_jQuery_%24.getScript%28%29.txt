@@ -1,0 +1,2 @@
+__code-examples__javascript__include_multiple_js_files_using_jQuery_%24.getScript%28%29__?
+$.when(     $.getScript( &quot;/mypath/myscript1.js&quot; ),     $.getScript( &quot;/mypath/myscript2.js&quot; ),     $.getScript( &quot;/mypath/myscript3.js&quot; ),     $.Deferred(function( deferred ){         $( deferred.resolve );     }) ).done(function(){          //place your code here, the scripts are all loaded      });

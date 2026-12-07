@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_remove_space_from_two_side_of_string__?
+const string = &quot; this contains   spaces &quot;;     string.replace(/\s{2,}/g, '').trim()  

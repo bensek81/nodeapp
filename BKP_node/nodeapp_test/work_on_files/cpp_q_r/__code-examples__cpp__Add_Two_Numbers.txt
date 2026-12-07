@@ -1,0 +1,3 @@
+__code-examples__cpp__Add_Two_Numbers__?
+# This program adds two numbers  num1 = 1.5 num2 = 6.3  # Add two numbers sum = float(num1) + float(num2)  # Display the sum print('The sum of {0} and {1} is {2}'.format(num1, num2, sum)) 
+// program to add two numbers using a function  #include &lt;iostream&gt;  using namespace std;  // declaring a function int add(int a, int b) {     return (a + b); }  int main() {      int sum;          // calling the function and storing     // the returned value in sum     sum = add(100, 78);      cout &lt;&lt; &quot;100 + 78 = &quot; &lt;&lt; sum &lt;&lt; endl;      return 0; }

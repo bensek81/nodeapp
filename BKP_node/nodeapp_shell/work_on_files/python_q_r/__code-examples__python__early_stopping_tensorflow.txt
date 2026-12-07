@@ -1,0 +1,2 @@
+__code-examples__python__early_stopping_tensorflow__?
+import tensorflow as tf  tf.keras.callbacks.EarlyStopping(     monitor='val_loss', min_delta=0, patience=0, verbose=0,     mode='auto', baseline=None, restore_best_weights=False ) 

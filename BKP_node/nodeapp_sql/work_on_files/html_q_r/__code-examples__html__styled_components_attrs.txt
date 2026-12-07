@@ -1,0 +1,2 @@
+__code-examples__html__styled_components_attrs__?
+export const TextInputElement = styled.TextInput.attrs(props =&gt; ({   placeholderTextColor: props.ColorPlaceholder, }))`   font-size: 15px;   line-height: 18px;   color: '#000'; `;

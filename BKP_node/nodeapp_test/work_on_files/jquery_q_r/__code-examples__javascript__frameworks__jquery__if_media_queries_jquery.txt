@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__jquery__if_media_queries_jquery__?
+$(window).resize(function() {
+  if ($(this).width() < 1024) {
+	// your code
+  } else {
+    // your code
+  }
+});__code-examples__javascript__frameworks__jquery__if_media_queries_jquery__?
+if (window.matchMedia('(min-width: 600px)').matches) {
+  /* La largeur minimum de l'affichage est 600 px inclus */
+} else {
+  /* L'affichage est inférieur à 600px de large */
+}__code-examples__javascript__frameworks__jquery__if_media_queries_jquery__?
+$(window).resize(function() {
+  if ($(this).width() < 1024) {
+	// your code
+  } else {
+    // your code
+  }
+});__code-examples__javascript__frameworks__jquery__if_media_queries_jquery__?
+if (window.matchMedia('(min-width: 600px)').matches) {
+  /* La largeur minimum de l'affichage est 600 px inclus */
+} else {
+  /* L'affichage est inférieur à 600px de large */
+}

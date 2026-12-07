@@ -1,0 +1,7 @@
+__code-examples__php__php_json_encode__?
+&lt;?php $data = ['name' =&gt; 'John', 'age' =&gt; 35]; header('Content-type: Application/json'); echo json_encode($data); 
+$personJSON = '{&quot;name&quot;:&quot;Johny Carson&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // Johny Carson
+// Don't wrap the json_encode result in quotes var data = &lt;?php echo json_encode($serializedData) ?&gt;; 
+$person = array(      &quot;name&quot; =&gt; &quot;Johny Carson&quot;,      &quot;title&quot; =&gt; &quot;CTO&quot; );  $personJSON=json_encode($person);//returns JSON string
+json_encode(['name' =&gt; 'Jake', 'country' =&gt; 'Philippines'])
+ $array = array();  $array['Name'] = 'Alex'; $array['Age'] = 37; $array['Admin'] = TRUE;  $array['Contact'] = array (   'Site' =&gt; &quot;alexwebdevelop.com&quot;,   'Phone' =&gt; 123456789,   'Address' =&gt; NULL );  $array['Tags'] = array('php', 'web', 'dev');  $json = json_encode($array, JSON_PRETTY_PRINT);  echo '&lt;pre&gt;'; echo $json; echo '&lt;/pre&gt;';  

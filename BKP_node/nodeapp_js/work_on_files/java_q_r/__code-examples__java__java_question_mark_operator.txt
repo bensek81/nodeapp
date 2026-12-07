@@ -1,0 +1,3 @@
+__code-examples__java__java_question_mark_operator__?
+//ternary operator // takes in a conditional statement // a is returned when the condition is true and vice versa return (a == b) ? a : b;  int n = (a &lt; b) ? a + 10: b;
+boolean statement ? true result : false result;  /* For example, if we take this if statement: */ if (a &gt; b) {     result = x; } else {     result = y; } // can be also writen: result = a &gt; b ? x : y;

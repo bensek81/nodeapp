@@ -1,0 +1,2 @@
+__code-examples__python__binary_number_in_python_32_bit__?
+&gt;&gt;&gt; '{:032b}'.format(100) '00000000000000000000000001100100' &gt;&gt;&gt; '{:032b}'.format(8589934591) '111111111111111111111111111111111' &gt;&gt;&gt; '{:032b}'.format(8589934591 + 1) '1000000000000000000000000000000000'    # N.B. this is 33 digits long

@@ -1,0 +1,5 @@
+__code-examples__shell__angular_create_a_service__?
+&gt;&gt;&gt; ng generate service service_name or &gt;&gt;&gt; ng generate service /folder-name/service-name
+For Creating Service you have type command like below ng generate service service-name or ng g s service-name  And if you want to make service into folder ng generate service /folder-name/service-name or ng g s /folder-name/service-name
+ng g s serviceName
+import { &lt;service name&gt;Service } from '../&lt;service path&gt;';

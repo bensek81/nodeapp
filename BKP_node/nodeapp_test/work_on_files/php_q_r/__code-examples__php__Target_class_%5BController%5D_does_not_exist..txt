@@ -1,0 +1,6 @@
+__code-examples__php__Target_class_%5BController%5D_does_not_exist.__?
+//accessing any function in the controller (this is web.php file) use App\Http\Controllers\PostsController;  Route::get('/post', 'App\Http\Controllers\PostsController@index');
+use App\Http\Controllers\UserController;  Route::get('/users', [UserController::class, 'index']); // or Route::get('/users', 'App\Http\Controllers\UserController@index'); 
+ Route::get('/users', [UserController::class, 'index']);
+[PagesController::class, 'index']
+//In laravel 8 uncomment  protected $namespace='App\\Http\\Controllers';

@@ -1,0 +1,37 @@
+__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+var myVar = $("#start").find('.myClass').val();__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+$(".txtClass")                  =>  getElementsByClassName()
+
+$("#childDiv2 .txtClass")       =>  getElementById(),
+                                    then getElementsByClassName()
+
+$("#childDiv2 > .txtClass")     =>  getElementById(),
+                                    then iterate over children and check class
+
+$("input.txtClass")             =>  getElementsByTagName(),
+                                    then iterate over results and check class
+
+$("#childDiv2 input.txtClass")  =>  getElementById(),
+                                    then getElementsByTagName(),
+                                    then iterate over results and check class__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+$('article a').click(function() {
+    $(this).parent().find('h3').slideToggle('fast');
+});__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+var myVar = $("#start").find('.myClass').val();__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+$(".txtClass")                  =>  getElementsByClassName()
+
+$("#childDiv2 .txtClass")       =>  getElementById(),
+                                    then getElementsByClassName()
+
+$("#childDiv2 > .txtClass")     =>  getElementById(),
+                                    then iterate over children and check class
+
+$("input.txtClass")             =>  getElementsByTagName(),
+                                    then iterate over results and check class
+
+$("#childDiv2 input.txtClass")  =>  getElementById(),
+                                    then getElementsByTagName(),
+                                    then iterate over results and check class__code-examples__javascript__frameworks__jquery__find_class_using_jquery__?
+$('article a').click(function() {
+    $(this).parent().find('h3').slideToggle('fast');
+});

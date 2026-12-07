@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__react_arrow_function_component__?
+//Error:The 'const' modifier can only be used in TypeScript files.
+If you're creating an instance method(method inside a class component), 
+then no you don't need const. 
+
+If you're creating a generic (i.e. utility) function OUTSIDE of a component, 
+then yes you probably should use const.__code-examples__javascript__frameworks__react__react_arrow_function_component__?
+import React from 'react'
+
+const buttons = () => {
+    return (
+        <div>
+            
+        </div>
+    )
+}
+
+export default buttons__code-examples__javascript__frameworks__react__react_arrow_function_component__?
+//declaring arrow function
+
+hello = () => {
+	return "hello world";
+}

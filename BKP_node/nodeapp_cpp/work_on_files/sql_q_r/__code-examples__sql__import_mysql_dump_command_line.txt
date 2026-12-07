@@ -1,0 +1,7 @@
+__code-examples__sql__import_mysql_dump_command_line__?
+# if your database is not locally hosted mysql -u username -p -h dbhost dbname &lt; filename.sql
+mysql -u username -p database_name &lt; file.sql 
+mysqldump -u username -p dbname &gt; filename.sql
+mysql -u username -p database_name &lt; file.sql  Note-1: It is better to use the full path of the SQL file file.sql. Note-2: Use -R and --triggers to keep the routines and triggers of original database. 		They are not copied by default. Note-3 You may have to create the (empty) database from mysql if it  		doesn't exist already and the exported SQL don't          contain CREATE DATABASE (exported with --no-create-db or -n option),          before you can import it.
+mysql -u username -p dbname &lt; filename.sql
+mysql&gt; use db_name; mysql&gt; source backup-file.sql; 

@@ -1,0 +1,2 @@
+__code-examples__javascript__nuxt-property-decorator_watch__?
+import {   Watch, } from &quot;nuxt-property-decorator&quot;  @Component({   components: { comp }, }) export class MyComponent extends Vue {   @Watch(&quot;child&quot;)   onChildChanged(val: string, oldVal: string) {} }

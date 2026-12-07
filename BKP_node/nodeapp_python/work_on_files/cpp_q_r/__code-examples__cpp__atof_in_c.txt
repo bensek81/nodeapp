@@ -1,0 +1,2 @@
+__code-examples__cpp__atof_in_c__?
+#include &lt;stdio.h&gt; #include &lt;stdlib.h&gt; #include &lt;string.h&gt;  int main () {    float val;    char str[20];        strcpy(str, &quot;98993489&quot;);    val = atof(str);//returns the string as a floating point number    printf(&quot;String value = %s, Float value = %f\n&quot;, str, val);     strcpy(str, &quot;tutorialspoint.com&quot;);    val = atof(str);    printf(&quot;String value = %s, Float value = %f\n&quot;, str, val);     return(0); }

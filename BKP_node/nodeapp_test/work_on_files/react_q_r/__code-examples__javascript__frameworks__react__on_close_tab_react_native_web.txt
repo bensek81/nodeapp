@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__on_close_tab_react_native_web__?
+import { Beforeunload } from 'react-beforeunload';
+
+class Example extends React.Component {
+  state = { value: '' };
+
+  render() {
+    return (
+      <>
+        {value !== '' && (
+          <Beforeunload onBeforeunload={(event) => event.preventDefault()} />
+        )}
+        <input
+          onChange={(event) => this.setState({ value: event.target.value })}
+          value={this.state.value}
+        />
+      </>
+    );
+  }
+}

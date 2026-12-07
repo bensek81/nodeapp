@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__react_get_data_attribute_from_element__?
+const removeId = e.target.getAttribute("data-remove");__code-examples__javascript__frameworks__react__react_get_data_attribute_from_element__?
+<div data-id={someId} >Test</div>
+
+const id = e.target.getAttribute("data-id");
+//alternate to getAttribute
+const id = e.target.attributes.getNamedItem("data-id").value;

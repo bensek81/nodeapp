@@ -1,0 +1,3 @@
+__code-examples__python__translate_sentences_in_python__?
+# First install translate with pip in cmd pip install translate  # Code from translate import Translator translator= Translator(from_lang=&quot;german&quot;,to_lang=&quot;spanish&quot;) translation = translator.translate(&quot;Guten Morgen&quot;) print(translation)
+Welcome to Python programming

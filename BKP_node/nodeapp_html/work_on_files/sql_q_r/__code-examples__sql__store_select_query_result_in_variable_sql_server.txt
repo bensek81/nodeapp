@@ -1,0 +1,2 @@
+__code-examples__sql__store_select_query_result_in_variable_sql_server__?
+DECLARE @result1 TABLE (a INT, b INT, c INT)  INSERT INTO @result1 SELECT a, b, c FROM table1  SELECT a AS val FROM @result1 UNION SELECT b AS val FROM @result1 UNION SELECT c AS val FROM @result1 

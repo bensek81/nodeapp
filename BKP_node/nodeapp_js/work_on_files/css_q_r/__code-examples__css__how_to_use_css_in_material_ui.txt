@@ -1,0 +1,3 @@
+__code-examples__css__how_to_use_css_in_material_ui__?
+&lt;Button   classes={{     root: classes.root, // class name, e.g. `classes-nesting-root-x`     label: classes.label, // class name, e.g. `classes-nesting-label-x`   }} &gt;   classes nesting &lt;/Button&gt;
+import React from 'react'; import Button from '@material-ui/core/Button'; import './PlainCssButton.css';  export default function PlainCssButton() {   return (     &lt;div&gt;       &lt;Button&gt;Default&lt;/Button&gt;       &lt;Button className=&quot;button&quot;&gt;Customized&lt;/Button&gt;     &lt;/div&gt;   ); }

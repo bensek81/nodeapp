@@ -1,0 +1,2 @@
+__code-examples__sql__get_column_name_sql_server__?
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = N'Customers'

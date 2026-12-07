@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_play_sound_onclick__?
+var audio = new Audio(&quot;folder_name/audio_file.mp3&quot;); audio.play();
+var audio = new Audio(&quot;soundfile.wav&quot;);  document.onclick = function() {   audio.play(); }
+&lt;script&gt; function play() {   var audio = new Audio('https://interactive-examples.mdn.mozilla.net/media/examples/t-rex-roar.mp3');   audio.play(); } &lt;/script&gt; &lt;button onclick-&quot;play();&quot;&gt;PLAY MY AUDIO&lt;/button&gt;
+&lt;audio id=&quot;audio&quot; src=&quot;http://www.soundjay.com/button/beep-07.wav&quot; autoplay=&quot;false&quot; &gt;&lt;/audio&gt; &lt;a onclick=&quot;playSound();&quot;&gt; Play&lt;/a&gt; &lt;script&gt;   function playSound() {   var sound = document.getElementById(&quot;audio&quot;);   sound.play(); } &lt;/script&gt;

@@ -1,0 +1,2 @@
+__code-examples__php__how_get_all_files_name_in_one_folder_in_laravel__?
+        $filesName = \File::files(base_path().'\database\migrations\\');         $arr = [];         foreach ($filesName as $file) {             $ex = explode(&quot;\\&quot;  , $file);             array_push($arr , $ex[count($ex) - 1]);         }

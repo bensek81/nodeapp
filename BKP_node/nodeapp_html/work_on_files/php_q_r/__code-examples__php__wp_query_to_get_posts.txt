@@ -1,0 +1,2 @@
+__code-examples__php__wp_query_to_get_posts__?
+&lt;?php  $args = array(  	'post_type'   =&gt; 'post', 	'post_status' =&gt; 'future' ); $scheduled = new WP_Query( $args );  if ( $scheduled-&gt;have_posts() ) :  ?&gt; 	&lt;?php while( $scheduled-&gt;have_posts() ) : $scheduled-&gt;the_post() ?&gt; 		&lt;!-- Display Post Here --&gt; 	&lt;?php endwhile ?&gt; &lt;?php else : ?&gt; 	&lt;!-- Content If No Posts --&gt; &lt;?php endif ?&gt;

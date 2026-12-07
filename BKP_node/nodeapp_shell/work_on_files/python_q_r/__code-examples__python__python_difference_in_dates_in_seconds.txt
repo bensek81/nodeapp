@@ -1,0 +1,2 @@
+__code-examples__python__python_difference_in_dates_in_seconds__?
+future_date = datetime.datetime(1970, 1, 2) past_date = datetime.datetime(1970, 1, 1)  difference = (future_date - past_date) Calculate difference in time   total_seconds = difference.total_seconds() Convert time difference to seconds   print(total_seconds) OUTPUT 86400.0

@@ -1,0 +1,2 @@
+__code-examples__javascript__first_remove_active_class_from_classlist_and_append_to_current_element_using_javascript__?
+function myFunction(e) {   if (document.querySelector('#navList a.active') !== null) {     document.querySelector('#navList a.active').classList.remove('active');   }   e.target.className = &quot;active&quot;; }

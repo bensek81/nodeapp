@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__get_left_position_based_on_container_jquery__?
+const childPos = obj.offset();
+const parentPos = obj.parent().offset();
+const childOffset = {
+    top: childPos.top - parentPos.top,
+    left: childPos.left - parentPos.left
+}

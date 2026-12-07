@@ -1,0 +1,2 @@
+__code-examples__java__get_number_of_lines_in_a_file_java__?
+BufferedReader reader = new BufferedReader(new FileReader(&quot;file.txt&quot;)); int lines = 0; while (reader.readLine() != null) lines++; reader.close(); 

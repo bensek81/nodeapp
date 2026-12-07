@@ -1,0 +1,4 @@
+__code-examples__cpp__Sum_of_two_large_numbers_in_C%2B%2B__?
+#include&lt;iostream&gt; int add(int,int); int main() { 	using namespace std; 	int a,b; 	cout&lt;&lt;&quot;Enter first number: &quot;; 	cin&gt;&gt;a; 	cout&lt;&lt;&quot;Enter second number: &quot;; 	cin&gt;&gt;b; 	cout&lt;&lt;&quot;Sum = &quot;&lt;&lt;add(a,b); } int add(int x,int y) { 	return(x+y); }
+#include&lt;iostream&gt; using namespace std; int main() { 	double number1,number2;   	double sum0;   	sum=number1+number2;   	cout&lt;&lt;sum; }
+string sum(string a, string b){     string res=&quot;&quot;;     while(a.length() &lt; b.length()) a=&quot;0&quot;+a;     while(b.length() &lt; a.length()) b=&quot;0&quot;+b;     int carry=0;     for(int i=a.length()-1;i&gt;=0;i--)     {         int tmp=a[i]-48 + b[i]-48 + carry;         carry=tmp/10;         tmp=tmp%10;         res=(char)(tmp+48)+res;     }     if(carry&gt;0) res=&quot;1&quot;+res;     return res; }

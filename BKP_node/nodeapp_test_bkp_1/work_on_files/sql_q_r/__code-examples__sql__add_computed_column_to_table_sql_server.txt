@@ -1,0 +1,2 @@
+__code-examples__sql__add_computed_column_to_table_sql_server__?
+                                     ALTER TABLE persons ADD full_name AS (first_name + ' ' + last_name) PERSISTED; 

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_target_checkbox_in_jquery__?
+// How to target a checkbox with jquery
+var checkboxElement = $('input:checkbox');
+var checkboxInAFruityDiv = $('div.fruit input:checkbox');
+var checkboxWithFruityClass = $('input:checkbox.fruit');

@@ -1,0 +1,2 @@
+__code-examples__css__css_in_sql_query__?
+SELECT  'test1' AS [@class]     , ( SELECT  'test2' as [@class]         , (SELECT 'Name' FOR XML PATH(''))         FOR XML PATH('td'), type)     ,(SELECT  'test3' as [@class]         , (SELECT 'Value' FOR XML PATH(''))         FOR XML PATH('td'), type)  FOR XML PATH('tr'), type

@@ -1,0 +1,2 @@
+__code-examples__html__full_height_div_inside_td__?
+&lt;table border=&quot;1&quot; style=&quot;height:300px; width: 100px;&quot;&gt;  &lt;tr&gt;&lt;td&gt;cell1&lt;/td&gt;&lt;td&gt;cell2&lt;/td&gt;&lt;/tr&gt;  &lt;tr&gt;    &lt;td style=&quot;height: 1px&quot;&gt; &lt;!-- or 100% --&gt;      &lt;div style=&quot;height: 100%; width: 100%; background-color:pink;&quot;&gt;&lt;/div&gt;    &lt;/td&gt;    &lt;td&gt;long text long text long text long text long text long text&lt;/td&gt;  &lt;/tr&gt; &lt;/table&gt;

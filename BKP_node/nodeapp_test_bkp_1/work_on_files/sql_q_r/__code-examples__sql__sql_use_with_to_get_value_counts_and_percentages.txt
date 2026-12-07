@@ -1,0 +1,2 @@
+__code-examples__sql__sql_use_with_to_get_value_counts_and_percentages__?
+SELECT event,         count(event) as event_count,        count(event) * 100.0 / (select count(*) from event_information) as event_percent FROM event_information group by event 

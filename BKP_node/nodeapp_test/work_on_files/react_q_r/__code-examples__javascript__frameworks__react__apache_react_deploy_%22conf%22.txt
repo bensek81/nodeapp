@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__apache_react_deploy_%22conf%22__?
+<VirtualHost *:80>
+  DocumentRoot/Users/Your User Name/Sites/
+  <Directory"/Users/Your User Name/Sites/">
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Order allow,deny
+    Allow from all
+    Require all granted
+  </Directory>
+</VirtualHost>

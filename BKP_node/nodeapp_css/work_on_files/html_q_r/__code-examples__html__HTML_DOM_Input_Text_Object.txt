@@ -1,0 +1,2 @@
+__code-examples__html__HTML_DOM_Input_Text_Object__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;input type=&quot;text&quot; id=&quot;myText&quot; value=&quot;Here is were your Text Input goes&quot;&gt;  &lt;button onclick=&quot;myFunction()&quot;&gt;Try it&lt;/button&gt;  &lt;p id=&quot;output&quot;&gt;&lt;/p&gt;  &lt;script&gt; function myFunction() {   var x = document.getElementById(&quot;myText&quot;).value;   document.getElementById(&quot;output&quot;).innerHTML = x; } &lt;/script&gt;  &lt;/body&gt; &lt;/html&gt; 

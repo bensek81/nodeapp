@@ -1,0 +1,2 @@
+__code-examples__java__java_string_replace_character_at_position__?
+String str = in.nextLine();	//Original String char cr = in.next().charAt(0); // character to replace int index = in.nextInt();	// Index where replaced str = str.substring(0, index) + cr + str.substring(index + 1);// modified string 

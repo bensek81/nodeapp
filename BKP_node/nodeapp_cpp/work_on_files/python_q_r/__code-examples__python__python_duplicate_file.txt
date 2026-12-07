@@ -1,0 +1,3 @@
+__code-examples__python__python_duplicate_file__?
+&gt;&gt;&gt; import shutil &gt;&gt;&gt; # Copy the file in same folder with different name &gt;&gt;&gt; shutil.copy('original.txt', 'duplicate.txt') '/home/username/duplicate.txt' &gt;&gt;&gt; shutil.copy('original.txt', 'my_folder/duplicate.txt') '/home/username/my_folder/duplicate.txt'
+import shutil  original = r'original path where the file is currently stored\file name.file extension' target = r'target path where the file will be copied\file name.file extension'  shutil.copyfile(original, target) 

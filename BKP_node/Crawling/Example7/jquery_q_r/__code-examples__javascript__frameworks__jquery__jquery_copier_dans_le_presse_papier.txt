@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_copier_dans_le_presse_papier__?
+$('.copy_button').on( 'click', function(e){
+        e.preventDefault();
+        copyToClipboard( $(this).attr('href') );
+    });
+
+    function copyToClipboard(element) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(element).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }

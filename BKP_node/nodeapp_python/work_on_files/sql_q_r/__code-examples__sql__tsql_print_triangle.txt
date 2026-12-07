@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_print_triangle__?
+-- generate a guid table ;with guids( i, guid ) as (     select 1 as i, newid()         union all     select i + 1, newid()         from guids         where i &lt; 20 )  -- print triangle   select replicate('* ', i)     from guids  order by i asc option (maxrecursion 30)  -- print triangle inverted manner select replicate('* ', i)     from guids  order by i desc

@@ -1,0 +1,2 @@
+__code-examples__java__alert_dialog_on_android__?
+new AlertDialog.Builder(this)     .setTitle(&quot;Closing application&quot;)     .setMessage(&quot;Are you sure you want to exit?&quot;)     .setPositiveButton(&quot;Yes&quot;, new DialogInterface.OnClickListener() {           @Override           public void onClick(DialogInterface dialog, int which) {            }      }).setNegativeButton(&quot;No&quot;, null).show(); 

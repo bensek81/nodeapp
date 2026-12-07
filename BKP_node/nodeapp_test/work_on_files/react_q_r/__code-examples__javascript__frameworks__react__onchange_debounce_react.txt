@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__onchange_debounce_react__?
+import React, { useCallback } from 'react';
+import _ from 'lodash';
+
+const MyComponent = ({ data, handleInputChange }) => {
+  const debounceFunc = useCallback(
+    _.debounce(e => handleInputChange(e), 500),
+    []
+  );
+
+  const handleChange = e => {
+    debounceFunc(e);
+  };
+  return <TextInput data={data} onChange={handleChange} />;
+};
+
+export default MyComponent;

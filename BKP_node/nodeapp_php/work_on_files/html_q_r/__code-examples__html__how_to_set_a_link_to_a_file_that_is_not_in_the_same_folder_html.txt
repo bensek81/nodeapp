@@ -1,0 +1,2 @@
+__code-examples__html__how_to_set_a_link_to_a_file_that_is_not_in_the_same_folder_html__?
+Within the same folder, just use the file name:  &lt;a href=&quot;theFile.html&quot;&gt;my link&lt;/a&gt;  Within the parent folder's directory: &lt;a href=&quot;../theFile.html&quot;&gt;my link&lt;/a&gt;  Within a sub-directory: &lt;a href=&quot;theSubDirectory/thefile.html&quot;&gt;my link&lt;/a&gt;

@@ -1,0 +1,2 @@
+__code-examples__css__css_percentrage_minus_px__?
+You can use calc:  height: calc(100% - 18px); Note that some old browsers don't support the CSS3 calc() function, so implementing the vendor-specific versions of the function may be required:  /* Firefox */ height: -moz-calc(100% - 18px); /* WebKit */ height: -webkit-calc(100% - 18px); /* Opera */ height: -o-calc(100% - 18px); /* Standard */ height: calc(100% - 18px);

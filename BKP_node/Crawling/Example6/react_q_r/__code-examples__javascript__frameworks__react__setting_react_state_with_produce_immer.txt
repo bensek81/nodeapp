@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__setting_react_state_with_produce_immer__?
+//Initialising State
+const [filters, setFilters] = useState({});
+
+
+//Setting State
+
+setFilters((filters) => (
+        produce(filters, draftFilters => {
+          if (param[0] === 'page') {
+            draftFilters.page = parseInt(param[1], 10)
+          }
+          if (param[0] === 'per_page') {
+            draftFilters.perPage = parseInt(param[1], 10)
+          }
+        })
+      ));

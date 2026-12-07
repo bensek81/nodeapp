@@ -1,0 +1,6 @@
+__code-examples__php__if_condition_in_php__?
+ &lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;bigger&nbsp;than&nbsp;b&quot;; }&nbsp;elseif&nbsp;($a&nbsp;==&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;equal&nbsp;to&nbsp;b&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;smaller&nbsp;than&nbsp;b&quot;; } ?&gt;  
+ &lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;bigger&nbsp;than&nbsp;b&quot;; &nbsp;&nbsp;$b&nbsp;=&nbsp;$a; } ?&gt;  
+$a = random_int(0, 10); $b = random_int(0, 10); if ($a &gt; $b) {   echo 'a is greater than b'; } elseif ($a == $b) {   echo 'a is equal to b'; } else {   echo 'a is less than b'; }
+ easy way to execute conditional html / javascript / css / other language code with php if else:  &lt;?php if (condition): ?&gt;  html code to run if condition is true  &lt;?php else: ?&gt;  html code to run if condition is false  &lt;?php endif ?&gt;  
+if (condition) {   expression }

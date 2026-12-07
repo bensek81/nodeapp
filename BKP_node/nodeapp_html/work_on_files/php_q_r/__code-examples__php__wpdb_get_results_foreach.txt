@@ -1,0 +1,3 @@
+__code-examples__php__wpdb_get_results_foreach__?
+$results=$wpdb-&gt;get_results(&quot;SELECT * FROM your_table_name WHERE id LIKE' . $id . ';&quot;); foreach($results  as $key =&gt; $row) { // each column in your row will be accessible like this $my_column = $row-&gt;column_name;}
+ 	$records=$wpdb-&gt;query(&quot;SELECT * FROM $wpdb-&gt;posts WHERE post_type = 'elements' AND post_status = 'publish'&quot;);  	while($data=$records-&gt;fetch_assoc()) 	{ 		print_r($data); 	} 	 }

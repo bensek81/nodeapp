@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_ensure_the_user_inouts_a_int_and_not_anything_else_c%2B%2B__?
+int x;     std::cin &gt;&gt; x;     while(std::cin.fail()) {         std::cout &lt;&lt; &quot;Error&quot; &lt;&lt; std::endl;         std::cin.clear();         std::cin.ignore(256,'\n');         std::cin &gt;&gt; x;     }

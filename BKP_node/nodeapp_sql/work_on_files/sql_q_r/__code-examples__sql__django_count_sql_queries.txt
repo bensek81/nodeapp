@@ -1,0 +1,2 @@
+__code-examples__sql__django_count_sql_queries__?
+&gt;&gt;&gt; from django.conf import settings &gt;&gt;&gt; settings.DEBUG = True &gt;&gt;&gt; from django.db import connection &gt;&gt;&gt; Model.objects.count() &gt;&gt;&gt; # python 3 uses print() &gt;&gt;&gt; print(len(connection.queries)) 1 

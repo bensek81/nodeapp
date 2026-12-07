@@ -1,0 +1,2 @@
+__code-examples__php__get_template_part_parameters__?
+//NEW CLEAN way (WP 5.5.0 &gt;=) of passing variables to template parts   $data = array('foo'=&gt;'bar');  //add your variables as a third parameter get_template_part( 'template-parts/file', 'name', $data );  //In the template part itself: (IMPORTANT NOTE: the name of the variable has to be args) echo $args['foo'];

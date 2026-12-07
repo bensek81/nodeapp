@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__display_toggle_jquery_for_few_seconds__?
+$('.bullet_points_eng').find('.message').show().delay(3000).queue(function(n) {
+  $(this).hide(); n();
+});

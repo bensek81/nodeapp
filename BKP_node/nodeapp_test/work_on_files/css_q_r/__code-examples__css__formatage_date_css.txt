@@ -1,0 +1,2 @@
+__code-examples__css__formatage_date_css__?
+$date_array = explode(&quot;/&quot;,$date); // split the array $var_day = $date_array[0]; //day seqment $var_month = $date_array[1]; //month segment $var_year = $date_array[2]; //year segment $new_date_format = &quot;$var_year-$var_day-$var_month&quot;; // join them together

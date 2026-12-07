@@ -1,0 +1,4 @@
+__code-examples__javascript__window.onload_execute_after_load_page__?
+/* javascript function is executed after 5 seconds page was loaded */ window.onload = function() {    setTimeout(loadAfterTime, 5000) };    function loadAfterTime(){    document.getElementById(&quot;menu&quot;).style.display=&quot;block&quot;; }
+//put your JS code in document.onload = function { 	// the code here will run when all the HTML is loaded (but the css and the images may miss) }  // or in window.onload = function {   // the code here will run when the whole page is loaded (including css and images) }
+&lt;body onload=&quot;script();&quot;&gt; &lt;!-- will call the function script when the body is load --&gt;

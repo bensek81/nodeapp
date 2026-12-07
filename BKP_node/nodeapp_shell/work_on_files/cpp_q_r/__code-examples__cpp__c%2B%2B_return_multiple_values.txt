@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_return_multiple_values__?
+#include &lt;tuple&gt;  std::tuple&lt;int, int&gt; divide(int dividend, int divisor) {     return  std::make_tuple(dividend / divisor, dividend % divisor); }  #include &lt;iostream&gt;  int main() {     using namespace std;      int quotient, remainder;      tie(quotient, remainder) = divide(14, 3);      cout &lt;&lt; quotient &lt;&lt; ',' &lt;&lt; remainder &lt;&lt; endl; }

@@ -1,0 +1,5 @@
+__code-examples__php__php_check_if_variable_is_int__?
+$a = 5; //returns true $a = &quot;5&quot;; //returns false $a = 5.3; //returns false is_int($a);
+// to check the input integer validation we can use is_int() function Syntax: is_int(parameter);  $x = 10; //returns true $x = &quot;123&quot;; //returns false $x = 12.365; //returns false $x = &quot;ankur&quot;; //returns false is_int($x);
+// Check if variable is int $id = &quot;1&quot;;  if(!intval($id)){   throw new Exception(&quot;Not Int&quot;, 404); } else{ 	// this variable is int }
+&lt;?php $strings = array('1820.20', '10002', 'wsl!12'); foreach ($strings as $testcase) {     if (ctype_digit($testcase)) {         echo &quot;The string $testcase consists of all digits.\n&quot;;     } else {         echo &quot;The string $testcase does not consist of all digits.\n&quot;;     } } ?&gt;

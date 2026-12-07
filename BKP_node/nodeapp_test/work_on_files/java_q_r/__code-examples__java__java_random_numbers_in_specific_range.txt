@@ -1,0 +1,3 @@
+__code-examples__java__java_random_numbers_in_specific_range__?
+import java.util.Random;  Random rand = new Random(); int random_integer = rand.nextInt(upperbound-lowerbound) + lowerbound;
+int rand = ThreadLocalRandom.current().nextInt(x,y);

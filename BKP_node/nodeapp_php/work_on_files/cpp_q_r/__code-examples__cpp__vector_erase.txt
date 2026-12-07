@@ -1,0 +1,7 @@
+__code-examples__cpp__vector_erase__?
+// Deletes the second element (vec[1]) vec.erase(vec.begin() + 1);  // Deletes the second through third elements (vec[1], vec[2]) vec.erase(vec.begin() + 1, vec.begin() + 3);
+#include &lt;algorithm&gt; #include &lt;vector&gt;  // using the erase-remove idiom  std::vector&lt;int&gt; vec {2, 4, 6, 8}; int value = 8 // value to be removed vec.erase(std::remove(vec.begin(), vec.end(), value), vec.end());
+vector.erase( vector.begin() + 3 ); // Deleting the fourth element
+vector.erase(position) // remove certain position // or vector.erase(left,right) // remove positions within range 
+// Why not setup a lambda you can use again &amp; again auto removeByIndex =    []&lt;class T&gt;(std::vector&lt;T&gt; &amp;vec, unsigned int index) { 	// This is the meat &amp; potatoes   	vec.erase(vec.begin() + index); };  // Then you can throw whatever vector at it you desire std::vector&lt;std::string&gt; stringvec = {&quot;Hello&quot;, &quot;World&quot;}; // Will remove index 1: &quot;World&quot; removeByIndex(stringvec, 1); // Vector of integers, we will use push_back std::vector&lt;unsigned int&gt; intvec; intvec.push_back(33); intvec.push_back(66); intvec.push_back(99); // Will remove index 2: 99 removeByIndex(intvec, 2);
+Input  : myvector= {1, 2, 3, 4, 5}, iterator= myvector.begin()+2          myvector.erase(iterator); Output : 1, 2, 4, 5  Input  : myvector= {1, 2, 3, 4, 5, 6, 7, 8}, iterator1= myvector.begin()+3, iterator2= myvector.begin()+6          myvector.erase(iterator1, iterator2); Output : 1, 2, 3, 7, 8

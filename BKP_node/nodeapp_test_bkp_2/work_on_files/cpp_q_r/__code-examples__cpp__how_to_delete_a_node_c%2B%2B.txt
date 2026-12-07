@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_delete_a_node_c%2B%2B__?
+void del (node *before_del)  {     node* temp;     temp = before_del-&gt;next;     before_del-&gt;next = temp-&gt;next;     delete temp; } 

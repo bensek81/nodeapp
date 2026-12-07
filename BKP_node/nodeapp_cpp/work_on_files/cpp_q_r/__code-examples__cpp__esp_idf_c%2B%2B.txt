@@ -1,0 +1,2 @@
+__code-examples__cpp__esp_idf_c%2B%2B__?
+#include &lt;stdio.h&gt; #include &quot;freertos/FreeRTOS.h&quot; #include &quot;freertos/task.h&quot; #include &quot;esp_system.h&quot; #include &quot;esp_spi_flash.h&quot;  extern &quot;C&quot; {     void app_main(void); }  void app_main() {     printf(&quot;Hello PlatformIO!\n&quot;); } 

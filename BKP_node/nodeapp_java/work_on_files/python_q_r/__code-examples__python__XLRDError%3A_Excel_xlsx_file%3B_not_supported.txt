@@ -1,0 +1,5 @@
+__code-examples__python__XLRDError%3A_Excel_xlsx_file%3B_not_supported__?
+pandas.read_excel('cat.xlsx', engine='openpyxl')
+pip install xlrd==1.2.0 
+# Make sure pandas is upgraded and that openpyxl is installed then try again pip install pandas --upgrade pip install openpyxl
+As noted in the release email, linked to from the release tweet and noted in large orange warning that appears on the front page of the documentation, and less orange, but still present, in the readme on the repository and the release on pypi:  xlrd has explicitly removed support for anything other than xls files.  In your case, the solution is to:  make sure you are on a recent version of Pandas, at least 1.0.1, and preferably the latest release. 1.2 will make his even clearer. install openpyxl: https://openpyxl.readthedocs.io/en/stable/ change your Pandas code to be: df1 = pd.read_excel(      os.path.join(APP_PATH, &quot;Data&quot;, &quot;aug_latest.xlsm&quot;),      engine='openpyxl', )

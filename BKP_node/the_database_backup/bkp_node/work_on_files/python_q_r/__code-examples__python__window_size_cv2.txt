@@ -1,0 +1,2 @@
+__code-examples__python__window_size_cv2__?
+import cv2 cv2.namedWindow(&quot;output&quot;, cv2.WINDOW_AUTOSIZE)        # Create window with freedom of dimensions im = cv2.imread(&quot;earth.jpg&quot;)                        # Read image imS = cv2.resize(im, (960, 540))                    # Resize image cv2.imshow(&quot;output&quot;, imS)                            # Show image cv2.waitKey(0)                                      # Display the image infinitely until any keypress

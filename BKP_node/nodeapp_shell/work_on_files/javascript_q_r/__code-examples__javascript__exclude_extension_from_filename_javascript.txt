@@ -1,0 +1,2 @@
+__code-examples__javascript__exclude_extension_from_filename_javascript__?
+const file = 'test.jpg'; const filename = file.split('.').slice(0, -1).join('.');

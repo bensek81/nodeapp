@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__how_to_get_element_from_arraylist_react__?
+function NonIdiomaticList(props) {
+  // Build an array of items
+  let array = [];
+  for(let i = 0; i < props.items.length; i++) {
+    array.push(
+      <Item key={i} item={props.items[i]} />
+    );
+  }
+
+  // Render it
+  return (
+    <div>
+      {array}
+    </div>
+  );
+}

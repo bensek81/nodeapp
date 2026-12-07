@@ -1,0 +1,2 @@
+__code-examples__sql__redshift_running_queries__?
+select user_name, db_name, pid, query from stv_recents where status = 'Running';

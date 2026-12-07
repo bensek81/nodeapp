@@ -1,0 +1,2 @@
+__code-examples__python__qspinbox_disable_wheel_python__?
+from PyQt5 import QtWidgets  box = QtWidgets.QSpinBox() box.wheelEvent = lambda event: None

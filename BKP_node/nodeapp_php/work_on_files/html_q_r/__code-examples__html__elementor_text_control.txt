@@ -1,0 +1,2 @@
+__code-examples__html__elementor_text_control__?
+		$this-&gt;add_control( 			'widget_title', 			[ 				'label' =&gt; __( 'Title', 'plugin-domain' ), 				'type' =&gt; \Elementor\Controls_Manager::TEXT, 				'default' =&gt; __( 'Default title', 'plugin-domain' ), 				'placeholder' =&gt; __( 'Type your title here', 'plugin-domain' ), 			] 		);         

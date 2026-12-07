@@ -1,0 +1,11 @@
+__code-examples__cpp__loop__?
+&gt;&gt;&gt; fruits = ['orange', 'apple', 'pear', 'banana', 'kiwi', 'apple', 'banana'] &gt;&gt;&gt; fruits.count('apple') 2 &gt;&gt;&gt; fruits.count('tangerine') 0 &gt;&gt;&gt; fruits.index('banana') 3 &gt;&gt;&gt; fruits.index('banana', 4)  # Find next banana starting a position 4 6 &gt;&gt;&gt; fruits.reverse() &gt;&gt;&gt; fruits ['banana', 'apple', 'kiwi', 'banana', 'pear', 'apple', 'orange'] &gt;&gt;&gt; fruits.append('grape') &gt;&gt;&gt; fruits ['banana', 'apple', 'kiwi', 'banana', 'pear', 'apple', 'orange', 'grape'] &gt;&gt;&gt; fruits.sort() &gt;&gt;&gt; fruits ['apple', 'apple', 'banana', 'banana', 'grape', 'kiwi', 'orange', 'pear'] &gt;&gt;&gt; fruits.pop() 'pear' 
+ivDCugkzcgyuxzhjchxhczcvbcbbcbv DsdSDFdfdSF DFSFSD CHGGhhskfiv 	edfgzhbvbcd   fsdf 
+ 1.0.0 
+mamba install -c conda-forge notebook 
+1234567891011121314151617181920import datetime  def parse_expenses(expenses_string):     &quot;&quot;&quot;Parse the list of expenses and return the list of triples (date, value, currency).     Ignore lin
+3 XOX XXO O_O XXX OOO ___ XOX OX_ XOX 
+Level 2 DFD 1.0
+use App\Http\Middleware\EnsureTokenIsValid;  Route::middleware([EnsureTokenIsValid::class])-&gt;group(function () {     Route::get('/', function () {         //     });      Route::get('/profile', function () {         //     })-&gt;withoutMiddleware([EnsureTokenIsValid::class]); });
+var ctx = canvas.getContext('2d'),     img = new Image;  img.onload = draw; img.src = &quot;http://i.stack.imgur.com/UFBxY.png&quot;; img.src = &quot;http://i.stack.imgur.com/UFBxY.png&quot;;  function draw() {    var dArr = [-1,-1, 0,-1, 1,-1, -1,0, 1,0, -1,1, 0,1, 1,1], // offset array       s = 2,  // thickness scale       i = 0,  // iterator       x = 5,  // final position       y = 5;      // draw images at offsets from the array scaled by s   for(; i &lt; dArr.length; i += 2)     ctx.drawImage(img, x + dArr[i]*s, y + dArr[i+1]*s);      // fill with color   ctx.globalCompositeOperation = &quot;source-in&quot;;   ctx.fillStyle = &quot;red&quot;;   ctx.fillRect(0,0,canvas.width, canvas.height);      // draw original image in normal mode   ctx.globalCompositeOperation = &quot;source-over&quot;;   ctx.drawImage(img, x, y); }
+ 0.1.0 

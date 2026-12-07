@@ -1,0 +1,3 @@
+__code-examples__python__get_terminal_size_python__?
+import os  # you can do like this columns, lines = os.get_terminal_size()  # or  size = os.get_terminal_size()  columns = size.columns lines = size.lines
+from os import get_terminal_size  size = get_terminal_size() # Columns, Lines

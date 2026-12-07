@@ -1,0 +1,3 @@
+__code-examples__php__search_post_by_post_title_in_wordpres__?
+get_post( $post_id )-&gt;post_title
+Code $args = array(&quot;post_type&quot; =&gt; &quot;mytype&quot;, &quot;s&quot; =&gt; $title); $query = get_posts( $args );

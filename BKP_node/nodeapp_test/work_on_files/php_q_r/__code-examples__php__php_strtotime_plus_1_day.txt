@@ -1,0 +1,3 @@
+__code-examples__php__php_strtotime_plus_1_day__?
+// add 1 day to the date above $n = date('Y-m-d', strtotime( $d . &quot; +1 days&quot;));  // add 1 month to the date above $n = date('Y-m-d', strtotime( $d . &quot; +1 month&quot;));  // add 1 year to the date above $n = date('Y-m-d', strtotime( $d . &quot; +1 year&quot;));  // subtract 1 day to the date above $n = date('Y-m-d', strtotime( $d . &quot; -1 days&quot;));  // subtract 1 month to the date above $n = date('Y-m-d', strtotime( $d . &quot; -1 month&quot;));  // subtract 1 year to the date above $n = date('Y-m-d', strtotime( $d . &quot; -1 year&quot;));
+$NewDate = date('Y-m-d', strtotime('+7 days'));

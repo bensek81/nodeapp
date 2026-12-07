@@ -1,0 +1,2 @@
+__code-examples__php__Warning%3A_mysqli_error%28%29_expects_exactly_1_parameter%2C_0__?
+Change  die (mysqli_error());  to  die('Error: ' . mysqli_error($myConnection)); in the query  $query = mysqli_query($myConnection, $sqlCommand) or die (mysqli_error()); 

@@ -1,0 +1,2 @@
+__code-examples__cpp__why_return_0_in_int_main__?
+//So return 0 just give command to compiler that here code end ... int main() {     cout&lt;&lt;&quot;Yes&quot;;//-&gt;this will print as its before return 0 written.     return 0;     cout&lt;&lt;&quot;Nope&quot;;//-&gt;this will not print as its after return 0 written. }

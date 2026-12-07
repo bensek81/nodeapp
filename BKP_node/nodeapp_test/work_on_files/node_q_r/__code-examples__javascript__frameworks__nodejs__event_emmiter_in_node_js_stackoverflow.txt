@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__event_emmiter_in_node_js_stackoverflow__?
+const events = require('events'); 
+
+const eventEmitter = new events.EventEmitter();
+
+eventEmitter.on('scream', function() {
+    console.log("Screaming");
+});
+
+eventEmitter.on('scream', function(name) {
+    console.log(name+" is screaming");
+});
+
+eventEmitter.emit('scream', 'Bob');

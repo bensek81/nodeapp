@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__if_else_condition_on_hide_and_show_in_jquery__?
+<script type="text/javascript">
+  $(document).ready(function(){ 
+    $(".fil-cat").click(function(){
+      var val = $(this).attr('id');
+      if(val == 'allCat'){
+        $('.main-card').show();
+      }else {
+        $('.main-card').hide();
+        $('.'+ val).show();
+      }
+      
+    });
+   });
+</script>

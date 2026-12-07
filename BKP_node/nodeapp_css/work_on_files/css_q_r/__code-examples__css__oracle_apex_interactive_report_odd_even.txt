@@ -1,0 +1,2 @@
+__code-examples__css__oracle_apex_interactive_report_odd_even__?
+/* Give a static ID to the region, for example AlternateRowIR */  #AlternateRowIR .a-IRR-table tr:nth-child(odd) td {      background-color: #DBE5F1; }  #AlternateRowIR .a-IRR-table tr:nth-child(even) td {      background-color: white; }

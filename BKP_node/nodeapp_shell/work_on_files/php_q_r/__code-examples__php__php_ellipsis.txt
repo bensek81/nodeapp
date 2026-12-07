@@ -1,0 +1,3 @@
+__code-examples__php__php_ellipsis__?
+$out = strlen($in) &gt; 50 ? substr($in,0,50).&quot;...&quot; : $in;
+substr($str,0,50);

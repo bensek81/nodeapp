@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_language_explained__?
+#include &lt;iostream&gt; using namespace std; class BaseClass { public:    void disp(){       cout&lt;&lt;&quot;Function of Parent Class&quot;;    } }; class DerivedClass: public BaseClass{ public:    void disp() {       cout&lt;&lt;&quot;Function of Child Class&quot;;    } }; int main() {    /* Reference of base class pointing to     * the object of child class.     */    BaseClass obj = DerivedClass();     obj.disp();    return 0; }

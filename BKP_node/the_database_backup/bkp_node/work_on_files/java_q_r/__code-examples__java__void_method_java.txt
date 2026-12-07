@@ -1,0 +1,3 @@
+__code-examples__java__void_method_java__?
+int a = 20; int b = 20; public static void sum(){ // Void Method   System.out.println(a + b); } public static int sum(){ // Return Function   return a + b; }
+public class methods{   public static void main(String[] args){     printSum(5, 15); // Print 20   }   public static void printSum(int a, int b){     System.out.println(a + b);   }   // Our method should be outside the main methods bounds   // Call your function inside the main method. }

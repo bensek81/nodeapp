@@ -1,0 +1,3 @@
+__code-examples__html__clear_input_file_html_react__?
+e.target.value = null;
+functionThatResetsTheFileInput() {   let randomString = Math.random().toString(36);    this.setState({     theInputKey: randomString   }); }  render() {   return(     &lt;div&gt;       &lt;input type=&quot;file&quot;              key={this.state.theInputKey || '' } /&gt;       &lt;button onClick={this.functionThatResetsTheFileInput()} /&gt;     &lt;/div&gt;   ) } 

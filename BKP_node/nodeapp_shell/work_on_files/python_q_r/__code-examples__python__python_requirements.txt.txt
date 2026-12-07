@@ -1,0 +1,5 @@
+__code-examples__python__python_requirements.txt__?
+pip freeze #view requirements to be created (best done in virtual env) pip freeze &gt; requirements.txt #create requirements.txt (best done in virtual env) pip install -r requirements.txt #install requirements.txt (best done in virtual env)
+pip install -r requirements.txt 
+# to generate the requirements.txt file: pip install pipreqs	# Install via teminal. pipreqs path/to/project	# Generate requirements.txt file # There is now a requirements.txt file in the project folder. # to install a requirements.txt file: pip install -r requirements.txt # please leave a like ;) 
+pip freeze &gt; requirements.txt

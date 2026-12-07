@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_native_datepicker_disable_future_dates__?
+  <DatePicker
+  selected={Filters.from}
+  maxDate={new Date()}  // add this in your date componet
+  onChange={(date) =>
+  setFilters((prev) => ({
+    ...prev,
+    from: date,
+  }))
+  }
+  />

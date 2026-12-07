@@ -1,0 +1,8 @@
+__code-examples__css__css_box_shadow__?
+/* offset-x | offset-y | blur-radius | spread-radius | color */ box-shadow: 2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+#example1 {   box-shadow: 10px 10px 8px #888888; } 
+// Nice and soft box shadow for every day use box-shadow: rgba(0, 0, 0, 0.3) 0px 3px 8px; 
+CSS BOX SHADOW: box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+/*// https://html-css-js.com/css/generator/box-shadow --------------------------------------------------------------*/ -webkit-box-shadow: 5px 5px 15px 5px #000000;    -moz-box-shadow: 5px 5px 15px 5px #000000; 		box-shadow: 5px 5px 15px 5px #000000;  /*//        offset-x | offset-y | blur-radius | spread-radius | color box-shadow: 5px        5px       15px           5px             #000000; --------------------------------------------------------------*/
+border-radius: 40px; border-bottom-left-radius: 0;   background: linear-gradient(145deg, #e6e6e6, #ffffff); box-shadow:  20px 20px 60px #d9d9d9,              -20px -20px 60px #ffffff;  
+box-shadow: 0 0 10px;

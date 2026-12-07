@@ -1,0 +1,6 @@
+__code-examples__php__Fatal_error%3A_Allowed_memory_size_of_536870912_bytes_exhausted_%28tried_to_allocate_119541600_bytes%29_in_C%3A%5Cxampp%5Chtdocs%5Cbackup-vice.php_on_line_67__?
+php --ini  nano /etc/php5/cli/php.ini (it could be different for you)  Search for memory_limit by (ctrl + w)    make memory_limit to -1 or 2G (depending on what you can increase to)    save by (ctrl + x) then enter 
+&lt;?php  ini_set('memory_limit', '1024M'); // or you could use 1G  ?&gt;
+Fatal error: Allowed memory size of 1610612736 bytes exhausted  export COMPOSER_MEMORY_LIMIT=-1 and restart composer update 
+In my case with Xampp with Windows 10  i just changed:  ;memory_limit=512M  by commenting this configuration, in php.ini to:  memory_limit =-1 
+memory_limit = 64M;

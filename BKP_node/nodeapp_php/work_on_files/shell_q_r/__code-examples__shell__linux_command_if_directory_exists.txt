@@ -1,0 +1,2 @@
+__code-examples__shell__linux_command_if_directory_exists__?
+DIR=&quot;/etc/httpd/&quot; if [ -d &quot;$DIR&quot; ]; then   ### Take action if $DIR exists ###   echo &quot;Installing config files in ${DIR}...&quot; else   ###  Control will jump here if $DIR does NOT exists ###   echo &quot;Error: ${DIR} not found. Can not continue.&quot;   exit 1 fi

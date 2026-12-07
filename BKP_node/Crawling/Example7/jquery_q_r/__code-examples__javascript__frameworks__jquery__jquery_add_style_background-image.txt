@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_style_background-image__?
+jQuery(document).ready(function($) {
+    $('.bg-image').css("background-image", "url('myurl.jpg')");
+});__code-examples__javascript__frameworks__jquery__jquery_add_style_background-image__?
+var imageUrl = "images/sky.jpg";
+$(".div_with_class").css("background-image", "url(" + imageUrl + ")");__code-examples__javascript__frameworks__jquery__jquery_add_style_background-image__?
+$('myObject').css('background-image', 'url(' + imageUrl + ')');__code-examples__javascript__frameworks__jquery__jquery_add_style_background-image__?
+$('myObject').css('background-image', 'url(' + imageUrl + ')');

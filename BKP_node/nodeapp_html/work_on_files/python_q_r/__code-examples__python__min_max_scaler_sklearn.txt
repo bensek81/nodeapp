@@ -1,0 +1,2 @@
+__code-examples__python__min_max_scaler_sklearn__?
+from sklearn.preprocessing import MinMaxScaler  scaler = MinMaxScaler() scaler.fit_transform(X_train) scaler.transform(X_test)

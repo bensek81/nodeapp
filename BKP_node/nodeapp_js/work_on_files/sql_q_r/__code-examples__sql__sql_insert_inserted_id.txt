@@ -1,0 +1,2 @@
+__code-examples__sql__sql_insert_inserted_id__?
+-- Never use @@identity or scope_identity() -- they can not always be relied upon  DECLARE @Ids_tbl TABLE ([id] INT); -- Requires table. use variable for scope INSERT INTO [sometable] ([ColA],[ColB]) OUTPUT INSERTED.ID INTO @Ids_tbl(id) VALUES ('valA','valB');  SELECT [id] FROM @Ids_tbl; -- &lt;-- Id(s) in here  

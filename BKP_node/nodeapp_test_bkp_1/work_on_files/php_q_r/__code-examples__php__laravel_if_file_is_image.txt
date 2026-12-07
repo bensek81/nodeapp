@@ -1,0 +1,2 @@
+__code-examples__php__laravel_if_file_is_image__?
+$allowedMimeTypes = ['image/jpeg','image/gif','image/png']; $contentType = $request-&gt;file-&gt;getClientMimeType();  if(! in_array($contentType, $allowedMimeTypes) ){   return response()-&gt;json('error: Not an image'); }else{   return $this-&gt;productService-&gt;storeImage($request-&gt;file); }

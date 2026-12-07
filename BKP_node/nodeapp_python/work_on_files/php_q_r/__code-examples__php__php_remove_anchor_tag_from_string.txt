@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_anchor_tag_from_string__?
+$text = &quot;&lt;a href='http://www.google.com/'&gt;Google1&lt;/a&gt;&lt;br&gt;&quot; .         &quot;&lt;a&gt;Google2&lt;/a&gt;&lt;br&gt;&quot; .         &quot;&lt;afaketag href='http://www.google.com'&gt;Google2&lt;/afaketag&gt;&lt;br&gt;&quot; .         &quot;&lt;afaketag&gt;Google4&lt;/afaketag&gt;&lt;br&gt;&quot; .          &quot;&lt;a href='http://www.google.com'&gt;&lt;img src='someimage.jpg'&gt;&lt;/a&gt;&quot;; echo preg_replace(&quot;/&lt;\/?a( [^&gt;]*)?&gt;/i&quot;, &quot;&quot;, $text);

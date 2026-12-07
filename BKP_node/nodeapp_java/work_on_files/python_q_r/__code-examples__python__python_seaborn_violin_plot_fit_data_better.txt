@@ -1,0 +1,2 @@
+__code-examples__python__python_seaborn_violin_plot_fit_data_better__?
+# Short answer: # Adjust the bandwidth parameter to smaller values. E.g. bw = 0.1  # Example usage: import numpy as np import seaborn as sns import matplotlib.pyplot as plt  data = np.random.rand(100) sns.violinplot(y=data, bw=0.1) # Changing the bw parameter adjusts how #	tightly the data is fit by the kernel density estimate (KDE)

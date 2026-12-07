@@ -1,0 +1,7 @@
+__code-examples__css__align_div_content_center__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.child {   ...   margin: 0 auto; }
+.center_me {   display: flex;   justify-content: center;   align-items: center; }
+// example 1  div { display: grid; place-items: center; }  // example 3 div{ display:flex; align-items:center; }  // example 3 div { width: 100%; margin: 0 auto; }

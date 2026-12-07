@@ -1,0 +1,7 @@
+__code-examples__java__foreach_java__?
+int [] intArray = { 10, 20, 30, 40, 50 };          for( int value : intArray ) {    System.out.println( value ); }
+List&lt;String&gt; items = new ArrayList&lt;&gt;(); items.add(&quot;A&quot;); items.add(&quot;B&quot;); items.add(&quot;C&quot;); items.add(&quot;D&quot;); items.add(&quot;E&quot;);  //lambda //Output : A,B,C,D,E items.forEach(item-&gt;System.out.println(item));  //Output : C items.forEach(item-&gt;{ 	if(&quot;C&quot;.equals(item)){ 		System.out.println(item); 	} });  //method reference //Output : A,B,C,D,E items.forEach(System.out::println);  //Stream and filter //Output : B items.stream() 	.filter(s-&gt;s.contains(&quot;B&quot;)) 	.forEach(System.out::println);
+//itemset contains variables of type &lt;Data Type&gt; for(&lt;Data Type&gt; item : itemset) {   //loop }
+for (String name : names) {     System.out.println(name); }
+List&lt;String&gt; someList = new ArrayList&lt;String&gt;(); // add &quot;monkey&quot;, &quot;donkey&quot;, &quot;skeleton key&quot; to someList for (String item : someList) {     System.out.println(item); }
+names.forEach(name -&gt; System.out.println(name));

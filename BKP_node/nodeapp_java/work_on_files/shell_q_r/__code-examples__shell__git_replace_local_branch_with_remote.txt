@@ -1,0 +1,6 @@
+__code-examples__shell__git_replace_local_branch_with_remote__?
+git reset --hard origin/master 
+git fetch git reset --hard origin/{{branch}} # replace {{branch}} with name
+git reset --hard origin/master
+git reset --hard origin/&lt;branch-name&gt; 
+git branch branch_name -u your_new_remote/branch_name 

@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_disable_scrolling__?
+document.body.style.overflow = 'hidden';
+function disableScrolling(){      var x=window.scrollX;      var y=window.scrollY;      window.onscroll=function(){window.scrollTo(x, y);};  }    function enableScrolling(){      window.onscroll=function(){};  }
+function scrolldown() {   setTimeout(     function()     {       window.scrollTo(0,document.body.scrollHeight);       scrolldown();     }, 2000   ) }  scrolldown()

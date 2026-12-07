@@ -1,0 +1,2 @@
+__code-examples__java__check_element_is_alphabet_java__?
+class Main {   public static void main(String[] args) {      // declare a variable     char c = 'a';      // checks if c is an alphabet     if (Character.isAlphabetic(c)) {       System.out.println(c + &quot; is an alphabet.&quot;);     }     else {       System.out.println(c + &quot; is not an alphabet.&quot;);     }   } }

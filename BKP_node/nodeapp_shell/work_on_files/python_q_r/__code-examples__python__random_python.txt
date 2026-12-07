@@ -1,0 +1,7 @@
+__code-examples__python__random_python__?
+# generate random integer values from random import randint  value = randint(0, 10) print(value) 
+&gt;&gt;&gt; random.uniform(1.5, 1.9) 1.8733202628557872
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+#import random  import random  names = ['Harry', 'John', 'Smith', 'Larry']  #print random name from names print(random.choice(names))  #print random integer in a range of numbers print(random.randint(1, 100)
+from random import randint randint(0,5)#0&lt;=randomNumber&lt;=5
+from random import randint  print(randint(1,3))  #Possible Outputs# #1 #2 #3

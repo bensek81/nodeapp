@@ -1,0 +1,2 @@
+__code-examples__sql__sql_insert_for_each_distinct_value__?
+insert into your_table (col1, col2, col3) select distinct col1, 'newval', col3 from your_table

@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_trigger_change_event__?
+$(selector).trigger(&quot;change&quot;);
+$(&quot;input&quot;).trigger(&quot;click&quot;);
+You can apply any one approach:  $(&quot;#Input_Id&quot;).change(function(){   // 1st     // do your code here     // When your element is already rendered });   $(&quot;#Input_Id&quot;).on('change', function(){    // 2nd (A)     // do your code here     // It will specifically called on change of your element });  $(&quot;body&quot;).on('change', '#Input_Id', function(){    // 2nd (B)     // do your code here     // It will filter the element &quot;Input_Id&quot; from the &quot;body&quot; and apply &quot;onChange effect&quot; on it });
+$(&quot;input&quot;).change(function(){   alert(&quot;The text has been changed.&quot;); });
+$( &quot;#foo&quot; ).on( &quot;click&quot;, function() {   alert( $( this ).text() ); }); $( &quot;#foo&quot; ).trigger( &quot;click&quot; );  $( &quot;#foo&quot; ).on( &quot;custom&quot;, function( event, param1, param2 ) {   alert( param1 + &quot;\n&quot; + param2 ); }); $( &quot;#foo&quot;).trigger( &quot;custom&quot;, [ &quot;Custom&quot;, &quot;Event&quot; ] );
+$('#textareaID').bind('input propertychange', function() {        $(&quot;#yourBtnID&quot;).hide();        if(this.value.length){         $(&quot;#yourBtnID&quot;).show();       } });

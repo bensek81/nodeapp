@@ -1,0 +1,2 @@
+__code-examples__sql__declare_date_variable_sql__?
+//The code below will get you a date and time 72 ago. DECLARE @HoursAgo DATETIME = DATEADD(HOUR, -72, GETDATE()); SELECT @HoursAgo AS DaysOrHoursAgo;

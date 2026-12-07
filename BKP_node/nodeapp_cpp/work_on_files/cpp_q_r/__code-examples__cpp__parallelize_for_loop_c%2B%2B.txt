@@ -1,0 +1,2 @@
+__code-examples__cpp__parallelize_for_loop_c%2B%2B__?
+std::vector&lt;std::string&gt; foo; std::for_each(     std::execution::par_unseq,     foo.begin(),     foo.end(),     [](auto&amp;&amp; item)     {         //do stuff with item     });

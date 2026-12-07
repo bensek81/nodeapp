@@ -1,0 +1,2 @@
+__code-examples__shell__run_adb__command_mac_stackoverflow__?
+echo 'export PATH=$PATH:~/Library/Android/sdk/platform-tools/' &gt;&gt; ~/.bash_profile  source ~/.bash_profile  adb devices 

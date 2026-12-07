@@ -1,0 +1,2 @@
+__code-examples__php__php_get_username_from_iis__?
+//If you've set IIS to authenticate users one or more of these should //contain the username:  $_SERVER['LOGON_USER'] $_SERVER['AUTH_USER'] $_SERVER['REDIRECT_LOGON_USER'] $_SERVER['REDIRECT_AUTH_USER']

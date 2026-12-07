@@ -1,0 +1,2 @@
+__code-examples__cpp__create_vectors_of_vectors_c%2B%2B__?
+typedef std::vector&lt;std::vector&lt;double&gt; &gt; Matrix;  Matrix matrix = { {0.1,1.1,.2},                  {.4,.5,.6},                   {.8,.9,.10}                 }; // Just initilization: int rows = 3; int cols = 3; Matrix m3(rows, std::vector&lt;double&gt;(cols) );

@@ -1,0 +1,3 @@
+__code-examples__php__php_image_to_base64__?
+$path = 'myfolder/myimage.png'; $type = pathinfo($path, PATHINFO_EXTENSION); $data = file_get_contents($path); $base64 = 'data:image/' . $type . ';base64,' . base64_encode($data); 
+$img = $_POST['img']; $img = str_replace('data:image/png;base64,', '', $img); $img = str_replace(' ', '+', $img); $data = base64_decode($img); $file = &quot;images/&quot; . uniqid() . '.png'; $success = file_put_contents($file, $data);

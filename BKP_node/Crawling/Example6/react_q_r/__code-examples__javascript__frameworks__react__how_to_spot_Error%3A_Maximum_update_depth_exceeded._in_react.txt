@@ -1,0 +1,32 @@
+__code-examples__javascript__frameworks__react__how_to_spot_Error%3A_Maximum_update_depth_exceeded._in_react__?
+import React, { Component } from 'react';
+import styled from 'styled-components';
+
+class Item extends React.Component {
+    constructor(props) {
+        super(props);     
+        this.toggle= this.toggle.bind(this);
+        this.state = {
+            details: false
+        } 
+    }  
+    toggle(){
+        const currentState = this.state.details;
+        this.setState({ details: !currentState }); 
+    }
+
+    render() {
+        return (
+            <tr className="Item"> 
+                <td>{this.props.config.server}</td>      
+                <td>{this.props.config.verbose}</td> 
+                <td>{this.props.config.type}</td>
+                <td className={this.state.details ? "visible" : "hidden"}>PLACEHOLDER MORE INFO</td>
+                {<td><span onClick={this.toggle()}>Details</span></td>}
+            </tr>
+    )}
+}
+
+export default Item;__code-examples__javascript__frameworks__react__how_to_spot_Error%3A_Maximum_update_depth_exceeded._in_react__?
+when handle event,change this.toggle() to this.toggle or {()=> this.toggle()}__code-examples__javascript__frameworks__react__how_to_spot_Error%3A_Maximum_update_depth_exceeded._in_react__?
+[Solved] Maximum update depth exceeded in ReactJS

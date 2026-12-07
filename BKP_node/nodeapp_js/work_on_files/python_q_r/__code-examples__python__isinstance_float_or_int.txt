@@ -1,0 +1,4 @@
+__code-examples__python__isinstance_float_or_int__?
+isinstance(n, int) # n = 9, Returns True / n = 5.5, Returns False
+#checks if var is float or integer isinstance(var, (float, int))
+(1.23).is_integer() # Returns false

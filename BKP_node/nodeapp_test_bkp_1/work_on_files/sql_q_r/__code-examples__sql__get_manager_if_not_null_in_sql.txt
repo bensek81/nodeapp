@@ -1,0 +1,2 @@
+__code-examples__sql__get_manager_if_not_null_in_sql__?
+SELECT FIRST_NAME , MANAGER_ID  FROM EMPLOYEES  WHERE MANAGER_ID IS NOT NULL ;

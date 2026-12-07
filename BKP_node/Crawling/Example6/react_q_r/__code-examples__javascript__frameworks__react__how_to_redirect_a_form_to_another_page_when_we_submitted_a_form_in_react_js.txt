@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__how_to_redirect_a_form_to_another_page_when_we_submitted_a_form_in_react_js__?
+onSubmitHandler = (e) => {
+    e.preventDefault();
+    this.setState({
+      showName: true
+    });
+    if(this.state.showName){
+      // submitting the form conditionally with javascript
+      document.getElementById("nameForm").submit();
+    }
+  }
+  render() {
+    return (
+      <div>
+        <form
+          onSubmit={this.onSubmitHandler}
+          id="nameForm"
+          action="https://google.com"
+          method="GET"
+        >
+          <label>Enter the Name</label>
+          <input type="text"
+            name="firstName" onChange={this.inputHandler} value=
+            {this.state.firstName} />
+          <button type="submit" onClick={this.onSubmitHandler}>Submit</button>
+          {this.state.showName && <p>"FirstName: " {this.state.firstName}</p>}
+        </form>
+      </div>
+    );
+  }

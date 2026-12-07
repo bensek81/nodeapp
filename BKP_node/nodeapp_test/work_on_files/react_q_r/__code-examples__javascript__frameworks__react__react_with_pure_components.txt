@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__react_with_pure_components__?
+Simple example of react pure component
+
+import React from 'react';
+
+class PercentageStat extends React.PureComponent {
+
+  render() {
+    const { label, score = 0, total = Math.max(1, score) } = this.props;
+
+    return (
+      <div>
+        <h6>{ label }</h6>
+        <span>{ Math.round(score / total * 100) }%</span>
+      </div>
+    )
+  }
+}

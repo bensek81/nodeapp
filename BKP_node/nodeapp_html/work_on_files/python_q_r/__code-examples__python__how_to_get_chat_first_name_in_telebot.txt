@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_chat_first_name_in_telebot__?
+@bot.message_handler(func=lambda message: True) def send_message(message:str):  user_first_name = str(message.chat.first_name) bot.reply_to(message, 'Hi ' + user_frist_name)  # Result: Hi Saeed

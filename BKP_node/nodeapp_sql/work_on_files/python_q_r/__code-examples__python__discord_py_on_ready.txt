@@ -1,0 +1,4 @@
+__code-examples__python__discord_py_on_ready__?
+@client.event			# Tells Discord that it's a event async def on_ready():	# Important that the    						# name of the event is      					# &quot;on_ready&quot;     print(&quot;Ready!&quot;)		# Prints ready to the console 
+import discord  client = discord.Client()  @client.event async def on_ready():     print('Logged in as {0.user}'.format(client))  @client.event async def on_message(message):     if message.author == client.user:         return      if message.content.startswith('$hello'):         await message.channel.send('Hello!')  client.run('your token here')
+import discord  client = discord.Client()  @client.event async def on_ready():     print('We have logged in as {0.user}'.format(client))  @client.event async def on_message(message):     if message.author == client.user:         return      if message.content.startswith('$hello'):         await message.channel.send('Hello!')  client.run('your token here')

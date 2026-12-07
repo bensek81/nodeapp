@@ -1,0 +1,2 @@
+__code-examples__java__crear_objetos_automaticamente_java__?
+public ArrayList crearColegio(int numeroAlumnos ) { ArrayList al = new ArrayList();  for ( int i=0; i &lt; numeroAlumnos; i++) { Alumno alumno = new Alumno(); al.add( alumno ); } return al; }

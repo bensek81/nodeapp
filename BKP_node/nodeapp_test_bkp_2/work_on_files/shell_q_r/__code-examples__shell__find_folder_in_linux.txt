@@ -1,0 +1,7 @@
+__code-examples__shell__find_folder_in_linux__?
+find / -type d -name 'folder_name'
+find . -type d | grep DIRNAME
+find -type d -iname $name
+find / -name &quot;dir-name-here&quot;
+$ locate --basename '\pkg' 
+grep -R &quot;DocumentRoot&quot; file or folder

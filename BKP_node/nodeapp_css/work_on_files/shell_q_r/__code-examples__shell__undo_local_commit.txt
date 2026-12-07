@@ -1,0 +1,7 @@
+__code-examples__shell__undo_local_commit__?
+# Uncommit the changes git reset --soft HEAD~1  # Completely delete the changes git reset --hard HEAD~1
+$ git reset --soft HEAD~1
+$ git reset --hard HEAD~1 
+$ git reset HEAD^ 
+git reset &lt;commitId&gt; # Exemple git reset 5310517
+$ git commit -m &quot;Something terribly misguided&quot; # (0: Your Accident) $ git reset HEAD~                              # (1) [ edit files as necessary ]                    # (2) $ git add .                                    # (3) $ git commit -c ORIG_HEAD                      # (4) 

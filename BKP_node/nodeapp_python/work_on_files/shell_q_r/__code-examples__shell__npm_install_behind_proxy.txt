@@ -1,0 +1,3 @@
+__code-examples__shell__npm_install_behind_proxy__?
+npm config set strict-ssl false npm config set registry &quot;http://registry.npmjs.org/&quot; npm config set proxy http://&lt;username&gt;&lt;password&gt;@proxy-server-url&gt;:&lt;port&gt; npm config set https-proxy http://&lt;username&gt;&lt;password&gt;@proxy-server-url&gt;:&lt;port&gt; npm install
+npm config set strict-ssl false  # Set npm to use http instead of https npm config set registry &quot;http://registry.npmjs.org/&quot;  # install your package with below syntax, can leave out the # username:password section if your proxy does not require # you to authenticate. The &quot;http://&quot; part is very important npm --proxy http://username:password@cacheaddress.com.br:80 install packagename 

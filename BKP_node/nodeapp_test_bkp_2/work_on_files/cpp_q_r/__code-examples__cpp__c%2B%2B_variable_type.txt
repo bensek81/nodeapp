@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_variable_type__?
+std::string str = &quot;text&quot;;	// stores a string int    foo = 3;				// stores any integer float  bar = 3.14;			// stores 32 bit number double baz = 3.14159265;	// stores 64 bit number
+// Example std::cout &lt;&lt; &quot;Data-type = &quot; &lt;&lt; typeid(YourVariable).name() &lt;&lt; &quot;\n&quot;;    // Syntax typeid(YourVariable).name()
+typedef unsigned int u_int; //giving 'unsigned int' a name of u_int

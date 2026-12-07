@@ -1,0 +1,2 @@
+__code-examples__php__phpunit_expect_exception__?
+&lt;?php require_once 'PHPUnit/Framework.php';  class ExceptionTest extends PHPUnit_Framework_TestCase {     public function testException()     {         $this-&gt;expectException(InvalidArgumentException::class);         // or for PHPUnit &lt; 5.2         // $this-&gt;setExpectedException(InvalidArgumentException::class);          //...and then add your test code that generates the exception          exampleMethod($anInvalidArgument);     } }

@@ -1,0 +1,4 @@
+__code-examples__java__exponential_in_java__?
+import java.lang.Math;     class Gfg {         // driver code      public static void main(String args[])      {          double a = 30;          double b = 2;          System.out.println(Math.pow(a, b));             a = 3;          b = 4;          System.out.println(Math.pow(a, b));             a = 2;          b = 6;          System.out.println(Math.pow(a, b));      }  
+There is no exponential operator in Java, you will have to use Math.pow 
+(int) Math.pow(first, second));

@@ -1,0 +1,2 @@
+__code-examples__java__sorting_hashmap_by_key_in_java_8__?
+Map&lt;String, String&gt; newMapSortedByKey = sample.entrySet().stream()                 .sorted((e1,e2) -&gt; e1.getKey().compareTo(e2.getKey()))                 .collect(Collectors.toMap(Map.Entry::getKey, Map.Entry::getValue, (e1,e2) -&gt; e1, LinkedHashMap::new)); 

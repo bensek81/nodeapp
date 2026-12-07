@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_user_quota_on_tablespace__?
+SELECT * FROM DBA_TS_QUOTAS WHERE USERNAME='MY_USER'; ALTER USER my_user QUOTA 500M ON my_tablespace;		 ALTER USER my_user QUOTA UNLIMITED ON my_tablespace;

@@ -1,0 +1,2 @@
+__code-examples__javascript__setinterval_in_angular_6__?
+ngOnInit() {   this.battleInit();   this.id = setInterval(() =&gt; {     this.battleInit();    }, 5000); }  ngOnDestroy() {   if (this.id) {     clearInterval(this.id);   } } 

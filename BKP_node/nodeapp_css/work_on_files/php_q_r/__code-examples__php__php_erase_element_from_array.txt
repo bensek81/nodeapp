@@ -1,0 +1,5 @@
+__code-examples__php__php_erase_element_from_array__?
+$items = ['banana', 'apple'];  unset($items[0]);  var_dump($items); // ['apple']
+//Delete array items with unset(no re-index) or array_splice(re-index)  $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);                               unset($colors[1]);//remove second element, do not re-index array    $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);  array_splice($colors, 1, 1); //remove second element, re-index array
+$array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; unset($array[1]); //Key which you want to delete /* $array: [     [0] =&gt; a     [2] =&gt; c ] */ //OR $array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; array_splice($array, 1, 1);//Offset which you want to delet /* $array: [     [0] =&gt; a     [1] =&gt; c ] */
+foreach ($items as $key =&gt;$item){   if(condition){     unset($item[$key]);   } }

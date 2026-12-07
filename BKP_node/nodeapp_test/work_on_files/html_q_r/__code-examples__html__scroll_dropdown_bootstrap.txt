@@ -1,0 +1,3 @@
+__code-examples__html__scroll_dropdown_bootstrap__?
+       &lt;ul class=&quot;dropdown-menu scrollable-menu&quot; role=&quot;menu&quot;&gt;           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Action&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Another action&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Something else here&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Action&lt;/a&gt;&lt;/li&gt;             ..           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Action&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Another action&lt;/a&gt;&lt;/li&gt;        &lt;/ul&gt; 
+.scrollable-menu {     height: auto;     max-height: 200px;     overflow-x: hidden; } 

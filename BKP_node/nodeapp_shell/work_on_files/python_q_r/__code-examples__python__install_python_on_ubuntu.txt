@@ -1,0 +1,6 @@
+__code-examples__python__install_python_on_ubuntu__?
+# first do: sudo apt-get update # after do: sudo apt-get install python3.6 # then it should be installed
+sudo apt-get install python3.7
+sudo apt install python3.8
+wget https://www.python.org/ftp/python/3.7.5/Python-3.7.5.tgz
+download package file from source apt-get update cd &lt;go downloaded directory&gt; tar -xvf &lt;package file name&gt; cd &lt;goto extracted folder&gt; ./configure make make install # check python version you installed python3 -V 

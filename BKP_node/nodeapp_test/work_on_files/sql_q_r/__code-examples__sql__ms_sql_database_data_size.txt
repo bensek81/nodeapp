@@ -1,0 +1,2 @@
+__code-examples__sql__ms_sql_database_data_size__?
+SELECT DB_NAME(database_id) AS DatabaseName,        Name AS Logical_Name,        Physical_Name,        (size * 8) / 1024 SizeMB FROM sys.master_files WHERE DB_NAME(database_id) = 'MY_DB' 

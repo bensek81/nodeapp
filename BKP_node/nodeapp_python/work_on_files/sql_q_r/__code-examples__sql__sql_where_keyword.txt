@@ -1,0 +1,3 @@
+__code-examples__sql__sql_where_keyword__?
+Filters results to only include data which meets the given condition. Example: Returns orders with a quantity of more than 1 item. SELECT * FROM orders WHERE quantity &gt; 1;
+SELECT id, category, location FROM table WHERE (     category LIKE '%keyword%'     OR location LIKE '%keyword%' )

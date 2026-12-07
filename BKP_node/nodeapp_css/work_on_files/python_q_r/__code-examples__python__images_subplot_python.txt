@@ -1,0 +1,2 @@
+__code-examples__python__images_subplot_python__?
+_, axs = plt.subplots(n_row, n_col, figsize=(12, 12)) axs = axs.flatten() for img, ax in zip(imgs, axs):     ax.imshow(img) plt.show()

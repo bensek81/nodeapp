@@ -1,0 +1,3 @@
+__code-examples__python__count_gabarit_django__?
+#in template you can use the filter length on your model post {{ posts|length }} 
+#views.py #You should instead pass places_count via the context to the template: def places(request):     places = Places.objects.order_by('-published_date')[:10]     places_count = Places.objects.count()     return render(         request, 'templates/places.html', {'places':places, 'places_count': places_count}     ) #in your templatee &lt;div class=&quot;container&quot;&gt;     &lt;h2&gt;Places &lt;span class=&quot;badge&quot;&gt;{{ places_count }}&lt;/span&gt;&lt;/h2&gt; &lt;/div&gt;

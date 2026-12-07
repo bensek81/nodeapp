@@ -1,0 +1,2 @@
+__code-examples__java__java_read_file_text__?
+try(BufferedReader br = new BufferedReader(new FileReader(&quot;file.txt&quot;))) {     StringBuilder sb = new StringBuilder();     String line = br.readLine();      while (line != null) {         sb.append(line);         sb.append(System.lineSeparator());         line = br.readLine();     }     String everything = sb.toString(); }

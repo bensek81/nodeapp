@@ -1,0 +1,5 @@
+__code-examples__javascript__find_sibling_in_jquery__?
+Use jQuery .siblings() to select the matching sibling.  $(this).siblings('.bidbutton');
+$( &quot;li.third-item&quot; ).siblings().css( &quot;background-color&quot;, &quot;red&quot; ); 
+$(myContextNode).siblings(&quot;span.myClass&quot;) 
+&lt;!doctype html&gt; &lt;html lang=&quot;en&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;utf-8&quot;&gt;   &lt;title&gt;siblings demo&lt;/title&gt;   &lt;script src=&quot;https://code.jquery.com/jquery-3.4.1.js&quot;&gt;&lt;/script&gt; &lt;/head&gt; &lt;body&gt;   &lt;div&gt;&lt;span&gt;Hello&lt;/span&gt;&lt;/div&gt; &lt;p class=&quot;selected&quot;&gt;Hello Again&lt;/p&gt; &lt;p&gt;And Again&lt;/p&gt;   &lt;script&gt; $( &quot;p&quot; ).siblings( &quot;.selected&quot; ).css( &quot;background&quot;, &quot;yellow&quot; ); &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt; 

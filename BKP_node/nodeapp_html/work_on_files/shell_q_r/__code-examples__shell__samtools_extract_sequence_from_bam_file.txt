@@ -1,0 +1,2 @@
+__code-examples__shell__samtools_extract_sequence_from_bam_file__?
+# Basic syntax: # For a BAM file: samtools view file.bam | cut -f 10 &gt; output.txt  # For a SAM file: cut -f 10 file.sam &gt; output.txt

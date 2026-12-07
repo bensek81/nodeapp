@@ -1,0 +1,2 @@
+__code-examples__javascript__if_button_is_keeping_pressed_execute_increment_javascript__?
+var timeout; var speed = 500;  // Increment button $('#plus-btn').on('mousedown mouseup mouseleave', e =&gt; {   if (e.type == &quot;mousedown&quot;) {     increment(speed);   } else {     stop()   } });  // Increment function function increment(speed) {   $('#qty-input').val(parseInt($('#qty-input').val()) + 1);   timeout = setTimeout(() =&gt; {     increment(speed * 0.8);   }, speed); }  function stop() {   clearTimeout(timeout); }

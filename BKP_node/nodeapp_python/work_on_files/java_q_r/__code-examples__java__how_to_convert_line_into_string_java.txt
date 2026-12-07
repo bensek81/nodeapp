@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_line_into_string_java__?
+File file = new File(fileName); Scanner input = new Scanner(file); List&lt;String&gt; list = new ArrayList&lt;String&gt;();  while (input.hasNextLine()) {     list.add(input.nextLine()); }  //adds each line of a text file into an ArrayList

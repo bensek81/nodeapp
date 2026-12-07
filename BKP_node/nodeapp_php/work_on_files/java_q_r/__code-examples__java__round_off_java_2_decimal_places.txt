@@ -1,0 +1,2 @@
+__code-examples__java__round_off_java_2_decimal_places__?
+class round{     public static void main(String args[]){      double a = 123.13698;     double roundOff = Math.round(a*100)/100;      System.out.println(roundOff); } } 

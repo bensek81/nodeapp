@@ -1,0 +1,2 @@
+__code-examples__cpp__how_initilaize_deffult_value_to_c%2B%2B_class__?
+class X {   int i = 4;   int j {5}; public:   X(int a) : i{a} {}  //initializes with a and 5   X() = default;      //initializes with 4 and 5 };

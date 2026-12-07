@@ -1,0 +1,2 @@
+__code-examples__css__How_to_access_a_value_defined_in_the_application.properties_file_in_Spring_Boot__?
+@Value(&quot;${userBucket.path}&quot;) private String userBucketPath; (Assumes you have a property in application.properties called userbucket.path)

@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__como_arreglar_el_error_de_Linking.openUrl_no_funciona_react_native__?
+// iOS 9.x or newer
+#import <React/RCTLinkingManager.h>
+
+- (BOOL)application:(UIApplication *)application
+   openURL:(NSURL *)url
+   options:(NSDictionary<UIApplicationOpenURLOptionsKey,id> *)options
+{
+  return [RCTLinkingManager application:application openURL:url options:options];
+}
+
+NO FUNCIONA NADA
+__code-examples__javascript__frameworks__react__como_arreglar_el_error_de_Linking.openUrl_no_funciona_react_native__?
+// iOS 9.x or newer
+#import <React/RCTLinkingManager.h>
+
+- (BOOL)application:(UIApplication *)application
+   openURL:(NSURL *)url
+   options:(NSDictionary<UIApplicationOpenURLOptionsKey,id> *)options
+{
+  return [RCTLinkingManager application:application openURL:url options:options];
+}
+PRINT "NO FUNCIONA"

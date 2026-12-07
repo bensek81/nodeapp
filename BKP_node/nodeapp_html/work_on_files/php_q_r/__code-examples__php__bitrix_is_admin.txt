@@ -1,0 +1,2 @@
+__code-examples__php__bitrix_is_admin__?
+&lt;? global $USER; if ($USER-&gt;IsAdmin()) echo &quot;Вы администратор!&quot;; ?&gt;

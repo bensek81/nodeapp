@@ -1,0 +1,5 @@
+__code-examples__python__convert_to_timestamp_python__?
+import datetime date = '18/05/2020 - 18:05:12'  # convert string to datetimeformat date = datetime.datetime.strptime(date, &quot;%d %m %Y - %H:%M:%S&quot;&quot;)  # convert datetime to timestamp date = datetime.datetime.timestamp(date)
+import datetime date = '18/05/2020 - 18:05:12'  # convert string to datetimeformat date = datetime.datetime.strptime(date, &quot;%d %m %Y - %H:%M:%S&quot;)  # convert datetime to timestamp date = datetime.datetime.timestamp(date)
+from datetime import datetime  timestamp = 1545730073 dt_object = datetime.fromtimestamp(timestamp)  print(&quot;dt_object =&quot;, dt_object) print(&quot;type(dt_object) =&quot;, type(dt_object))
+import time import datetime s = &quot;01/12/2011&quot; time.mktime(datetime.datetime.strptime(s, &quot;%d/%m/%Y&quot;).timetuple())

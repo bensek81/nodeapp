@@ -1,0 +1,5 @@
+__code-examples__python__choose_random_index_from_list_python__?
+import random  foo = ['a', 'b', 'c', 'd', 'e'] print(random.choice(foo))
+random.choice(name of list)
+import random  # Don't forget to install it first with pip install random  ahahfunny = ['ahah ', 'copy-', 'paste ', 'stack overflow',' go ', 'brrr'] #  the biggest index in this list above is 5 (0 being 1 in programming)  print(ahahfunny[random.randint(0, 5)]  # I like this way,        print(random.choice(ahahfunny)) # But this way is WAY thiccer...
+import random  # with replacement = same item CAN be chosen more than once. # without replacement = same item CANNOT be chosen more then once.  # Randomly select 2 elements from list without replacement and return a list random.sample(list_name, 2)  # Randomly select 3 elements from list with replacement and return a list random.choices(set_name, k=3)  # Returns 1 random element from list random.choice(list_name)

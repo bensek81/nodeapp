@@ -1,0 +1,2 @@
+__code-examples__shell__save_android_studio_home_bash_profile__?
+nano ~/.bash_profile   export ANDROID_HOME=/YOUR_PATH_TO/android-sdk export PATH=$ANDROID_HOME/platform-tools:$PATH export PATH=$ANDROID_HOME/tools:$PATH  source ~/.bash_profile echo $ANDROID_HOME

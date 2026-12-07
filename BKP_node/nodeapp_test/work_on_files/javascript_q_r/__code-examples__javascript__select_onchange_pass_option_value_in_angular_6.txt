@@ -1,0 +1,2 @@
+__code-examples__javascript__select_onchange_pass_option_value_in_angular_6__?
+&lt;select (change)=&quot;onChange($event.target.value)&quot;&gt;     &lt;option *ngFor=&quot;let i of devices&quot;&gt;{{i}}&lt;/option&gt; &lt;/select&gt;  onChange(deviceValue) {     console.log(deviceValue); }

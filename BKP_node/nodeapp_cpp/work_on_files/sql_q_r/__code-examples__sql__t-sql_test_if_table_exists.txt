@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_test_if_table_exists__?
+IF (EXISTS (SELECT *                   FROM INFORMATION_SCHEMA.TABLES                   WHERE TABLE_SCHEMA = 'TheSchema'                   AND  TABLE_NAME = 'TheTable')) BEGIN     --Do Stuff END

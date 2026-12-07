@@ -1,0 +1,3 @@
+__code-examples__cpp__Enter_a_key_and_display_it%27s_ascii_value_in_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; int main () {     char c;     cout &lt;&lt; &quot;Enter a character : &quot;;     cin &gt;&gt; c;     cout &lt;&lt; &quot;ASCII value of &quot; &lt;&lt; c &lt;&lt;&quot; is :  &quot; &lt;&lt; (int)c;     return 0; }
+#include&lt;iostream.h&gt; #include&lt;conio.h&gt; void main() {   char a;   clrscr();   cout&lt;&lt;&quot;\nEnter any key: &quot;;   cin&gt;&gt;a;   cout&lt;&lt;&quot;ASCII value of &quot;&lt;&lt;a&lt;&lt;&quot; is: &quot;&lt;&lt;int(a);   getch(); }

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_on_delete_set_null__?
+$table-&gt;...-&gt;onDelete('set null');
+$table-&gt;...-&gt;onDelete('set null');  #First make sure you set the foreign key field as nullable: $table-&gt;integer('foreign_id')-&gt;unsigned()-&gt;nullable(); 
+$table-&gt;foreignId('user_id')       -&gt;constrained()       -&gt;onDelete('cascade');

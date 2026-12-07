@@ -1,0 +1,2 @@
+__code-examples__python__know_menu%27s_height_tkinter__?
+import tkinter as tk  #Init the window window = tk.Tk()  #Creation and attachment of the Menu to the window menuBar = tk.Menu(window) window.config(menu = menuBar)  #Access to the menu's size in pixels wherever you are (in a function for example) menuHeight = window.winfo_children()[3].winfo_reqheight() #Height of the menu menuWidth = window.winfo_children()[3].winfo_reqwidth() #Width of the menu

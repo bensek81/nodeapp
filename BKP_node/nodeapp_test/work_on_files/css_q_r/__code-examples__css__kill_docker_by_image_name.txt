@@ -1,0 +1,2 @@
+__code-examples__css__kill_docker_by_image_name__?
+docker rm $(docker stop $(docker ps -a -q --filter ancestor=&lt;image-name&gt; --format=&quot;{{.ID}}&quot;)) 

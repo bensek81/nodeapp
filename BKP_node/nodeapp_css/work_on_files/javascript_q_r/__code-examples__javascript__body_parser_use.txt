@@ -1,0 +1,5 @@
+__code-examples__javascript__body_parser_use__?
+$&nbsp;npm&nbsp;install&nbsp;body-parser
+var express = require(&quot;express&quot;); var app = express(); var bodyParser = require(&quot;body-parser&quot;); app.use(bodyParser.urlencoded({extended: true}));
+&lt;script&gt; const bodyParser = require(&quot;body-parser&quot;);  app.use(bodyParser.urlencoded({extended:true}));    app.post(&quot;/&quot;, function(req, res){   let firstName = req.body.fNAME;    }); &lt;/script&gt;  &lt;input type=&quot;text&quot; name=&quot;fNAME&quot; placeholder=&quot;First Name&quot;&gt;
+var express = require('express') var bodyParser = require('body-parser')  var app = express()  // create application/json parser var jsonParser = bodyParser.json()  // create application/x-www-form-urlencoded parser var urlencodedParser = bodyParser.urlencoded({ extended: false })  // POST /login gets urlencoded bodies app.post('/login', urlencodedParser, function (req, res) {   res.send('welcome, ' + req.body.username) })  // POST /api/users gets JSON bodies app.post('/api/users', jsonParser, function (req, res) {   // create user in req.body })

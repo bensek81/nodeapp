@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_ckeck_that_email_is_present_in_databse_in_mysqli__?
+$select = mysqli_query($connectionID, &quot;SELECT `email` FROM `game` WHERE `email` = '&quot;.$_POST['email'].&quot;'&quot;) or exit(mysqli_error($connectionID)); if(mysqli_num_rows($select)) {     exit('This email is already being used'); }

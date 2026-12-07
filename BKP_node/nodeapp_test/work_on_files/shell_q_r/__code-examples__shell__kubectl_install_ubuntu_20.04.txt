@@ -1,0 +1,4 @@
+__code-examples__shell__kubectl_install_ubuntu_20.04__?
+sudo apt update sudo apt -y install curl apt-transport-https curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add - echo &quot;deb https://apt.kubernetes.io/ kubernetes-xenial main&quot; | sudo tee /etc/apt/sources.list.d/kubernetes.list sudo apt update sudo apt install kubectl
+curl -LO &quot;https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/linux/amd64/kubectl&quot; 
+sudo apt update sudo apt -y upgrade &amp;&amp; sudo systemctl reboot

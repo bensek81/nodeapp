@@ -1,0 +1,4 @@
+__code-examples__python__python_make_directory_if_not_exists__?
+import os if not os.path.exists('my_folder'): &nbsp; &nbsp; os.makedirs('my_folder')
+from pathlib import Path Path(&quot;/my/directory&quot;).mkdir(parents=True, exist_ok=True)    #python 3.5 above
+try:     os.makedirs(&quot;path/to/directory&quot;) except FileExistsError:     # directory already exists     pass 

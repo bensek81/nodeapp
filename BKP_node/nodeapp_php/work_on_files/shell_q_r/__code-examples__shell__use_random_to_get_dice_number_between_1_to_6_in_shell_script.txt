@@ -1,0 +1,4 @@
+__code-examples__shell__use_random_to_get_dice_number_between_1_to_6_in_shell_script__?
+$(( ( RANDOM % 10 )  + 1 ))
+$(( ( RANDOM % 5 + 1 ))
+$(( ( RANDOM % 6 ) + 1 ))

@@ -1,0 +1,6 @@
+__code-examples__sql__select_query_in_mysql__?
+$sql = &quot;SELECT id, firstname, lastname FROM MyGuests&quot;; $result = $conn-&gt;query($sql);  if ($result-&gt;num_rows &gt; 0) {     // output data of each row     while($row = $result-&gt;fetch_assoc()) {         echo &quot;id: &quot; . $row[&quot;id&quot;]. &quot; - Name: &quot; . $row[&quot;firstname&quot;]. &quot; &quot; . $row[&quot;lastname&quot;]. &quot;&lt;br&gt;&quot;;     } } else {     echo &quot;0 results&quot;; } $conn-&gt;close();
+SELECT * FROM `table_name`; SELECT `col1`,`col2` FROM `table_name`; SELECT `col1 as name`,`col2 as email` FROM `table_name`; SELECT * FROM `table_name` WHERE id = '1';
+SELECT column_name(s) FROM table_name
+SELECT    `nachname` , `vorname`  FROM testadressen WHERE vorname = 'Fischer' 
+SELECT select_list FROM table_name;

@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__get_the_id_of_a_div_in_jquery__?
+	var rid = $(this).attr('id');	//for dynamically created elements__code-examples__javascript__frameworks__jquery__get_the_id_of_a_div_in_jquery__?
+alert($(this).attr('id'))__code-examples__javascript__frameworks__jquery__get_the_id_of_a_div_in_jquery__?
+<script>
+$(document).ready(function(){
+    $("#myBtn").click(function(){
+        var elmId = $("#test").attr("id");
+        alert(elmId);
+    });
+});
+</script>
+
+<body>
+    <div id="testDiv">Data of the Div</div>
+    <br>
+    <button type="button" id="myBtn">Show Div ID</button>
+</body>__code-examples__javascript__frameworks__jquery__get_the_id_of_a_div_in_jquery__?
+$("#YourElementId").val();

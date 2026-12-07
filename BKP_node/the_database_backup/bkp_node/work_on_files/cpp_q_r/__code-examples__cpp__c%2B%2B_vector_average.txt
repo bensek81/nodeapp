@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_vector_average__?
+double avg1(std::vector&lt;int&gt; const&amp; v) {     return 1.0 * std::accumulate(v.begin(), v.end(), 0LL) / v.size(); } 

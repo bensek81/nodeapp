@@ -1,0 +1,6 @@
+__code-examples__cpp__strcmp__?
+#include&lt;stdio.h&gt;  #include&lt;string.h&gt;    int main()  {              char char1[] = &quot;coucou&quot;;      char char2[] = &quot;coucou&quot;;           	if( strcmp(char1, char2) == 0 )        printf(&quot;Strings are the same&quot;);      	else       prinf(&quot;Strings are differentes&quot;);           return 0;  }
+return 	&gt;0 if first string is large     &lt;0 if first string is short      0 if strings are equal      int strcmp ( const char * str1, const char * str2 );
+THINK STRING_1 - STRING_2  strcmp(&quot;ab&quot;,  &quot;ac&quot;);  /* = -1 */ strcmp(&quot;abc&quot;, &quot;ab&quot;);  /* =  1 */ strcmp(&quot;abc&quot;, &quot;abc&quot;); /* =  0 */
+#include &lt;string.h&gt;
+STRCMP (const char *p1, const char *p2) {   const unsigned char *s1 = (const unsigned char *) p1;   const unsigned char *s2 = (const unsigned char *) p2;   unsigned char c1, c2;   do     {       c1 = (unsigned char) *s1++;       c2 = (unsigned char) *s2++;       if (c1 == '\0')         return c1 - c2;     }   while (c1 == c2);   return c1 - c2; }

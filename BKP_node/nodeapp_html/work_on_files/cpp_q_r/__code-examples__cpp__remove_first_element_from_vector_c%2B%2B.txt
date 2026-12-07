@@ -1,0 +1,7 @@
+__code-examples__cpp__remove_first_element_from_vector_c%2B%2B__?
+// Deletes the second element (vec[1]) vec.erase(vec.begin() + 1);  // Deletes the second through third elements (vec[1], vec[2]) vec.erase(vec.begin() + 1, vec.begin() + 3);
+std::vector&lt;int&gt; vect;  vect.erase(vect.begin());
+vector.erase( vector.begin() + 3 ); // Deleting the fourth element
+// Deletes the first element from vector v v.erase(v.begin());
+// Deleting first element vector_name.erase(vector_name.begin());  // Deleting xth element from start vector_name.erase(vector_name.begin()+(x-1));  // Deleting from the last vector_name.pop_back();
+// Why not setup a lambda you can use again &amp; again auto removeByIndex =    []&lt;class T&gt;(std::vector&lt;T&gt; &amp;vec, unsigned int index) { 	// This is the meat &amp; potatoes   	vec.erase(vec.begin() + index); };  // Then you can throw whatever vector at it you desire std::vector&lt;std::string&gt; stringvec = {&quot;Hello&quot;, &quot;World&quot;}; // Will remove index 1: &quot;World&quot; removeByIndex(stringvec, 1); // Vector of integers, we will use push_back std::vector&lt;unsigned int&gt; intvec; intvec.push_back(33); intvec.push_back(66); intvec.push_back(99); // Will remove index 2: 99 removeByIndex(intvec, 2);

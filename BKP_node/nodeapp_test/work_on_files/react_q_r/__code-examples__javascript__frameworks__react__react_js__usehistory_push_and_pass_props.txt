@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__react_js__usehistory_push_and_pass_props__?
+import { useHistory } from "react-router-dom";
+
+const FirstPage = props => {
+    let history = useHistory();
+
+    const someEventHandler = event => {
+       history.push({
+           pathname: '/secondpage',
+           search: '?query=abc',
+           state: { detail: 'some_value' }
+       });
+    };
+
+};
+
+export default FirstPage;
+
+
+Accessing the passed parameter using useLocation from 

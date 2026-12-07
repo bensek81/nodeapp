@@ -1,0 +1,6 @@
+__code-examples__javascript__js_change_url__?
+ window.location.href = &quot;www.google.com&quot;; 
+var url =  window.location.origin + '/foo/foo.php'; history.pushState({}, null, url);
+window.history.pushState('', 'New Page Title', '/new-url.php');
+history.pushState({}, null, newUrl);
+element.setAttribute('href','http://www.google.com');

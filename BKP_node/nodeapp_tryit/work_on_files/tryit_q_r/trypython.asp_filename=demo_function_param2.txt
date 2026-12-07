@@ -1,0 +1,8 @@
+trypython.asp?filename=demo_function_param2__?
+def my_function(country = "Norway"):
+  print("I am from " + country)
+
+my_function("Sweden")
+my_function("India")
+my_function()
+my_function("Brazil")

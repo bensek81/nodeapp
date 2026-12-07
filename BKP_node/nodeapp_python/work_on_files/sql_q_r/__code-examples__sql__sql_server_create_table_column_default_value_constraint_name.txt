@@ -1,0 +1,4 @@
+__code-examples__sql__sql_server_create_table_column_default_value_constraint_name__?
+ALTER TABLE &lt;table_name&gt; ADD DEFAULT &lt;DEFAULT_VALUE&gt; FOR &lt;NAME_OF_COLUMN&gt;
+Name Varchar(255) default &quot;Fred&quot;
+    CREATE TABLE dbo.doc_exz (       column_a INT,       column_b INT CONSTRAINT DF_Doc_Exz_Column_B DEFAULT 50); 

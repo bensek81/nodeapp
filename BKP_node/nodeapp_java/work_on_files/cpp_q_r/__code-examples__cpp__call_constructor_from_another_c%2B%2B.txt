@@ -1,0 +1,2 @@
+__code-examples__cpp__call_constructor_from_another_c%2B%2B__?
+//You can use delegating constructor (since C++11) like this: Foo(int iX)  {     // ... };   Foo() : Foo(10) {    }

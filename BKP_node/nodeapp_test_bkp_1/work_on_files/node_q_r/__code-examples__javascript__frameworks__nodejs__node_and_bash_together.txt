@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_and_bash_together__?
+$ npm install shelljs
+node
+>var shell = require('shelljs');
+>shell.ls();
+>shell.exec('ls');

@@ -1,0 +1,2 @@
+__code-examples__javascript__kendo_grid_get_all_selected_items__?
+var grid = $(&quot;#grid&quot;).data(&quot;kendoGrid&quot;); var selected = []; grid.select().each(function(){     selected.push(grid.dataItem(this)); });

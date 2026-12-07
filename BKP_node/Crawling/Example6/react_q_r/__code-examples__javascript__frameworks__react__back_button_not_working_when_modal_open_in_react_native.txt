@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__back_button_not_working_when_modal_open_in_react_native__?
+//#react native elements bottom sheet close on back button press
+<BottomSheet
+isVisible={isModelVisible}
+modalProps={{
+            animationType: 'fade',
+            hardwareAccelerated: true,
+            onRequestClose: () => {
+              setModelVisible(false);
+            },
+}}>
+  ....
+  <BottomSheet/>

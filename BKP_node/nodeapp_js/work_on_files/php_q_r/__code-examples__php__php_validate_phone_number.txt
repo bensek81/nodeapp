@@ -1,0 +1,2 @@
+__code-examples__php__php_validate_phone_number__?
+$phone = '000-0000-0000';  if(preg_match(&quot;/^[0-9]{3}-[0-9]{4}-[0-9]{4}$/&quot;, $phone)) {   // $phone is valid }

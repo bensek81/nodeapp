@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__react_eslint_prettier__?
+$ yarn add eslint prettier eslint-config-prettier eslint-plugin-prettier eslint-plugin-react eslint-plugin-react-hooks
+
+# .eslintrc
+{
+  "parser": "babel-eslint",
+  "extends": ["airbnb-base", "prettier"],
+  "plugins": ["import"],
+  "env": {
+    "browser": true,
+    "es6": true
+  },
+  "globals": {},
+  "rules": {
+    "import/no-cycle": "warn",
+  },
+  "parserOptions": {
+    "sourceType": "module"
+  }
+}
+
+
+# .prettierc
+{
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": true,
+  "arrowParens": "avoid",
+  "trailingComma": "all"
+}
+__code-examples__javascript__frameworks__react__react_eslint_prettier__?
+// check this out
+https://www.youtube.com/watch?v=bfyI9yl3qfE

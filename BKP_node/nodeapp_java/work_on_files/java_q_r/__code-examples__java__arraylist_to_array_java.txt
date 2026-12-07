@@ -1,0 +1,7 @@
+__code-examples__java__arraylist_to_array_java__?
+new ArrayList&lt;&gt;(Arrays.asList(array));
+String[] arr = list.toArray(new String[list.size()]);
+List&lt;Element&gt; list = Arrays.asList(array);
+List&lt;String&gt; list = new ArrayList&lt;&gt;(); list.add(&quot;a&quot;); list.add(&quot;ab&quot;); list.add(&quot;abc&quot;); list.add(&quot;abcd&quot;); // convert String[] array = list.toArray();
+ArrayList&lt;String&gt; ArrayLister=new ArrayList&lt;&gt;(){ArrayLister.add(&quot;Hi&quot;)}; String[] array=ArrayLister.toArray(String[]); 
+List&lt;String&gt; stockList = new ArrayList&lt;String&gt;(); stockList.add(&quot;stock1&quot;); stockList.add(&quot;stock2&quot;);  String[] stockArr = new String[stockList.size()]; stockArr = stockList.toArray(stockArr);  for(String s : stockArr)     System.out.println(s);

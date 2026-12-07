@@ -1,0 +1,2 @@
+__code-examples__php__laravel_db_ssh__?
+ssh -i ~/dev/awskey.pem -N -L 13306:127.0.0.1:3306 root@ip

@@ -1,0 +1,3 @@
+__code-examples__css__javascript_canvas_pixel_art__?
+canvas {   image-rendering: -moz-crisp-edges;   image-rendering: -webkit-crisp-edges;   image-rendering: pixelated;   image-rendering: crisp-edges; }
+var image = canvas.toDataURL(&quot;image/png&quot;).replace(&quot;image/png&quot;, &quot;image/octet-stream&quot;); window.location.href=image; // it will save locally

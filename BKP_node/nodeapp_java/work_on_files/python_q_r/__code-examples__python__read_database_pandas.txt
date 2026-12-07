@@ -1,0 +1,2 @@
+__code-examples__python__read_database_pandas__?
+from sqlalchemy import create_engine  engine = create_engine(&quot;sqlite:///data.db&quot;)  query = &quot;&quot;&quot; SELECT *    FROM weather; &quot;&quot;&quot;  weather = pd.read_sql(query, engine)

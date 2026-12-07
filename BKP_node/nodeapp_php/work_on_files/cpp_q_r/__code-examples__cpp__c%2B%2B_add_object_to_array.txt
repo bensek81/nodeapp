@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_add_object_to_array__?
+int main() { 	Student st[5]; 	for( int i=0; i&lt;5; i++ ) 	{ 		cout &lt;&lt; &quot;Student &quot; &lt;&lt; i + 1 &lt;&lt; endl; 		cout &lt;&lt; &quot;Enter name&quot; &lt;&lt; endl; 		st[i].getName(); 		cout &lt;&lt; &quot;Enter marks&quot; &lt;&lt; endl; 		st[i].getMarks(); 	} 

@@ -1,0 +1,3 @@
+__code-examples__cpp__size_of_a_matrix_using_vector_c%2B%2B__?
+// finding size of a square matrix myVector[0].size();
+#include &lt;bits/stdc++.h&gt; using namespace std; int main()  {   int rows = 2;   int cols = 2;   int val = 1;   vector&lt; vector&lt;int&gt; &gt; v(rows, vector&lt;int&gt; (cols, val));  /*creates 2d vector &ldquo;v[rows][cols]&rdquo; and initializes all elements to &ldquo;val == 1&rdquo; (default value is 0)*/   v[0][0] = 5;   v[1][1] = 4;   cout &lt;&lt; v[0][0] &lt;&lt; endl; //Output: 5cout &lt;&lt; v[1][0] &lt;&lt; endl; //Output: 1return 0;}

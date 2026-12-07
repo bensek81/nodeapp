@@ -1,0 +1,3 @@
+__code-examples__php__how_to_replace_multiple_characters_in_a_string_in_php__?
+// Provides: You should eat pizza, beer, and ice cream every day $phrase  = &quot;You should eat fruits, vegetables, and fiber every day.&quot;; $healthy = [&quot;fruits&quot;, &quot;vegetables&quot;, &quot;fiber&quot;]; $yummy   = [&quot;pizza&quot;, &quot;beer&quot;, &quot;ice cream&quot;];  $newPhrase = str_replace($healthy, $yummy, $phrase);
+to replace double quotes, you can do this: $newPhrase = str_replace('&quot;', '', $phrase);

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_array_remove_element__?
+//Remove specific value by index array.splice(index, 1);
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;];  var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index  //remove car from the colors array  colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]
+var data = [1, 2, 3];  // remove a specific value // splice(starting index, how many values to remove); data = data.splice(1, 1); // data = [1, 3];  // remove last element data = data.pop(); // data = [1, 2];
+const index = array.indexOf(item); if (index !== -1) array.splice(index, 1);
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;]; var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index //remove car from the colors array colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]
+let value = 3  let arr = [1, 2, 3, 4, 5, 3]  arr = arr.filter(item =&gt; item !== value)  console.log(arr) // [ 1, 2, 4, 5 ]

@@ -1,0 +1,2 @@
+__code-examples__php__get_posts_category__?
+$defaults_param = array( 				'numberposts'      	=&gt; -1, 				'post_type'        	=&gt; 'post', 				'category' 			=&gt; 40 , 				'suppress_filters'	=&gt; false 			); $get_featured_post = get_posts($defaults_param);

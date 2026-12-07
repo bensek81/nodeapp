@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__node_load_file__?
+const fs = require("fs");
+
+// __dirname means relative to script. Use "./data.txt" if you want it relative to execution path.
+fs.readFile(__dirname + "/data.txt", (error, data) => {
+    if(error) {
+        throw error;
+    }
+    console.log(data.toString());
+});

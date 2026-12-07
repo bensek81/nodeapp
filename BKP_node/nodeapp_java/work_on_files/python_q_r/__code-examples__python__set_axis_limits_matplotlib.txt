@@ -1,0 +1,5 @@
+__code-examples__python__set_axis_limits_matplotlib__?
+axes.set_xlim([xmin, xmax]) axes.set_ylim([ymin, ymax])
+axes.set_xlim([xmin, xmax]) axes.set_ylim([ymin, ymax]) axes.set_zlim([zmin, zmax])
+plt.xlim(0, 100)
+import matplotlib.pyplot as plt import numpy as np  fig = plt.figure() fig.set_size_inches(8, 8) ax = fig.add_axes([0.15,0.2,0.7,0.7])   x = np.arange(0, 100, 0.1) y = np.sin(x)  ax.plot(x,y, color='blue', label='Sine wave')  #Set axis limits ax.set_xlim([25, 50]) ax.set_ylim([-1, 1])  plt.show() 

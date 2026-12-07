@@ -1,0 +1,4 @@
+__code-examples__javascript__print_object_javascript__?
+str = JSON.stringify(obj); str = JSON.stringify(obj, null, 4); // (Optional) beautiful indented output. console.log(str); // Logs output to dev tools console. alert(str); // Displays output using window.alert()
+console.log(JSON.stringify(myObject, null, 4));
+ var person = {name:&quot;John&quot;, age:30, city:&quot;New York&quot;};   document.getElementById(&quot;demo&quot;).innerHTML = person;  

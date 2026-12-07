@@ -1,0 +1,2 @@
+__code-examples__java__create_a_min_heap_in_java_using_priority_queue__?
+int arr[]={1,2,1,3,3,5,7};         PriorityQueue&lt;Integer&gt; a=new PriorityQueue&lt;&gt;();         for(int i:arr){             a.add(i);         }         while(!a.isEmpty())             System.out.println(a.poll());

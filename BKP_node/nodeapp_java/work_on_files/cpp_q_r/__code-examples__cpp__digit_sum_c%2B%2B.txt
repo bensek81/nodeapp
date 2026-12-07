@@ -1,0 +1,4 @@
+__code-examples__cpp__digit_sum_c%2B%2B__?
+int x, s = 0;    cout &lt;&lt; &quot;Enter the number : &quot;;    cin &gt;&gt; x;    while (x != 0) {       s = s + x % 10;       x = x / 10;    }
+// sum the digits of an integer int getSum(long long n) {   int sum = 0;   int m = n;   while(n &gt; 0) {         m = n % 10;         sum = sum + m;         n = n / 10;       }    return sum; }
+//1 	int n = 12345, sum = 0;     while(n) {         sum+=n%10;         n/=10;     }     cout &lt;&lt; sum; //15 //2 	int n = 12345, sum = 0;     for (sum = 0; n &gt; 0; sum += n % 10, n /= 10);     cout &lt;&lt; sum; //15

@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_grant_on_all_tables_in_schema__?
+BEGIN    FOR R IN (SELECT owner, table_name FROM all_tables               WHERE owner='OTHER_SCHEMA') LOOP       EXECUTE IMMEDIATE 'GRANT SELECT, INSERT, UPDATE, DELETE ON ' ||                          R.owner || '.' || R.table_name || ' TO MY_SCHEMA';    END LOOP; END;

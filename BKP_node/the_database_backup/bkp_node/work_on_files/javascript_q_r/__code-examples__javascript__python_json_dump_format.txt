@@ -1,0 +1,2 @@
+__code-examples__javascript__python_json_dump_format__?
+&gt;&gt;&gt; import json &gt;&gt;&gt; &gt;&gt;&gt; your_json = '[&quot;foo&quot;, {&quot;bar&quot;:[&quot;baz&quot;, null, 1.0, 2]}]' &gt;&gt;&gt; parsed = json.loads(your_json) &gt;&gt;&gt; print(json.dumps(parsed, indent=4, sort_keys=True)) [     &quot;foo&quot;,      {         &quot;bar&quot;: [             &quot;baz&quot;,              null,              1.0,              2         ]     } ] 

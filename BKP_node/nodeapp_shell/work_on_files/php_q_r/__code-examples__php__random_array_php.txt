@@ -1,0 +1,7 @@
+__code-examples__php__random_array_php__?
+$items = array(1, 2, 3, 4, 5); echo $items[array_rand($items)];
+&lt;?php //array_rand ( array $array [, int $num = 1 ] )  $input&nbsp;=&nbsp;array(&quot;Neo&quot;,&nbsp;&quot;Morpheus&quot;,&nbsp;&quot;Trinity&quot;,&nbsp;&quot;Cypher&quot;,&nbsp;&quot;Tank&quot;); $rand_keys&nbsp;=&nbsp;array_rand($input,&nbsp;2); echo&nbsp;$input[$rand_keys[0]]&nbsp;.&nbsp;&quot;\n&quot;; echo&nbsp;$input[$rand_keys[1]]&nbsp;.&nbsp;&quot;\n&quot;; ?&gt;  
+$array = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]; $random = $array[ Rand(0, count($array)-1) ];  echo $random; // a or b or c
+$colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;,&quot;orange&quot;]; echo $colors[array_rand($colors)];//green (or any color randomly)
+// $min and $max are optional rand($min,$max);
+rand(0,10); or random_int(0,10)

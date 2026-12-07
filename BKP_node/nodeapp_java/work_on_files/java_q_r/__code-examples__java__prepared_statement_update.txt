@@ -1,0 +1,2 @@
+__code-examples__java__prepared_statement_update__?
+   PreparedStatement statement =       connection.prepareStatement(&quot;UPDATE CUSTOMERS SET FNAME = ?, LNAME = ? WHERE ID = ?&quot;)) {   statement.setString(1, customer.getFirstName());   statement.setString(2, customer.getLastName());   statement.setInt(3, customer.getId());

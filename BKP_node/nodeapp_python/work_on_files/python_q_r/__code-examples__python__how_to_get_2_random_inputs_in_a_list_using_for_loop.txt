@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_2_random_inputs_in_a_list_using_for_loop__?
+import random def deal_card():     cards = [11,2,3,4,5,6,7,8,10,10,10,10]     card = random.choice(cards)     return card User_cards = [] Comuputer_cards = [] gameover = False for _ in range(2):     Comuputer_cards.append(deal_card())     User_cards.append(deal_card())

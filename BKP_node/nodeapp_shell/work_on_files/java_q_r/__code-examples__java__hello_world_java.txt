@@ -1,0 +1,8 @@
+__code-examples__java__hello_world_java__?
+public class Main {    public static void main(String[] args) {   	System.out.println(&quot;Hello, World!&quot;);    }    }
+class main {     public static void main(String[] args) {         System.out.println(&quot;Hello World!&quot;);     } } 
+// This is just a line of code, but publilc class.... is needed!         System.out.println(&quot;This will be printed&quot;);
+public class Main {    public static void main(String[] args) {     HelloWorld helloworld = new HelloWorld(&quot;Hello World&quot;);     helloworld.Print()   }   static class HelloWorld{     String sentence;     HelloWorld(String sentence){       this.sentence = sentence;     }     static void Print(){       System.out.println(sentence)       } }
+class HelloWorld {     public static void main(String[] args) {         System.out.println(&quot;Hello, World!&quot;);      } }
+public class FirstProgram  {     public static void main(String[] args)     {         System.out.println(&quot;Hello World.&quot;);     } }
+class App {  public static void main(String[] args)  {   // Make sure to save the file with the .java extension and the program   // name should mark the class name, in this case, App    System.out.println(&quot;Hello World&quot;);   } }

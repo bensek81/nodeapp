@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+//add option to select with jQuery
+$('#selectID').append($('<option>', {
+    value: 1,
+    text: 'Option Text'
+}));__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+$('#ID_DO_SELECT').append('<option value="valor">texto</option>');
+__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+$("#selectList").append(new Option("option text", "value"));__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+$.each(items, function (i, item) {
+    $('#mySelect').append($('<option>', { 
+        value: item.value,
+        text : item.text 
+    }));
+});__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+$('#ddlGroup').append(new Option('Select group', '0'));__code-examples__javascript__frameworks__jquery__add_option_to_select_jquery__?
+Add option to a select list of picklist

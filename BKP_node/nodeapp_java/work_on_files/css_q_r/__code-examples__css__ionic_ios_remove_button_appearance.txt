@@ -1,0 +1,2 @@
+__code-examples__css__ionic_ios_remove_button_appearance__?
+/* add it i global.scss */ .ios{     [type=button], [type=reset], [type=submit], button{         -webkit-appearance: none !important;     } }

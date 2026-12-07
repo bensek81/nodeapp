@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_flatlist_horizontal_scroll__?
+&lt;FlatList   horizontal   pagingEnabled={true}   showsHorizontalScrollIndicator={false}   legacyImplementation={false}   data={this.props.photos}   renderItem={item =&gt; this.renderPhoto(item)}   keyExtractor={photo =&gt; photo.id}   style={{width: SCREEN_WIDTH + 5, height:'100%'}} /&gt;

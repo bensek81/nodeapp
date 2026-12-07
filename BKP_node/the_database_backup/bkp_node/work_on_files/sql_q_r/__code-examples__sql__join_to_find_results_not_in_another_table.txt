@@ -1,0 +1,2 @@
+__code-examples__sql__join_to_find_results_not_in_another_table__?
+SELECT t1.name FROM table1 t1 LEFT JOIN table2 t2 ON t2.name = t1.name WHERE t2.name IS NULL

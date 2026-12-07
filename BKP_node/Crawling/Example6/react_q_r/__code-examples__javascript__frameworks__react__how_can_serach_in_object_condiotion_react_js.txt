@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__how_can_serach_in_object_condiotion_react_js__?
+const people = [
+  {
+    name: 'James',
+    age: 31,
+  },
+  {
+    name: 'John',
+    age: 45,
+  },
+  
+    <div>
+      {people.filter(person => person.age < 60).map(filteredPerson => (
+        <li>
+          {filteredPerson.name}
+        </li>
+      ))}
+    </div>

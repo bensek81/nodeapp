@@ -1,0 +1,2 @@
+__code-examples__javascript__scoll_to_top_on_each_route_react__?
+import { useEffect } from &quot;react&quot;; import { useLocation } from &quot;react-router-dom&quot;;  export default function ScrollToTop() {   const { pathname } = useLocation();    useEffect(() =&gt; {     window.scrollTo(0, 0);   }, [pathname]);    return null; }   function App() {   return (     &lt;Router&gt;       &lt;ScrollToTop /&gt;       &lt;App /&gt;     &lt;/Router&gt;   ); } 

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_the_current_user_in_firebase_android__?
+@Override public void onStart() {     super.onStart();     FirebaseUser currentUser = mAuth.getCurrentUser();     if (currentUser == null) {         // No user is signed in     } else {         // User logged in     } }

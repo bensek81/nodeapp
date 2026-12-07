@@ -1,0 +1,2 @@
+__code-examples__sql__sql_in_array_query__?
+$ids = join(&quot;','&quot;,$galleries);    $sql = &quot;SELECT * FROM galleries WHERE id IN ('$ids')&quot;;

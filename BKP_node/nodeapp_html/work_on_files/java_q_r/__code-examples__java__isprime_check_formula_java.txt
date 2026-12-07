@@ -1,0 +1,2 @@
+__code-examples__java__isprime_check_formula_java__?
+  static boolean isPrime(int n){         boolean result=true;         if(n &lt;= 1) return false;         for(int i = 2; i &lt;= n/2; i++){             if(n % i == 0){                 result = false; //if some number divides it, then prime=false;                 break;             }         }         return result;     }

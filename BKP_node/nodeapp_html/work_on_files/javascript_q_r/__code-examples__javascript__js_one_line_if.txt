@@ -1,0 +1,7 @@
+__code-examples__javascript__js_one_line_if__?
+const condition = true; // (condition) ? if : else (condition) ? console.log(&quot;it is true&quot;) : console.log(&quot;it is false&quot;);
+var time = Date().getHours(); // or something  var clockTime = time &gt; 12 ? 'PM' : 'AM' ; 
+(lemons) ? alert(&quot;please give me a lemonade&quot;) : alert(&quot;then give me a beer&quot;);
+// If statement // if (condition) //code if (5 &gt; 3) return &quot;Is greater&quot;; // &quot;Is greater&quot;  // If else statement // (condition) ? if : else let res = (1 &gt; 3) ? &quot;is greater&quot; : &quot;is less than&quot;;// &quot;is less than&quot;
+var res = 1 == 1 ? 'true' : 'false' // res = true  var res = 1 == 2 ? 'true' : 'false' // res = false
+if (lemons) document.write(&quot;foo gave me a bar&quot;);

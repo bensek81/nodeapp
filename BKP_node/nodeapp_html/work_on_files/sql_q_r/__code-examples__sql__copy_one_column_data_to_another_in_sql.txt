@@ -1,0 +1,4 @@
+__code-examples__sql__copy_one_column_data_to_another_in_sql__?
+UPDATE table SET columnB = columnA; 
+#copy one column data to another in sql  Syntax  UPDATE `table` SET new_column_name = old_column_name;  Example UPDATE `toppers` SET tpicx = tpic;
+UPDATE table_name SET     destination_column_name=orig_column_name WHERE condition_if_necessary 

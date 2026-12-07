@@ -1,0 +1,2 @@
+__code-examples__java__convert_datetime_to_custom_format_in_java_8__?
+DateTimeFormatter oldPattern = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm:ss&quot;); DateTimeFormatter newPattern = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd&quot;);  LocalDateTime datetime = LocalDateTime.parse(input, oldPattern);  String output = datetime.format(newPattern);

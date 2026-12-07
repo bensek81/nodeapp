@@ -1,0 +1,2 @@
+__code-examples__php__drupal_8_get_all_nodes_of_type__?
+$nids = \Drupal::entityQuery('node')-&gt;condition('type','my_custom_type')-&gt;execute(); $nodes =  \Drupal\node\Entity\Node::loadMultiple($nids); 

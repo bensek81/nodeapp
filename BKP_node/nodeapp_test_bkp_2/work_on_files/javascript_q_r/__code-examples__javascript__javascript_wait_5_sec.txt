@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_wait_5_sec__?
+function stateChange(newState) {     setTimeout(function () {         if (newState == -1) {             alert('VIDEO HAS STOPPED');         }     }, 5000); } 
+function sleep(milliseconds) {   const date = Date.now();   let currentDate = null;   do {     currentDate = Date.now();   } while (currentDate - date &lt; milliseconds); }  console.log(&quot;Hello&quot;); sleep(2000); console.log(&quot;World!&quot;);
+setTimeout(function () {         // ...     }, 10000);  // or  .then(() =&gt; {   // ...   ({ timeout: 10000 });       });
+function sleep(ms) { &nbsp;  return new Promise(resolve =&gt; setTimeout(resolve, ms)); }
+timeout(ms) { //pass a time in milliseconds to this function     return new Promise(resolve =&gt; setTimeout(resolve, ms));   }

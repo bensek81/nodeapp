@@ -1,0 +1,4 @@
+__code-examples__javascript__discord.js_bot_activity__?
+bot.user.setActivity('some activity', { type: 'WATCHING' }) // STREAMING, WATCHING, CUSTOM_STATUS, PLAYING, COMPETING .then(presence =&gt; console.log(`Activity set to ${presence.activities[0].name}`))   .catch(console.error); 
+// Set the client user's activity client.user.setActivity('some activity ', { type: 'WATCHING' })   .then(presence =&gt; console.log(`Activity set to ${presence.activities[0].name}`))   .catch(console.error);
+client.user.setActivity(&quot;what the bot is playing&quot;);

@@ -1,0 +1,7 @@
+__code-examples__javascript__get_value_of_checked_radio_button_jquery__?
+$('input[name=&quot;name_of_your_radiobutton&quot;]:checked').val();
+By LOVE Here , name=Gender is the name attribute value of the radio button  $(&quot;input[name='Gender']:checked&quot;).val()
+var value = $('input[name=&quot;name_of_your_radiobutton&quot;]:checked').val();
+$('form input[type=radio]:checked').val();
+$(&quot;input[name=mygroup][value=&quot; + value + &quot;]&quot;).prop('checked', true);
+if ($('input[name=&quot;radioName&quot;]:checked', '#myForm').length) { 	//Yes, it's checked! }

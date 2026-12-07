@@ -1,0 +1,2 @@
+__code-examples__html__javascript_moving_text_from_left_to_right__?
+&lt;style&gt;   div {     overflow: hidden;   }    p {     animation: marquee 2s linear infinite;   }    @keyframes marquee {     from {transform: translateX(-100%); }     to {transform: translateX(100%); }   } &lt;/style&gt;  &lt;div style=&quot;width: 50px&quot;&gt;     &lt;p&gt;Hi&lt;/p&gt; &lt;/div&gt;

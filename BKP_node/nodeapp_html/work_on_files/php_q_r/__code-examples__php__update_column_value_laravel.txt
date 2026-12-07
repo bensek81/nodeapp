@@ -1,0 +1,3 @@
+__code-examples__php__update_column_value_laravel__?
+Page::where('id', $id)-&gt;update(array('image' =&gt; 'asdasd'));
+$page = Page::find($id);  // Make sure you've got the Page model if($page) {     $page-&gt;image = 'imagepath';     $page-&gt;save(); }

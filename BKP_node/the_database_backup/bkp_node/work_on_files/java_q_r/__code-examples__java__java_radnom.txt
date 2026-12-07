@@ -1,0 +1,2 @@
+__code-examples__java__java_radnom__?
+import java.util.Random; int rndNumber;  Random rnd = new Random(); //rnd is the name of the randomizer rndNumber = 1 + rnd.nextInt(9); //int between 1-9

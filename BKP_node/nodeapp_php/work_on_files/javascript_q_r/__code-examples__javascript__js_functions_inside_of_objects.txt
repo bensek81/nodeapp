@@ -1,0 +1,2 @@
+__code-examples__javascript__js_functions_inside_of_objects__?
+var person = {   name: &quot;Fred&quot;,   sayName: function() {     console.log(this.name);   } };  person.sayName();

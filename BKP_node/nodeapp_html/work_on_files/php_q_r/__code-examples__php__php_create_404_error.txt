@@ -1,0 +1,3 @@
+__code-examples__php__php_create_404_error__?
+&lt;?php http_response_code(404); include('my_404.php'); // provide your own HTML for the error page die();
+ErrorDocument 400 /400.phpErrorDocument 401 /401.phpErrorDocument 403 /403.phpErrorDocument 404 /404.php #Don't re-add this lineErrorDocument 500 /500.php

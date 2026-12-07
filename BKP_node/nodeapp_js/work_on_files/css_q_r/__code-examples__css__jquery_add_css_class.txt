@@ -1,0 +1,6 @@
+__code-examples__css__jquery_add_css_class__?
+$(&quot;#elem&quot;).addClass(&quot;classname&quot;);
+$( &quot;p&quot; ).addClass( &quot;myClass yourClass&quot; ); 
+$(&quot;#my_id&quot;).attr(&quot;class&quot;, &quot;my_new_class_name&quot;);
+ $(&quot;div&quot;).addClass(&quot;important&quot;);  addClass() - Adds one or more classes to the selected elements removeClass() - Removes one or more classes from the selected elements toggleClass() - Toggles between adding/removing classes from the selected elements css() - Sets or returns the style attribute
+$( &quot;p&quot; ).removeClass( &quot;myClass noClass&quot; ).addClass( &quot;yourClass&quot; ); 

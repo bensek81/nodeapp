@@ -1,0 +1,3 @@
+__code-examples__php__laravel_sum_group_by__?
+Document::groupBy('users_editor_id')    -&gt;selectRaw('sum(no_of_pages) as sum, users_editor_id')    -&gt;pluck('sum','users_editor_id');     // originally lists(), which was deprecated in favour of pluck in 5.2    // and dropped completely in 5.3    // -&gt;lists('sum','users_editor_id');   // returns array like this: array(   users_editor_id =&gt; sum,   ... )
+$docs = Document::groupBy('users_editor_id')    -&gt;selectRaw('sum(no_of_pages) as sum, users_editor_id')    -&gt;get(); //this return collection   //In Blade @foreach($docs as $doc) 	{{$doc-&gt;users_editor_id}} &gt;-------&lt; {{$doc-&gt;sum}} @endforeach

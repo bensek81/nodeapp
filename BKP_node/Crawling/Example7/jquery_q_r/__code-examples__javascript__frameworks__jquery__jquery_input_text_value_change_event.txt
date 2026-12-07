@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_input_text_value_change_event__?
+$("input").change(function(){
+  alert("The text has been changed.");
+});__code-examples__javascript__frameworks__jquery__jquery_input_text_value_change_event__?
+$("#input").change(function(){
+  alert("The text has been changed.");
+});

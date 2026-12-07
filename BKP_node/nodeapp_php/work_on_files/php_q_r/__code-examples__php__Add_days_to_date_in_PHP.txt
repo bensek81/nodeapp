@@ -1,0 +1,7 @@
+__code-examples__php__Add_days_to_date_in_PHP__?
+&lt;?php  // PHP program to add days to $Date     // Declare a date  $date = &quot;2019-05-10&quot;;     // Add days to date and display it  echo date('Y-m-d', strtotime($date. ' + 10 days'));     ?&gt; 
+$date = &quot;Mar 03, 2011&quot;; $date = strtotime($date); $date = strtotime(&quot;+7 day&quot;, $date); echo date('M d, Y', $date);
+&lt;?php   // adding extra days to date       // Steps: 	// 1) using carbon     // 2) using strtotime            //Step 1   $date = date('Y M d h:i:s') // 2020 09 22 22:09:26 UTC      $new_date = Carbon::parse($date-&gt;addDays(1); // adds extra day                                // Step 2   $date = date('Y M d h:i:s') // 2020 09 22 22:09:26 UTC      echo $new_date = date('Y M d h:i:s', strtotime($date. '+1 day')); ?&gt;
+$start_date = &quot;2015/03/02&quot;;   $date = strtotime($start_date); $date = strtotime(&quot;+7 day&quot;, $date); echo date('Y/m/d', $date); 
+$date = new DateTime('2020-11-24'); $date-&gt;add(new DateInterval(&quot;P9D&quot;));  echo $date-&gt;format('Y-m-d');
+$date = date('Y-m-d', strtotime(&quot;+1 day&quot;)); 

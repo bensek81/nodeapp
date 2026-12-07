@@ -1,0 +1,7 @@
+__code-examples__python__flask_install__?
+# install flask (basic, if path is not set yet) py -m pip install flask # or set PATH to use pip: setx PATH &quot;%PATH%;C:\&lt;path\to\python\directory\&gt;\Scripts&quot; pip install flask # if &quot;connection error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed&quot; [!]: py -m pip install --trusted-host pypi.python.org pip flask # if PermissionError: [WinError 5] Access is denied py -m pip install --user flask # or via creating a virtual environment venv: py -m venv c:\path\to\new\environment # then execute: c:\path\to\new\environment\Scripts\activate.bat
+pip install flask
+#Works on Batchfile, Powershell or Bash  pip install flask
+pip install -U Flask 
+pip install flask Or If The Problem is &quot;pip&quot; not Found Use :  py -m pip install flask
+$ pip install Flask 

@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_and_endl__?
+// endl example #include &lt;iostream&gt;     // std::cout, std::end using namespace std; int main () {    int a=100;   double b=3.14;    cout &lt;&lt; a;   cout &lt;&lt; endl;              // manipulator inserted alone   cout &lt;&lt; b &lt;&lt; endl &lt;&lt; a*b;  // manipulator in concatenated insertion   endl (cout);               // endl called as a regular function    return 0; }

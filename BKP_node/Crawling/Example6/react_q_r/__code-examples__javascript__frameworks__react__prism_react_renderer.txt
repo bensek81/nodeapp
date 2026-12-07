@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__prism_react_renderer__?
+jsximport React from 'react'import styled from 'styled-components'import { AiOutlineLike } from 'react-icons/ai'
+const LikeButton = () => {  const [value, setValue] = React.useState(0)  return (    <Wrapper>      <div>        <button onClick={() => setValue(value + 1)}>          <AiOutlineLike />        </button>        <p>          Liked the post?          <br />          Click thumbs up few times        </p>      </div>      <span>+{value}</span>    </Wrapper>  )}__code-examples__javascript__frameworks__react__prism_react_renderer__?
+jsximport React from 'react'import styled from 'styled-components'import { AiOutlineLike } from 'react-icons/ai'
+const LikeButton = () => {  const [value, setValue] = React.useState(0)  return (    <Wrapper>      <div>        <button onClick={() => setValue(value + 1)}>          <AiOutlineLike />        </button>        <p>          Liked the post?          <br />          Click thumbs up few times        </p>      </div>      <span>+{value}</span>    </Wrapper>  )}

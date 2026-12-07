@@ -1,0 +1,7 @@
+__code-examples__javascript__ngmodel_change__?
+&lt;select [ngModel]=&quot;selectedItem&quot; (ngModelChange)=&quot;onChange($event)&quot;&gt; onChange(newValue) {     console.log(newValue);     this.selectedItem = newValue;  // don't forget to update the model here     // ... do other stuff here ... }
+&lt;input type=&quot;checkbox&quot;  (ngModelChange)=&quot;myModel=$event&quot; [ngModel]=&quot;mymodel&quot;&gt;
+&lt;select [(ngModel)]=&quot;selectedItem&quot; (ngModelChange)=&quot;onChange($event)&quot;&gt; 
+&lt;select [ngModel]=&quot;selectedItem&quot; (ngModelChange)=&quot;onChange($event)&quot;&gt; 
+&lt;select [(ngModel)]=&quot;selectedItem&quot; #item (change)=&quot;onChange(item.value)&quot;&gt; 
+onChange(newValue) {     console.log(newValue);     this.selectedItem = newValue;  // don't forget to update the model here     // ... do other stuff here ... } 

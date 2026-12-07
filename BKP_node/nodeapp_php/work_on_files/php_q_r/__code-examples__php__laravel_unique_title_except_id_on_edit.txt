@@ -1,0 +1,2 @@
+__code-examples__php__laravel_unique_title_except_id_on_edit__?
+'email' =&gt; 'unique:users,email_address,'.$user-&gt;id 

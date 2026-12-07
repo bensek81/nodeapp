@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_order_by_rand_limit_1_really_slow__?
+function get_random_row($mytable,$conn){ 	$table_max_id = $conn-&gt;query(&quot;SELECT id FROM $mytable ORDER BY id DESC LIMIT 0, 1&quot;)[0][&quot;id&quot;]; 	$rand_id=rand(1,$table_max_id); 	$random_result = $conn-&gt;query(&quot;select * from $mytable where id = $rand_id&quot;);   	 	#note: if you are missing some id's, we can call again until we get hit   	if(!$random_result){     	return get_random_row($mytable,$conn);     }      	return $random_result; }

@@ -1,0 +1,5 @@
+__code-examples__shell__ssh-copy-id_windows__?
+type $env:USERPROFILE\.ssh\id_rsa.pub | ssh {IP-ADDRESS-OR-FQDN} &quot;cat &gt;&gt; .ssh/authorized_keys&quot; 
+ssh-copy-id root@&lt;host-ip&gt;
+ssh-copy-id -i ~/.ssh/your_key.pub root@123.456.789
+ssh-copy-id user@hostname.example.com 

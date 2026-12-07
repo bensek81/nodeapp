@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__change_background_color_react_native__?
+import React from 'react';
+import { View } from 'react-native'
+
+export default function App() {
+  return (
+    <View style={{ backgroundColor: "blue", flex: 1 }}> // this View element covers the entire screen thanks to "flex:1" 
+    	//Write the rest of the app here
+    </View>
+  )
+}

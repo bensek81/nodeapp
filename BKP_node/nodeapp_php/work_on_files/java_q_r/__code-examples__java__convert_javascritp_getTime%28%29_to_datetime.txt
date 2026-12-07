@@ -1,0 +1,2 @@
+__code-examples__java__convert_javascritp_getTime%28%29_to_datetime__?
+var time = new Date().getTime(); // get your number var date = new Date(time); // create Date object  console.log(date.toString()); // result: Wed Jan 12 2011 12:42:46 GMT-0800 (PST)

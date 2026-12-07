@@ -1,0 +1,2 @@
+__code-examples__python__python_-_remove_repeted_columns_in_a_df__?
+df.loc[:,~df.T.duplicated(keep='first')]

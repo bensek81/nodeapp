@@ -1,0 +1,4 @@
+__code-examples__php__continue_php__?
+&lt;?php for($i=0;$i&lt;10;$i++) {     if($i==3)     {         continue;   //it will break one iteration.     }     echo $i; } ?&gt;
+$basket = ['apples', 'bananas', 'broccoli', 'peaches', 'pears'];  foreach ($basket as $fruit) {   if ($fruit === 'broccoli') {     continue; // Skips 'broccoli' and moves onto 'peaches'   }      echo sprintf('I love %s!', $fruit); }  // I love apples! // I love bananas! // I love peaches! // I love pears!
+for ($i = 0; $i &lt; 10; ++$i)  {   echo &quot;I will loop 10 times&quot;; }

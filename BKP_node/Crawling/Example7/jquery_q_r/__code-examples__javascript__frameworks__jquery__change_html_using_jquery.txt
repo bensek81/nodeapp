@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__change_html_using_jquery__?
+$("#regTitle").html("Hello World");__code-examples__javascript__frameworks__jquery__change_html_using_jquery__?
+$(element).html("Hello World");__code-examples__javascript__frameworks__jquery__change_html_using_jquery__?
+$("button").click(function(){
+  $("p").html("Hello <b>world</b>!");
+});__code-examples__javascript__frameworks__jquery__change_html_using_jquery__?
+var itemtoReplaceContentOf = $('#regTitle');
+itemtoReplaceContentOf.html('');
+newcontent.appendTo(itemtoReplaceContentOf);__code-examples__javascript__frameworks__jquery__change_html_using_jquery__?
+//Takes input from entire page and uses it to change the HTML of h1
+$(document).keypress(function(event){
+  $("h1").text(event.key);
+});

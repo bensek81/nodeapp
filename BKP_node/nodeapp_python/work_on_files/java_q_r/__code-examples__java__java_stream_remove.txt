@@ -1,0 +1,2 @@
+__code-examples__java__java_stream_remove__?
+// there is no meaning to remove an item from a stream // It only make sense to remove an item from a collection. // Internally, removeIf uses an Iterator to iterate over the list and match  // the elements using the predicate itemList.removeIf(isQualified);

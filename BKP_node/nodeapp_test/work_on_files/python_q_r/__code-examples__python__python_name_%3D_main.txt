@@ -1,0 +1,5 @@
+__code-examples__python__python_name_%3D_main__?
+if __name__ == &quot;__main__&quot;:   # Code inside of here will only run if the python script was launched directly   # This code will not run if imported as a module
+# It's as if the interpreter inserts this at the top # of your module when run as the main program. __name__ = &quot;__main__&quot; 
+# Suppose this is foo.py.  print(&quot;before import&quot;) import math  print(&quot;before functionA&quot;) def functionA():     print(&quot;Function A&quot;)  print(&quot;before functionB&quot;) def functionB():     print(&quot;Function B {}&quot;.format(math.sqrt(100)))  print(&quot;before __name__ guard&quot;) if __name__ == '__main__':     functionA()     functionB() print(&quot;after __name__ guard&quot;)
+python foo.py

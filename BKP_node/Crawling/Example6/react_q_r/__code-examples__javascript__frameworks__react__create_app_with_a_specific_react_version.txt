@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__create_app_with_a_specific_react_version__?
+// if changing the create-react-app  script version does nothing then
+npx create-react-app
+
+//edit the package.json for react 
+{	
+  	"react": "^16.0.0",
+	"react-dom": "^16.0.0",
+}
+
+// run in terminal in the project folder
+npm i
+
+// and it will work

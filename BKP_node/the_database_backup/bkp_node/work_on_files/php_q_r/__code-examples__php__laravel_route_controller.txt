@@ -1,0 +1,7 @@
+__code-examples__php__laravel_route_controller__?
+php artisan make:controller MyController
+use App\Http\Controllers\UserController;  Route::get('user/{id}', [UserController::class, 'show']);
+Route::resources([     'photos' =&gt; 'PhotoController',     'posts' =&gt; 'PostController', ]);
+class UserController extends Controller {     /**      * Instantiate a new controller instance.      *      * @return void      */     public function __construct()     {         $this-&gt;middleware('auth');          $this-&gt;middleware('log')-&gt;only('index');          $this-&gt;middleware('subscribed')-&gt;except('store');     } }
+Verb          Path                        Action  Route Name GET           /users                      index   users.index GET           /users/create               create  users.create POST          /users                      store   users.store GET           /users/{user}               show    users.show GET           /users/{user}/edit          edit    users.edit PUT|PATCH     /users/{user}               update  users.update DELETE        /users/{user}               destroy users.destroy
+//in the terminal run composer dump-autoload

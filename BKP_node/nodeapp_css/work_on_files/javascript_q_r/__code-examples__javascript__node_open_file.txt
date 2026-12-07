@@ -1,0 +1,5 @@
+__code-examples__javascript__node_open_file__?
+// load fs const fs = require(&quot;fs&quot;); // read the file const content = fs.readFileSync(&quot;./my_file.txt&quot;); // print it console.log(content.toString());
+const fs = require(&quot;fs&quot;);  // __dirname means relative to script. Use &quot;./data.txt&quot; if you want it relative to execution path. fs.readFile(__dirname + &quot;/data.txt&quot;, (error, data) =&gt; {     if(error) {         throw error;     }     console.log(data.toString()); });
+const fs = require('fs');  fs.readFile('my-file.txt', 'utf8', function(err, data) {     if (err) throw err;     console.log(data); });
+fs = require('fs') fs.readFile('/etc/hosts', 'utf8', function (err,data) {   if (err) {     return console.log(err);   }   console.log(data); });

@@ -1,0 +1,7 @@
+__code-examples__css__how_to_add_shadow_css__?
+.yourElement {   /* offset-x | offset-y | blur-radius | spread-radius | color */   -webkit-box-shadow: -2px -1px 15px 7px rgba(0,0,0,0.5);   -moz-box-shadow: -3px -2px 30px 14px rgba(0,0,0,0.425);   box-shadow: -4px -3px 45px 21px rgba(0,0,0,0.35); }
+box-shadow: 0 0 10px 0 rgba(0,0,0,.1); // copy this
+/* CSS box shadow look like paper lift up*/ /* provide shadow to all four corners */ /* source - W3Schools.com */  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+&lt;!Doctype&gt; &lt;html&gt; &lt;head&gt;   &lt;style&gt;     .img {       width: 400px;       height: 200px;       border:2px solid #fff;       background: url(img/tiger.png) no-repeat;       box-shadow: 10px 10px 5px #ccc;       -moz-box-shadow: 10px 10px 5px #ccc;       -webkit-box-shadow: 10px 10px 5px #ccc;       -khtml-box-shadow: 10px 10px 5px #ccc;     }   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;div class=&quot;img&quot;&gt;&lt;/div&gt; &lt;/body&gt; &lt;/html&gt;
+h1 { &nbsp;&nbsp;text-shadow: 2px 2px; }
+&quot;box-shadow&quot; --&quot;Text-shadow&quot;_is_for_text_but_&quot;box-shadow&quot;_is_the_main_one--

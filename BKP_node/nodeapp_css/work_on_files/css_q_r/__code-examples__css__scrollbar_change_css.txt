@@ -1,0 +1,3 @@
+__code-examples__css__scrollbar_change_css__?
+::-webkit-scrollbar{width:6px;border-left:1px solid #E6ECF8;} ::-webkit-scrollbar-thumb{background-color:#d6872c;}
+body::-webkit-scrollbar {   width: 1em; }   body::-webkit-scrollbar-track {   box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3); }   body::-webkit-scrollbar-thumb {   background-color: darkgrey;   outline: 1px solid slategrey; }

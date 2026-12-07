@@ -1,0 +1,6 @@
+__code-examples__shell__linux_see_used_ports__?
+# Any of the following sudo lsof -i -P -n | grep LISTEN sudo netstat -tulpn | grep LISTEN sudo lsof -i:22 # see a specific port such as 22 sudo nmap -sTU -O IP-address-Here
+sudo lsof -i:22
+netstat -tulpn
+sudo netstat -tulpn | grep LISTEN  sudo lsof -i:22 # see a specific port such as 22
+## if you use linux sudo ss -tulw 

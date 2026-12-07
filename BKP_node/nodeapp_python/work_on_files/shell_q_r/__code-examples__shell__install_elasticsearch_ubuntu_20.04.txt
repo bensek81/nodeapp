@@ -1,0 +1,3 @@
+__code-examples__shell__install_elasticsearch_ubuntu_20.04__?
+curl -fsSL https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add - echo &quot;deb https://artifacts.elastic.co/packages/7.x/apt stable main&quot; | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list sudo apt update sudo apt install elasticsearch
+ Installing and Configuring the Kibana Dashboard sudo apt install kibana sudo systemctl enable kibana sudo systemctl start kibana echo &quot;kibanaadmin:`openssl passwd -apr1`&quot; | sudo tee -a /etc/nginx/htpasswd.users  Visit for more info: https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-ubuntu-20-04

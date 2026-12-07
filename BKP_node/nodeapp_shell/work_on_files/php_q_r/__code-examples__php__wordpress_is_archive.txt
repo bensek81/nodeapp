@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_is_archive__?
+// Returns true if wordpress is on an archive page is_archive(); // For posts only is_post_type_archive( $post_types ); // For a specific post type // example: if (is_post_type_archive( 'news' )){ /* */ }

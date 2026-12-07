@@ -1,0 +1,2 @@
+__code-examples__python__python_Key%E2%80%93value_database__?
+from sqlitedict import SqliteDict  mydict = SqliteDict('./my_db.sqlite', autocommit=True) mydict['some_key'] = any_picklable_object print(mydict['some_key']) for key, value in mydict.items():     print(key, value) print(len(mydict)) mydict.close()

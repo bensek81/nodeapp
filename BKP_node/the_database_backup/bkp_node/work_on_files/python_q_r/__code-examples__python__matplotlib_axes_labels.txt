@@ -1,0 +1,5 @@
+__code-examples__python__matplotlib_axes_labels__?
+import matplotlib.pyplot as plt  plt.ylabel('Y AXIS') plt.xlabel('X AXIS')
+fig = plt.figure() ax = fig.add_subplot(...)  ax.set_title('Title Here')  ax.set_xlabel('x label here') ax.set_ylabel('y label here') ax.set_zlabel('z label here')
+ticks = [0, 1, 2] labels = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]  plt.figure() plt.xticks(ticks, labels) plt.show()
+ax2.set_xlabel('time (s)')

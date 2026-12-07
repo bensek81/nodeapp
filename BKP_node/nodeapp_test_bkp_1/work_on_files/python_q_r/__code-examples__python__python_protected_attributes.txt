@@ -1,0 +1,2 @@
+__code-examples__python__python_protected_attributes__?
+class example:   def __init__(self):     self._variable1='protected variale'      self.__variable2='private variable'     self.variable3='public variable'

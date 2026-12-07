@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_non_letters_from_a_string_javascript__?
+// remove non-letters from a string function lettersOnly(str) { 	return str.replace(/[^a-zA-Z]/g,&quot;&quot;);    //or return str.match(/[a-z]/gi).join('');    //or return str.replace(/[^a-z]/gi,&quot;&quot;);  }  console.log(lettersOnly(&quot;R!=:~0o0./c&amp;}9k`60=y&quot;));		//&quot;Rocky&quot; console.log(lettersOnly(&quot;^,]%4B|@56a![0{2m&gt;b1&amp;4i4&quot;));	//&quot;Bambi&quot; console.log(lettersOnly(&quot;^U)6$22&gt;8p).&quot;));				//&quot;Up&quot;

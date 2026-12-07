@@ -1,0 +1,4 @@
+__code-examples__shell__curl_install_pip__?
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py #Once you do that, enter line 3 inside python get-pip.py
+#First download the pip installer with curl curl -sSL https://bootstrap.pypa.io/get-pip.py -o get-pip.py #Then execute the pip installer python get-pip.py
+python -m pip download [options] &lt;requirement specifier&gt; [package-index-options] ... python -m pip download [options] -r &lt;requirements file&gt; [package-index-options] ... python -m pip download [options] &lt;vcs project url&gt; ... python -m pip download [options] &lt;local project path&gt; ... python -m pip download [options] &lt;archive url/path&gt; ...  

@@ -1,0 +1,2 @@
+__code-examples__sql__procedures_sql_insert_mysql__?
+mysql&gt; DELIMITER // ; mysql&gt; Create PROCEDURE insert_studentinfo(IN p_id int, IN p_name varchar(20),IN p_Address Varchar(20), IN p_subject Varchar(20)) &nbsp; &nbsp; -&gt; BEGIN &nbsp; &nbsp; -&gt; insert into student_info(id, name, address, subject) values (p_id, p_name,p_address, p_subject); &nbsp; &nbsp; -&gt; END // Query OK, 0 rows affected (0.09 sec)

@@ -1,0 +1,7 @@
+__code-examples__php__php_uppercase_first_letter__?
+ &lt;?php $foo&nbsp;=&nbsp;'hello&nbsp;world!'; $foo&nbsp;=&nbsp;ucfirst($foo);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Hello&nbsp;world!  $bar&nbsp;=&nbsp;'HELLO&nbsp;WORLD!'; $bar&nbsp;=&nbsp;ucfirst($bar);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;HELLO&nbsp;WORLD! $bar&nbsp;=&nbsp;ucfirst(strtolower($bar));&nbsp;//&nbsp;Hello&nbsp;world! ?&gt;  
+ &lt;?php $foo&nbsp;=&nbsp;'hello&nbsp;world!'; $foo&nbsp;=&nbsp;ucfirst($foo);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Hello&nbsp;world!  $bar&nbsp;=&nbsp;'HELLO&nbsp;WORLD!'; $bar&nbsp;=&nbsp;ucfirst($bar);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;HELLO&nbsp;WORLD! $bar&nbsp;=&nbsp;ucfirst(strtolower($bar));&nbsp;//&nbsp;Hello&nbsp;world! ?&gt; // string manipulation function  
+ucwords(&quot;hello world&quot;); // Hello World ucfirst(&quot;hello world&quot;); // Hello world
+&lt;?php /* Convert the first character of &quot;hello&quot; to uppercase:  */ echo ucfirst(&quot;hello samy!&quot;);  //output : Hello samy! ?&gt;
+$clientname = &quot;ankur prajapati&quot;; ucwords($clientname);//Ankur Prajapati ucfirst($clientname);//Ankur Prajapati  $clientname = &quot;ANKUR PRAJAPATI&quot;; ucfirst(strtolower($clientname));//Ankur Prajapati
+ucfirst($myword);

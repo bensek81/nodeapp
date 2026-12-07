@@ -1,0 +1,4 @@
+__code-examples__javascript__js_get_date_day_month_year__?
+var dateObj = new Date(); var month = dateObj.getUTCMonth() + 1; //months from 1-12 var day = dateObj.getUTCDate(); var year = dateObj.getUTCFullYear();  newdate = year + &quot;/&quot; + month + &quot;/&quot; + day; 
+let dateObj = new Date();  let myDate = (dateObj.getUTCFullYear()) + &quot;/&quot; + (dateObj.getMonth() + 1)+ &quot;/&quot; + (dateObj.getUTCDate());
+const d = new Date();  d.getMonth() + 1;	// Month	[mm]	(1 - 12) d.getDate();		// Day		[dd]	(1 - 31) d.getFullYear();	// Year		[yyyy]

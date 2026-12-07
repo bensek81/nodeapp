@@ -1,0 +1,5 @@
+__code-examples__java__java_long_to_int__?
+import static java.lang.Math.toIntExact;  long foo = 10L; int bar = toIntExact(foo);
+    public class LongToIntExample2{            	public static void main(String args[]){                    	Long l= new Long(10);         	int i=l.intValue();         	System.out.println(i);     	         }     }
+// auto-unboxing does not go from Long to int directly, so Integer i = (int) (long) theLong; 
+long foo = 10L; int bar = (int) foo;

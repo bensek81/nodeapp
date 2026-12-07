@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_confirm_yes_no__?
+var proceed = confirm(&quot;Are you sure you want to proceed?&quot;); if (proceed) { &nbsp; //proceed } else {   //don't proceed }
+if (confirm('Are you sure you want to donate to Andrew Hyder?')) {   // true (paypal.me/andrewdhyder) } else {   // false }
+ans = confirm('continue ?'); //returns a boolean response if (ans){ 	//condition returns true... } else(){ 	//condition returns false... }
+let proceed = confirm(&quot;Are you sure you want to proceed?&quot;); if (proceed) {   //proceed } else {   //don't proceed }
+var answer = window.confirm(&quot;Save data?&quot;); if (answer) {     //some code } else {     //some code } 

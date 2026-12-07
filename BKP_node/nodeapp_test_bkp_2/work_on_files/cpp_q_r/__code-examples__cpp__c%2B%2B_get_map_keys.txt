@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_map_keys__?
+template&lt;typename TK, typename TV&gt; std::vector&lt;TK&gt; extract_keys(std::map&lt;TK, TV&gt; const&amp; input_map) {   std::vector&lt;TK&gt; retval;   for (auto const&amp; element : input_map) {     retval.push_back(element.first);   }   return retval; }

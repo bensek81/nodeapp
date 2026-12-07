@@ -1,0 +1,2 @@
+__code-examples__python__how_to_add_numbers_in_python_using_for_loop__?
+n = input(&quot;Enter Number to calculate sum&quot;) n = int (n) sum = 0 for num in range(0, n+1, 1):     sum = sum+num print(&quot;SUM of first &quot;, n, &quot;numbers is: &quot;, sum )

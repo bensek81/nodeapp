@@ -1,0 +1,2 @@
+__code-examples__python__create_or_update_django_models__?
+obj, created = Person.objects.update_or_create(     first_name='John', last_name='Lennon',     defaults={'first_name': 'Bob'}, ) # If person exists with first_name='John' &amp; last_name='Lennon' then update first_name='Bob' # Else create new person with first_name='Bob' &amp; last_name='Lennon' 

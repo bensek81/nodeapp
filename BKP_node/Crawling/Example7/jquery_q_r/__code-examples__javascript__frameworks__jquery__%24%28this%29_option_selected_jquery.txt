@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__%24%28this%29_option_selected_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__%24%28this%29_option_selected_jquery__?
+var cur_value = $('option:selected',this).text();__code-examples__javascript__frameworks__jquery__%24%28this%29_option_selected_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__%24%28this%29_option_selected_jquery__?
+var cur_value = $('option:selected',this).text();

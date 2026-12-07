@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__how_to_use_cookies_in_react_js__?
+const [cookies, setCookie, removeCookie] = useCookies(['cookie-name']);__code-examples__javascript__frameworks__react__how_to_use_cookies_in_react_js__?
+createCookieInHour: (cookieName, cookieValue, hourToExpire) => {
+    let date = new Date();
+    date.setTime(date.getTime()+(hourToExpire*60*60*1000));
+    document.cookie = cookieName + " = " + cookieValue + "; expires = " +date.toGMTString();
+},
+
+//create any new cookie 
+createCookieInHour('cookieName', 'cookieValue', 5);
+
+//view cookies
+let cookie = document.cookie.split(';');
+console.log('cookie : ', cookie);

@@ -1,0 +1,2 @@
+__code-examples__php__link_js_file_in_php__?
+PHP is completely irrelevant for what you are doing. The generated HTML is what counts.  In your case, you are missing the src attribute. Use   &lt;script type=&quot;text/javascript&quot; src=&quot;file.js&quot;&gt;&lt;/script&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__flutter_json.decode%28response.body%29__?
+Map&lt;String, dynamic&gt; user = jsonDecode(jsonString);  print('Howdy, ${user['name']}!'); print('We sent the verification link to ${user['email']}.');  // see https://flutter.dev/docs/development/data-and-backend/json

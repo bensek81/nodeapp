@@ -1,0 +1,2 @@
+__code-examples__java__iterate_a_list_using_iterator__?
+Iterator&lt;String&gt; crunchifyIterator = crunchifyList.iterator();         while (crunchifyIterator.hasNext()) {             System.out.println(crunchifyIterator.next());         }

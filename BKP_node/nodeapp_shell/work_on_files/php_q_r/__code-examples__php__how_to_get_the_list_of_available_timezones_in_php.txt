@@ -1,0 +1,3 @@
+__code-examples__php__how_to_get_the_list_of_available_timezones_in_php__?
+echo date_default_timezone_get(); //UTC  //Read more at https://www.php.net/manual/en/function.date-default-timezone-get.php
+//To Get the list of timezones available in php //use the static function listIdentifiers() on DateTimeZone class $list = DateTimeZone::listIdentifiers(); print_r($list)

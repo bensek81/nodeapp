@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__function_inside_a_class_component_react__?
+export default class Archive extends React.Component { 
+
+    saySomething(something) {
+        console.log(something);
+    }
+
+    handleClick(e) {
+        this.saySomething("element clicked");
+    }
+
+    componentDidMount() {
+        this.saySomething("component did mount");
+    }
+
+    render() {
+        return <button onClick={this.handleClick.bind(this)} value="Click me" />;
+    }
+}

@@ -1,0 +1,2 @@
+__code-examples__php__php_string_only_letters__?
+$result = preg_replace(&quot;/[^a-zA-Z0-9]+/&quot;, &quot;&quot;, $s);

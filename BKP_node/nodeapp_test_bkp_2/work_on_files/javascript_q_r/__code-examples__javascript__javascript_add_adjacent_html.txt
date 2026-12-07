@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_add_adjacent_html__?
+ul = document.querySelector('ul');  ul.insertAdjacentHTML('afterbegin','&lt;li&gt;Hello&lt;/li&gt;');   // 	 &lt;ul&gt; //		&lt;li&gt;Hello&lt;/li&gt; //    &lt;/ul&gt;
+&lt;!-- beforebegin --&gt; &lt;p&gt;   &lt;!-- afterbegin --&gt;   foo   &lt;!-- beforeend --&gt; &lt;/p&gt; &lt;!-- afterend --&gt;

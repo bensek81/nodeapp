@@ -1,0 +1,5 @@
+__code-examples__sql__sql_drop_table__?
+DROP TABLE table_name;
+-- Drop, but no space gain DROP TABLE table_name; -- Really frees space (Oracle) DROP TABLE table_name PURGE;
+Deletes a table from a database. Example: Removes the users table. DROP TABLE users;
+DROP object object_name  Examples: DROP TABLE table_name; table_name: Name of the table to be deleted.  DROP DATABASE database_name; database_name: Name of the database to be deleted. 

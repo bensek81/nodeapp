@@ -1,0 +1,2 @@
+__code-examples__shell__bash_bc__?
+bc -l &lt;&lt;&lt; '10/3' # Fast way 3.33333333333333333333 bc &lt;&lt;&lt; 'scale=2; 10/3' #Define also how many decimals to take in scale 3.33

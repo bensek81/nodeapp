@@ -1,0 +1,4 @@
+__code-examples__javascript__get_the_domain_name_in_javascript__?
+const url = 'https://www.mydomain.com/blog?search=hello&amp;world'; const domain = (new URL(url)).hostname.replace('www.','');
+var url = window.location.href; var domain = url.replace('http://','').replace('https://','').split(/[/?#]/)[0]; 
+window.location.hostname

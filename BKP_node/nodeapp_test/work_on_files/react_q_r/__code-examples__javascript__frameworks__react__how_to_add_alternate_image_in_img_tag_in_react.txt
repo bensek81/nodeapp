@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__how_to_add_alternate_image_in_img_tag_in_react__?
+<img src={record.picture} onError={(e)=>{e.target.onerror = null; e.target.src="image_path_here"}}/>

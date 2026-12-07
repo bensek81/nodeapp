@@ -1,0 +1,2 @@
+__code-examples__php__php_date_in_human_readable_form__?
+$timestamp = &quot;2013-09-30 01:16:06&quot;; echo date(&quot;F jS, Y&quot;, strtotime($timestamp)); //September 30th, 2013

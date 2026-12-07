@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_data_selector__?
+$('div[data-key=value]');__code-examples__javascript__frameworks__jquery__jquery_data_selector__?
+$('[data-attribute="value"]');__code-examples__javascript__frameworks__jquery__jquery_data_selector__?
+<a data-id="123">link</a>
+
+
+var id = $(this).data("id"); // Will set id to 123__code-examples__javascript__frameworks__jquery__jquery_data_selector__?
+$("ul[data-group='Companies'] li[data-company='Microsoft']") //Get all elements with data-company="Microsoft" below "Companies"
+
+$("ul[data-group='Companies'] li:not([data-company='Microsoft'])") //get all elements with data-company!="Microsoft" below "Companies"

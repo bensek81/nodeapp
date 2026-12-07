@@ -1,0 +1,3 @@
+__code-examples__javascript__youtube_3x_speed_browser__?
+// Open browser console (Win, Lin: Ctrl+Shift+J ; Mac: COMMAND + OPTION + J) document.getElementsByTagName(&quot;video&quot;)[0].playbackRate = 3  // &gt;4 Does not have audio, Applies for Ads too.
+document.getElementsByTagName(&quot;video&quot;)[0].playbackRate = x

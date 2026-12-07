@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_remove_all_newlines__?
+// regex global match for all variants of newlines /\r?\n|\r/g  // example let foo = 'bar\nbar'; foo = foo.replace(/\r?\n|\r/g, &quot; &quot;); /* replace all newlines with a space */ console.log(foo); /* bar bar */
+var stringWithLineBreaks = `  O boy   I've got   Breaks  `;  var stringWithoutLineBreaks = stringWithLineBreaks.replace(/(\r\n|\n|\r)/gm, &quot;&quot;);//remove those line breaks

@@ -1,0 +1,50 @@
+__code-examples__javascript__frameworks__react__could_not_find_react-redux_context_value%3B_please_ensure_the_component_is_wrapped_in_a_%3CProvider%3E__?
+import React from 'react'
+import { render } from 'react-testing-library'
+
+import App from '../pages/index.js'
+
+import { Provider } from 'react-redux'
+import configureStore from 'redux-mock-store'
+
+
+
+describe('With React Testing Library', () => {
+  const initialState = {output:10}
+  const mockStore = configureStore()
+  let store,wrapper
+
+  it('Shows "Hello world!"', () => {
+    store = mockStore(initialState)
+    const { getByText } = render(<Provider store={store}><App /></Provider>)
+
+    expect(getByText('Hello Worldd!')).not.toBeNull()
+  })
+})
+__code-examples__javascript__frameworks__react__could_not_find_react-redux_context_value%3B_please_ensure_the_component_is_wrapped_in_a_%3CProvider%3E__?
+First install package
+yarn add   redux-mock-store  --dev
+if Using Typesript then 
+
+yarn add @types/redux-mock-store --dev
+
+
+
+================================
+import React from 'react';
+import { render } from '@testing-library/react-native';
+import Login from  '../Screens/Login';
+import { useNavigation } from '@react-navigation/native';
+import { Provider } from 'react-redux'
+import configureStore from 'redux-mock-store'
+import { myStore } from '../Store/store';
+
+it("Check App Render  <Login />", () => {
+
+   const {debug}= render(<Provider store={myStore}>
+      <Login navigation={useNavigation}/>
+      </Provider>);
+
+debug()
+});
+

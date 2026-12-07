@@ -1,0 +1,2 @@
+__code-examples__python__python_tkinter_save_entry_data_in_txt_file__?
+# Save data from entry widget to a text file: from tkinter import *  def save_data():   name_info = name.get()    f = open(&quot;text_file.txt&quot;, &quot;w&quot;)   f.write(name_info + &quot;\n&quot;)   f.close()  root = Tk()  name = StringVar()  Entry(root, textvariable=name).pack()  Button(root, text='Save Data', command=lambda:save_data()).pack()  root.mainloop()

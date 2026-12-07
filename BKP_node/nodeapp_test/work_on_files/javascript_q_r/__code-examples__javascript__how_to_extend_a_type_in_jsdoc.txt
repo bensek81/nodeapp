@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_extend_a_type_in_jsdoc__?
+ /**  * @typedef {Object} ChildType  * @property {String} childProp  *  * @typedef {Base &amp; ChildType} Child  */ 

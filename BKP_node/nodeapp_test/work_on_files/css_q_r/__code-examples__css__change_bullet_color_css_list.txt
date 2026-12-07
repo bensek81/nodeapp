@@ -1,0 +1,2 @@
+__code-examples__css__change_bullet_color_css_list__?
+ul { &nbsp; list-style: none; /* Remove default bullets */ }  ul li::before { &nbsp;    content: &quot;\2022&quot;;&nbsp; /* Add content: \2022 is the CSS Code/unicode for a    bullet */ &nbsp; color: red; /* Change the color */ &nbsp; font-weight:    bold; /* If you want it to be bold */ &nbsp; display: inline-block; /*    Needed to add space between the bullet and the text */  &nbsp; width: 1em;    /* Also needed for space (tweak if needed) */ &nbsp; margin-left: -1em; /*    Also needed for space (tweak if needed) */ }

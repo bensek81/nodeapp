@@ -1,0 +1,2 @@
+__code-examples__java__find_all_possible_substrings_of_a_string_java__?
+for (int i = 0; i &lt; A.length(); i++) {     for (int j = i+1; j &lt;= A.length(); j++) {         System.out.println(A.substring(i,j));     } } 

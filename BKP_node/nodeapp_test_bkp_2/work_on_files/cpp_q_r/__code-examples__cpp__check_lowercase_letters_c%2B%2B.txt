@@ -1,0 +1,6 @@
+__code-examples__cpp__check_lowercase_letters_c%2B%2B__?
+for(int i=0;i&lt;str.size();i++){ int c = str[i];          if (islower(c))               str[i] = toupper(c); }
+str[i] = toupper(str[i]);
+if (isupper(str[i])) { 	// str[i] is uppercase }
+str[i] = tolower(str[i]);
+char character = 'a'; //0110 0001 if(character &amp; 0x20) { 	//is lowercase }

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_to_check_if_column_contains_alphabets__?
+SELECT *  FROM table_name WHERE CAST(PRIME_KEY AS STRING) RLIKE '([0-9]+[a-z]+)'

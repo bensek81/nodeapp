@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_run_a_update_comand_in_linux__?
+sudo apt update &amp;&amp; sudo apt upgrade -y #or use it seperately sudo apt update sudo apt upgrade #you make wanna run below command to remove unwanted #and free up some space sudo apt autoremove
+sudo apt-get update &amp;&amp; sudo apt-get upgrade
+#gets package(s) update definitions sudo apt update #upgrades the package(s) for which update definitions are received sudo apt upgrade 
+sudo do-release-upgrade

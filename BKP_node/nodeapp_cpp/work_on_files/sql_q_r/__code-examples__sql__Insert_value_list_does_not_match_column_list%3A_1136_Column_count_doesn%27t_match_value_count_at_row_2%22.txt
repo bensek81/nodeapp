@@ -1,0 +1,2 @@
+__code-examples__sql__Insert_value_list_does_not_match_column_list%3A_1136_Column_count_doesn%27t_match_value_count_at_row_2%22__?
+In your database table not null columns created are less than the values that you are passing in the insert query  Example : Assume Your database table has 35 columns Then, Where as the values you are passing are 34 columns  This mismatch of columns is giving you the error. You must have forgot to pass the value for not null column. once you pass  it error will be resolved

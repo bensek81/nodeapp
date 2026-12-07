@@ -1,0 +1,2 @@
+__code-examples__sql__spark_sql_convert_string_to_date__?
+spark.sql(&quot;&quot;&quot;   SELECT TO_DATE(CAST(UNIX_TIMESTAMP('12/31/2049', 'MM/dd/yyyy') AS TIMESTAMP)) AS newdate&quot;&quot;&quot; ).show()

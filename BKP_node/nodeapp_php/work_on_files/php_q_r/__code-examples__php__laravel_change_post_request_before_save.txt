@@ -1,0 +1,2 @@
+__code-examples__php__laravel_change_post_request_before_save__?
+public function store(Request $request) {     $data = $request-&gt;all();     $data['hostname'] = gethostbyaddr($_SERVER['REMOTE_ADDR'];      Systems::create($data); } 

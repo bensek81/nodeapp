@@ -1,0 +1,2 @@
+__code-examples__php__ajax_get_response_from_php__?
+One good practice is to use like this:  $.ajax({     type: &quot;POST&quot;,     url: &quot;/ajax/request.html&quot;,     data: {action: 'test'},     dataType:'JSON',      success: function(response){         console.log(response.blablabla);         // put on console what server sent back...     } }); and the php part is:  &lt;?php     if(isset($_POST['action']) &amp;&amp; !empty($_POST['action'])) {         echo json_encode(array(&quot;blablabla&quot;=&gt;$variable));     } ?&gt;

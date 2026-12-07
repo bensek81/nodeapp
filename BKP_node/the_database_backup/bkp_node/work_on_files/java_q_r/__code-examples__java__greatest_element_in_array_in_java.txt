@@ -1,0 +1,2 @@
+__code-examples__java__greatest_element_in_array_in_java__?
+private static int largest(int[] arr) {  	int i = 0; 	int index = 0; 	for(int c = 0;c &lt; arr.length;c++){ 		if(i &lt; arr[c]){ 			i = arr[c]; 			index = c; 		} 	} 	return i;   }

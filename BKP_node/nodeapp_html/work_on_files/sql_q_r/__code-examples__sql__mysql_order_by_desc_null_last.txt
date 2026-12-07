@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_order_by_desc_null_last__?
+SELECT * FROM user   ORDER BY COALESCE(name, 'zz') DESC 

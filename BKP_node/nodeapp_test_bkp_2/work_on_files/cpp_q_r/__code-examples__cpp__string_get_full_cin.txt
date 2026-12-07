@@ -1,0 +1,2 @@
+__code-examples__cpp__string_get_full_cin__?
+// use std::getline( std::cin, your string ), from &lt;string&gt; // extract to string #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string name;    std::cout &lt;&lt; &quot;Please, enter your full name: &quot;;   std::getline (std::cin,name);   std::cout &lt;&lt; &quot;Hello, &quot; &lt;&lt; name &lt;&lt; &quot;!\n&quot;;    return 0; }

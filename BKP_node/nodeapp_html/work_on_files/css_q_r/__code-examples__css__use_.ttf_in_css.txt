@@ -1,0 +1,3 @@
+__code-examples__css__use_.ttf_in_css__?
+@font-face {   font-family:&quot;Name-Of-Font&quot;;   src: url(&quot;yourfont.ttf&quot;) format(&quot;truetype&quot;); } 
+/** Use intstead */ @font-face {   font-family: 'MyFont';   src: local('MyFont'), url(fonts/MyFont.woff) format('woff'); }

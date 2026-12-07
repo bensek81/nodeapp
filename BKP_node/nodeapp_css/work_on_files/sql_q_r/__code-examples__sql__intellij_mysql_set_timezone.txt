@@ -1,0 +1,2 @@
+__code-examples__sql__intellij_mysql_set_timezone__?
+value=&quot;jdbc:mysql://localhost:3306/dbname?serverTimezone=UTC&quot;   in MYSQL do :(for french people, change the zone for u)   SET GLOBAL time_zone = 'Europe/Paris'; SET time_zone = 'Europe/Paris';   + see spring configuration :  https://www.baeldung.com/mysql-jdbc-timezone-spring-boot

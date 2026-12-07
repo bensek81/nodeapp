@@ -1,0 +1,2 @@
+__code-examples__python__python_read_string_between_two_substrings__?
+import re  s = 's1Texts2' result = re.search('s1(.*)s2', s) print(result.group(1))

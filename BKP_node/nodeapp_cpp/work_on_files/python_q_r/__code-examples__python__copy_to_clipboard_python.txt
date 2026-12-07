@@ -1,0 +1,5 @@
+__code-examples__python__copy_to_clipboard_python__?
+import pyperclip pyperclip.copy('The text to be copied to the clipboard.')
+import clipboard clipboard.copy(&quot;abc&quot;)  # now the clipboard content will be string &quot;abc&quot; text = clipboard.paste()  # text will have the content of clipboard 
+# To use native Python directories, use: from subprocess import check_call  # On windows use: def copy2clip(txt):     cmd='echo '+txt.strip()+'|clip'     return check_call(cmd, shell=True)  # On Mac use: def copy2clip(txt):     cmd='echo '+txt.strip()+'|pbcopy'     return check_call(cmd, shell=True)  # Then to call the function use: copy2clip('This is on my clipboard!')
+import clr import System from System.Threading import Thread, ThreadStart clr.AddReference(&quot;System.Windows.Forms&quot;)  def SetText(text):     def thread_proc():         System.Windows.Forms.Clipboard.SetText(text)     t = Thread(ThreadStart(thread_proc))     t.ApartmentState = System.Threading.ApartmentState.STA     t.Start() SetText(&quot;Hello word&quot;)

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__node_js_try_catch__?
+try {
+  nonExistentFunction();
+} catch (error) {
+  console.error(error);
+  // expected output: ReferenceError: nonExistentFunction is not defined
+  // Note - error messages will vary depending on browser
+}var someNumber = 1;
+try {
+  someNumber.replace("-",""); //You can't replace a int
+} catch(err) {
+ console.log(err);
+}

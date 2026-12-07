@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_filter_through_array_extracting_only_numbers_in_js__?
+//if its an array of objects arr.filter((item) =&gt; typeof(item.key) === 'number')  //if its an array of values arr.filter((item) =&gt; typeof(item) === 'number')

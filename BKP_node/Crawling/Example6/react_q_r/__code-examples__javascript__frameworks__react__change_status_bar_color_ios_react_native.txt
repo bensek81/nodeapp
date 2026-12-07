@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__change_status_bar_color_ios_react_native__?
+import React from 'react'
+import { View, Text, StatusBar, LogBox, Platform } from 'react-native'
+import Routes from './Src/Routes'
+
+const App = () => {
+  if (Platform.OS == 'ios') {
+  	  StatusBar.setBarStyle('light-content', true);	//<<--- add this
+  }
+  return (
+    <>
+      <StatusBar backgroundColor={"#000"} />
+      <Routes />
+    </>
+  )
+}
+
+export default App

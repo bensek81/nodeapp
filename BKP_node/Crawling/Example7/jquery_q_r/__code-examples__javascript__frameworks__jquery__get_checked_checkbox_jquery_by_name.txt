@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__get_checked_checkbox_jquery_by_name__?
+//option 1:
+checkboxes.filter(":checked").map(function () {
+    return this.value;
+}).get()
+
+//Option 2
+var selected = [];
+$('[name="price[]"]:checked').each(function(checkbox) {
+selected.push(checkbox);
+});__code-examples__javascript__frameworks__jquery__get_checked_checkbox_jquery_by_name__?
+//option 1:
+checkboxes.filter(":checked").map(function () {
+    return this.value;
+}).get()
+
+//Option 2
+var selected = [];
+$('[name="price[]"]:checked').each(function(checkbox) {
+selected.push(checkbox);
+});

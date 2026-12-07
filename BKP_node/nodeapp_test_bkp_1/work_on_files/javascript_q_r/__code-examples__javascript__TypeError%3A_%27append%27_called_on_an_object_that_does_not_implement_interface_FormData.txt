@@ -1,0 +1,2 @@
+__code-examples__javascript__TypeError%3A_%27append%27_called_on_an_object_that_does_not_implement_interface_FormData__?
+/* Add processData processData: false*/ $.ajax({   url : &quot;ajax/tmbpelanggan.php&quot;,   type: &quot;POST&quot;,   data : { uploadExcel: true, uploadFiles: fd},   processData: false,   contentType: false,   success:function(data, textStatus, jqXHR){     console.log(data);   },   error: function(jqXHR, textStatus, errorThrown){     console.log(textStatus);     } });

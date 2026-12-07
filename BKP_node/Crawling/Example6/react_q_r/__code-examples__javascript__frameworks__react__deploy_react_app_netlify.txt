@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__deploy_react_app_netlify__?
+npm install netlify-cli -g
+
+
+npm run build
+
+netlify deploy
+./build
+netlify deploy --prod

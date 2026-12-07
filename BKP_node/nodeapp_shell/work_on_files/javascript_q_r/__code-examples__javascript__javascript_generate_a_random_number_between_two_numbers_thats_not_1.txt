@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_generate_a_random_number_between_two_numbers_thats_not_1__?
+function randomInRange(min, max) { 	return Math.floor(Math.random() * (max - min + 1) + min); }

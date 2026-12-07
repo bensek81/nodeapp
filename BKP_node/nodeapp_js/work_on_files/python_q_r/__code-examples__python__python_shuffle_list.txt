@@ -1,0 +1,5 @@
+__code-examples__python__python_shuffle_list__?
+import random number_list = [7, 14, 21, 28, 35, 42, 49, 56, 63, 70] print (&quot;Original list : &quot;,  number_list)  random.shuffle(number_list) #shuffle method print (&quot;List after shuffle  : &quot;,  number_list)
+import random  random.shuffle(list)
+import random  number_list = [7, 14, 21, 28, 35, 42, 49, 56, 63, 70] print(&quot;Original list:&quot;, number_list)  random.shuffle(number_list) print(&quot;List after first shuffle:&quot;, number_list)  random.shuffle(number_list) print(&quot;List after second shuffle:&quot;, number_list)
+import random l = list(range(5)) print(l) # [0, 1, 2, 3, 4]  lr = random.sample(l, len(l)) print(lr) # [3, 2, 4, 1, 0]  print(l) # [0, 1, 2, 3, 4] 

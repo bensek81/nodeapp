@@ -1,0 +1,55 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+$('#ddlID').val();
+$('#ddlID').text();__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+	document.getElementById('prod_addcart21').addEventListener('click', function () {
+		if ($('select[name="variation[1]"]').val() == '') {
+				alert('Please, choose an option 1');
+			return false;
+		} else if ($('select[name="variation[2]"]').val() == '') {
+	
+			alert('Please, choose an option 2');
+
+
+
+		} else if ($('select[name="variation[3]"]').val() == '') {
+
+			alert('Please, choose an option 3');
+
+
+		} else {
+			alert("product added to cart")
+		}
+	
+
+	});__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+$('#ddlID').val();
+$('#ddlID').text();__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_option_using_input_name_in_jquery__?
+	document.getElementById('prod_addcart21').addEventListener('click', function () {
+		if ($('select[name="variation[1]"]').val() == '') {
+				alert('Please, choose an option 1');
+			return false;
+		} else if ($('select[name="variation[2]"]').val() == '') {
+	
+			alert('Please, choose an option 2');
+
+
+
+		} else if ($('select[name="variation[3]"]').val() == '') {
+
+			alert('Please, choose an option 3');
+
+
+		} else {
+			alert("product added to cart")
+		}
+	
+
+	});

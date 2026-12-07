@@ -1,0 +1,2 @@
+__code-examples__javascript__scroll_jquery_to_anchor__?
+ $('html,body').animate({ scrollTop: $(&quot;#anchor&quot;).offset().top }, 'slow');

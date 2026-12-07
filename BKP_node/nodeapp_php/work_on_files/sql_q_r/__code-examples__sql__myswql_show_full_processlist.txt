@@ -1,0 +1,2 @@
+__code-examples__sql__myswql_show_full_processlist__?
+select * from INFORMATION_SCHEMA.PROCESSLIST where db = 'your_database_name_here';

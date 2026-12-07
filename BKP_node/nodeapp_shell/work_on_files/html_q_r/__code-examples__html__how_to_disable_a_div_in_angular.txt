@@ -1,0 +1,4 @@
+__code-examples__html__how_to_disable_a_div_in_angular__?
+.my-disable{     pointer-events:none; }
+&lt;div ng-class=&quot;{'my-disable':condition}&quot;&gt;
+&lt;div [ngClass]=&quot;{'class1': condition,}&quot;&gt;&lt;/div&gt;  // your .css file .disable{   pointer-events:none; } 

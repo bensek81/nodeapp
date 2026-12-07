@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__update_an_object_key_value_in_state_react__?
+this.setState({
+    jasper: {
+          ...this.state.jasper,
+          name: 'something'
+    }
+})

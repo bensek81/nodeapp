@@ -1,0 +1,3 @@
+__code-examples__shell__install_firebase-tools_globally_yarn__?
+$ yarn global add firebase-tools  # After that execute this command : # add this to ~/.bashrc or ~/.zshrc file export PATH=&quot;$(yarn global bin):$PATH&quot;  #and then run the command  $ firebase login
+npm i firebase

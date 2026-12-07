@@ -1,0 +1,2 @@
+__code-examples__python__python_tkinter_go_to_another_window_on_button_click__?
+# Function to make new window def openNewWindow():   newWindow = Toplevel(root)   newWindow.title(&quot;New page&quot;)   newWindow.geometry(&quot;700x400&quot;)  button = Button(root, text=&quot;Click me&quot;, command=openNewWindow) button.pack()

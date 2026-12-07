@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__importing_svg_into_react__?
+import React from 'react';
+import { ReactComponent as BrandIcon } from "./assets/brand-icon.svg";
+
+export default function(){
+  return( 
+      <div>
+          <BrandIcon />
+      </div>
+   );
+}__code-examples__javascript__frameworks__react__importing_svg_into_react__?
+import React from 'react';
+import LogoName from '../assets/logo.svg'
+
+const Header = () => {
+    return ( 
+        <div>
+           	<img src={LogoName} alt="logo"/>
+        </div>
+     );
+}

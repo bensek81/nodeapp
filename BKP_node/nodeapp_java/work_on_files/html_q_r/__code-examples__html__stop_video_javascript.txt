@@ -1,0 +1,2 @@
+__code-examples__html__stop_video_javascript__?
+&lt;video id=&quot;video&quot;&gt;   &lt;source src=&quot;movie.mp4&quot; type=&quot;video/mp4&quot;&gt; &lt;/video&gt; &lt;script&gt;   const video = document.querySelector(&quot;#video&quot;);  video.pause(); video.currentTime = 0; &lt;/script&gt;

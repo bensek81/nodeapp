@@ -1,0 +1,2 @@
+__code-examples__python__percentage_plot_of_categorical_variable_in_python_woth_hue__?
+sns.barplot(x='group', y='Values', data=df, estimator=lambda x: sum(x==0)*100.0/len(x)) 

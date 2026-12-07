@@ -1,0 +1,2 @@
+__code-examples__java__int_to_byte__?
+int i = 234; byte b = (byte) i; System.out.println(b); // -22 int i2 = b &amp; 0xFF; System.out.println(i2); // 234 

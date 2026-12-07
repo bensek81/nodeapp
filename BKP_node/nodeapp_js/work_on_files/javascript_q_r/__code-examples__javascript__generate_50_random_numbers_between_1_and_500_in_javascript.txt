@@ -1,0 +1,4 @@
+__code-examples__javascript__generate_50_random_numbers_between_1_and_500_in_javascript__?
+// Genereates a number between 0 to 1; Math.random();  // to gerate a randome rounded number between 1 to 10; var theRandomNumber = Math.floor(Math.random() * 10) + 1;
+var randomNumber =  Math.floor(Math.random() * (max - min + 1)) + min; //max is the highest number you want it to generate //min is the lowest number you want it to generate
+const randomInteger = (min, max) =&gt; Math.floor(Math.random() * (max - min + 1)) + min;

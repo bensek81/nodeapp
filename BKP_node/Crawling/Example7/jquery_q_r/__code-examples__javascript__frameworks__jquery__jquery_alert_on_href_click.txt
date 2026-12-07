@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_alert_on_href_click__?
+$('a[href="#section"]').click(function(){
+  alert('Sign new href executed.'); 
+}); 

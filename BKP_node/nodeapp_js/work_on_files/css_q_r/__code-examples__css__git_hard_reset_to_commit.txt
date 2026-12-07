@@ -1,0 +1,6 @@
+__code-examples__css__git_hard_reset_to_commit__?
+git reset --soft HEAD^ //resets head by 1
+git reset --hard HEAD
+//Git Rollback to a specific commit via Mac terminal  //Navigate to project and open git log cd projectname git log --oneline  //Locate and checkout the desired commit ID git checkout abc1234 .   //(Type q to quit the git log)  //Stage All changes, commit with comment, and push to remote git add -A git commit -m &quot;Revert commit: abc1234&quot; git push
+# rollback to commit state git revert --no-commit 0766c053..HEAD git commit 
+# This will detach your HEAD, that is, leave you with no branch checked out: git checkout 0d1d7fc32

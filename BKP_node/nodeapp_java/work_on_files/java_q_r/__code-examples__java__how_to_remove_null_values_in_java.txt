@@ -1,0 +1,2 @@
+__code-examples__java__how_to_remove_null_values_in_java__?
+2. HOW TO REMOVE NULL VALUES List&lt;String&gt; list = new ArrayList                    (Arrays.asList(&quot;Java&quot;,null,&quot;Python&quot;,null, &quot;Ruby&quot;)); CollectionUtils.filter(list, PredicateUtils.notNullPredicate());                                                       ==&gt; removes nulls System.out.println(list); 

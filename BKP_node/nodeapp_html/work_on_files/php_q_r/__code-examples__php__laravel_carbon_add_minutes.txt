@@ -1,0 +1,5 @@
+__code-examples__php__laravel_carbon_add_minutes__?
+Carbon::now()-&gt;addMinutes($minutes)-&gt;timestamp;
+Carbon::createFromFormat('Y-m-d H:i:s', $request-&gt;date)-&gt;format('d-m-Y')
+Try to parse() it first: $date = Carbon::parse($dateTime)             -&gt;addSeconds($seconds)             -&gt;format('Y-m-d H:i:s');
+&lt;?php  namespace App\Http\Controllers;  use Illuminate\Http\Request;use Carbon\Carbon;  class SignaturePadController extends Controller{    /**     * Write code on Method     *     * @return response()     */    public function index()    {        $currentDateTime = Carbon::now();        $newDateTime = Carbon::now()-&gt;addMinutes(5);                     print_r($currentDateTime);        print_r($newDateTime);    }}

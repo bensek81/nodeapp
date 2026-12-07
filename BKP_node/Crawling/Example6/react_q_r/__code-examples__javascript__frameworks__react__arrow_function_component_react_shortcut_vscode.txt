@@ -1,0 +1,90 @@
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React from 'react'
+import { View, Text } from 'react-native'
+
+export default function $1() {
+  return (
+    <View>
+      <Text> $2 </Text>
+    </View>
+  )
+}
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React from 'react'
+
+const $1 = () => {
+  return <div>$0</div>
+}
+
+export default $1
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React, { PureComponent } from 'react'
+
+export default class FileName extends PureComponent {
+  render() {
+    return <div>$2</div>
+  }
+}
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+const mapStateToProps = (state) => ({})
+
+const mapDispatchToProps = {}
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React from 'react'
+import { StyleSheet, View, Text } from 'react-native'
+
+const $1 = () => {
+  return (
+    <View>
+      <Text> $2 </Text>
+    </View>
+  )
+}
+
+export default $1
+
+const styles = StyleSheet.create({})
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React, { Component } from 'react'
+
+export class FileName extends Component {
+  render() {
+    return <div>$2</div>
+  }
+}
+
+export default $1
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React, { Component } from 'react'
+import PropTypes from 'prop-types'
+
+export default class FileName extends Component {
+  static propTypes = {
+    $2: $3,
+  }
+
+  render() {
+    return <div>$4</div>
+  }
+}
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React, { Component } from 'react'
+import PropTypes from 'prop-types'
+
+export class FileName extends Component {
+  static propTypes = {}
+
+  render() {
+    return <div>$2</div>
+  }
+}
+
+export default $1
+__code-examples__javascript__frameworks__react__arrow_function_component_react_shortcut_vscode__?
+import React, { Component } from 'react'
+
+export default class FileName extends Component {
+  render() {
+    return <div>$2</div>
+  }
+}

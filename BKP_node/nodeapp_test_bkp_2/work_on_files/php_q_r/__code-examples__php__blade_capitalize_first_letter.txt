@@ -1,0 +1,4 @@
+__code-examples__php__blade_capitalize_first_letter__?
+use Illuminate\Support\Str;  ...  $string = Str::ucfirst('foo bar');
+public function getProvince($value) {     return strtoupper($value); } 
+$string = ucfirst(&quot;my name is doe&quot;);

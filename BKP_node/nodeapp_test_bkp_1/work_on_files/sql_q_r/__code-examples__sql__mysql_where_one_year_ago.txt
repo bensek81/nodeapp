@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_where_one_year_ago__?
+select *  from orders  where order_date &gt;= DATE_SUB(NOW(),INTERVAL 1 YEAR);

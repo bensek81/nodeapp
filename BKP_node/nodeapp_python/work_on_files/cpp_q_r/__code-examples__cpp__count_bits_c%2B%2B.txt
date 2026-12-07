@@ -1,0 +1,2 @@
+__code-examples__cpp__count_bits_c%2B%2B__?
+//Method 1    int count = 0;    while (n)    {         count++;         n &gt;&gt;= 1;     } //Method 2 	int count = (int)log2(number)+1;

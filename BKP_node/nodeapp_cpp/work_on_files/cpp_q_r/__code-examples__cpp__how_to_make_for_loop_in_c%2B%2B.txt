@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_make_for_loop_in_c%2B%2B__?
+//'i' can be any number //Can be any comparison operater  //can be any number compared //can be any mathmatic operater  for (int i = 0; i&lt;100; i++){ //Do thing }  //more info on operaters //https://www.w3schools.com/cpp/cpp_operators.asp
+   for (int i = 0; i &lt; 10; i++){   //Do something as long as i is less than 10,    //In that case it will loop 10 times   //use break; to restart the loop whenever you want to cancel the loops.   cout &lt;&lt; i;      //at the end, remember i will be increased by 1. }  //output 0123456789
+for (/* init var */;/* break condition */;/* mathmatic operation */) {   // do something }

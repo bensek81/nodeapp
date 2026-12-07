@@ -1,0 +1,3 @@
+__code-examples__shell__nohup_command__?
+nohup ./myscript.sh &amp;						# runs in background nohup ./myscript.sh							# output is in nohup.out nohup ./myscript.sh &gt; myscript.log &amp;		# output is in myscript.log
+nohup command [command-argument ...]

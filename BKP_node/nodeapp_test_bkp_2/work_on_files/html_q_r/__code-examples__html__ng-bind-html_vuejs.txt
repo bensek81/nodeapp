@@ -1,0 +1,3 @@
+__code-examples__html__ng-bind-html_vuejs__?
+// with v=bind  &lt;p&gt;&lt;a v-bind:href=&quot;website&quot;&gt;Text goes here fo the link &lt;/a&gt; &lt;/p&gt;   //or with :  &lt;p&gt;&lt;a :href=&quot;website&quot;&gt;Text goes here fo the link &lt;/a&gt; &lt;/p&gt;  //website is variable/property with link in a Vue instance
+&lt;div v-html=&quot;html&quot;&gt;&lt;/div&gt; &lt;!-- same as --&gt; &lt;div&gt;{{{ html }}}&lt;/div&gt;

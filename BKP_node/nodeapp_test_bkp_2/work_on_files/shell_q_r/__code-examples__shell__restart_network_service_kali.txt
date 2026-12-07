@@ -1,0 +1,2 @@
+__code-examples__shell__restart_network_service_kali__?
+Methode 1 : sudo service networking restart sudo service network-manager restart  Methode 2 :  ifdown eth0 ifup eth0  ip a show eth0  

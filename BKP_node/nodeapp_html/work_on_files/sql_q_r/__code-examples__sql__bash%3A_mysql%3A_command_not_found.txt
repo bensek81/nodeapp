@@ -1,0 +1,4 @@
+__code-examples__sql__bash%3A_mysql%3A_command_not_found__?
+First, try this: sudo apt-get install gedit  or You can try this  sudo apt-get purge gedit gedit-common sudo apt-get clean  After this try reinstalling with  sudo apt-get install gedit 
+export PATH=$PATH:/usr/local/mysql/bin/
+Command not found error shown when the mysql.exe path is not set in environmental variables as PATH or you do this by set the path from cmd  1. open cmd 2. set mysql path in cmd &gt;set path=c:\wamp\bin\mysql\mysql5.6.17\bin  Now you can check mysql commands

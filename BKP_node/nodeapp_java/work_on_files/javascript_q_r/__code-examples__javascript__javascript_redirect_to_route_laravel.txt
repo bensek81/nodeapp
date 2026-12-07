@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_redirect_to_route_laravel__?
+window.location.href = &quot;{{ route('show-all-prescription')}}&quot;; 
+path = &quot;{{route('dashboard')}}&quot;; window.location.href = path;
+Route::post('/user/profile', function () {     // Update the user's profile...      return redirect('/dashboard')-&gt;with('status', 'Profile updated!'); });

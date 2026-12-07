@@ -1,0 +1,2 @@
+__code-examples__shell__add_gpg_key_to_zsh_.zprofile__?
+$ if [ -r ~/.zshrc ]; then echo 'export GPG_TTY=$(tty)' &gt;&gt; ~/.zshrc; \   else echo 'export GPG_TTY=$(tty)' &gt;&gt; ~/.zprofile; fi

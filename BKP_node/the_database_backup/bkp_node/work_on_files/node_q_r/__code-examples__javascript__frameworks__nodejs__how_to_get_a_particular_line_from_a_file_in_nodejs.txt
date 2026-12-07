@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__how_to_get_a_particular_line_from_a_file_in_nodejs__?
+$ npm install --save line-reader
+lineReader.eachLine('path/to/file', function(line) {
+    console.log(line);
+    if (line.includes('STOP') {
+        return false; // stop reading
+    }
+});
+lineReader.open('/path/to/file', function(reader) {
+    if (reader.hasNextLine()) {
+        reader.nextLine(function(line) {
+            console.log(line);
+        });
+    }
+});

@@ -1,0 +1,2 @@
+__code-examples__sql__createdb_with_postgresql_on_ubuntu__?
+susudo -u postgres psqlpostgres=# create database mydb; postgres=# create user myuser with encrypted password 'mypass'; postgres=# grant all privileges on database mydb to myuser;

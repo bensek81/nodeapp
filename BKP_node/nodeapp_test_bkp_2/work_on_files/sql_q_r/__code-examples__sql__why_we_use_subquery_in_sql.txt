@@ -1,0 +1,4 @@
+__code-examples__sql__why_we_use_subquery_in_sql__?
+We use subquery in order to get aggregate value in column without grouping data
+SUBQUERY IS NESTED QUERY INSIDE A SELECT,  INSERT OR UPDATE METHODS. OR INSIDE ANOTHER SUBQUERY 
+UPDATE Book SET note= 'editore: ' + (SELECT name FROM Publisher WHERE Publisher.ID = Book.publisher)

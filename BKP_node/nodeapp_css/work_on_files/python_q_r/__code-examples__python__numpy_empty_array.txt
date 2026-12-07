@@ -1,0 +1,6 @@
+__code-examples__python__numpy_empty_array__?
+import numpy as np  n = 2 X = np.empty(shape=[0, n])  for i in range(5):     for j  in range(2):         X = np.append(X, [[i, j]], axis=0)  print X 
+numpy.empty(shape, dtype=float, order='C')
+&gt;&gt;&gt; np.empty([2, 2]) array([[ -9.74499359e+001,   6.69583040e-309],        [  2.13182611e-314,   3.06959433e-309]])         #uninitialized 
+&gt;&gt;&gt; np.empty([2, 2]) #Output: array([[ -9.74499359e+001,   6.69583040e-309],        [  2.13182611e-314,   3.06959433e-309]])          
+    a = []     for x in y:         a.append(x)     a = np.array(a)

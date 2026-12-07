@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__How_do_I_conditionally_add_attributes_to_React_components%3F__?
+render() {
+  return (
+    <a className="navbar-brand" {... url ? {href: url} : {}}>Logo</a>
+  )
+}__code-examples__javascript__frameworks__react__How_do_I_conditionally_add_attributes_to_React_components%3F__?
+var InputComponent = React.createClass({
+    render: function() {
+        var required = true;
+        var disabled = false;
+
+        return (
+            <input type="text" disabled={disabled} required={required} />
+        );
+    }
+});__code-examples__javascript__frameworks__react__How_do_I_conditionally_add_attributes_to_React_components%3F__?
+render() {
+  return (
+    <a className="navbar-brand" {... url ? {href: url} : {}}>Logo</a>
+  )
+}__code-examples__javascript__frameworks__react__How_do_I_conditionally_add_attributes_to_React_components%3F__?
+var InputComponent = React.createClass({
+    render: function() {
+        var required = true;
+        var disabled = false;
+
+        return (
+            <input type="text" disabled={disabled} required={required} />
+        );
+    }
+});

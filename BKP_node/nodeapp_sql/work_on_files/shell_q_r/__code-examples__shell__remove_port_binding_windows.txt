@@ -1,0 +1,5 @@
+__code-examples__shell__remove_port_binding_windows__?
+netstat -a -n -o | findstr :80 TaskKill /PID pidnum
+FOR /F &quot;tokens=4 delims= &quot; %%P IN ('netstat -a -n -o ^| findstr :8080') DO TaskKill.exe /PID %%P 
+findstr :8080 
+%%P instead of %P 

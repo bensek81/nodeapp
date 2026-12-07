@@ -1,0 +1,2 @@
+__code-examples__php__how_to_add_an_custom_error_to_validater_error_in_laravel__?
+if (request('event') == null) {     $validator-&gt;errors()-&gt;add('event', 'Please select an event'); }

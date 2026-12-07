@@ -1,0 +1,2 @@
+__code-examples__python__python_regex_replace_all_non_alphanumeric_characters__?
+import re  s = re.sub('[^0-9a-zA-Z]+', '*', s)

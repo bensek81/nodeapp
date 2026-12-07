@@ -1,0 +1,3 @@
+__code-examples__php__how_set_variable_public_in_static_method_in_laravel__?
+class ContentController extends BaseController {      public static $text = null;      public static function getContent($description)     {         $content = Content::where('description', $description)-&gt;first();         return static::$text = $content-&gt;text;     } } 
+class Export extends Model {     public static $itemsPerPage = 20;  	public function test() { 		static::$itemsPerPage;     } }

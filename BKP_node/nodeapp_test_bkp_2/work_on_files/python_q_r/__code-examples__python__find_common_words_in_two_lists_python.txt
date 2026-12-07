@@ -1,0 +1,2 @@
+__code-examples__python__find_common_words_in_two_lists_python__?
+list1 = ['little','blue','widget'] list2 = ['there','is','a','little','blue','cup','on','the','table']  list3 = set(list1)&amp;set(list2)  list4 = sorted(list3, key = lambda k : list1.index(k))

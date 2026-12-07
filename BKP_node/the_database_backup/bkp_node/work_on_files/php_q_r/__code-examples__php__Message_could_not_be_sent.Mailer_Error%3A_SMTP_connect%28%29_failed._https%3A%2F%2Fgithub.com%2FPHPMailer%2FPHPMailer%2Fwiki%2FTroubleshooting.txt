@@ -1,0 +1,2 @@
+__code-examples__php__Message_could_not_be_sent.Mailer_Error%3A_SMTP_connect%28%29_failed._https%3A%2F%2Fgithub.com%2FPHPMailer%2FPHPMailer%2Fwiki%2FTroubleshooting__?
+i solve it by adding this line of code:  $mail-&gt;SMTPOptions = array( 'ssl' =&gt; array( 'verify_peer' =&gt; false, 'verify_peer_name' =&gt; false, 'allow_self_signed' =&gt; true ) );  im using ssl 465..  and its really important to do this on your gmail account. basically turned it on. &quot;Access for less secure apps has been turned on&quot;

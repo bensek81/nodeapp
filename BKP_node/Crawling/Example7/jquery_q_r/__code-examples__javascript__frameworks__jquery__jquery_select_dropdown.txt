@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_select_dropdown__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__jquery_select_dropdown__?
+$( "#myselect option:selected" ).val();__code-examples__javascript__frameworks__jquery__jquery_select_dropdown__?
+$('select>option:eq(3)').prop('selected', true);
+__code-examples__javascript__frameworks__jquery__jquery_select_dropdown__?
+$('#mySelectElement option')[0].selected = true;__code-examples__javascript__frameworks__jquery__jquery_select_dropdown__?
+$("#element-id").val('the value of the option');

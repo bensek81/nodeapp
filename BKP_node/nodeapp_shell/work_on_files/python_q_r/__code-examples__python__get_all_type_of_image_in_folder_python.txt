@@ -1,0 +1,2 @@
+__code-examples__python__get_all_type_of_image_in_folder_python__?
+import cv2 import glob  imdir = 'path/to/files/' ext = ['png', 'jpg', 'gif']    # Add image formats here  files = [] [files.extend(glob.glob(imdir + '*.' + e)) for e in ext]  images = [cv2.imread(file) for file in files] 

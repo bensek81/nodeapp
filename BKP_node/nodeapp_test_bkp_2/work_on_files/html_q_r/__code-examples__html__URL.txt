@@ -1,0 +1,5 @@
+__code-examples__html__URL__?
+ &lt;a href=&quot;The link goes here&quot;&gt;This is the text that will be displayed&lt;/a&gt;  
+Did you also type ' a URL ' because google says 'Search Google or type a URL'?
+Url stands for: Uniform Resource Locator 						with means...                          &rarr;A code/tag/something to identify                          a thing/resource stored somewhere,                           in a way in with follows a pattern                          (thats why the &quot;uniform&quot; in the beggining                           of the sentence) :)                           
+let url = 'https://www.example.com?name=n1&amp;name=n2'; let params = (new URL(url)).searchParams; params.get('name') # =&gt; &quot;n1&quot; params.getAll('name') # =&gt; [&quot;n1&quot;, &quot;n2&quot;] 

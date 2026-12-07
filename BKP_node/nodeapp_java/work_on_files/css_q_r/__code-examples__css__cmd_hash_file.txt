@@ -1,0 +1,2 @@
+__code-examples__css__cmd_hash_file__?
+certUtil -hashfile &lt;PATH_TO_FILE&gt; &lt;HASH_ALGORITHM&gt; | findstr /v &quot;hash&quot; if &lt;RESULT_HASH&gt; == &lt;VALID_HASH&gt; (echo yes)

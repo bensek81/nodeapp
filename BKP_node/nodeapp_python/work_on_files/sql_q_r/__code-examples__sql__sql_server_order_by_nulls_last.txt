@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_order_by_nulls_last__?
+SELECT *FROM creditCardORDER BY CASE WHEN monthlyLimit IS NULL THEN 1 ELSE 0 END DESC, monthlyLimit DESC;

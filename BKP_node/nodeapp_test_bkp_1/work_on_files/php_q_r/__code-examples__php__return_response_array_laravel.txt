@@ -1,0 +1,2 @@
+__code-examples__php__return_response_array_laravel__?
+return response()-&gt;json($array);  return response()-&gt;json(array(...));  return response()-&gt;json([                     'details' =&gt; $shipment,                     'billersEmails' =&gt; $billToEmail                 ]);

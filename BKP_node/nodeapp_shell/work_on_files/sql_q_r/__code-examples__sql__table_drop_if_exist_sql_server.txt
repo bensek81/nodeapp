@@ -1,0 +1,3 @@
+__code-examples__sql__table_drop_if_exist_sql_server__?
+DROP TABLE IF EXISTS dbo.Customers 
+IF OBJECT_ID('dbo.Scores', 'U') IS NOT NULL DROP TABLE dbo.Scores; 

@@ -1,0 +1,4 @@
+__code-examples__cpp__check_variable_type_c%2B%2B__?
+#include &lt;typeinfo&gt; ... cout &lt;&lt; typeid(variable).name() &lt;&lt; endl;
+#include &lt;typeinfo&gt; #include &lt;iostream&gt;  class someClass { };  int main(int argc, char* argv[]) {     int a;     someClass b;     std::cout&lt;&lt;&quot;a is of type: &quot;&lt;&lt;typeid(a).name()&lt;&lt;std::endl;    	// Output 'a is of type int'     std::cout&lt;&lt;&quot;b is of type: &quot;&lt;&lt;typeid(b).name()&lt;&lt;std::endl;    	// Output 'b is of type someClass'     return 0;   	// on the online compiler it comes as 'i' for int and 'c' for char }
+	if (typeid(variable) == typeid(std::string)) { 		std::cout &lt;&lt; variable &lt;&lt; &quot; is a string&quot; &lt;&lt; std::endl; 	} 	else { 		std::cout &lt;&lt; variable &lt;&lt; &quot; is not a string&quot; &lt;&lt; std::endl; 	}//you can do this for every type 

@@ -1,0 +1,5 @@
+__code-examples__shell__debian_install_java__?
+sudo apt-get install openjdk-8-jdk
+# If you want java 11: sudo apt install -y default-jre  # If you want other java versions: sudo apt update sudo apt install -y apt-transport-https ca-certificates wget dirmngr gnupg software-properties-common wget -qO - https://adoptopenjdk.jfrog.io/adoptopenjdk/api/gpg/key/public | sudo apt-key add - sudo add-apt-repository --yes https://adoptopenjdk.jfrog.io/adoptopenjdk/deb/ sudo apt update sudo apt install -y adoptopenjdk-8-hotspot # Java 8 sudo apt install -y adoptopenjdk-16-hotspot # Java 16  # Switch java version sudo update-alternatives --config java
+sudo update-java-alternatives -s java-8-oracle export JAVA_HOME=/usr/lib/jvm/java-8-oracle/ export PATH=$PATH:$JAVA_HOME 123
+echo deb http://archive.debian.org/debian jessie-backports main | sudo tee /etc/apt/sources.list.d/jessie-backports.list echo 'Acquire::Check-Valid-Until &quot;false&quot;;' | sudo tee -a /etc/apt/apt.conf sudo apt update sudo apt -t jessie-backports install openjdk-8-jre 

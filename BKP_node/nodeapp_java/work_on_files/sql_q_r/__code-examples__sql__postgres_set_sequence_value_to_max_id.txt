@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_set_sequence_value_to_max_id__?
+SELECT setval('table_id_seq', (SELECT MAX(id) FROM table));

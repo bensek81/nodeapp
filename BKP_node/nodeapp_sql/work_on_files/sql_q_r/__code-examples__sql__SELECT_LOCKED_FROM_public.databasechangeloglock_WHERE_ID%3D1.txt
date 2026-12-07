@@ -1,0 +1,2 @@
+__code-examples__sql__SELECT_LOCKED_FROM_public.databasechangeloglock_WHERE_ID%3D1__?
+UPDATE DATABASECHANGELOGLOCK SET LOCKED=FALSE, LOCKGRANTED=null, LOCKEDBY=null where ID=1;

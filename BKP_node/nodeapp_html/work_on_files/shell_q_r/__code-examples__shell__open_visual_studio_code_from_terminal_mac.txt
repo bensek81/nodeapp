@@ -1,0 +1,7 @@
+__code-examples__shell__open_visual_studio_code_from_terminal_mac__?
+#Add Bash alias in .bash_profile ? $ alias code=&quot;open -a /Applications/Visual\ Studio\ Code.app&quot;  #Open Visual Studio Code by command $ code .
+open Visual Studio Code  press Cmd+shift+p search for ``Shell command: install 'code' command in PATH.`` and click it works in terminal #Open Visual Studio Code by command $ code .
+cat &lt;&lt; EOF &gt;&gt; ~/.zshrc # Add Visual Studio Code (code) export PATH=&quot;/Applications/Visual Studio Code.app/Contents/Resources/app/bin:$PATH&quot; EOF
+$ alias code=&quot;open -a /Applications/Visual\ Studio\ Code.app&quot;  #Open Visual Studio Code by command $ code .
+cat &lt;&lt; EOF &gt;&gt; ~/.bash_profile # Add Visual Studio Code (code) export PATH=&quot;\$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin&quot; EOF
+Launch VS Code. Open the Command Palette (Cmd+Shift+P) and type 'shell command' to find the Shell Command: Install 'code' command in PATH command. Restart the terminal Navigate to project folder in terminal,  Type code . press enter

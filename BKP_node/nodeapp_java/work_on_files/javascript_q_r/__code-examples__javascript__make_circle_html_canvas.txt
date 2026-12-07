@@ -1,0 +1,3 @@
+__code-examples__javascript__make_circle_html_canvas__?
+var canvas = document.getElementById(&quot;canvas&quot;); var ctx = canvas.getContext(&quot;2d&quot;); ctx.arc(x, y, radius, 0, Math.PI * 2); ctx.fillStyle = &quot;red&quot;; ctx.fill();
+ctx.arc(x, y, radius, 0, Math.PI * 2); ctx.fill();

@@ -1,0 +1,4 @@
+__code-examples__java__java_delay__?
+Syntax : ========================================================= 	Thread.sleep(1000); // 1000 milliseconds..          | ========================================================= int i=0; for(;;){ 	Thread.sleep(2000); // set time delay to 2 seconds..    	System.out.println(i++); // output : every output will display after 2 seconds..   	 }
+System.out.println(&quot;Hi&quot;); //Now it will pause try{   Thread.sleep(5000)//Time in milliseconds-&gt;5000==5 seconds    //^freezes whole program for amount of time   System.out.println(&quot;Hola&quot;);//Appears after 5 seconds } catch(InterruptedException e){   System.err.println(e.getMessage()); }
+new java.util.Timer().schedule(          new java.util.TimerTask() {             @Override             public void run() {                 // your code here             }         },          5000  );

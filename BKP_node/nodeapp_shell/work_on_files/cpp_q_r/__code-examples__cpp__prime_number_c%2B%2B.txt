@@ -1,0 +1,4 @@
+__code-examples__cpp__prime_number_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  int main() {   int n, i;   bool isPrime = true;    cout &lt;&lt; &quot;Enter a positive integer: &quot;;   cin &gt;&gt; n;    for(i = 2; i &lt;= n / 2; ++i)   {       if(n % i == 0)       {           isPrime = false;           break;       }   }   if (isPrime)       cout &lt;&lt; &quot;This is a prime number&quot;;   else       cout &lt;&lt; &quot;This is not a prime number&quot;;    return 0; }
+#include&lt;bits/stdc++.h&gt; using namespace std; bool Is_Prime(long long x){ 	if(x%2==0)return false; 	for(int i=3;i*i&lt;=x;i+=2) 		if(x%i==0)return false; 	return true; } int main(){ 	long long x; 	cin&gt;&gt;x; 	if(Is_Prime(x))cout&lt;&lt;&quot;Is Prime&quot;; 	else cout&lt;&lt;&quot;Is not Prime&quot;; }
+template&lt;class T&gt; bool isPrime(T n)  {  	T i;   	if(i&lt;2) return false; 	for(i = 2; i * i &lt;= n; i++) {      	if(n % i == 0)  return false;      }  	return true;  }

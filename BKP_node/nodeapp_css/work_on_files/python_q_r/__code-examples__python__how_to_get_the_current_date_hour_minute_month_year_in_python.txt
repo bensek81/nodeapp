@@ -1,0 +1,4 @@
+__code-examples__python__how_to_get_the_current_date_hour_minute_month_year_in_python__?
+import datetime now = datetime.datetime.now().year print(now)
+import datetime now = datetime.datetime.now() print now.year, now.month, now.day, now.hour, now.minute, now.second # 2015 5 6 8 53 40
+######################################################################## import datetime now = datetime.datetime.now() print(now.year, now.month, now.day, now.hour, now.minute, now.second) ######################################################################## from datetime import * now = datetime.now() print(now.year, now.month, now.day, now.hour, now.minute, now.second) ########################################################################

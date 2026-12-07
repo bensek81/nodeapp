@@ -1,0 +1,3 @@
+__code-examples__javascript__jQuery_check_element_has_focus__?
+//test if element has focus in jQuery  if ($(&quot;#myElementID&quot;).is(&quot;:focus&quot;)) {      //I have the focus  }    //test if element has focus in plain Javascript  var myElement = document.getElementById('myID');  if(myElement === document.activeElement){      //myElement Has Focus  }  
+var myElement = document.getElementById('myID'); if(myElement === document.activeElement){     //myElement Has Focus } 

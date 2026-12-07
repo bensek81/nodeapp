@@ -1,0 +1,5 @@
+__code-examples__css__css_center_element_on_screen__?
+.centered {   position: fixed;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.center-screen {   display: flex;   flex-direction: column;   justify-content: center;   align-items: center;   text-align: center;   min-height: 100vh; }
+Admit it, you can never remeber how to center a div....
+.class{ position: realtive; text-align: center; top: 50%; transform:translateY(-50%); }

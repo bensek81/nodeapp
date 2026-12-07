@@ -1,0 +1,2 @@
+__code-examples__python__importlib.reload_not_working__?
+import my_module				# initial import of my_module  from importlib import reload 	 my_module = reload(my_module)	# reload of my_module 

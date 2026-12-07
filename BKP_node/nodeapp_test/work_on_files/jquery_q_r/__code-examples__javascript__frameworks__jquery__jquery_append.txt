@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_append__?
+var newDiv = $('<div>My new div</div>');  //create Div Element w/ jquery
+$( "#someOtherElement" ).append(newDiv); //append new div somewhere__code-examples__javascript__frameworks__jquery__jquery_append__?
+$('#someParent').append('<div>I am new here</div>');    __code-examples__javascript__frameworks__jquery__jquery_append__?
+$("p").append(`<b>Some Bold</b>.`);__code-examples__javascript__frameworks__jquery__jquery_append__?
+<div class="container">
+  <h2>Greetings</h2>
+  <div class="inner">Hello</div>
+  <div class="inner">Goodbye</div>
+</div>
+<script>$( "<p>Test</p>" ).insertAfter( ".inner" );</script>__code-examples__javascript__frameworks__jquery__jquery_append__?
+$("p").append(" <b>Appended text</b>.");__code-examples__javascript__frameworks__jquery__jquery_append__?
+$( ".inner" ).append( "<p>Test</p>" );

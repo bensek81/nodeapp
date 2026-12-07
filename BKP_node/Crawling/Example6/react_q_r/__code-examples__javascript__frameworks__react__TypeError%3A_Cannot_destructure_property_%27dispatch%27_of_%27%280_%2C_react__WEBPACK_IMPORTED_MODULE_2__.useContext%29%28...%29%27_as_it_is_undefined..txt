@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__TypeError%3A_Cannot_destructure_property_%27dispatch%27_of_%27%280_%2C_react__WEBPACK_IMPORTED_MODULE_2__.useContext%29%28...%29%27_as_it_is_undefined.__?
+// instead of
+import MyContext from "./MyContext";
+
+// try using named import i.e.,
+import { MyContext } from "./MyContext";

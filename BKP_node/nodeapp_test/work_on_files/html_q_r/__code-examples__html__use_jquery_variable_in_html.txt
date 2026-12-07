@@ -1,0 +1,2 @@
+__code-examples__html__use_jquery_variable_in_html__?
+&lt;script&gt;    $(document).ready(function(){       var inputvalue = &quot;field 1&quot;;       $('#id1').val(inputvalue);    }); &lt;/script&gt;  &lt;html&gt; &lt;body&gt; &lt;div&gt;&lt;input id=&quot;id1&quot; value=&quot;&quot;&gt;&lt;/div&gt; &lt;/body&gt; &lt;/html&gt; 

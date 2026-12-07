@@ -1,0 +1,2 @@
+__code-examples__sql__change_role_postgres__?
+# make 'dave' superuser and allow him to create databases ALTER ROLE dave WITH SUPERUSER; ALTER ROLE dave WITH CREATEDB;

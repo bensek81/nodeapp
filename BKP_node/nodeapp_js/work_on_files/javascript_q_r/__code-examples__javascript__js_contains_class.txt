@@ -1,0 +1,5 @@
+__code-examples__javascript__js_contains_class__?
+if(document.getElementById(&quot;myElmentID&quot;).classList.contains(&quot;hidden&quot;)){  // I have the 'hidden' class  }
+if (myElement.classList.contains('someClassname')) {     // do something }
+element.classList.contains('class');
+function whatIsInAName(collection, source) {   // &quot;What's in a name? that which we call a rose   // By any other name would smell as sweet.&rdquo;   // -- by William Shakespeare, Romeo and Juliet   var srcKeys = Object.keys(source);    return collection.filter(function(obj) {     return srcKeys.every(function(key) {       return obj.hasOwnProperty(key) &amp;&amp; obj[key] === source[key];     });   }); }  // test here whatIsInAName(   [     { first: &quot;Romeo&quot;, last: &quot;Montague&quot; },     { first: &quot;Mercutio&quot;, last: null },     { first: &quot;Tybalt&quot;, last: &quot;Capulet&quot; }   ],   { last: &quot;Capulet&quot; } );

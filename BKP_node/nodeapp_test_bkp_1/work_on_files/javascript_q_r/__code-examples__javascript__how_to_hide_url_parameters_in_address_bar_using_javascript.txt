@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_hide_url_parameters_in_address_bar_using_javascript__?
+history.replaceState(null, document.querySelector(&quot;title&quot;).innerText, window.location.pathname)

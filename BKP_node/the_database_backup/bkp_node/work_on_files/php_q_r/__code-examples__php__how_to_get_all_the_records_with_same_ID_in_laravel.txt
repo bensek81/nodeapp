@@ -1,0 +1,2 @@
+__code-examples__php__how_to_get_all_the_records_with_same_ID_in_laravel__?
+Product::orderBy('id','desc')-&gt;where('category_id', 1)-&gt;get(); 

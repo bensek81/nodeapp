@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_scroll_to_top_of_div_animate__?
+$(&quot;#yourDivID&quot;).animate({scrollTop:0}, &quot;smooth&quot;);
+$('#DIV_ID').scrollTop(0);
+window.scrollTo({top: 0, behavior: 'smooth'});  reference : https://stackoverflow.com/questions/15935318/smooth-scroll-to-top

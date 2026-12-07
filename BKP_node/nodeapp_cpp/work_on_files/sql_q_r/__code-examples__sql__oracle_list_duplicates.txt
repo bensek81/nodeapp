@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_list_duplicates__?
+SELECT f.*,     COUNT(*) OVER (PARTITION BY fruit_name, color) c FROM fruits f;

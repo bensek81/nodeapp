@@ -1,0 +1,6 @@
+__code-examples__python__how_to_move_mouse_python__?
+import pyautogui  pyautogui.click(100, 100) pyautogui.moveTo(100, 150) pyautogui.moveRel(0, 10)  # move mouse 10 pixels down pyautogui.dragTo(100, 150) pyautogui.dragRel(0, 10)  # drag mouse 10 pixels down
+import pyautogui pyautogui.moveTo(100, 100, duration = 1) 
+import mouse # Number of pixels to move by on x and y axis x = 1 y = 2 mouse.move(x, y)
+import autopy # pip install autopy autopy.mouse.smooth_move(100, 600)
+# Import modules import win32api, win32con  # Set target position tx, ty = 0, 0  # Mouse move event win32api.mouse_event(win32con.MOUSEEVENTF_MOVE | win32con.MOUSEEVENTF_ABSOLUTE, int(tx/win32api.GetSystemMetrics(0)*65535), int(ty/win32api.GetSystemMetrics(1)*65535) ,0 ,0)

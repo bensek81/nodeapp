@@ -1,0 +1,2 @@
+__code-examples__css__How_to_prevent_anchor_links_from_scrolling_behind_a_sticky_header_with_one_line_of_CSS__?
+// src/scss/navigation.scss  $sticky-breakpoint: 32em;  // 1. Approximate height of sticky navigation. [id] {   @media (min-height: $sticky-breakpoint) {     scroll-margin-top: 100px; // 1   } }  .navigation {   // ...    @media (min-height: $sticky-breakpoint) {     position: sticky;     top: 0;   } }

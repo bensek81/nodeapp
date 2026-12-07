@@ -1,0 +1,2 @@
+__code-examples__cpp__ue4_set_view_target_with_blend_c%2B%2B__?
+#include &quot;SetViewTargetBlend.h&quot; // include gameplay statics header file #include &quot;Kismet/GameplayStatics.h&quot;  // Called when the game starts or when spawned void ASetViewTargetBlend::BeginPlay() { 	Super::BeginPlay();  	//Find the actor that handles control for the local player. 	APlayerController* OurPlayerController = UGameplayStatics::GetPlayerController(this, 0); 	 	 }

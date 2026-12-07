@@ -1,0 +1,6 @@
+__code-examples__css__chmod_recursive__?
+-R, --recursive  chmod -R 755 /path/to/directory
+chmod -R MODE DIRECTORY  #Example chmod -R 755 /var/www/html 
+chmod -R u=rwx,go=rx /tofile_path 
+find . -name &quot;*.sh&quot; -exec chmod +x {} \;
+shopt -s globstar for f in **/*.t1; do     mv &quot;$f&quot; &quot;${f%.t1}.t2&quot; done  

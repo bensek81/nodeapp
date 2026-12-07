@@ -1,0 +1,3 @@
+__code-examples__sql__How_to_View_column_names_of_a_table_in_SQL__?
+SELECT   	TABLE_NAME FROM   	INFORMATION_SCHEMA.TABLES 
+DESCRIBE Table_Name;  OR   DESC Table_Name;

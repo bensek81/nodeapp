@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__Could_not_find_com.yqritc%3Aandroid-scalablevideoview%3A1.0.4_react_native_video__?
+// Add back jcenter to build.gradle in android/build.gradle
+
+allprojects {
+    repositories {
+        mavenCentral()
+        mavenLocal()
+        jcenter()
+}

@@ -1,0 +1,4 @@
+__code-examples__shell__conda_install_tensorboard__?
+conda install -c conda-forge keras
+conda install -c conda-forge tensorboard
+conda install pytorch torchvision torchaudio cudatoolkit=10.2 -c pytorch

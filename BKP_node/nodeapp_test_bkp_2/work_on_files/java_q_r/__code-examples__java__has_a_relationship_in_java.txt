@@ -1,0 +1,6 @@
+__code-examples__java__has_a_relationship_in_java__?
+&lsquo;Has a &lsquo; relationship is also known as &ldquo;composition or Aggregation&rdquo;.  As in inheritance we have &lsquo;extends&rsquo; keyword we don&rsquo;t have any keyword to  implement &lsquo;Has a&rsquo; relationship in java. The main advantage of &lsquo;Has-A&lsquo;  relationship in java code reusability. For has a relationship we use new keyword  Ex: Car has an engine. We cannot say Car in an engine.
+&lsquo;is a&rsquo; relationship is also known as inheritance. We can implement  &lsquo;is a&rsquo; relationship or inheritance in java using extends keyword.  The advantage of inheritance or is a relationship is reusability of code  instead of duplicating the code.    Ex :  Motor cycle is a vehicle Car is a vehicle  Both, car and motorcycle extends vehicle.
+class Apple extends Fruit {  } 
+public class Actress extends Person {        public String readScript(String movie) {        return &quot;Reading the script of &quot; + movie;    }         // additional methods/constructors}
+class Room {      Table table = new Table();  } 

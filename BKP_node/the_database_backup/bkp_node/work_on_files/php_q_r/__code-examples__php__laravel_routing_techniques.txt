@@ -1,0 +1,3 @@
+__code-examples__php__laravel_routing_techniques__?
+Route::view('Url','PageName'); //here Url is the call word which pass from url Route::get('Url',[Controller::class ,'FunctionName']); //from this route you can access function of specific  //controller thourgh specific url route Route::get('Url/{id}',[Controller::class ,'FunctionName']); //if you want to pass specific id or any thing thorugh route you  //can use it{id} or{name} or {anything} means anything you want to access 
+Route::get('user/{id}/profile', function ($id) {     // })-&gt;name('profile');  $url = route('profile', ['id' =&gt; 1, 'photos' =&gt; 'yes']);  // /user/1/profile?photos=yes

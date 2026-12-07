@@ -1,0 +1,2 @@
+__code-examples__shell__bash_calculate_the_standard_deviation_of_a_column%09__?
+# Example usage: awk '{delta = $1 - avg; avg += delta / NR; mean2 += delta * ($1 - avg); } END { print sqrt(mean2 / NR); }' input_file # This produces the standard deviation for column 1. Change the 1s to # whichever column number you want.  # Example usage 2: awk &lsquo;{delta = $1 &ndash; avg; avg += delta / NR; mean2 += delta * ($1 &ndash; avg); } END { print sqrt(mean2 / (NR-1)); }&rsquo; input_file # This is the calculation for a sample instead of a population

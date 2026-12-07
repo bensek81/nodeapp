@@ -1,0 +1,2 @@
+__code-examples__css__line-height_not_working__?
+Because the em tag is inline and its line-height cannot be lower than its parent div.  For example, if you set the line-height of the parent to 10px, then you would be able to decrease the line-height of em tag to 10px as well.

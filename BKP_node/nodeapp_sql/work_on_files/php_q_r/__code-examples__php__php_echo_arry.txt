@@ -1,0 +1,4 @@
+__code-examples__php__php_echo_arry__?
+function echo_arr($arr){         for ($i=0; $i &lt; count($arr); $i++) {                  echo $arr[$i];             }         }  echo_arr($your_array_here);
+echo json_encode($anArray);
+$a = array ('a' =&gt; 'apple', 'b' =&gt; 'banana', 'c' =&gt; array ('x', 'y', 'z')); print_r ($a);

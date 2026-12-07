@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_import_from_sql_file__?
+mysql -u username -p database_name &lt; file.sql
+mysql -u username -p database_name &lt; file.sql ; OR  mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+ mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+LOAD DATA INFILE &quot;name.csv&quot; INTO TABLE &quot;TableName&quot; FIELDS TERMINATED BY &quot;sign&quot; LINES TERMINATED BY &quot;sign&quot; IGNORE 1 LINES (columns);

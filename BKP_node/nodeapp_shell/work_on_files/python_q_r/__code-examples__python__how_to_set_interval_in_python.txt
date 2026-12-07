@@ -1,0 +1,3 @@
+__code-examples__python__how_to_set_interval_in_python__?
+# this makes program sleep in intervals from time import time, sleep while True:     sleep(1 - time() % 1) # run every 1 second... you can change that 	# thing to run
+# This runs test() function in intervals of 1 second from threading import Timer run = True def test(): 	global run 	print(&quot;something&quot;) 	if run: 		Timer(1, test).start()  test() # now whenever you set run to False the test function won't run anymore # and of course if you dont set it to False it will run forever

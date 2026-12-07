@@ -1,0 +1,4 @@
+__code-examples__php__how_to_fetch_data_from_url_in_php_properly__?
+use &lt;?php $_SERVER['REQUEST_URI'] ?&gt; in action&quot;&quot; to get the data properly
+Add action=&quot;&lt;?php $_SERVER['REQUEST_URI']; ?&gt;&quot; if you dont know just copy and paste it
+use &lt;?php echo $_SERVER['REQUEST_URI']; ?&gt; in action&quot;&quot; to get the data properly

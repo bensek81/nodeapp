@@ -1,0 +1,6 @@
+__code-examples__shell__uninstall_mongodb_ubuntu__?
+sudo apt-get purge mongodb-org* 
+sudo apt update sudo apt install -y mongodb //checking service and db sudo systemctl status mongodb or service mongodb status //start service sudo systemctl start mongod or service mongodb start //stop service sudo systemctl stop mongod  or service mongodb stop 
+sudo rm -r /var/log/mongodb sudo rm -r /var/lib/mongodb 
+sudo systemctl start mongod sudo systemctl stop mongod
+sudo yum erase $(rpm -qa | grep mongodb-enterprise) 

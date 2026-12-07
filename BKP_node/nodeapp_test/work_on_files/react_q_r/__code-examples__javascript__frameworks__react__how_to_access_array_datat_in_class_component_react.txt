@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__how_to_access_array_datat_in_class_component_react__?
+
+import React, { Component } from 'react'
+import './TourList.scss';
+import Tour  from '../Tour/Tour';
+import { tourData } from './tourData'; //impoert array of data
+export default class TourList extends Component {
+    state={
+        tours:tourData // store array of data in state
+    }
+    render() {
+        const {tours}=this.state // store  state in variable
+        
+
+        return (
+            <section className="toulist">
+            {tours.map(tour=>{ // using map method to destructure
+                return <Tour key={tour.id} tour={tour} />; //pass as props
+            })}
+            
+            </section>
+        )
+    }
+}
+//----------------------------------------------------
+ //how to access props in class component
+   const {id,city}=this.props.tour//props

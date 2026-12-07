@@ -1,0 +1,7 @@
+__code-examples__html__placeholder_image__?
+&lt;img src=&quot;https://picsum.photos/200&quot;/&gt;;
+&lt;!-- gray image 350 width, 150 height --&gt; &lt;img src=&quot;https://via.placeholder.com/350x150&quot;&gt;   &lt;!-- random pics  200*300 --&gt; &lt;img src=&quot;https://picsum.photos/200/300&quot;&gt;    &lt;!-- random pics  square --&gt;  &lt;img src=&quot;https://picsum.photos/200&quot;&gt;    &lt;!--    link for more   https://picsum.photos/   https://placeholder.com/  --&gt; 
+&lt;img src=&quot;https://picsum.photos/200/300?random=1&quot;&gt; &lt;img src=&quot;https://picsum.photos/200/300?random=2&quot;&gt;
+// This is the URL for the placeholder image // To resize the image, change the last part of the URL to any size you want  https://via.placeholder.com/350x150
+FadeInImage(image: NetworkImage(url), placeholder: AssetImage(assetName)
+from PIL import Image img = Image.new('RGB', (32,32), color='white') img.save('empty.png') quit() 

@@ -1,0 +1,3 @@
+__code-examples__html__jinja2_iterate_dict__?
+{% for key, value in dict_item.items() %}   &lt;h1&gt;Key: {{key}}&lt;/h1&gt;   &lt;h2&gt;Value: {{value}}&lt;/h2&gt; {% endfor %}
+{% for dict_item in parent_list %}    {% for key, value in dict_item.items() %}       &lt;h1&gt;Key: {{key}}&lt;/h1&gt;       &lt;h2&gt;Value: {{value}}&lt;/h2&gt;    {% endfor %} {% endfor %} 

@@ -1,0 +1,2 @@
+__code-examples__php__use_model_from_variable_laravel__?
+$model_name = 'App\Model\User'; $model_name::where('id', $id)-&gt;first();  $model = $this-&gt;model_name; $model::where('id', $id)-&gt;first();

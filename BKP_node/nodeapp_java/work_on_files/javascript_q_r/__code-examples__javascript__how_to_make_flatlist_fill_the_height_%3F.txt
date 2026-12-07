@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_make_flatlist_fill_the_height_%3F__?
+// The parental Views of FlatList should have flex: 1 in their style. &lt;View style={{       justifyContent: &quot;center&quot;,       width: &quot;100%&quot;,       marginVertical: 10,       flex: 1, }}&gt; 	&lt;FlatList 	data={covidList} 	renderItem={renderItem} 	keyExtractor={item =&gt; item._id} 	/&gt; &lt;/View&gt;

@@ -1,0 +1,6 @@
+__code-examples__java__how_to_reverse_a_number_in_java__?
+public class ReverseNumber {     public static void main(String[] args) {         int num = 1234, reversed = 0;          while(num != 0) {             int digit = num % 10;             reversed = reversed * 10 + digit;             num = num / 10;         }         System.out.println(&quot;Reversed Number: &quot; + reversed); }}
+public class ReverseNumberExample1    {   public static void main(String[] args)    {   int number = 987654, reverse = 0;   while(number != 0)    {   int remainder = number % 10;   reverse = reverse * 10 + remainder;   number = number/10;   }   System.out.println(&quot;The reverse of the given number is: &quot; + reverse);   }   }  
+while(num != 0)  {    int digit = num % 10;    reversed = reversed * 10 + digit;    num /= 10; }
+//continue to loop until  a value is equal to 0  public class ReverseNum{      public static void main(String[] args {      int a = 543;   int reverse = 0;     while(a!=0){ //itera the process    int digit = a%10; //isolate the last digit number    reverse = digit + (reverse*10); //append last digit to reverse  a=a/10; // remove the last digit from number    }     System.out.println(reverse);          } }
+int rev= 0; while(num &gt; 9) {   rev= rev*10 + num%10;   num/= 10; }

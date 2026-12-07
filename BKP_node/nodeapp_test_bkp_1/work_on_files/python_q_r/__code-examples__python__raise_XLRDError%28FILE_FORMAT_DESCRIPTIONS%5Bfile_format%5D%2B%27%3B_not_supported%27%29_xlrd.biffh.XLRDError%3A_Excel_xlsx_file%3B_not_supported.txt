@@ -1,0 +1,3 @@
+__code-examples__python__raise_XLRDError%28FILE_FORMAT_DESCRIPTIONS%5Bfile_format%5D%2B%27%3B_not_supported%27%29_xlrd.biffh.XLRDError%3A_Excel_xlsx_file%3B_not_supported__?
+pip install xlrd==1.2.0 
+df1 = pd.read_excel(      os.path.join(APP_PATH, &quot;Data&quot;, &quot;aug_latest.xlsm&quot;),      engine='openpyxl', )

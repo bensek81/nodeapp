@@ -1,0 +1,4 @@
+__code-examples__php__php_switich__?
+switch (fruit) {   case apple:     code to be executed if fruit=apple;     break;   case banana:     code to be executed if fruit=banana;     break;     ...   default:     code to be executed if fruit is different from all fruits; }
+switch ($i) {     case 0:         echo &quot;i equals 0&quot;;         break;     case 1:         echo &quot;i equals 1&quot;;         break;     case 2:         echo &quot;i equals 2&quot;;         break;     default:        echo &quot;i is not equal to 0, 1 or 2&quot;; }
+switch (n) {     case label1:         code to be executed if n=label1;         break;     case label2:         code to be executed if n=label2;         break;     case label3:         code to be executed if n=label3;         break;     ...     default:         code to be executed if n is different from all labels; } 

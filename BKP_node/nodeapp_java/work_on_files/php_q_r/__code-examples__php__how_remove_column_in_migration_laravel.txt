@@ -1,0 +1,4 @@
+__code-examples__php__how_remove_column_in_migration_laravel__?
+public function up() {   Schema::table('table', function($table) {     $table-&gt;dropColumn('column_name');   }); }
+          Schema::table('articles', function($table) {              $table-&gt;dropColumn('comment_count');              $table-&gt;dropColumn('view_count');           });
+// To drop a column, use the dropColumn method on the schema builder. // Before dropping columns from a SQLite database, you will need to add // the doctrine/dbal dependency to your composer.json file and run the // composer update command in your terminal to install the library:  Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn('votes'); });

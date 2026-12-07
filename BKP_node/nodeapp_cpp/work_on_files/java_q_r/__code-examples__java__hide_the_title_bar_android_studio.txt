@@ -1,0 +1,4 @@
+__code-examples__java__hide_the_title_bar_android_studio__?
+&lt;style name=&quot;AppTheme&quot; parent=&quot;Theme.AppCompat.Light.NoActionBar&quot; /&gt;
+getSupportActionBar().hide(); 
+If you are using Android Studio, go to the .xml located below: res/values/themes/themes.xml You will find two themes.xml, the one of those will be the night setting Open those .xml files and in the node named style change the value of the  parent attribute to: &quot;Theme.MaterialComponents.DayNight.NoActionBar&quot;

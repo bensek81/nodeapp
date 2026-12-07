@@ -1,0 +1,2 @@
+__code-examples__python__code_for_showing_contents_of_a_file_and_printing_it_in_python__?
+import os  with open(&quot;filename&quot;, &quot;r+&quot;) as file:     content = file.readline()     while(content!=&quot;&quot;):       	print(content)         content = file.readline()     file.close     

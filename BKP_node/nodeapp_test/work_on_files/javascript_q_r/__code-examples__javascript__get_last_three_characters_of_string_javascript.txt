@@ -1,0 +1,7 @@
+__code-examples__javascript__get_last_three_characters_of_string_javascript__?
+var member = &quot;my name is Afia&quot;;  var last3 = member.slice(-3);  alert(last3); // &quot;fia&quot;
+var hello = &quot;Hello World&quot;;  var lastCharOfHello=hello.slice(-1);//d
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+var member = &quot;my name is Mate&quot;;  var last2 = member.slice(-2);  alert(last2); // &quot;te&quot;
+const id = &quot;ctl03_Tabs1&quot;; console.log(id.slice(id.length - 5)); //Outputs: Tabs1 console.log(id.slice(id.length - 1)); //Outputs: 1
+'abc'.slice(-1); // c

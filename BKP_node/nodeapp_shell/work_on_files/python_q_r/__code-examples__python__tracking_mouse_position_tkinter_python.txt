@@ -1,0 +1,2 @@
+__code-examples__python__tracking_mouse_position_tkinter_python__?
+import Tkinter as tk root = tk.Tk()  def motion(event):     x, y = event.x, event.y     print('{}, {}'.format(x, y))  root.bind('&lt;Motion&gt;', motion) root.mainloop()

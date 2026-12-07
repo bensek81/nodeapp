@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__how_to_export_switch_from_react-router-dom__?
+let routes = (
+  <Fade>
+    <Switch>
+      {/* there will only ever be one child here */}
+      <Route />
+      <Route />
+    </Switch>
+  </Fade>
+);
+
+let routes = (
+  <Fade>
+    {/* there will always be two children here,
+        one might render null though, making transitions
+        a bit more cumbersome to work out */}
+    <Route />
+    <Route />
+  </Fade>
+);

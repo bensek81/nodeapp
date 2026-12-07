@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__how_to_take_create_array_using_jquery__?
+var length = 5;
+var array = [];
+var i = 0;
+
+for (i = 0; i != length; i++){
+  array.push(i)
+  //array.push is used to push a value inside array
+} 
+
+console.log(array);
+
+//console.log is used to check array value inside your console

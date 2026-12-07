@@ -1,0 +1,5 @@
+__code-examples__python__how_to_split_a_string_in_python_with_multiple_delimiters__?
+str = 'Lorem; ipsum. dolor sit amet, consectetur adipiscing elit.' str = str.split(',') print(str) # Output ['Lorem; ipsum. dolor sit amet', ' consectetur adipiscing elit.']  import re str = 'Lorem; ipsum. dolor sit amet, consectetur adipiscing elit.' str = re.split(r';|,|\.', str) print(str) # Output ['Lorem', ' ipsum', ' dolor sit amet', ' consectetur adipiscing elit', '']
+&gt;&gt;&gt; a='Beautiful, is; better*than\nugly' &gt;&gt;&gt; import re &gt;&gt;&gt; re.split('; |, |\*|\n',a) ['Beautiful', 'is', 'better', 'than', 'ugly']
+line = &quot;&lt;html&gt;&lt;head&gt;&quot; d = &quot;&gt;&quot; s =  [e+d for e in line.split(d) if e] print(s) #Output: #[&quot;&lt;html&gt;&quot;, &quot;&lt;head&gt;&quot;]
+#Do a str.replace('? ', ', ') and then a str.split(', ') #Example: a = &quot;Hello, what is your name? I'm Bob.&quot; a.replace('? ', ', ') print(a) #&quot;Hello, what is your name, I'm Bob.&quot; a.split(&quot;, &quot;) print(a) #[&quot;Hello&quot;, &quot;what is your name&quot;, &quot;I'm Bob.&quot;]

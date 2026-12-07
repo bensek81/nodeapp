@@ -1,0 +1,3 @@
+__code-examples__python__get_object_or_404_django__?
+from django.shortcuts import get_object_or_404  def my_view(request):     obj = get_object_or_404(MyModel, pk=1) 
+from django.shortcuts import get_object_or_404

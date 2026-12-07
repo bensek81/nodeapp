@@ -1,0 +1,2 @@
+__code-examples__html__regex_to_remove_html_tags_python__?
+def cleanhtml(raw_html):   cleanr = re.compile('&lt;.*?&gt;')   cleantext = re.sub(cleanr, '', raw_html)   return cleantext

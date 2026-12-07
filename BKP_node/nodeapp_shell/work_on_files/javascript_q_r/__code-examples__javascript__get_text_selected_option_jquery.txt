@@ -1,0 +1,6 @@
+__code-examples__javascript__get_text_selected_option_jquery__?
+$('#id').children(':selected').text();
+$('#id option:selected').text()
+ $(&quot;#mySelect option:selected&quot;).html();
+$(&quot;.qualificationStatus option:selected&quot;).text()
+I think this should be $(&quot;#yourdropdownid&quot;).children(&quot;option&quot;).filter(&quot;:selected&quot;).text() since is() returns a boolean of whether the object matches the selector or not.

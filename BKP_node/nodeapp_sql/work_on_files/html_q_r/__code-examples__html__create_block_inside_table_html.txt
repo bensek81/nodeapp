@@ -1,0 +1,2 @@
+__code-examples__html__create_block_inside_table_html__?
+&quot;div&quot; tag can not be used above &quot;tr&quot; tag. Instead you can use &quot;tbody&quot; tag to  do your work. &lt;table&gt;     &lt;tbody class=&quot;green&quot;&gt;         &lt;tr&gt;             &lt;td&gt;Data&lt;/td&gt;         &lt;/tr&gt;     &lt;/tbody&gt;     &lt;tbody class=&quot;blue&quot;&gt;         &lt;tr&gt;             &lt;td&gt;Data&lt;/td&gt;         &lt;/tr&gt;     &lt;/tbody&gt; &lt;/table&gt;

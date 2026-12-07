@@ -1,0 +1,2 @@
+__code-examples__css__execution_timeout_expired_the_timeout__?
+using (SqlCommand sqlCmd = new SqlCommand(sqlQueryString, sqlConnection))    {       sqlCmd.CommandTimeout = 0; // 0 = give it as much time as it needs to complete       ...     } 

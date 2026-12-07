@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_make_multiple_keys_as_primary_in_bdms__?
+CREATE TABLE `Donor`(   `did` int(50) NOT NULL,   `oid` int(50) NOT NULL,   `dname` varchar(50) NOT NULL,   `dblood` varchar(50) NOT NULL,   PRIMARY KEY (`did`, `oid`) );

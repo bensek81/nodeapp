@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_std%3A%3Acopy_to_cout__?
+//it_start and it_end are the start and end iterators of your container //(ie. vec.begin() and vec.end()) //T is the type of your container (for example, for a std::vector&lt;int&gt; then //T is int) //separator is a string that will be inserted between each element  std::copy(it_start, it_end, std::ostream_iterator&lt;T&gt;(std::cout, separator));

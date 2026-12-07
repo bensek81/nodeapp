@@ -1,0 +1,3 @@
+__code-examples__javascript__enzyme_change_input_value__?
+input.simulate('change', { target: { value: 'Hello' } })
+let wrapped = mount(&lt;Component /&gt;); expect(wrapped.find(&quot;input&quot;).get(0).props.value).toEqual(&quot;something&quot;);

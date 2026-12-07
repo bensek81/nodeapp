@@ -1,0 +1,2 @@
+__code-examples__javascript__Using_%22requireCordovaModule%22_to_load_non-cordova_module_%22xcode%22_is_not_supported__?
+Install xcode: npm i xcode --save-dev Edit the plugin file locally plugins/cordova-plugin-firebase/scripts/ios/helper.js Add var xcode = require(&quot;xcode&quot;); on top Then in the same file, just remove this line var xcode = context.requireCordovaModule(&quot;xcode&quot;);. You must find two occurrence of this line.

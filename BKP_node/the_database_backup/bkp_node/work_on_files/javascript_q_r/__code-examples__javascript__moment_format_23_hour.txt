@@ -1,0 +1,3 @@
+__code-examples__javascript__moment_format_23_hour__?
+let dt = moment(); dt.format(&quot;HH:mm&quot;) // 24 hour time dt.format(&quot;hh:mm a&quot;) // 12 hour time (with am/pm)
+ moment(&quot;15&quot;, &quot;hh&quot;).format('LT') 

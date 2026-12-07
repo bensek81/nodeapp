@@ -1,0 +1,2 @@
+__code-examples__javascript__navigate_to_url_jquery__?
+//As an HTTP redirect (back button will not work ) window.location.replace(&quot;http://www.google.com&quot;);  //like if you click on a link (it will be saved in the session history,  //so the back button will work as expected) window.location.href = &quot;http://www.google.com&quot;; 

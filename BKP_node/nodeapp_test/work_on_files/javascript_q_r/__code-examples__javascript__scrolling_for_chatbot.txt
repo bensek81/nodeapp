@@ -1,0 +1,2 @@
+__code-examples__javascript__scrolling_for_chatbot__?
+var pageHeight = $('#dialog').height(); /*Now at the time of insertion of element*/ pageHeight = pageHeight + 100; $('#dialog').scrollTop(pageHeight);

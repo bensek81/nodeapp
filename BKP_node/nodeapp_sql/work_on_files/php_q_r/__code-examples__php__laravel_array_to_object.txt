@@ -1,0 +1,5 @@
+__code-examples__php__laravel_array_to_object__?
+$object = (object) $array;
+public function index() {      $user = Auth::user();     $page = array(         'title' =&gt; 'Hello World',         'template' =&gt; 'welcome',     );      $page = (object)$page;      return View('index', array(         'user' =&gt; $user,         'page' =&gt; $page,     ));  } 
+$users = App\User::all(); $users = $users-&gt;toArray();
+function objectToArray(&amp;$object) {     return @json_decode(json_encode($object), true); } 

@@ -1,0 +1,2 @@
+__code-examples__javascript__chrome_extension_communication_between_popup_and_content_script__?
+chrome.tabs.query({active: true, currentWindow: true}, function(tabs) {     chrome.tabs.sendMessage(tabs[0].id, {type:&quot;getText&quot;}, function(response){         alert(response)         $(&quot;#text&quot;).text(response);     }); });

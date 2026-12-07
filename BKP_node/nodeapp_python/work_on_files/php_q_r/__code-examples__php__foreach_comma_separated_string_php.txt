@@ -1,0 +1,2 @@
+__code-examples__php__foreach_comma_separated_string_php__?
+$variable = 'value1, value2, value3, value4, value5';    $var=explode(',',$variable);    foreach($var as row)     {     //do your code here     }

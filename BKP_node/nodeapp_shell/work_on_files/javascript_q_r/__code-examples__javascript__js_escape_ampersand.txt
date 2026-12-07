@@ -1,0 +1,2 @@
+__code-examples__javascript__js_escape_ampersand__?
+yourString.replace(&quot;&amp;&quot;, &quot;\u0026&quot;) // or if you want to use it in backend, do like this yourString.replace(&quot;&amp;&quot;,&quot;\\u0026&quot;) // and in the backend just replace it with &quot;&amp;&quot; again

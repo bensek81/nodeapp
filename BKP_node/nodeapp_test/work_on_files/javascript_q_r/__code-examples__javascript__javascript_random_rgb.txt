@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_random_rgb__?
+var r = () =&gt; Math.random() * 256 &gt;&gt; 0; var color = `rgb(${r()}, ${r()}, ${r()})`;

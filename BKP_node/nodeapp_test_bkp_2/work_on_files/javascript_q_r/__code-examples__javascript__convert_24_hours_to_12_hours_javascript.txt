@@ -1,0 +1,5 @@
+__code-examples__javascript__convert_24_hours_to_12_hours_javascript__?
+function tConvert (time) {   // Check correct time format and split into components   time = time.toString ().match (/^([01]\d|2[0-3])(:)([0-5]\d)(:[0-5]\d)?$/) || [time];    if (time.length &gt; 1) { // If time format correct     time = time.slice (1);  // Remove full string match value     time[5] = +time[0] &lt; 12 ? 'AM' : 'PM'; // Set AM/PM     time[0] = +time[0] % 12 || 12; // Adjust hours   }   return time.join (''); // return adjusted time or original string }  tConvert ('18:00:00');
+var suffix = hour &gt;= 12 ? &quot;PM&quot;:&quot;AM&quot;; var hours = ((hour + 11) % 12 + 1) + suffix
+javascript code 24 hr into 12 hre format
+convert 24 hore into 12 hr  javascript code

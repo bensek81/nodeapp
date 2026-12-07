@@ -1,0 +1,7 @@
+__code-examples__php__Target_class_does_not_exist.__?
+//accessing any function in the controller (this is web.php file) use App\Http\Controllers\PostsController;  Route::get('/post', 'App\Http\Controllers\PostsController@index');
+Uncomment this line in app&gt;&gt;provider&gt;&gt;RouteServiceProvider.php file // protected $namespace = 'App\\Http\\Controllers';
+php composer dump-autoload php artisan migrate:refresh --seed
+use App\Http\Controllers\UserController;  Route::get('/users', [UserController::class, 'index']); // or Route::get('/users', 'App\Http\Controllers\UserController@index'); 
+use App\Http\Controllers\RegistrationController;  Route::get('/', [RegistrationController::class, 'create']); 
+Route::get('/', 'App\Http\Controllers\RegistrationController@create'); 

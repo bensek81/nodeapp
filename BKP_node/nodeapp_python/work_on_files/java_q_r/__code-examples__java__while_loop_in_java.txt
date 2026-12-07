@@ -1,0 +1,7 @@
+__code-examples__java__while_loop_in_java__?
+do { 	// loop content } while (/* condition */);
+//runs as long as the condition is true while(condition){ //do what you want in here doStuff() }
+// Java infinite while loop import java.util.*; public class WhileLoopExample {    public static void main(String[] args)    {       boolean value = true;       while(value)       {          System.out.println(&quot;Infinite loop&quot;);       }    } }
+public class WhileLoopDemo {    public static void main(String args[])    {       int a = 1;       while(a &lt; 10)       {          System.out.println(a);          a++;          System.out.print(&quot;\n&quot;);       }    } }
+A while loop iterates a block of statements until condition is true. In a  while loop condition is executed first. Syntax:  while(condition) {    // code goes here }
+// Iterate Array using while loop public class ArrayWhileLoop {    public static void main(String[] args)     {       int[] arrNumbers = {2, 4, 6, 8, 10, 12};       int a = 0;       System.out.println(&quot;Printing even numbers: &quot;);       while(a &lt; 6)       {          System.out.println(arrNumbers[a]);          a++;       }    } }

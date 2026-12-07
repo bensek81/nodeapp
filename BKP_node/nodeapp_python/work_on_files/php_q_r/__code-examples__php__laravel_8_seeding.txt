@@ -1,0 +1,5 @@
+__code-examples__php__laravel_8_seeding__?
+&lt;?php  namespace Database\Seeders;  use Illuminate\Database\Seeder; use Illuminate\Support\Facades\DB; use Illuminate\Support\Facades\Hash; use Illuminate\Support\Str;  class DatabaseSeeder extends Seeder {     /**      * Run the database seeders.      *      * @return void      */     public function run()     {         DB::table('users')-&gt;insert([             'name' =&gt; Str::random(10),             'email' =&gt; Str::random(10).'@gmail.com',             'password' =&gt; Hash::make('password'),         ]);     } }
+php artisan db:seed --force
+/**  * Run the database seeders.  *  * @return void  */ public function run() {     $this-&gt;call([         UserSeeder::class,         PostSeeder::class,         CommentSeeder::class,     ]); }
+use App\Models\User;  /**  * Run the database seeders.  *  * @return void  */ public function run() {     User::factory()             -&gt;times(50)             -&gt;hasPosts(1)             -&gt;create(); }

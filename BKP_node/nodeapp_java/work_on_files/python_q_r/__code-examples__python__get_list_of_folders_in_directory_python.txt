@@ -1,0 +1,6 @@
+__code-examples__python__get_list_of_folders_in_directory_python__?
+import os  my_list = os.listdir('My_directory')
+import os print(os.listdir('/path/to/folder/to/list'))
+lstJson = [f for f in os.listdir(str(self.pathJson)) if f.endswith('.json')]         return lstJson
+from os import listdir file_list = listdir(folder_path)
+os.walk(directory) [x[0] for x in os.walk(directory)]

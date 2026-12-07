@@ -1,0 +1,4 @@
+__code-examples__php__laravel_htaccess__?
+&lt;IfModule mod_rewrite.c&gt; Options +FollowSymLinks RewriteEngine On  RewriteCond %{REQUEST_URI} !^/public/   RewriteCond %{REQUEST_FILENAME} !-d RewriteCond %{REQUEST_FILENAME} !-f    RewriteRule ^(.*)$ /public/$1  #RewriteRule ^ index.php [L] RewriteRule ^(/)?$ public/index.php [L]  &lt;/IfModule&gt; 
+&lt;IfModule mod_rewrite.c&gt; RewriteEngine On RewriteRule ^(.*)$ public/$1 [L] &lt;/IfModule&gt;
+Options +FollowSymLinks -Indexes  RewriteEngine On  RewriteCond %{HTTP:Authorization}  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]  RewriteCond %{REQUEST_FILENAME} !-d  RewriteCond %{REQUEST_FILENAME} !-f  RewriteRule ^ index.php [L]

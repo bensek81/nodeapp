@@ -1,0 +1,2 @@
+__code-examples__sql__create_a_table_from_one_field_of_another_table__?
+SQL&gt; CREATE TABLE SALARY AS    SELECT ID, SALARY    FROM CUSTOMERS;

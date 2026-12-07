@@ -1,0 +1,2 @@
+__code-examples__cpp__unreal_engine_overlap_events_c%2B%2B_code__?
+public   ...    // declare overlap begin function 	UFUNCTION() 	void OnOverlapBegin(class UPrimitiveComponent* OverlappedComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult&amp; SweepResult);  	// declare overlap end function 	UFUNCTION() 	void OnOverlapEnd(class UPrimitiveComponent* OverlappedComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex); 

@@ -1,0 +1,5 @@
+__code-examples__php__first_day_of_month_php__?
+$first_day = date('Y-m-01');   $last_day = date('Y-m-t');
+&lt;?php     // First day of this month     $d = new DateTime('first day of this month');     echo $d-&gt;format('jS, F Y'); ?&gt;
+//get first day of the current month  $start = date(&quot;Y-m-1 00:00:00&quot;); //get current date of the month $end = date(&quot;Y-m-d H:i:s&quot;);  //query data for the current month so far $query = $this-&gt;db_model-&gt;run_query(&quot;select column_1, column_2 from table where date_column BETWEEN '&quot;.$start.&quot;' AND '&quot;.$end.&quot;'&quot;);
+$config_month  = 1; $config_day = 1;  $new_expiry_date = date('Y-m-d', mktime(0, 0, 0, date('m') + $config_month, 1 + $config_day, date('Y')));                 

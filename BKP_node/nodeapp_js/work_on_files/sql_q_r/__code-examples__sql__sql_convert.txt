@@ -1,0 +1,4 @@
+__code-examples__sql__sql_convert__?
+Cast( '2011-07-07' as date ) as convertedDate
+-- Specifically for Oracle  -- EXAMPLE CAST('732.98' AS INT)  /* SYNTAX CAST(&lt;value_to_cast&gt; AS &lt;data_type_to_cast_to&gt;) */
+-- CAST Syntax:   CAST ( expression AS data_type [ ( length ) ] )      -- CONVERT Syntax:   CONVERT ( data_type [ ( length ) ] , expression [ , style ] )   

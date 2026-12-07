@@ -1,0 +1,2 @@
+__code-examples__css__how_to_check_if_eloquent_result_is_empty__?
+Note:- Credit for this result goes to Alberto Peripolli. Copied from his Grepper. if ($result-&gt;first()) { }  if (!$result-&gt;isEmpty()) { } if ($result-&gt;count()) { } if (count($result)) { }

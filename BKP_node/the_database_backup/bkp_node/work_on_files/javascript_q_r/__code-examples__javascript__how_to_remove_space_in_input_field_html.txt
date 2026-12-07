@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_remove_space_in_input_field_html__?
+let input = document.getElementsByName(&quot;my_input&quot;)[0]; let val = input.value.replace(/\s/g, &quot;&quot;); alert(val);

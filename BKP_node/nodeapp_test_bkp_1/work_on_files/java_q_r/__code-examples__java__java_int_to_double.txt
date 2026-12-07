@@ -1,0 +1,4 @@
+__code-examples__java__java_int_to_double__?
+// Primitive type int myInt = 5; double myDouble = (double)myInt;		// explicit cast myDouble = myInt;						// implicit cast // Object type Double myDouble = new Double(myInt)		// via constructor myDouble = Double.valueOf(myInt)		// via valueOf
+Double&nbsp;d=&nbsp;new&nbsp;Double(i);//first&nbsp;way&nbsp;&nbsp; Double&nbsp;d2=Double.valueOf(i);//second&nbsp;way&nbsp;&nbsp;
+double&nbsp;d=i;

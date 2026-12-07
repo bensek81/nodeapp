@@ -1,0 +1,6 @@
+__code-examples__html__angular_binding__?
+&lt;input [disabled]=&quot;condition ? true : false&quot;&gt; &lt;input [attr.disabled]=&quot;condition ? 'disabled' : null&quot;&gt;
+               content_copy              &lt;app-sizer [(size)]=&quot;fontSizePx&quot;&gt;&lt;/app-sizer&gt;     
+    // component.ts      @Component({       templateUrl: 'component.html',       selector: 'app-component',     })     export class Component {       name = 'Peter';        updateName() {         this.name = 'John';       }     }         // component.html      &lt;p&gt;My name is {{name}}&lt;/p&gt;     &lt;button (click)=&quot;updateName()&quot;&gt;Update button&lt;/button&gt;
+    // component.ts      @Component({       templateUrl: 'component.html',       selector: 'app-component',     })     export class Component {       name = 'Peter';        updateName() {         this.name = 'John';       }     } 
+ import { Component } from &quot;@angular/core&quot;; @Component({    selector: 'app-example',   template: `               &lt;div&gt;               &lt;input [value]='myText'&gt;&lt;/span&gt;                      &lt;/div&gt;               ` }) export class AppComponent {   myText: string = &quot;Hello World&quot;; }

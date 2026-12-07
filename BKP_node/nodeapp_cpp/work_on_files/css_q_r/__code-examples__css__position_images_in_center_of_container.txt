@@ -1,0 +1,2 @@
+__code-examples__css__position_images_in_center_of_container__?
+.image-container {     width: 500px;     height: 500px;     position: relative; }  .image-container img {     position: absolute;     right: 0;     left: 0;     top: 0;     bottom: 0;     margin: auto auto; }

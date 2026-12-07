@@ -1,0 +1,4 @@
+__code-examples__shell__linux_set_python_3_as_default__?
+1. Check current version: $ python --version 2. get root permissions: $ sudo su 3. set python3 as default: $ update-alternatives --install /usr/bin/python python /usr/bin/python3 1 4. Done. (Check by $ python --version) 
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.4 1 sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 2 
+update-alternatives: error: no alternatives for python3  

@@ -1,0 +1,5 @@
+__code-examples__javascript__on_load_javascript__?
+window.onload = function() {   // Some code }; 
+window.addEventListener('load', (event) =&gt; {   console.log('page is fully loaded'); });
+&lt;body onload=&quot;myFunction()&quot;&gt;
+document.onload = function ... 

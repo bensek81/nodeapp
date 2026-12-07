@@ -1,0 +1,7 @@
+__code-examples__shell__debian_install_node_js__?
+# Install Node.js 16 sudo apt install curl -y curl -sL https://deb.nodesource.com/setup_16.x | sudo bash - sudo apt install nodejs -y  # If NPM didn't get installed sudo apt install npm -y  # For another node version use curl -sL https://deb.nodesource.com/setup_&lt;version&gt;.x | sudo bash -
+curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash - sudo apt install nodejs sudo apt install npm sudo apt update
+sudo apt install nodejs
+pacman -S nodejs npm
+//STEP 1:install using curl (PPA) sudo apt update &amp;&amp; sudo apt install curl -y //STEP 2:install latest version (replace 14.x with requird one(i.e 15.x)) curl -sL https://deb.nodesource.com/setup_15.x | sudo -E bash - sudo apt install nodejs nodejs -v v15.3.0
+apt install nodejs npm -y&amp;&amp; npm -v &amp;&amp; nodejs -v 

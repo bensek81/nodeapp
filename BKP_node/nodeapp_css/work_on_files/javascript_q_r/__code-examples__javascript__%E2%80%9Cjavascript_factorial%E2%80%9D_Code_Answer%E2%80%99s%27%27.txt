@@ -1,0 +1,2 @@
+__code-examples__javascript__%E2%80%9Cjavascript_factorial%E2%80%9D_Code_Answer%E2%80%99s%27%27__?
+function factorial(n) {   if (n &lt; 0) return;   if (n &lt; 2) return 1;   return n * factorial(n - 1); }

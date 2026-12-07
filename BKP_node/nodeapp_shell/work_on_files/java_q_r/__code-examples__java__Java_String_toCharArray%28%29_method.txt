@@ -1,0 +1,3 @@
+__code-examples__java__Java_String_toCharArray%28%29_method__?
+// String toCharArray() method example or string to char array java public class StringToCharArrayDemo {    public static void main(String[] args)    {       String strInput = new String(&quot;Flower Brackets&quot;);       // using toCharArray() method java       char[] chArray = strInput.toCharArray();       System.out.println(&quot;Character array: &quot;);       for(char ch : chArray)       {          System.out.println(ch);       }    } }
+String.toCharArray()

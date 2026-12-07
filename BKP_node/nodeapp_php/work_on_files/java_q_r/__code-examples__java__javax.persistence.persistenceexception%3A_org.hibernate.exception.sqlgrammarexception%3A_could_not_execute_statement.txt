@@ -1,0 +1,4 @@
+__code-examples__java__javax.persistence.persistenceexception%3A_org.hibernate.exception.sqlgrammarexception%3A_could_not_execute_statement__?
+Query query = this.entityManager.createNativeQuery(&quot;YourQuery&quot;); List&lt;ObjectName&gt; list = query.getResultList(); return list; 
+Query query = this.entityManager.createNativeQuery(searchQuery, &quot;TicketMapping&quot;); //--------------------------------------------------------------------^^ //This should be the ObjectName.class 
+Query query = this.entityManager.createNativeQuery(&quot;YourQuery&quot;, ObjectName.class); 

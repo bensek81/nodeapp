@@ -1,0 +1,5 @@
+__code-examples__css__bootstrap_4_center_image__?
+/* used mx-auto d-block */  &lt;img class=&quot;mx-auto d-block&quot; src=&quot;https://www.w3schools.com/bootstrap4/paris.jpg&quot; alt=&quot;https://www.w3schools.com/bootstrap4/paris.jpg&quot;/&gt; 
+class=&quot;mx-auto d-block&quot;
+&lt;img class=&quot;img-fluid&quot; src=&quot;&quot; alt=&quot;&quot;&gt; //This will make your image responsive
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt; &lt;style&gt; img {   display: block;   margin-left: auto;   margin-right: auto; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h2&gt;Center an Image&lt;/h2&gt; &lt;p&gt;To center an image, set left and right margin to auto, and make it into a block element.&lt;/p&gt;  &lt;img src=&quot;img_paris.jpg&quot; alt=&quot;Paris&quot; style=&quot;width:100%;&quot;&gt;  &lt;/body&gt; &lt;/html&gt; 

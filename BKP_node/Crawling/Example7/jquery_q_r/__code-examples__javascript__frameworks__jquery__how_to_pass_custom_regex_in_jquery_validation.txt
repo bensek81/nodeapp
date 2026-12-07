@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_to_pass_custom_regex_in_jquery_validation__?
+$("#Textbox").rules("add", { regex: "^[a-zA-Z'.\\s]{1,40}$" })__code-examples__javascript__frameworks__jquery__how_to_pass_custom_regex_in_jquery_validation__?
+$.validator.addMethod(
+        "regex",
+        function(value, element, regexp) {
+            var re = new RegExp(regexp);
+            return this.optional(element) || re.test(value);
+        },
+        "Please check your input."
+);

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_a_collection_to_array_in_java__?
+List&lt;String&gt; list = new ArrayList&lt;String&gt;(); // Original list String[] arr = list.toArray(new String[list.size()]);  // toArray function with array to be populated by this list as an argument.

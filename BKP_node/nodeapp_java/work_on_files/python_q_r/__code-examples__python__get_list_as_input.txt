@@ -1,0 +1,3 @@
+__code-examples__python__get_list_as_input__?
+#to get integer list integer_list = list(map(int, input().split())) #to get char or str list, just replace int with str str_list = list(map(str, input().split())) #syntax of map(): map(dataType, iterable [, iterable2, iterable3,...iterableN])
+# number of elements  n = int(input(&quot;Enter number of elements : &quot;))     # Below line read inputs from user using map() function   a = list(map(int,input(&quot;\nEnter the numbers : &quot;).strip().split()))[:n]     print(&quot;\nList is - &quot;, a)

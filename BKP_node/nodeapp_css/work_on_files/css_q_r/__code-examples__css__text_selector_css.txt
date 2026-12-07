@@ -1,0 +1,2 @@
+__code-examples__css__text_selector_css__?
+/* Select every cell containing word &quot;male&quot; */ td[data-content=&quot;male&quot;] {   color: red; }  /* Select every cell starting on &quot;p&quot; case insensitive */ td[data-content^=&quot;p&quot; i] {   color: blue; }  /* Select every cell containing &quot;4&quot; */ td[data-content*=&quot;4&quot;] {   color: green; }

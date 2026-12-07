@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_have_db_connection_pool_import_module__?
+var pool  = mysql.createPool({
+      connectionLimit : 10,
+      host            : 'example.org',
+      user            : 'bobby',
+      password        : 'pass'
+    });
+    
+pool.getConnection(function(err, connection){
+    if(err){
+        return cb(err);
+    }
+    connection.changeUser({database : "firm1"});
+    connection.query("SELECT * from history", function(err, data){
+        connection.release();
+        cb(err, data);
+    });
+});

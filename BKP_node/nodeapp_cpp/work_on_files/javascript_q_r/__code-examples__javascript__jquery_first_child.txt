@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_first_child__?
+  $('#myList &gt; li:first-child'); // or $('#myList').children('li:first-child'); // or $('#myList &gt; li').first(); // or $('#myList').children().first(); // and so on  
+$('div:first-child')
+$( &quot;li&quot; ).first().css( &quot;background-color&quot;, &quot;red&quot; ); 

@@ -1,0 +1,2 @@
+__code-examples__python__robot_append_to_list_with_for_loop__?
+Some Test 	${max_num}  Set Variable  5     @{list_to_populate}  Create List  #   create empty list to populate with for-loop     FOR  ${i}  IN RANGE  1  ${max_num}     Append To List  ${list_to_populate}  ${i}     END  	Log Many  @{list_to_populate}     # 1  2  3  4

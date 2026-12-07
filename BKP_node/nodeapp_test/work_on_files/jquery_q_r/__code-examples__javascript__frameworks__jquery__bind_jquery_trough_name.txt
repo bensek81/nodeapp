@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__bind_jquery_trough_name__?
+<html>
+<input type="button" id="btnSubmit" name="btnName" class="btnclass" value="Click Me" />
+</html>
+
+$('input[name="btnName"]').click(function(){
+    //do stuff
+});

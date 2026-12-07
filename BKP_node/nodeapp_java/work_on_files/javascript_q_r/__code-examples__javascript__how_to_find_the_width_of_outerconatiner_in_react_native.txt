@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_find_the_width_of_outerconatiner_in_react_native__?
+&lt;View onLayout={(event) =&gt; {   var {x, y, width, height} = event.nativeEvent.layout; }} /&gt; 

@@ -1,0 +1,3 @@
+__code-examples__javascript__js_check_if_dom_element_exists__?
+var element = document.getElementById(&quot;test&quot;);     //If it isn't &quot;undefined&quot; and it isn't &quot;null&quot;, then it exists. if(typeof(element) != 'undefined' &amp;&amp; element != null){     alert('Element exists'); } else{ 	alert('Element does not exist'); } 
+var myElement = document.getElementById(&quot;myElementID&quot;);    if(!myElement){      //#myElementID element DOES NOT exist  }    if(myElement){      //#myElementID element DOES exists  }

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_subdomain__?
+Route::group(array('domain' =&gt; '{subdomain}.project.dev'), function() {      Route::get('foo', function($subdomain) {         // Here I can access $subdomain     });      $subdomain = Route::input('subdomain');  }); 

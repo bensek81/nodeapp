@@ -1,0 +1,5 @@
+__code-examples__java__java_2_decimals__?
+String result = String.format(&quot;%.2f&quot;, value);
+DecimalFormat df = new DecimalFormat(); df.setMaximumFractionDigits(2); System.out.println(df.format(decimalNumber));
+double test = 12.15; DecimalFormat df = new DecimalFormat(&quot;#.0&quot;); System.out.println(df.format(test)); // Console: 12.2 // # - prints a digit if provided, nothing otherwise // . - indicates where to put the decimal seperator // 0 - prints a digit if provided, 0 otherwise
+double res = Math.round(a * 100) / 100;

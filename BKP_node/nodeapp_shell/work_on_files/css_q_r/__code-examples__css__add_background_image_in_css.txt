@@ -1,0 +1,7 @@
+__code-examples__css__add_background_image_in_css__?
+background-image: url(&quot;image.png&quot;); background-position: center; background-repeat: no-repeat; background-size: cover;
+&lt;style&gt; body {   background-image: url('img_girl.jpg');   background-repeat: no-repeat;   background-attachment: fixed;   background-size: cover; } &lt;/style&gt;
+body {  background-image: url(&quot;paper.gif&quot;);  background-color: #cccccc; }
+.wrapper {     background: url('./images/homeBg.png') no-repeat;     background-size: 100vw;      float: left;     height: 100vw;     width: 100vw; } 
+.selector {   background-image: url(image.png); }
+.w { background-image: url(&quot;images/tom1.png&quot;); }  .a { background-image: url(&quot;images/tom2.png&quot;); }  .s { background-image: url(&quot;images/tom3.png&quot;); }

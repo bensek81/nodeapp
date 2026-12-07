@@ -1,0 +1,4 @@
+__code-examples__javascript__replacing_characters_in_string_javascript__?
+var myStr = 'this,is,a,test'; var newStr = myStr.replace(/,/g, '-');  console.log( newStr );  // &quot;this-is-a-test&quot;
+var str = &quot;JavaScript replace method test&quot;; var res = str.replace(&quot;test&quot;, &quot;success&quot;);   //res = Javscript replace method success
+let string = 'soandso, my name is soandso';  let replaced = string.replace(/soandso/gi, 'Dylan');  console.log(replaced); //Dylan, my name is Dylan

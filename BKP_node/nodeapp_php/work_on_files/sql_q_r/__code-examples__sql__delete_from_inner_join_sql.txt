@@ -1,0 +1,2 @@
+__code-examples__sql__delete_from_inner_join_sql__?
+    DELETE WorkRecord2        FROM WorkRecord2  INNER JOIN Employee          ON EmployeeRun=EmployeeNo      WHERE Company = '1'         AND Date = '2013-05-06';

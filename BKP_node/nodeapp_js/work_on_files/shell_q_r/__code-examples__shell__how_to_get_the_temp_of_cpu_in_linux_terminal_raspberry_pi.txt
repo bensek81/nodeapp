@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_get_the_temp_of_cpu_in_linux_terminal_raspberry_pi__?
+cpu=$(&lt;/sys/class/thermal/thermal_zone0/temp) echo &quot;$((cpu/1000)) c&quot;

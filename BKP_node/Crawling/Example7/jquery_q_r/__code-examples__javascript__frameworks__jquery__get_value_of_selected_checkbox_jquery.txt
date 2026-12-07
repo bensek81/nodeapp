@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__get_value_of_selected_checkbox_jquery__?
+$('#checkbox_id:checked').val();
+//if checkbox is selected than gets its value__code-examples__javascript__frameworks__jquery__get_value_of_selected_checkbox_jquery__?
+console.log($('input[name="locationthemes"]:checked').serialize());
+
+//or
+
+$('input[name="locationthemes"]:checked').each(function() {
+   console.log(this.value);
+});

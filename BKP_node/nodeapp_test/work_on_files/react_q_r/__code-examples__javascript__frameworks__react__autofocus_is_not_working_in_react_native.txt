@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__autofocus_is_not_working_in_react_native__?
+import React, { useRef, useEffect } from "react";
+
+export default function SignIn() {
+  const inputElement = useRef(null);
+  useEffect(() => {
+    if (inputElement.current) {
+      inputElement.current.focus();
+    }
+  }, []);
+
+  return (
+    <div>
+        <form action="...">
+            <input
+                  ref={inputElement} // yes, this is working in Chrome on Mac 
+                  type="text" // allows username also; type 'email' woud insist on '@' sign
+                  name="email"
+                  placeholder="Email address"
+                  autoComplete="email"
+                  required
+                  ...
+                />
+        </form>
+    </div>
+  );
+}

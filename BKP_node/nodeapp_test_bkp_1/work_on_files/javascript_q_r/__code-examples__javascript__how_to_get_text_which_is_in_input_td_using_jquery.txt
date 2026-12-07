@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_text_which_is_in_input_td_using_jquery__?
+$(function(){     $(&quot;#onpressofabutton&quot;).click(function(){         var data1 = $(this).find(&quot;td:eq(0) input[type='text']&quot;).val();         var data2 = $(this).find(&quot;td:eq(1) input[type='text']&quot;).val();     }); });

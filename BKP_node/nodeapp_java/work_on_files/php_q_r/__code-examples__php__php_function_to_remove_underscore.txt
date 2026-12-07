@@ -1,0 +1,3 @@
+__code-examples__php__php_function_to_remove_underscore__?
+$original = 'lets_go_to_the_beach_today_my_friend';  $replace = str_replace('_', ' ', $original, $count);  echo $count; 
+str_replace($remove, $replace, $the_string)

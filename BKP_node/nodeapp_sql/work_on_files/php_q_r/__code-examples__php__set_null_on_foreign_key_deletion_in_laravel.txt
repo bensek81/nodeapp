@@ -1,0 +1,2 @@
+__code-examples__php__set_null_on_foreign_key_deletion_in_laravel__?
+$table-&gt;foreignId('forign_id')-&gt;nullable()-&gt;constrained(&quot;table_name&quot;)-&gt;cascadeOnUpdate()-&gt;nullOnDelete(); 

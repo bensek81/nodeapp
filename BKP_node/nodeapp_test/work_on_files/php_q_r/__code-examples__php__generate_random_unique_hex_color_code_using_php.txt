@@ -1,0 +1,2 @@
+__code-examples__php__generate_random_unique_hex_color_code_using_php__?
+echo '#' . substr(str_shuffle('ABCDEF0123456789'), 0, 6);

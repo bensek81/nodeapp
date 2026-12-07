@@ -1,0 +1,7 @@
+__code-examples__php__php_string_contains__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$string&nbsp;=&nbsp;'The&nbsp;lazy&nbsp;fox&nbsp;jumped&nbsp;over&nbsp;the&nbsp;fence';  if&nbsp;(str_contains($string,&nbsp;'lazy'))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;string&nbsp;'lazy'&nbsp;was&nbsp;found&nbsp;in&nbsp;the&nbsp;string\n&quot;; }  
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; } 
+ &lt;?php $string&nbsp;=&nbsp;'The&nbsp;lazy&nbsp;fox&nbsp;jumped&nbsp;over&nbsp;the&nbsp;fence';  if&nbsp;(str_contains($string,&nbsp;'lazy'))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;string&nbsp;'lazy'&nbsp;was&nbsp;found&nbsp;in&nbsp;the&nbsp;string\n&quot;; }  if&nbsp;(str_contains($string,&nbsp;'Lazy'))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;'The&nbsp;string&nbsp;&quot;Lazy&quot;&nbsp;was&nbsp;found&nbsp;in&nbsp;the&nbsp;string'; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;'&quot;Lazy&quot;&nbsp;was&nbsp;not&nbsp;found&nbsp;because&nbsp;the&nbsp;case&nbsp;does&nbsp;not&nbsp;match'; }  ?&gt;  
+$mystring = 'abc'; $findme   = 'a'; $pos = strpos($mystring, $findme);
+str_contains(string $haystack , string $needle);

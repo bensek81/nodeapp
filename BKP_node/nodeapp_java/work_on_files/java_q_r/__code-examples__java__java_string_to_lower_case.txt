@@ -1,0 +1,5 @@
+__code-examples__java__java_string_to_lower_case__?
+string.toLowerCase();  
+&quot;Hello World&quot;.toLowerCase()
+String s1 = &quot;JAVATPOINT HELLO stRIng&quot;;   String s1lower = s1.toLowerCase(); // s1lower = &quot;javatpoint hello string&quot; 
+// check lowercase or not in java..  public class Test {     public static void main(String args[]) {       System.out.println(Character.isLowerCase('c')); //true       System.out.println(Character.isLowerCase('C')); //false       System.out.println(Character.isLowerCase('\n')); //false       System.out.println(Character.isLowerCase('\t')); //false    } }

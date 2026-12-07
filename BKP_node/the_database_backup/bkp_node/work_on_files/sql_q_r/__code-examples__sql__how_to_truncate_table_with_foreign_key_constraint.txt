@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_truncate_table_with_foreign_key_constraint__?
+SET FOREIGN_KEY_CHECKS = 0; TRUNCATE table1;
+ DELETE FROM [TableName] DBCC CHECKIDENT ([TableName], RESEED, 0) 

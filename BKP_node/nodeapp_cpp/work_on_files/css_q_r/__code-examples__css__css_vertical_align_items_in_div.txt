@@ -1,0 +1,5 @@
+__code-examples__css__css_vertical_align_items_in_div__?
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+.flex-center-vertically {   display: flex;   justify-content: center;   flex-direction: column;   height: 400px; }
+.top-align { 	vertical-align: top; }    .center-align {   	vertical-align: middle; }

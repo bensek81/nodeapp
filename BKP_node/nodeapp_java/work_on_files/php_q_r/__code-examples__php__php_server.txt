@@ -1,0 +1,7 @@
+__code-examples__php__php_server__?
+cd path/to/your/app php -S localhost:8000
+Open Terminal php -S localhost:8000
+// to serve folder foo in public $ cd ~/public $ php -S localhost:8000 -t foo/
+1) cd ~/public_html 2) php -S localhost:8000
+cd path/to/your/app php -S 127.0.0.1:8000
+php -S localhost:8000 -t ./

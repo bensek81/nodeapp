@@ -1,0 +1,2 @@
+__code-examples__cpp__ue4_iterate_tmap_c%2B%2B__?
+TMap&lt;int32, AActor*&gt; exampleIntegerToActorMap;   for (const TPair&lt;int32, AActor*&gt;&amp; pair : exampleIntegerToActorMap) {       	pair.Key;   	pair.Value;   }&nbsp;

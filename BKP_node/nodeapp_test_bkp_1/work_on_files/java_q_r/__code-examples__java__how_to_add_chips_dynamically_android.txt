@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_chips_dynamically_android__?
+ChipGroup chipGroup = new ChipGroup(parentView.getContext());  String[] genres = {&quot;Thriller&quot;, &quot;Comedy&quot;, &quot;Adventure&quot;}; for(String genre : genres) {  Chip chip = new Chip(parentView.getContext());  chip.setText(genre);  chipGroup.addView(chip); }  

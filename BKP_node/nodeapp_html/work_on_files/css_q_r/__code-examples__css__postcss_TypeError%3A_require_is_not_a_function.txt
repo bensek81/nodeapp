@@ -1,0 +1,2 @@
+__code-examples__css__postcss_TypeError%3A_require_is_not_a_function__?
+/*      This type of setup worked for me, require calls modified 	to suit my setup. 	You will have to enter the postcss-* pkgs listed in your 	package.json */  module.exports = (ctx) =&gt; {   return {     map: ctx.env === 'development' ? 'inline' : false,     plugins: [         require('postcss-csso')()     ]   }  }

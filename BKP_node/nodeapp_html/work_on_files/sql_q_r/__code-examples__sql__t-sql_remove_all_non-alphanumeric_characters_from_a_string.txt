@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_remove_all_non-alphanumeric_characters_from_a_string__?
+Create Function [dbo].[RemoveNonAlphaCharacters](@Temp VarChar(1000)) Returns VarChar(1000) AS Begin      Declare @KeepValues as varchar(50)     Set @KeepValues = '%[^a-z]%'     While PatIndex(@KeepValues, @Temp) &gt; 0         Set @Temp = Stuff(@Temp, PatIndex(@KeepValues, @Temp), 1, '')      Return @Temp End

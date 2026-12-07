@@ -1,0 +1,3 @@
+__code-examples__php__how_to_create_shortcode_with_php__?
+$childrens = do_shortcode( '[products ids=&quot;'. $string . '&quot;]' ); 
+// function that runs when shortcode is called function wpb_demo_shortcode() {  &nbsp; // Things that you want to do.  $message = 'Hello world!';  &nbsp; // Output needs to be return return $message; }  // register shortcode add_shortcode('greeting', 'wpb_demo_shortcode');  

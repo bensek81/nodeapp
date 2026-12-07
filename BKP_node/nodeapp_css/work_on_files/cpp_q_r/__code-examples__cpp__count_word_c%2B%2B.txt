@@ -1,0 +1,2 @@
+__code-examples__cpp__count_word_c%2B%2B__?
+int countWords(string str) {     // Input: Go Go Ganger   	// Output: 3     stringstream s(str);      string word; // to store individual words     int count = 0;     while (s &gt;&gt; word)         count++;     return count; }

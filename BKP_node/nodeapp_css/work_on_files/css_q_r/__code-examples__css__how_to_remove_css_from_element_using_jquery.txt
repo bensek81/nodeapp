@@ -1,0 +1,5 @@
+__code-examples__css__how_to_remove_css_from_element_using_jquery__?
+$('#tag-id').removeAttr('style'); 
+$(&quot;#id&quot;).css({ 'background-color' : '', 'opacity' : '' }); $(&quot;.class&quot;).css({ 'background-color' : '', 'opacity' : '' }); //You can remove css by the above.
+  $(&quot;body&quot;).removeAttr(&quot;style&quot;); 
+$('.tag-class').removeAttr('style'); 

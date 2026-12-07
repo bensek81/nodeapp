@@ -1,0 +1,2 @@
+__code-examples__python__Write_a_function_to_print_the_count_of_unique_values%2C_minimum_and_maximum_in_each_row_given_a_random_Numpy_matrix_of_size_%28m%2Cn%29.__?
+import numpy as np  a = np.array([[1, 3, 3], [4, 5, 4], [7, 7, 9], [3, 3, 5]])  for x in range(len(a)):     print('Unique: ' + str(len(list(set(a[x])))) + ' Max: ' + str(max(a[x])) + ' Min: ' + str(min(a[x]))) 

@@ -1,0 +1,7 @@
+__code-examples__php__convert_object_to_array_in_php__?
+//This works best $array = json_decode(json_encode($object), true);
+//It is verry  easy : just cast object to array $array =  (array)$object;
+$array = (array) $yourObject;
+$person = new stdClass(); $person-&gt;firstName = &quot;Taylor&quot;; $person-&gt;age = 32;  //Convert Single-Dimention Object to array $personArray = (array) $person;  //Convert Multi-Dimentional Object to Array $personArray = objectToArray($person); function objectToArray ($object) {     if(!is_object($object) &amp;&amp; !is_array($object)){     	return $object;     }     return array_map('objectToArray', (array) $object); }
+// It will work Perfectly Fine. $arr = json_decode(json_encode($obj), true);
+$array = (array) $object;

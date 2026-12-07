@@ -1,0 +1,4 @@
+__code-examples__shell__git_pull_hard__?
+git fetch --all git reset --hard origin/master
+git reset --hard origin/master 
+# if working with newer repos where 'master' is now 'main' git fetch --all git reset --hard origin/main 

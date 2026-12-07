@@ -1,0 +1,4 @@
+__code-examples__java__java_arraylist_to_string__?
+ArrayList&lt;String&gt; al = new ArrayList&lt;String&gt;();       al.add(&quot;Hello&quot;);       al.add(&quot;Wor&quot;);       al.add(&quot;ld&quot;);       StringBuffer sb = new StringBuffer();              for (String s : al) {          sb.append(s);          sb.append(&quot; &quot;);       }       String str = sb.toString();       System.out.println(str);//&quot;Hello wor ld&quot; 
+new ArrayList( Arrays.asList( new String[]{&quot;abc&quot;, &quot;def&quot;} ) );
+String listString = String.join(&quot;, &quot;, list); //Java 8 or later

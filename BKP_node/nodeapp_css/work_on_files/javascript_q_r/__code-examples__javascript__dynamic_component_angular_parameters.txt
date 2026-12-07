@@ -1,0 +1,2 @@
+__code-examples__javascript__dynamic_component_angular_parameters__?
+ const factory = this.componentFactoryResolver.resolveComponentFactory(LoginComponent);     const component: ComponentRef&lt;LoginComponent&gt; = this.viewContainerRef.createComponent(factory);     component.instance.user = &quot;prop 1&quot;;     component.instance.input2 = &quot;prop 2&quot;;

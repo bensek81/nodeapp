@@ -1,0 +1,7 @@
+__code-examples__cpp__C%2B%2B_cin_cout__?
+//it_start and it_end are the start and end iterators of your container //(ie. vec.begin() and vec.end()) //T is the type of your container (for example, for a std::vector&lt;int&gt; then //T is int) //separator is a string that will be inserted between each element  std::copy(it_start, it_end, std::ostream_iterator&lt;T&gt;(std::cout, separator));
+cout &lt;&lt; &quot;Hello World!&quot;;
+int age; cout &lt;&lt; &quot;How old are you ?&quot; &lt;&lt; endl; cin &gt;&gt; age;
+//Akbarali saqlagan C++ bo'yicha cin operatoriga ta'rif #include &lt;iostream&gt; using namespace std; int main (){   int a;   cout &lt;&lt; &quot;Kattaroq sonni yozing: &quot;;   cin &gt;&gt; a;   int b;   cout &lt;&lt; &quot;Tepadaginga nisbatan kichik bo`lgan son(qiymatni) yozing: &quot;;   cin &gt;&gt; b;   cout &lt;&lt; &quot;Birinchi kiritgan soningizdan ikkinchi kiitgan soningiz &quot; &lt;&lt; a-b &lt;&lt; &quot; marta katta ekanligi ma'lum bo'ldi.\n&quot;;   return 0; }
+std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; //Or you can do std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt;; //Only in some scenarios 
+// It prints output on the screen std::cout &lt;&lt; &quot;C++ Programming&quot; &lt;&lt; endl;

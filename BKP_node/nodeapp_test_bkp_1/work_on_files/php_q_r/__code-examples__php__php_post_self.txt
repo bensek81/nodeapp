@@ -1,0 +1,2 @@
+__code-examples__php__php_post_self__?
+  &lt;form action=&quot;&lt;?php echo htmlspecialchars($_SERVER[&quot;PHP_SELF&quot;]); ?&gt;&quot; method=&quot;post&quot;&gt;         Name: &lt;input type=&quot;text&quot; name=&quot;name&quot;&gt;&lt;br&gt;         Email: &lt;input type=&quot;text&quot; name=&quot;email&quot;&gt;&lt;br&gt;         &lt;input type=&quot;submit&quot;&gt;     &lt;/form&gt;

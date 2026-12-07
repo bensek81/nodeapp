@@ -1,0 +1,4 @@
+__code-examples__java__nested_for_loop_in_java__?
+// This nested for loop will print 5 rows of 20 asterisks each  for(int i = 0; i &lt; 5; i++) {   for(int j = 0; j &lt; 20; j++) {     System.out.print(&quot;*&quot;);   }   System.out.println(); }
+for (int i = 0; i &lt; 10; i++) { 	for (int j = 0; j &lt; 10; j++) { 		System.out.println(&quot;*&quot;);     }   System.out.println(&quot;&quot;); }
+// outer loop for (int i = 1; i &lt;= 5; ++i) {   // codes    // inner loop   for(int j = 1; j &lt;=2; ++j) {     // codes   } .. }

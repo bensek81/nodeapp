@@ -1,0 +1,2 @@
+__code-examples__javascript__event_listener_to_elements_with_class__?
+document.querySelectorAll('.some-class').forEach(item =&gt; {   item.addEventListener('click', event =&gt; {     //handle click   }) })

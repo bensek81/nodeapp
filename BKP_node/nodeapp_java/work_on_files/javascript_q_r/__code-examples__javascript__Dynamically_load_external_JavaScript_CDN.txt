@@ -1,0 +1,2 @@
+__code-examples__javascript__Dynamically_load_external_JavaScript_CDN__?
+const loadGoogleMaps = (callback) =&gt; {   const existingScript = document.getElementById('googleMaps');    if (!existingScript) {     const script = document.createElement('script');     script.src = 'https://maps.googleapis.com/maps/api/js?key=&lt;API Key&gt;&amp;libraries=places';     script.id = 'googleMaps';     document.body.appendChild(script);      script.onload = () =&gt; {       if (callback) callback();     };   }    if (existingScript &amp;&amp; callback) callback(); };

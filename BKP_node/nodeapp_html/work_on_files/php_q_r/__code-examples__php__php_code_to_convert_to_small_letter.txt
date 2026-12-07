@@ -1,0 +1,4 @@
+__code-examples__php__php_code_to_convert_to_small_letter__?
+$lowercase = &quot;this is lower case&quot;; $uppercase = strtoupper($lowercase);  echo $uppercase; // THIS IS LOWER CASE
+string strtoupper ( $string ) 
+$str = strtolower($str);

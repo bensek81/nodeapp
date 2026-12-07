@@ -1,0 +1,2 @@
+__code-examples__sql__ERROR_1396_%28HY000%29%3A_Operation_DROP_USER_failed_for_%27ananyapam%27%40%27%25%27__?
+select user,host from mysql.user where user = '&lt;your-user&gt;';

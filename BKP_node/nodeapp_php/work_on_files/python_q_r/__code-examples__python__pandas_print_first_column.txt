@@ -1,0 +1,2 @@
+__code-examples__python__pandas_print_first_column__?
+df = pd.DataFrame({&quot;Letters&quot;: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;], &quot;Numbers&quot;: [1, 2, 3]}) first_column = df.iloc[:, 0]

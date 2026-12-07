@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_kill_process_in_linux_by_name__?
+ps -ef | grep 'myProcessName' | grep -v grep | awk '{print $2}' | xargs -r kill -9 
+###################################################### # How to Kill the supervisord process without the PID ###################################################### ps -ef | grep 'supervisord' | grep -v grep | awk '{print $2}' | xargs -r kill -9  
+pkill firefox

@@ -1,0 +1,7 @@
+__code-examples__shell__remove_git_from_folder__?
+rm -rf .git 
+cmd rmdir /S .git
+/* Remove Git tracking from an entire folder/directory */  cd project-name // Navigate to the project directory rm -rf .git // Remove git tracking  
+rm -rf .git* 
+git rm -r --cached &lt;folder&gt; git commit -m &quot;Removed Folder&quot; git push origin master
+# the -r option will recursively delete the folder git rm -r folder-name # commit changes git commit -m &quot;Remove duplicated directory&quot;

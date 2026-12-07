@@ -1,0 +1,2 @@
+__code-examples__python__auto_datetime_in_django_models__?
+class MyModel(models.Model):     created_at = models.DateTimeField(auto_now_add=True)     updated_at = models.DateTimeField(auto_now=True) 

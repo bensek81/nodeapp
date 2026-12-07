@@ -1,0 +1,5 @@
+__code-examples__sql__create_database_postgres__?
+sudo -u postgres psql postgres=# create database mydb; postgres=# create user myuser with encrypted password 'mypass'; postgres=# grant all privileges on database mydb to myuser;
+CREATE DATABASE dbname; 
+createdb -h localhost -p 5432 -U postgres testdb password ******
+createdb sammy 

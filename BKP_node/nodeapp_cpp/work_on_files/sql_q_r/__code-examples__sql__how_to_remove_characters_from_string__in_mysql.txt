@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_remove_characters_from_string__in_mysql__?
+#query  UPDATE tableName SET columnName = REPLACE(columnName, 'charactersToBeReplaced', 'charactersToBeReplacedWith');  #you can use like this UPDATE student_enroll_data SET student_name = REPLACE(student_name, '-gyg-', ''); 

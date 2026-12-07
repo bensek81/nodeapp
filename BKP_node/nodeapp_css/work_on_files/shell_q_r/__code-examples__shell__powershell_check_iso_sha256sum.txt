@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_check_iso_sha256sum__?
+(Get-FileHash .\pop-os_19.04_amd64_intel_10.iso -Algorithm SHA256).Hash.ToUpper() -eq &quot;7e228c2928a046b86b5da07f3aa628052dfe9b12fcbde24a3c50f84f06b84cec&quot;.ToUpper()

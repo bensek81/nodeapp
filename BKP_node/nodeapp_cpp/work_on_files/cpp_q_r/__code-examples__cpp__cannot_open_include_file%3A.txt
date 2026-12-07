@@ -1,0 +1,2 @@
+__code-examples__cpp__cannot_open_include_file%3A__?
+#include &quot;..\include\xyz.h&quot; //Either move the xyz.h file somewhere else so the preprocessor can find it, or else change the #include statement so the preprocessor finds it where it already is //&lt;some folder&gt;\xyz.h //&lt;some folder&gt;\code\xyz.cxx  

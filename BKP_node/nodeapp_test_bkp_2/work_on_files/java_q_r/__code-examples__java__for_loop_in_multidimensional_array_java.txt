@@ -1,0 +1,2 @@
+__code-examples__java__for_loop_in_multidimensional_array_java__?
+public class ForLoopExample {     public static void main(String[] args) {         int[][] values = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 } };                   System.out.println(&quot;Elements are :&quot;);         for(int i=0; i&lt; values.length; i++) {             for(int j=0; j&lt; values[i].length; j++) {                 System.out.print(values[i][j] + &quot;\t&quot;);             }             System.out.println(&quot;&quot;);         }     } }

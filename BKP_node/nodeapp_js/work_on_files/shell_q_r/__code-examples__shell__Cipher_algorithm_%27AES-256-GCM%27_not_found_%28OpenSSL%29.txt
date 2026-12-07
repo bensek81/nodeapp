@@ -1,0 +1,2 @@
+__code-examples__shell__Cipher_algorithm_%27AES-256-GCM%27_not_found_%28OpenSSL%29__?
+Your openvpn version is older then 2.4 which do not support AES-256-GCM, hence you should upgrade it via below steps in your 16.04 linux:  curl -s https://swupdate.openvpn.net/repos/repo-public.gpg | apt-key add - echo &quot;deb http://build.openvpn.net/debian/openvpn/stable xenial main&quot; &gt; /etc/apt/sources.list.d/openvpn-aptrepo.list apt update apt install -y openvpn  If you found this answer useful, do upvote and donate.

@@ -1,0 +1,2 @@
+__code-examples__javascript__vue_pdf_vue_jest__?
+// add this to jest.config.js const esModules = ['vue-pdf', 'vue-resize-sensor'].join('|')  module.exports = {   ....   transformIgnorePatterns: [`&lt;rootDir&gt;/node_modules/(?!(${esModules}))`] }

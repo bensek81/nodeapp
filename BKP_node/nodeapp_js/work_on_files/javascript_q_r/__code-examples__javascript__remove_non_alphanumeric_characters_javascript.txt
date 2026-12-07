@@ -1,0 +1,6 @@
+__code-examples__javascript__remove_non_alphanumeric_characters_javascript__?
+input.replace(/\W/g, '') //doesnt include underscores   input.replace(/[^0-9a-z]/gi, '') //removes underscores too
+text.replace(/[\W_]+/g,&quot; &quot;);
+__code-examples__javascript__remove_non_alphanumeric_characters_javascript__?
+input.replace(/\W/g, '') //doesnt include underscores   input.replace(/[^0-9a-z]/gi, '') //removes underscores too
+text.replace(/[\W_]+/g,&quot; &quot;);

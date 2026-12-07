@@ -1,0 +1,6 @@
+__code-examples__javascript__enable_button_jquery__?
+$( &quot;button&quot; ).prop( &quot;disabled&quot;, true );
+$('#ButtonId').prop('disabled', false);
+$('.class').prop(&quot;disabled&quot;, true); $('#id').prop(&quot;disabled&quot;, true);  // As function const disable = (id) =&gt; $(`#${id}`).prop(&quot;disabled&quot;, true);
+//jQuery 1.6+ use:  $(&quot;#submitButtonID&quot;).prop('disabled', true); //disable   $(&quot;#submitButtonID&quot;).prop('disabled', false); //enable    //jQuery 1.5 and below use:  $(&quot;#submitButtonID&quot;).attr('disabled','disabled'); //disable   $(&quot;#submitButtonID&quot;).removeAttr('disabled'); //enable
+function disable(i){     $(&quot;#rbutton_&quot;+i).prop(&quot;disabled&quot;,true); }

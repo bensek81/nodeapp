@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__%28function_%28g%2C_d%2C_a%29_%7B%7D%29%28window%2C_document%2C_jQuery%29%3B__?
+;(                                 // <---------------+
+                                   //                 | encapsulate the function
+  function($, window, document) {  // <--+ declare    | and call it passing three
+                                   //    | anonymous  | arguments.
+  }                                // <--+ function   |
+                                   //                 |
+)(jQuery, window, document);       // <---------------+

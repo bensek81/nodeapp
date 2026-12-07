@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_create_usaer__?
+CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password'; GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';

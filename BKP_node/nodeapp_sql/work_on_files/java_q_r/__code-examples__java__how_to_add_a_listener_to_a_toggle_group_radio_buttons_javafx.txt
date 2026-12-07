@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_a_listener_to_a_toggle_group_radio_buttons_javafx__?
+ToggleGroup genderGroup = new ToggleGroup(); male.setToggleGroup(genderGroup); female.setToggleGroup(genderGroup); genderGroup.selectedToggleProperty().addListener(    (observable, oldToggle, newToggle) -&gt; {        if (newToggle == male) {            gender = 'm';        } else if (newToggle == female) {            gender = 'f';        } else {            gender = '?';        }     } ); 

@@ -1,0 +1,11 @@
+228
+
+Tue Oct 12 2021 10:53:56 GMT+0100 (GMT+01:00)
+
+ SQL nolock
+
+SELECT
+  *
+FROM
+  LockTestDemo WITH (NOLOCK)
+

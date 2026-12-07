@@ -1,0 +1,7 @@
+__code-examples__cpp__or_operator_c%2B%2B__?
+if (a == 0 || b == 0) {   //statement here, || was used as an or }
+a || b = a or b
+x = 11 % 3;
+The .* operator is used to dereference pointers to class members.
+section .text    global main extern printf  main:    mov ebx,10 ; moving the intial time to ebx loop:   push ebx ; value of first parameter    push message ; value of second parameter    call printf ; to outpur the result    dec ebx ; decrementing the value stored in ebx by 1    jnz loop ; if not equal to zero then a go to loop would be triggered    add esp,80   ;clearing the stack    ret  message   db   &quot;Value = %d&quot;,10,0     Here's the solution to your question, please provide it a 100% rating. Thanks for asking and happy learning!!
+x = y = z = 5;

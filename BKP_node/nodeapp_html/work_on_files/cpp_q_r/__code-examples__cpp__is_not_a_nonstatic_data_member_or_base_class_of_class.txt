@@ -1,0 +1,2 @@
+__code-examples__cpp__is_not_a_nonstatic_data_member_or_base_class_of_class__?
+struct A {     float m_x;     float m_z;     A(){} protected:     A(float x): m_x(x) {} };  class B : public A { public:     B(float z) : A(z) {}     // alternatively     // B(float z) {     //     m_x = z;     // } };  int main(){     B b(1);     return 0; }

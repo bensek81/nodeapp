@@ -1,0 +1,2 @@
+__code-examples__sql__get_table_which_have_specific_columns_in_mysql__?
+SELECT DISTINCT TABLE_NAME      FROM INFORMATION_SCHEMA.COLUMNS     WHERE COLUMN_NAME IN ('columnA','ColumnB')         AND TABLE_SCHEMA='YourDatabase';

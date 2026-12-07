@@ -1,0 +1,2 @@
+__code-examples__python__open_applications_by_python__?
+dir = 'C:\\myprogram.exe'  import os os.startfile(dir) os.system(dir)  import subprocess subprocess.Popen([dir]) subprocess.call(dir)

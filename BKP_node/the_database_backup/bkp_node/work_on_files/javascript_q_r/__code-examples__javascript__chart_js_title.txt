@@ -1,0 +1,2 @@
+__code-examples__javascript__chart_js_title__?
+var chart = new Chart(ctx, {     type: 'line',     data: data,     options: {         title: {             display: true,             text: 'Custom Chart Title'         }     } }); 

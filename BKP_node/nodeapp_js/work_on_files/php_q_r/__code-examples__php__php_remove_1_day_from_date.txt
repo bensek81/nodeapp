@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_1_day_from_date__?
+print('Next Date ' . date('Y-m-d', strtotime('-1 day', strtotime($date_raw))));

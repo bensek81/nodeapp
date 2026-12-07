@@ -1,0 +1,4 @@
+__code-examples__sql__sqlalchemy_default_value_for_column__?
+Column('version', Integer, default=1)
+Table(&quot;mytable&quot;, meta,     Column(&quot;somecolumn&quot;, Integer, default=12) )
+# a function which counts upwards i = 0 def mydefault():     global i     i += 1     return i  t = Table(&quot;mytable&quot;, meta,     Column('id', Integer, primary_key=True, default=mydefault), )

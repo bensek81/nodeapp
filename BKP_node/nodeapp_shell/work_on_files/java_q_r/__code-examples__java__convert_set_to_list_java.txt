@@ -1,0 +1,2 @@
+__code-examples__java__convert_set_to_list_java__?
+public void givenUsingCoreJava_whenSetConvertedToList_thenCorrect() {    Set&lt;Integer&gt; sourceSet = Sets.newHashSet(0, 1, 2, 3, 4, 5);    List&lt;Integer&gt; targetList = new ArrayList&lt;&gt;(sourceSet); }

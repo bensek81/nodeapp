@@ -1,0 +1,5 @@
+__code-examples__python__how_to_make_a_rectangle_in_pygame__?
+# make the x position, y position, width and the height of the rectangle x_pos = 20 y_pos = 20 width = 50 height = 50  # make the rectangle variable rectangle = pygame.Rect(x_pos, y_pos, width, height)  # now add this to a surface, add a colour and the rectangle and make it a function def make_rect(): 	pygame.draw.rect(surface, (RGB colour in this tuple), rectangle)   # after this add it to your infinite loop run = True while run:     for event in pygame.event.get():         if event.type == pygame.QUIT:             run = False              	make_rect()     pygame.display.update()
+pygame.draw.rect(SURFACE, RGB_COLOR, (X, Y, WIDTH, HEIGHT))
+# rectangle colour rect_colour = (RGB VALUE)  # define the x, y, width &amp; height for the rectangle x_position = 30 y_position = 30 rect_width = 60 rect_height = 60  # draw the rectangle pygame.draw.rect(screen, rect_colour, pygame.Rect(rect_width, rect_height))
+ pygame.draw.rect(DISPLAY,BLUE,(200,150,100,50))

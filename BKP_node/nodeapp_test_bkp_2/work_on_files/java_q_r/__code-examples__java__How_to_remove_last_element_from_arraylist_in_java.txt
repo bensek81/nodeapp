@@ -1,0 +1,4 @@
+__code-examples__java__How_to_remove_last_element_from_arraylist_in_java__?
+ArrayList&lt;Integer&gt; list = new ArrayList&lt;&gt;(); list.add(1); list.add(2); list.add(3);  list.remove(list.size()-1); //removes 3
+// How to remove last element from arraylist in java import java.util.ArrayList; import java.util.List; public class ArrayListRemoveLastElement {    public static void main(String[] args)    {       List&lt;Integer&gt; al = new ArrayList&lt;&gt;();       al.add(56);       al.add(28);       al.add(39);       al.add(59);       al.add(82);       // using size() method to find index of last element       int index = al.size() - 1;       // deleting last element by passing index       al.remove(index);       System.out.println(&quot;After remove last element from arraylist: &quot; + al);    } }
+Arrays.copyOf(original, original.length-1)

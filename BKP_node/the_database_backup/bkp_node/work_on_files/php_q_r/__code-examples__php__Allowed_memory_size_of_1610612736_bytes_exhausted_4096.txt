@@ -1,0 +1,4 @@
+__code-examples__php__Allowed_memory_size_of_1610612736_bytes_exhausted_4096__?
+export COMPOSER_MEMORY_LIMIT=-1
+php -d memory_limit=-1 composer.phar require hwi/oauth-bundle php-http/guzzle6-adapter php-http/httplug-bundle 
+On Windows 10;  Goto C:\ProgramData\ComposerSetup\bin  Edit: composer.bat and add memory_limit=-1 in the last line as shown below.  @echo OFF :: in case DelayedExpansion is on and a path contains !  setlocal DISABLEDELAYEDEXPANSION php -d memory_limit=-1 &quot;%~dp0composer.phar&quot; %*

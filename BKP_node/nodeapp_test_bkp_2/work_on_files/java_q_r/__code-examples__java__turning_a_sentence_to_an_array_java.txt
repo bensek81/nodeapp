@@ -1,0 +1,2 @@
+__code-examples__java__turning_a_sentence_to_an_array_java__?
+String s = &quot;This is a sample sentence.&quot;; String[] words = s.split(&quot;\\s+&quot;); for (int i = 0; i &lt; words.length; i++) {     // You may want to check for a non-word character before blindly     // performing a replacement     // It may also be necessary to adjust the character class     words[i] = words[i].replaceAll(&quot;[^\\w]&quot;, &quot;&quot;); }

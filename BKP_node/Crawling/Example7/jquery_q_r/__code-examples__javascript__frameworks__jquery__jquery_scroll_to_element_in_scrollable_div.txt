@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_scroll_to_element_in_scrollable_div__?
+$("#button").click(function() {
+    $([document.documentElement, document.body]).animate({
+        scrollTop: $("#elementtoScrollToID").offset().top
+    }, 2000);
+});__code-examples__javascript__frameworks__jquery__jquery_scroll_to_element_in_scrollable_div__?
+$("#overflow_div").scrollTo("#innerItem");
+$("#overflow_div").scrollTo("#innerItem", 2000); //custom animation speed 
+__code-examples__javascript__frameworks__jquery__jquery_scroll_to_element_in_scrollable_div__?
+jQuery.fn.scrollTo = function(elem, speed) { 
+    $(this).animate({
+        scrollTop:  $(this).scrollTop() - $(this).offset().top + $(elem).offset().top 
+    }, speed == undefined ? 1000 : speed); 
+    return this; 
+};

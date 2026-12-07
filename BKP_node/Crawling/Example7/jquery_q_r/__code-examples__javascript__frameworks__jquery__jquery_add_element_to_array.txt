@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_element_to_array__?
+var fruits = ["222", "vvvv", "eee", "eeee"];
+
+fruits.push("Kiwi"); __code-examples__javascript__frameworks__jquery__jquery_add_element_to_array__?
+var ids = [];
+
+    $(document).ready(function($) {
+    var $div = $("<div id='hexCodes'></div>").appendTo(document.body), code;
+    $(".color_cell").each(function() {
+        code = $(this).attr('id');
+        ids.push(code);
+        $div.append(code + "<br />");
+    });
+
+
+
+});

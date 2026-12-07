@@ -1,0 +1,5 @@
+__code-examples__shell__git_push_existing_repo__?
+cd existing_folder git init git remote add origin https://gitlab.com/abc.git git add . git commit -m &quot;Initial commit&quot; git push -u origin master
+git remote add origin &lt;remote repository URL&gt; 
+git remote add origin remote repository URL git remote -v git push -f origin master
+git remote add origin https://github.com/TaherSaid/my-pfe-informatique-mobile.git git branch -M main git push -u origin main

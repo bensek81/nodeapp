@@ -1,0 +1,2 @@
+__code-examples__php__setup_postdata_not_working__?
+global $post; //important $posts = get_posts($args);   foreach($posts as $post) { //should be $post not $p etc     setup_postdata($post);     the_title();   }   wp_reset_postdata();

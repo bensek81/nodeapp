@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__express_octet_stream__?
+app.get((req, res, next) => {
+  res.setHeader('Content-Type', 'application/octet-stream');
+  res.sendFile('/file/to/be/downloaded.ext');
+  res.status(200);
+});

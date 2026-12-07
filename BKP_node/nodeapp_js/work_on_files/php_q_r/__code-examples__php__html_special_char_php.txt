@@ -1,0 +1,3 @@
+__code-examples__php__html_special_char_php__?
+  &lt;?php $str = &quot;This is some &lt;b&gt;bold&lt;/b&gt; text.&quot;; echo htmlspecialchars($str);   ?&gt; 
+$string = &quot;This is testing message &quot;ETC&quot; &quot;; htmlspecialchars($string, ENT_COMPAT)

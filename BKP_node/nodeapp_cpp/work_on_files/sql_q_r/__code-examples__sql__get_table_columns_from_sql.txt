@@ -1,0 +1,2 @@
+__code-examples__sql__get_table_columns_from_sql__?
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS  WHERE TABLE_NAME = N'Customers'  -- INFORMATION_SCHEMA is an ANSI-standard (American National Standard Institute) set of read-only views which provide information about all of the tables, views, columns, and procedures in a database -- &quot;N&quot; defines the subsequent string (the string after the N) as being in unicode

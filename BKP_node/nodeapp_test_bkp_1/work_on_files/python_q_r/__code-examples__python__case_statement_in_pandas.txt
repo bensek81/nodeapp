@@ -1,0 +1,3 @@
+__code-examples__python__case_statement_in_pandas__?
+# If the row value in column 'is_blue' is 1  # Change the row value to 'Yes'  # otherwise change it to 'No' df['is_blue'] = df['is_blue'].apply(lambda x: 'Yes' if (x == 1) else 'No')  # or you can use np.where df['is_blue'] = np.where(df['is_blue'] == 1, 'Yes', 'No') # You can also use mapping to accomplish the same result # Warning: Mapping only works once on the same column creates NaN's otherwise df['is_blue'] = df['is_blue'].map({0: 'No', 1: 'Yes'})  
+df['c'] = np.select( [     (df['a'].isnull() &amp; (df['b'] == 0)) ],  [     1 ],  default=0 ) 

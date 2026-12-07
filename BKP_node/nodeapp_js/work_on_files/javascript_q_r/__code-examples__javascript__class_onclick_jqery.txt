@@ -1,0 +1,4 @@
+__code-examples__javascript__class_onclick_jqery__?
+$(document).on('click','.addproduct', function(){      //your code here   }); 
+$(&quot;.yourButtonClass&quot;).on('click', function(event){     event.stopPropagation();     event.stopImmediatePropagation();     //(... rest of your JS code) }); 
+$(&quot;.addproduct&quot;).unbind().click(function(){    //do something  }); 

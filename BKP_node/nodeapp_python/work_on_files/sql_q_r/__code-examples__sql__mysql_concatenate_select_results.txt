@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_concatenate_select_results__?
+SELECT person_id, GROUP_CONCAT(hobbies SEPARATOR ', ') FROM peoples_hobbies GROUP BY person_id; 

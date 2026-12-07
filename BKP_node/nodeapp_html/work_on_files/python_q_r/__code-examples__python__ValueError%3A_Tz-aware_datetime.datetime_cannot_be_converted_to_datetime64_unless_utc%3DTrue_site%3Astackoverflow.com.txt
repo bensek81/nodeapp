@@ -1,0 +1,2 @@
+__code-examples__python__ValueError%3A_Tz-aware_datetime.datetime_cannot_be_converted_to_datetime64_unless_utc%3DTrue_site%3Astackoverflow.com__?
+df['DateTime'] = pd.to_datetime(df['DateTime'], utc=True)

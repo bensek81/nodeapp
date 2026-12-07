@@ -1,0 +1,3 @@
+__code-examples__sql__create_table_postgresql_foreign_key__?
+CREATE TABLE so_items ( 	so_id INTEGER,   	... 	FOREIGN KEY (so_id) REFERENCES so_headers (id) );
+# id_user is the primary key of the table users: create table lists( id_list serial not null primary key, id_user int references users(id_user), is_temp int );

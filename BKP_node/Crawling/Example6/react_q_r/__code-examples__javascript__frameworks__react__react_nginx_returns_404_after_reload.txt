@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_nginx_returns_404_after_reload__?
+Change location in Nginx to this code below
+
+location / {
+ try_files $uri /index.html;
+}

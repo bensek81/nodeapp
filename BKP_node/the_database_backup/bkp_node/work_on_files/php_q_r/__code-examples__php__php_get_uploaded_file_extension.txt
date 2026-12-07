@@ -1,0 +1,2 @@
+__code-examples__php__php_get_uploaded_file_extension__?
+$ext = pathinfo($_FILES[&quot;file&quot;][&quot;name&quot;], PATHINFO_EXTENSION);

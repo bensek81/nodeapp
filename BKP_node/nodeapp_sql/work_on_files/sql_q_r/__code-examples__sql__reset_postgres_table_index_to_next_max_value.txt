@@ -1,0 +1,2 @@
+__code-examples__sql__reset_postgres_table_index_to_next_max_value__?
+SELECT SETVAL('some_table_id_seq',MAX(id)+1) FROM some_table 

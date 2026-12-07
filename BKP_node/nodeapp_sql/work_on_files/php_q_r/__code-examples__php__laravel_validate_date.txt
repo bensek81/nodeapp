@@ -1,0 +1,7 @@
+__code-examples__php__laravel_validate_date__?
+ $request-&gt;validate([         'start_date' =&gt; 'date_format:d/m/Y',         'end_date' =&gt; 'date_format:d/m/Y'     ]);
+'dob' =&gt; 'required|date_format:Y-m-d|after_or_equal:1920-01-01'
+public function store(Illuminate\Http\Request $request) {     $this-&gt;validate($request, [         'time_start' =&gt; 'date_format:H:i',         'time_end' =&gt; 'date_format:H:i|after:time_start',     ]);      // do other stuff }
+ @if ($errors-&gt;any())      @foreach ($errors-&gt;all() as $error)          &lt;div&gt;{{$error}}&lt;/div&gt;      @endforeach  @endif 
+ 'day'            =&gt;  'required|date',
+[   'from' =&gt;  ['required', 'date_format:Y-m-d', 'before_or_equal:to'],   'to'  =&gt; ['required', 'date_format:Y-m-d'] ] //@sujay

@@ -1,0 +1,2 @@
+__code-examples__python__python_itertools.permutations_use_too_much_memory__?
+a = [1, 2, 3] n = 3 heapPermutation(a, n, n) print()  perm_iterator = itertools.permutations(a)  for item in perm_iterator:     print(item)

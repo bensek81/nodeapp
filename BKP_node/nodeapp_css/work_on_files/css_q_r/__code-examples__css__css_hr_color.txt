@@ -1,0 +1,5 @@
+__code-examples__css__css_hr_color__?
+&lt;style&gt;            hr{         height: 1px;         background-color: #ccc;         border: none;     } &lt;/style&gt; 
+&lt;!-- HTML --&gt;  &lt;!-- You can change the style of the horizontal line like this: --&gt;   &lt;hr style=&quot;width:50%&quot;, size=&quot;3&quot;, color=black&gt;     &lt;!-- Or like this: --&gt;  &lt;hr style=&quot;height:2px; width:50%; border-width:0; color:red; background-color:red&quot;&gt;  
+hr { border: 0; border-top: 1px solid #dee2e6; }
+/* Red border */ hr.new1 {   border-top: 1px solid red; }  /* Dashed red border */ hr.new2 {   border-top: 1px dashed red; }  /* Dotted red border */ hr.new3 {   border-top: 1px dotted red; }  /* Thick red border */ hr.new4 {   border: 1px solid red; }  /* Large rounded green border */ hr.new5 {   border: 10px solid green;   border-radius: 5px; }

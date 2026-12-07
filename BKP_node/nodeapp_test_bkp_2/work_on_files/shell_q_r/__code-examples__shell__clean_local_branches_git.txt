@@ -1,0 +1,2 @@
+__code-examples__shell__clean_local_branches_git__?
+git branch --merged master | grep -v '^[ *]*master$' | xargs git branch -d 

@@ -1,0 +1,2 @@
+__code-examples__shell__latex_pdf_to_eps__?
+# from PDF to EPS pdftops -eps filename.pdf filename.eps  # from PDF to EPS (just some pages) pdftops -f num_first_page -l num_last_page -eps filename.pdf filename.eps  # from EPS to PDF ps2pdf filename.eps filename.pdf  # check if fonts are embedded pdffonts filename.pdf

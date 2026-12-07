@@ -1,0 +1,2 @@
+__code-examples__css__django_validation_error_css__?
+{%for field in form %} &lt;div class=&quot;control-group {%if field.errors %}error{%endif%}&quot;&gt; {# render your field #} &lt;/div&gt; {% endfor %} 

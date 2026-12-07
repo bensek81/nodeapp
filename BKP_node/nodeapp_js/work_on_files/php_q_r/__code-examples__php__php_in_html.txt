@@ -1,0 +1,5 @@
+__code-examples__php__php_in_html__?
+echo &quot;Hello World&quot;;
+Basic PHP Syntax A PHP script can be placed anywhere in the document.  A PHP script starts with &lt;?php and ends with ?&gt;:  &lt;?php // PHP code goes here ?&gt; The default file extension for PHP files is &quot;.php&quot;.  A PHP file normally contains HTML tags, and some PHP scripting code.    Example &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;h1&gt;Php in html&lt;/h1&gt;  &lt;?php echo &quot;Hello World!&quot;; ?&gt;  &lt;/body&gt; &lt;/html&gt;
+&lt;body&gt; Hello, today is &lt;?php echo date('l, F jS, Y'); ?&gt;. &lt;/body&gt;
+//Display html code in php &lt;?php echo'&lt;form action=&quot;StorePage.php&quot; method=&quot;post&quot;&gt;'; ?&gt;

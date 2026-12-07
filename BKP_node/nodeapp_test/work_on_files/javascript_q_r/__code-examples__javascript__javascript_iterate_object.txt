@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_iterate_object__?
+let obj = { 	key1: &quot;value1&quot;, 	key2: &quot;value2&quot;, 	key3: &quot;value3&quot;, 	key4: &quot;value4&quot;, } Object.entries(obj).forEach(([key, value]) =&gt; { 	console.log(key, value); });
+Object.keys(obj).forEach(function(key) {   console.log(key, obj[key]); });
+let person={  	first_name:&quot;johnny&quot;,   	last_name: &quot;johnson&quot;, 	phone:&quot;703-3424-1111&quot; }; for (let i in person) {   let t = person[i]   	console.log(i,&quot;:&quot;,t); }
+const person = { 	firstName: 'John', 	lastName: 'Doe',   	email: 'john.doe@example.com' }; for (const [key, value] of Object.entries(person)) { 	console.log(`${key}: ${value}`); }  /* 	Explanation -      Object.entries(person) returns: [[&quot;firstName&quot;,&quot;John&quot;],[&quot;lastName&quot;,&quot;Doe&quot;],[&quot;email&quot;,&quot;john.doe@example.com&quot;]]     We can use an ES6 'for-of' loop to interate over it. Each iteration gets an      array where the 0th index is the property name and the 1st index is the      value. We can use ES6 array destructuring to directly extract the values     into separate variables. */
+for (let key in yourobject) {    if (yourobject.hasOwnProperty(key)) {       console.log(key, yourobject[key]);    } }
+const obj = { 0: 'a', 1: 'b', 2: 'c' }; console.log(Object.entries(obj)); // =&gt; [ ['0', 'a'], ['1', 'b'], ['2', 'c'] ]  Object.entries(obj).forEach((key, value) =&gt; {   console.log(key + ' ' + value); });

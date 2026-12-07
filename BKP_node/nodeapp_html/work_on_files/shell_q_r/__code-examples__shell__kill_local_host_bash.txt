@@ -1,0 +1,4 @@
+__code-examples__shell__kill_local_host_bash__?
+npx kill-port 8080 
+netstat -ano | findstr :yourPortNumber  taskkill /PID typeyourPIDhere /F
+netstat -ano | findstr :yourPortNumber tskill typeyourPIDhere 

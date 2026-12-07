@@ -1,0 +1,3 @@
+__code-examples__php__field_not_required_validation_laravel__?
+$this-&gt;validate($request, [ 	&quot;field_nullable&quot; =&gt; &quot;nullable&quot; ]
+9  If it has worked for you before then you should check if you have messages defined in the app\lang\en\validation.php or by chance you have changed the locale of the app and have not defined the messages for it. There are many possibilities.

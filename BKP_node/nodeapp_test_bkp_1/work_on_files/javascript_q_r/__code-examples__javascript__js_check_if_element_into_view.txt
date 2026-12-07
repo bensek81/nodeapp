@@ -1,0 +1,2 @@
+__code-examples__javascript__js_check_if_element_into_view__?
+function isInViewport(element) {     const rect = element.getBoundingClientRect();     return (         rect.top &gt;= 0 &amp;&amp;         rect.left &gt;= 0 &amp;&amp;         rect.bottom &lt;= (window.innerHeight || document.documentElement.clientHeight) &amp;&amp;         rect.right &lt;= (window.innerWidth || document.documentElement.clientWidth)     ); }

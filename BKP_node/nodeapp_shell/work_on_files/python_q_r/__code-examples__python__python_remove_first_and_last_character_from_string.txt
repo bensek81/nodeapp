@@ -1,0 +1,6 @@
+__code-examples__python__python_remove_first_and_last_character_from_string__?
+string = string[1:-1]
+s = &quot;hello&quot; print s[1:]
+s = &quot;:dfa:sif:e&quot; print(s[1:])  prints:   dfa:sif:e
+r = &quot;hello&quot; r = r[1:] print(r) # ello
+string = &quot;Hello World&quot; print(string[1;]) # Output =&gt; ello World print(string[;-1]) # Output =&gt; Hello Worl print(string[1;-1]) # Output =&gt; ello Worl

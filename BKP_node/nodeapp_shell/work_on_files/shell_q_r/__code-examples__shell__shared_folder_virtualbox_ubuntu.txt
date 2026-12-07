@@ -1,0 +1,2 @@
+__code-examples__shell__shared_folder_virtualbox_ubuntu__?
+#after creating the shared folder in Virtual Box -&gt; Settings -&gt; Shared Folder (and making it permanent)  sudo mount -t vboxsf &lt;Name-of-the-shared-folder&gt; &lt;path-to-the-directory-to-mount-to&gt;  #This command is needed on every system reboot

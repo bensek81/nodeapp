@@ -1,0 +1,7 @@
+__code-examples__shell__linux_add_to_path__?
+export PATH=$PATH:/place/with/the/file
+#Ubuntu 20.04:  echo 'export PATH=$PATH:$HOME/Android/Sdk/emulator' &gt;&gt; ~/.bashrc  #update current shell source ~/.bashrc 
+export PATH=&quot;$HOME/bin:$PATH&quot; 
+export PATH=&quot;/path/to/dir:$PATH&quot; 
+export PATH=/usr/java/&lt;JDK Directory&gt;/bin:$PATH.
+nano ~/.bashrc

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__disable_anchor_tag_jquery_after_click__?
+$('.btn').on('click', function(e) {
+    e.preventDefault();
+    $(this).off("click").attr('href', "javascript: void(0);");
+   //add .off() if you don't want to trigger any event associated with this link
+});

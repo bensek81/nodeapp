@@ -1,0 +1,2 @@
+__code-examples__sql__alter_database_name_script__?
+USE master;   GO   ALTER DATABASE MyTestDatabase SET SINGLE_USER WITH ROLLBACK IMMEDIATE GO ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy ; GO   ALTER DATABASE MyTestDatabaseCopy SET MULTI_USER GO

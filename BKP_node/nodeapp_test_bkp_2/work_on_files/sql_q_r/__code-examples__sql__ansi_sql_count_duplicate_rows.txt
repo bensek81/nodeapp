@@ -1,0 +1,2 @@
+__code-examples__sql__ansi_sql_count_duplicate_rows__?
+SELECT     name, email, COUNT(*) FROM     users GROUP BY     name, email HAVING      COUNT(*) &gt; 1 

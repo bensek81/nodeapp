@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_do_you_not_inherit_constructor__?
+class A {     public:          explicit A(int x) {} };  class B: public A {      using A::A; };

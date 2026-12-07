@@ -1,0 +1,2 @@
+__code-examples__java__processing_library_cassette__?
+import cassette.audiofiles.SoundFile;  SoundFile sound;  void setup() {   sound = new SoundFile(this, &quot;sound.wav&quot;); }  void draw() {   if(playSound)   {     sound.Play();   } }

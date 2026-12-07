@@ -1,0 +1,2 @@
+__code-examples__javascript__convert_utc_time_to_local_time_moment__?
+const date = moment.utc().format(); console.log(date, &quot;- now in UTC&quot;); const local = moment.utc(date).local().format(); console.log(local, &quot;- UTC now to local&quot;);

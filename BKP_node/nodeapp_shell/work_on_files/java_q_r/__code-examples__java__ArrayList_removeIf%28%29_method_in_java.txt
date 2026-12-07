@@ -1,0 +1,2 @@
+__code-examples__java__ArrayList_removeIf%28%29_method_in_java__?
+import java.util.ArrayList; public class ArrayListRemoveIfMethodExample {    public static void main(String[] args)    {       ArrayList&lt;Integer&gt; al = new ArrayList&lt;Integer&gt;();       al.add(15);       al.add(8);       al.add(58);       al.add(19);       // remove numbers divisible by 2       al.removeIf(n -&gt; (n % 2 == 0));       // print list       for(int a : al)       {          System.out.println(a);       }    } }

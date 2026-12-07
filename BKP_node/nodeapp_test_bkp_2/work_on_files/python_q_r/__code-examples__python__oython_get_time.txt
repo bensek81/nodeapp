@@ -1,0 +1,2 @@
+__code-examples__python__oython_get_time__?
+ from datetime import datetime  now = datetime.now()  current_time = now.strftime(&quot;%H:%M:%S&quot;) print(&quot;Current Time =&quot;, current_time) 

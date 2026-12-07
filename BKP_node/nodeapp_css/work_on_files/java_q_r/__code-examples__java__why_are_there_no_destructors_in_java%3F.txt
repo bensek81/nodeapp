@@ -1,0 +1,2 @@
+__code-examples__java__why_are_there_no_destructors_in_java%3F__?
+Because Java is a garbage collected language you cannot predict when (or even if) an object will be destroyed. Hence there is no direct equivalent of a destructor.

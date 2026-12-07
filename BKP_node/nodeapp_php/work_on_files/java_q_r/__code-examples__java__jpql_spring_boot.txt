@@ -1,0 +1,2 @@
+__code-examples__java__jpql_spring_boot__?
+@Query(&quot;SELECT u FROM User u WHERE u.status = :status and u.name = :name&quot;)User findUserByStatusAndNameNamedParams(  @Param(&quot;status&quot;) Integer status,   @Param(&quot;name&quot;) String name);

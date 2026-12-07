@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_create_element_with_attributes__?
+var element = document.createElement(&quot;span&quot;); element.setAttribute(&quot;style&quot;, &quot;color: red&quot;); document.body.appendChild(element);
+document.getElementsByTagName(&quot;H1&quot;)[0].setAttribute(&quot;class&quot;, &quot;democlass&quot;);
+document.body.onload = addElement;  function addElement () {    // create a new div element    var newDiv = document.createElement(&quot;div&quot;);    // and give it some content    var newContent = document.createTextNode(&quot;Hi there and greetings!&quot;);    // add the text node to the newly created div   newDiv.appendChild(newContent);      // add the newly created element and its content into the DOM    var currentDiv = document.getElementById(&quot;div1&quot;);    document.body.insertBefore(newDiv, currentDiv);  }

@@ -1,0 +1,2 @@
+__code-examples__shell__install_rancher__?
+docker run -d --restart=unless-stopped \ -p 80:80 -p 443:443 \ rancher/rancher:stable \ -v /opt/rancher:/var/lib/rancher \ --acme-domain 

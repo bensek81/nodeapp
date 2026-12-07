@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_%3A_ERROR%3A_division_by_zero__?
+SELECT 1.0 / NULLIF(column_that_may_be_zero, 0)

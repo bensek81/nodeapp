@@ -1,0 +1,7 @@
+__code-examples__css__how_to_center_an_element_in_css__?
+.centered {   position: fixed;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); }
+// add to the parent element .parent{   	height:100vh; 	display:flex;   	justify-content: center;   	align-items: center; } or you can use  // add to the parent element .parent{   	height:100vh; 	display:gird;   	place-item:center; }
+.element {   position: absoloute;   margin: auto;   left: 0;   right: 0;   top: 0;   bottom: 0; }
+.container{   display:bock;   width:fit-content;   margin:auto; }

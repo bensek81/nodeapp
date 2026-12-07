@@ -1,0 +1,7 @@
+__code-examples__css__css_center_position__?
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+// example 1  div { display: grid; place-items: center; }  // example 3 div{ display:flex; align-items:center; }  // example 3 div { width: 100%; margin: 0 auto; }
+    position: absolute;     top: 50%;     left: 50%;     transform: translate(-50%, -50%);
+.container{   display: table; }  .div-inside-container{   display: table-cell;   vertical-align: middle; }
+.center {   margin: auto;   width: 50%;   border: 3px solid green;   padding: 10px; }
+ /**************** 1&ordm; method to center all elements ********************/ body {                      text-align: center; }  /* If all of your elements have the property display equal to &quot;inline&quot;,  &quot;block&quot; or &quot;inline-block&quot;, then you can use the text-align: center in the &lt;body&gt; tag */  tag_name {     display: inline; /* block or inline-block*/ }  /*...but if we have an element of type &quot;block&quot; with a width diferente from the default (maximum width of the page), then this will no  longer work!*/    tag_name {     display: block;   	width: 170px; }   /**************** 2&ordm; method to center all elements ********************/ /* Another method, is to use the margins to center the element  horizontally and/or vertically */  tag_name {     display: block;   	width: 100px;   	margin: 0 auto 0 auto;  /* top, right, bottom, left */ }  

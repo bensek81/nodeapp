@@ -1,0 +1,4 @@
+__code-examples__javascript__enter_event_in_jquery__?
+//jQuery detect user pressing enter  $(document).on('keypress',function(e) {      if(e.which == 13) {          alert('User pressed Enter!');      }  });
+$('#textbox').keypress(function(event){ 	var keycode = (event.keyCode ? event.keyCode : event.which); 	if(keycode == '13'){ 		alert('You pressed a &quot;enter&quot; key in textbox'); 	} });
+var e = jQuery.Event(&quot;keydown&quot;); e.which = 13; //choose the one you want e.keyCode = 13; $(&quot;#theInputToTest&quot;).trigger(e); 

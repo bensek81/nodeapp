@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_column_start_with_string__?
+SELECT col1, col2 FROM table_name WHERE col_name LIKE CONCAT(value, '%')

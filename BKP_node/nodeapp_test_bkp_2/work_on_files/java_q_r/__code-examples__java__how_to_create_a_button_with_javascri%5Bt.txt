@@ -1,0 +1,2 @@
+__code-examples__java__how_to_create_a_button_with_javascri%5Bt__?
+// 1. Create the button var button = document.createElement(&quot;button&quot;); button.innerHTML = &quot;Do Something&quot;;  // 2. Append somewhere var body = document.getElementsByTagName(&quot;body&quot;)[0]; body.appendChild(button);  // 3. Add event handler button.addEventListener (&quot;click&quot;, function() {   alert(&quot;did something&quot;); });  /* Read   https://css-tricks.com/use-button-element/ */

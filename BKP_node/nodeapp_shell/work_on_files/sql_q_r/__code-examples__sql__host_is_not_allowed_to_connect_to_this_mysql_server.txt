@@ -1,0 +1,4 @@
+__code-examples__sql__host_is_not_allowed_to_connect_to_this_mysql_server__?
+CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';  GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' WITH GRANT OPTION;  CREATE USER 'username'@'%' IDENTIFIED BY 'password';  GRANT ALL PRIVILEGES ON *.* TO 'username'@'%' WITH GRANT OPTION;  FLUSH PRIVILEGES;
+    mysql -u root -p     -- root password      CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';      GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' WITH GRANT OPTION;      CREATE USER 'username'@'%' IDENTIFIED BY 'password';      GRANT ALL PRIVILEGES ON *.* TO 'username'@'%' WITH GRANT OPTION;      FLUSH PRIVILEGES;      EXIT;
+GRANT ALL PRIVILEGES ON *.* TO root@my_ip IDENTIFIED BY &lsquo;root_password&lsquo; WITH GRANT OPTION;

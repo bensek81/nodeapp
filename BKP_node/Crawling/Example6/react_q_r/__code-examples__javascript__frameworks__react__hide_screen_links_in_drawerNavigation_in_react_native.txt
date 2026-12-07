@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__hide_screen_links_in_drawerNavigation_in_react_native__?
+import { DrawerItems } from 'react-navigation';
+
+const visibleItems = ['HomeScreen', 'SettingsScreen', 'HelpScreen'];
+
+const getVisible = item => contains(item.key, visibleItems);
+
+const getFilteredAndStyledItems = ({ items, ...other }) => (
+  <DrawerItems
+    items={filter(getVisible, items)}
+    {...other}
+  />
+);

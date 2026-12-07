@@ -1,0 +1,4 @@
+__code-examples__php__php_replace_spaces_with_dash__?
+str_replace(' ', '-', $string);
+&lt;?php    $string = &quot;hello php&quot;;   $replace = str_replace(&quot; &quot;, &quot;_&quot;, $string);   echo $replace; // hello_php ?&gt;
+// Clean up multiple dashes or whitespaces $string = preg_replace(&quot;/[\s-]+/&quot;, &quot; &quot;, $string); // Convert whitespaces and underscore to dash $string = preg_replace(&quot;/[\s_]/&quot;, &quot;-&quot;, $string);

@@ -1,0 +1,3 @@
+__code-examples__php__Redirect%3A%3Aroute%28%27profile%27%29_and_with%28%29_in_laravel__?
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', [$user]);
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', ['id' =&gt; 1]);

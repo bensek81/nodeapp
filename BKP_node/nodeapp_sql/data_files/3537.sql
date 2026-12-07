@@ -1,0 +1,13 @@
+3537
+
+Tue Oct 12 2021 10:59:35 GMT+0100 (GMT+01:00)
+
+ search db for table name
+
+SELECT
+  *
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_NAME LIKE '%whatever%'
+

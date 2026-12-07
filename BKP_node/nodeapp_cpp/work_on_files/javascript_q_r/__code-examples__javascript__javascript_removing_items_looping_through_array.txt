@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_removing_items_looping_through_array__?
+var colors=[&quot;red&quot;,&quot;green&quot;,&quot;blue&quot;,&quot;yellow&quot;];  //loop back-words through array when removing items like so:  for (var i = colors.length - 1; i &gt;= 0; i--) {      if (colors[i] === &quot;green&quot; || colors[i] === &quot;blue&quot;) {           colors.splice(i, 1);      }  }  //colors is now &Acirc;&nbsp;[&quot;red&quot;, &quot;yellow&quot;]

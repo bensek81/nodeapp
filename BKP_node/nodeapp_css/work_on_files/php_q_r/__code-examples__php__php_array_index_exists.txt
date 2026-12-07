@@ -1,0 +1,3 @@
+__code-examples__php__php_array_index_exists__?
+// Here's our fruity array $fruits = ['apple', 'pear', 'banana'];  // Use it in an `if` statement if (array_key_exists(&quot;banana&quot;, $fruits)) {  // Do stuff because `banana` exists }  // Store it for later use $exists = array_key_exists(&quot;peach&quot;, $fruits);  // Return it directly return array_key_exists(&quot;pineapple&quot;, $fruits);
+&lt;?php $array1=array(&quot;Orange&quot; =&gt; 100, &quot;Apple&quot; =&gt; 200, &quot;Banana&quot; =&gt; 300, &quot;Cherry&quot; =&gt; 400); if (array_key_exists(&quot;Banana&quot;,$array1)) { echo &quot;Array Key exists...&quot;; } else { echo &quot;Array Key does not exist...&quot;; } ?&gt; 

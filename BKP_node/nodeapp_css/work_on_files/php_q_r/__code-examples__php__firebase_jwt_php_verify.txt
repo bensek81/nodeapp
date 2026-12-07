@@ -1,0 +1,2 @@
+__code-examples__php__firebase_jwt_php_verify__?
+try {    $usertoken_to_verify = $_GET[&quot;usertoken&quot;];    $decodejwt = JWT::decode($usertoken_to_verify, $key, array('HS256')); print_r($decodejwt);  } catch (\Exception $e) {   echo $e;  }

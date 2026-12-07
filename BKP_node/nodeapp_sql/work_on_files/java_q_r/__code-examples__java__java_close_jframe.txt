@@ -1,0 +1,4 @@
+__code-examples__java__java_close_jframe__?
+Jframe frame = new Jframe(); int count = 0; if(count==10){   frame.setVisable(false);   frame.dispose(); }
+setVisible(false); //you can't see me! dispose(); //Destroy the JFrame object 
+To terminate/close a frame in AWT, use the 'dispose()' method  &quot;frameObject.dispose()&quot;

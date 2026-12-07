@@ -1,0 +1,4 @@
+__code-examples__shell__kill_a_process_on_a_port_ubuntu__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+sudo kill -9 `sudo lsof -t -i:9001`
+sudo lsof -t -i:9001

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_acess_superclass_properties_with_the_same_name_in_c%2B%2B__?
+class A { public:   int x; };   class B : public A { public:   int x;   B()    {      x = 0;     A::x = 1;   } };

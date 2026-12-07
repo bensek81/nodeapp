@@ -1,0 +1,4 @@
+__code-examples__python__python_convert_number_to_list_of_digits__?
+n = 1234 # convert integer to list of digits list_of_digits = list(map(int, f&quot;{n}&quot;))  # convert list of digits back to number number = int(''.join(map(str, list_of_digits)))
+# Declare a number a = 12345 #Number to list a_list = [int(x) for x in str(a)]
+ list(map(int, str(678))) [6, 7, 8]

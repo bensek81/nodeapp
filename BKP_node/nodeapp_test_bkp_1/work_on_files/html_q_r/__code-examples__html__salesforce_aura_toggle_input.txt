@@ -1,0 +1,3 @@
+__code-examples__html__salesforce_aura_toggle_input__?
+&lt;template&gt;     &lt;lightning-input type=&quot;toggle&quot;                      label=&quot;Toggle value&quot;                      checked&gt;     &lt;/lightning-input&gt; &lt;/template&gt; 
+&lt;aura:component&gt;     &lt;lightning:input type=&quot;toggle&quot; label=&quot;Basic option&quot; name=&quot;input1&quot;/&gt;     &lt;lightning:input type=&quot;toggle&quot; label=&quot;Required option&quot; name=&quot;input2&quot; checked=&quot;true&quot; required=&quot;true&quot;/&gt;     &lt;lightning:input type=&quot;toggle&quot; label=&quot;Disabled option&quot; name=&quot;input3&quot; checked=&quot;true&quot; disabled=&quot;true&quot;/&gt; &lt;/aura:component&gt; 

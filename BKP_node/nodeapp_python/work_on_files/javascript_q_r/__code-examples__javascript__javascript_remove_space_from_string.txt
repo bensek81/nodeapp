@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_remove_space_from_string__?
+str.replace(/\s+/g, '')
+const removeSpaces = str =&gt; str.replace(/\s/g, '');  // Example removeSpaces('hel lo wor ld');      // 'helloworld'
+str.replaceAll(/\s/g,'')  .replace(/ /g,'')
+var str = &quot;  Some text &quot;; str.trim(); // str = &quot;Some text&quot;
+var str = &quot;  Some text &quot;; str.trim();
+var str = &quot;       Hello World!        &quot;; alert(str.trim());

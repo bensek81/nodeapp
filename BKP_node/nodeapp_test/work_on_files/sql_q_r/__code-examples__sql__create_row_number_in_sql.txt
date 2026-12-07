@@ -1,0 +1,4 @@
+__code-examples__sql__create_row_number_in_sql__?
+SELECT t.A, t.B, t.C, ROW_NUMBER() OVER (ORDER BY t.A) as newId   FROM dbo.tableZ AS t   ORDER BY t.A;
+-- Uses AdventureWorks      SELECT ROW_NUMBER() OVER(ORDER BY SUM(SalesAmountQuota) DESC)      AS RowNumber,       FirstName, LastName,        CONVERT(varchar(13), SUM(SalesAmountQuota),1) AS SalesQuota    FROM dbo.DimEmployee AS e   INNER JOIN dbo.FactSalesQuota AS sq       ON e.EmployeeKey = sq.EmployeeKey   WHERE e.SalesPersonFlag = 1   GROUP BY LastName, FirstName;   
+SELECT  &nbsp;&nbsp; ROW_NUMBER() OVER (  ORDER BY first_name &nbsp;&nbsp; ) row_num, &nbsp;&nbsp; first_name,  &nbsp;&nbsp; last_name,  &nbsp;&nbsp; city FROM  &nbsp;&nbsp; sales.customers; 

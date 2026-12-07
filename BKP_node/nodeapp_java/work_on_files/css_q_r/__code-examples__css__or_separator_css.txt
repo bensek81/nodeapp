@@ -1,0 +1,2 @@
+__code-examples__css__or_separator_css__?
+&lt;----------------------------- HTML -----------------------------------&gt; &lt;div class=&quot;separator&quot;&gt;&lt;/div&gt;  &lt;----------------------------- CSS -----------------------------------&gt; .separator {     width: 100%;     border-bottom: solid 1px;     position: relative;     margin: 30px 0px; }  .separator::before {     content: &quot;OR&quot;;     position: absolute;     left: 47%;     top: -8px;     background-color: #fff;     padding: 0px 10px; }

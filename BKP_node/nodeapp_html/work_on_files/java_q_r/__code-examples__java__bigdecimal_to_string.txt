@@ -1,0 +1,2 @@
+__code-examples__java__bigdecimal_to_string__?
+BigDecimal bigDecimal = new BigDecimal(&quot;10.0001&quot;); String bigDecimalString = String.valueOf(bigDecimal.doubleValue()); System.out.println(&quot;bigDecimal value in String: &quot;+bigDecimalString);

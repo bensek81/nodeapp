@@ -1,0 +1,2 @@
+__code-examples__php__php_mail_in_localhost_wamp__?
+1) Edit C:\wamp\sendmail\sendmail.ini:  smtp_server=smtp.gmail.com smtp_port=465 auth_username=user@gmail.com auth_password=your_password 2) Edit php.ini and set sendmail_path  sendmail_path = &quot;C:\wamp\sendmail\sendmail.exe -t&quot; 

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_add_class_to_each_children__?
+const StyleInjector = ({ children }) => {
+   const StyledChildren = () =>
+    React.Children.map(children, child =>
+      React.cloneElement(child, {
+        className: `${child.props.className} ${PUT_YOUR_CLASS_HERE}`
+      })
+    );
+
+  return <StyledChildren />;
+};

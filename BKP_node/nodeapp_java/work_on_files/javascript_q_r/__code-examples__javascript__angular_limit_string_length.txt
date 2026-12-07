@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_limit_string_length__?
+   {{ (str.length&gt;6)? (str | slice:0:6)+'..':(str) }} 

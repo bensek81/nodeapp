@@ -1,0 +1,4 @@
+__code-examples__shell__netstat_command_in_linux_to_check_specific_port__?
+netstat -tulpn | grep :80
+netstat -tulpn
+## if you use linux sudo ss -tulw 

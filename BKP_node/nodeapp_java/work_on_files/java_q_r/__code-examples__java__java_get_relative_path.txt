@@ -1,0 +1,2 @@
+__code-examples__java__java_get_relative_path__?
+String path = &quot;/var/data/stuff/xyz.dat&quot;; String base = &quot;/var/data&quot;; String relative = new File(base).toURI().relativize(new File(path).toURI()).getPath(); // relative == &quot;stuff/xyz.dat&quot;

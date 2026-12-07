@@ -1,0 +1,153 @@
+<div class="hub-layout">
+  <header class="top-header">
+    <div class="header-left">
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Ouvrir ou fermer le menu"
+        (click)="mobileSidebarOpen.set(!mobileSidebarOpen())"
+      >
+        ☰
+      </button>
+      <a class="brand" routerLink="/" (click)="selectCategory('ALL')">
+        <span class="brand-logo">H</span>
+        <div>
+          <h1>Express Hub</h1>
+          <span>15 projets nodeapp_*</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="project-bar">
+      <label class="project-select-wrap">
+        <span class="sr-only">Projet actif</span>
+        <select
+          class="project-select"
+          [ngModel]="state.selectedProjectId()"
+          (ngModelChange)="onProjectChange($event)"
+        >
+          @for (p of state.projects; track p.id) {
+            <option [value]="p.id">
+              {{ p.name }} ({{ p.db }} — port {{ p.defaultPort }} — {{ p.searchPath }})
+            </option>
+          }
+        </select>
+      </label>
+
+      <div class="port-box" title="Port cible (modifiable si plusieurs projets sur 3000)">
+        <span>Port</span>
+        <input
+          type="number"
+          min="1"
+          max="65535"
+          [ngModel]="state.activePort()"
+          (ngModelChange)="onPortInputChange($event)"
+        />
+        @if (state.activePort() !== state.selectedProject().defaultPort) {
+          <button type="button" class="btn-reset-port" title="Port par défaut" (click)="state.resetCustomPort()">
+            ↺
+          </button>
+        }
+      </div>
+
+      <div
+        class="status-pill"
+        [class.status-online]="state.status() === 'online'"
+        [class.status-offline]="state.status() === 'offline'"
+      >
+        <span class="status-dot"></span>
+        @if (state.status() === 'online') {
+          <span>En ligne ({{ state.latencyMs() }} ms)</span>
+        } @else if (state.status() === 'offline') {
+          <span>Hors ligne</span>
+        } @else {
+          <span>Vérification...</span>
+        }
+        <button
+          type="button"
+          class="btn-refresh-status"
+          title="Tester le port maintenant"
+          (click)="state.checkProjectStatus()"
+        >
+          ↻
+        </button>
+      </div>
+    </div>
+
+    <div class="header-right">
+      @if (adminAuth.isAdmin()) {
+        <a routerLink="/admin" class="btn-admin-active" (click)="mobileSidebarOpen.set(false)">
+          ★ Admin connecté
+        </a>
+        <button type="button" class="btn-admin-logout" (click)="adminAuth.logout()">Déconnexion</button>
+      } @else {
+        <button type="button" class="btn-admin-mode" (click)="openAdmin()">Mode Admin</button>
+      }
+    </div>
+  </header>
+
+  <div class="hub-body">
+    @if (mobileSidebarOpen()) {
+      <div class="sidebar-backdrop" (click)="mobileSidebarOpen.set(false)"></div>
+    }
+
+    <aside class="sidebar" [class.sidebar-open]="mobileSidebarOpen()">
+      <div class="nav-group">
+        <div class="nav-label">Vues publiques</div>
+        <button
+          type="button"
+          class="nav-item"
+          [class.active]="router.url === '/' && state.selectedCategoryFilter() === 'ALL'"
+          (click)="selectCategory('ALL')"
+        >
+          <span class="nav-badge">A–F</span>
+          <span>Toutes les catégories</span>
+        </button>
+
+        @for (cat of categories; track cat.id) {
+          <button
+            type="button"
+            class="nav-item"
+            [class.active]="router.url === '/' && state.selectedCategoryFilter() === cat.id"
+            (click)="selectCategory(cat.id)"
+          >
+            <span class="nav-badge" [style.background]="cat.accent" style="color: #fff">{{ cat.letter }}</span>
+            <span>{{ cat.title }}</span>
+          </button>
+        }
+      </div>
+
+      @if (adminAuth.isAdmin()) {
+        <div class="nav-group nav-group-admin">
+          <div class="nav-label">Zone restreinte</div>
+          <a
+            routerLink="/admin"
+            routerLinkActive="active"
+            class="nav-item nav-item-admin"
+            (click)="mobileSidebarOpen.set(false)"
+          >
+            <span class="nav-badge nav-badge-warn">!</span>
+            <span>Administration &amp; Maintenance</span>
+          </a>
+        </div>
+      }
+
+      <div class="sidebar-footer">
+        <div class="target-url-box">
+          <span class="foot-label">URL active :</span>
+          <code>{{ state.baseUrl() }}</code>
+        </div>
+        <p class="foot-tip">
+          Pensez à démarrer MariaDB (<code>start-mariadb.ps1</code>) puis <code>npm start</code> dans
+          <code>{{ state.selectedProject().name }}</code>.
+        </p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <router-outlet />
+    </main>
+  </div>
+</div>
+
+<app-admin-login-modal />

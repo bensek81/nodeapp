@@ -1,0 +1,6 @@
+trypython.asp?filename=demo_set_discard__?
+thisset = {"apple", "banana", "cherry"}
+
+thisset.discard("banana")
+
+print(thisset)

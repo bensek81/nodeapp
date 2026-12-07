@@ -1,0 +1,4 @@
+__code-examples__sql__oracle_db_create_new_schema__?
+-- 1st Step CREATE USER user_name IDENTIFIED BY password; -- 2nd step GRANT RESOURCE TO user_name; GRANT CONNECT TO user_name; GRANT CREATE VIEW TO user_name; GRANT CREATE SESSION TO user_name; GRANT UNLIMITED TABLESPACE TO user_name; 
+CREATE USER smith IDENTIFIED BY password;
+GRANT CREATE TABLE TO smith;

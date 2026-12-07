@@ -1,0 +1,13 @@
+1430
+
+Tue Oct 12 2021 10:56:00 GMT+0100 (GMT+01:00)
+
+ how to lower case in sql
+
+SELECT
+  UPPER(FIRST_NAME),
+  LOWER(LAST_NAME)
+FROM
+  CUSTOMERS;
+LOWER(string);
+

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__history_of_react_js__?
+class ParentComponent extends React.Component {
+  state = { color: 'green' };
+  render() {
+    return (
+      <ChildComponent color={this.state.color} />
+    );
+  }
+}

@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_backup_and_restore_globals_and_data__?
+$ pg_dump -U postgres -h localhost -p 5433 --clean --file=sandbox.sql sandbox $ pg_dumpall -U postgres -h localhost -p 5433 --clean --globals-only --file=globals.sql
+$ psql -U postgres -h localhost -p 5433 &lt; globals.sql $ psql -U postgres -h localhost -p 5433 &lt; sandbox.sql

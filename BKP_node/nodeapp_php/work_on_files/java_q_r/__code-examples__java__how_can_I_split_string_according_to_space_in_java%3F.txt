@@ -1,0 +1,4 @@
+__code-examples__java__how_can_I_split_string_according_to_space_in_java%3F__?
+str = &quot;Hello I'm your String&quot;; String[] splited = str.split(&quot;\\s+&quot;); 
+String[] splitted = &quot;peter,james,thomas&quot;.split(&quot;,&quot;);
+String lineOfCurrencies = &quot;USD JPY AUD SGD HKD CAD CHF GBP EURO INR&quot;; String[] currencies = lineOfCurrencies.split(&quot; &quot;);

@@ -1,0 +1,4 @@
+__code-examples__sql__pl_sql_output__?
+dbms_output.put_line(&quot;YOUR MESSAGE&quot;); 
+dbms_output.put_line('hello world!'); 
+-- EXAMPLE SET SERVEROUTPUT ON; BEGIN DBMS_OUTPUT.PUT_LINE('This is printed. '||'This is concatenated and printed too!'); END; /

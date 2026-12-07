@@ -1,0 +1,2 @@
+__code-examples__php__foreach_skip_current_iteration__?
+// You can skip the current iteration using &quot;continue&quot; // Example: Skip the current iteration if $number is 3; $numbers = [1, 2, 3, 4, 5];  foreach($numbers as $number) { 	if($number == 3) {     	continue;     } 	echo $number . &quot; + &quot;; } // output: 1 + 2 + 4 + 5 +

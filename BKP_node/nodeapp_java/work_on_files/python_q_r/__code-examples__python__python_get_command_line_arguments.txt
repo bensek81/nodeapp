@@ -1,0 +1,7 @@
+__code-examples__python__python_get_command_line_arguments__?
+import sys print(&quot;This is the name of the script:&quot;, sys.argv[0]) print(&quot;Number of arguments:&quot;, len(sys.argv)) print(&quot;The arguments are:&quot; , str(sys.argv))  #Example output #This is the name of the script: sysargv.py #Number of arguments in: 3 #The arguments are: ['sysargv.py', 'arg1', 'arg2']
+import sys  def hello(a,b):     print &quot;hello and that's your sum:&quot;, a + b  if __name__ == &quot;__main__&quot;:     a = int(sys.argv[1])     b = int(sys.argv[2])     hello(a, b) # If you type : py main.py 1 5 # It should give you &quot;hello and that's your sum:6&quot;
+#!/usr/bin/python  import sys  print 'Number of arguments:', len(sys.argv), 'arguments.' print 'Argument List:', str(sys.argv)  #Terminal # $ python test.py arg1 arg2 arg3  #print #Number of arguments: 4 arguments. #Argument List: ['test.py', 'arg1', 'arg2', 'arg3']  
+#!/usr/bin/python  import sys  for args in sys.argv:   print(args)  &quot;&quot;&quot; If you were to call the program with subsequent arguments, the output  will be of the following Call: python3 sys.py homie no  Output: sys.py homie no &quot;&quot;&quot;
+#!/usr/bin/python  import sys  print 'Number of arguments:', len(sys.argv), 'arguments.' print 'Argument List:', str(sys.argv)
+import java.util.Scanner; import java.io.File; Scanner input = new Scanner(new File(args[0])); //Where args[0] is the cmd argument, the file name

@@ -1,0 +1,2 @@
+__code-examples__php__how_uplpoad_video_in_laravel__?
+&lt;?php namespace App\Http\Controllers;  use Illuminate\Support\Facades\Request;   class UploadController extends Controller {      public function upload(Request $request)     {          if(Request::hasFile('file')){              echo 'Uploaded';             $file = Request::file('file');             $file-&gt;move('uploads', $file-&gt;getClientOriginalName());             echo '$file' . $file-&gt;getClientOriginalName() . '&quot;/&gt;';         }      } } 

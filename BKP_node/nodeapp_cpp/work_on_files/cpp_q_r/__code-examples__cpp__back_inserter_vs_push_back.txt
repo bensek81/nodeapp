@@ -1,0 +1,2 @@
+__code-examples__cpp__back_inserter_vs_push_back__?
+std::vector&lt;std::string&gt; a(100, &quot;Hello, World&quot;); std::vector&lt;std::string&gt; b; std::copy(a.begin(), a.end(), std::back_inserter(b));

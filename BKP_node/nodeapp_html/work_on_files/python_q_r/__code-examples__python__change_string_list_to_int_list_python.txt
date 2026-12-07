@@ -1,0 +1,6 @@
+__code-examples__python__change_string_list_to_int_list_python__?
+test_list = ['1', '4', '3', '6', '7']   int_list = [int(i) for i in test_list]
+Use the map function (in Python 2.x): results = map(int, results)  In Python 3, you will need to convert the result from map to a list: results = list(map(int, results))
+results = map(int, results) 
+test_list = ['1', '4', '3', '6', '7']     # Printing original list  print (&quot;Original list is : &quot; + str(test_list))     # using naive method to  # perform conversion  for i in range(0, len(test_list)):      test_list[i] = int(test_list[i])            # Printing modified list   print (&quot;Modified list is : &quot; + str(test_list))  
+results = [int(i) for i in results]

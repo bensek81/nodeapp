@@ -1,0 +1,2 @@
+__code-examples__python__get_all_classes_from_css_file_using_python__?
+regex = r&quot;(\.\w+.(.*?)\})&quot; # add the class name after . toget related classes classes = re.findall(regex, infile.read())  for entry in classes:     outfile.write(entry[0] + '\n') 

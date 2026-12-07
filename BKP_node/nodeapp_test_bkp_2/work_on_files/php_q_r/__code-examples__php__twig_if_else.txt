@@ -1,0 +1,7 @@
+__code-examples__php__twig_if_else__?
+// twig if else {% if process_1 %}    {{ process_1 }} {% elseif process_2 %}    Only {{ process_2 }} left! {% else %}    Sold-out! {% endif %}
+{% if online == false %}     &lt;p&gt;Our website is in maintenance mode. Please, come back later.&lt;/p&gt; {% endif %}
+{% if users %}     &lt;ul&gt;         {% for user in users %}             &lt;li&gt;{{ user.username|e }}&lt;/li&gt;         {% endfor %}     &lt;/ul&gt; {% endif %}
+{% if users %}     &lt;ul&gt;         {% for user in users %}             &lt;li&gt;{{ user.username|e }}&lt;/li&gt;         {% endfor %}     &lt;/ul&gt; {% endif %} 
+{% if online == false %}     &lt;p&gt;Our website is in maintenance mode. Please, come back later.&lt;/p&gt; {% endif %} 
+{% if not user.subscribed %}     &lt;p&gt;You are not subscribed to our mailing list.&lt;/p&gt; {% endif %}

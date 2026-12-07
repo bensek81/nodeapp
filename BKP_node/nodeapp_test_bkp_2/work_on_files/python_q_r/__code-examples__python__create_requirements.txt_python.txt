@@ -1,0 +1,7 @@
+__code-examples__python__create_requirements.txt_python__?
+// capture requirements to install pip freeze &gt; requirements.txt  // install requirements from requirements.txt pip install -r requirements.txt  // or $ env1/bin/pip freeze &gt; requirements.txt $ env2/bin/pip install -r requirements.txt
+pip list --format=freeze &gt; requirements.txt
+For Unix families: pip3 freeze &gt; requirements.txt For Windos: pip freeze &gt; requirements.txt
+note: yor should be on the same dir as requirements.txt file   pip install -r requirements.txt
+pip list --format=freeze &gt; requirements.txt 
+pip freeze &gt; requirements.txt

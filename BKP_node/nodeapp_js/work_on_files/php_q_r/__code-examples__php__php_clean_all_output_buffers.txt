@@ -1,0 +1,2 @@
+__code-examples__php__php_clean_all_output_buffers__?
+while ( ob_get_level() ) {   ob_end_clean(); }

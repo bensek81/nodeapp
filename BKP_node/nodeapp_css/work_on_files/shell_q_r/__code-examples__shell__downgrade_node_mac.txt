@@ -1,0 +1,4 @@
+__code-examples__shell__downgrade_node_mac__?
+node -v #Determine current node version sudo npm install -g n #Install n globally (version management) sudo n stable #Change to latest stable version sudo n 14.6.0 #Change to specific version
+$ npm install -g n $ n 6.10.3
+For window nvm install v0.10.33  nvm use v0.10.33   

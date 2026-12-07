@@ -1,0 +1,4 @@
+__code-examples__css__how_to_stop_input_from_highlighting_onclick__?
+//SCSS format  input{   &amp;:focus {      outline: none !important;     } } textarea{   &amp;:focus {      outline: none !important;     } }  
+.input:focus {     outline: none !important;     border:1px solid red;     box-shadow: 0 0 10px #719ECE; }
+//SCSS format  input{   &amp;:focus {      outline: none !important;     } } textarea{   &amp;:focus {      outline: none !important;     } }

@@ -1,0 +1,3 @@
+__code-examples__shell__set_default_java_version__?
+# on linux sudo update-alternatives --config java # then just input the number of the jdk you # want to use as default and hit Enter
+/usr/libexec/java_home -V   export JAVA_HOME=`/usr/libexec/java_home -v 1.6.0_65-b14-462` //java 8

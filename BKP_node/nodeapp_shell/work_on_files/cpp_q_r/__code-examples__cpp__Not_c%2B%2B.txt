@@ -1,0 +1,2 @@
+__code-examples__cpp__Not_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; int main(){ 	int a;     cin&gt;&gt;a;     if(!((a &gt;= 20 &amp;&amp; a &lt;= 30) || (a &gt; 0 &amp;&amp; a &lt; 10))){     	cout&lt;&lt;&quot;Dentro!&quot;;    	}    	else{ 		cout&lt;&lt;&quot;Fuori!&quot;; 	} }

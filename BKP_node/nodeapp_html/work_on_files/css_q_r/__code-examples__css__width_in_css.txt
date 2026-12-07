@@ -1,0 +1,6 @@
+__code-examples__css__width_in_css__?
+/* &lt;length&gt; values */ width: 300px; width: 25em;  /* &lt;percentage&gt; value */ width: 75%;  /* Keyword values */ width: max-content; width: min-content; width: fit-content(20em); width: auto;  /* Global values */ width: inherit; width: initial; width: unset;
+html {     position: relative;     min-width: 1024px;     min-height: 768px;     height: 100%; } &lt;!-- Remove height 100% if needed fixed height --&gt;
+/*Based on viewport*/ width: 100vh; width: 100vw;
+&lt;div style=&quot;background-color:navy;&quot;&gt;   &lt;div style=&quot;width:50%; margin-left:20%; background-color:chartreuse;&quot;&gt;     Width: 50%, Left margin: 20%   &lt;/div&gt;   &lt;div style=&quot;width:30%; margin-left:60%; background-color:pink;&quot;&gt;     Width: 30%, Left margin: 10%   &lt;/div&gt; &lt;/div&gt; 
+The width property in CSS specifies the width of the element's content area. This &ldquo;content&rdquo; area is the portion inside the padding, border, and margin of an element (the box model).

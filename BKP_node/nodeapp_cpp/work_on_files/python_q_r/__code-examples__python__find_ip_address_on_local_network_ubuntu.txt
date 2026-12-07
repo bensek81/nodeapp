@@ -1,0 +1,2 @@
+__code-examples__python__find_ip_address_on_local_network_ubuntu__?
+Generally, nmap is quite useful to quickly scan networks.  To install nmap, enter the following command in the terminal:  sudo apt-get install nmap  Once the application is installed, enter the following command:  nmap -sn 192.168.1.0/24 

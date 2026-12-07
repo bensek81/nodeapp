@@ -1,0 +1,4 @@
+__code-examples__java__convert_arraylist_to_array_int__?
+//only works in java 8 or later list.stream().mapToInt(i -&gt; i).toArray();
+int[] arr = {1,2,3}; IntStream.of(arr).boxed().collect(Collectors.toList());
+templist.stream().mapToInt(i-&gt;i).toArray();

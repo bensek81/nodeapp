@@ -1,0 +1,2 @@
+__code-examples__css__htaccess_file_extension__?
+RewriteEngine On RewriteCond&nbsp;%{THE_REQUEST} ^[A-Z]{3,9}\ /.*index\ HTTP/ RewriteRule ^(.*)index$ http://example.com/$1 [L,R=301]  RewriteCond&nbsp;%{REQUEST_FILENAME}&nbsp;!-d RewriteRule ^([^/]+)/$ http://example.com/$1 [L,R=301]  RewriteCond&nbsp;%{THE_REQUEST} ^[A-Z]{3,9}\ /(.+)\.php\ HTTP/ RewriteRule ^(.+)\.php$ http://example.com/$1 [L,R=301] RewriteRule ^([a-z]+)$ /$1.php [L] 

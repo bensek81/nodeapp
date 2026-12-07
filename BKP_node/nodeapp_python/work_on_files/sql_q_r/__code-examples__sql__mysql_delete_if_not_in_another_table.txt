@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_delete_if_not_in_another_table__?
+DELETE b FROM BLOB b    LEFT JOIN FILES f ON f.id = b.fileid        WHERE f.id IS NULL
+DELETE FROM BLOB   WHERE NOT EXISTS(SELECT NULL                     FROM FILES f                    WHERE f.id = fileid)
+DELETE FROM BLOB  WHERE fileid NOT IN (SELECT f.id                          FROM FILES f)

@@ -1,0 +1,4 @@
+__code-examples__html__syntax_for_ngfor__?
+&lt;ul&gt;     &lt;li *ngFor=&quot;let item of items; let i = index&quot; [attr.data-index]=&quot;i&quot;&gt;         {{item}}     &lt;/li&gt; &lt;/ul&gt;
+       &lt;li *ngFor=&quot;let item of items; index as i; trackBy: trackByFn&quot;&gt;...&lt;/li&gt;     
+&lt;h1 *ngFor=&quot;let item of Demo&quot;&gt;&lt;/h1&gt;

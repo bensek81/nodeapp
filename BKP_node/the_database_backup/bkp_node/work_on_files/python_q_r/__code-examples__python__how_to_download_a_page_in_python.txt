@@ -1,0 +1,2 @@
+__code-examples__python__how_to_download_a_page_in_python__?
+import urllib.request, urllib.error, urllib.parse url = &quot;The url of the page you want to download&quot; response = urllib.request.urlopen(url)

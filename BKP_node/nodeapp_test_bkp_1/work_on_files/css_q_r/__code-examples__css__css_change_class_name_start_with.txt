@@ -1,0 +1,2 @@
+__code-examples__css__css_change_class_name_start_with__?
+/* CSS pure */ div[class^='myclass'], div[class*=' myclass']{     color: #F00; }  /* css change class name start with styled components */ &amp; [class^='Pagination-activeButton'], [class*=' Pagination-activeButton'] {   span {     color: #fa751f !important;   } }

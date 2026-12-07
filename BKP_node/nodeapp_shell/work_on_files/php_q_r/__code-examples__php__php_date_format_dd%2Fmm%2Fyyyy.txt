@@ -1,0 +1,4 @@
+__code-examples__php__php_date_format_dd%2Fmm%2Fyyyy__?
+date(&quot;d/m/Y&quot;, strtotime($str));
+$date = DateTime::createFromFormat('d/m/Y', &quot;24/04/2012&quot;); echo $date-&gt;format('Y-m-d');
+$var = '20/04/2012'; $date = str_replace('/', '-', $var); echo date('Y-m-d', strtotime($date));

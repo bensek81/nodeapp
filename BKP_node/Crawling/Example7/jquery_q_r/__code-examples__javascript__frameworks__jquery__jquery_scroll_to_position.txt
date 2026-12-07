@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__jquery_scroll_to_position__?
+$('html, body').animate({
+  scrollTop: $("#grepperRocks").offset().top
+});__code-examples__javascript__frameworks__jquery__jquery_scroll_to_position__?
+$("#button").click(function() {
+    $([document.documentElement, document.body]).animate({
+        scrollTop: $("#elementtoScrollToID").offset().top
+    }, 2000);
+});__code-examples__javascript__frameworks__jquery__jquery_scroll_to_position__?
+jQuery(document).ready(function($) {
+  $('a[href^="#"]').bind('click.smoothscroll',function (e) {
+    e.preventDefault();
+    var target = this.hash,
+        $target = $(target);
+
+    $('html, body').stop().animate( {
+      'scrollTop': $target.offset().top-40
+    }, 900, 'swing', function () {
+      window.location.hash = target;
+    } );
+  } );
+} );

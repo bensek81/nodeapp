@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_itoa__?
+#include &lt;sstream&gt;  int i = 5; std::string s; std::stringstream out; out &lt;&lt; i; s = out.str();

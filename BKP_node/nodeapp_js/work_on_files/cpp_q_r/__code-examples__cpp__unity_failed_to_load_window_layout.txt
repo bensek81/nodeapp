@@ -1,0 +1,4 @@
+__code-examples__cpp__unity_failed_to_load_window_layout__?
+1. Delete LastLayout.dwlt from C:\Users\YOURNAME\AppData\Roaming\Unity\Editor-5.x\Preferences\Layouts\default 2. Delete CurrentLayout.dwlt from C:\Users\YOURNAME\Unity Projects\YOUR_PROJECT\Library
+Try deleting the Library/CurrentLayout.dwlt in your project
+Deleting both the LastLayout.dwlt and the Library/ before attempting to re-open the editor cleared up the issue.

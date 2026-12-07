@@ -1,0 +1,5 @@
+__code-examples__html__parcel__?
+npm install -g parcel-bundler
+npm install parcel-bundler --save-dev
+yarn add parcel-bundler --dev  {   &quot;scripts&quot;: {     &quot;dev&quot;: &quot;parcel &lt;your entry file&gt;&quot;,     &quot;build&quot;: &quot;parcel build &lt;your entry file&gt;&quot;   } } 
+{   &quot;scripts&quot;: {     &quot;dev&quot;: &quot;parcel &lt;your entry file&gt;&quot;,     &quot;build&quot;: &quot;parcel build &lt;your entry file&gt;&quot;   } }

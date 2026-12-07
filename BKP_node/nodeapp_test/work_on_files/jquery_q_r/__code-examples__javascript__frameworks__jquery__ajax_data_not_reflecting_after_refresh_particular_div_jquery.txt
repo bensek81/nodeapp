@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__ajax_data_not_reflecting_after_refresh_particular_div_jquery__?
+$(document).ready(function() {
+$.ajaxSetup({ cache: false });
+setInterval(function() {
+$('#loaddiv').load('teste.asp');
+}, 1000);
+});

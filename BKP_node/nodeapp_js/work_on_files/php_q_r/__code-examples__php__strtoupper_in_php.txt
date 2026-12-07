@@ -1,0 +1,7 @@
+__code-examples__php__strtoupper_in_php__?
+$lowercase = &quot;this is lower case&quot;; $uppercase = strtoupper($lowercase);  echo $uppercase; // THIS IS LOWER CASE
+&lt;?php /* There is a function in php wich convert all string to uppercase */    echo strtoupper(&quot;Hello samy! how are u ?&quot;);   // output :   HELLO SAMY! HOW ARE U ? ?&gt;
+$lowercase = &quot;this is lower case&quot;; $uppercase = strtoupper($lowercase);  echo $uppercase;
+string strtoupper ( $string ) 
+&lt;?php echo strtoupper(&quot;Hello WORLD!&quot;); ?&gt;
+$str = &quot;upper&quot;; //php string to uppercase echo strtoupper($str); // =&gt; UPPER

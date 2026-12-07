@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__sticky_navigation_react_code__?
+import React from "react"
+
+import "./Welcome.css"
+import Logo from "../../assets/images/logo.svg"
+import About from "./About"
+
+const Welcome = ({ element }) => {
+  return (
+    <main>
+      <section className="welcome">
+        <div ref={element}>
+          <img src={Logo} alt="logo" className="welcome--logo" />
+          <p>Even if you scroll, I will stick with you</p>
+          <button className="welcome__cta-primary">Contact us</button>
+        </div>
+      </section>
+      <About />
+    </main>
+  )
+}
+
+export default Welcome

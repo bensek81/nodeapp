@@ -1,0 +1,3 @@
+__code-examples__php__week_starting_date_and_end_date_in_php__?
+date('w'); //gets day of week as number(0=sunday,1=monday...,6=sat)  //note:returns 0 through 6 but as string so to check if monday do this: if(date('w') == 1){ 	echo &quot;its monday baby&quot;; }
+&lt;?php 	$week=29; 	$year=2017; 	   function getStartAndEndDate($week, $year)   {       $dateTime = new DateTime();       $dateTime-&gt;setISODate($year, $week);      $result['start_date'] = $dateTime-&gt;format('d-M-Y');     $dateTime-&gt;modify('+6 days');      $result['end_date'] = $dateTime-&gt;format('d-M-Y');      return $result;   }    $dates=getStartAndEndDate($week,$year); 	print_r($dates);  ?&gt;

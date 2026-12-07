@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__discord_bot_remove_message_reaction__?
+@client.event
+async def on_reaction_add(reaction, user):
+    if reaction.message.content == "try me":
+        await reaction.remove(user)

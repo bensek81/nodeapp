@@ -1,0 +1,5 @@
+__code-examples__php__console.log_in_php__?
+// Assuming you are wishing to log to the JS Console...  &lt;?php 	function consoleLog($msg) { 		echo '&lt;script type=&quot;text/javascript&quot;&gt;' .           'console.log(' . $msg . ');&lt;/script&gt;'; 	}  	consoleLog('Hello, console!'); ?&gt;
+/* console.log in php */  &lt;?php 	function consoleLog($message) { 		echo '&lt;script type=&quot;text/javascript&quot;&gt;' .           'console.log(' . $message . ');&lt;/script&gt;'; 	}  	consoleLog('Hello, greppers!'); ?&gt;
+echo(&quot;&lt;script type='text/javascript'&gt; console.log($msg);&lt;/script&gt;&quot;);
+//display message in console  &lt;?php 	function console_log($msg) { 		echo '&lt;script&gt;' .           'console.log(&quot;'.$msg .' &quot;)&lt;/script&gt;'; 	}  	console_log(&quot;Hi there!&quot;); ?&gt;

@@ -1,0 +1,2 @@
+__code-examples__sql__add_new_column_in_sql_with_foreign_key__?
+ALTER TABLE `fb_banners` ADD `city_id` BIGINT(20) UNSIGNED NULL DEFAULT NULL AFTER `BannerID`, ADD INDEX `Foreign_city_id_banners` (`city_id`) USING BTREE, ADD CONSTRAINT `Foreign_city_id_banners` FOREIGN KEY (`city_id`) REFERENCES `foodsafari`.`fb_cities` (`id`) ON UPDATE CASCADE ON DELETE CASCADE;

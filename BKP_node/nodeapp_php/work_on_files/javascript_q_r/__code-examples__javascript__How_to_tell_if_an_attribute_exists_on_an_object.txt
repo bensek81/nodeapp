@@ -1,0 +1,2 @@
+__code-examples__javascript__How_to_tell_if_an_attribute_exists_on_an_object__?
+const user = {     name: &quot;Sicrano&quot;,     age: 14 }  user.hasOwnProperty('name');       // Retorna true user.hasOwnProperty('age');        // Retorna true user.hasOwnProperty('gender');     // Retorna false user.hasOwnProperty('address');    // Retorna false

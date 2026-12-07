@@ -1,0 +1,3 @@
+__code-examples__shell__shell_script_to_check_the_directory_exists__?
+Directory=&quot;/opt&quot; if [ -d &quot;$Directory&quot; ]; then 	echo -e &quot;it's exits\n&quot; fi ### To check if it's not exists if [ ! -d &quot;$Directory&quot; ]; then  	echo -e &quot;It's not there\n&quot; fi
+DIR=&quot;/etc/httpd/&quot; if [ -d &quot;$DIR&quot; ]; then   ### Take action if $DIR exists ###   echo &quot;Installing config files in ${DIR}...&quot; else   ###  Control will jump here if $DIR does NOT exists ###   echo &quot;Error: ${DIR} not found. Can not continue.&quot;   exit 1 fi

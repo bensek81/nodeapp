@@ -1,0 +1,2 @@
+__code-examples__python__spress_warnings_selenium_python__?
+options = webdriver.ChromeOptions() options.add_experimental_option('excludeSwitches', ['enable-logging']) driver = webdriver.Chrome(executable_path='&lt;path-to-chrome&gt;', options=options) 

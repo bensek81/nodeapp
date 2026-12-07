@@ -1,0 +1,2 @@
+__code-examples__java__subtract_two_numbers_without_using_arithmetic_operators_in_java__?
+public class SubtractWithoutArithmeticOperators {    static int subtractNumber(int i, int j)    {       while(j != 0)       {          int carry = (~i) &amp; j;          i = i ^ j;          j = carry &lt;&lt; 1;       }       return i;    }    public static void main(String[] args)    {       int a = 23, b = 10;       System.out.println(&quot;a - b is &quot; + subtractNumber(a, b));    } }

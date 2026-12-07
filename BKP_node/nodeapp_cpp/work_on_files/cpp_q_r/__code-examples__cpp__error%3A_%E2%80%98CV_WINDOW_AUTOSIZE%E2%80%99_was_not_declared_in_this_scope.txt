@@ -1,0 +1,2 @@
+__code-examples__cpp__error%3A_%E2%80%98CV_WINDOW_AUTOSIZE%E2%80%99_was_not_declared_in_this_scope__?
+#include &lt;opencv2/highgui/highgui.hpp&gt;  NOTE: since all the windowing stuff is in the highgui module, you'll need to include above header.  Example error: prashad@ubuntu:~/test$ g++ create_ipl_image.cpp   `pkg-config opencv cvblob --cflags --libs`  create_ipl_image.cpp: In function &lsquo;int main()&rsquo;: create_ipl_image.cpp:14:31: error: &lsquo;CV_WINDOW_AUTOSIZE&rsquo; was not declared in this scope       cvNamedWindow( &quot;Image2&quot;, CV_WINDOW_AUTOSIZE ); 

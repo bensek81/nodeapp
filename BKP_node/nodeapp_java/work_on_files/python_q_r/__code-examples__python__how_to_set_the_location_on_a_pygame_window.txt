@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_the_location_on_a_pygame_window__?
+    pos_x = screen_width / 2 - window_width / 2     pos_y = screen_height - window_height     os.environ['SDL_VIDEO_WINDOW_POS'] = '%i,%i' % (pos_x,pos_y)     os.environ['SDL_VIDEO_CENTERED'] = '0'

@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_keyboard_input__?
+#include &lt;iostream&gt;  // for std::cout and std::cin   int main() {     std::cout &lt;&lt; &quot;Enter a number: &quot;; // ask user for a number       int x{ }; // define variable x to hold user input (and zero-initialize it)     std::cin &gt;&gt; x; // get number from keyboard and store it in variable x       std::cout &lt;&lt; &quot;You entered &quot; &lt;&lt; x &lt;&lt; '\n';     return 0; }  Enter a number: 4 You entered 4 

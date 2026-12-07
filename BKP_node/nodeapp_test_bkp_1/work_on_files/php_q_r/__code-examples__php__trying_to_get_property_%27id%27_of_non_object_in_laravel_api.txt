@@ -1,0 +1,2 @@
+__code-examples__php__trying_to_get_property_%27id%27_of_non_object_in_laravel_api__?
+ $request-&gt;user()-&gt;id or Auth::user()-&gt;id or $request[&quot;user&quot;][&quot;id&quot;]

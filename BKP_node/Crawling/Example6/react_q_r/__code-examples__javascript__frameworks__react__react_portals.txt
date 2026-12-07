@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__react_portals__?
+Portals provide a first-class way to render children into a DOM node that exists outside the DOM hierarchy of the parent component.__code-examples__javascript__frameworks__react__react_portals__?
+ReactDOM.createPortal(child, container)
+// The first argument (child) is any renderable React child, such as an element, string, or fragment. 
+//The second argument (container) is a DOM element.__code-examples__javascript__frameworks__react__react_portals__?
+ReactDOM.createPortal(que, donde)__code-examples__javascript__frameworks__react__react_portals__?
+A typical use case for portals is when a parent component has an overflow: hidden or z-index style, but you need the child to visually “break out” of its container. For example, dialogs, hovercards, and tooltips. Note: When working with portals, remember that managing keyboard focus becomes very important.

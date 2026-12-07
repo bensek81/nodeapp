@@ -1,0 +1,2 @@
+__code-examples__java__change_fragment_in_android_studio__?
+// put the following code in onClickListner // public void onClickListner(View view){ Navigation.findNavController(view).navigate(R.id.action_fromFragment_toFragment); // action_fromFragment_toFragment is the id of transformatino, look in fragment map. // }

@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_goup_by_clause_in_merge_statement__?
+MERGE dbo.MyTarget targ USING (SELECT ... FROM dbo.MySource GROUP BY .....) src ON (targ.Identifier = src.Identifier     AND targ.Name = src.ConstituentName     AND targ.Ticker = src.ConstituentTicker     AND (targ.CUSIP = src.CUSIP OR targ.ISIN = src.ISIN OR targ.SEDOL = src.SEDOL)) WHEN MATCHED THEN -- update values ;

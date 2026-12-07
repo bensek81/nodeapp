@@ -1,0 +1,2 @@
+__code-examples__java__loop_through_dictionary_java__?
+for (Map.Entry&lt;String, Object&gt; entry : objects.entrySet()) {     String key = entry.getKey();     Object val = entry.getValue(); } 

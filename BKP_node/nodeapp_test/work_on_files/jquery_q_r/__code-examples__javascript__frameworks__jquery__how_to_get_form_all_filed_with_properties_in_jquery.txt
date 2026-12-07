@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_form_all_filed_with_properties_in_jquery__?
+$(function(){
+ $(':input','form').each(function(i, o){
+    $('#op').append($(o).attr('custom') + ' value:' + $(o).val()+'<br/>');
+ })
+});

@@ -1,0 +1,7 @@
+__code-examples__cpp__casting_C%2B%2B__?
+int main() { 	int a=20 , b= 25 , c= 19;   	int sum = a + b + c;   	float ave = (float) sum / 3;  //this is called type casting (float) sum    	cout&lt;&lt;&quot;Average is : &quot;&lt;&lt;ave&lt;&lt;endl;   	return 0; }
+int main() {   short a = 2000;   int b;   b = (int)a; // c-like cast notation   b = int(a); // functional notation }
+static_cast&lt;int&gt;(some_double);
+int(var)
+#include &lt;iostream&gt; using namespace std; int main(){ 	int x = 4; 	int y = 2; 	cout&lt;&lt;&quot;La divisione dei valori e': &quot;&lt;&lt;(float)y/x&lt;&lt;endl; }
+casting

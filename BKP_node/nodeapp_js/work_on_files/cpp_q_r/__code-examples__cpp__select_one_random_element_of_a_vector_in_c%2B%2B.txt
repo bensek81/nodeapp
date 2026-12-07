@@ -1,0 +1,2 @@
+__code-examples__cpp__select_one_random_element_of_a_vector_in_c%2B%2B__?
+vector&lt;int&gt; v{10,21,24,13};  int random = rand() % v.size(); int sel_elem = v[random];  cout&lt;&lt;&quot;Selected Element: &quot;&lt;&lt;sel_elem&lt;&lt;endl;

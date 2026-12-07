@@ -1,0 +1,2 @@
+__code-examples__java__javafx_get_screen_size__?
+Rectangle2D screenBounds = Screen.getPrimary().getBounds(); System.out.println(&quot;Height: &quot; + screenBounds.getHeight() + &quot; Width: &quot; + screenBounds.getWidth());  Output: Height: 1440.0 Width: 2560.0

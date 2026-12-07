@@ -1,0 +1,4 @@
+__code-examples__css__css_all_children_of_type__?
+/*To Select All Children */ .parent &gt; *  /*To Select a specific Child eg, with class .box */ .parent &gt; .box
+div.class, div.class &gt; * {     // CSS Property }
+/* Affects all a inside the #nav element: */ #nav a{   color: black; }

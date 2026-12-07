@@ -1,0 +1,3 @@
+__code-examples__php__xml_to_object_php__?
+$object = json_decode(json_encode(simplexml_load_string($xml)));
+&lt;?php $array = array('hello' =&gt; 'world', 'good' =&gt; 'morning');  $xml = simplexml_load_string(&quot;&lt;?xml version='1.0' encoding='utf-8'?&gt;&lt;foo /&gt;&quot;); foreach ($array as $k=&gt;$v) {   $xml-&gt;addChild($k, $v); } ?&gt; 

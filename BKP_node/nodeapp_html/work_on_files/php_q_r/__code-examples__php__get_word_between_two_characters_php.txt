@@ -1,0 +1,2 @@
+__code-examples__php__get_word_between_two_characters_php__?
+  function get_string_between($string, $start, $end){     $string = ' ' . $string;     $ini = strpos($string, $start);     if ($ini == 0) return '';     $ini += strlen($start);     $len = strpos($string, $end, $ini) - $ini;     return substr($string, $ini, $len); }

@@ -1,0 +1,7 @@
+__code-examples__javascript__js_loop_array__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  for (var i = 0; i &lt; colors.length; i++) {      console.log(colors[i]);  }
+var array = [1, 2, 3, 4, 5]; // made an array  for (var i = 0; array[i]; i++) // browse your array with this simple condition on index 	console.log('element '+i+' = '+array[i]);  //output: element 0 = 1 element 1 = 2 element 2 = 3 element 3 = 4 element 4 = 5
+let colors = ['red', 'green', 'blue']; for (const color of colors){     console.log(color); }
+// Event snippet for Purchase (Google Ads - 7 day click, 1 day view) conversion page 
+//create an array like so: var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  //you can loop through an array like this: for (var i = 0; i &lt; colors.length; i++) {     console.log(colors[i]); } 
+let str = &quot;12345.00&quot;; str = str.substring(0, str.length - 2); console.log(str);

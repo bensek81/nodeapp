@@ -1,0 +1,5 @@
+__code-examples__html__how_to_change_mouse__pointer_into_cursor_icon_when_you_hover__?
+.pointer {   cursor: pointer; }
+li { cursor: pointer; }
+/* I am using buttion id test. You can use whatever you want*/ /* If you want default cursors, use */ #test:hover{   cursor: pointer /* etc*/; } /* If you want custom cursors, use */ #test:hover{   cursor: url(default.png) /* the default is your photo*/; }
+&lt;style type=&quot;text/css&quot;&gt; 	button.btn1:hover{ cursor: pointer; 	} &lt;/style&gt; &lt;button class=&quot;btn1&quot; &gt;hover me&lt;/button&gt;

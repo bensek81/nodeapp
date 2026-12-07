@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_responsive__?
+$(window).resize(function() {   var width = $(window).width();   if (width &lt; 1200){     alert('Your screen is too small');   } });

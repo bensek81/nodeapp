@@ -1,0 +1,4 @@
+__code-examples__php__php_8_constructor__?
+class Point {   public function __construct(     public float $x = 0.0,     public float $y = 0.0,     public float $z = 0.0,   ) {} }
+__construct ([ mixed $args = &quot;&quot; [, $... ]] ) : void
+    public function __construct(         public string $myProperty,         public string $myOtherProperty,     ) {}

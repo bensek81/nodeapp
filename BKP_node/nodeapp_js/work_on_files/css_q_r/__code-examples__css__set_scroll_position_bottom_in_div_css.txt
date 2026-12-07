@@ -1,0 +1,4 @@
+__code-examples__css__set_scroll_position_bottom_in_div_css__?
+//scroll to the bottom of &quot;#myDiv&quot;  var myDiv = document.getElementById(&quot;myDiv&quot;);      myDiv.scrollTop = myDiv.scrollHeight;
+document.getElementsByClassName('className')[0].scrollTop = document.getElementsByClassName('className')[0].scrollHeight;
+    // scroll to end     var scrollDiv = document.getElementById(&quot;moveToBottom&quot;);     scrollDiv.scrollTop = scrollDiv.scrollHeight;

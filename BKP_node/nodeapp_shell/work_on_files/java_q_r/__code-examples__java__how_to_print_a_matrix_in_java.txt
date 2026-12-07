@@ -1,0 +1,4 @@
+__code-examples__java__how_to_print_a_matrix_in_java__?
+for (int row = 0; row &lt; arr.length; row++)//Cycles through rows {   for (int col = 0; col &lt; arr[row].length; col++)//Cycles through columns   {     System.out.printf(&quot;%5d&quot;, arr[row][col]); //change the %5d to however much space you want   }   System.out.println(); //Makes a new row } //This allows you to print the array as matrix
+int[][] array = new int[rows][columns]; System.out.println(Arrays.deepToString(array)); 
+public static void printMatrix(Object[][] matrix){         for (int i = 0; i &lt; 3; i++) {             for (int j = 0; j &lt; 3; j++) {                 System.out.print(matrix[i][j] + &quot; &quot;);             }             System.out.println();         }     }

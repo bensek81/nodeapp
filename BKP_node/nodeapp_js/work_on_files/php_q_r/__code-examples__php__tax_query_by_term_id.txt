@@ -1,0 +1,2 @@
+__code-examples__php__tax_query_by_term_id__?
+&lt;?php $args = array( 'post_type' =&gt; 'recipe_cpt', 'tax_query' =&gt; array(     array(     'taxonomy' =&gt; 'recipe_tx',     'field' =&gt; 'term_id',     'terms' =&gt; 37      )   ) ); $query = new WP_Query( $args ); ?&gt; 

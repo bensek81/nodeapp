@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_extract_year_from_current_date__?
+SELECT extract(YEAR FROM sysdate) FROM dual;			// number SELECT to_char(sysdate, 'YYYY') FROM dual;				// varchar

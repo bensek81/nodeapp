@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_get_the_first_character_of_a_string_in_javascript__?
+let str = 'John Wick' let firstChar = str.charAt(0)  console.log(firstChar); // &quot;J&quot; 
+var str=&quot;Hello Folks!&quot;  var firstStringChar = str.charAt(0); //H
+const string = &quot;0123456789&quot;; console.log(string.slice(0, 2)); // &quot;01&quot; console.log(string.slice(0, 8)); // &quot;01234567&quot; console.log(string.slice(3, 7)); // &quot;3456&quot;

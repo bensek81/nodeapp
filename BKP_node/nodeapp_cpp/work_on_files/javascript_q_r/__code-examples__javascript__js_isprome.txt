@@ -1,0 +1,2 @@
+__code-examples__javascript__js_isprome__?
+function isPrime(n) {     for(let i = 2; i &lt; n; i++) {         if (n % i === 0)             return false;         else             continue;     }     return true; }

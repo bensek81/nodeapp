@@ -1,0 +1,2 @@
+__code-examples__python__valueerror_need_more_than_2_values_to_unpack_findcontours__?
+if cv2.getVersionMajor() in [2, 4]:     # OpenCV 2, OpenCV 4 case     contour, hier = cv2.findContours(                     thresh.copy(), cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE) else:     # OpenCV 3 case     image, contour, hier = cv2.findContours(                     thresh.copy(), cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)

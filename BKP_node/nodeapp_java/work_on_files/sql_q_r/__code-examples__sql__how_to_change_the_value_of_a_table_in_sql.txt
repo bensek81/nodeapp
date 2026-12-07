@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_change_the_value_of_a_table_in_sql__?
+UPDATE employees  SET  &nbsp;&nbsp;&nbsp;&nbsp;address = '1300 Carter St', &nbsp;&nbsp;&nbsp;&nbsp;city = 'San Jose', &nbsp;&nbsp;&nbsp;&nbsp;postalcode = 95125, &nbsp;&nbsp;&nbsp;&nbsp;region = 'CA' WHERE &nbsp;&nbsp;&nbsp;&nbsp;employeeID = 3; 

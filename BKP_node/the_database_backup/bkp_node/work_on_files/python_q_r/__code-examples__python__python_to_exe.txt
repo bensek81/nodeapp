@@ -1,0 +1,7 @@
+__code-examples__python__python_to_exe__?
+auto-py-to-exe
+#if you dont have pyinstaller so run the cmd (winkey + r and write cmd and enter) #now run the command bellow  	pip install pyinstaller      #now run this  	pyinstaller -w file_name.pyw     #if you want the exe to be in one file without other folders      #change the code to: pyinstaller -w --onefile file_name.pyw           #change file_name to your file's name and if you aren't running the cmd in the #same directory so instead of the file's name write the all path #now you will have a directory named Build and in it you will find your exe file #note - if your pyw filw has dependents so they will be in the file so dont remove them
+pip install pyinstaller  cd FullPathOfFile in cmd console pyinstaller --onefile pythonScriptName.py # a .exe file is created in the FullPathOfFile\dist
+pyinstaller --version
+Install pip using 	pip install pyinstaller  in the directory of the source code file run 	pyinstaller &lt;file_name&gt;.py
+$ pyinstaller cli.py --onefile 

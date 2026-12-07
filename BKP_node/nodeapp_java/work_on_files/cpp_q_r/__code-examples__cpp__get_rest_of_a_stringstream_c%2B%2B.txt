@@ -1,0 +1,2 @@
+__code-examples__cpp__get_rest_of_a_stringstream_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;sstream&gt;  using namespace std;  int main() {         stringstream ss(&quot;abc gg rrr ff&quot;);         string s1, s2;         ss &gt;&gt; s1;         getline(ss, s2); //get rest of the string!         cout &lt;&lt; s1 &lt;&lt; endl;         cout &lt;&lt; s2 &lt;&lt; endl;         return 0; } 

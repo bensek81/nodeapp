@@ -1,0 +1,7 @@
+__code-examples__java__array_to_arraylist_java__?
+String[] arr = list.toArray(new String[list.size()]);
+new ArrayList&lt;&gt;(Arrays.asList(array));
+Integer[] spam = new Integer[] { 1, 2, 3 }; List&lt;Integer&gt; list = Arrays.asList(spam);
+new ArrayList&lt;&gt;(Arrays.asList(array)) 
+List&lt;Element&gt; list = Arrays.asList(array);
+ArrayList&lt;Integer&gt; list = new ArrayList&lt;&gt;(OtherList); //it will copy all elements from OtherList to this one //time complexity - O(n)

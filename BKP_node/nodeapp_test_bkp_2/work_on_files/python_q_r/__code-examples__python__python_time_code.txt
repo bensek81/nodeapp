@@ -1,0 +1,6 @@
+__code-examples__python__python_time_code__?
+import time  t0 = time.time() code_block t1 = time.time()  total = t1-t0
+t = time.localtime()            # Gets the local time current_time = time.strftime(&quot;%H:%M&quot;, t)          # Gets the time in the desired format current_time = &quot;The time is &quot; + current_time  
+from timer import Timer t = Timer() t.start() # Run stuff here. t.stop()  
+import time timer_length = float(input(&quot;How many seconds would you like you're timer to be set for? &quot;)) time.sleep(timer_length) print(&quot;Done!&quot;)
+import datetime  x = datetime.datetime.now()  print(x) 

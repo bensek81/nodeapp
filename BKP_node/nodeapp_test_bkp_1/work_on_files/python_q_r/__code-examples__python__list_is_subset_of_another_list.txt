@@ -1,0 +1,2 @@
+__code-examples__python__list_is_subset_of_another_list__?
+one = [1, 2, 3] two = [9, 8, 5, 3, 2, 1]  all(x in two for x in one) 

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_routes_return_view_in_web.php__?
+Route::get(&quot;/page&quot;, function(){    return View::make(&quot;dir.page&quot;); });

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react_testing_library_getBy_image__?
+it('uses correct src', async () => {
+    const { getByAltText } = await render(<MyComponent />);
+
+    const image = getByAltText('the_alt_text');
+
+    expect(image.src).toContain('the_url');
+});

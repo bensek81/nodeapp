@@ -1,0 +1,2 @@
+__code-examples__cpp__rod_cutting_problem__?
+//Rod cutting problem (Maximize the value) #include&lt;bits/stdc++.h&gt; using namespace std; int max_val(int arr[],int len) {     int t[len+1]={0};     for(int i=0;i&lt;=len;i++)     {         for(int j=1;j&lt;=i;j++)         {             t[i]=max(t[i],arr[j-1]+t[i-j]);         }     }     return t[len]; } int main() {     int n;     cin&gt;&gt;n;     int value[n];     for(int i=0;i&lt;n;i++)     {         cin&gt;&gt;value[i];     }     int max_len;     cin&gt;&gt;max_len;     cout&lt;&lt;max_val(value,max_len);     return 0; } 

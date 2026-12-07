@@ -1,0 +1,2 @@
+__code-examples__javascript__jq_count_outputs__?
+echo '[{&quot;username&quot;:&quot;user1&quot;},{&quot;username&quot;:&quot;user2&quot;}]' | jq '. | length' &gt; 2 

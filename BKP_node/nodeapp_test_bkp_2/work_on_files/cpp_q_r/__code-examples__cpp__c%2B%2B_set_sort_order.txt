@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_set_sort_order__?
+struct cmpStruct {   bool operator() (int const &amp; lhs, int const &amp; rhs) const   {     return lhs &gt; rhs;   } };  std::set&lt;int, cmpStruct &gt; myInverseSortedSet; 

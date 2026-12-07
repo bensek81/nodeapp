@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_onload_event__?
+$(document).ready(function () {   // Function code here. });
+// A $( document ).ready() block. $( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+jQuery offers several ways to attach a function that will run when the DOM is ready. All of the following syntaxes are equivalent:  $( handler ) $( document ).ready( handler ) $( &quot;document&quot; ).ready( handler ) $( &quot;img&quot; ).ready( handler ) $().ready( handler )

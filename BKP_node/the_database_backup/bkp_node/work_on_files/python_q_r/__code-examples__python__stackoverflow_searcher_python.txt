@@ -1,0 +1,2 @@
+__code-examples__python__stackoverflow_searcher_python__?
+def get_stackoverflow(query):     import urllib, urllib2, re, urlparse     params = urllib.urlencode({'q': query, 'sort': 'relevance'})     html = urllib2.urlopen(&quot;http://stackoverflow.com/search?%s&quot; % params).read()     links = re.findall(r'&lt;h3&gt;&lt;a href=&quot;([^&quot;]*)&quot; class=&quot;answer-title&quot;&gt;([^&lt;]*)&lt;/a&gt;&lt;/h3&gt;', html)     links = [(urlparse.urljoin('http://stackoverflow.com/', url), title) for url,title in links]      return links 

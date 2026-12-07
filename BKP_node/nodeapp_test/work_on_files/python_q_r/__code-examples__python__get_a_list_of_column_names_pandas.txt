@@ -1,0 +1,4 @@
+__code-examples__python__get_a_list_of_column_names_pandas__?
+lists = data.columns.to_list()
+# Basic syntax: your_dataframe.columns  # Note, if you want the column names as a list, just do: list(your_dataframe.columns)
+lst = data.columns.values     # data is dataframe

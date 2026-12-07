@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_find_foreign_key_references__?
+SELECT   TABLE_NAME,   COLUMN_NAME,   CONSTRAINT_NAME,   -- &lt;&lt;-- the one you want!    REFERENCED_TABLE_NAME,   REFERENCED_COLUMN_NAME FROM INFORMATION_SCHEMA.KEY_COLUMN_USAGE WHERE   REFERENCED_TABLE_NAME = 'My_Table';

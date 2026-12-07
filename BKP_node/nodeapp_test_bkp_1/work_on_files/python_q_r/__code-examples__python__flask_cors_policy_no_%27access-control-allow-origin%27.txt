@@ -1,0 +1,2 @@
+__code-examples__python__flask_cors_policy_no_%27access-control-allow-origin%27__?
+# initialization app = Flask(__name__) app.config['SECRET_KEY'] = 'the quick brown fox jumps over the lazy   dog' app.config['CORS_HEADERS'] = 'Content-Type'  cors = CORS(app, resources={r&quot;/foo&quot;: {&quot;origins&quot;: &quot;http://localhost:port&quot;}})  @app.route('/foo', methods=['POST']) @cross_origin(origin='localhost',headers=['Content- Type','Authorization']) def foo():     return request.json['inputVar']  if __name__ == '__main__':    app.run() 

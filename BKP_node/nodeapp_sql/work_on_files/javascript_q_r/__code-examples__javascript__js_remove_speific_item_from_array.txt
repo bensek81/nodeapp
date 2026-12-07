@@ -1,0 +1,2 @@
+__code-examples__javascript__js_remove_speific_item_from_array__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;];  var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index  //remove car from the colors array  colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]

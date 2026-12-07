@@ -1,0 +1,2 @@
+__code-examples__php__laravel_collection_shuffle__?
+$collection = collect([1, 2, 3, 4, 5]);  $shuffled = $collection-&gt;shuffle();  $shuffled-&gt;all();  // [3, 2, 5, 1, 4] - (generated randomly)

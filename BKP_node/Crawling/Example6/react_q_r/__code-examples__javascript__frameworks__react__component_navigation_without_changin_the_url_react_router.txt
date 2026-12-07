@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__component_navigation_without_changin_the_url_react_router__?
+const memoryHistory = createMemoryHistory(options);
+
+// In your Router configuration
+<Router history={memoryHistory} routes={routes} />__code-examples__javascript__frameworks__react__component_navigation_without_changin_the_url_react_router__?
+const memoryHistory = createMemoryHistory(options);
+
+// In your Router configuration
+<Router history={memoryHistory} routes={routes} />

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_storage_hard_link__?
+php artisan storage:link
+$attachment = TicketAttachment::find($id); $headers = [     'Content-Type'        =&gt; 'application/jpeg',     'Content-Disposition' =&gt; 'attachment; filename=&quot;'. $attachment-&gt;name .'&quot;', ]; return \Response::make(Storage::disk('s3')-&gt;get($attachment-&gt;url), 200, $headers);

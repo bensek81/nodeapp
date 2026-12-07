@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__node_js_reuire_json_shows_onject__?
+var readJson = (path, cb) => {
+  fs.readFile(require.resolve(path), (err, data) => {
+    if (err)
+      cb(err)
+    else
+      cb(null, JSON.parse(data))
+  })
+}

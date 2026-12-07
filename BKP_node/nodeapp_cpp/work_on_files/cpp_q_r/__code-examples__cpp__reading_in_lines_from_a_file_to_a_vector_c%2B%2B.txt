@@ -1,0 +1,2 @@
+__code-examples__cpp__reading_in_lines_from_a_file_to_a_vector_c%2B%2B__?
+std::string str; // Read the next line from File untill it reaches the end. while (std::getline(in, str)) {     // Line contains string of length &gt; 0 then save it in vector     if(str.size() &gt; 0)         vecOfStrs.push_back(str); }

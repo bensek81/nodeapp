@@ -1,0 +1,3 @@
+__code-examples__html__isset_else_laravel__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; 	&lt;head&gt; 		&lt;title&gt; 		&lt;/title&gt; 	&lt;/head&gt;   	   	&lt;body&gt;         @isset($user)             &lt;p&gt; user variable is define.&lt;/p&gt;         @endisset          @isset($status)             &lt;p&gt; status variable define.&lt;/p&gt;         @endisset          @if(isset($admin))             &lt;p&gt; admin variable is define.&lt;/p&gt;         @else             &lt;p&gt; admin variable is not define.&lt;/p&gt;         @endif   	&lt;/body&gt; &lt;/html&gt;
+//In Controller public function returnView() {     return View::make('view')-&gt;with('param',$param); }  //In View @isset($param)

@@ -1,0 +1,5 @@
+__code-examples__html__how_to_add_site_logo_in_wordpress__?
+add_theme_support( 'custom-logo' ); 
+if ( function_exists( 'the_custom_logo' ) ) { &nbsp;the_custom_logo(); } 
+/*LOGIN CODE*/ function add_login_logo() { ?&gt;        &lt;style type=&quot;text/css&quot;&gt;       #login-designer-logo, body.login #login h1 a {     background-image: url(&lt;?php echo get_home_url()?&gt;/wp-content/uploads/2021/07/Logo-Water-Tree.png) !important; }    &lt;/style&gt; &lt;?php } add_action( 'login_enqueue_scripts', 'add_login_logo' );
+function themename_custom_logo_setup() { &nbsp;$defaults = array( &nbsp;'height'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =&gt; 100, &nbsp;'width'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =&gt; 400, &nbsp;'flex-height' =&gt; true, &nbsp;'flex-width'&nbsp; =&gt; true, &nbsp;'header-text' =&gt; array( 'site-title', 'site-description' ), &nbsp;); &nbsp;add_theme_support( 'custom-logo', $defaults ); } add_action( 'after_setup_theme', 'themename_custom_logo_setup' ); 

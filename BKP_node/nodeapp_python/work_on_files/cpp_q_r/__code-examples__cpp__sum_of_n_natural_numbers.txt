@@ -1,0 +1,6 @@
+__code-examples__cpp__sum_of_n_natural_numbers__?
+# Sum of natural numbers up to num  num = 16  if num &lt; 0:    print(&quot;Enter a positive number&quot;) else:    sum = 0    # use while loop to iterate until zero    while(num &gt; 0):        sum += num        num -= 1    print(&quot;The sum is&quot;, sum) 
+Sum of n integers 1 + 2 + 3 + ... + n = n * (n + 1) / 2
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	int sum=0; 	cin&gt;&gt;n; 	for(int i=1;i&lt;=n;i++) 	{ 		sum+=i; 	} 		cout&lt;&lt;sum&lt;&lt;&quot; &quot;; 	cout&lt;&lt;endl; 	return 0; }
+Sum of the First n Natural Numbers. We prove the formula 1+ 2+ ... + n = n(n+1) / 2, for n a natural number
+int addNumbers(int n) {     int count, sum = 0;      for(count=1; count &lt;= n; count++)     {         sum = sum + count;     }        return sum; }

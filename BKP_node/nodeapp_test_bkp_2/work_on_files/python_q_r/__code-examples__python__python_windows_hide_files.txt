@@ -1,0 +1,2 @@
+__code-examples__python__python_windows_hide_files__?
+import win32con, win32api file = 'myfile.txt' # can be any extension win32api.SetFileAttributes(file,win32con.FILE_ATTRIBUTE_HIDDEN) 

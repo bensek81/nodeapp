@@ -1,0 +1,2 @@
+__code-examples__java__java_8_string_to_localdate__?
+package com.mkyong.date;  import java.time.LocalDate;  public class JavaDateExample1 {      public static void main(String[] args) {          String date = &quot;2016-08-16&quot;;          //default, ISO_LOCAL_DATE         LocalDate localDate = LocalDate.parse(date);          System.out.println(localDate);      } } Copy

@@ -1,0 +1,4 @@
+__code-examples__sql__postgresql_dump_and_restore_db__?
+psql -U postgres -h localhost -p 5432 -f data_dump.sql
+psql -d database_name -f backup.sql
+#To dump a database called mydb into a SQL-script file: pg_dump mydb &gt; db.sql  #To reload such a script into a (freshly created) database named newdb: psql -d newdb -f db.sql

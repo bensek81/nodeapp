@@ -1,0 +1,4 @@
+__code-examples__javascript__convert_binary_to_decimal_javascript__?
+var digit = parseInt(binary, 2);
+let binary = 0001 parseInt(binary, 2) // returns 1
+const binaryArrayToNumber = arr =&gt; {     let len = arr.length     let pow = []     let decimal = []     for(let i = 0; i &lt;= len - 1; i++){         pow.unshift(i)     }     arr.forEach((x,index) =&gt; {         decimal.push(x*2**pow[index])     })     let toDecimal = decimal.reduce((acc, curr) =&gt; acc + curr, 0)     return toDecimal }; console.log(binaryArrayToNumber([1, 0, 1, 1]))

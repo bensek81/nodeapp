@@ -1,0 +1,2 @@
+__code-examples__javascript__play_an_audio_at_a_specific_volume_in_javascript__?
+var music = new audio({     loop: true,     volume: 1,     src: ['music.mp3'] })  //or   var music = new Audio('music.mp3'); music.loop = true; music.volume = 0.2;

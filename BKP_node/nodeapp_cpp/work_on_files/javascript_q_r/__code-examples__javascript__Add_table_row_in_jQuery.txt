@@ -1,0 +1,4 @@
+__code-examples__javascript__Add_table_row_in_jQuery__?
+$('#myTable tr:last').after('&lt;tr&gt;...&lt;/tr&gt;&lt;tr&gt;...&lt;/tr&gt;');  //OR  $('#myTable &gt; tbody:last-child').append('&lt;tr&gt;...&lt;/tr&gt;&lt;tr&gt;...&lt;/tr&gt;');
+$('#myTable tr:last').after('&lt;tr&gt;...&lt;/tr&gt;');
+$('#someTableID tr:last').after('&lt;tr&gt;&lt;td&gt;Some data here&lt;/td&gt;&lt;/tr&gt;');

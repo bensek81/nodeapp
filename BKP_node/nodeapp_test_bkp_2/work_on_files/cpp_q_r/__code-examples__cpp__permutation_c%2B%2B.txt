@@ -1,0 +1,2 @@
+__code-examples__cpp__permutation_c%2B%2B__?
+bool next_permutation(BidirectionalIterator first, BidirectionalIterator last); bool prev_permutation(BidirectionalIterator first, BidirectionalIterator last);  //Example:  int a[]={1,2,3,4};  do { 	for(auto&amp; i : a) cout&lt;&lt;i&lt;&lt;&quot; &quot;; 	cout&lt;&lt;endl;  } while (next_permutation(a,a+4));

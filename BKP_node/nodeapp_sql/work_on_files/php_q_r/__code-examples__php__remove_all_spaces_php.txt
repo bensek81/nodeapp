@@ -1,0 +1,6 @@
+__code-examples__php__remove_all_spaces_php__?
+&lt;?php $stripped = str_replace(' ', '', &quot;10 1000 0000 000&quot;); echo $stripped;
+$string = preg_replace('/\s+/', '', $string);
+$string = &quot;this is my     string&quot; $string = preg_replace('/\s+/', '', $string); 
+phpCopy&lt;?php  $searchString = &quot; &quot;; $replaceString = &quot;&quot;; $originalString = &quot;This is a programming tutorial&quot;;    $outputString = preg_replace('/\s+/', '', $originalString);  echo(&quot;The original string is: $originalString \n&quot;);   echo(&quot;The string without spaces is: $outputString \n&quot;);  ?&gt;  
+phpCopy&lt;?php  $searchString = &quot; &quot;; $replaceString = &quot;&quot;; $originalString = &quot;This is a programming tutorial&quot;;    $outputString = str_replace($searchString, $replaceString, $originalString);  echo(&quot;The original string is: $originalString \n&quot;);   echo(&quot;The string without spaces is: $outputString&quot;);     ?&gt;  

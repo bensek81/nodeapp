@@ -1,0 +1,4 @@
+__code-examples__javascript__uuid_react__?
+npm install uuid import { v4 as uuidv4 } from 'uuid'; 
+import React from 'react' import uuid from 'react-uuid'  const array = ['one', 'two', 'three']  export const LineItem = item =&gt; &lt;li key={uuid()}&gt;{item}&lt;/li&gt;  export const List = () =&gt; array.map(item =&gt; &lt;LineItem item={item} /&gt;) 
+function uuid() {    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {      var r = Math.random() * 16 | 0, v = c == 'x' ? r : (r &amp; 0x3 | 0x8);      return v.toString(16);    });  }    var userID=uuid();//something like: &quot;ec0c22fa-f909-48da-92cb-db17ecdb91c5&quot; 

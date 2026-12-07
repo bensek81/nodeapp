@@ -1,0 +1,3 @@
+__code-examples__sql__create_fulltext_index_mysql__?
+-- examble to create fulltext index on posts table on blog  CREATE FULLTEXT INDEX IF NOT EXISTS idx_title_body ON     posts(title, body);      SELECT     * FROM     posts WHERE     MATCH(title, body) AGAINST(&quot;search words&quot; IN BOOLEAN MODE);
+CREATE FULLTEXT INDEX IF NOT EXISTS idx_col1_col2 ON     tableName(col1, col2);      SELECT     * FROM     tableName WHERE     MATCH(col1, col2) AGAINST(&quot;search words&quot;);

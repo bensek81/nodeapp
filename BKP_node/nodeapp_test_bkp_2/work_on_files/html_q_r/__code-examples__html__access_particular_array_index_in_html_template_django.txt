@@ -1,0 +1,2 @@
+__code-examples__html__access_particular_array_index_in_html_template_django__?
+Remember that the dot notation in a Django template is used for four different notations in Python. In a template, foo.bar can mean any of:  foo[bar]       # dictionary lookup foo.bar        # attribute lookup foo.bar()      # method call foo[bar]       # list-index lookup

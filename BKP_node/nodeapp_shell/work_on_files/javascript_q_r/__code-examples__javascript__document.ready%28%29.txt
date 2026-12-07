@@ -1,0 +1,7 @@
+__code-examples__javascript__document.ready%28%29__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+$(function(){  	//jQuery code here  });
+// A document ready block with JQery. $( document ).ready(function() {     // we ready for fire action with JQery. });   // A document ready block with javascript. document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    // we ready for fire action with javascript. });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+$(document).ready(function(){   $(&quot;button&quot;).click(function(){     $(&quot;p&quot;).slideToggle();   }); });
+&lt;!doctype html&gt; &lt;html&gt; &lt;head&gt; &lt;/head&gt; &lt;body&gt; Your HTML here  &lt;script&gt; // self executing function here (function() {    // your page initialization code here    // the DOM will be available here  })(); &lt;/script&gt; &lt;/body&gt; &lt;/html&gt; 

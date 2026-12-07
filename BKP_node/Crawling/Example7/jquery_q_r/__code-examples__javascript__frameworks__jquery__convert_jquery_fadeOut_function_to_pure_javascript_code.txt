@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__convert_jquery_fadeOut_function_to_pure_javascript_code__?
+//javascript
+el.classList.add('hide');
+el.classList.remove('show');
+
+//css
+.show {
+  opacity: 1;
+}
+.hide {
+  opacity: 0;
+  transition: opacity 400ms;
+}

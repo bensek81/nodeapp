@@ -1,0 +1,7 @@
+__code-examples__javascript__Javascript_get_last_item_in_array__?
+var foods = [&quot;kiwi&quot;,&quot;apple&quot;,&quot;banana&quot;]; var banana = foods[foods.length - 1]; // Getting last element
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; var green = colors[colors.length - 1];//get last item in the array
+let arr = ['a', 'b', 'c'] arr.slice(-1)[0] // returns last element in an array
+// Method - 1 ([] operator) const arr = [5, 3, 2, 7, 8]; const last = arr[arr.length - 1]; console.log(last); /*     Output: 8 */  // Method - 2 (Destructuring Assignment) const arr = [5, 3, 2, 7, 8];  const [last] = arr.slice(-1); console.log(last); /*     Output: 8 */  // Method - 3 (Array.prototype.pop()) const arr = [5, 3, 2, 7, 8];  const last = arr.slice(-1).pop(); console.log(last); /*     Output: 8 */  // Method - 4 (Underscore/Lodash Library) const _ = require(&quot;underscore&quot;);  const arr = [5, 3, 2, 7, 8]; const last = _.last(arr); console.log(last); /*     Output: 8 */
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  var green = colors[colors.length - 1]; //get last item in the array  
+var array =[1,2,3,4]; var last= array[array.length-1];

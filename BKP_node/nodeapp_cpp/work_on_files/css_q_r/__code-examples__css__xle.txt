@@ -1,0 +1,8 @@
+__code-examples__css__xle__?
+joined,&quot;&lt;=&quot;&amp;end // greater than or equal to start
+age,&quot;&lt;=&quot;&amp;RIGHT(G8,LEN(G8)-FIND(&quot;-&quot;,G8)) // high
+=COUNTIFS(joined,&quot;&gt;=&quot;&amp;start,joined,&quot;&lt;=&quot;&amp;end)
+age, &quot;&gt;=&quot;&amp;LEFT(G8,FIND(&quot;-&quot;,G8)-1) // low
+joined,&quot;&gt;=&quot;&amp;start // greater than or equal to start
+age,&quot;&gt;=0&quot;
+=COUNTIFS(joined,&quot;&gt;=&quot;&amp;start,joined,&quot;&lt;=&quot;&amp;end, age,&quot;&gt;=&quot;&amp;LEFT(G8,FIND(&quot;-&quot;,G8)-1), age,&quot;&lt;=&quot;&amp;RIGHT(G8,LEN(G8)-FIND(&quot;-&quot;,G8)))

@@ -1,0 +1,5 @@
+__code-examples__sql__can%27t_connect_to_local_mysql_server_through_socket_%27%2Ftmp%2Fmysql.sock%27_%282%29__?
+Try to start the MySQL server: mysql.server start
+# Remove mysql sudo apt-get remove --purge mysql\*  #update repositories sudo apt update  # Reinstall it sudo apt install mysql-server mysql-client  # Test if it runs sudo mysql  # You can install also thes pachages. Optionnaly sudo apt install php  #mesabo youbeyou
+ln -s /private/var/mysql/mysql.sock /tmp/mysql.sock 
+sudo /usr/local/mysql/support-files/mysql.server start  

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_createcipheriv_invalid_key_length__?
+let key = crypto.createHash('sha256').update(String(secret)).digest('base64').substr(0, 32);

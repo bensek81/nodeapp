@@ -1,0 +1,2 @@
+__code-examples__python__unlimited_keyword_arguments_python__?
+def calculate(n, **kwargs):   print(n + kwargs['add'])   print(n * kwargs['multiply'])   calculate(3, add=4, multiply=5)

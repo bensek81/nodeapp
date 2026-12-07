@@ -1,0 +1,2 @@
+__code-examples__java__Write_a_program_to_find_factorial_of_a_number_using_for_loop_in_java__?
+public class Main { public static void main(String[] args) { int num = 15; long factorial = 1; for(int i = 1; i &lt;= num; ++i) { factorial = factorial * i; } System.out.printf(&quot;Factorial of %d is&quot;, factorial); } }

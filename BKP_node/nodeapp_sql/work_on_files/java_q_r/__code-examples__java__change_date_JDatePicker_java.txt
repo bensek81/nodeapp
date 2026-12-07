@@ -1,0 +1,2 @@
+__code-examples__java__change_date_JDatePicker_java__?
+//I also had the same issue. But this solved my issue //set &quot;setSelected(true)&quot; after you set the date  jDatePanelImpl.getModel().setDate(getYear(utilDate),getMonth(utilDate),getDay(utilDate)); jDatePanelImpl.getModel().setSelected(true);

@@ -1,0 +1,4 @@
+__code-examples__shell__crispy_forms__?
+pip install django-crispy-forms 
+# In Settings INSTALLED_APPS = [ 	'crispy_forms', ]  # Very Bottom of Settings CRISPY_TEMPLATE_PACK = 'bootstrap4'  # Top of HTML page {% load crispy_forms_tags %}  # Apply styling to form {{ form | crispy }}
+Install latest stable version into your python environment using pip: pip install django-crispy-forms  Once installed add crispy_forms to your INSTALLED_APPS in settings.py: INSTALLED_APPS = (     ...     'crispy_forms', )

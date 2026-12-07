@@ -1,0 +1,2 @@
+__code-examples__sql__grant_read_only_privileges_postgres_user__?
+grant connect on database &quot;mydatabase&quot; to &quot;user&quot;; GRANT USAGE ON SCHEMA public TO &quot;user&quot;; GRANT SELECT ON ALL TABLES IN SCHEMA &quot;public&quot; TO &quot;user&quot;; ALTER DEFAULT PRIVILEGES IN SCHEMA &quot;public&quot;    GRANT SELECT ON TABLES TO &quot;user&quot;;

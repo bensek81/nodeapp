@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_format_numbers_with_commas__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+function formatMoney(n) {     return &quot;$ &quot; + (Math.round(n * 100) / 100).toLocaleString(); }  n = 2123000; // =&gt;2,123,000
+function numberWithCommas(x) {     return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, &quot;,&quot;); }
+var number = 3500;  console.log(new Intl.NumberFormat().format(number)); // &rarr; '3,500' if in US English locale 
+var number = 3500;  console.log(number.toLocaleString());
+x.toString().toLocaleString(); // x must be a number

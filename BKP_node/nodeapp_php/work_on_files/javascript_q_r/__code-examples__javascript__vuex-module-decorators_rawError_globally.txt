@@ -1,0 +1,3 @@
+__code-examples__javascript__vuex-module-decorators_rawError_globally__?
+import { config } from 'vuex-module-decorators' // Set rawError to true by default on all @Action decorators config.rawError = true
+// Inside namespaced module const namespacedState = this.context.rootState.namespaceName

@@ -1,0 +1,5 @@
+__code-examples__css__how_to_pass_html_number_to_css__?
+.c {color:  var(--c)} .m {margin: var(--m)}
+&lt;div id=&quot;div1&quot; class=&quot;divs&quot; style=&quot;--bg: #ff6; --pad: 1;&quot;&gt;div1&lt;/div&gt; &lt;div id=&quot;div2&quot; class=&quot;divs&quot; style=&quot;--bg: #f66; --pad: 2;&quot;&gt;div2&lt;/div&gt;
+&lt;div class=&quot;c&quot; style=&quot;--c: blue&quot; &gt;Foo&lt;/div&gt; &lt;div class=&quot;m&quot; style=&quot;--m: 0 2em&quot;&gt;Bar&lt;/div&gt; &lt;div class=&quot;c&quot; style=&quot;--c: green&quot;&gt;Baz&lt;/div&gt;
+.divs {   background: var(--bg);   padding: calc(var(--pad)*5px); }

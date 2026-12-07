@@ -1,0 +1,2 @@
+__code-examples__java__method_hiding_in_java__?
+class Demo{    public static void demoMethod() {       System.out.println(&quot;method of super class&quot;);    } } public class Sample extends Demo {    public static void demoMethod() {       System.out.println(&quot;method of sub class&quot;);    }    public static void main(String args[] ) {       Sample.demoMethod();      Demo sm= new Sample();      sm.demoMethod();    } }

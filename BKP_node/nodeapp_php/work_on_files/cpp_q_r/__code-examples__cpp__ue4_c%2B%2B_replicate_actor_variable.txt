@@ -1,0 +1,3 @@
+__code-examples__cpp__ue4_c%2B%2B_replicate_actor_variable__?
+void AActor::GetLifetimeReplicatedProps( TArray&lt; FLifetimeProperty &gt; &amp; OutLifetimeProps ) const {     DOREPLIFETIME( AActor, Owner ); }
+class ENGINE_API AActor : public UObject {     UPROPERTY( replicated )     AActor * Owner; };

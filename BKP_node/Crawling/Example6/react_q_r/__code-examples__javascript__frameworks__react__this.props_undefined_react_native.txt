@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__this.props_undefined_react_native__?
+I think you're missing the following, try replacing your constructor:
+
+constructor(props) {
+    super(props);
+
+    console.log(this.props)
+}

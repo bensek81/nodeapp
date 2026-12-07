@@ -1,0 +1,2 @@
+__code-examples__python__how_to_detect_color_collision_in_pygame__?
+WITHOUT ALPHA VALUE  color = (0,0,0) while True:     color = pygame.Surface.get_at((x,y))[:3]     if color = (#certain value)         #do something          WITH ALPHA VALUE color = (0,0,0,0) while True:     color = pygame.surface.get_at((x,y))     if color = (#certain value)         #do somthing

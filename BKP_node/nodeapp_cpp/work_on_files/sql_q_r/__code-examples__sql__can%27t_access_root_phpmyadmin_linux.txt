@@ -1,0 +1,2 @@
+__code-examples__sql__can%27t_access_root_phpmyadmin_linux__?
+CREATE USER 'admin22'@'localhost' IDENTIFIED BY '&lt;New-Password-Here&gt;'; GRANT ALL PRIVILEGES ON *.* TO 'admin22'@'localhost' WITH GRANT OPTION; FLUSH PRIVILEGES; 

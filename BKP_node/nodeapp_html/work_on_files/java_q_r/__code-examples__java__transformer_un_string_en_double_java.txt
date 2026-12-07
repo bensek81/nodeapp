@@ -1,0 +1,7 @@
+__code-examples__java__transformer_un_string_en_double_java__?
+String s = &quot;10.1&quot;; Double d = Double.parseDouble(s);
+double d = Double.parseDouble(aString);
+String text = &quot;12.34&quot;; // example String double value = Double.parseDouble(text);
+String number = &quot;123,321&quot;; double value = Double.parseDouble( number.replace(&quot;,&quot;,&quot;.&quot;) );
+String doubleAsString = &quot;23.23&quot;; BigDecimal price = new BigDecimal(doubleAsString); BigDecimal total = price.plus(anotherPrice);
+double total = Double.parseDouble(jlbTotal.getText()); double price = Double.parseDouble(jlbPrice.getText());

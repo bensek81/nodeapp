@@ -1,0 +1,7 @@
+__code-examples__php__how_to_make_controller_in_laravel__?
+php artisan make:controller MyController
+php artisan make:controller UserController
+php artisan make:controller ShowProfile
+Simple controller: php artisan make:controller nameOfController      Want to create controller in a folder? use it like this: php artisan make:controller NameOfFolder/nameOfController      Resource Controller:This controller will create all CRUD methods php artisan make:controller nameOfController --resource
+//i want to create dashboard controller php artisan make:controller DashboardController // if i want to create resourse controller then php artisan make:controller Dashboardcontroller -r //and also with php artisan make:controller Dashboardcontroller --resource
+&lt;?php  namespace App\Http\Controllers;  use App\User; use App\Http\Controllers\Controller;  class UserController extends Controller {     /**      * Show the profile for the given user.      *      * @param  int  $id      * @return Response      */     public function show($id)     {         return view('user.profile', ['user' =&gt; User::findOrFail($id)]);     } }

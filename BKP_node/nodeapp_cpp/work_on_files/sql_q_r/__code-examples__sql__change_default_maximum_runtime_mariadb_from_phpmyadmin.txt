@@ -1,0 +1,2 @@
+__code-examples__sql__change_default_maximum_runtime_mariadb_from_phpmyadmin__?
+#Display value of max_connections show variables like &quot;max_connections&quot;; Variable_name   | Value ---------------------- max_connections | 120 #Change Value set global max_connections = 60000;

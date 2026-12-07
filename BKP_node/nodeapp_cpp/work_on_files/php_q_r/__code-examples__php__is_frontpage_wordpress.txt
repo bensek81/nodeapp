@@ -1,0 +1,2 @@
+__code-examples__php__is_frontpage_wordpress__?
+if ( is_front_page() ) :     get_header( 'front' ); else :     get_header(); endif;

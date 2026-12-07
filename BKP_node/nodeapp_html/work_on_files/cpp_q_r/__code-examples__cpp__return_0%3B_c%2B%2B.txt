@@ -1,0 +1,2 @@
+__code-examples__cpp__return_0%3B_c%2B%2B__?
+// This example gives a reason why you should use using namespace std #include &lt;iostream&gt; using namespace std; cout &lt;&lt; &quot;Hello &quot;&lt;&lt;endl; /* this one is shorter*/ // without the using namespace std you will need to use this std::cout &lt;&lt;&quot;Hello&quot;&lt;&lt;std::cout&lt;&lt;endl /* this one is longer  and it requires shorter amount of time */

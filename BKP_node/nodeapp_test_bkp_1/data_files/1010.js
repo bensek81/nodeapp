@@ -1,0 +1,36 @@
+1010
+
+Fri Oct 15 2021 11:21:34 GMT+0100 (GMT+01:00)
+
+js numbers tostring
+
+< !DOCTYPE html >
+    <
+    html >
+    <
+    body >
+
+    <
+    h2 > JavaScript Numbers < /h2>
+
+    <
+    p > The toString() method can output numbers from base 2 to 36: < /p>
+
+    <
+    p id = "demo" > < /p>
+
+    <
+    script >
+    let myNumber = 32;
+document.getElementById("demo").innerHTML =
+    "32 = " + "<br>" +
+    " Decimal " + myNumber.toString(10) + "<br>" +
+    " Hexadecimal " + myNumber.toString(16) + "<br>" +
+    " Octal " + myNumber.toString(8) + "<br>" +
+    " Binary " + myNumber.toString(2); <
+/script>
+
+<
+/body> <
+/html>
+

@@ -1,0 +1,2 @@
+__code-examples__cpp__what_does_tilde_mean_in_c%2B%2B__?
+// ~ AKA a tilde is used to create destructors in classes.   class Entity{   public:    	~Destructor();   	//This is a destructor, which destroys instances and can free up memory. };  //Source for answer: // https://stackoverflow.com/questions/1395506/in-c-what-does-a-tilde-before-a-function-name-signify  //Other Sources: // https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_74/rzarg/cplr380.htm

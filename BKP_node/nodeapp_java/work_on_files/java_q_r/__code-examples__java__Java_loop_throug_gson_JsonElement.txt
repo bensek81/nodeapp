@@ -1,0 +1,2 @@
+__code-examples__java__Java_loop_throug_gson_JsonElement__?
+final JsonObject jsonObject = GSON.toJsonTree(&lt;Object&gt;).getAsJsonObject(); for(Map.Entry&lt;String, JsonElement&gt; entry : jsonObject.entrySet()) {     System.out.println(&quot;Key = &quot; + entry.getKey() + &quot; Value = &quot; + entry.getValue() ); }

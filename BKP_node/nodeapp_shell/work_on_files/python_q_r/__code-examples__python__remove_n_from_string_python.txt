@@ -1,0 +1,6 @@
+__code-examples__python__remove_n_from_string_python__?
+line = line.strip('\n') line = line.strip('\t')
+a_string = a_string.rstrip(&quot;\n&quot;)
+mylist = [] # Assuming that you have loaded data into a lines variable.  for line in lines:     mylist.append(line.strip().split('\t')
+# Remove all line breaks from a long string of text  mystr = 'hello world, how do i enter line breaks?' &gt;&gt;&gt; mystr.replace(' ', '') 'helloworld,howdoienterlinebreaks?'  # You can also replace more then one thing for example: mystring = mystring.replace('\n', ' ').replace('\r', '') 
+example_string = &quot;Hello there&quot;  def remove_chars(n, string):     list_of_chars_in_string = [char for char in string]           for num in range(n):         list_of_chars_in_string.pop() # Removes last n characters in string          new_string = ''.join(list_of_chars_in_string)     return new_string

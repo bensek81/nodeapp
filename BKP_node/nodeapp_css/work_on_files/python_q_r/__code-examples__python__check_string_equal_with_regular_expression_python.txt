@@ -1,0 +1,2 @@
+__code-examples__python__check_string_equal_with_regular_expression_python__?
+import re pattern = re.compile(&quot;^([A-Z][0-9]+)+$&quot;) pattern.match(string)

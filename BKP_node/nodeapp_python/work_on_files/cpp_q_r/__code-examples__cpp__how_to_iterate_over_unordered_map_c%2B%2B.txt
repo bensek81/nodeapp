@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_iterate_over_unordered_map_c%2B%2B__?
+for(auto it : umap){   cout&lt;&lt; it-&gt;first &lt;&lt; &quot; &quot; &lt;&lt; it-&gt;second &lt;&lt; endl; }  /* umap = [ 	{1 , &quot;Hello&quot;},     {2 , &quot;world&quot;} ] */   /*  Output :  1 Hello  2 World */

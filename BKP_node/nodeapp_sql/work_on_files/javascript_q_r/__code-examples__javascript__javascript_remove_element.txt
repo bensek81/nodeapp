@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_remove_element__?
+//removing element by ID  var element = document.getElementById(&quot;myElementID&quot;);      element.parentNode.removeChild(element);
+var div = document.getElementById('div-01'); div.remove();
+//remove a dom element var element = document.getElementById(&quot;someId&quot;); 	element.parentNode.removeChild(element);  //remove element from array var colors=[&quot;red&quot;,&quot;green&quot;,&quot;blue&quot;,&quot;yellow&quot;]; var blue=colors.splice(2, 1);//first arg is array index to remove //colors is now [&quot;red&quot;,&quot;green&quot;,&quot;yellow&quot;] 
+const labelEmail = document.getElementById('label-email'); labelEmail.remove();
+Removing an element is much easier, as it only requires the element's ID. 1. function removeElement(elementId) { 2. // Removes an element from the document. 3. var element = document. getElementById(elementId); 4. element. parentNode. removeChild(element); 5. }  Example: &lt;h1&gt;The remove() Method&lt;/h1&gt;  &lt;p&gt;The remove() method removes the element from the DOM.&lt;/p&gt;  &lt;p id=&quot;demo&quot;&gt;Click the button, and this paragraph will be removed from the DOM.&lt;/p&gt;  &lt;button onclick=&quot;myFunction()&quot;&gt;Remove paragraph&lt;/button&gt;  &lt;script&gt; function myFunction() {   var myobj = document.getElementById(&quot;demo&quot;);   myobj.remove(); } &lt;/script&gt;
+const node = document.getElementById(&quot;node&quot;); node.parentNode.removeChild(node);

@@ -1,0 +1,2 @@
+__code-examples__python__find_all_nan_columns_pandas__?
+nan_cols = [i for i in df.columns if df[i].isnull().any()] print(&quot;No. of columns containing null values&quot;) print(len(df.columns[df.isna().any()]))  print(&quot;No. of columns not containing null values&quot;) print(len(df.columns[df.notna().all()]))  print(&quot;Total no. of columns in the dataframe&quot;) print(len(df.columns))

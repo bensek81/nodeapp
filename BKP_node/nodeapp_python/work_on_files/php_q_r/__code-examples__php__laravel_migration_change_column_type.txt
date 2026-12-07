@@ -1,0 +1,7 @@
+__code-examples__php__laravel_migration_change_column_type__?
+Schema::table('users', function (Blueprint $table) {     $table-&gt;renameColumn('from', 'to'); });
+Schema::table('users', function ($table) {     $table-&gt;string('name', 50)-&gt;change(); }); We could also modify a column to be nullable:  Schema::table('users', function ($table) {     $table-&gt;string('name', 50)-&gt;nullable()-&gt;change(); });
+public function up() {     Schema::table('sometable', function (Blueprint $table) {         $table-&gt;text('text')-&gt;change();     }); }
+php artisan make:migration add_votes_to_users_table --table=users  php artisan make:migration create_users_table --create=users
+Schema::table('users', function ($table) {     $table-&gt;string('email')-&gt;after('id')-&gt;nullable(); });
+$table-&gt;bigInteger('votes');

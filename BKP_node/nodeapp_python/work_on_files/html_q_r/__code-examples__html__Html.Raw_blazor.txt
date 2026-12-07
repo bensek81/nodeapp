@@ -1,0 +1,2 @@
+__code-examples__html__Html.Raw_blazor__?
+@((MarkupString)myMarkup)  @functions {     string myMarkup = &quot;&lt;p class='markup'&gt;This is a &lt;em&gt;markup string&lt;/em&gt;.&lt;/p&gt;&quot;; } 

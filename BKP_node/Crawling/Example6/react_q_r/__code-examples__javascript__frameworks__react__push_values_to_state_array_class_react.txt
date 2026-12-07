@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__push_values_to_state_array_class_react__?
+setArray(oldArray => [...oldArray,newValue] );
+__code-examples__javascript__frameworks__react__push_values_to_state_array_class_react__?
+how to add array data on state react
+this.setState({ myArray: [...this.state.myArray, 'new value'] }) //simple value
+this.setState({ myArray: [...this.state.myArray, ...[1,2,3] ] }) //another array__code-examples__javascript__frameworks__react__push_values_to_state_array_class_react__?
+this.setState(prevState => ({
+  arrayvar: [...prevState.arrayvar, newelement]
+}))

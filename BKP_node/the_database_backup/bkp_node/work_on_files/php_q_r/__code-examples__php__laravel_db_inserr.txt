@@ -1,0 +1,6 @@
+__code-examples__php__laravel_db_inserr__?
+DB::table('users')-&gt;insert([     'email' =&gt; 'kayla@example.com',     'votes' =&gt; 0 ]);
+$id = DB::table('users')-&gt;insertGetId(     ['email' =&gt; 'john@example.com', 'votes' =&gt; 0] );
+DB::select('SELECT * FROM users WHERE name = ?', array(Input::get('name'))); 
+DB::table('users')-&gt;insert([     ['email' =&gt; 'picard@example.com', 'votes' =&gt; 0],     ['email' =&gt; 'janeway@example.com', 'votes' =&gt; 0], ]);
+DB::table('users')-&gt;insertOrIgnore([     ['id' =&gt; 1, 'email' =&gt; 'sisko@example.com'],     ['id' =&gt; 2, 'email' =&gt; 'archer@example.com'], ]);

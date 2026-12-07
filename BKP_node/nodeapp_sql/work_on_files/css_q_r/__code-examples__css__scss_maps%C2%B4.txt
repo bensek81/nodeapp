@@ -1,0 +1,2 @@
+__code-examples__css__scss_maps%C2%B4__?
+// define one $font-weights: (&quot;regular&quot;: 400, &quot;medium&quot;: 500, &quot;bold&quot;: 700)  // get value @debug map.get($font-weights, &quot;medium&quot;)  // 500 @debug map.get($font-weights, &quot;extra-bold&quot;)  // null      

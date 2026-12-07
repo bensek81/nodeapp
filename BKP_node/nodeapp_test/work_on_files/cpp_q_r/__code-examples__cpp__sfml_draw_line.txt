@@ -1,0 +1,2 @@
+__code-examples__cpp__sfml_draw_line__?
+sf::Vertex line[] = {     sf::Vertex(sf::Vector2f(10, 10)),     sf::Vertex(sf::Vector2f(150, 150)) };  window.draw(line, 2, sf::Lines);

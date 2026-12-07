@@ -1,0 +1,4 @@
+__code-examples__python__python_elapsed_time__?
+import time  start = time.time() print(&quot;hello&quot;) end = time.time() print(end - start)
+import time  start = time.time() print(&quot;hello&quot;) end = time.time() print(end - start) 
+import time t0= time.clock() print(&quot;Hello&quot;) t1 = time.clock() - t0 print(&quot;Time elapsed: &quot;, t1) # CPU seconds elapsed (floating point)

@@ -1,0 +1,4 @@
+__code-examples__php__make_a_forign_key_in_migrations_using_laravel_8__?
+$table-&gt;unsignedBigInteger('user_id'); $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users')-&gt;onDelete('cascade');
+$table-&gt;foreign('column_name')-&gt;references('id')-&gt;on('table_name')-&gt;onDelete('cascade');
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });

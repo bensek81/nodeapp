@@ -1,0 +1,7 @@
+__code-examples__cpp__reverse_a_vector_c%2B%2B__?
+#include &lt;bits/stdc++.h&gt; // Vector #include &lt;algorithm&gt;  // Reverse  using namespace std;  int main() {     vector&lt;int&gt; nums{4,1,2,1,2};      reverse(nums.begin(), nums.end());     return 0; } 
+#include &lt;iostream&gt; #include &lt;vector&gt; #include &lt;algorithm&gt; using namespace std; int main() { &nbsp; &nbsp;vector&lt;int&gt; v = { 10, 9, 8, 6, 7, 2, 5, 1 }; &nbsp; &nbsp;sort(v.begin(), v.end(), greater &lt;&gt;()); }
+//vector&lt;int&gt; A; reverse(A.begin(),A.end());
+    std::vector&lt;int&gt; v{1,2,3};     std::reverse(std::begin(v), std::end(v));
+vector&lt;int&gt; a = {1,2,3,4,5,6}; reverse(a.begin(), a.end());
+// Given the vector vector&lt;int&gt; a = { 1, 45, 54, 71, 76, 12 };  // Reverse the vector reverse(a.begin(), a.end());

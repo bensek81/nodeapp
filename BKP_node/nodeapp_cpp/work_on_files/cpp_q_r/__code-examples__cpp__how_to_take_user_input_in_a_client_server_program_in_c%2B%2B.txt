@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_take_user_input_in_a_client_server_program_in_c%2B%2B__?
+char sendbuf[BUFFER_SIZE]; fgets(sendbuf, sizeof(sendbuf), stdin); send(sock_cli, sendbuf, strlen(sendbuf),0); //Send out memset(sendbuf, 0, sizeof(sendbuf));

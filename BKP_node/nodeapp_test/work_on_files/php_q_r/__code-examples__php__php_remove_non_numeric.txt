@@ -1,0 +1,3 @@
+__code-examples__php__php_remove_non_numeric__?
+$res = preg_replace(&quot;/[^0-9]/&quot;, &quot;&quot;, &quot;Every 6 Months&quot; ); 
+$res = preg_replace(&quot;/[^a-zA-Z0-9\s]/&quot;, &quot;&quot;, $string);

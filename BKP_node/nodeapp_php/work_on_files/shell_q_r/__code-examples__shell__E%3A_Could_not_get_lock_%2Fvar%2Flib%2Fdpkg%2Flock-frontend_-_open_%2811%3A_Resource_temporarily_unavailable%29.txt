@@ -1,0 +1,7 @@
+__code-examples__shell__E%3A_Could_not_get_lock_%2Fvar%2Flib%2Fdpkg%2Flock-frontend_-_open_%2811%3A_Resource_temporarily_unavailable%29__?
+Method 1 ps aux | grep -i apt sudo kill -9 &lt;process_id&gt;  Method 2  sudo lsof /var/lib/dpkg/lock sudo lsof /var/lib/apt/lists/lock sudo lsof /var/cache/apt/archives/lock  sudo kill -9 &lt;process_id&gt;  sudo rm /var/lib/apt/lists/lock sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock  sudo dpkg --configure -a  sudo apt update  
+sudo killall apt-get
+sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock
+sudo rm /var/lib/apt/lists/lock sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock* 
+#You can delete the lock file with the following command. sudo rm /var/lib/apt/lists/lock #You may also need to delete the lock file in the cache directory sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock
+sudo rm /var/lib/apt/lists/locksudo rm /var/lib/apt/lists/lock-frontend

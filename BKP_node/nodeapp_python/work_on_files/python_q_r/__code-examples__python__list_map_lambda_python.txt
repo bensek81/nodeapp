@@ -1,0 +1,4 @@
+__code-examples__python__list_map_lambda_python__?
+li = [5, 7, 22, 97, 54, 62, 77, 23, 73, 61]   final_list = list(map(lambda x: x*2, li)) print(final_list)
+# Map function   nums1 = [2,3,5,6,76,4,3,2] sq = list(map(lambda a : a*a, nums1)) print(sq)
+#Reduce function  from functools import reduce list2 =[1,2,3,4,5] fins = reduce(lambda x,y:x+y, list2) print(fins)  #o/p : 15   # reduce similar to this concept list2 =[1,2,3,4,5] adds = 0 for i in list2:     adds+=i print(adds) 

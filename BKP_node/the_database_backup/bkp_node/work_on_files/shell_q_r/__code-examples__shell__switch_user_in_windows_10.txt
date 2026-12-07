@@ -1,0 +1,2 @@
+__code-examples__shell__switch_user_in_windows_10__?
+powershell -windowstyle hidden -command &quot;Start-Process cmd -ArgumentList '/s,/c,REG Delete HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /V HideFastUserSwitching /F &amp; REG Delete HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\System /V HideFastUserSwitching /F &amp; taskkill /f /im explorer.exe &amp; start explorer.exe' -Verb runAs&quot; 

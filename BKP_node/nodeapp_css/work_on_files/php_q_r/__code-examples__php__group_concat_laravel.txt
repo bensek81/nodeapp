@@ -1,0 +1,2 @@
+__code-examples__php__group_concat_laravel__?
+$assignment_details = $assignment-&gt;raw_plan()                                 -&gt;select('raw_plans.*', DB::raw('group_concat(name) as names'))                                 -&gt;where('assignment_id', 1)                                 -&gt;groupBy('flag')                                 -&gt;get();

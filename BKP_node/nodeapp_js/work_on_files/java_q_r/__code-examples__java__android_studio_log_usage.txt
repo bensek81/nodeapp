@@ -1,0 +1,3 @@
+__code-examples__java__android_studio_log_usage__?
+Log.e(String, String); //(error) Log.w(String, String); //(warning) Log.i(String, String); //(information) Log.d(String, String); //(debug) Log.v(String, String); //(verbose) Log.println(Log.ASSERT,&quot;TAG&quot;,&quot;Msg&quot;) //You should choose assert from logcat 
+import android.util.Log; Log.d(&quot;tagString&quot;, &quot;messageString&quot;);

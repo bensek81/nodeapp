@@ -1,0 +1,2 @@
+__code-examples__cpp__min_function_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;algorithm&gt; using namespace std; int main() {     int a = 5;     int b = 7;     cout &lt;&lt; std::min(a, b) &lt;&lt; &quot;\n&quot;;        // Returns the first one if both the numbers     // are same     cout &lt;&lt; std::min(7, 7);        return 0; }

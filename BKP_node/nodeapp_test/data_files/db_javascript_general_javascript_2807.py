@@ -1,0 +1,12 @@
+==============================
+ jquery append text to div  
+==============================
+$( "#divId" ).append( "<p>Test</p>" );
+$('#someParent').append('<div>I am new here</div>');    
+$("p").append(" <b>Appended text</b>.");
+$( ".inner" ).append( "<p>Test</p>" );
+<!DOCTYPE html> <html> <head> <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> <script> $(document).ready(function(){   $("#btn1").click(function(){     $("p").append(" <b>Appended text</b>.");   });    $("#btn2").click(function(){     $("ol").append("<li>Appended item</li>");   }); }); </script> </head> <body>  <p>This is a paragraph.</p> <p>This is another paragraph.</p>  <ol>   <li>List item 1</li>   <li>List item 2</li>   <li>List item 3</li> </ol>  <button id="btn1">Append text</button> <button id="btn2">Append list items</button>  </body> </html>
+  
+==============================
+2807 at  Tue Oct 12 2021 13:30:53 GMT+0100 (GMT+01:00)
+==============================

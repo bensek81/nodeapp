@@ -1,0 +1,7 @@
+__code-examples__html__how_to_center_html__?
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+&lt;style&gt;   .el-parent {     display: flex;     align-items: center;		/* vertical align */     justify-content: center;	/* horizontal align */     text-align: center;			/* center align text */   } &lt;/style&gt;     
+body {   display:flex; flex-direction:column; justify-content:center;   min-height:100vh; }
+&lt;center&gt; 	&lt;p&gt;This is centered&lt;/p&gt; &lt;/center&gt;
+text-align: center;
+&lt;tag class=&quot;&quot; align='center'&gt;&lt;/tag&gt;

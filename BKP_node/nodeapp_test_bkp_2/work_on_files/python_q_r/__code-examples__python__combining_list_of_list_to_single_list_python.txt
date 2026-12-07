@@ -1,0 +1,4 @@
+__code-examples__python__combining_list_of_list_to_single_list_python__?
+import itertools a = [['a','b'], ['c']] print(list(itertools.chain.from_iterable(a))) 
+flat_list = [item for sublist in t for item in sublist]
+import itertools a = [['a','b'], ['c']] print(list(itertools.chain.from_iterable(a)))

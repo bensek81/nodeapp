@@ -1,0 +1,7 @@
+__code-examples__php__laravel_composer_update__?
+FIRST METHOD : =============== # uninstall the package composer global remove laravel/installer  # reinstall composer global require laravel/installer    SECOND METHOD :  ================    Just upgraded from Laravel 7 to 8, and running    composer global require &quot;laravel/installer:^4.0&quot;   did the trick for me (i.e., without removeing first)
+php composer.phar update
+composer global require &quot;laravel/installer:^4.0&quot; 
+use App\Models\Flight;  $flight = Flight::find(1);  $flight-&gt;name = 'Paris to London';  $flight-&gt;save();
+$flight = App\Models\Flight::find(1);  $flight-&gt;name = 'New Flight Name';  $flight-&gt;save();
+const CREATED_AT = 'creation_date'; const UPDATED_AT = 'last_update'; 

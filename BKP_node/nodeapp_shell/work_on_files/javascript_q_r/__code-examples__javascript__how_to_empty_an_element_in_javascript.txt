@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_empty_an_element_in_javascript__?
+//using javascript document.getElementById(elementID).innerHTML = &quot;&quot;;  //using JQuery $('#elementID').html('');
+function clearBox(elementID) {     document.getElementById(elementID).innerHTML = &quot;&quot;; } //seems like there is no built in funciton's but in jquery  $(element).empty();
+$(&quot;#yourDiv&quot;).html(&quot;&quot;); // jQuery

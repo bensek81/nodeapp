@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_url_shortener_in_python__?
+#How to make a URL Shortener in Python  ####You need to install &quot; pip install pyshorteners &quot; in the terminal / powershell  ## Code:  import pyshorteners link = input(&quot;Enter link :  &quot;) shortener = pyshorteners.Shortener() x=shortener.tinyurl.short(link) print(x)

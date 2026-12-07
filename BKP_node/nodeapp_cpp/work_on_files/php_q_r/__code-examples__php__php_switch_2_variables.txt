@@ -1,0 +1,4 @@
+__code-examples__php__php_switch_2_variables__?
+$age=20; switch ($age) { 	case 19:         echo &quot;Age is 18&quot;;         break;     case 20:         echo &quot;Age is 20&quot;;         break;     case 21:         echo &quot;Age is 21&quot;;         break; }
+switch ([$color, $size]) {     case ['blue', 'small']:         echo 'blue and small';     break;      case ['red', 'large'];         echo 'red and large';     break; }
+case 'car': case 'ferrari':     print(&quot;car or ferrari&quot;);     break;

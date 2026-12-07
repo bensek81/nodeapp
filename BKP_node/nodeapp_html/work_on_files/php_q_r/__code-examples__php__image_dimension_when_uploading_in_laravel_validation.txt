@@ -1,0 +1,2 @@
+__code-examples__php__image_dimension_when_uploading_in_laravel_validation__?
+$this-&gt;validate($request, [    'image' =&gt; 'required|image|mimes:jpeg,png,jpg,gif,svg|max:2048|dimensions:width=500,height=500',]);

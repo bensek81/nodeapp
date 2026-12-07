@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__uuid_v4_react__?
+npm install uuid
+import { v4 as uuidv4 } from 'uuid';
+__code-examples__javascript__frameworks__react__uuid_v4_react__?
+import React from 'react'
+import uuid from 'react-uuid'
+
+const array = ['one', 'two', 'three']
+
+export const LineItem = item => <li key={uuid()}>{item}</li>
+
+export const List = () => array.map(item => <LineItem item={item} />)

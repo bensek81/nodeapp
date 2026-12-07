@@ -1,0 +1,2 @@
+__code-examples__php__php_add_get_to_link__?
+$url .= $url.(parse_url($url, PHP_URL_QUERY) ? '&amp;' : '?').'category=action';

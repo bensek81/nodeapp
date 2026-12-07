@@ -1,0 +1,2 @@
+__code-examples__php__php_array_remove_value_if_exists__?
+&lt;?php $myArray = array ('Alan', 'Peter', 'Linus', 'Larry'); $pos = array_search('Linus', $myArray); echo 'Linus found at: '.$pos; // Remove from array unset($myArray[$pos]); print_r($myArray); ?&gt;

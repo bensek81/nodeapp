@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__get_selected_value_on_componentdidmount_reactjs__?
+let student = studentData.find(data => data.roll === 5);
+console.log(student); //Output: {"roll":5,"name":"Sagor","student_type":"normal"}__code-examples__javascript__frameworks__react__get_selected_value_on_componentdidmount_reactjs__?
+let studentData = [
+  {
+        "roll":5,
+        "name":"Sagor",
+        "student_type":"normal"
+  },
+  {
+        "roll":6,
+        "name":"Humayun Faridi",
+        "student_type":"excellent"
+  }
+]

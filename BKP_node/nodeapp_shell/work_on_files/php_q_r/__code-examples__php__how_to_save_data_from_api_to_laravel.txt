@@ -1,0 +1,2 @@
+__code-examples__php__how_to_save_data_from_api_to_laravel__?
+$res = $gallery-&gt;request('GET','https://www.instagram.com/explore/tags/MIZONEDanceBattle/?__a=1');     $data = json_decode($res-&gt;getBody()-&gt;getContents(), true);      $gallery = Gallery::firtsOrCreate([             'shortcode',             'thumbnail_src',         ], $data]); // add $data here     $gallery-&gt;save(); 

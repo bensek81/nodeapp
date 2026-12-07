@@ -1,0 +1,2 @@
+__code-examples__cpp__flutter_text_direction_auto__?
+import 'package:intl/intl.dart' as intl;  bool isRTL(String text) {     return intl.Bidi.detectRtlDirectionality(text); }

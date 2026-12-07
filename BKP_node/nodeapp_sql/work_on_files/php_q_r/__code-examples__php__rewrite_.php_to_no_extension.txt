@@ -1,0 +1,2 @@
+__code-examples__php__rewrite_.php_to_no_extension__?
+RewriteEngine On RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^([^\.]+)$ $1.php [NC,L] 

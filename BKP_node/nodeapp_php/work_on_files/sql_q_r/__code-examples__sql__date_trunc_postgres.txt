@@ -1,0 +1,4 @@
+__code-examples__sql__date_trunc_postgres__?
+SELECT * FROM table WHERE update_date &gt;= '2013-05-03'::date AND update_date &lt; ('2013-05-03'::date + '1 day'::interval);
+SELECT DATE_TRUNC('hour', TIMESTAMP '2017-03-17 02:09:30');
+select now() - INTERVAL '1 YEAR';

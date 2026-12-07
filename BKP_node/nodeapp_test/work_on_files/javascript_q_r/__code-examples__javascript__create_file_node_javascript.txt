@@ -1,0 +1,4 @@
+__code-examples__javascript__create_file_node_javascript__?
+fs.writeFile('&lt;fileName&gt;',&lt;contenet&gt;, callbackFunction) 
+var fs = require('fs');  fs.open('mynewfile2.txt', 'w', function (err,    file) { &nbsp; if (err) throw err; &nbsp; console.log('Saved!'); });
+  var imagePath = path.join('/images/logo.png', 'logo.png');    if (fs.statSync(imagePath)) {      var bitmap = fs.readFileSync(imagePath);      var bufferImage = new Buffer(bitmap);       Magic = mmm.Magic;      var magic = new Magic(mmm.MAGIC_MIME_TYPE);      magic.detectFile(imagePath, function(err, result) {           if (err) throw err;           datas = [{&quot;buffer&quot;: bufferImage, &quot;mimetype&quot;: result, &quot;originalname&quot;: path.basename(imagePath)}];           var JsonDatas= JSON.parse(JSON.stringify(datas));           log.notice(JsonDatas);      });  } 

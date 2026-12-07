@@ -1,0 +1,2 @@
+__code-examples__python__bind_keyboard_enter_key_to_a_function_using_tkinter__?
+ pythonCopyimport tkinter as tk  app = tk.Tk() app.geometry(&quot;200x100&quot;)  def callback(event):     label[&quot;text&quot;] = &quot;You pressed Enter&quot;  app.bind('&lt;Return&gt;', callback)  label = tk.Label(app, text=&quot;&quot;) label.pack()  app.mainloop()

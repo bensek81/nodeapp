@@ -1,0 +1,2 @@
+__code-examples__shell__ansible_become_method_sudo_example__?
+- name: Testing...   hosts: all   remote_user: david   become: true   become_method: sudo    tasks:     - name: Just want to install sqlite3 for example...       apt: name=sqlite3 state=present

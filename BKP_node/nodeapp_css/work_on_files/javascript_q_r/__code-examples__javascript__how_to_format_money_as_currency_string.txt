@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_format_money_as_currency_string__?
+(12345.67).toFixed(2).replace(/\d(?=(\d{3})+\.)/g, '$&amp;,');  // 12,345.67

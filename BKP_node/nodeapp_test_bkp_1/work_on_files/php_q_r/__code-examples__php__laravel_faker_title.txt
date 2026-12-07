@@ -1,0 +1,2 @@
+__code-examples__php__laravel_faker_title__?
+$faker = Faker\Factory::create();  $faker-&gt;name; // First and second name $faker-&gt;randomDigit; // A random number $faker-&gt;word; // A single word $faker-&gt;sentence; // A sentence $faker-&gt;unique()-&gt;word; // A single unique word $faker-&gt;text($maxNbChars = 300); // 300 character long text $faker-&gt;safeEmail; // An email address $faker-&gt;hexcolor; // Hex color

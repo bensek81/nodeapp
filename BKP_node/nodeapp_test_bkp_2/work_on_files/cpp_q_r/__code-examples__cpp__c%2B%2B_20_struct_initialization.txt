@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_20_struct_initialization__?
+#include &lt;iostream&gt; #include &lt;filesystem&gt;  struct hello_world {     const char* hello;     const char* world; };  int main ()  {     hello_world hw = {         .hello = &quot;hello, &quot;,         .world = &quot;world!&quot;     };      std::cout &lt;&lt; hw.hello &lt;&lt; hw.world &lt;&lt; std::endl;     return 0; }

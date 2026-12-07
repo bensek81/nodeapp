@@ -1,0 +1,7 @@
+__code-examples__java__array_java__?
+ int[] intArray = new int[]{ 1,2,3,4,5,6,7,8,9,10 };   // Declarando un array literal
+// array of 5 strings String[] arr = new String[5]  arr[0] = &quot;Happy&quot;; arr[1] = &quot;Birthday&quot;; arr[2] = &quot;To&quot;; // etc...
+int[] intArray = new int[]{ 1,2,3,4,5,6,7,8,9,10 }
+int intArray[];    //declaring array intArray = new int[20];  // allocating memory to array //OR int[] intArray = new int[20]; // combining both statements in one
+int[] array = new int[/*size*/]; // Works for double, char, etc.
+int[] intArray = new int[20]; String[] cars = {&quot;Volvo&quot;, &quot;BMW&quot;, &quot;Ford&quot;, &quot;Mazda&quot;};

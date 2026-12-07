@@ -1,0 +1,3 @@
+__code-examples__cpp__vector_length_c%2B%2B__?
+#include &lt;vector&gt;  int main () {     std::vector&lt;int&gt; v;     auto size = v.size(); }
+#include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myVector = { 666, 1337, 420 };      size_t size = myVector.size(); // 3      myVector.push_back(399); // Add 399 to the end of the vector      size = myVector.size(); // 4 }

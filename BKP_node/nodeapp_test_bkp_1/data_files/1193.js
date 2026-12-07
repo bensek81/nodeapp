@@ -1,0 +1,27 @@
+1193
+
+Fri Oct 15 2021 11:21:54 GMT+0100 (GMT+01:00)
+
+ java demo class car
+
+// Create a Main class
+public class Main {
+
+    // Create a fullThrottle() method
+    public void fullThrottle() {
+        System.out.println("The car is going as fast as it can!");
+    }
+
+    // Create a speed() method and add a parameter
+    public void speed(int maxSpeed) {
+        System.out.println("Max speed is: " + maxSpeed);
+    }
+
+    // Inside main, call the methods on the myCar object
+    public static void main(String[] args) {
+        Main myCar = new Main(); // Create a myCar object
+        myCar.fullThrottle(); // Call the fullThrottle() method
+        myCar.speed(200); // Call the speed() method
+    }
+}
+

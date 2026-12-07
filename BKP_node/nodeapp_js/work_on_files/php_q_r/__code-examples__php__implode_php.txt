@@ -1,0 +1,7 @@
+__code-examples__php__implode_php__?
+$array = array('banana', 'strawberry', 'apple'); comma_separated  = implode(&quot;,&quot;, $array); echo comma_separated; // banana,strawberry,apple
+$arr = array('Hello','World!','Beautiful','Day!'); echo implode(&quot; &quot;,$arr); // Outputs: 'Hello World! Beautiful Day!'
+$values = array_map('array_pop', $array); $imploded = implode(',', $values); 
+$arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot;,&quot;,$arr);
+$colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;); $colorsCSV= &quot;'&quot;.implode(&quot;','&quot;,$colors).&quot;'&quot;; //$colorsCSV: 'red','blue','green'
+$arr = ['Thor','Captain America','Iron Man']; echo implode(', ',$arr); // &quot;Thor, Captain America, Iron Man&quot;

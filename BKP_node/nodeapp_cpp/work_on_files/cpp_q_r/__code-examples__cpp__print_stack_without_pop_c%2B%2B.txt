@@ -1,0 +1,2 @@
+__code-examples__cpp__print_stack_without_pop_c%2B%2B__?
+  for (std::stack&lt;int&gt; dump = stack; !dump.empty(); dump.pop())         std::cout &lt;&lt; dump.top() &lt;&lt; '\n'; 

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__loop_through_api_response_in_react__?
+render() {
+    return (
+        <div>{this.renderData()}</div>
+    )
+}__code-examples__javascript__frameworks__react__loop_through_api_response_in_react__?
+renderData() {
+    if (!this.state.trails) {
+        return null;
+    } 
+    return this.state.trails.map(trail => <p>{trail.name}</p>);
+}

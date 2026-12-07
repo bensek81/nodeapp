@@ -1,0 +1,2 @@
+__code-examples__python__ranking_in_python__?
+def rank_giver(Numbers):     first = 0     second = 0     third = 0     for num in Numbers:         if num &gt; third:           third = num         if third &gt; second:             temp = second             second = third             third = temp         if second &gt; first:             temp = first             first = second                                                        second = temp                  return first,second,third  print(rank_giver([10, 20, 50, 99]))

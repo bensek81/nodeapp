@@ -1,0 +1,2 @@
+__code-examples__php__how_get_the_latest_arraye_value_in_laravel__?
+$languages = [   'JAVA',   'PHP',   'C++',   'C#',   'Python', ]; $totalElements = count($languages); echo $languages[$totalElements - 1]; 

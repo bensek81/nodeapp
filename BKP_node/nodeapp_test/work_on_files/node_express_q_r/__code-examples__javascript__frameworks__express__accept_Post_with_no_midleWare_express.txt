@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__express__accept_Post_with_no_midleWare_express__?
+const express=require('express');
+const app=express();
+//accept Post with no midleWare express
+app.post("/register/",function(req,res){
+    var bodyStr = '';
+    req.on("data",function(chunk){
+        bodyStr += chunk.toString();
+    });
+    req.on("end",function(){
+        res.send(bodyStr);
+    });
+
+});

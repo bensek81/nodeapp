@@ -1,0 +1,3 @@
+__code-examples__sql__df_to_sql_pandas_sql_achemy__?
+resultDf.to_sql('table_name', engine, schema=&quot;schema_name&quot;, if_exists=&quot;append&quot;, index=False)
+from sqlalchemy import create_engine engine = create_engine('sqlite://', echo=False) df.to_sql('users', con=engine) engine.execute(&quot;SELECT * FROM users&quot;).fetchall() 

@@ -1,0 +1,6 @@
+__code-examples__php__laravel_transactions__?
+DB::beginTransaction();  try {     DB::insert(...);     DB::insert(...);     DB::insert(...);      DB::commit();     // all good } catch (\Exception $e) {     DB::rollback();     // something went wrong }
+DB::beginTransaction();  try {     DB::insert(...);         DB::commit(); } catch (\Throwable $e) {     DB::rollback();     throw $e; }
+DB::beginTransaction(); try { /** Statement */   DB::commit(); }  catch (\Exception $e) { /** Statement if failed */ DB::rollback(); }
+DB::transaction(function() {       // }); 
+Start the transaction on the same connection your query will run on.

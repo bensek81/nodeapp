@@ -1,0 +1,7 @@
+__code-examples__javascript__how_to_update_node_js_version__?
+sudo npm install npm@latest -g
+//First, clear the npm cache: 	npm cache clean -f  //Install n, Node&rsquo;s version manager: 	npm install -g n      //With the n module installed, you can use it to: 	Install the latest stable version: n stable 	Install the latest release: n latest
+//check node version &gt;node -v // let's install a program called n that will let us easily switch  //between Node versions. &gt;npm install -g n //Upgrading to the latest stable version &gt;n stable  //Changing to a specific version &gt;n 10.16.0 
+In cmd,    where node   $ cd &quot;C:\Program Files\nodejs\node_modules\npm&quot;  $ npm install -g node-gyp@latest
+npm cache clean -f npm install -g n n stable
+nvm install v12.16.2

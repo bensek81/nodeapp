@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__if_react__?
+render () {
+  return (
+    <div>
+      {(() => {
+        if (someCase) {
+          return (
+            <div>someCase</div>
+          )
+        } else if (otherCase) {
+          return (
+            <div>otherCase</div>
+          )
+        } else {
+          return (
+            <div>catch all</div>
+          )
+        }
+      })()}
+    </div>
+  )
+}
+__code-examples__javascript__frameworks__react__if_react__?
+renderElement(){
+   if(this.state.value == 'news')
+      return <Text>data</Text>;
+   return null;
+}
+
+render() {
+    return (   
+        <View style={styles.container}>
+            { this.renderElement() }
+        </View>
+    )
+}__code-examples__javascript__frameworks__react__if_react__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    
+	</div>
+  );
+}__code-examples__javascript__frameworks__react__if_react__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    </div>
+  );
+}__code-examples__javascript__frameworks__react__if_react__?
+var loginButton;
+if (loggedIn) {
+  loginButton = <LogoutButton />;
+} else {
+  loginButton = <LoginButton />;
+}
+
+return (
+  <nav>
+    <Home />
+    {loginButton}
+  </nav>
+);
+__code-examples__javascript__frameworks__react__if_react__?
+if (isItemInCart) {
+        return prev.map(item =>
+          item.id === clickedItem.id
+            ? { ...item, amount: item.amount + 1 }
+            : item
+        );
+      }

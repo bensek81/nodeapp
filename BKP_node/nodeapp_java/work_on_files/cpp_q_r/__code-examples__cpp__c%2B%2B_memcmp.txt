@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_memcmp__?
+/* memcmp example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char buffer1[] = &quot;DWgaOtP12df0&quot;;   char buffer2[] = &quot;DWGAOTP12DF0&quot;;    int n;    n=memcmp ( buffer1, buffer2, sizeof(buffer1) );    if (n&gt;0) printf (&quot;'%s' is greater than '%s'.\n&quot;,buffer1,buffer2);   else if (n&lt;0) printf (&quot;'%s' is less than '%s'.\n&quot;,buffer1,buffer2);   else printf (&quot;'%s' is the same as '%s'.\n&quot;,buffer1,buffer2);    return 0; }

@@ -1,0 +1,2 @@
+__code-examples__python__factorial_of_a_number_using_recursion_in_python__?
+# Factorial of a number using recursion  def recur_factorial(n):    if n == 1:        return n    else:        return n*recur_factorial(n-1)  num = 7  # check if the number is negative if num &lt; 0:    print(&quot;Sorry, factorial does not exist for negative numbers&quot;) elif num == 0:    print(&quot;The factorial of 0 is 1&quot;) else:    print(&quot;The factorial of&quot;, num, &quot;is&quot;, recur_factorial(num)) 

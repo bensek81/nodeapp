@@ -1,0 +1,2 @@
+__code-examples__css__how_to_blur_the_background_image_in_html__?
+.bg-image {     /* The image used */     background-image: url(&quot;photographer.jpg&quot;);      /* Add the blur effect */     filter: blur(8px); 	-webkit-filter: blur(8px);  	height: 100%;     background-position: center; }

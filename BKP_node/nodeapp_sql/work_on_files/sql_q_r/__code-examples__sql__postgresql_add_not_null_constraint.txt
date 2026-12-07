@@ -1,0 +1,4 @@
+__code-examples__sql__postgresql_add_not_null_constraint__?
+ALTER TABLE table_name ALTER COLUMN column_name SET NOT NULL;
+alter table users alter column email set not null; 
+-- To change a column to NOT NULL: ALTER TABLE products ALTER COLUMN product_no SET NOT NULL;

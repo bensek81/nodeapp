@@ -1,0 +1,3 @@
+__code-examples__javascript__react_split_array_into_chunks__?
+const chunkSize = 10; const arr = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]; const groups = arr.map((e, i) =&gt; {       return i % chunkSize === 0 ? arr.slice(i, i + chunkSize) : null;  }).filter(e =&gt; { return e; }); console.log({arr, groups})
+function splitArrayIntoChunksOfLen(arr, len) {    var chunks = [], i = 0, n = arr.length;    while (i &lt; n) {      chunks.push(arr.slice(i, i += len));    }    return chunks;  }  var alphabet=['a','b','c','d','e','f'];  var alphabetPairs=splitArrayIntoChunksOfLen(alphabet,2); //split into chunks of two

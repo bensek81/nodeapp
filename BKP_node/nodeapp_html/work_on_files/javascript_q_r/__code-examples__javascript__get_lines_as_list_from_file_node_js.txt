@@ -1,0 +1,2 @@
+__code-examples__javascript__get_lines_as_list_from_file_node_js__?
+const fs = require('fs');  fs.readFile('file.txt', function(err, data) {     if(err) throw err;      const arr = data.toString().replace(/\r\n/g,'\n').split('\n');      for(let i of arr) {         console.log(i);     } }); 

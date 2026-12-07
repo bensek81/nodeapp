@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_set_attribute_readonly__?
+// jQuery &lt; 1.9 $('#id').attr('readonly', true);  // jQuery &gt;= 1.9 $('#id').prop('readonly', true);
+$(input).attr('readonly', true);

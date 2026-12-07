@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_install_mongodb_macos__?
+// setup  brew tap mongodb/brew  brew tap | grep mongodb  brew install mongodb-community@4.4  // after setup run below command for start brew services start mongodb-community@4.2  =&gt; after that your service had start, u can start the service now  
+//Starts Mongdb server @ mongodb://127.0.0.1:27017/ brew services start mongodb-community@4.2  //Stops Mongdb server @ mongodb://127.0.0.1:27017/ brew services stop mongodb-community@4.2  //mongo mongo - starts the mongo client   
+brew tap mongodb/brew #step 1

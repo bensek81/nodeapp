@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_install_apache_mod_proxy__?
+sudo a2enmod proxy sudo a2enmod proxy_http  # Optional, load balancing features for multiple backend servers. sudo a2enmod proxy_balancer sudo a2enmod lbmethod_byrequests 

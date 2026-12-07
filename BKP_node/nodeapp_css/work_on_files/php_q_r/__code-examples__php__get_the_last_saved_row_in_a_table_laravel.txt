@@ -1,0 +1,2 @@
+__code-examples__php__get_the_last_saved_row_in_a_table_laravel__?
+$last = DB::table('items')-&gt;latest()-&gt;first();

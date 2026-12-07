@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_onsubmit_data_in_react_js__?
+render : function() {
+      return (
+        <form>
+          <input type="text" name="email" placeholder="Email" />
+          <input type="password" name="password" placeholder="Password" />
+          <button type="button" onClick={this.handleLogin}>Login</button>
+        </form>
+      );
+    },
+handleLogin: function() {
+   //How to access email and password here ?
+}

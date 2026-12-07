@@ -1,0 +1,7 @@
+__code-examples__html__how_to_make_a_button_link_in_html__?
+//To make button work like a tag do this: &lt;button type=&quot;button&quot; onclick=&quot;window.location.href='index.html'&quot;&gt;Go Back&lt;/button&gt;
+&lt;button&gt;&lt;a href='https://google.com' alt='Broken Link'&gt;This is a button&lt;/a&gt;&lt;/button&gt;
+&lt;a href=&quot;https://www.google.com&quot;&gt;   &lt;button&gt;Go to Google&lt;/button&gt; &lt;/a&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt;    &lt;head&gt;       &lt;title&gt;Title of the document&lt;/title&gt;    &lt;/head&gt;    &lt;body&gt;       &lt;form&gt;          &lt;input type=&quot;button&quot; onclick=&quot;window.location.href = 'https://www.w3docs.com';&quot; value=&quot;w3docs&quot;/&gt;       &lt;/form&gt;    &lt;/body&gt; &lt;/html&gt;
+&lt;input type=&quot;button&quot; onclick=&quot;location.href='https://google.com';&quot; value=&quot;Go to Google&quot; /&gt; 
+&lt;button &lt;button=&quot;&quot;&gt; &lt;a href=&quot;URL here&quot; &gt;text here &lt;/a&gt;&lt;/button&gt;

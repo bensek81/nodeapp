@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_delete_docker_containers__?
+docker rm $(docker ps -a -q)
+docker container rm $(docker container ls &ndash;aq) docker container stop $(docker container ls &ndash;aq) &amp;&amp; docker system prune &ndash;af &ndash;&ndash;volumes
+docker system prune -a 
+docker rmi $(docker images -q)
+docker system prune

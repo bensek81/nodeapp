@@ -1,0 +1,2 @@
+__code-examples__java__java_function_without_return__?
+//The Function type is declared as  interface Function&lt;T,R&gt; {   R apply(T t); } //And the Consumer type is declared as  interface Consumer&lt;T&gt; {    void accept(T t); } //Consumer is compatible with methods that receive //a T and return nothing (void).

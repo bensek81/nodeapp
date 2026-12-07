@@ -1,0 +1,2 @@
+__code-examples__sql__creation_d%27un_trigger_sql__?
+ CREATE OR REPLACE TRIGGER trigg_example  BEFORE INSERT OR UPDATE ON table_example  FOR EACH ROW  WHEN (new.no_line &gt; 0)  DECLARE      evol_exemple number;  BEGIN      evol_exemple := :new.exemple  - :old.exemple;      DBMS_OUTPUT.PUT_LINE('  evolution : ' || evol_exemple);  END;

@@ -1,0 +1,2 @@
+__code-examples__html__laravel_apache_config__?
+Options +FollowSymLinks RewriteEngine On  RewriteCond %{REQUEST_FILENAME} !-d RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^ index.php [L]

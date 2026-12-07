@@ -1,0 +1,5 @@
+__code-examples__python__python_print_file__?
+import sys  # only this print call will write in the file print(&quot;Hello Python!&quot;, file=open('output.txt','a'))  # not this one (std output) print(&quot;Not written&quot;)  # any further print will be done in the file sys.stdout = open('output.txt','wt') print(&quot;Hello Python!&quot;)
+with open('pagehead.section.htm','r') as f:     output = f.read()
+&gt;&gt;&gt; with open('workfile') as f: ...     read_data = f.read()  &gt;&gt;&gt; # We can check that the file has been automatically closed. &gt;&gt;&gt; f.closed True 
+#first arg is the name of the file #second arg notes that the file is open to write to it outputFile = open(&quot;fileName&quot;, &quot;w&quot;) #next line writes to the file outputFile.write(str) #remember to close opened files outputFile.close()

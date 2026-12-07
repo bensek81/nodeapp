@@ -1,0 +1,2 @@
+__code-examples__java__open_website_from_android_activity__?
+Intent intent = new Intent(Intent.ACTION_VIEW).setData(Uri.parse(&quot;http://www.stackoverflow.com&quot;));       startActivity(intent); 

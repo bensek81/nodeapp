@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_Toast_usage__?
+    Context context = getApplicationContext();     CharSequence text = &quot;Hello toast!&quot;;     int duration = Toast.LENGTH_SHORT;      Toast toast = Toast.makeText(context, text, duration);     toast.show();

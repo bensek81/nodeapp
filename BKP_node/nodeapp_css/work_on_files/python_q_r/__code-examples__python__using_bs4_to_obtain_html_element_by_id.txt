@@ -1,0 +1,2 @@
+__code-examples__python__using_bs4_to_obtain_html_element_by_id__?
+&gt;&gt;&gt; import BeautifulSoup &gt;&gt;&gt; soup = BeautifulSoup.BeautifulSoup('&lt;html&gt;&lt;body&gt;&lt;div id=&quot;articlebody&quot;&gt; ... &lt;/div&gt;&lt;/body&gt;&lt;/html') &gt;&gt;&gt; soup.find(&quot;div&quot;, {&quot;id&quot;: &quot;articlebody&quot;}) &lt;div id=&quot;articlebody&quot;&gt; ... &lt;/div&gt; 

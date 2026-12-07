@@ -1,0 +1,2 @@
+__code-examples__php__phpoffice_spreadsheet_background_color__?
+$spreadsheet-&gt;getActiveSheet()-&gt;getStyle('A1:A5')-&gt;getFill()-&gt;setFillType(\PhpOffice\PhpSpreadsheet\Style\Fill::FILL_SOLID)-&gt;getStartColor()-&gt;setARGB('ffffff'); 

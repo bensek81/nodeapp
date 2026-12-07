@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__Node_require_module__?
+// Use require.main.require to get a module from the root folder.
+const Globals = require.main.require("./globals.js");
+const YourCustomModule = require("./yourmodule.js");
+
+console.log(YourCustomModule.message);
+
+// --- yourmodule.js ---
+module.exports = {
+	message: "Hello World!",
+	otherData: "Hello Grepper!"
+};npm install --save ../path/to/mymodule

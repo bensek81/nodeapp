@@ -1,0 +1,7 @@
+__code-examples__css__sass_variable__?
+$color-black: #000000;  body {     --color: #{$color-black}; }
+$font-stack:    Helvetica, sans-serif; $primary-color: #333;  body {   font: 100% $font-stack;   color: $primary-color; } 
+$base-color: #c6538c;
+$base-color: #c6538c; $border-dark: rgba($base-color, 0.88);  .alert {   border: 1px solid $border-dark; } 
+// SCSS variables  $darkcolor: #605C4D; $large: 350px;  section{ 	background-color: $darkcolor;   	height: $large; }
+$myFont: Helvetica, sans-serif; $myColor: red; $myFontSize: 18px; $myWidth: 680px;  body {   font-family: $myFont;   font-size: $myFontSize;   color: $myColor; }  #container {   width: $myWidth; }

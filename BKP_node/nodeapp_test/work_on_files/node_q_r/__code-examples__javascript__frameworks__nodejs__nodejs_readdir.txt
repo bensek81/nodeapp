@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_readdir__?
+const fs = require("fs")
+fs.readdir("./myfolder", (err, data) => {
+	if(err) throw err
+  	console.log(data)
+})

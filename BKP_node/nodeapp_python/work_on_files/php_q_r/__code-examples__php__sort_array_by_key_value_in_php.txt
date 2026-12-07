@@ -1,0 +1,7 @@
+__code-examples__php__sort_array_by_key_value_in_php__?
+$inventory = array(     array(&quot;type&quot;=&gt;&quot;fruit&quot;, &quot;price&quot;=&gt;3.50),    array(&quot;type&quot;=&gt;&quot;milk&quot;, &quot;price&quot;=&gt;2.90),    array(&quot;type&quot;=&gt;&quot;pork&quot;, &quot;price&quot;=&gt;5.43),  ); $price = array_column($inventory, 'price'); array_multisort($price, SORT_DESC, $inventory);
+  $weight = [     'Pete' =&gt; 75,      'Benjamin' =&gt; 89,     'Jonathan' =&gt; 101   ];  	   ksort($weight);
+ usort($array, function ($a, $b) {   return ($a['specific_key'] &lt; $b['specific_key']) ? -1 : 1; }); 
+$inventory = [ 	['price' =&gt; 10.99, 'product' =&gt; 'foo 1'],     ['price' =&gt; 5.99, 'product' =&gt; 'foo 2'],   	['price' =&gt; 100, 'product' =&gt; 'foo 3'],    ];  $price = array_column($inventory, 'price');  array_multisort($price, SORT_DESC, $inventory);
+To PHP sort array by key, you should use:  	ksort() (for ascending order) or krsort() (for descending order).         To PHP sort array by value, you will need functions: 	asort() and arsort() (for ascending and descending orders).
+    function cmp($a, $b)     {         return strcmp($a-&gt;display_name, $b-&gt;display_name);     }      usort($blogusers, &quot;cmp&quot;);      foreach ($blogusers as $bloguser)     {         ...

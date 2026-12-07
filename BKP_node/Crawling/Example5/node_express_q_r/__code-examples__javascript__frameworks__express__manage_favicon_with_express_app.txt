@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__express__manage_favicon_with_express_app__?
+var express = require('express')
+var favicon = require('serve-favicon')
+var path = require('path')
+
+var app = express()
+app.use(favicon(path.join(__dirname, 'public', 'favicon.ico')))
+
+// Add your routes here, etc.
+
+app.listen(3000)

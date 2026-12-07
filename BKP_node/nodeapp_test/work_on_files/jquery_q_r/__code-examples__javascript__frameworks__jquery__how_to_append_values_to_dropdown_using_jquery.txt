@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_to_append_values_to_dropdown_using_jquery__?
+$('#ddlGroup').append(new Option('Select group', '0'));__code-examples__javascript__frameworks__jquery__how_to_append_values_to_dropdown_using_jquery__?
+BY LOVE
+
+ $.each(obj , function (key, value) {
+                                $('#GroupName').append($('<option>',
+                                    {
+                                    value: value.id,
+                                    text: value.Group_Name
+                                }));

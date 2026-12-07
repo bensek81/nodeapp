@@ -1,0 +1,4 @@
+__code-examples__php__php_get_second_last_element_of_array__?
+&lt;?php  $source_array = ['key1' =&gt; 'value1', 'key2' =&gt; 'value2', 'key3' =&gt; 'value3'];  $result = end($source_array);  echo &quot;Last element: &quot;.$result;  ?&gt;
+$array = array(5,6,70,10,36,2); echo $array[count($array) -2]; 
+end($arr)

@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__is_first_render_react__?
+import React, { useEffect, useRef } from 'react';
+import { View } from 'react-native';
+
+const App = () => {
+  const isFirstRender = useRef<any>(true);
+
+  useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      console.log('First render')
+      return;
+    }
+
+    console.log('Other renders...');
+  }, []);  
+     
+  return (
+    <View />
+  );
+};
+
+export default App;

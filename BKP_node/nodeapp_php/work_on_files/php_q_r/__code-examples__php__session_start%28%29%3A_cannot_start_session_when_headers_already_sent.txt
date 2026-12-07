@@ -1,0 +1,2 @@
+__code-examples__php__session_start%28%29%3A_cannot_start_session_when_headers_already_sent__?
+// FIRST line of each php file using session (no character before) &lt;?php if ( empty(session_id()) ) session_start(); ?&gt; // Encode in ANSI or UTF8 (No BOM !)

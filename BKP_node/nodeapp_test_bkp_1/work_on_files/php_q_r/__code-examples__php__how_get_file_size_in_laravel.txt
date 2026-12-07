@@ -1,0 +1,4 @@
+__code-examples__php__how_get_file_size_in_laravel__?
+$size = $request-&gt;file(&quot;image&quot;)-&gt;getSize();
+use Illuminate\Support\Facades\Storage;  $size = Storage::size('public/'.$picture-&gt;filename'); 
+$size = $request-&gt;file('file')-&gt;getClientSize();

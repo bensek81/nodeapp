@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_find_a_integer_is_how_many_times_repeated_in_C%2B%2B_without_for_loop__?
+#include &lt;iostream&gt; #include &lt;vector&gt; #include &lt;algorithm&gt;  using namespace std;  int main(void) {    vector&lt;int&gt; v = {1, 3, 3, 3, 3};    int cnt;     cnt = count(v.begin(), v.end(), 3);     cout &lt;&lt; &quot;Number 3 occurs &quot; &lt;&lt; cnt &lt;&lt; &quot; times.&quot; &lt;&lt; endl;     return 0; }

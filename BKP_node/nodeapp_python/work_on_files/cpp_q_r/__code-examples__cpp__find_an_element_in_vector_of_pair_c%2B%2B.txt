@@ -1,0 +1,4 @@
+__code-examples__cpp__find_an_element_in_vector_of_pair_c%2B%2B__?
+bool isEqual(const std::pair&lt;std::string, int&gt;&amp; element) {     return element.first ==  User.name; } it = std::find_if( sortList.begin(), sortList.end(), isEqual ); 
+auto index = std::distance(dict.begin(), std::find_if(dict.begin(), dict.end(), [&amp;](const auto&amp; pair) { return pair.first == movieName; })); 
+auto it = std::find_if( sortList.begin(), sortList.end(),     [&amp;User](const std::pair&lt;std::string, int&gt;&amp; element){ return element.first == User.name;} ); 

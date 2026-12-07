@@ -1,0 +1,2 @@
+__code-examples__java__left_fold_java__?
+# https://apocalisp.wordpress.com/2008/04/22/left-fold-in-java/ # now that there is lambdas in Java it's certainly easier but # this one should stay with us for it is beautiful!      public static &lt;A, B&gt; A fold(F&lt;A, F&lt;B, A&gt;&gt; f, A z, Iterable&lt;B&gt; xs)     { A p = z;       for (B x : xs)         { p = f.f(p).f(x); }       return p; }

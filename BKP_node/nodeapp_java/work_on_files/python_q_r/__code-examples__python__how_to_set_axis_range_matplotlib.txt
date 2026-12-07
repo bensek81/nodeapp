@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_axis_range_matplotlib__?
+# For a given y=time-dependent variable, x=time fig, ax = plt.subplots(figsize=(12, 6))  ax.plot(y, label='y') #'lower' is lower limit of the range you wanna set #'upper' is upper limit of the range you wanna set plt.xlim(lower, upper)  

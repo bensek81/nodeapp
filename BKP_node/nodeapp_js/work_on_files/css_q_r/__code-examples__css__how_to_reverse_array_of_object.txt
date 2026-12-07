@@ -1,0 +1,3 @@
+__code-examples__css__how_to_reverse_array_of_object__?
+var x = [{&quot;score&quot;:1},{&quot;score&quot;:2},{&quot;score&quot;:3}] console.log(x);  var y = x.reverse(); console.log(y);  if the above method does not work than try this  var y = [...x].reverse(); console.log(y);
+var x = [{&quot;score&quot;:1},{&quot;score&quot;:2},{&quot;score&quot;:3}] console.log(x); var y = [...x].reverse(); console.log(y); 

@@ -1,0 +1,2 @@
+__code-examples__css__string_interning_in_python__?
+&gt;&gt;&gt; import sys&gt;&gt;&gt; c = sys.intern('Y'*4097)&gt;&gt;&gt; d = sys.intern('Y'*4097)&gt;&gt;&gt; c is dTrue

@@ -1,0 +1,2 @@
+__code-examples__python__selenium_python_find_all_links__?
+elems = driver.find_elements_by_xpath(&quot;//a[@href]&quot;) for elem in elems:     print(elem.get_attribute(&quot;href&quot;))

@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__how_to_call_a_function_in_react_with_arguments_onclick__?
+import React from 'react';
+
+const ExampleComponent = () => {
+  
+  function sayHello(name) {
+    alert(`hello, ${name}`);
+  }
+  
+  return (
+    <button onClick={() => sayHello('James')}>Greet</button>
+  );
+}
+
+export default ExampleComponent;__code-examples__javascript__frameworks__react__how_to_call_a_function_in_react_with_arguments_onclick__?
+<button onClick={() => sayHello('James')}>Greet</button>

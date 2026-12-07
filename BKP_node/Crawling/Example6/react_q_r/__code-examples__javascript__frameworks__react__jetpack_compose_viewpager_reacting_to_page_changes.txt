@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__jetpack_compose_viewpager_reacting_to_page_changes__?
+val pagerState = rememberPagerState()
+
+LaunchedEffect(pagerState) {
+    // Collect from the a snapshotFlow reading the currentPage
+    snapshotFlow { pagerState.currentPage }.collect { page ->
+        AnalyticsService.sendPageSelectedEvent(page)
+    }
+}
+
+VerticalPager(
+    count = 10,
+    state = pagerState,
+) { page ->
+    Text(text = "Page: $page")
+}

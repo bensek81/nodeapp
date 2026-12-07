@@ -1,0 +1,95 @@
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+    	url: "www.site.com/page",
+    	success: function(data){ 
+    	    $('#data').text(data);
+    	},
+    	error: function(){
+    		alert("There was an error.");
+    	}
+    });__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+  type: "POST",
+  url: url,
+  data: data,
+  success: success,
+  dataType: dataType
+});
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+  method: "POST",
+  url: "some.php",
+  data: { name: "John", location: "Boston" }
+})
+
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.get( "ajax/test.html", function( data ) {
+  $( ".result" ).html( data );
+  alert( "Load was performed." );
+});
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+jQuery get() Method
+The jQuery get() method sends asynchronous http GET request to the server and retrieves the data.
+
+Syntax:
+$.get(url, [data],[callback]);
+Parameters Description:
+
+url: request url from which you want to retrieve the data
+data: data to be sent to the server with the request as a query string
+callback: function to be executed when request succeeds
+The following example shows how to retrieve data from a text file.
+
+Example: jQuery get() Method
+$.get('/data.txt',  // url
+      function (data, textStatus, jqXHR) {  // success callback
+          alert('status: ' + textStatus + ', data:' + data);
+    });
+In the above example, first parameter is a url from which we want to retrieve the data. Here, we want to retrieve data from a txt file located at mydomain.com/data.txt. Please note that you don't need to give base address.__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+    	url: "www.site.com/page",
+    	success: function(data){ 
+    	    $('#data').text(data);
+    	},
+    	error: function(){
+    		alert("There was an error.");
+    	}
+    });__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+  type: "POST",
+  url: url,
+  data: data,
+  success: success,
+  dataType: dataType
+});
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.ajax({
+  method: "POST",
+  url: "some.php",
+  data: { name: "John", location: "Boston" }
+})
+
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+$.get( "ajax/test.html", function( data ) {
+  $( ".result" ).html( data );
+  alert( "Load was performed." );
+});
+__code-examples__javascript__frameworks__jquery__get_request_jquery__?
+jQuery get() Method
+The jQuery get() method sends asynchronous http GET request to the server and retrieves the data.
+
+Syntax:
+$.get(url, [data],[callback]);
+Parameters Description:
+
+url: request url from which you want to retrieve the data
+data: data to be sent to the server with the request as a query string
+callback: function to be executed when request succeeds
+The following example shows how to retrieve data from a text file.
+
+Example: jQuery get() Method
+$.get('/data.txt',  // url
+      function (data, textStatus, jqXHR) {  // success callback
+          alert('status: ' + textStatus + ', data:' + data);
+    });
+In the above example, first parameter is a url from which we want to retrieve the data. Here, we want to retrieve data from a txt file located at mydomain.com/data.txt. Please note that you don't need to give base address.

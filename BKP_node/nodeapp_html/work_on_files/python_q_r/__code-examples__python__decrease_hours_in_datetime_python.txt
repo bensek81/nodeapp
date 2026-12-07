@@ -1,0 +1,2 @@
+__code-examples__python__decrease_hours_in_datetime_python__?
+from datetime import datetime, timedelta d = datetime.today() - timedelta(hours=1, minutes=50)

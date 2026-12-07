@@ -1,0 +1,4 @@
+__code-examples__php__name_of_today_php__?
+$dayofweek = date('w', strtotime($date)); $result    = date('Y-m-d', strtotime(($day - $dayofweek).' day', strtotime($date)));
+date(&quot;l&quot;,time()) // LOWER CASE L 
+$datetime = DateTime::createFromFormat('YmdHi', '201308131830'); echo $datetime-&gt;format('D');  // or   $date = new \DateTime(); echo $date-&gt;format(&quot;D&quot;);  

@@ -1,0 +1,4 @@
+__code-examples__java__return_method_java__?
+int a = 20; int b = 20; public static int sum(){   return a + b; } // Return Function public static void sum(){   System.out.println(a + b); } // Void Method. it Prints and does not return anything
+    // a method for computing the area of the rectangle     public int getArea() {         return width * height;     }
+A return statement causes the program control to transfer back to the caller of a method.   

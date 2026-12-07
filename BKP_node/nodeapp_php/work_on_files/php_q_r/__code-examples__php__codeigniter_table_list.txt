@@ -1,0 +1,2 @@
+__code-examples__php__codeigniter_table_list__?
+$tables = $this-&gt;db-&gt;list_tables();  foreach ($tables as $table) {         echo $table; }

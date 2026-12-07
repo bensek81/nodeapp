@@ -1,0 +1,2 @@
+__code-examples__php__laravel_catch_exception_ex_log_save__?
+use Illuminate\Support\Facades\Log;  catch (\Exception $ex) {             Log::error($ex);         }   

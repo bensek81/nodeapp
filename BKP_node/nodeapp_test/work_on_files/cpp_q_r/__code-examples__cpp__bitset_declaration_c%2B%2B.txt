@@ -1,0 +1,2 @@
+__code-examples__cpp__bitset_declaration_c%2B%2B__?
+// constructing bitsets #include &lt;iostream&gt;       // std::cout #include &lt;string&gt;         // std::string #include &lt;bitset&gt;         // std::bitset  int main () {   std::bitset&lt;16&gt; foo;   std::bitset&lt;16&gt; bar (0xfa2);   std::bitset&lt;16&gt; baz (std::string(&quot;0101111001&quot;));    std::cout &lt;&lt; &quot;foo: &quot; &lt;&lt; foo &lt;&lt; '\n';   std::cout &lt;&lt; &quot;bar: &quot; &lt;&lt; bar &lt;&lt; '\n';   std::cout &lt;&lt; &quot;baz: &quot; &lt;&lt; baz &lt;&lt; '\n';    return 0; }

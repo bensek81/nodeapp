@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__express__set_up_background_process_in_express_app__?
+//app.js
+var populateDatabase = require("./listen");
+setInterval(60 * 1000, populateDatabase);
+// rest of app setup/start codefunction populateDatabase() {
+  //connect to streaming API
+  //populate database
+}
+
+module.exports = populateDatabase;

@@ -1,0 +1,5 @@
+__code-examples__javascript__removing_first_item_array_js__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;];  var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index  //remove car from the colors array  colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]
+var arr = [1, 2, 3, 4];  var theRemovedElement = arr.shift(); // theRemovedElement == 1 console.log(arr); // [2, 3, 4]
+ var list = [&quot;bar&quot;, &quot;baz&quot;, &quot;foo&quot;, &quot;qux&quot;]; list.shift()//[&quot;baz&quot;, &quot;foo&quot;, &quot;qux&quot;]
+const array1 = [1, 2, 3];  const firstElement = array1.shift();  console.log(array1); // expected output: Array [2, 3]  console.log(firstElement); // expected output: 1

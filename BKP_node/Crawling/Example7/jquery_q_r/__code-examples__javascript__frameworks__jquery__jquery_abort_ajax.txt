@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_abort_ajax__?
+var xhr = $.ajax({
+    type: "GET",
+    url: "https://www.codegrepper.com/myapi.php",
+    success: function(response){
+       //do something
+    }
+});
+
+xhr.abort(); //kill the request

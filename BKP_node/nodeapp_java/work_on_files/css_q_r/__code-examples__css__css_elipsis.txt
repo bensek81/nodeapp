@@ -1,0 +1,7 @@
+__code-examples__css__css_elipsis__?
+div {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+//Truncate text overflow  .element { 	white-space: nowrap;   	overflow: hidden;   	text-overflow: ellipsis; }
+{   width: 250px;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+  width: 250px; //width has to be set to work   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis;
+white-space:normal !important; word-wrap:break-word;
+overflow: scroll; white-space: nowrap;

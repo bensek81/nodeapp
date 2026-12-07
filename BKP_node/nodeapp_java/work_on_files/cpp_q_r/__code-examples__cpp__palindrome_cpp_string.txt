@@ -1,0 +1,2 @@
+__code-examples__cpp__palindrome_cpp_string__?
+string input;  cout &lt;&lt; &quot;Please enter a string: &quot;; cin &gt;&gt; input;  if (input == string(input.rbegin(), input.rend())) {     cout &lt;&lt; input &lt;&lt; &quot; is a palindrome&quot;; } 

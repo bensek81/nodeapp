@@ -1,0 +1,3 @@
+__code-examples__java__This_project_uses_AndroidX_dependencies%2C_but_the_%27android.useAndroidX%27_property_is_not_enabled.__?
+android.useAndroidX=true android.enableJetifier=true
+// old version fix // goto [project folder]/platforms/android // open gradle.properties // add or modify this lines android.useAndroidX=true android.enableJetifier=true  // new version fix // if not work // try this cordova plugin add cordova-plugin-androidx

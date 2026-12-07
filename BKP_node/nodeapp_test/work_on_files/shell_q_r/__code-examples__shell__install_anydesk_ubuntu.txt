@@ -1,0 +1,3 @@
+__code-examples__shell__install_anydesk_ubuntu__?
+wget -qO - https://keys.anydesk.com/repos/DEB-GPG-KEY | sudo apt-key add -  echo &quot;deb http://deb.anydesk.com/ all main&quot; &gt; sudo /etc/apt/sources.list.d/anydesk-stable.list  sudo apt update  sudo apt install anydesk
+apt install anydesk

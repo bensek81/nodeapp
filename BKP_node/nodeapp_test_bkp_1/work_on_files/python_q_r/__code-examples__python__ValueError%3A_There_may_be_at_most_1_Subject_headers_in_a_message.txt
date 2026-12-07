@@ -1,0 +1,2 @@
+__code-examples__python__ValueError%3A_There_may_be_at_most_1_Subject_headers_in_a_message__?
+for email in email_list:     msg['To'] = email     server = smtplib.SMTP(host='smtp.gmail.com', port=587)     server.starttls()     server.login(&quot;myemail@gmail.com&quot;, &quot;mypassword&quot;)     server.send_message(msg)     server.quit()     del msg['To]  &lt;----- Delete the subject of the message to resend. 

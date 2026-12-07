@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_do_if_command_in_c%2B%2B__?
+#include &lt;iostream&gt;  include namespace std;  int main() { 	int flourBagCount = 16;   	if (flourBagCount &lt; 15) { 		cout &lt;&lt; &quot;There are not enough bags of flour in inventory.&quot; 	} else { 		cout &lt;&lt; &quot;There are enough bags of flour in inventory.&quot; 	} }

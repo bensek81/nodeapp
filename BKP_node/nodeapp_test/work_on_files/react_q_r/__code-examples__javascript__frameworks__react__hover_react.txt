@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__hover_react__?
+  function changeBackground(e) {
+    e.target.style.background = 'red';
+  }
+
+  return (
+    <div className="App">
+      <button onMouseOver={changeBackground}>Hover over me!</button>
+    </div>
+  );__code-examples__javascript__frameworks__react__hover_react__?
+import React from "react";
+  import "./styles.css";
+
+    export default function App() {
+
+      function MouseOver(event) {
+        event.target.style.background = 'red';
+      }
+      function MouseOut(event){
+        event.target.style.background="";
+      }
+      return (
+        <div className="App">
+          <button onMouseOver={MouseOver} onMouseOut={MouseOut}>Hover over me!</button>
+        </div>
+      );
+    }
+__code-examples__javascript__frameworks__react__hover_react__?
+onClick onContextMenu onDoubleClick onDrag onDragEnd onDragEnter onDragExit
+onDragLeave onDragOver onDragStart onDrop onMouseDown onMouseEnter onMouseLeave
+onMouseMove onMouseOut onMouseOver onMouseUp

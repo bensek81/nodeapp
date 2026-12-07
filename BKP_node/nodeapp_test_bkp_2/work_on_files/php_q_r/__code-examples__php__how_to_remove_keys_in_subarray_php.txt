@@ -1,0 +1,2 @@
+__code-examples__php__how_to_remove_keys_in_subarray_php__?
+print_r(deep_delete_keys($arr,'country'));  function deep_delete_keys($arr, $keys) {     if (!is_array($keys)) $keys = array($keys);     $filteredArr = array_diff_key( $arr, array_flip( $keys ) );     foreach ($filteredArr as &amp;$val) {         if (is_array($val)) {             $val = deep_delete_keys($val, $keys);         }     }     return $filteredArr; }

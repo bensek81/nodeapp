@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_reverse_vector__?
+#include &lt;bits/stdc++.h&gt; // Vector #include &lt;algorithm&gt;  // Reverse  using namespace std;  int main() {     vector&lt;int&gt; nums{4,1,2,1,2};      reverse(nums.begin(), nums.end());     return 0; } 

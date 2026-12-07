@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_check_laptop_serial_number_in_ubuntu__?
+sudo dmidecode -t system | grep Serial 

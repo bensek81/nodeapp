@@ -1,0 +1,4 @@
+__code-examples__sql__union_all_in_mysql__?
+SELECT supplier_id, supplier_name FROM suppliers WHERE supplier_id &lt;= 500 UNION SELECT company_id, company_name FROM companies WHERE company_name = 'Apple' ORDER BY 2;
+SELECT expression1, expression2, ... expression_n FROM tables [WHERE conditions] UNION ALL SELECT expression1, expression2, ... expression_n FROM tables [WHERE conditions];
+  SELECT City FROM Customers UNION ALL SELECT City FROM Suppliers   ORDER BY City;  

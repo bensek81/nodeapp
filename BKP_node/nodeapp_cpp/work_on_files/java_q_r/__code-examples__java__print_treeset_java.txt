@@ -1,0 +1,2 @@
+__code-examples__java__print_treeset_java__?
+TreeSet&lt;Integer&gt; treeset = new TreeSet&lt;Integer&gt;(); treeset.add(1); treeset.add(5); treeset.add(7); treeset.add(8);  treeset.forEach( element -&gt; {     System.out.println(element); });

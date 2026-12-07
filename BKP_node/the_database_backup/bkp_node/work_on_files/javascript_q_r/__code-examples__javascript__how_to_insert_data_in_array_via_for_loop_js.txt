@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_insert_data_in_array_via_for_loop_js__?
+function add(new_element){ 	let arr = [1,2,3,4,5]; 	for(let i=0;i&lt;arr.length;i++) 	{ 		arr.push(new_element); 	}  	return arr; }  console.log(add(&quot;a&quot;));

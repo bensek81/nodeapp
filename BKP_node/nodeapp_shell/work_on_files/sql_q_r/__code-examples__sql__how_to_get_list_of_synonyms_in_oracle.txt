@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_list_of_synonyms_in_oracle__?
+-- Depending on connected user grants: SELECT * FROM USER_SYNONYMS WHERE SYNONYM_NAME = 'syn_name';  -- User synonyms SELECT * FROM ALL_SYNONYMS WHERE TABLE_NAME = 'table_name';	  -- Available to user SELECT * FROM DBA_SYNONYMS WHERE TABLE_OWNER = 'schema_name'; -- All schemas

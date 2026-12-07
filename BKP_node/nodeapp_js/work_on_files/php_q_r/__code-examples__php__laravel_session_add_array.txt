@@ -1,0 +1,2 @@
+__code-examples__php__laravel_session_add_array__?
+// set products.name as array session()-&gt;put('products.name', []);   // somewhere later session()-&gt;push('products.name', $name1);  // somewhere else later session()-&gt;push('products.name', $name2); 

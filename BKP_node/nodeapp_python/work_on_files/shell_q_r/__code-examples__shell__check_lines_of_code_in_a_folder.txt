@@ -1,0 +1,2 @@
+__code-examples__shell__check_lines_of_code_in_a_folder__?
+find . -name '*.[FileExtention]' | xargs wc -l 

@@ -1,0 +1,5 @@
+__code-examples__python__python_main_function__?
+def main():     print(&quot;Hello World!&quot;)  if __name__ == &quot;__main__&quot;:     main()
+# Defining main function  def main():      print(&quot;hello World&quot;)        # Using the special variable   # __name__  if __name__==&quot;__main__&quot;:      main() 
+ print(&quot;Hello&quot;)  print(&quot;__name__ value: &quot;, __name__)   def main():     print(&quot;python main function&quot;)   if __name__ == '__main__':     main() 
+if __name__ == &quot;__main__&quot;:     # execute only if run as a script     main() 

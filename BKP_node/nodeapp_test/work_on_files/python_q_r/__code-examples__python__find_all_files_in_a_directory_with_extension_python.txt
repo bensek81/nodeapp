@@ -1,0 +1,2 @@
+__code-examples__python__find_all_files_in_a_directory_with_extension_python__?
+import glob, os os.chdir(&quot;/mydir&quot;) for file in glob.glob(&quot;*.txt&quot;):     print(file)

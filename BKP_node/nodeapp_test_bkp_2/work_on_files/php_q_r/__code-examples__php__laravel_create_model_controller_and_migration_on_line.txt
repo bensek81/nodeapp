@@ -1,0 +1,5 @@
+__code-examples__php__laravel_create_model_controller_and_migration_on_line__?
+php artisan make:model Todo -mcr 
+# to make only Model Class php artisan make:model Customer  # to make resource controller php artisan make:controller CustomersController --resource  # make controller for already existing Model Class (binded to model) php artisan make:controller CustomersController --model=Customer  # to make  model, migration and controller and factory all in one command php artisan make:model Modelname -crmf
+php artisan make:model ModelName -mcr
+php artisan make:model Todo -a

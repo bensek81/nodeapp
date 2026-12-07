@@ -1,0 +1,2 @@
+__code-examples__css__chrome_close_tab_after_print__?
+window.onafterprint = () =&gt; {    window.close(); }

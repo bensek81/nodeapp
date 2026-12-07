@@ -1,0 +1,2 @@
+__code-examples__javascript__get_input_in_terminal_nodejs__?
+const readline = require('readline').createInterface({   input: process.stdin,   output: process.stdout });  readline.question('Who are you?', name =&gt; {   console.log(`Hey there ${name}!`);   readline.close(); });

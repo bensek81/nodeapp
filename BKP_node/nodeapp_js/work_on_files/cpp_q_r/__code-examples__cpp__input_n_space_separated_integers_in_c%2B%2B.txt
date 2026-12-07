@@ -1,0 +1,2 @@
+__code-examples__cpp__input_n_space_separated_integers_in_c%2B%2B__?
+int main() { int sum = 0; cout &lt;&lt; &quot;enter number&quot; &lt;&lt; endl; int i = 0; while (true) {     cin &gt;&gt; i;     sum += i;     //cout &lt;&lt; i &lt;&lt; endl;     if (cin.peek() == '\n') {         break;     }      }  cout &lt;&lt; &quot;result: &quot; &lt;&lt; sum &lt;&lt; endl; return 0; } 

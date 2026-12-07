@@ -1,0 +1,2 @@
+__code-examples__python__matplotlib_wrap_title__?
+from textwrap import wrap import matplotlib.pyplot as plt  x=[1,2,3] y=[4,5,6] plt.figure(figsize=(10,10)) plt.plot(x, y, color='red') title='my extremely long title. I mean, really really long. Unbelievably long.' plt.title('\n'.join(wrap(title,60)))

@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_style_display__?
+$(&quot;#YourElementID&quot;).css(&quot;display&quot;,&quot;block&quot;); 
+$(&quot;selector&quot;).css('top', '50px');
+.flyout {     position: absolute;     width: 1000px;     height: 450px;     background: red;     overflow: hidden;     z-index: 10000;     display: none; } #menu:hover + .flyout {     display: block; }

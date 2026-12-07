@@ -1,0 +1,2 @@
+__code-examples__shell__awk_print_rows_that_aren%27t_blank_in_specific_field__?
+# Basic syntax: awk -F'delimiter' '$column# != &quot;&quot;' input_file  # Example usage: awk -F'\t' '$3 != &quot;&quot;' input_file # This prints every line in which the 3rd tab-delimited column is  # not blank. Change the 3 to any column and/or add other conditions  # for your application

@@ -1,0 +1,2 @@
+__code-examples__python__python_twilio_certificate_error__?
+go to: Python\Python37\Lib\site-packages\twilio\http   open http_client.py and add a line after (self.session.mount....):     self.session.verify = False

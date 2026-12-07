@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_print_elements_of_vector_to_the_console__?
+#include &lt;iostream&gt; #include &lt;vector&gt;  int main() { 	std::vector&lt;int&gt; myVector = {1, 2, 3, 4, 5, 6};  	for(int i = 0; i &lt; myVector.size(); i++) 	{ 		std::cout &lt;&lt; myVector[i] &lt;&lt; std::endl;                  //***** alternate method ******* 		//std::cout &lt;&lt; myVector.at(i) &lt;&lt; std::endl;		 	}	 }

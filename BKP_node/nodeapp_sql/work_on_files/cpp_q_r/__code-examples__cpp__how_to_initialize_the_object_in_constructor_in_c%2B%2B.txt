@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_initialize_the_object_in_constructor_in_c%2B%2B__?
+BigMommaClass {     BigMommaClass(int, int);  private:     ThingOne thingOne;     ThingTwo thingTwo; };  BigMommaClass::BigMommaClass(int numba1, int numba2): thingOne(numba1 + numba2), thingTwo(numba1, numba2) { // Code here }

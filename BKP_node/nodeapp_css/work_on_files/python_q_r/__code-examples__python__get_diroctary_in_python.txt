@@ -1,0 +1,5 @@
+__code-examples__python__get_diroctary_in_python__?
+import os  path = os.getcwd()  print(path) # /Users/mbp/Documents/my-project/python-snippets/notebook  print(type(path)) # &lt;class 'str'&gt; 
+import os cwd = os.getcwd()
+import os cwd = os.getcwd() print(cwd)
+import os  #Get Current working Directory currentDirectory = os.getcwd()  #Change the Current working Directory os.chdir('/home/varun') 

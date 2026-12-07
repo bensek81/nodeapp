@@ -1,0 +1,2 @@
+__code-examples__html__use_v-model_in_custom_component__?
+/******************/ /* CUSTOM ELEMENT */ /******************/ &lt;template&gt; 	&lt;!-- Everithing you whant --&gt; 	&lt;input :value=&quot;value&quot; @input=&quot;$emit('input',$event.target.value)&quot;/&gt; &lt;/template&gt;  &lt;script&gt; export default { 	name: &quot;CustomElement&quot;, 	props: {     	value: { 			type: String, 			default: &quot;&quot; 		} 	} } &lt;/script&gt;  /******************/ /* PARENT ELEMENT */ /******************/ &lt;CustomElement v-model=&quot;someVariable&quot; /&gt;

@@ -1,0 +1,3 @@
+__code-examples__php__php_include_html__?
+&lt;!DOCTYPE html&gt;  &lt;html&gt;   &lt;head&gt;   	&lt;title&gt;External PHP File&lt;/title&gt;   &lt;/head&gt;   &lt;body&gt;   	&lt;?php include 'example.php';?&gt;   &lt;body&gt; &lt;/html&gt;
+&lt;body&gt; &lt;?php      define('ROOT_PATH', dirname(__DIR__).'/');     include ROOT_PATH.'header.php';     include ROOT_PATH.'main.php';     include ROOT_PATH.'footer.php'; ?&gt; &lt;/body&gt;

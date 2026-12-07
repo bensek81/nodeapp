@@ -1,0 +1,2 @@
+__code-examples__javascript__get_discord.js_role__?
+let role = message.guild.roles.cache.find(r =&gt; r.id === &quot;Role ID&quot;);  // The member you want to add the role to let member = message.mentions.members.first();  // Add role to the member member.roles.add(role);  // Or add it to yourself message.author.roles.add(role); 

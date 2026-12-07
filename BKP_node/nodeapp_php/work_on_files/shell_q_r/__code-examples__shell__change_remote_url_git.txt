@@ -1,0 +1,7 @@
+__code-examples__shell__change_remote_url_git__?
+git remote set-url origin new.git.url/here
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+git remote set-url origin git@your.git.repo.example.com:user/repository2.git
+git remote set-url origin git@accountname.git.beanstalkapp.com:/your-repository.git
+$ git remote -v &gt; origin  https://github.com/USERNAME/REPOSITORY.git (fetch) &gt; origin  https://github.com/USERNAME/REPOSITORY.git (push)  Change your remote\'s URL from HTTPS to SSH with the git remote set-url command. $ git remote set-url origin git@github.com:USERNAME/REPOSITORY.git  Verify that the remote URL has changed. $ git remote -v # Verify new remote URL &gt; origin  git@github.com:USERNAME/REPOSITORY.git (fetch) &gt; origin  git@github.com:USERNAME/REPOSITORY.git (push)
+$ git remote add origin https://github.com/user/repo.git # Set a new remote  $ git remote -v # Verify new remote &gt; origin  https://github.com/user/repo.git (fetch) &gt; origin  https://github.com/user/repo.git (push)

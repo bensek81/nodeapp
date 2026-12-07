@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_resolve_not_a_group_by_expression__?
+SELECT a, b, sum(c) FROM my_table GROUP BY a;		-- Error SELECT a, b, sum(c) FROM my_table GROUP BY a, b;	-- OK, all expressions there -- CASE WHEN statement, for example: SELECT a, CASE WHEN b=1 THEN 'Ok' ELSE 'Ko' END AS r, sum(c)  FROM my_table GROUP BY a, CASE WHEN b=1 THEN 'Ok' ELSE 'Ko' END;		-- No alias name (r)

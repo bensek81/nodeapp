@@ -1,0 +1,3 @@
+__code-examples__php__getting_last_day_of_next_month_in_php__?
+$lastDay = date('t',strtotime('last month'));  print_r($lastDay);
+$lastDateOfNextMonth =strtotime('last day of next month') ;  $lastDay = date('d/m/Y', $lastDateOfNextMonth);     print_r($lastDay);

@@ -1,0 +1,2 @@
+__code-examples__java__java_printf_tab__?
+String prefix1 = &quot;short text:&quot;; String prefix2 = &quot;looooooooooooooong text:&quot;; String msg = &quot;indented&quot;; /* * The second string begins after 40 characters. The dash means that the * first string is left-justified. */ String format = &quot;%-40s%s%n&quot;; System.out.printf(format, prefix1, msg); System.out.printf(format, prefix2, msg);  result: short text:                             indented looooooooooooooong text:                indented 

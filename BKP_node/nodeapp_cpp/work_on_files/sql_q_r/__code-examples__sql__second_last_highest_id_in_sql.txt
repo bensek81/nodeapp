@@ -1,0 +1,2 @@
+__code-examples__sql__second_last_highest_id_in_sql__?
+SELECT * FROM `salary` ORDER BY id DESC LIMIT 1,1;

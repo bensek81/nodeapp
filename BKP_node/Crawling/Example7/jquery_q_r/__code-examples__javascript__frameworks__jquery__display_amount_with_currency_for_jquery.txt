@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__display_amount_with_currency_for_jquery__?
+$(document).ready(function(){
+  $('#test').click(function() {
+    TESTCURRENCY = $('#value').val().toString().match(/(?=[\s\d])(?:\s\.|\d+(?:[.]\d+)*)/gmi);
+    if (TESTCURRENCY.length <= 1) {
+      $('#valueshow').val(
+        parseFloat(TESTCURRENCY.toString().match(/^\d+(?:\.\d{0,2})?/))
+      );
+    } else {
+      $('#valueshow').val('Invalid a value!');
+    }
+  });
+});

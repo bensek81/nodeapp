@@ -1,0 +1,4 @@
+__code-examples__python__how_to_find_current_age_from_date_of_birth_in_python__?
+from datetime import date  def calculate_age(born):     today = date.today()     return today.year - born.year - ((today.month, today.day) &lt; (born.month, born.day))
+today_date = datetime.datetime.now() dob = datetime.datetime(1982, 5, 20) print(today_date - dob)
+#Python Calculate Age from date of birth:  from datetime import date  def calculate_age(born):     today = date.today()     return today.year - born.year - ((today.month, today.day) &lt; (born.month, born.day))

@@ -1,0 +1,2 @@
+__code-examples__java__remove_fragment_from_backstack__?
+You add to the back state from the FragmentTransaction and remove from the backstack using FragmentManager pop methods:  FragmentManager manager = getActivity().getSupportFragmentManager(); FragmentTransaction trans = manager.beginTransaction(); trans.remove(myFrag); trans.commit(); manager.popBackStack();

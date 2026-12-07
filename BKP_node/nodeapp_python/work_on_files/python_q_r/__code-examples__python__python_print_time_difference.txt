@@ -1,0 +1,3 @@
+__code-examples__python__python_print_time_difference__?
+&gt;&gt;&gt; import datetime &gt;&gt;&gt; a = datetime.datetime.now() &gt;&gt;&gt; b = datetime.datetime.now() &gt;&gt;&gt; c = b - a  &gt;&gt;&gt; c datetime.timedelta(0, 4, 316543) &gt;&gt;&gt; c.days 0 &gt;&gt;&gt; c.seconds 4 &gt;&gt;&gt; c.microseconds 316543
+from datetime import datetime import time  datetime1 = datetime.datetime.now() # Wait for 1 minute time.sleep(60)  datetime2 = datetime.datetime.now()  difference = datetime2 - datetime1 print(f&quot;The time difference between the 2 time is: {difference}&quot;)

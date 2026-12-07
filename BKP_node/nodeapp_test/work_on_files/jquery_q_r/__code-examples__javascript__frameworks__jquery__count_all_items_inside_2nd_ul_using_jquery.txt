@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__jquery__count_all_items_inside_2nd_ul_using_jquery__?
+        let count = $("ul li ul").children().length;
+        alert("Total Length of li in 2nd ul is" + count);

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__res.write_in_node_js__?
+response.setHeader("Content-Type", "text/html");response.write("Heyy geeksforgeeks ", 'utf8', () => {
+      console.log("Writing string Data...");
+ });
+  
+// Prints Output on the browser in response
+  response.end(' ok');

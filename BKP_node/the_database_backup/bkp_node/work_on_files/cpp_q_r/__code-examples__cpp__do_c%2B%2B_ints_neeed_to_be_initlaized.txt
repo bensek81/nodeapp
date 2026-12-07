@@ -1,0 +1,2 @@
+__code-examples__cpp__do_c%2B%2B_ints_neeed_to_be_initlaized__?
+tldr; Yes, or you risk getting a random number as the starting value.  For automatic variables: Some compilers might do it but the standard does not require it. A conforming implementation could leave them to be uninitialized garbage values.  For static variables: They must be initialized to zero unless explicitly initialized otherwise.

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_linked_list_clear__?
+void llDeleteNode(List &amp;list, Node* node) { 	if(list == node) 		list = llNext(list); 	else 	{ 		List temp = list; 		while (llNext(temp) != node) 			temp = llNext(temp);  		temp-&gt;next = node-&gt;next; 	}  	delete node; }  void llClear(List &amp;list) { 	while(list != NULL) 		llDeleteNode(list, list); }

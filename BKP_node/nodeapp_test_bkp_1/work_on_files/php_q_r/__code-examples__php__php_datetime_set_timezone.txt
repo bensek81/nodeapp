@@ -1,0 +1,4 @@
+__code-examples__php__php_datetime_set_timezone__?
+echo date_default_timezone_get(); //UTC  //Read more at https://www.php.net/manual/en/function.date-default-timezone-get.php
+date_default_timezone_set('America/Los_Angeles'); 
+$date = new \DateTime(); $date-&gt;setTimezone(new \DateTimeZone('+0800')); //GMT echo $date-&gt;format('Y-m-d H:i:s'); // 2020-11-20 15:23:49

@@ -1,0 +1,4 @@
+__code-examples__javascript__copy_text_to_clipboard_javascript_react__?
+onClick={() =&gt; {navigator.clipboard.writeText(this.state.textToCopy)}}
+ &lt;buttononClick={() =&gt; navigator.clipboard.writeText(&quot;Copy this text to clipboard&quot;)}&gt;   Copy &lt;/button&gt;
+&lt;button    onClick={() =&gt;  navigator.clipboard.writeText('Copy this text to clipboard')} &gt;   Copy &lt;/button&gt;

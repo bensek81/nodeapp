@@ -1,0 +1,4 @@
+__code-examples__python__check_python_32_or_64__?
+import sys sys.maxsize &gt; 2**32  # it should display True in case of 64bit and False in case of 32bit
+# from your Windows/Linux shell run: python -c &quot;import sys; print(sys.maxsize &gt; 2**32);&quot; # True --&gt; 64 bits, False --&gt; 32 bits
+import struct print(struct.calcsize(&quot;P&quot;)*8)

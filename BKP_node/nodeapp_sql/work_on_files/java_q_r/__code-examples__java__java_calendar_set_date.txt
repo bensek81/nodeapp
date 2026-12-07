@@ -1,0 +1,2 @@
+__code-examples__java__java_calendar_set_date__?
+package com.tutorialspoint;  import java.util.Calendar;  public class CalendarDemo {    public static void main(String[] args) {        // create a calendar       Calendar cal = Calendar.getInstance();        // print current time       System.out.println(&quot;Current year is :&quot; + cal.getTime());        // set the year,month and day to something else       cal.set(1995, 5, 25);        // print the result       System.out.println(&quot;Altered year is :&quot; + cal.getTime());     } }

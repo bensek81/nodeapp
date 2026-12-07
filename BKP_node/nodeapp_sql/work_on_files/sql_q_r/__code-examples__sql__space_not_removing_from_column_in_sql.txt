@@ -1,0 +1,2 @@
+__code-examples__sql__space_not_removing_from_column_in_sql__?
+update thetable set thecolumn = rtrim(replace(thecolumn, char(160), char(32))) 

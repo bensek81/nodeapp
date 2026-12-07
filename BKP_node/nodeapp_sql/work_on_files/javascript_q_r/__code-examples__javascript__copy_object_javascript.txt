@@ -1,0 +1,5 @@
+__code-examples__javascript__copy_object_javascript__?
+var x = {myProp: &quot;value&quot;}; var y = Object.assign({}, x); 
+// es6 const obj = {name: 'john', surname: 'smith'}; const objCopy = {...obj};
+var x = {key: 'value'} var y = JSON.parse(JSON.stringify(x))  //this method actually creates a reference-free version of the object, unlike the other methods //If you do not use Dates, functions, undefined, regExp or Infinity within your object
+var sheep={&quot;height&quot;:20,&quot;name&quot;:&quot;Melvin&quot;};  var clonedSheep=JSON.parse(JSON.stringify(sheep));    //note: cloning like this will not work with some complex objects such as:  Date(), undefined, Infinity  // For complex objects try: lodash's cloneDeep() method or angularJS angular.copy() method

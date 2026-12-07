@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__vscode_react_cannot_find_moudle_when_import_image__?
+create global.d.ts file in folder src,and add this line
+
+declare module "*.jpg" {
+  export default "" as string;
+}
+declare module "*.png" {
+  export default "" as string;
+}

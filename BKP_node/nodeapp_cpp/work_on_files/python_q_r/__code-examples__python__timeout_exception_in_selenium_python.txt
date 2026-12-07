@@ -1,0 +1,2 @@
+__code-examples__python__timeout_exception_in_selenium_python__?
+from selenium import webdriver from selenium.common.exceptions import TimeoutException  Driver = webdriver.Firefox() try:     Driver.set_page_load_timeout(1)     Driver.get(&quot;http://www.engadget.com&quot;) except TimeoutException as ex:     isrunning = 0     print(&quot;Exception has been thrown. &quot; + str(ex))     Driver.close()

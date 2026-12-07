@@ -1,0 +1,2 @@
+__code-examples__python__pandas_series_select_first_value__?
+df = pd.DataFrame([[1, 2], [3, 4]], ['a', 'b'], ['A', 'B']) df['A'].iloc[0]  # first item in a Series (Column)

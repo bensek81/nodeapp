@@ -1,0 +1,2 @@
+__code-examples__sql__clear_query_cache_sql_server__?
+DBCC FREEPROCCACHE DBCC DROPCLEANBUFFERS  DBCC DROPCLEANBUFFERS clears clean (unmodified) pages from the buffer pool Precede that with a CHECKPOINT to flush any dirty pages to disk first DBCC FLUSHPROCINDB clears execution plans for that database

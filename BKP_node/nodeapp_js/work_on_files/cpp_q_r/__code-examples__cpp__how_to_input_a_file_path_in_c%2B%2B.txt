@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_input_a_file_path_in_c%2B%2B__?
+int main() {     std::cout &lt;&lt; &quot;Please enter the file name: &quot;;     std::string name;     std::getline (std::cin, name);     ifstream ifs(name.c_str());     if (!ifs) error(&quot;can't open input file &quot;, name);      vector &lt; Point &gt; points;     Point p;     while (ifs &gt;&gt; p) points.push_back(p);     // .... }

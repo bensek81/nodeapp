@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__find_name_description_jquery_children%28%29__?
+$(this).children('div').show();__code-examples__javascript__frameworks__jquery__find_name_description_jquery_children%28%29__?
+{
+    'name': $(this).children('input[name="paramName"]').val(),
+    'value': $(this).children('input[name="paramPrice"]').val()
+};

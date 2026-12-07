@@ -1,0 +1,101 @@
+__code-examples__javascript__frameworks__react__how_to_set_value_in_array_react_hook_usestate__?
+setTheArray([...theArray, newElement]);__code-examples__javascript__frameworks__react__how_to_set_value_in_array_react_hook_usestate__?
+const {useState, useCallback} = React;
+function Example() {
+    const [theArray, setTheArray] = useState([]);
+    const addEntryClick = () => {
+        setTheArray([...theArray, `Entry ${theArray.length}`]);
+    };
+    return [
+        <input type="button" onClick={addEntryClick} value="Add" />,
+        <div>{theArray.map(entry =>
+          <div>{entry}</div>
+        )}
+        </div>
+    ];
+}
+
+ReactDOM.render(
+    <Example />,
+    document.getElementById("root")
+);__code-examples__javascript__frameworks__react__how_to_set_value_in_array_react_hook_usestate__?
+const[array,setArray]= useState([
+        {id: 1, value: "a string", othervalue: ""},
+        {id: 2, value: "another string", othervalue: ""},
+        {id: 3, value: "a string", othervalue: ""},
+    ])
+
+const updateItem =(id, whichvalue, newvalue)=> {
+  var index = array.findIndex(x=> x.id === id);
+
+  let g = array[index]
+  g[whichvalue] = newvalue
+  if (index === -1){
+    // handle error
+    console.log('no match')
+  }
+  else
+    setArray([
+      ...array.slice(0,index),
+      g,
+      ...array.slice(index+1)
+    ]
+            );
+}
+//how to use the function    
+onPress={()=>updateItem(2,'value','ewfwf')}
+onPress={()=>updateItem(1,'othervalue','ewfwf')}
+/*
+the first input of the function is the id of the item
+the second input of the function is the atrribute that you wish to change
+the third input of the function is the new value for that attribute
+It's a pleasure :0
+~atlas
+*/__code-examples__javascript__frameworks__react__how_to_set_value_in_array_react_hook_usestate__?
+// sample datas structure
+/* const datas = [
+    {
+      id:   1,
+      name: 'john',
+      gender: 'm'
+    }
+    {
+      id:   2,
+      name: 'mary',
+      gender: 'f'
+    }
+] */ // make sure to set the default value in the useState call (I already fixed it)
+
+const [datas, setDatas] = useState([
+    {
+      id:   1,
+      name: 'john',
+      gender: 'm'
+    }
+    {
+      id:   2,
+      name: 'mary',
+      gender: 'f'
+    }
+]);
+
+const updateFieldChanged = index => e => {
+
+    console.log('index: ' + index);
+    console.log('property name: '+ e.target.name);
+    let newArr = [...datas]; // copying the old datas array
+    newArr[index] = e.target.value; // replace e.target.value with whatever you want to change it to
+
+    setDatas(newArr); // ??
+}
+
+return (
+    <React.Fragment>
+        { datas.map( (data, index) => {
+              <li key={data.name}>
+                <input type="text" name="name" value={data.name} onChange={updateFieldChanged(index)}  />
+              </li>
+          })
+        }
+    </React.Fragment>
+)

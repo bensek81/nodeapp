@@ -1,0 +1,2 @@
+__code-examples__php__how_to_add_two_array_in_single_array_without_repetation_in_php__?
+&lt;?php 	$array1=array(&quot;CPU&quot;,&quot;Mouse&quot;,&quot;Monitor&quot;); 	$array2=array(&quot;Key-Board&quot;,&quot;Monitor&quot;,&quot;Printer&quot;); 	$array = array_unique(array_merge($array1, $array2)); 	print_r($array); ?&gt; 

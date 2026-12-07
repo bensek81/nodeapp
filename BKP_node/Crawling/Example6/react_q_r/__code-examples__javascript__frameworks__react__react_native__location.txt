@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_native__location__?
+// npm install @react-native-community/geolocation 
+// npx react-native link @react-native-community/geolocation
+import Geolocation from '@react-native-community/geolocation';
+Geolocation.getCurrentPosition(info => console.log(info));__code-examples__javascript__frameworks__react__react_native__location__?
+npm i -S react-native-get-location

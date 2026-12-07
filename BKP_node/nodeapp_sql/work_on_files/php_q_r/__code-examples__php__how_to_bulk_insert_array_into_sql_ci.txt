@@ -1,0 +1,2 @@
+__code-examples__php__how_to_bulk_insert_array_into_sql_ci__?
+$data = array(    array(       'title' =&gt; 'My title' ,       'name' =&gt; 'My Name' ,       'date' =&gt; 'My date'    ),    array(       'title' =&gt; 'Another title' ,       'name' =&gt; 'Another Name' ,       'date' =&gt; 'Another date'    ) );  $this-&gt;db-&gt;insert_batch('mytable', $data); 

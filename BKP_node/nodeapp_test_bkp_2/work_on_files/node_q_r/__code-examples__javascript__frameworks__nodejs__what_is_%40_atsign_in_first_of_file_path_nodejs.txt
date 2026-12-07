@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__what_is_%40_atsign_in_first_of_file_path_nodejs__?
+  const path = require('path');
+
+  ...
+  resolve: {
+    extensions: ['.js', '.vue', '.json'],
+    alias: {
+      ...
+      '@': path.resolve('src'),
+    }
+  },
+  ...

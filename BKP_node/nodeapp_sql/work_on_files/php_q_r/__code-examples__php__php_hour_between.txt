@@ -1,0 +1,2 @@
+__code-examples__php__php_hour_between__?
+$currentTime = (new DateTime('01:00'))-&gt;modify('+1 day'); $startTime = new DateTime('22:00'); $endTime = (new DateTime('07:00'))-&gt;modify('+1 day');  if ($currentTime &gt;= $startTime &amp;&amp; $currentTime &lt;= $endTime) {     // Do something }

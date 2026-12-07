@@ -1,0 +1,2 @@
+__code-examples__html__how_to_display_the_first_frame_of_the_video_element_in_html__?
+Try appending  #t={seconds} to the end of your src value. Here's an example:  &lt;video width=&quot;300&quot; height=&quot;150&quot;&gt;    &lt;source src=&quot;testvideo.mp4#t=0.1&quot; type=&quot;video/mp4&quot; /&gt; &lt;/video&gt;  It works fine on Chrome/Firefox and many other browsers.

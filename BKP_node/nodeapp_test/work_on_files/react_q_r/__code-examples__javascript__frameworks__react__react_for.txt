@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__react__react_for__?
+function NameList() {
+	const names = ['Bruce', 'Clark', 'Diana']
+    return (
+    	<div>
+      {names.map(name => <h2>{name}</h2>)}
+      	</div>
+    )
+}__code-examples__javascript__frameworks__react__react_for__?
+render() {
+  const elements = ['one', 'two', 'three'];
+
+  const items = []
+
+  for (const [index, value] of elements.entries()) {
+    items.push(<li key={index}>{value}</li>)
+  }
+
+  return (
+    <div>
+      {items}
+    </div>
+  )
+}

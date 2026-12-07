@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__jquery_populate_form_json__?
+//Plugin  
+(function($){
+    $.fn.setFormData = function(data){
+        let t = this;
+        $.each(data, function(key, value) {  
+            var ctrl = $(t).find('[name='+key+']');  
+            switch(ctrl.prop("type")) { 
+                case "radio": case "checkbox": case "select":   
+                    ctrl.each(function() {
+                        if($(this).attr('value') == value) $(this).attr("checked",value);
+                    });   
+                    break; 
+                    case "select" :
+                    // manipulate select?
+                    ctrl.val(value); 
+                    break;
+                default:
+                    ctrl.val(value); 
+            }  
+        });  
+    }
+  })(jQuery);
+
+//Call
+$('#form').setFormData(someData);

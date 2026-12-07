@@ -1,0 +1,4 @@
+__code-examples__css__there_is_no_tracking_information_for_the_current_branch__?
+git branch --set-upstream-to=origin/master master git pull 
+# You could specify what branch you want to pull  git pull origin master  # Or you could set it up so that your local master branch tracks github master # branch as an upstream:  git branch --set-upstream-to=origin/master master git pull
+$ git branch * master 

@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_add_boolean_column_in_postgresql__?
+ALTER TABLE users   ADD COLUMN &quot;priv_user&quot; BOOLEAN DEFAULT FALSE; 
+PostgreSQL supports a single Boolean data type: BOOLEAN that can have three values: true , false and NULL . PostgreSQL uses one byte for storing a boolean value in the database. The BOOLEAN can be abbreviated as BOOL .

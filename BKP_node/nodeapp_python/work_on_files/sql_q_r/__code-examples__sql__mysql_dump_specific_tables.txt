@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_dump_specific_tables__?
+#note by specifying -p flag without a password it'll prompt you for pass  #dump specific files to a SQL file mysqldump -u userHERE -p --lock-tables=false database_name table1 table2 table3 &gt; mydb_tables.sql   #if you want to import a file into the data use this mysql -u userHERE -p database_name &lt; file.sql

@@ -1,0 +1,7 @@
+__code-examples__shell__ip_address_ubuntu__?
+ip address show
+# when you're on your terminal Window :  ipconfig  # on macOS :  ifconfig | grep &quot;inet&quot; | grep -v 127.0.0.1  # on Linux :   hostname -I
+Open your command prompt and type following command shown below and press enter  ifconfig -a
+curl ifconfig.me
+$ systemd-resolve --status | grep Current 
+ip a

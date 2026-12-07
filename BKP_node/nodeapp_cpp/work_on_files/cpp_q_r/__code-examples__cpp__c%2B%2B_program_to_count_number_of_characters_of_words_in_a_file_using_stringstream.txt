@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_program_to_count_number_of_characters_of_words_in_a_file_using_stringstream__?
+string words[2000] = {&quot;&quot;}; // fills all elements with blank string int wordIndex = 0; while( fileToBeOpened.good() &amp;&amp; wordIndex &lt; 2000)     fileToBeOpened &gt;&gt; words[ wordIndex++ ];

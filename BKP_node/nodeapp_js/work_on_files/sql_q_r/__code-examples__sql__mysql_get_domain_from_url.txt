@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_get_domain_from_url__?
+SUBSTRING_INDEX(SUBSTRING_INDEX(SUBSTRING_INDEX(SUBSTRING_INDEX(target_url, '/', 3), '://', -1), '/', 1), '?', 1) AS domain

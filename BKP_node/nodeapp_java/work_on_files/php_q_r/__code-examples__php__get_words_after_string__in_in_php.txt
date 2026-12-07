@@ -1,0 +1,2 @@
+__code-examples__php__get_words_after_string__in_in_php__?
+$string = &quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla felis diam, mattis id elementum eget, ullamcorper et purus.&quot;; $prefix = &quot;Nulla&quot;; $index = strpos($string, $prefix) + strlen($prefix); $result = substr($string, $index); 

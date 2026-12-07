@@ -1,0 +1,6 @@
+__code-examples__sql__mysql_remove_user_privileges__?
+DROP USER 'jeffrey'@'localhost';
+REVOKE ALL ON dbname.* FROM 'username'@'localhost';
+DROP USER IF EXISTS 'user'@'127.0.0.1' ;
+REVOKE ALL PRIVILEGES ON database_name.* FROM 'username'@'host'; OR  DROP USER 'username'@'host';
+DROP USER 'jeffrey'@'localhost';  FOR DELETING USER 

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_select_top_2_of_each_group__?
+SELECT * FROM  ( SELECT column1,  column2, cloumn3,  row_number() over (PARTITION BY ColumnToGroupBy ORDER BY ColumnToOrderBy DESC) AS TempColumnName FROM cities ) AS TempTableName WHERE TempTableName &lt;= 2 

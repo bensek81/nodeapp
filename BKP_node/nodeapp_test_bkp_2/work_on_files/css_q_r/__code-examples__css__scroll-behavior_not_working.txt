@@ -1,0 +1,2 @@
+__code-examples__css__scroll-behavior_not_working__?
+/*Here is one solution if scroll-behavior does not work for you (this worked for me)*/  #example {   -webkit-scroll-behavior: auto !important; }  /*So just add -webkit- in front of the scroll-behavior!*/

@@ -1,0 +1,6 @@
+__code-examples__python__hex_to_rgb_python__?
+from colormap import rgb2hex from colormap import hex2rgb  print(rgb2hex(255, 255, 255)) print(hex2rgb('#FFFFFF'))  &gt;&gt;&gt; #FFFFFF &gt;&gt;&gt; (255, 255, 255)
+def hex2rgb(color):   hex = color.lstrip('#')   rgb = tuple(int(hex[i:i+2], 16) for i in (0, 2, 4))      return rgb  hex_color = &quot;#B4FBB8&quot; rgb_color = hex2rgb(hex_color)  print(rgb_color) #(180, 251, 184)
+h = input('Enter hex: ').lstrip('#') print('RGB =', tuple(int(h[i:i+2], 16) for i in (0, 2, 4)))
+# Convert RGB to HEX rgb = (255,255,255) # ---------&gt; pure white print(&quot;#%02x%02x%02x&quot; % rgb) # -----&gt; #ffffff  #													- sabz
+import matplotlib  print(matplotlib.colors.to_hex([ 0.47, 0.0, 1.0 ])) print(matplotlib.colors.to_hex([ 0.7, 0.321, 0.3, 0.5 ], keep_alpha=True))  print(matplotlib.colors.to_rgb(&quot;#aabbcc&quot;)) print(matplotlib.colors.to_rgb(&quot;#ddee9f&quot;))

@@ -1,0 +1,3 @@
+__code-examples__javascript__multiline_textinput_in_react_native__?
+&lt;TextInput             style={styles.postInput}             onChangeText={text=&gt; setInput({...input, body:text})}             multiline={true}             numberOfLines={3}             placeholder=&quot;Write On the Wall&quot;             underlineColorAndroid='transparent'             require={true} /&gt;                const styles = StyleSheet.create({                     postInput: {       fontSize: 24,       borderColor:'#42435b',       borderWidth:1,       margin:10,       fontFamily: &quot;Outrun future&quot;       }})
+Style prop: (React native TextInput) textAlignVertical: 'top';

@@ -1,0 +1,7 @@
+__code-examples__css__backgroud_color_css__?
+body {   background-color: green; }
+html,body {   background-color: red; }
+&lt;body bgcolor=&quot;some color&quot;&gt;  HTML goes here &lt;/body&gt;
+/* To apply color to background you have to use 'background-color' property and value of property is color name. */ html,body {   background-color: blue; }
+//javascript type css: document.body.style.backgroundColor = &quot;blue&quot;; // or inline css: &lt;div style=&quot;background-color: blue;&quot;&gt;&lt;/div&gt;
+ background-color: blue;

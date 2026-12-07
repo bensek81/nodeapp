@@ -1,0 +1,2 @@
+__code-examples__javascript__change_header_background_color_on_scroll_css__?
+/*      .active { background-color: #fff} */ $(function() {     $(window).on(&quot;scroll&quot;, function() {         if($(window).scrollTop() &gt; 50) {             $(&quot;.header&quot;).addClass(&quot;active&quot;);         } else {            $(&quot;.header&quot;).removeClass(&quot;active&quot;);         }     }); });

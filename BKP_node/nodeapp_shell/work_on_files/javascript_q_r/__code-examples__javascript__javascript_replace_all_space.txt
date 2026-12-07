@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_replace_all_space__?
+// replaces spaces with '_' str = str.replace(/ /g, &quot;_&quot;); // or str = str.split(' ').join('_');
+var replaced = str.replace(/ /g, '_');
+var str = 'a b c'; var replaced = str.split(' ').join('_');
+var string = &quot;Javascript is fun&quot;; var newString = string.replace(&quot; &quot;, &quot;_&quot;); console.log(newString); // Javascript_is_fun

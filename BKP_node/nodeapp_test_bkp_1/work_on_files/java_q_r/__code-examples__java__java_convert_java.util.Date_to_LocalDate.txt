@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_java.util.Date_to_LocalDate__?
+Date yourDate = new Date(); // this will be your java.util.Date instance to convert LocalDate date = yourDate.toInstant().atZone(ZoneId.systemDefault()).toLocalDate(); 

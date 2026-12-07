@@ -1,0 +1,4 @@
+__code-examples__php__php_return_json_data__?
+//e.g your JSON Req is like this {&quot;UserName&quot;:&quot;Ranish&quot;,&quot;Password&quot;:&quot;asdasdasd&quot;} $jsonReqUrl  = &quot;php://input&quot;; $reqjson = file_get_contents($jsonReqUrl); $reqjsonDecode = json_decode($reqjson, true); echo $reqjsonDecode['UserName'];
+header('Content-Type: application/json');   $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;); echo json_encode($colors);
+$json = ' {     &quot;type&quot;: &quot;donut&quot;,     &quot;name&quot;: &quot;Cake&quot;,     &quot;toppings&quot;: [         { &quot;id&quot;: &quot;5002&quot;, &quot;type&quot;: &quot;Glazed&quot; },         { &quot;id&quot;: &quot;5006&quot;, &quot;type&quot;: &quot;Chocolate with Sprinkles&quot; },         { &quot;id&quot;: &quot;5004&quot;, &quot;type&quot;: &quot;Maple&quot; }     ] }';  $yummy = json_decode($json);  print_r($yummy); 

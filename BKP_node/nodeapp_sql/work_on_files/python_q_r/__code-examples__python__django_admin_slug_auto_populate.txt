@@ -1,0 +1,2 @@
+__code-examples__python__django_admin_slug_auto_populate__?
+ #models.py from django.db import models  from django_extensions.db.fields import AutoSlugField  class MyModel(models.Model):     title = models.CharField(max_length=42)     slug = AutoSlugField(populate_from=['title', 'description', 'get_author_name'])

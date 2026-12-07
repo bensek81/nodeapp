@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_get_current_time__?
+import { Component } from '@angular/core'; @Component({     selector: 'my-app',     template: `{{ now }}` }) export class AppComponent {     public now: Date = new Date();      constructor() {         setInterval(() =&gt; {           this.now = new Date();         }, 1);     } }

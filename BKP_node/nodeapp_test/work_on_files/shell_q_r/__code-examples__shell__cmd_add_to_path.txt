@@ -1,0 +1,5 @@
+__code-examples__shell__cmd_add_to_path__?
+set PATH=%PATH%;C:\your\path\here\
+# update path only for the current session set PATH=%PATH%;C:\your\path\here\  # update the path permanently setx /M PATH &quot;%PATH%;C:\your\path\here\&quot;
+Go here  https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/
+// Windows Settings &gt; System &gt; About &gt; Advanced system settings Environment variables

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__react_map_2darray__?
+import React from "react";
+
+export default function App() {
+  const cart = [
+    ["Corn", "Potato", "Radish"],
+    ["Tomato", "Graphes", "Mango"],
+  ];
+  return (
+    <div>
+      {cart.map((items, index) => {
+        return (
+          <ol>
+            {items.map((subItems, sIndex) => {
+              return <li> {subItems} </li>;
+            })}
+          </ol>
+        );
+      })}
+    </div>
+  );
+}

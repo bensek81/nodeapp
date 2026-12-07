@@ -1,0 +1,3 @@
+__code-examples__php__redirect_back_in_codeigniter__?
+//You can use redirect in codeigniter by loading helper 'url' $this-&gt;load-&gt;helper('url');  //The redirects functions accepts two parameters to execute the function first is 'Location Url' and second parameter allows the developer to use different HTTP commands to perform the redirect &quot;location&quot; or &quot;refresh&quot;. if (!$user_logged_in) {   redirect('/account/login', 'refresh'); }
+This should help : http://www.codeigniter.com/user_guide/libraries/user_agent.html  $this-&gt;load-&gt;library('user_agent'); if ($this-&gt;agent-&gt;is_referral()){     echo $this-&gt;agent-&gt;referrer(); }  or straight PHP:  redirect($_SERVER['HTTP_REFERER']);

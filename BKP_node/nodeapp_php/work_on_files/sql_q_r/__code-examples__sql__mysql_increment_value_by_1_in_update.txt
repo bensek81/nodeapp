@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_increment_value_by_1_in_update__?
+mysql_query(&quot;     UPDATE member_profile      SET points = points + 1     WHERE user_id = '&quot;.$userid.&quot;' &quot;); 

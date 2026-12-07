@@ -1,0 +1,4 @@
+__code-examples__php__laravel_drop_column_softdeletes__?
+public function down() {   Schema::table('users', function (Blueprint $table) {     $table-&gt;dropSoftDeletes();   }); }
+// To drop a column, use the dropColumn method on the schema builder. // Before dropping columns from a SQLite database, you will need to add // the doctrine/dbal dependency to your composer.json file and run the // composer update command in your terminal to install the library:  Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn('votes'); });
+Schema::table('users', function($table) {     $table-&gt;string(&quot;title&quot;);     $table-&gt;text(&quot;description&quot;);     $table-&gt;timestamps(); });

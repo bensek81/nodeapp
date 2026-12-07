@@ -1,0 +1,3 @@
+__code-examples__php__laravel_migration_on_delete_set_null__?
+$table-&gt;...-&gt;onDelete('set null');
+$table-&gt;foreignId('user_id')       -&gt;constrained()       -&gt;onDelete('cascade');

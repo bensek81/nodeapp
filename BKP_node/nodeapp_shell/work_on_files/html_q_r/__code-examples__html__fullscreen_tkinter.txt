@@ -1,0 +1,4 @@
+__code-examples__html__fullscreen_tkinter__?
+import tkinter as tk root = tk.Tk()  root.attributes('-fullscreen',True)
+import tkinter as tk root = tk.Tk()  root.overrideredirect(True) root.overrideredirect(False) root.attributes('-fullscreen',True)
+selfName.state('zoomed')

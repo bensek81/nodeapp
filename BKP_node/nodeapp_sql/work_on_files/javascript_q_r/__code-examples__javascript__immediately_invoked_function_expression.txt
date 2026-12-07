@@ -1,0 +1,6 @@
+__code-examples__javascript__immediately_invoked_function_expression__?
+(function () {     statements })();
+(function() {   /* */ })() 
+result = (function(a, b){     return a - b; })(100, 42);  console.log(result); // 58
+(() =&gt; {   /* */ })() 
+(function () {     var aName = &quot;Barry&quot;; })(); // Variable aName is not accessible from the outside scope aName // throws &quot;Uncaught ReferenceError: aName is not defined&quot; 

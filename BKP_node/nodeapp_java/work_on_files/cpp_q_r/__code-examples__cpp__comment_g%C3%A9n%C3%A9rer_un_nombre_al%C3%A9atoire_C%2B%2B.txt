@@ -1,0 +1,2 @@
+__code-examples__cpp__comment_g%C3%A9n%C3%A9rer_un_nombre_al%C3%A9atoire_C%2B%2B__?
+#include &lt;stdlib.h&gt; #include &lt;stdio.h&gt; #include &lt;time.h&gt;  int Rand( int a, int b) {        int nRand ;        nRand= a + (int)((float)rand() * (b-a+1) / (RAND_MAX-1)) ;        return nRand; }  int main() {        int i;        srand((unsigned)time(0));        for (i=0; i&lt;10; i++)        {                printf(&quot;nRand[%d]=%d\n&quot;,i,Rand(-100,100));        }        return 0; }

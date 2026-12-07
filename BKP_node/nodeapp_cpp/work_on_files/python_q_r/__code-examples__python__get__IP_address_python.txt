@@ -1,0 +1,2 @@
+__code-examples__python__get__IP_address_python__?
+import socket     hostname = socket.gethostname()     IPAddr = socket.gethostbyname(hostname)     print(&quot;Your Computer Name is:&quot; + hostname)     print(&quot;Your Computer IP Address is:&quot; + IPAddr)  #How to get the IP address of a client using socket

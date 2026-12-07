@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_date_difference_in_months__?
+function monthDiff(d1, d2) {     var months;     months = (d2.getFullYear() - d1.getFullYear()) * 12;     months -= d1.getMonth();     months += d2.getMonth();     return months &lt;= 0 ? 0 : months; }

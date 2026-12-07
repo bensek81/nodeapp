@@ -1,0 +1,9 @@
+5
+
+Tue Oct 12 2021 10:53:33 GMT+0100 (GMT+01:00)
+
+ '0000-00-00' for column '
+
+SET
+  SQL_MODE = 'ALLOW_INVALID_DATES';
+

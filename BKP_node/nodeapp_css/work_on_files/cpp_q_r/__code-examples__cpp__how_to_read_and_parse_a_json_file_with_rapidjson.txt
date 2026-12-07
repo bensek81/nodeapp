@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_read_and_parse_a_json_file_with_rapidjson__?
+FILE *fp = fopen(&quot;input.json&quot;, &quot;r&quot;); // stupid windows need rb     char buf[0XFFFF];       //FileReadStream(FILE *fp, char *buffer, std::size_t bufferSize)     rapidjson::FileReadStream input(fp, buf, sizeof(buf));     rapidjson::Document document;     document.ParseStream(input);     fclose(fp);  	cout &lt;&lt; document[&quot;hello&quot;].GetString() &lt;&lt; endl;

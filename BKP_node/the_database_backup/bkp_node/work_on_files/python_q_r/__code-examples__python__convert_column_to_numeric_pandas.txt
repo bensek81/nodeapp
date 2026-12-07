@@ -1,0 +1,6 @@
+__code-examples__python__convert_column_to_numeric_pandas__?
+df[[column_name]].astype(int)
+# convert all columns of DataFrame df = df.apply(pd.to_numeric) # convert all columns of DataFrame  # convert just columns &quot;a&quot; and &quot;b&quot; df[[&quot;a&quot;, &quot;b&quot;]] = df[[&quot;a&quot;, &quot;b&quot;]].apply(pd.to_numeric)
+# (1) Round to specific decimal places &ndash; Single DataFrame column df['DataFrame column'].round(decimals=number of decimal places needed)  # (2) Round up &ndash; Single DataFrame column df['DataFrame column'].apply(np.ceil)  # (3) Round down &ndash; Single DataFrame column df['DataFrame column'].apply(np.floor)  # (4) Round to specific decimals places &ndash; Entire DataFrame df.round(decimals=number of decimal places needed)
+# convert Series my_series = pd.to_numeric(my_series)  # convert column &quot;a&quot; of a DataFrame df[&quot;a&quot;] = pd.to_numeric(df[&quot;a&quot;]) 
+&gt;&gt;&gt; s = pd.Series([&quot;8&quot;, 6, &quot;7.5&quot;, 3, &quot;0.9&quot;]) # mixed string and numeric values &gt;&gt;&gt; s 0      8 1      6 2    7.5 3      3 4    0.9 dtype: object  &gt;&gt;&gt; pd.to_numeric(s) # convert everything to float values 0    8.0 1    6.0 2    7.5 3    3.0 4    0.9 dtype: float64 

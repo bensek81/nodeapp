@@ -1,0 +1,2 @@
+__code-examples__php__program_logic_for_second_largest_number_in_an_array_in_php__?
+function secondHighest(array $arr) { &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;sort($arr); &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;echo $arr[sizeof($arr)-2]; } &nbsp; &nbsp; secondHighest(array( 4, 9, 5, 2, 8, 0, 3, 22)); 

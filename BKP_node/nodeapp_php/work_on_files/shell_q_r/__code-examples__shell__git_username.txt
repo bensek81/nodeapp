@@ -1,0 +1,7 @@
+__code-examples__shell__git_username__?
+git config --global user.name &quot;Your Name&quot; git config --global user.email &quot;youremail@yourdomain.com&quot;
+git config --global user.email &quot;my.adresse@hotmail.com&quot; git config --global user.name &quot;My Name&quot;
+$ git config --global user.name &quot;John Doe&quot; $ git config --global user.email johndoe@example.com
+$ git config --global user.name &gt; &quot;John Smith&quot;  $ git config --global user.email  &gt; &quot;johnsmith@example.com&quot;  if you have configured multiple git users in your machine $ git config --global user.name ### It will give name of git user who is globaly scoped $ git config user.name ### It will give name of git user who has scope with respect to current repository 
+To set your global username/email configuration: Open the command line. Set your username: git config --global user.name &quot;FIRST_NAME LAST_NAME&quot; Set your email address: git config --global user.email &quot;MY_NAME@example.com&quot; To set repository-specific username/email configuration: From the command line, change into the repository directory. Set your username: git config user.name &quot;FIRST_NAME LAST_NAME&quot; Set your email address: git config user.email &quot;MY_NAME@example.com&quot; Verify your configuration by displaying your configuration file: cat .git/config
+git config --global user.email &quot;my.adresse@hotmail.com&quot;

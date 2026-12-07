@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__react-native_array.filter_by_index_arrow_function__?
+_onHandleRemoveSubmittedPicture = async (i, pictureindex) => {
+	console.log('_onHandleRemoveSubmittedPicture: Entering Function');
+	console.log('_onHandleRemoveSubmittedPicture: index passed in is: ', pictureindex);
+//
+// in react-native, removing an item from an array. SelectedStoryPhotos is the array name, remember item is the array item, index is it's position in the arry, picture
+// index is the index of the array item you want removed passed in.
+// 
+	this.setState(state => {
+		const selectedStoryPhotos = state.selectedStoryPhotos.filter((item, index) => pictureindex !== index);
+		return {selectedStoryPhotos,
+		};
+	});
+	console.log('_onHandleRemoveSubmittedPicture: selectedStoryPhotos after removal of index',pictureindex,'array = ',this.state.selectedStoryPhotos);
+}__code-examples__javascript__frameworks__react__react-native_array.filter_by_index_arrow_function__?
+//
+// in react-native, removing an item from an array. SelectedStoryPhotos is the array name, remember item is the array item, index is it's position in the arry, picture
+// index is the index of the array item you want removed passed in.
+// 
+	this.setState(state => {
+		const selectedStoryPhotos = state.selectedStoryPhotos.filter((item, index) => pictureindex !== index);
+		return {selectedStoryPhotos,
+		};
+	});__code-examples__javascript__frameworks__react__react-native_array.filter_by_index_arrow_function__?
+const handleChange = (e) => {
+      const id = hospitalsDetails.filter(obj => obj.hospitalName == e.target.value)
+      setCurrentApp({ ...currentApp, [e.target.id]: e.target.value, ["hospitalID"]: id.hospitalID })  
+}

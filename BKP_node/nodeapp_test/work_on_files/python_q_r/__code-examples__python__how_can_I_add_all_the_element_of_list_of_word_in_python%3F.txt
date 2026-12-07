@@ -1,0 +1,2 @@
+__code-examples__python__how_can_I_add_all_the_element_of_list_of_word_in_python%3F__?
+l = ['aaa', 'bbb', 'ccc']  s = ''.join(l) print(s) # aaabbbccc  s = ','.join(l) print(s) # aaa,bbb,ccc  s = '-'.join(l) print(s) # aaa-bbb-ccc  s = '\n'.join(l) print(s) # aaa # bbb # ccc 

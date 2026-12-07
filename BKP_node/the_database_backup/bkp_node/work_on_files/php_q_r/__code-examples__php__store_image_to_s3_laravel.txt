@@ -1,0 +1,2 @@
+__code-examples__php__store_image_to_s3_laravel__?
+// Products controller use Illuminate\Support\Facades\Storage;  $image = $request-&gt;file('image'); $filePath = 'images/' . $image-&gt;getClientOriginalName(); Storage::disk('s3')-&gt;put($filePath, file_get_contents($image), 'public');

@@ -1,0 +1,2 @@
+__code-examples__python__create_data_dir_in_python__?
+import os  # define the name of the directory to be created path = &quot;/tmp/year&quot;  try:     os.mkdir(path) except OSError:     print (&quot;Creation of the directory %s failed&quot; % path) else:     print (&quot;Successfully created the directory %s &quot; % path) 

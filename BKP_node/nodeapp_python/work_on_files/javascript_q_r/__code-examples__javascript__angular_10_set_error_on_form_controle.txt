@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_10_set_error_on_form_controle__?
+formData.form.controls['email'].setErrors({'incorrect': true});  // or  this.registerReactiveForm.get('phoneOrEmail').setErrors({'incorrect': true }) // or use markAsTouched method on form controle or markAs.... angular form controle methods formData.form.controls['email'].markAsTouched(); 

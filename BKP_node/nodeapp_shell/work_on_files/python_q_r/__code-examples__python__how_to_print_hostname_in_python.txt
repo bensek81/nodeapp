@@ -1,0 +1,2 @@
+__code-examples__python__how_to_print_hostname_in_python__?
+# Use socket and its gethostname() functionality.  # This will get the hostname of the computer where the Python interpreter is running: import socket print(socket.gethostname())

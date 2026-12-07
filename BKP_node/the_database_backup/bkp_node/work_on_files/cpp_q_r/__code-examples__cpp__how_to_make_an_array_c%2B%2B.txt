@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_make_an_array_c%2B%2B__?
+int foo [] = { 16, 2, 77, 40, 12071 };
+int foo [5];
+// An example of using std::array // Basic syntax: std::array&lt;TYPE, SIZE&gt; NAME; // Note that the size must be a constant  #include &lt;iostream&gt; #include &lt;array&gt; // Use std::array  int main() { 	std::array&lt;int, 10&gt; arr;   	arr[0] = 5; // Setting an element   	std::cout &lt;&lt; arr[0] &lt;&lt; std::endl; // Element access   	std::cout &lt;&lt; arr.at(0) &lt;&lt; std::endl; // Element access with bounds checking }
+int foo[5] = {0};

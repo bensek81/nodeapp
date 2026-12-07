@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_js_code_for_saving_first_middle_and_last_name__?
+var studentFullName="John Smith";
+var details=[]
+var details=studentFullName.split(' ');
+console.log("StudentFirstName="+details[0])
+console.log("StudentLastName="+details[1]);

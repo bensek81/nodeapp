@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__express__generate_express_js_project__?
+npm i express -g
+
+express --view=pug myapp$ npx express-generator
+var express=require('express');
+var app=express();
+
+app.get('/',function(req,res){
+	res.send("Hello World!");
+});
+
+var server=app.listen(3000,function() {});

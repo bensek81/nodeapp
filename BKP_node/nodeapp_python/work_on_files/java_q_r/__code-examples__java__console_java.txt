@@ -1,0 +1,3 @@
+__code-examples__java__console_java__?
+try(Scanner scan=new Scanner(System.in)){ 	//read from console 	String textRead=scan.nextLine(); 	//write to console   	System.out.println(textRead); }
+# comile Java class javac YourClass.java # run compiled Java class java YourClass # run Java class directly java YourClass.java # run JAR java -jar YourJar.jar

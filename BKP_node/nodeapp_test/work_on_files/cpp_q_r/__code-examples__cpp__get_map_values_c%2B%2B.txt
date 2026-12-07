@@ -1,0 +1,2 @@
+__code-examples__cpp__get_map_values_c%2B%2B__?
+template&lt;typename TK, typename TV&gt; std::vector&lt;TV&gt; extract_values(std::map&lt;TK, TV&gt; const&amp; input_map) {   std::vector&lt;TV&gt; retval;   for (auto const&amp; element : input_map) {     retval.push_back(element.second);   }   return retval; }

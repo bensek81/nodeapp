@@ -1,0 +1,2 @@
+__code-examples__css__Carte__?
+    var m = new Map();     m.set(1, &quot;black&quot;);     m.set(2, &quot;red&quot;);      for (var n of m) {         console.log(n);     }      // Output:     // 1,black     // 2,red

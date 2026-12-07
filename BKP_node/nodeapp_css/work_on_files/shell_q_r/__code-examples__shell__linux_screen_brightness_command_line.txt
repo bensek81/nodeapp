@@ -1,0 +1,2 @@
+__code-examples__shell__linux_screen_brightness_command_line__?
+$ xrandr | grep &quot; connected&quot; | cut -f1 -d &quot; &quot; VGA1 $ xrandr --output VGA1 --brightness 0.7

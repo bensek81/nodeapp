@@ -1,0 +1,2 @@
+__code-examples__java__Java_code_to_print_odd_number__?
+class JavaExample {    public static void main(String args[]) { 	int n = 100; 	System.out.print(&quot;Odd Numbers from 1 to &quot;+n+&quot; are: &quot;); 	for (int i = 1; i &lt;= n; i++) { 	   if (i % 2 != 0) { 		System.out.print(i + &quot; &quot;); 	   } 	}    } }

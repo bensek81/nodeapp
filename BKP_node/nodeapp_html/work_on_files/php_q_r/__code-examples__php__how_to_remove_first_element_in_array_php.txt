@@ -1,0 +1,3 @@
+__code-examples__php__how_to_remove_first_element_in_array_php__?
+&lt;?php $stack = array(&quot;orange&quot;, &quot;banana&quot;, &quot;apple&quot;, &quot;raspberry&quot;); $fruit = array_shift($stack); print_r($stack); ?&gt;   // Array // ( //     [0] =&gt; banana //     [1] =&gt; apple //     [2] =&gt; raspberry // )
+$arr = [1,2,3,4]; array_shift($arr); print_r($arr); // [2,3,4]

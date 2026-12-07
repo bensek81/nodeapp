@@ -1,0 +1,4 @@
+__code-examples__shell__get_the_size_of_files_in_a_directory_linux__?
+# Displays all the files and sizes in MB or GB du -h --max-depth=1 
+du -lh --max-depth=1 --block-size=M | sort -nr
+ls -l filename   #Displays Size of the specified file ls -l *          #Displays Size of All the files in the current directory ls -al *         #Displays Size of All the files including hidden files in the current directory ls -al dir/      #Displays Size of All the files including hidden files in the 'dir' directory 

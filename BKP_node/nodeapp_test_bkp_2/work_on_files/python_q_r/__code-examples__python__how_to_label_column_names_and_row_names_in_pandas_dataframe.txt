@@ -1,0 +1,4 @@
+__code-examples__python__how_to_label_column_names_and_row_names_in_pandas_dataframe__?
+# Basic syntax: # Assign column names to a Pandas dataframe: pandas_dataframe.columns = ['list', 'of', 'column', 'names'] # Note, the list of column names must equal the number of columns in the # 	dataframe and order matters  # Rename specific column names of a Pandas dataframe: pandas_dataframe.rename(columns={'column_name_to_change':'new_name'}) # Note, with this approach, you can specify just the names you want to # 	change and the order doesn't matter  # For rows, use &quot;index&quot;. E.g.: pandas_dataframe.index = ['list', 'of', 'row', 'names'] pandas_dataframe.rename(index={'row_name_to_change':'new_name'})
+print(df.rename(columns={'A': 'a', 'C': 'c'})) #         a   B   c # ONE    11  12  13 # TWO    21  22  23 # THREE  31  32  33 
+print(df.rename(columns={'A': 'a', 'C': 'c'}))

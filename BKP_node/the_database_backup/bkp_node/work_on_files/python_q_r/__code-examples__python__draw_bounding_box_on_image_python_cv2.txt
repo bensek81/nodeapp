@@ -1,0 +1,3 @@
+__code-examples__python__draw_bounding_box_on_image_python_cv2__?
+# cv2.rectangle(img, pt1, pt2, color, thickness, lineType, shift) cv2.rectangle(img, (x1, y1), (x2, y2), (255,0,0), 2)  &quot;&quot;&quot; x1,y1 ------ |          | |          | |          | --------x2,y2 &quot;&quot;&quot;
+## drawing b.box for given coutour   contours, _ = cv2.findContours(thresh, cv2.RETR_LIST, cv2.CHAIN_APPROX_SIMPLE) for c in contours:     rect = cv2.boundingRect(c)     if rect[2] &lt; 100 or rect[3] &lt; 100: continue     print cv2.contourArea(c)     x,y,w,h = rect     cv2.rectangle(im,(x,y),(x+w,y+h),(0,255,0),2)     cv2.putText(im,'Moth Detected',(x+w+10,y+h),0,0.3,(0,255,0)) cv2.imshow(&quot;Show&quot;,im) cv2.waitKey()   cv2.destroyAllWindows() 

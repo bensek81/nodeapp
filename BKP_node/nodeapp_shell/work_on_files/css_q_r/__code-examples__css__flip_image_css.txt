@@ -1,0 +1,6 @@
+__code-examples__css__flip_image_css__?
+.flip-horizontally {   transform: scaleX(-1); }
+.image{   transform: rotateY(180deg); }
+.mirror {   transform: scaleX(-1); }
+img{   transform: rotateY(180deg); }
+&lt;div class=&quot;f1_container&quot;&gt;     &lt;div class=&quot;shadow f1_card&quot;&gt;         &lt;div class=&quot;front face&quot;&gt;             &lt;img src=&quot;http://media-cdn.tripadvisor.com/media/photo-s/03/48/0b/14/dolphin-view-chalets.jpg&quot; style=&quot;height: 281px; width: 450px;&quot; /&gt;         &lt;/div&gt;         &lt;div class=&quot;back face center&quot;&gt;             &lt;img src=&quot;http://media-cdn.tripadvisor.com/media/photo-s/03/48/0b/14/dolphin-view-chalets.jpg&quot; style=&quot;height: 281px; width: 450px;&quot; /&gt;         &lt;/div&gt;     &lt;/div&gt; &lt;/div&gt;

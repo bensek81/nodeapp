@@ -1,0 +1,2 @@
+__code-examples__html__vuejs_transition_to_switch_between_pages__?
+&lt;!-- App.vue --&gt; &lt;router-view v-slot=&quot;{ Component }&quot;&gt;   	&lt;transition name=&quot;slither&quot; mode=&quot;in-out&quot;&gt;     	&lt;component :is=&quot;Component&quot;&gt;&lt;/component&gt; 	&lt;/transition&gt; &lt;/router-view&gt;

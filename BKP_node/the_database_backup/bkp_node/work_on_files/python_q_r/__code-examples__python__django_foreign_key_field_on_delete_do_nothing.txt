@@ -1,0 +1,2 @@
+__code-examples__python__django_foreign_key_field_on_delete_do_nothing__?
+from django.db import models  class Car(models.Model):     manufacturer = models.ForeignKey('Manufacturer',on_delete=models.DO_NOTHING,)  class Manufacturer(models.Model):     pass

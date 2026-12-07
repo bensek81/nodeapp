@@ -1,0 +1,2 @@
+__code-examples__python__python_get_latest_edited_file_from_any_directory__?
+from os.path import expanduser import os home = expanduser(&quot;~&quot;) latest_edited_folder = max([f for f in os.scandir(home)], key=lambda x: x.stat().st_mtime).name search_on = home+'\\'+latest_edited_folder latest_edited_file = max([f for f in os.scandir(search_on)], key=lambda x: x.stat().st_mtime).name

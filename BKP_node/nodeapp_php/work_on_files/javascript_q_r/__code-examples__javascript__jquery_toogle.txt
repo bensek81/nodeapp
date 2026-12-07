@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_toogle__?
+//Toggle between hide and show for all &lt;p&gt; elements:  $(&quot;button&quot;).click(function(){   $(&quot;p&quot;).toggle(); });
+$( &quot;#clickme&quot; ).click(function() {   $( &quot;#book&quot; ).toggle( &quot;slow&quot;, function() {     // Animation complete.   }); }); 

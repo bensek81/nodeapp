@@ -1,0 +1,5 @@
+__code-examples__html__selenium_print_html__?
+element = driver.find_element_by_xpath('//*') element = element.get_attribute('innerHTML')
+element.get_attribute('innerHTML') 
+elem = driver.find_element_by_xpath(&quot;//*&quot;) source_code = elem.get_attribute(&quot;outerHTML&quot;) 
+element.get_attribute('innerHTML')

@@ -1,0 +1,2 @@
+__code-examples__java__importance_of_finally_block_in_java__?
+Finally block is used for cleaning up of resources such as closing connections,  sockets etc. if try block executes with no exceptions then finally is called  after try block without executing catch block. If there is exception thrown in  try block finally block executes immediately after catch block. If an exception is thrown,finally block will be executed even if  the no catch block handles the exception.

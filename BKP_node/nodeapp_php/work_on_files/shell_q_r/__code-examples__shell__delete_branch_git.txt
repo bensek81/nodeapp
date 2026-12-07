@@ -1,0 +1,7 @@
+__code-examples__shell__delete_branch_git__?
+// delete branch locally git branch -d localBranchName  //delete local branch that is unmerged git branch -D localBranchName  // delete branch remotely git push origin --delete remoteBranchName
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName 
+$ git remote -v # View current remotes &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push) &gt; destination  https://github.com/FORKER/REPOSITORY.git (fetch) &gt; destination  https://github.com/FORKER/REPOSITORY.git (push)  $ git remote rm destination # Remove remote $ git remote -v # Verify it's gone &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push)
+git branch -m &lt;oldname&gt; &lt;newname&gt; # Any Branch git branch -m &lt;newname&gt; # Current Branch  # For windows if you get &quot;Branch already exists&quot; error git branch -M &lt;newname&gt;
+//delete locally git branch -d branch_name  //delete remotely //git push &lt;remote_name&gt; :&lt;branch_name&gt; // ex. git push origin :serverfix
+// delete branch locally git branch -D localBranchName  // delete branch remotely git push 

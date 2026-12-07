@@ -1,0 +1,2 @@
+__code-examples__python__how_to_download_the_captions_of_a_youtube_video__?
+# pip install youtube_transcript_api  from youtube_transcript_api import YouTubeTranscriptApi  video_link = 'https://www.youtube.com/watch?v=Vdj1TNWJAZ4&amp;t=8s'  video_id = video_link.split('watch?v=')[1]  subtitle = YouTubeTranscriptApi.get_transcript(video_id=video_id, languages=['en'])  # you can do anything with downloaded caption. # for example: print(subtitle)

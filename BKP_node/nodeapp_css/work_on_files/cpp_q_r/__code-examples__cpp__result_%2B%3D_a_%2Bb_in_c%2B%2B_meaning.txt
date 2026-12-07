@@ -1,0 +1,2 @@
+__code-examples__cpp__result_%2B%3D_a_%2Bb_in_c%2B%2B_meaning__?
+// compound assignment operators #include &lt;iostream&gt; using namespace std;  int main () {   int a, b=3;   a = b;   a+=2;             // equivalent to a=a+2   cout &lt;&lt; a; }

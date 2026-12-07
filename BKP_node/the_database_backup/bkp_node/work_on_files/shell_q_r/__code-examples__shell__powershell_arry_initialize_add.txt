@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_arry_initialize_add__?
+$al = New-Object System.Collections.ArrayList for($i=0; $i -lt 5; $i++) {     $al.Add($i) }

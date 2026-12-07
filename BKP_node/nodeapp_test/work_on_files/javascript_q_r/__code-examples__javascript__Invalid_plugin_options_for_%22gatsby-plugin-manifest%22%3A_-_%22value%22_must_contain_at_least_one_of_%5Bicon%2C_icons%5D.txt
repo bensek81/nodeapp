@@ -1,0 +1,2 @@
+__code-examples__javascript__Invalid_plugin_options_for_%22gatsby-plugin-manifest%22%3A_-_%22value%22_must_contain_at_least_one_of_%5Bicon%2C_icons%5D__?
+In your options for the gatsby-plugin-manifest, point to the directory of your logo            resolve: `gatsby-plugin-manifest`,       options: {         icon: `src/assets/images/logo.png`, // This path is relative to the root of the site.             },

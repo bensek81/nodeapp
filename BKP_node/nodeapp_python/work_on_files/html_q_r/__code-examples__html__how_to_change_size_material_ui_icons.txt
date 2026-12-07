@@ -1,0 +1,2 @@
+__code-examples__html__how_to_change_size_material_ui_icons__?
+import React from &quot;react&quot;; import MailIcon from &quot;@material-ui/icons/Mail&quot;;  export default function App() {   return (     &lt;div&gt;       &lt;MailIcon fontSize=&quot;small&quot; /&gt;       &lt;MailIcon /&gt;       &lt;MailIcon fontSize=&quot;large&quot; /&gt;       &lt;MailIcon style={{ fontSize: 50 }} /&gt;     &lt;/div&gt;   ); } 

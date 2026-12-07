@@ -1,0 +1,7 @@
+__code-examples__php__php_delete_element_from_array__?
+$colors = array(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;);  //delete element in array by value &quot;green&quot; if (($key = array_search(&quot;green&quot;, $colors)) !== false) {     unset($colors[$key]); }
+$items = ['banana', 'apple'];  unset($items[0]);  var_dump($items); // ['apple']
+//Delete array items with unset(no re-index) or array_splice(re-index)  $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);                               unset($colors[1]);//remove second element, do not re-index array    $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);  array_splice($colors, 1, 1); //remove second element, re-index array
+$array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; unset($array[1]); //Key which you want to delete /* $array: [     [0] =&gt; a     [2] =&gt; c ] */ //OR $array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; array_splice($array, 1, 1);//Offset which you want to delet /* $array: [     [0] =&gt; a     [1] =&gt; c ] */
+$arr = array('a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3); unset($arr['b']);  // RESULT: array('a' =&gt; 1, 'c' =&gt; 3)  $arr = array(1, 2, 3); array_splice($arr, 1, 1);  // RESULT: array(0 =&gt; 1, 1 =&gt; 3)
+foreach ($items as $key =&gt;$item){   if(condition){     unset($item[$key]);   } }

@@ -1,0 +1,7 @@
+__code-examples__cpp__std%3A%3Astring%28size_t_%2C_char_%29_constructor%3A__?
+string (const string&amp; str, size_t pos, size_t len = npos); 
+string(); 
+string (const char* s, size_t n); 
+string (const string&amp; str); 
+string (size_t n, char c); 
+template &lt;class InputIterator&gt;   string  (InputIterator first, InputIterator last); 

@@ -1,0 +1,2 @@
+__code-examples__java__java_program_for_try_catch_finally__?
+class JavaException {  public static void main(String args[]) {   int d = 0;   int n = 20;   try {    int fraction = n / d;    System.out.println(&quot;This line will not be Executed&quot;);   } catch (ArithmeticException e) {    System.out.println(&quot;In the catch Block due to Exception = &quot; + e);   }   System.out.println(&quot;End Of Main&quot;);  } }

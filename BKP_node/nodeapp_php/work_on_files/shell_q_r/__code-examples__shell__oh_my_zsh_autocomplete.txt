@@ -1,0 +1,2 @@
+__code-examples__shell__oh_my_zsh_autocomplete__?
+1 # clone repo for auto-suggestion and syntax-highlighting git clone https://github.com/zsh-users/zsh-autosuggestions.git $ZSH_CUSTOM/plugins/zsh-autosuggestions git clone https://github.com/zsh-users/zsh-syntax-highlighting.git $ZSH_CUSTOM/plugins/zsh-syntax-highlighting  2 # open config file  nano ~/.zshrc  3 # add &quot;zsh-autosuggestions zsh-syntax-highlighting&quot; in plugins section

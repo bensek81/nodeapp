@@ -1,0 +1,2 @@
+__code-examples__cpp__delete_index_from_array_c%2B%2B__?
+	const int SIZE = 9; 	int arr[SIZE]; 	cout &lt;&lt; &quot;Enter numbers: \n&quot;; 	for (int i = 0; i &lt; SIZE; i++) 		cin &gt;&gt; arr[i]; 	for (int i = 0; i &lt; SIZE; i++) 		cout &lt;&lt; arr[i] &lt;&lt; &quot;\t&quot;; 	cout &lt;&lt; endl; 	 	cout &lt;&lt; &quot;Enter Index U want to delete:\n&quot;; 	int del; 	cin &gt;&gt; del; 	for (int i = del-1; i &lt; SIZE; i++) 	{ 		arr[del] = arr[del + 1]; 		del++; 	} 	for (int i = 0; i &lt; SIZE - 1; i++) 		cout &lt;&lt; arr[i] &lt;&lt; &quot;\t&quot;; 	cout &lt;&lt; endl;

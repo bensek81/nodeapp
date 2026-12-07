@@ -1,0 +1,7 @@
+__code-examples__python__how_to_print_error_in_try_except_python__?
+try:   # some code except Exception as e: 	print(&quot;ERROR : &quot;+str(e))
+try:   print(&quot;I will try to print this line of code&quot;) except:   print(&quot;I will print this line of code if an error is encountered&quot;)
+import traceback  dict = {'a':3,'b':5,'c':8} try:   print(dict[q])   except:   traceback.print_exc()    # This will trace you back to the line where everything went wrong.  # So in this case you will get back line 5          
+try:   print(&quot;I will try to print this line of code&quot;) except ERROR_NAME:   print(&quot;I will print this line of code if error ERROR_NAME is encountered&quot;)
+&gt;&gt;&gt; def divide(x, y): ...     try: ...         result = x / y ...     except ZeroDivisionError: ...         print(&quot;division by zero!&quot;) ...     else: ...         print(&quot;result is&quot;, result) ...     finally: ...         print(&quot;executing finally clause&quot;) ... &gt;&gt;&gt; divide(2, 1) result is 2.0 executing finally clause &gt;&gt;&gt; divide(2, 0) division by zero! executing finally clause &gt;&gt;&gt; divide(&quot;2&quot;, &quot;1&quot;) executing finally clause Traceback (most recent call last):   File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;   File &quot;&lt;stdin&gt;&quot;, line 3, in divide TypeError: unsupported operand type(s) for /: 'str' and 'str' 
+except Exception as e:

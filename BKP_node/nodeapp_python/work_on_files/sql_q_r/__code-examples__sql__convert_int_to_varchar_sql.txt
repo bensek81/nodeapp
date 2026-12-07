@@ -1,0 +1,2 @@
+__code-examples__sql__convert_int_to_varchar_sql__?
+SELECT convert(varchar(10), field_name) FROM table_name; SELECT str(field_name) FROM table_name;

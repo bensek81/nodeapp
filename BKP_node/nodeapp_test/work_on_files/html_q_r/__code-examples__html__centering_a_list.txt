@@ -1,0 +1,4 @@
+__code-examples__html__centering_a_list__?
+.list-wrapper {    text-align: -webkit-center; } .list-wrapper ul {     display:block; }    
+ul {   display: table;   margin: 0 auto; }
+&lt;div&gt;     &lt;ul&gt;         &lt;li&gt;Item 1&lt;/li&gt;         &lt;li&gt;Item 2&lt;/li&gt;         &lt;li&gt;Item 3&lt;/li&gt;     &lt;/ul&gt; &lt;/div&gt;  &lt;style&gt;     div {         text-align: center;     }     ul {         display: inline-block;         text-align: left;     } &lt;/style&gt;

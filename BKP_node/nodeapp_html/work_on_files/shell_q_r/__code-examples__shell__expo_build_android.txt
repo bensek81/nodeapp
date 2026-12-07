@@ -1,0 +1,6 @@
+__code-examples__shell__expo_build_android__?
+expo build:android or expo build:ios
+expo build:android
+expo build:android -t app-bundle
+cd android gradlew clean  cd .. react-native run-android 
+expo build:android --release-channel &lt;your-channel&gt;

@@ -1,0 +1,2 @@
+__code-examples__php__php_get_url_with_get__?
+$full_url = 'http://'.$_SERVER[HTTP_HOST].$_SERVER[REQUEST_URI];

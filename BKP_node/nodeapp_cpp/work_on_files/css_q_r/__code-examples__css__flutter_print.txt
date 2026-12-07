@@ -1,0 +1,6 @@
+__code-examples__css__flutter_print__?
+import 'package:flutter/foundation.dart';  debugPrint('movieTitle: $movieTitle');
+import 'dart:html';  main() {   var value = querySelector('input').value;   print('The value of the input is: $value'); } 
+ print('counter value : $_counter');
+/// since Dart 3.12 you can use `inspect`  inspect(object) 
+void main() {     var test = &quot;test&quot;;     print('test = $test'); }

@@ -1,0 +1,4 @@
+__code-examples__shell__install_selenium_python__?
+# for Windows pip install selenium  # for Linux/Max pip3 install selenium # or sudo -H pip3 install selenium
+$ pip install selenium
+from selenium import webdriver import unittest  class example(unittest.TestCase):        @classmethod     def setUpClass(cls):          cls.driver = webdriver.Chrome(&quot;C:\Program Files (x86)\chromedriver.exe&quot;)         cls.driver.maximize_window()              def test_login(self):              self.driver.get(&quot;https://eu-uat2.weissr-cloud.com&quot;)            @classmethod     def tearDownClass(cls):          cls.driver.quit()         print(&quot;Test Completed&quot;)          if __name__ == '__main__':   unittest.main()

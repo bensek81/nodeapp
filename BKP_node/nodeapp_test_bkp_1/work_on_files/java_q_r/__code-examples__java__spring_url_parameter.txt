@@ -1,0 +1,3 @@
+__code-examples__java__spring_url_parameter__?
+@RequestMapping(value = {&quot;/search/&quot;, &quot;/search&quot;}, method = RequestMethod.GET) public String search(@RequestParam Map&lt;String,String&gt; allRequestParams) {    return &quot;viewName&quot;; }
+@RequestMapping(&quot;/{someID}&quot;) public @ResponseBody int getAttr(@PathVariable(value=&quot;someID&quot;) String id,                                   @RequestParam String someAttr) { } 

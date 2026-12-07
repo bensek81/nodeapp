@@ -1,0 +1,2 @@
+__code-examples__java__java_sum_1_to_n__?
+public class Main {   public static void main(String[] args) {     var scanner = new java.util.Scanner(System.in);     System.out.print(&quot;What is n? &quot;);     int n = scanner.nextInt();     int sum = 0;     for (int i = 1; i &lt;= n; ++i) {       sum += i;     }     System.out.println(&quot;The sum of 1..n is &quot; + sum);   } }

@@ -1,0 +1,7 @@
+__code-examples__shell__unzip_folder_linux__?
+mkdir temp_for_zip_extract unzip /path/to/file.zip -d temp_for_zip_extract 
+unzip file.zip -d destination_folder 
+unzip file.zip -d destination_folder or unzip path/to/file.zip
+$ unzip tecmint_files.zip 
+unzip package.zip -d /opt
+unzip /path/to/archive.zip &quot;in/archive/folder/*&quot; -d &quot;/path/to/unzip/to&quot; 

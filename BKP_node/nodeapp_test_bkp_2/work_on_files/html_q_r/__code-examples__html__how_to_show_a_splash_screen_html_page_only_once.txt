@@ -1,0 +1,2 @@
+__code-examples__html__how_to_show_a_splash_screen_html_page_only_once__?
+.home-page {     display: none; }  $(document).ready(function(){      if (sessionStorage.getItem('splash') !== 'true') {         $('.splash_section').show();         sessionStorage.setItem('splash','true');     }     else {         $('.home-page').fadeIn();     }     });

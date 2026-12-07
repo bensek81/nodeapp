@@ -1,0 +1,2 @@
+__code-examples__php__magento_1.9_print_blank_page_error__?
+you have no any error find then try below code add top in index.php file  ini_set('error_reporting', E_ERROR); register_shutdown_function(&quot;fatal_handler&quot;); function fatal_handler() {     $error = error_get_last();     echo(&quot;&lt;pre&gt;&quot;);     print_r($error); } after check it which line error showing it

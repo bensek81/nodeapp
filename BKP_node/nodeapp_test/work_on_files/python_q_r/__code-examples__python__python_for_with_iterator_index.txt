@@ -1,0 +1,5 @@
+__code-examples__python__python_for_with_iterator_index__?
+for index, value in enumerate(iterator):     print(index, value)
+array = range(10) for i in range(len(array)):   print(array[i])
+presidents = [&quot;Washington&quot;, &quot;Adams&quot;, &quot;Jefferson&quot;, &quot;Madison&quot;, &quot;Monroe&quot;, &quot;Adams&quot;, &quot;Jackson&quot;] for num, name in enumerate(presidents, start=1):     print(&quot;President {}: {}&quot;.format(num, name)) 
+array = [&quot;Var1&quot;,&quot;Var2&quot;,&quot;Var3&quot;] for i in range(len(array)):   print(array[i])    #Output# #Var1 #Var2 #Var3

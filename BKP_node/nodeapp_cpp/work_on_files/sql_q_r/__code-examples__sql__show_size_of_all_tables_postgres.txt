@@ -1,0 +1,2 @@
+__code-examples__sql__show_size_of_all_tables_postgres__?
+select table_name, pg_relation_size(quote_ident(table_name)) from information_schema.tables where table_schema = 'public' order by 2

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_make_button_disabled_in_jquery_before_send__?
+$("#button").attr("disabled", true);__code-examples__javascript__frameworks__jquery__how_to_make_button_disabled_in_jquery_before_send__?
+$('#btnSubmit').attr("disabled", false);	
+or
+$('#btnSubmit').removeAttr("disabled");

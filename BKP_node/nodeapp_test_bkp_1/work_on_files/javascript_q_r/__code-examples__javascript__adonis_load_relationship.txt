@@ -1,0 +1,2 @@
+__code-examples__javascript__adonis_load_relationship__?
+// Lazy Eager Loading const user = await User.find(1) await user.load('posts')

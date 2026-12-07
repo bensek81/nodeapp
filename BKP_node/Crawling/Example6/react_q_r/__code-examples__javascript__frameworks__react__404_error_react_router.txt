@@ -1,0 +1,34 @@
+__code-examples__javascript__frameworks__react__404_error_react_router__?
+<Switch>
+   <Route path="/" exact component={Home}/>
+   <Route path="/about" component={About}/>
+   <Route component={Page404} />
+</Switch>__code-examples__javascript__frameworks__react__404_error_react_router__?
+import React from 'react';
+import { render } from 'react-dom';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+
+import Hello from './Hello';
+import NotFound from './NotFound';
+
+const App = () => (
+  <Router>
+    <Switch>
+      <Route exact path="/" component={Hello} />
+      <Route component={NotFound} />
+    </Switch>
+  </Router>
+);
+
+render(<App />, document.getElementById('root'));
+
+__code-examples__javascript__frameworks__react__404_error_react_router__?
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-l
+  RewriteRule . /index.html [L]
+</IfModule>

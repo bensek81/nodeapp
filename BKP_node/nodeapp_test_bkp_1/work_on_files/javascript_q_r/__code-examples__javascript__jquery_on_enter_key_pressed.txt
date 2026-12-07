@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_on_enter_key_pressed__?
+//jQuery detect user pressing enter  $(document).on('keypress',function(e) {      if(e.which == 13) {          alert('User pressed Enter!');      }  });

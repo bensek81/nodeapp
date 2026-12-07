@@ -1,0 +1,5 @@
+__code-examples__java__array_slice_java__?
+int[] newArray = Arrays.copyOfRange(oldArray, startIndex, endIndex);
+import java.util.Arrays; public class SlicingAnArray { &nbsp; &nbsp;public static void main(String args[]){ &nbsp; &nbsp; &nbsp; int intArray[] = {12, 14, 58, 225, 56, 96 , 3, 45, 8 }; &nbsp; &nbsp; &nbsp; intArray = Arrays.copyOfRange(intArray, 3, 7); &nbsp; &nbsp; &nbsp; System.out.println(Arrays.toString(intArray)); &nbsp; &nbsp;} }
+import java.util.IntStream; // for java 8 and 8+ IntStream.range(start, end).map(x -&gt; arr[x]).toArray();
+   //index   0   1   2   3   4 int[] arr = {10, 20, 30, 40, 50}; Arrays.copyOfRange(arr, 0, 2);          // returns {10, 20} Arrays.copyOfRange(arr, 1, 4);          // returns {20, 30, 40} Arrays.copyOfRange(arr, 2, arr.length); // returns {30, 40, 50} (length = 5) 

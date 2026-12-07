@@ -1,0 +1,2 @@
+__code-examples__python__disable_csrf_for_one_url_django__?
+from django.views.decorators.csrf import csrf_exempt  @csrf_exempt def xyx(request):   #your code    #this makes the function accept post request without csrf token #use it just for quick check or for operations where csrftoken authentication #isn't required

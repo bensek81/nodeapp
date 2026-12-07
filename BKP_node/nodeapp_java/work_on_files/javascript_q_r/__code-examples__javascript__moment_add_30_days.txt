@@ -1,0 +1,3 @@
+__code-examples__javascript__moment_add_30_days__?
+moment().add(30, 'days');
+var currentDate = moment('2015-10-30'); var futureMonth = moment(currentDate).add(1, 'M'); var futureMonthEnd = moment(futureMonth).endOf('month');  if(currentDate.date() != futureMonth.date() &amp;&amp; futureMonth.isSame(futureMonthEnd.format('YYYY-MM-DD'))) {     futureMonth = futureMonth.add(1, 'd'); }  console.log(currentDate); console.log(futureMonth);

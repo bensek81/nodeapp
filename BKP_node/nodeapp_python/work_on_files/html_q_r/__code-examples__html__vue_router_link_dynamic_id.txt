@@ -1,0 +1,2 @@
+__code-examples__html__vue_router_link_dynamic_id__?
+&lt;div class=&quot;category-list&quot; v-for=&quot;category in categories&quot;&gt;     &lt;router-link :to=&quot;{ name: 'category/edit', params: { categoryId: category.id }}&quot;&gt;Home&lt;/router-link&gt; &lt;/div&gt;

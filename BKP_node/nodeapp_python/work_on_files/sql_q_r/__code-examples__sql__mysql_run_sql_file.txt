@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_run_sql_file__?
+mysql&gt; source \home\user\Desktop\test.sql;
+mysql -u yourusername -p yourpassword yourdatabase &lt; text_file
+ mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+Copied shell&gt; mysql db_name &lt; text_file
+Copied mysql&gt; source file_name mysql&gt; \. file_name
+Execute SQl File in MySQL

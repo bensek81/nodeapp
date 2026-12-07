@@ -1,0 +1,3 @@
+__code-examples__javascript__await_setTimeout__?
+function timeout(ms) {     return new Promise(resolve =&gt; setTimeout(resolve, ms)); } async function sleep(fn, ...args) {     await timeout(3000);     return fn(...args); } 
+ await new Promise(resolve =&gt; setTimeout(resolve, 1000)); 

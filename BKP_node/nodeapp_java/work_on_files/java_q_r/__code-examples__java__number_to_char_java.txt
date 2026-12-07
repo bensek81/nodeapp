@@ -1,0 +1,4 @@
+__code-examples__java__number_to_char_java__?
+int a = 65;   char c = (char)a;  System.out.print(c);// Printing: A
+char b = Integer.toString(a);//7--&gt;&quot;7&quot;  char b = (char) b;//65--&gt;&quot;A&quot;
+char a = (char) 65;

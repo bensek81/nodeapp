@@ -1,0 +1,5 @@
+__code-examples__python__python_import_text_file__?
+file = open(&ldquo;testfile.txt&rdquo;,&rdquo;w&rdquo;)&nbsp; &nbsp; file.write(&ldquo;Hello World&rdquo;)&nbsp; file.write(&ldquo;This is our new text file&rdquo;)&nbsp; file.write(&ldquo;and this is another line.&rdquo;)&nbsp; file.write(&ldquo;Why? Because we can.&rdquo;)&nbsp; &nbsp; file.close()&nbsp;
+f=open(&quot;Diabetes.txt&quot;,'r') f.read()
+f = open('words.txt', 'r') #then to store content = f.read()
+fin = open(&quot;NAME.txt&quot;, 'r') body = fin.read().split(&quot;\n&quot;) line = fin.readline().strip()

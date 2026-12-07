@@ -1,0 +1,2 @@
+__code-examples__php__item_count_in_cart_quantitiy_woocommerce__?
+function count_item_in_cart() {     $count = 0;     foreach ( WC()-&gt;cart-&gt;get_cart() as $cart_item_key =&gt; $cart_item ) {         $count++;     }     return $count; }

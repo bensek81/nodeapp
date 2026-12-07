@@ -1,0 +1,4 @@
+__code-examples__php__laravel_blade_uppercase__?
+use Illuminate\Support\Str;  ...  $string = Str::ucfirst('foo bar');
+public function getProvince($value) {     return strtoupper($value); } 
+{{ Str::upper($data_agenda-&gt;content) }} 

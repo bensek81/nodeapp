@@ -1,0 +1,2 @@
+__code-examples__sql__configure%3A_error%3A_Cannot_find_libpq-fe.h._Please_specify_correct_PostgreSQL_installation_path__?
+FROM php:5.6-fpm  RUN apt-get update  # Install Postgre PDO RUN apt-get install -y libpq-dev \     &amp;&amp; docker-php-ext-configure pgsql -with-pgsql=/usr/local/pgsql \     &amp;&amp; docker-php-ext-install pdo pdo_pgsql pgsql 

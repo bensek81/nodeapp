@@ -1,0 +1,2 @@
+__code-examples__sql__query_to_remove_duplicate_records_in_postgresql_server__?
+                                     DELETE FROM     basket a         USING basket b WHERE     a.id &lt; b.id     AND a.fruit = b.fruit;

@@ -1,0 +1,3 @@
+__code-examples__sql__sql_get_month_name__?
+SELECT DATENAME(mm,GETDATE())[Month Name]
+SELECT GETDATE() 'Today', FORMAT(GETDATE(),'MMMM') 'Month Name' 

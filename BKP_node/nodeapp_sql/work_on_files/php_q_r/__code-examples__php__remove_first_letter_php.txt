@@ -1,0 +1,5 @@
+__code-examples__php__remove_first_letter_php__?
+&lt;?php echo&nbsp;substr('abcdef',&nbsp;1);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;bcdef ?&gt;
+$str = &quot;The quick brown fox jumps over the lazy dog.&quot; $str2 = substr($str, 4); // &quot;quick brown fox jumps over the lazy dog.&quot; 
+$str = substr($str, 1);
+$arr = [1,2,3,4]; array_shift($arr); print_r($arr); // [2,3,4]

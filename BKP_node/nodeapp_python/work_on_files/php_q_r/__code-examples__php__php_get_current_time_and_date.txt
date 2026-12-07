@@ -1,0 +1,7 @@
+__code-examples__php__php_get_current_time_and_date__?
+echo date('Y-m-d H:i:s');  //Output something like this: //2021-07-30 10:07:45
+$today = date(&quot;F j, Y, g:i a&quot;);   // October 30, 2019, 10:42 pm $today = date(&quot;D M j G:i:s T Y&quot;); // Wed Oct 30 22:42:18 UTC 2019 $today = date(&quot;Y-m-d H:i:s&quot;);     // 2019-10-30 22:42:18(MySQL DATETIME format)
+date(&quot;Y-n-j G:i:s&quot;); //--&gt;2020-10-29 23:27:15
+phpCopy&lt;?php $DateAndTime = date('m-d-Y h:i:s a', time());   echo &quot;The current date and time are $DateAndTime.&quot;; ?&gt; 
+phpCopy&lt;?php $Object = new DateTime();   $Object-&gt;setTimezone(new DateTimeZone('Europe/Amsterdam')); $DateAndTime = $Object-&gt;format(&quot;d-m-Y h:i:s a&quot;);   echo &quot;The current date and time in Amsterdam are $DateAndTime.\n&quot;; $Object-&gt;setTimezone(new DateTimeZone('America/Toronto')); $DateAndTime = $Object-&gt;format(&quot;d-m-Y h:i:s a&quot;);   echo &quot;The current date and time in Toronto are $DateAndTime.&quot;; ?&gt; 
+check here link:   http://www.eltcalendar.com/stuff/datemysqlphp.html

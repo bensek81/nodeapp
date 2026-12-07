@@ -1,0 +1,5 @@
+__code-examples__javascript__trigger_click_jquery__?
+$(&quot;document&quot;).ready(function() { 	$(&quot;button&quot;).trigger('click'); });
+$(&quot;input&quot;).trigger(&quot;click&quot;);
+$(&quot;selector&quot;).click(); //or $(&quot;selector&quot;).trigger(&quot;click&quot;);
+$( &quot;#foo&quot; ).on( &quot;click&quot;, function() {   alert( $( this ).text() ); }); $( &quot;#foo&quot; ).trigger( &quot;click&quot; );  $( &quot;#foo&quot; ).on( &quot;custom&quot;, function( event, param1, param2 ) {   alert( param1 + &quot;\n&quot; + param2 ); }); $( &quot;#foo&quot;).trigger( &quot;custom&quot;, [ &quot;Custom&quot;, &quot;Event&quot; ] );

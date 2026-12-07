@@ -1,0 +1,2 @@
+__code-examples__html__html_geolocation__?
+//Click the button to get your coordinates &lt;button onclick=&quot;getLocation()&quot;&gt;Try It&lt;/button&gt; &lt;script&gt; function getLocation() {   if (navigator.geolocation) {     navigator.geolocation.getCurrentPosition(showPosition);   } else {      x.innerHTML = &quot;Geolocation is not supported by this browser.&quot;;   } } function showPosition(position) {   x.innerHTML = &quot;Latitude: &quot; + position.coords.latitude +    &quot;&lt;br&gt;Longitude: &quot; + position.coords.longitude; } &lt;/script&gt; 

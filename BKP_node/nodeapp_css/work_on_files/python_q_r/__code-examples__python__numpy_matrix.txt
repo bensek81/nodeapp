@@ -1,0 +1,4 @@
+__code-examples__python__numpy_matrix__?
+&gt;&gt;&gt; np.array([[1, 2], [3, 4]]) array([[1, 2],        [3, 4]]) #np.matrix is no longer recommended!
+np.matrix([[1, 2], [3, 4]])  # matrix([[1, 2], #         [3, 4]]) 
+&gt;&gt;&gt; import numpy as np &gt;&gt;&gt; a = np.array([2,3,4]) &gt;&gt;&gt; a array([2, 3, 4]) &gt;&gt;&gt; a.dtype dtype('int64') &gt;&gt;&gt; b = np.array([1.2, 3.5, 5.1]) &gt;&gt;&gt; b.dtype dtype('float64') 

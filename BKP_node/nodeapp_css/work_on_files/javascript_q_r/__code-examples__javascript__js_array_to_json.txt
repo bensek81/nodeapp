@@ -1,0 +1,7 @@
+__code-examples__javascript__js_array_to_json__?
+// Array to JSON: const jsonString = JSON.stringify(yourArray); // JSON to Object / Array const yourData = JSON.parse(jsonString);
+var arr = [ &quot;John&quot;, &quot;Peter&quot;, &quot;Sally&quot;, &quot;Jane&quot; ]; var myJSON = JSON.stringify(arr);
+var person={&quot;first_name&quot;:&quot;Tony&quot;,&quot;last_name&quot;:&quot;Hawk&quot;,&quot;age&quot;:31};  var personJSONString=JSON.stringify(person); 
+const myObj = {   name: 'Skip',   age: 2,   favoriteFood: 'Steak' };  const myObjStr = JSON.stringify(myObj);  console.log(myObjStr); // &quot;{&quot;name&quot;:&quot;Skip&quot;,&quot;age&quot;:2,&quot;favoriteFood&quot;:&quot;Steak&quot;}&quot;  console.log(JSON.parse(myObjStr)); // Object {name:&quot;Skip&quot;,age:2,favoriteFood:&quot;Steak&quot;}
+var jsonPerson = '{&quot;first_name&quot;:&quot;billy&quot;, &quot;age&quot;:23}';  var personObject = JSON.parse(jsonPerson); //parse json string into JS object
+var json_data = {&quot;2013-01-21&quot;:1,&quot;2013-01-22&quot;:7}; var result = [];  for(var i in json_data)     result.push([i, json_data [i]]);   var data = new google.visualization.DataTable(); data.addColumn('string', 'Topping'); data.addColumn('number', 'Slices'); data.addRows(result); 

@@ -1,0 +1,2 @@
+__code-examples__java__reverse_sentence_in_java__?
+// INPUT: &quot;you shall not pass&quot; // OUTPUT: &quot;pass not shall you&quot;    String s[] = &quot;you shall not pass&quot;.split(&quot; &quot;);  String ans = &quot;&quot;;  for (int i = s.length - 1; i &gt;= 0; i--) {   ans += s[i] + &quot; &quot;; } System.out.println(ans);

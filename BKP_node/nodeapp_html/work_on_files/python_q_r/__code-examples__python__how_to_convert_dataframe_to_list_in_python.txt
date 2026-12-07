@@ -1,0 +1,6 @@
+__code-examples__python__how_to_convert_dataframe_to_list_in_python__?
+from pandas import DataFrame  People_List = ['Jon','Mark','Maria','Jill','Jack']  df = DataFrame (People_List,columns=['First_Name']) print (df) 
+df.values.tolist() 
+# import pandas as pd  import pandas as pd     # list of strings  lst = ['Geeks', 'For', 'Geeks', 'is',               'portal', 'for', 'Geeks']     # Calling DataFrame constructor on list  df = pd.DataFrame(lst)  df 
+L = ['Thanks You', 'Its fine no problem', 'Are you sure']  #create new df  df = pd.DataFrame({'col':L}) print (df)                     col 0           Thanks You 1  Its fine no problem 2         Are you sure
+# import pandas as pd   import pandas as pd  # list of strings  lst = ['fav', 'tutor', 'coding', 'skills'] # Calling DataFrame constructor on list  df = pd.DataFrame(lst)  print(df)  

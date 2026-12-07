@@ -1,0 +1,2 @@
+__code-examples__php__get_previos_moth_from_date_function__?
+$tgl = '25 january 2012';  $prevmonth = date(&quot;M Y&quot;,mktime(0,0,0,date(&quot;m&quot;, strtotime($tgl))-1,1,date(&quot;Y&quot;, strtotime($tgl)))); echo $prevmonth;

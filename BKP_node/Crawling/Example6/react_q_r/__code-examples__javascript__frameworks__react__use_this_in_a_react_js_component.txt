@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__use_this_in_a_react_js_component__?
+class MyName extends React.Component {
+	// name property goes here:
+get name() {
+  return 'Anthony';
+}
+
+  render() {
+    return <h1>My name is {this.name}.</h1>;
+  }
+}
+
+ReactDOM.render(<MyName />, document.getElementById('app'));

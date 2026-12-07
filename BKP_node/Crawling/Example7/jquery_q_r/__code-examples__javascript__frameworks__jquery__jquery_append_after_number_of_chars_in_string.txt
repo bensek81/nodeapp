@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_append_after_number_of_chars_in_string__?
+var str = "1100";
+
+var result= str.substring(0,2) + ":" + str.substring(2);
+
+console.log(result)

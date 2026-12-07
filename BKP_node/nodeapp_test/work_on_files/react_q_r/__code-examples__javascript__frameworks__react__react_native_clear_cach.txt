@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_native_clear_cach__?
+watchman watch-del-all && 
+rm -rf $TMPDIR/react-native-packager-cache-* &&
+rm -rf $TMPDIR/metro-bundler-cache-* && 
+rm -rf node_modules/ 
+&& npm cache clean --force &&
+npm install && 
+npm start -- --reset-cache__code-examples__javascript__frameworks__react__react_native_clear_cach__?
+npm start -- --reset-cache__code-examples__javascript__frameworks__react__react_native_clear_cach__?
+watchman watch-del-all && rm -f yarn.lock && rm -rf node_modules && yarn && yarn start --reset-cache

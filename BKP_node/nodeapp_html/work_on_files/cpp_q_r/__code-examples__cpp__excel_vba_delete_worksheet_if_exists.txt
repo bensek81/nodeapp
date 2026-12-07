@@ -1,0 +1,2 @@
+__code-examples__cpp__excel_vba_delete_worksheet_if_exists__?
+For Each ws In Worksheets     If ws.Name = &quot;asdf&quot; Then         Application.DisplayAlerts = False         Sheets(&quot;asdf&quot;).Delete         Application.DisplayAlerts = True     End If Next  Sheets.Add(After:=Sheets(Sheets.count)).Name = &quot;asdf&quot; 

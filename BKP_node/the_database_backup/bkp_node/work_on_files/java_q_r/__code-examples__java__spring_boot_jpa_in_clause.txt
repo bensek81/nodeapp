@@ -1,0 +1,2 @@
+__code-examples__java__spring_boot_jpa_in_clause__?
+@Query( &quot;select o from MyObject o where inventoryId in :ids&quot; ) List&lt;MyObject&gt; findByInventoryIds(@Param(&quot;ids&quot;) List&lt;Long&gt; inventoryIdList);

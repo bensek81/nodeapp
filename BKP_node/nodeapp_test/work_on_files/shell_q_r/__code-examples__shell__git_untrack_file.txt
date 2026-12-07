@@ -1,0 +1,7 @@
+__code-examples__shell__git_untrack_file__?
+git rm --cached filename
+git rm --cached &lt;file&gt;  git rm -r --cached &lt;folder&gt;
+Update your . gitignore file &ndash; for instance, add a folder you don't want to track to . gitignore . git rm -r --cached . &ndash; Remove all tracked files, including wanted and unwanted. Your code will be safe as long as you have saved locally. git add . &ndash; All files will be added back in, except those in . gitignore .
+git rm -r --cached .
+git ls-files --ignored --exclude-standard -z | xargs -0 git rm --cached git commit -am &quot;Remove ignored files&quot;   // answer from: thSoft
+git rm -r --cached

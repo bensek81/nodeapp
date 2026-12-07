@@ -1,0 +1,3 @@
+__code-examples__php__dir_name_php__?
+&lt;?php dirname(__FILE__); ?&gt;
+// dirname ( string $path [, int $levels = 1 ] ) : string  &lt;?php echo&nbsp;dirname(&quot;/etc/passwd&quot;)&nbsp;.&nbsp;PHP_EOL; echo&nbsp;dirname(&quot;/etc/&quot;)&nbsp;.&nbsp;PHP_EOL; echo&nbsp;dirname(&quot;.&quot;)&nbsp;.&nbsp;PHP_EOL; echo&nbsp;dirname(&quot;C:\\&quot;)&nbsp;.&nbsp;PHP_EOL; echo&nbsp;dirname(&quot;/usr/local/lib&quot;,&nbsp;2);  // Above example outputs:  /* 	&quot;/etc&quot; 	&quot;/&quot; (or &quot;\&quot; on Windows) 	&quot;.&quot; 	&quot;C:\&quot; 	&quot;/usr&quot; */ 

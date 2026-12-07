@@ -1,0 +1,2 @@
+__code-examples__javascript__nativeelement_angular_add_class__?
+constructor(public elementRef: ElementRef, private renderer: Renderer) {         this.renderer.setElementClass(this.elementRef, 'class');    // or               this.elementRef.nativeElement.classList.add('class');  }

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_index_of_second_occurrence_java__?
+String str = &quot;itiswhatitis&quot;; //returns the index of the first i in &quot;is&quot; str.indexOf(&quot;is&quot;); //returns the index of the second occurence of  i in &quot;is&quot; after the first  str.indexOf(&quot;is&quot;, str.indexOf(&quot;is&quot;) + 1); 

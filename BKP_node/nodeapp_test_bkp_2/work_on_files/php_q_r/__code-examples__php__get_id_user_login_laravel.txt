@@ -1,0 +1,4 @@
+__code-examples__php__get_id_user_login_laravel__?
+use Auth; $user_id = Auth::user()-&gt;id; 
+$userId = Auth::id();
+// Get the currently authenticated user's ID... $id = Auth::id();

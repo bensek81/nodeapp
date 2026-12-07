@@ -1,0 +1,5 @@
+__code-examples__css__media_min-width_css__?
+/* Max-width */ @media only screen and (max-width: 600px)  {...}  /* Min-width */ @media only screen and (min-width: 600px)  {...}  /* Combining media query expressions */ @media only screen and (max-width: 600px) and (min-width: 400px)  {...}
+@media only screen and (min-width: 1000px) {   /* place here CSS for when the screen is more than 1000px wide */   .card {     width: 50%;   } }
+@media (min-width: 1250px) { ... }
+Max Media Query

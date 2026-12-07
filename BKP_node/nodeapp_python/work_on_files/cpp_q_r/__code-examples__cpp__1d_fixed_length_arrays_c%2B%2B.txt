@@ -1,0 +1,2 @@
+__code-examples__cpp__1d_fixed_length_arrays_c%2B%2B__?
+void initarr(int arrgender[TOT_MALE][TOT_FEMALE])   {       for(int a =0; a &lt; TOT_MALE;a++)       {           for(int b = 0; b &lt; TOT_FEMALE;b++)           {               arrgender[a][b] = 0;           }       }

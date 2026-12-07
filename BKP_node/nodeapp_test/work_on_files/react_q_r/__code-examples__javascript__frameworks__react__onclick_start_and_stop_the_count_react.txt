@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__react__onclick_start_and_stop_the_count_react__?
+class Controls extends React.Component{
+    state={
+        myInterval : null,
+        time: 25*60*1000
+    }
+    countDown = () => {
+        this.setState({
+            time : this.state.time-1000,
+        })
+    }
+    startTimer = () => {
+        this.setState({myInterval : setInterval(this.countDown,1000)})
+    }
+    stopTimer = () => {
+        clearInterval(this.state.myInterval)
+    }
+    render(){
+        return(
+            <div>
+                <button onClick={this.startTimer}>Start</button>
+                <button onClick={this.stopTimer}>Stop</button>
+                {this.state.time}
+       

@@ -1,0 +1,4 @@
+__code-examples__css__edit_css_jquery__?
+$('#element').css('display', 'block'); /* Single style */ $('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style */ 
+$('.ama').css('color','red'); 
+$(init);      function init() {     $(&quot;h1&quot;).css(&quot;backgroundColor&quot;, &quot;yellow&quot;);     $(&quot;#myParagraph&quot;).css({ &quot;backgroundColor&quot;: &quot;black&quot;, &quot;color&quot;: &quot;white&quot; });     $(&quot;.bordered&quot;).css(&quot;border&quot;, &quot;1px solid black&quot;); }

@@ -1,0 +1,2 @@
+__code-examples__python__find_text_between_two_strings_regex_python__?
+&gt;&gt;&gt; import re &gt;&gt;&gt; s = 'Part 1. Part 2. Part 3 then more text' &gt;&gt;&gt; re.search(r'Part 1\.(.*?)Part 3', s).group(1) ' Part 2. ' &gt;&gt;&gt; re.search(r'Part 1(.*?)Part 3', s).group(1) '. Part 2. '

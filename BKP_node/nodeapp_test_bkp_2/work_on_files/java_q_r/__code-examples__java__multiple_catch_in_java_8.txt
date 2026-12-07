@@ -1,0 +1,2 @@
+__code-examples__java__multiple_catch_in_java_8__?
+ catch(IOException | SQLException ex){      logger.error(ex);      throw new MyException(ex.getMessage()); } 

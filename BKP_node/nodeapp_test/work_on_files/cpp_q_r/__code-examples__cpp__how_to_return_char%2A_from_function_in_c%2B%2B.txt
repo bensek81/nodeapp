@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_return_char%2A_from_function_in_c%2B%2B__?
+//Function declaration char* testfunc() {     char* str = malloc(10 * sizeof(char));     return str; }  //Calling the function foo = testfunc(); // Do something with your foo free(foo);		//It is required to free() memory to avoid memory lead

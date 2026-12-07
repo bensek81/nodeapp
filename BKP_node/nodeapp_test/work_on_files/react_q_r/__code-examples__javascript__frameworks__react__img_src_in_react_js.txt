@@ -1,0 +1,43 @@
+__code-examples__javascript__frameworks__react__img_src_in_react_js__?
+//if you have images in src folder
+import shoe1 from './img/shoe_01.jpg'
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src={shoe1} alt=""/>
+        </div>
+    );
+}
+//if you have images in public folder:
+//will look in folder /public/img/shoe_01.jpg
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src="/img/shoe_01.jpg" alt=""/>
+        </div>
+    );
+}
+__code-examples__javascript__frameworks__react__img_src_in_react_js__?
+import Logo from “./logo.png”;
+<img src={Logo}/>__code-examples__javascript__frameworks__react__img_src_in_react_js__?
+//if you have images in src folder
+import shoe1 from './img/shoe_01.jpg'
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src={shoe1} alt=""/>
+        </div>
+    );
+}
+//if you have images in public folder:
+//will look in folder /public/img/shoe_01.jpg
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src="/img/shoe_01.jpg" alt=""/>
+        </div>
+    );
+}
+__code-examples__javascript__frameworks__react__img_src_in_react_js__?
+import Logo from “./logo.png”;
+<img src={Logo}/>

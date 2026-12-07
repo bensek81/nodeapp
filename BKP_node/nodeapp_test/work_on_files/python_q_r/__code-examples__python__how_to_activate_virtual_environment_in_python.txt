@@ -1,0 +1,7 @@
+__code-examples__python__how_to_activate_virtual_environment_in_python__?
+#------FOR LINUX/MAC---------# #installing venv  sudo apt-get install python3.6-venv #creating virtual env python3 -m venv env #activating virtual env source env/bin/activate   #-------FOR WINDOWS----------# #installing venv py -m pip install --user virtualenv #creating virtual env py -m venv env #activating virtual env .\env\Scripts\activate 
+python3 -m venv env python -m virtualenv env #py2  source env/bin/activate  #all this is on same directory 
+# Create the virtual environment. python -m venv venv  # Activate the env. venv\Scripts\activate.bat
+# for windows 10  py -m venv myvirtualenv myvirtualenv\Scripts\activate #!!!! use &quot;\&quot; not &quot;/&quot; !!!!!
+pip install --user virtualenv py -m venv env .\env\Scripts\activate
+python3 -m venv tutorial-env #name : tutorial-env tutorial-env\Scripts\activate 	#activate env deactivate #deactivate env

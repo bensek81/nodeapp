@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_blocked_on_mac__?
+$ brew services stop postgresql $ rm /usr/local/var/postgres/postmaster.pid # adjust path accordingly to your install $ brew services start postgresql 

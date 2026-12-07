@@ -1,0 +1,7 @@
+__code-examples__shell__brew_install_pip__?
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py sudo easy_install pip
+$ sudo pip install --upgrade pip
+$ brew install python
+$ brew unlink python &amp;&amp; brew link python
+$ sudo easy_install pip
+$ pip -V   $ pip3 -V

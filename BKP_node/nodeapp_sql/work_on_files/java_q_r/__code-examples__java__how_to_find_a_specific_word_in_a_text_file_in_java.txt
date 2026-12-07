@@ -1,0 +1,2 @@
+__code-examples__java__how_to_find_a_specific_word_in_a_text_file_in_java__?
+String wordToFind=&quot;Hello&quot;; List&lt;String&gt; lines=Files.readAllLines(Path.of(&quot;yourFile.txt&quot;)); for(int i=0;i&lt;lines.size();i++){ 	int col;     while((col=lines.indexOf(wordToFind))!=-1){     	System.out.println(&quot;found &quot;+wordToFind+&quot; in line &quot;+i+&quot; at column &quot;+col);     } }

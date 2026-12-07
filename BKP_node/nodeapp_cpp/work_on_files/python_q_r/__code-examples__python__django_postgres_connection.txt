@@ -1,0 +1,4 @@
+__code-examples__python__django_postgres_connection__?
+DATABASES = {     'default': {         'ENGINE': 'django.db.backends.postgresql',         'NAME': 'your_database_project_name',         'USER': 'your_postgres_username',         'PASSWORD': 'your_postgres_password',         'HOST': '127.0.0.1',         'PORT': '5432',     } }
+DATABASES = {     'default': {         'ENGINE': 'django.db.backends.postgresql',         'NAME': 'mydatabase',         'USER': 'mydatabaseuser',         'PASSWORD': 'mypassword',         'HOST': 'localhost',         'PORT': '5432',     } }
+DATABASES = {     'default': {         'ENGINE': 'django.db.backends.postgresql',         'NAME': 'mydatabase',         'USER': 'mydatabaseuser',         'PASSWORD': 'mypassword',         'HOST': '127.0.0.1',         'PORT': '5432',     } } 

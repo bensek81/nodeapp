@@ -1,0 +1,4 @@
+__code-examples__php__laravel_remove_duplicates_from_array__?
+$array = array(1, 2, 2, 3); $array = array_unique($array); // Array is now (1, 2, 3) 
+$users = Users::all(); $usersUnique = $users-&gt;unique('id'); $usersDupes = $users-&gt;diff($usersUnique);  dd($users, $usersUnique, $usersDupes);
+$unique = $collection-&gt;unique();

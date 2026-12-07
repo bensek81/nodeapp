@@ -1,0 +1,7 @@
+__code-examples__html__bootstrap_div_vertical_center__?
+&lt;div class=&quot;d-flex align-items-start&quot;&gt;...&lt;/div&gt; &lt;div class=&quot;d-flex align-items-end&quot;&gt;...&lt;/div&gt; &lt;div class=&quot;d-flex align-items-center&quot;&gt;...&lt;/div&gt; &lt;div class=&quot;d-flex align-items-baseline&quot;&gt;...&lt;/div&gt; &lt;div class=&quot;d-flex align-items-stretch&quot;&gt;...&lt;/div&gt;
+&lt;div class=&quot;jumbotron d-flex align-items-center min-vh-100&quot;&gt;   &lt;div class=&quot;container text-center&quot;&gt;     I am centered vertically   &lt;/div&gt; &lt;/div&gt; 
+&lt;!-- Center columns in a Row --&gt; &lt;div class=&quot;row d-flex justify-content-center text-center&quot;&gt;     &lt;div class=&quot;col-4&quot;&gt;         // Add Content     &lt;/div&gt;     &lt;div class=&quot;col-4&quot;&gt;         // Add Content     &lt;/div&gt;     &lt;div class=&quot;col-4&quot;&gt;         // Add Content     &lt;/div&gt; &lt;/div&gt;
+mx-auto mt-auto mb-auto
+&lt;div class=&quot;my-auto&quot;&gt;   ...inner divs and content... &lt;/div&gt;
+&lt;div class=&quot;container h-100&quot;&gt;     &lt;div class=&quot;row align-items-center h-100&quot;&gt;         &lt;div class=&quot;col-6 mx-auto&quot;&gt;             &lt;div class=&quot;jumbotron&quot;&gt;                 I'm vertically centered             &lt;/div&gt;         &lt;/div&gt;     &lt;/div&gt; &lt;/div&gt; 

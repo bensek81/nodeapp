@@ -1,0 +1,2 @@
+__code-examples__php__remove_comma_in_numeric_in_php__?
+$var = 18,542.00; $var = intval(preg_replace('/[^\d.]/', '', $var)); result :- 18542; or if you need float $var = floatval(preg_replace('/[^\d.]/', '', $var)); result :- 18542.00; 

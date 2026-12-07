@@ -1,0 +1,5 @@
+__code-examples__java__for_each_loop_string_java__?
+for (char ch: &quot;xyz&quot;.toCharArray()) {   System.out.println(ch);  }
+String s = &quot;xyz&quot; for (char ch: s.toCharArray()) {   System.out.println(ch); }
+// definition eine Datenstruktur, hier ein Array mit 9 Werten int[] array = new int[]{4, 8, 4, 2, 2, 1, 1, 5, 9};  // ForEach Schleife for( int k: array ) { 	System.out.println(&quot;k = &quot;+k); } 
+// for each loop in java example import java.util.*; public class ForEachLoopExample {    public static void main(String[] args)    {       int[] numbers = {2, 4, 6, 8, 10};       // for each loop       for(int n : numbers)       {          System.out.println(n);       }    } }

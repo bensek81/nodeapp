@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax_refresh__?
+function loadlink(){
+    $('#links').load('test.php',function () {
+         $(this).unwrap();
+    });
+}
+
+loadlink(); // This will run on page load
+setInterval(function(){
+    loadlink() // this will run after every 5 seconds
+}, 5000);
+__code-examples__javascript__frameworks__jquery__jquery_ajax_refresh__?
+function loadlink(){
+    $('#links').load('test.php',function () {
+         $(this).unwrap();
+    });
+}
+
+loadlink(); // This will run on page load
+setInterval(function(){
+    loadlink() // this will run after every 5 seconds
+}, 5000);

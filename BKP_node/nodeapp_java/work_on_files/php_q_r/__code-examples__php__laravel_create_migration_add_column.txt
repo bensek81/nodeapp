@@ -1,0 +1,7 @@
+__code-examples__php__laravel_create_migration_add_column__?
+php artisan make:migration add_paid_to_users_table --table=users    public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }  public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }  php artisan migrate
+php artisan make:migration add_paid_to_users_table --table=users
+public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }
+php artisan make:migration add_profile_to_users
+Schema::table('table_name', function (Blueprint $table) {             $table-&gt;string('column_name', 255)-&gt;nullable()-&gt;after('previous_column_name');         });
+Schema::table('users', function (Blueprint $table) { 	$table-&gt;dateTime('verify_date')-&gt;nullable()-&gt;after(&quot;password_updated_at&quot;); });

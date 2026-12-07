@@ -1,0 +1,2 @@
+__code-examples__css__wordpress_link_post_tags__?
+$posttags = get_the_tags(); if ($posttags) {   foreach($posttags as $tag) {     echo '&lt;a href=&quot;' . get_tag_link($tag-&gt;term_id) . '&quot;&gt;' . $tag-&gt;name . '&lt;/a&gt;';   } }

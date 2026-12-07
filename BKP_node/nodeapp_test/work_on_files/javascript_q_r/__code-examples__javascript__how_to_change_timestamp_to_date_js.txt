@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_change_timestamp_to_date_js__?
+var timestamp = 1607110465663 var date = new Date(timestamp); console.log(date.getTime()) console.log(date)
+//  human date --&gt; timestamp  function toTimestamp(strDate){    var datum = Date.parse(strDate);    return datum/1000; } alert(toTimestamp('02/13/2009 23:31:30'));
+const toTimestamp=(strDate)=&gt;{    var datum = Date.parse(strDate);    return datum/1000; } console.log(toTimestamp('02/13/2009 23:31:30'));
+function toTimestamp(strDate){    var datum = Date.parse(strDate);    return datum/1000; } alert(toTimestamp('02/13/2009 23:31:30')); 

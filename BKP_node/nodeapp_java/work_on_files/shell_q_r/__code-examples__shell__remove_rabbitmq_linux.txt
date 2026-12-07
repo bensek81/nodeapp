@@ -1,0 +1,2 @@
+__code-examples__shell__remove_rabbitmq_linux__?
+# View the related list of rabbitmq installation #  yum list | grep rabbitmq  ## Uninstall related content that rabbitmq has installed ##  yum -y remove rabbitmq-server.noarch   ### View the related list of erlang installation and Uninstall erlang ###  yum list | grep erlang  ### Uninstall related content installed by erlang ###  yum -y remove erlang-* yum remove erlang.x86_64  ### Delete all related files ###  rm -rf /usr/lib64/erlang  rm -rf /var/lib/rabbitmq rm -rf /usr/local/erlang rm -rf /usr/local/rabbitmq

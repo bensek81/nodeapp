@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__get_url_react__?
+window.location.href__code-examples__javascript__frameworks__react__get_url_react__?
+import {withRouter} from 'react-router-dom';
+
+const SomeComponent = withRouter(props => <MyComponent {...props}/>);
+
+class MyComponent extends React.Component {
+  SomeMethod () {
+    const {pathname} = this.props.location;
+  }
+}__code-examples__javascript__frameworks__react__get_url_react__?
+const currentURL = window.location.href // returns the absolute URL of a page
+
+const pathname = window.location.pathname //returns the current url minus the domain name

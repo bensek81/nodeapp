@@ -1,0 +1,4 @@
+__code-examples__php__randstring_php__?
+//generates 13 character random unique alphanumeric id echo uniqid(); //output - 5e6d873a4f597
+function rand_str() {     $characters = '0123456789-=+{}[]:;@#~.?/&amp;gt;,&amp;lt;|\!&quot;&pound;$%^&amp;amp;*()abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';     $randomstr = '';     for ($i = 0; $i &lt; random_int(50, 100); $i++) {       $randomstr .= $characters[rand(0, strlen($characters) - 1)];     }     return $randomstr;   }
+&lt;?php      $random = substr(md5(mt_rand()), 0, 7);     echo $random; ?&gt;

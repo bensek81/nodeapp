@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_last_6_months__?
+ .... where yourdate_column &gt; DATE_SUB(now(), INTERVAL 6 MONTH)

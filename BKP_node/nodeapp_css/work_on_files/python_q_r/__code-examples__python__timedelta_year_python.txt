@@ -1,0 +1,2 @@
+__code-examples__python__timedelta_year_python__?
+import datetime from dateutil.relativedelta import relativedelta  last_year = (datetime.datetime.now()-relativedelta(years=1)).strftime(&quot;%Y-%m-%d&quot;)

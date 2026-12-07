@@ -1,0 +1,2 @@
+__code-examples__java__sort_a_collection_based_on_one_value_java__?
+ Collections.sort(agentDtoList, (o1, o2) -&gt; o1.getCustomerCount() - o2.getCustomerCount());

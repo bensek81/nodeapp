@@ -1,0 +1,2 @@
+__code-examples__css__create_a_animation_name_in_css__?
+p /*this is the css name of the element you will apply the animation to*/ {   animation-duration: 3s;   animation-name: slidein; /*animation name ofcourse*/ }  @keyframes slidein /*the animation name goes here*/ {   from {     margin-left: 100%;     width: 300%;   }    to {     margin-left: 0%;     width: 100%;   } }

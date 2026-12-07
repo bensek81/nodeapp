@@ -1,0 +1,5 @@
+__code-examples__java__cannot_fit_requested_classes_in_a_single_dex_file__?
+//Add the library in app gradle implementation 'com.android.support:multidex:1.0.3'  //Add this to the default config in the app gradle multiDexEnabled true    //If this still doesn't work, consider adding this name into the android manifesto android:name=&quot;.MyApplication&quot;
+defaultConfig {     ...      multiDexEnabled true }   //In dependencies dependencies { 	implementation 'androidx.multidex:multidex:2.0.1'
+android {     defaultConfig {         ...         minSdkVersion 21 &lt;----- *here         targetSdkVersion 26         multiDexEnabled true &lt;------ *here     }     ... } 
+ def multidex_version = &quot;2.0.1&quot;  implementation 'androidx.multidex:multidex:$multidex_version' 

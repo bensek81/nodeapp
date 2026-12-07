@@ -1,0 +1,6 @@
+__code-examples__sql__start_postgres_server__?
+sudo service postgresql start
+pg_ctl -D /usr/local/var/postgres start 
+brew services start postgresql 
+pg_ctl -D /usr/local/var/postgres stop 
+brew services stop postgresql 

@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__check_if_image_is_still_loading_reactjs__?
+class App extends React.Component {
+  constructor(){
+    super();
+    this.state = {loaded: false};
+  }
+
+  render(){
+    return (
+      <div>
+        {this.state.loaded ? null :
+          <div
+            style={{
+              background: 'red',
+              height: '400px',
+              width: '400px',
+            }}
+          />
+        }
+        <img
+          style={this.state.loaded ? {} : {display: 'none'}}
+          src={this.props.src}
+          onLoad={() => this.setState({loaded: true})}
+        />
+      </div>
+    );
+  }
+}
+
+ReactDOM.render(<App src={`http://placehold.it/400x400`} />, document.getElementById('root'));

@@ -1,0 +1,4 @@
+__code-examples__java__java_append_to_arraylist_at_beginning__?
+ArrayList&lt;Integer&gt; arr = new ArrayList&lt;Integer&gt;();  arr.add(1); arr.add(2); arr.add(3); arr.add(4);  int element = 0;  //ArrayList.add(index, element) arr.add(0, element);
+arrlist.add(2,25); // .add(index, content)
+//create an ArrayList   ArrayList&lt;String&gt; myList                  = new ArrayList&lt;String&gt;();          //some items to ArrayList myList.add(&quot;One&quot;); myList.add(&quot;Two&quot;); myList.add(&quot;Three&quot;);  /* * To insert element at beginning of ArrayList * use add method of ArrayList class with index 0 */  myList.add(0, &quot;Zero&quot;);

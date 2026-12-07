@@ -1,0 +1,2 @@
+__code-examples__shell__bash_how_to_generate_md5_checksums_on_all_files_in_a_directory__?
+# Basic syntax: md5sum /path/to/directory/* &gt; list_of_checksums  # Note, md5sum will run on any files that are found with your search # 	pattern. For example: md5sum /path/*/*files_I_want* &gt; list_of_checksums # This would process all files than contain the substring &quot;files_I_want&quot; # in all directories in the &quot;path&quot; directory

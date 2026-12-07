@@ -1,0 +1,5 @@
+__code-examples__sql__upload_database_mysql_command_line__?
+mysql -u username -p database_name &lt; file.sql   Note-1: It is better to use the full path of the SQL file file.sql.
+ mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+Source : https://www.programmingquest.com/2018/08/how-to-export-mysql-database-using.html open cmd set mysql path in cmd 	set path=c:\wamp\bin\mysql\mysql5.6.17\bin For database import (Restore):  	mysql -u YourUser -p YourDatabaseName &lt; filename.sql
+mysql&gt;create database yourDatabaseName; mysql&gt;use yourDatabaseName;

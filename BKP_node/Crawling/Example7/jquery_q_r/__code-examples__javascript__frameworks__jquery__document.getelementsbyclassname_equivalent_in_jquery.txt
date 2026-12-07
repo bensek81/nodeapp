@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__document.getelementsbyclassname_equivalent_in_jquery__?
+$(document).ready(function(){
+    $('para')[2].css("color","red");
+});

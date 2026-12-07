@@ -1,0 +1,4 @@
+__code-examples__php__php_json_pretty_print__?
+print(&quot;&lt;pre&gt;&quot;.print_r($array_data,true).&quot;&lt;/pre&gt;&quot;); 
+$json_string = json_encode($data, JSON_PRETTY_PRINT);
+header('Content-Type: application/json');   JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES

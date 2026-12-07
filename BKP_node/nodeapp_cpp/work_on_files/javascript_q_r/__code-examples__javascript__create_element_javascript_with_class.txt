@@ -1,0 +1,6 @@
+__code-examples__javascript__create_element_javascript_with_class__?
+// create div element by javascript with class  var div = document.createElement('div'); div.className = &quot;div1&quot;; 
+Let suppose we are creating a div using javascript create element // create a new div element  	var newDiv = document.createElement(&quot;div&quot;);  // assigning class name to the new div 	newDiv.className = &quot;className&quot;;
+class Person {  constructor(name, age) {    this.name = name;    this.age = age;  }   present = () =&gt; { //or present(){   	console.log(`Hi! i'm ${this.name} and i'm ${this.age} years old`)    } } let me = new Person(&quot;tsuy&quot;, 15); me.present(); // -&gt; Hi! i'm tsuy and i'm 15 years old.
+var element =document.createElement(&quot;span&quot;);         element.className = &quot;aClassName&quot;;
+class Car {   constructor(brand) {     this.carname = brand;   } }

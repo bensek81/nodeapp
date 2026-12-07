@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_remove_element_from_vector__?
+// Deletes the second element (vec[1]) vec.erase(vec.begin() + 1);  // Deletes the second through third elements (vec[1], vec[2]) vec.erase(vec.begin() + 1, vec.begin() + 3);
+#include &lt;algorithm&gt; #include &lt;vector&gt;  // using the erase-remove idiom  std::vector&lt;int&gt; vec {2, 4, 6, 8}; int value = 8 // value to be removed vec.erase(std::remove(vec.begin(), vec.end(), value), vec.end());
+vector.erase(position) // remove certain position // or vector.erase(left,right) // remove positions within range 

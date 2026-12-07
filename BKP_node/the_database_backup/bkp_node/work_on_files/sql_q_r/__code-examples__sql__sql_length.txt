@@ -1,0 +1,5 @@
+__code-examples__sql__sql_length__?
+SELECT length('abcd') FROM DUAL;		-- Oracle SELECT length('abcd');					-- MySql / PostGreSQL SELECT len('abcd');						-- SQL Server
+-- Relevant for SQL-Oracle only  -- syntax LENGTH(&lt;your-string&gt;)  -- example LENGTH('CountCharacters') -- OUTPUT: 15         123456789012345  -- example with query  SELECT 'CountCharacters',LENGTH('CountCharacters') FROM DUAL;  -- OUTPUT: CountCharacters, 15
+-- Relevant for MS SQL (SQL Server) LEN('string')
+SELECT LENGTH('exemple');

@@ -1,0 +1,3 @@
+__code-examples__sql__check_mysql_port__?
+mysql -u root mysql&gt; SHOW GLOBAL VARIABLES LIKE 'PORT'; # Default port is 3306 for MySQL
+lsof -n -P -i TCP -s TCP:LISTEN

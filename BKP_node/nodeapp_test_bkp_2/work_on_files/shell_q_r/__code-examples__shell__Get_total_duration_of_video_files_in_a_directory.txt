@@ -1,0 +1,2 @@
+__code-examples__shell__Get_total_duration_of_video_files_in_a_directory__?
+find . -maxdepth 1 -iname '*.mp4' -exec ffprobe -v quiet -of csv=p=0 -show_entries format=duration {} \; 149.233333 130.146667 275.690000  find . -maxdepth 1 -iname '*.mp4' -exec ffprobe -v quiet -of csv=p=0 -show_entries format=duration {} \; | paste -sd+ -| bc 555.070000 

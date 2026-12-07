@@ -1,0 +1,3 @@
+__code-examples__python__how_to_find_the_datatype_of_a_variable_in_python__?
+# you can use the function type() which will returns the type of the variable A = &quot;Hello world !&quot; # here are some uses of it &gt;&gt;&gt; type(A) &lt;class 'str'&gt; &gt;&gt;&gt; type(A) is int False &gt;&gt;&gt; type(A) is str True
+To find the data type of data in Python, you use the type() function. You place the variable inside of the type() function and Python returns the data type

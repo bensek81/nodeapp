@@ -1,0 +1,2 @@
+__code-examples__php__php__json_key_value_loop__?
+$json = '{&quot;1&quot;:&quot;a&quot;,&quot;2&quot;:&quot;b&quot;,&quot;3&quot;:&quot;c&quot;,&quot;4&quot;:&quot;d&quot;,&quot;5&quot;:&quot;e&quot;}';  $obj = json_decode($json, TRUE);  foreach($obj as $key =&gt; $value)  { echo 'Your key is: '.$key.' and the value of the key is:'.$value; }

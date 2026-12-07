@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__bottom_shadow_in_react_native__?
+const styles = StyleSheet.create({
+  container: {
+    ...Platform.select({
+      ios: {
+        shadowColor: '#000',
+        shadowOffset: {width: 1, height: 3},
+        shadowOpacity: 0.2,
+      },
+      android: {
+        elevation: 4,
+      },
+    }),
+  },
+});

@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_2_hours_frmo_now__?
+<html>
+   <head>
+      <title>JavaScript setHours Method</title>
+   </head>
+   <body>
+      <script>
+         var dt = new Date();
+         dt.setHours( dt.getHours() + 2 );
+         document.write( dt );
+      </script>
+   </body>
+</html>__code-examples__javascript__frameworks__jquery__jquery_get_2_hours_frmo_now__?
+Date.prototype.addHours = function(h) {
+  this.setTime(this.getTime() + (h*60*60*1000));
+  return this;
+}

@@ -1,0 +1,4 @@
+__code-examples__javascript__randomly_genaret_color_in_js__?
+var randomColor = '#'+ Math.floor(Math.random() * 19777215).toString(16);
+var randomColor = Math.floor(Math.random()*16777215).toString(16);
+function get_random_color()  {     var color = &quot;&quot;;     for(var i = 0; i &lt; 3; i++) {         var sub = Math.floor(Math.random() * 256).toString(16);         color += (sub.length == 1 ? &quot;0&quot; + sub : sub);     }     return &quot;#&quot; + color; }  function get_rand_color() {     var color = Math.floor(Math.random() * Math.pow(256, 3)).toString(16);     while(color.length &lt; 6) {         color = &quot;0&quot; + color;     }     return &quot;#&quot; + color; } 

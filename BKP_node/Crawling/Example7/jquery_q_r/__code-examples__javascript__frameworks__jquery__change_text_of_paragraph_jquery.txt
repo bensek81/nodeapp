@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__jquery__change_text_of_paragraph_jquery__?
+$('#dialog_title_span').text("new dialog title");
+__code-examples__javascript__frameworks__jquery__change_text_of_paragraph_jquery__?
+$(yourElement).html("New text");
+//sets yourElement innerHTML to "New text"
+var text = $(yourElement).html();
+//html() returns the text inside yourElement if you pass no parameters__code-examples__javascript__frameworks__jquery__change_text_of_paragraph_jquery__?
+.text("new text")__code-examples__javascript__frameworks__jquery__change_text_of_paragraph_jquery__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>text demo</title>
+  <style>
+  p {
+    color: blue;
+    margin: 8px;
+  }
+  b {
+    color: red;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<p id="pda">Salom html.</p>
+<p></p>
+ 
+<script>
+$("#pda").html("New text");
+</script>
+ 
+</body>
+</html>

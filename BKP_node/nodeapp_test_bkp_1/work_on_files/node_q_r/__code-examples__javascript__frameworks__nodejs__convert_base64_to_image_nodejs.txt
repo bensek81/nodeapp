@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__convert_base64_to_image_nodejs__?
+var base64Data = req.rawBody.replace(/^data:image\/png;base64,/, "");
+
+require("fs").writeFile("out.png", base64Data, 'base64', function(err) {
+  console.log(err);
+});const fs = require('fs');
+const contents = fs.readFileSync('/path/to/file.jpg', {encoding: 'base64'});

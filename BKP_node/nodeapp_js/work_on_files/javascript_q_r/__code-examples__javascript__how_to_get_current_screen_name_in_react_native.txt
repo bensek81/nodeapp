@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_get_current_screen_name_in_react_native__?
+import {useRoute} from '@react-navigation/native';  const route = useRoute(); console.log(route.name); 
+props.navigation.state.routeName

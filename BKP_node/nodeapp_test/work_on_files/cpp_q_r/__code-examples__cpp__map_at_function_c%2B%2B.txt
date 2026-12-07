@@ -1,0 +1,2 @@
+__code-examples__cpp__map_at_function_c%2B%2B__?
+// map::at #include &lt;iostream&gt; #include &lt;string&gt; #include &lt;map&gt;  int main () {   std::map&lt;std::string,int&gt; mymap = {                 { &quot;alpha&quot;, 0 },                 { &quot;beta&quot;, 0 },                 { &quot;gamma&quot;, 0 } };    mymap.at(&quot;alpha&quot;) = 10;   mymap.at(&quot;beta&quot;) = 20;   mymap.at(&quot;gamma&quot;) = 30;    for (auto&amp; x: mymap) {     std::cout &lt;&lt; x.first &lt;&lt; &quot;: &quot; &lt;&lt; x.second &lt;&lt; '\n';   }    return 0; }

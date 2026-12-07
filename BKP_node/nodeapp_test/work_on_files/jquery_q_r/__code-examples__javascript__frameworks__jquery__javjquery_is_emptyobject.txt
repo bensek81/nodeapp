@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__javjquery_is_emptyobject__?
+jQuery.isEmptyObject({}); // true
+jQuery.isEmptyObject({ foo: "bar" }); // false
+// Remember to replace 'jQuery' with the correct alias if you're importing jquery:
+import $ from 'jquery';
+$.isEmptyObject({ foo: "bar" }); // false

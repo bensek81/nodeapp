@@ -1,0 +1,15 @@
+2698
+
+Tue Oct 12 2021 10:58:09 GMT+0100 (GMT+01:00)
+
+ oracle create directory
+
+CREATE [
+OR REPLACE ] DIRECTORY directory_name AS 'path_name';
+SELECT
+  *
+FROM
+  DBA_DIRECTORIES
+WHERE
+  DIRECTORY_NAME LIKE '%MY_PATH%';
+

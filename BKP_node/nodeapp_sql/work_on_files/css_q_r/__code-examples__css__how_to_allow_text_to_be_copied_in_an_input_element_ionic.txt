@@ -1,0 +1,2 @@
+__code-examples__css__how_to_allow_text_to_be_copied_in_an_input_element_ionic__?
+Add the following code to your variable.scss file:  * {     -webkit-user-select: text;     -moz-user-select: text;     -ms-user-select: text;     user-select: text; }

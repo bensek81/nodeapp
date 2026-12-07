@@ -1,0 +1,2 @@
+__code-examples__sql__check_if_database_exists_sql__?
+SELECT SCHEMA_NAME   FROM INFORMATION_SCHEMA.SCHEMATA  WHERE SCHEMA_NAME = 'DBName' 

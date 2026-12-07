@@ -1,0 +1,2 @@
+__code-examples__cpp__is_power_of_2__?
+bool isPowerOfTwo(int n) {                return n &gt; 0 &amp;&amp; !(n&amp;(n-1));     }

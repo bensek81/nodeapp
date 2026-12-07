@@ -1,0 +1,2 @@
+__code-examples__python__python_turn_non_printable_character_to_escape_string__?
+text_to_print = repr(text_with_newlines_and_other_things) print(text_to_print)  # example &gt;&gt;&gt; print(&quot;hi\nthere&quot;) hi there &gt;&gt;&gt; print(repr(&quot;hi\nthere&quot;))  'hi\nthere'

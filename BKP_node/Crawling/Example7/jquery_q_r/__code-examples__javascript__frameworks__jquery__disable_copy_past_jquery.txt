@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__disable_copy_past_jquery__?
+//Disable cut copy paste
+$('body').bind('cut copy paste', function(e) {
+  e.preventDefault();
+});

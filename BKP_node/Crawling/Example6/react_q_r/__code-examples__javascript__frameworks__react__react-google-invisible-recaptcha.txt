@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react-google-invisible-recaptcha__?
+redoCaptcha() {
+  this._reCaptchaRef.current.reset();
+  this._reCaptchaRef.current.execute();
+}
+render() {
+ ...
+ <ReCAPTCHA
+   onExpired={this.redoCaptcha}
+ />
+}

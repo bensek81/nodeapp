@@ -1,0 +1,2 @@
+__code-examples__php__get_unique_values_in_laravel__?
+$users = User::select('name')-&gt;distinct()-&gt;get();

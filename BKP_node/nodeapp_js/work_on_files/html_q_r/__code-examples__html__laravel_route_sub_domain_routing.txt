@@ -1,0 +1,2 @@
+__code-examples__html__laravel_route_sub_domain_routing__?
+Route::domain('{account}.myapp.com')-&gt;group(function () {     Route::get('user/{id}', function ($account, $id) {         //     }); });

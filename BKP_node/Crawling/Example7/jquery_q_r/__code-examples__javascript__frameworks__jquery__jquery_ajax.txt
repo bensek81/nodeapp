@@ -1,0 +1,111 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax__?
+   	$.ajax({
+       url : 'more_com.php', //PHP file to execute
+       type : 'GET', //method used POST or GET
+       data : {variable1 : "some data"}, // Parameters passed to the PHP file
+       success : function(result){ // Has to be there !
+           
+       },
+
+       error : function(result, statut, error){ // Handle errors
+
+       }
+
+    });
+
+// NOTE : Parameters will be available either through $_GET or $_POST according
+// to the method you choosed to use. 
+// Here you will get your variable "variable1" this way : $_GET['variable1']__code-examples__javascript__frameworks__jquery__jquery_ajax__?
+ $.ajax({
+        url: "Url",
+        dataType: "json",
+        type: "Post",
+        async: true,
+        data: {"Key":value,"Key2":value2},
+        success: function (data) {
+                
+        },
+        error: function (xhr, exception, thrownError) {
+            var msg = "";
+            if (xhr.status === 0) {
+                msg = "Not connect.\n Verify Network.";
+            } else if (xhr.status == 404) {
+                msg = "Requested page not found. [404]";
+            } else if (xhr.status == 500) {
+                msg = "Internal Server Error [500].";
+            } else if (exception === "parsererror") {
+                msg = "Requested JSON parse failed.";
+            } else if (exception === "timeout") {
+                msg = "Time out error.";
+            } else if (exception === "abort") {
+                msg = "Ajax request aborted.";
+            } else {
+                msg = "Error:" + xhr.status + " " + xhr.responseText;
+            }
+            if (callbackError) {
+                callbackError(msg);
+            }
+           
+        }
+    }); __code-examples__javascript__frameworks__jquery__jquery_ajax__?
+    $.ajax({
+        url: url,
+        dataType: "json",
+        type: "Post",
+        async: true,
+        data: { },
+        success: function (data) {
+           
+        },
+        error: function (xhr, exception) {
+            var msg = "";
+            if (xhr.status === 0) {
+                msg = "Not connect.\n Verify Network." + xhr.responseText;
+            } else if (xhr.status == 404) {
+                msg = "Requested page not found. [404]" + xhr.responseText;
+            } else if (xhr.status == 500) {
+                msg = "Internal Server Error [500]." +  xhr.responseText;
+            } else if (exception === "parsererror") {
+                msg = "Requested JSON parse failed.";
+            } else if (exception === "timeout") {
+                msg = "Time out error." + xhr.responseText;
+            } else if (exception === "abort") {
+                msg = "Ajax request aborted.";
+            } else {
+                msg = "Error:" + xhr.status + " " + xhr.responseText;
+            }
+           
+        }
+    }); __code-examples__javascript__frameworks__jquery__jquery_ajax__?
+$.ajax({
+  type:"GET/POST",
+  url: "target url",
+  data: "var1=" + data1,
+  success: function(msg){
+    $("#targethtml").html(msg)
+  },
+  error: function(errormsg){
+    console.log(errormsg)
+  }
+});__code-examples__javascript__frameworks__jquery__jquery_ajax__?
+ $.ajax({
+
+   url     : "file.php",
+   method  : "POST",
+
+       data: { 
+         //key                      :   value 
+         action                   	:   action , 
+         key_1   					:   value_key_1,
+         key_2   					:   value_key_2
+       }
+   })
+
+   .fail(function() { return false; })
+	// Appel OK
+   .done(function(data) {
+
+   console.log(data);
+
+ });__code-examples__javascript__frameworks__jquery__jquery_ajax__?
+ajax

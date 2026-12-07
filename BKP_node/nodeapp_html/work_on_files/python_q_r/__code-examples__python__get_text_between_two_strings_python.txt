@@ -1,0 +1,4 @@
+__code-examples__python__get_text_between_two_strings_python__?
+&gt;&gt;&gt; import re &gt;&gt;&gt; s = 'Part 1. Part 2. Part 3 then more text' &gt;&gt;&gt; re.search(r'Part 1\.(.*?)Part 3', s).group(1) ' Part 2. ' &gt;&gt;&gt; re.search(r'Part 1(.*?)Part 3', s).group(1) '. Part 2. '
+# You can do this with Reg Exp import re  s = 'asdf=5;iwantthis123jasd' result = re.search('asdf=5;(.*)123jasd', s) print(result.group(1))
+import re as regex  s = 'asdf=5;iwantthis123jasd' result = regex.match('asdf=5;(.*)123jasd', s)  print(result)

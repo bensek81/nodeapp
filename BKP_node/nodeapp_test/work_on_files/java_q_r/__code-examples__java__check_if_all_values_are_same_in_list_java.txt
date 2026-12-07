@@ -1,0 +1,2 @@
+__code-examples__java__check_if_all_values_are_same_in_list_java__?
+boolean allEqual = list.stream().distinct().limit(2).count() &lt;= 1 

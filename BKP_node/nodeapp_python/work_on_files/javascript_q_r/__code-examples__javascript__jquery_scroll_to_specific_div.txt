@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_scroll_to_specific_div__?
+/* HTML LAYOUT */ &lt;div class=&quot;my-div&quot; id=&quot;login-section&quot;&gt;&lt;/div&gt; /* JQUERY Code*/ $(&quot;.my-menu-link&quot;).click(function () {   $(&quot;html, body&quot;).animate({     scrollTop: $(&quot;#&quot; + $(this).attr(&quot;id&quot;)).offset().top   }, 500) /* 500 milliseconds*/   /*     Hint:     $(&quot;#&quot; + $(this).attr(&quot;id&quot;)) =&gt; #login-section     so that html will scroll to #login-section which is our specific div   */ })

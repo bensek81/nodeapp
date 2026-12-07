@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_describe_a_table_in_sqlite3__?
+pragma table_info('albums');
+.schema [tablename]
+sqlite&gt; .schema my_table

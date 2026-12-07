@@ -1,0 +1,3 @@
+__code-examples__java__javafx_file_to_image__?
+Image image = new Image(&quot;file:&quot; + path); // &quot;file:src/resource/photo.jpg&quot;
+  Image image = new Image(new FileInputStream(selectedFile));   previewPicture.setImage(image);

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_creating_several_items__?
+var html = '<div class="freeze"></div>' + 
+           '<div class="parent">' + 
+               '<div class="loadimg"></div>' +
+               '<div class="header"></div>' +
+               '<div class="msg"></div>' +
+           '</div>';
+$(document.body).append(html);

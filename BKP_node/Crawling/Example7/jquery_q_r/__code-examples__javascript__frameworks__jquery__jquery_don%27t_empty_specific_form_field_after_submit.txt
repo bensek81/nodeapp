@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__jquery_don%27t_empty_specific_form_field_after_submit__?
+$(".reset").click(function() {
+    $(this).closest('form').find("input[type=text], textarea").val("");
+});__code-examples__javascript__frameworks__jquery__jquery_don%27t_empty_specific_form_field_after_submit__?
+// Bind an event handler to the "click" JavaScript event
+$('#clear').click(function(){
+    // Selects all elements of type text and clear all
+    $('#parent > input:text:not(".ignore")').val('');   
+  	// For excluding Multiple inputs 
+  	$("input:text:not('#objective_time_period, #subjective_time_period')").val('');
+});
+
+Example : http://jsfiddle.net/3zVyv/1/__code-examples__javascript__frameworks__jquery__jquery_don%27t_empty_specific_form_field_after_submit__?
+form.find('textarea,input,select').not('input[name="INPUT_NAME_1"],input[name="INPUT_NAME_2"]').val('');

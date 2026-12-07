@@ -1,0 +1,2 @@
+__code-examples__sql__insert_into_with_select_but_with_one_which_is_value__?
+INSERT INTO table1 ( column1, column2, someInt, someVarChar ) SELECT  table2.column1, table2.column2, 8, 'some string etc.' FROM    table2 WHERE   table2.ID = 7; 

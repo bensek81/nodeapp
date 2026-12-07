@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__node_red_push_to_array__?
+var array = flow.get('array') || [];
+array.push(msg.payload);
+flow.set("array", array);
+return msg;

@@ -1,0 +1,4 @@
+__code-examples__java__get_sha_key_android__?
+keytool -list -v -keystore &quot;%USERPROFILE%\.android\debug.keystore&quot; -alias androiddebugkey -storepass android -keypass android
+expo fetch:android:keystore  keytool -list -v -keystore {path_to_your_.jks_file} -alias {alias_name}  keytool -list -v -keystore myapp.jks -alias QHN1cmVwbHVzL3N1cmV  
+keytool -list -v -keystore &quot;C:\Users\yourusernamehere\.android\debug.keystore&quot; -alias androiddebugkey -storepass android -keypass android 

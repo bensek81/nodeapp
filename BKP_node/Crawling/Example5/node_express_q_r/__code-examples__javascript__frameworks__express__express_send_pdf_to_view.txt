@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__express__express_send_pdf_to_view__?
+res.setHeader('Content-Type', 'application/pdf')
+res.setHeader('Content-Disposition', 'inline;filename=yolo.pdf')

@@ -1,0 +1,2 @@
+__code-examples__php__guzzlehttp_php_basic_auth__?
+$client = new GuzzleHttp\Client(); $res = $client-&gt;request('GET', 'https://api.github.com/user', [     'auth' =&gt; ['user', 'pass'] ]);

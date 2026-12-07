@@ -1,0 +1,3 @@
+__code-examples__php__laravel_migration_update_table_column_type__?
+Schema::table('users', function ($table) {     $table-&gt;string('name', 50)-&gt;change(); }); We could also modify a column to be nullable:  Schema::table('users', function ($table) {     $table-&gt;string('name', 50)-&gt;nullable()-&gt;change(); });
+public function up() {     Schema::table('sometable', function (Blueprint $table) {         $table-&gt;text('text')-&gt;change();     }); }

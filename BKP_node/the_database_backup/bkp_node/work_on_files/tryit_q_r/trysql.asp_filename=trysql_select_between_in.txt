@@ -1,0 +1,6 @@
+trysql.asp?filename=trysql_select_between_in__?
+SELECT * FROM Products
+WHERE Price BETWEEN 10 AND 20
+AND CategoryID NOT IN (1,2,3);
+
+        

@@ -1,0 +1,2 @@
+__code-examples__css__css_background_color_over_image__?
+.tinted-image {   background-image:      /* top, transparent red */     linear-gradient(       rgba(255, 0, 0, 0.45),        rgba(255, 0, 0, 0.45)     ),     /* your image */     url(image.jpg); } 

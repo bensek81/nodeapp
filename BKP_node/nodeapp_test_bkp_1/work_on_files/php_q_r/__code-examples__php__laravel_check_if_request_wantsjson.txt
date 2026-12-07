@@ -1,0 +1,2 @@
+__code-examples__php__laravel_check_if_request_wantsjson__?
+extends the Symfony\Component\HttpFoundation\Request   Determine If The Request Is Asking For JSON if (Request::wantsJson()) {     // }

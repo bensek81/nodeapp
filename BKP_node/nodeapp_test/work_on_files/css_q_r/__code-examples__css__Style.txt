@@ -1,0 +1,6 @@
+__code-examples__css__Style__?
+&lt;!-- Write Path --&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;source/css/main.css&quot; /&gt;
+&lt;!-- External --&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;css/file.css&quot; /&gt;  &lt;!-- Internal --&gt; &lt;style&gt; p {   color: red; } &lt;/style&gt;  &lt;!-- Inline --&gt; &lt;p style=&quot;color: blue;&quot;&gt;This Is Our Paragraph&lt;/p&gt;
+/* valid */ ._user-name { }  /* valid */ .-user-name { }  /* valid */ .-user-name { }  /* Not Valid */ .1user-name { }  /* Not Valid */ .@user-name { }  /* Not Valid */ .user@name { }  /* Valid */ ._user10name { }  /* Valid */ .u { }
+&lt;!-- Write Path --&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;assets/css/master.css&quot; /&gt;
+/* Bad */ .USERNAME { }  /* Bad */ .UserName { }  /* Good */ .user-name { }  /* Bad */ .userName { }  /* Good */ .usernameprofile { }

@@ -1,0 +1,7 @@
+__code-examples__javascript__scroll_to_top_jquery__?
+$(&quot;my-element&quot;).click(function () {   $(&quot;html, body&quot;).animate({     scrollTop: 0   }, 1000) })
+window.scroll({  top: 0,   left: 0,   behavior: 'smooth'  });
+window.scrollTo({top: 0, behavior: 'smooth'});
+$('#DIV_ID').scrollTop(0);
+window.scrollTo({top: 0, behavior: 'smooth'});  reference : https://stackoverflow.com/questions/15935318/smooth-scroll-to-top
+$(&quot;a[href='#top']&quot;).click(function() {   $(&quot;html, body&quot;).animate({ scrollTop: 0 }, &quot;slow&quot;);   return false; });

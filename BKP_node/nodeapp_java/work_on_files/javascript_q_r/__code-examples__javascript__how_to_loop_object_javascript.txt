@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_loop_object_javascript__?
+Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );
+var obj = {a: 1, b: 2, c: 3};  for (const prop in obj) {   console.log(`obj.${prop} = ${obj[prop]}`); }  // Salida: // &quot;obj.a = 1&quot; // &quot;obj.b = 2&quot; // &quot;obj.c = 3&quot;

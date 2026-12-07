@@ -1,0 +1,3 @@
+__code-examples__html__show_spinner_during_API_request_pure_html_and_jquery__?
+var $loading = $('#loadingDiv').hide(); $(document)   .ajaxStart(function () {     $loading.show();   })   .ajaxStop(function () {     $loading.hide();   }); 
+$('#loadingDiv')     .hide()  // Hide it initially     .ajaxStart(function() {         $(this).show();     })     .ajaxStop(function() {         $(this).hide();     }) ; 

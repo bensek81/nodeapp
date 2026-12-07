@@ -1,0 +1,3 @@
+__code-examples__python__if_django__?
+{% if athlete_list %}     Number of athletes: {{ athlete_list|length }} {% elif athlete_in_locker_room_list %}     Athletes should be out of the locker room soon! {% else %}     No athletes. {% endif %}
+#views.py #You should instead pass places_count via the context to the template: def places(request):     places = Places.objects.order_by('-published_date')[:10]     places_count = Places.objects.count()     return render(         request, 'templates/places.html', {'places':places, 'places_count': places_count}     ) #in your templatee &lt;div class=&quot;container&quot;&gt;     &lt;h2&gt;Places &lt;span class=&quot;badge&quot;&gt;{{ places_count }}&lt;/span&gt;&lt;/h2&gt; &lt;/div&gt;

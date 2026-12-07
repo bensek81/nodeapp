@@ -1,0 +1,7 @@
+__code-examples__javascript__js_settimeout__?
+setTimeout(function(){  	alert(&quot;Sup!&quot;);  }, 2000);//wait 2 seconds
+var delayInMilliseconds = 1000; //1 second  setTimeout(function() {   //your code to be executed after 1 second }, delayInMilliseconds); 
+  setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000);  
+setTimeout(function(){  	//code goes here }, 2000); //Time before execution
+setTimeout(() =&gt; { alert('Hello') }, 1000)
+// Run anonymous function after 5,000 milliseconds (5 seconds) setTimeout(() =&gt; { 	// Run code }, 5000);

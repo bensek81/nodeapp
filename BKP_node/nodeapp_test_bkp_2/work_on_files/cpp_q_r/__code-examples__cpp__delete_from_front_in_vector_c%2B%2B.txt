@@ -1,0 +1,3 @@
+__code-examples__cpp__delete_from_front_in_vector_c%2B%2B__?
+vector.erase( vector.begin() + 3 ); // Deleting the fourth element
+// Deleting first element vector_name.erase(vector_name.begin());  // Deleting xth element from start vector_name.erase(vector_name.begin()+(x-1));  // Deleting from the last vector_name.pop_back();

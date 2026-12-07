@@ -1,0 +1,2 @@
+__code-examples__shell__delete_all_local_branches_webstorm__?
+git branch --merged | egrep -v &quot;(^\*|master|dev)&quot; | xargs git branch -d

@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_custom_fields_variable_dump__?
+echo '&lt;pre&gt;'; 	print_r(get_post_custom($post_id)); echo '&lt;/pre&gt;';

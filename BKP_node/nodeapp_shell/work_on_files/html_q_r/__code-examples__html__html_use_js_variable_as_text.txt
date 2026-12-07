@@ -1,0 +1,2 @@
+__code-examples__html__html_use_js_variable_as_text__?
+ &lt;h1&gt;&quot;My number: &quot; &lt;span id=&quot;myText&quot;&gt;&lt;/span&gt;&lt;/h1&gt;  &lt;script&gt;  	//You can use an IIFE (Immediately Invoked Function Expression) 	(() =&gt; {   		var number = &quot;123&quot;; 		document.getElementById(&quot;myText&quot;).innerHTML = number; 	})(); &lt;/script&gt;

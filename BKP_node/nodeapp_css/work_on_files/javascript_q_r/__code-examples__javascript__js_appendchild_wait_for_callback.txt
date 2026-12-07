@@ -1,0 +1,2 @@
+__code-examples__javascript__js_appendchild_wait_for_callback__?
+function injectScript(src,callback){ 	var script = document.createElement('script');         script.src = src;         script.onload=function(){             callback();         }         document.head.appendChild(script); } injectScript('https://www.mysite.com/somescript.js', function(){ 	//the script is now all loaded });

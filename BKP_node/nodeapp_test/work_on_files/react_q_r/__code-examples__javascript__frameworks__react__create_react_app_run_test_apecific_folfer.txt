@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__create_react_app_run_test_apecific_folfer__?
+So, to run a single test in a create-react-app application, I run the following:
+npm run test -- -t 'test-name'
+
+Where test-name is the value used in the describe function in jest -
+describe('test-name', () => {
+  it('does something', () => { ... });
+});
+  
+Also you can use the name of the file in the command, and it will run only it.
+npm test src/components/App.test.js  

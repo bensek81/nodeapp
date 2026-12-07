@@ -1,0 +1,3 @@
+__code-examples__shell__kill_all_docker_processes_force__?
+docker stop $(docker ps -a -q) 
+docker rm $(docker ps -a -q) 

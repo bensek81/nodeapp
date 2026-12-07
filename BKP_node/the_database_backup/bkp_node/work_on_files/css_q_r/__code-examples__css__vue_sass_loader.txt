@@ -1,0 +1,4 @@
+__code-examples__css__vue_sass_loader__?
+npm install sass-loader node-sass style-loader --save-dev   
+npm i node-sass sass-loader  // create the path: styles/main.scss in your src directory &ndash;src   |&ndash;&ndash;styles   |&ndash;&ndash;main.scss  // add this to your vue.config.js file in the root directory module.exports = {   css: {     loaderOptions: {       sass: {         prependData: `@import &quot;@/styles/_variables.scss&quot;;`       }     }   } };
+&lt;style lang=&quot;scss&quot;&gt; /* write SCSS here */ &lt;/style&gt;

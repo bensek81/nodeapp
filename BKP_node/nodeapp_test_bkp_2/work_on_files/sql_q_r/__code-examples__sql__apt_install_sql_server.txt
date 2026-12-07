@@ -1,0 +1,8 @@
+__code-examples__sql__apt_install_sql_server__?
+sudo apt-get update sudo apt-get install -y mssql-server 
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add - 
+sudo add-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/16.04/mssql-server-2019.list)&quot; 
+sudo add-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/18.04/mssql-server-2019.list)&quot; 
+sudo /opt/mssql/bin/mssql-conf setup 
+sudo add-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/20.04/mssql-server-2019.list)&quot; 
+systemctl status mssql-server --no-pager 

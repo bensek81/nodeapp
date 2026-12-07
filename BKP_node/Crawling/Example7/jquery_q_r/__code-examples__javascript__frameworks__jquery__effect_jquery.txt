@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__effect_jquery__?
+$("#demo").hide();      // sets to display: none
+$("#demo").show(200);   // shows hidden elemnt with animation (speed)
+$("#demo").toggle();    // toggle between show and hide
+
+$( "#element" ).hide( "slow", function() {  // hide with callback function
+console.log( "Animation complete." );
+});

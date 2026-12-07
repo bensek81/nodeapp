@@ -1,0 +1,3 @@
+__code-examples__css__How_to_convert_FormData_%28HTML5_object%29_to_JSON__?
+var object = {}; formData.forEach(function(value, key){     object[key] = value; }); var json = JSON.stringify(object);  // Or ES6 arrow function var object = {}; formData.forEach((value, key) =&gt; object[key] = value); var json = JSON.stringify(object); 
+var object = {}; formData.forEach(function(value, key){     object[key] = value; }); var json = JSON.stringify(object); 

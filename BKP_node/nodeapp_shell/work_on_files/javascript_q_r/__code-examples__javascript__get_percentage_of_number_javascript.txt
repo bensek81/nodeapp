@@ -1,0 +1,3 @@
+__code-examples__javascript__get_percentage_of_number_javascript__?
+//Our number. var number = 120; &nbsp; //The percent that we want to get. //i.e. We want to get 50% of 120. var percentToGet = 50; &nbsp; //Calculate the percent. var percent = (percentToGet / 100) * number; &nbsp; //Alert it out for demonstration purposes. alert(percentToGet + &quot;% of &quot; + number + &quot; is &quot; + percent); &nbsp; //The result: 50% of 120 is 60 
+const result = Math.round((data.expense / data.income) * 100) 

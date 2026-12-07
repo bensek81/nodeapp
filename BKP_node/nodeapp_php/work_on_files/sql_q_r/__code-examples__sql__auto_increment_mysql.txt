@@ -1,0 +1,7 @@
+__code-examples__sql__auto_increment_mysql__?
+ALTER TABLE users AUTO_INCREMENT=1001;
+CREATE TABLE DemoT (     Personid int NOT NULL AUTO_INCREMENT,     LastName varchar(111) NOT NULL,     FirstName varchar(111),     Age int,     PRIMARY KEY (Personid) );
+ALTER TABLE `users` ADD `id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY  ALTER TABLE `users` ADD `id` INT NOT NULL AUTO_INCREMENT UNIQUE FIRST 
+ALTER TABLE User AUTO_INCREMENT = 1;
+/* To insert into an auto incrementing field without specifing every column in the table, you can use the key word default in the place of the auto  incrementing column*/  INSERT INTO my_table VALUES(default, &quot;test1&quot;, 222) /*VS */ INSERT INTO my_table(name, num) VALUES(&quot;test1&quot;, 222) /*Having to type out all of the column names except the auto incrementing one can be very tedious when you have many columns, just use the keyword defualt instead and you only have to type it once.
+SET @auto_increment=0; SELECT @auto_increment := @auto_increment+1 AS `No`;

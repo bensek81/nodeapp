@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_check_condition_multiple_input_value_in_jquery__?
+$('#Rusername, #Remail, #Rpassword, #Rpassword2').each(function() {
+  if ($(this).val() == '') {
+    $(this).parent().effect('shake', {times: 3}, 50).find('.verdiv').addClass('error');
+  }
+});

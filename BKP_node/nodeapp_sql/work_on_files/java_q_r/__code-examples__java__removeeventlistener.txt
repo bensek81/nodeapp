@@ -1,0 +1,4 @@
+__code-examples__java__removeeventlistener__?
+var someEventHander=function(event){ 	console.log(&quot;do something&quot;); }  //add listener document.getElementById(&quot;someid&quot;).addEventListener('click',someEventHander);  //remove listener  document.getElementById(&quot;someid&quot;).removeEventListener('click',someEventHander);
+//                             type         function element.removeEventListener(&quot;mousedown&quot;, handleMouseDown) // full type list available here: https://developer.mozilla.org/en-US/docs/Web/Events
+target.removeEventListener(type, listener[, options]); target.removeEventListener(type, listener[, useCapture]);

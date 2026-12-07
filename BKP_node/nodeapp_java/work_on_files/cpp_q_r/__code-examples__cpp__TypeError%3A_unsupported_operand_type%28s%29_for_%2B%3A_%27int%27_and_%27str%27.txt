@@ -1,0 +1,6 @@
+__code-examples__cpp__TypeError%3A_unsupported_operand_type%28s%29_for_%2B%3A_%27int%27_and_%27str%27__?
+#this is a int Anmol = 1  #this is a str Mom = &quot;1&quot;  Anmol + Mom #if you add you get someting that looks like this #TypeError: unsupported operand type(s) for -: 'str' and 'int' #to fix do the following  Anmol + str(Mom)
+from tkinter import IntVar X = IntVar() X.set(X.get() + 1)
+# Error: TypeError: unsupported operand type(s) for /: 'str' and 'str'      # Solution: # You're probably mixing strings and integers. Make sure to either  # convert integers to strings with str(int) or strings to integers/floats # with int(string) or float(string) depending on what you're doing. Example:int + string = error correct example: int + int = no error                   string + string = no error
+# use and in stead of &amp; in python
+do not combine int with string ! Example:int + string = error correct example: int + int = no error                   string + string = no error

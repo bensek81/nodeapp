@@ -1,0 +1,2 @@
+__code-examples__sql__Get_the_User_Name_and_Domain_Name_from_an_Email_Address__?
+DECLARE @Email     VARCHAR(50) = 'helper@sql-server-helper.com'  SELECT SUBSTRING(@Email, 1, CHARINDEX('@', @Email) - 1) AS [User Name],        SUBSTRING(@Email, CHARINDEX('@', @Email) + 1, LEN(@Email)) AS [Domain Name] 

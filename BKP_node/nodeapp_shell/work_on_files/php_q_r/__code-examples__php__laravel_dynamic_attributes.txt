@@ -1,0 +1,3 @@
+__code-examples__php__laravel_dynamic_attributes__?
+class User extends Eloquent {       public function getFullNameAttribute()     {         return $this-&gt;first_name.' '.$this-&gt;last_name;     } }
+$user = User::find(1); $user-&gt;full_name;

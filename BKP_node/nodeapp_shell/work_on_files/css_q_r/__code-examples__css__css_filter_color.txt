@@ -1,0 +1,4 @@
+__code-examples__css__css_filter_color__?
+.custom-2 {   filter:  brightness(0) invert(1); }
+/*Add this to a CSS selector to turn it red*/ filter: grayscale(100%) brightness(40%) sepia(100%) hue-rotate(-50deg) saturate(600%) contrast(0.8);
+.text {     background: rgba(0,0,0,.9);     backdrop-filter: grayscale(1) contrast(3) blur(1px); }

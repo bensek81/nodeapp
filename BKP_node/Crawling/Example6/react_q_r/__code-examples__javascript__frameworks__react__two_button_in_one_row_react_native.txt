@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__two_button_in_one_row_react_native__?
+render() {
+  return (
+    <View style={styles.container}>
+      <View style={styles.button} />
+      <View style={styles.button} />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    flexDirection: 'row',
+    justifyContent: 'space-between'
+  },
+  button: {
+    backgroundColor: 'green',
+    width: '40%',
+    height: 40
+  }
+});

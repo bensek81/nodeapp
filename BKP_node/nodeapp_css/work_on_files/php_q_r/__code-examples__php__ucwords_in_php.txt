@@ -1,0 +1,6 @@
+__code-examples__php__ucwords_in_php__?
+$foo&nbsp;=&nbsp;'hello&nbsp;world!'; $foo&nbsp;=&nbsp;ucwords($foo);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Hello&nbsp;World!  $bar&nbsp;=&nbsp;'HELLO&nbsp;WORLD!'; $bar&nbsp;=&nbsp;ucwords($bar);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;HELLO&nbsp;WORLD! $bar&nbsp;=&nbsp;ucwords(strtolower($bar));&nbsp;//&nbsp;Hello&nbsp;World!  //With custom delimiter $foo = 'hello|world!'; $bar = ucwords($foo);             // Hello|world!  $baz = ucwords($foo, &quot;|&quot;); 
+&lt;?php /* Convert the first character of each word to uppercase: */ echo ucwords(&quot;hello samy, how are you ?&quot;);  //output : Hello Samy, How Are You ? ?&gt; 
+$upperCaseSentance=ucwords(&quot;i do not feel good&quot;);//I Do Not Feel Good
+$clientname = &quot;ankur prajapati&quot;; ucwords($clientname);//Ankur Prajapati ucfirst($clientname);//Ankur Prajapati  $clientname = &quot;ANKUR PRAJAPATI&quot;; ucfirst(strtolower($clientname));//Ankur Prajapati
+&lt;?php echo ucwords(&quot;hello world&quot;); // ouput Hello World ?&gt; 

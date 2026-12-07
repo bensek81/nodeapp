@@ -1,0 +1,5 @@
+__code-examples__shell__kubectl_delete_all_pods__?
+kubectl delete --all pods
+kubectl delete --all pods --namespace default
+kubectl delete pod podname
+kubectl delete all --all kubectl delete namespace &lt;name_of_namespace&gt;

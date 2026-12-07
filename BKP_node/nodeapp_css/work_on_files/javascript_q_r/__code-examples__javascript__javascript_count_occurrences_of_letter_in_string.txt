@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_count_occurrences_of_letter_in_string__?
+function count(str, find) {     return (str.split(find)).length - 1; }  count(&quot;Good&quot;, &quot;o&quot;); // 2
+var temp = &quot;This is a string.&quot;; var count = (temp.match(/is/g) || []).length; console.log(count);  Output: 2  Explaination : The g in the regular expression (short for global) says to search the whole string rather than just find the first occurrence. This matches 'is' twice.
+console.log((&quot;str1,str2,str3,str4&quot;.match(/,/g) || []).length); //logs 3  console.log((&quot;str1,str2,str3,str4&quot;.match(new RegExp(&quot;str&quot;, &quot;g&quot;)) || []).length); //logs 4

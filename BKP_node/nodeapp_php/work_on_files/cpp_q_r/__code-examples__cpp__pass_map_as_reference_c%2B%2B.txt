@@ -1,0 +1,2 @@
+__code-examples__cpp__pass_map_as_reference_c%2B%2B__?
+#include&lt;map&gt;  void function2(std::map&lt;int, int&gt; &amp;temp_map); //forward declaration  void function1(){     std::map&lt;int, int&gt;  my_map; //automatic variable                                  //no need to make it pointer!     function2(my_map);  }  void function2(std::map&lt;int, int&gt; &amp;temp_map){     //do stuff with the map } 

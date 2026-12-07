@@ -1,0 +1,3 @@
+__code-examples__python__how_to_time_a_python_script__?
+from datetime import datetime start = datetime.now() # some kind of code print(datetime.now() - start)
+from timer import Timer t = Timer() t.start() # Run stuff here. t.stop()  

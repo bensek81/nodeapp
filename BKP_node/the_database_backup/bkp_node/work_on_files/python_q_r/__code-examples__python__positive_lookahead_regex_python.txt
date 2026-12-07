@@ -1,0 +1,2 @@
+__code-examples__python__positive_lookahead_regex_python__?
+(?=foo)	Lookahead	Asserts that what immediately follows the current position in the string is foo (?&lt;=foo)	Lookbehind	Asserts that what immediately precedes the current position in the string is foo (?!foo)	Negative Lookahead	Asserts that what immediately follows the current position in the string is not foo (?&lt;!foo)	Negative Lookbehind	Asserts that what immediately precedes the current position in the string is not foo 

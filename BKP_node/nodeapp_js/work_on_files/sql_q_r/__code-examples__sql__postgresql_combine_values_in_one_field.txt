@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_combine_values_in_one_field__?
+SELECT movie, string_agg(actor, ', ') AS actor_list FROM   tbl GROUP  BY 1;

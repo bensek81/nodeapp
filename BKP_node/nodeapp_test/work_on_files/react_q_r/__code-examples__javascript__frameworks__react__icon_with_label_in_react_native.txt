@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__icon_with_label_in_react_native__?
+<TouchableOpacity onPress={() => {}} style={{ flexDirection: 'row' }}>
+  	<Icon size={20} color='#333333' name='calendar' />
+    <Text style={{ marginStart: 10 }}>Please select a date and time</Text>
+</TouchableOpacity>

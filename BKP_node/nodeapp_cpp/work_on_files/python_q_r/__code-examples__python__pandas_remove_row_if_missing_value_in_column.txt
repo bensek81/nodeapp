@@ -1,0 +1,4 @@
+__code-examples__python__pandas_remove_row_if_missing_value_in_column__?
+# remove all rows without a value in the 'name' column df = df[df['name'].notna()] 
+df.dropna()     #drop all rows that have any NaN values df.dropna(how='all')
+# Drop rows which contain any NaN value in the selected columns mod_df = df.dropna( how='any',                     subset=['Name', 'Age'])

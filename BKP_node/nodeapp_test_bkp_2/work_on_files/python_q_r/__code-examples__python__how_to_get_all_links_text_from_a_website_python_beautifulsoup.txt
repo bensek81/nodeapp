@@ -1,0 +1,4 @@
+__code-examples__python__how_to_get_all_links_text_from_a_website_python_beautifulsoup__?
+from bs4 import BeautifulSoup import requests  response = requests.get('url') all_links = response.find_all('a')  # this will return all links+text
+from bs4 import BeautifulSoup import requests  response = requests.get('url') all_links = response.find_all('a')  # this will return all links+text for link in all_links:   print(link.get_text())	# this will prints all text   print(link.get('href'))	# this will print all links
+import requests from bs4 import BeautifulSoup as bs  github_avatar = input('Input git user: ') url = 'https://github.com/'+ github_avatar r = requests.get(url) soup = bs(r.text, 'html.parser') profile_image = soup.find('img', {'alt' : 'Avatar'})['src'] # print(url) print(profile_image)

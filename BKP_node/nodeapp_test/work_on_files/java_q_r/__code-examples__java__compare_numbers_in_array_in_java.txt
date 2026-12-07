@@ -1,0 +1,2 @@
+__code-examples__java__compare_numbers_in_array_in_java__?
+for (int i = 0; i &lt; a.length; i++)  {     for (int k = i+1; k &lt; a.length; k++)      {         if (a[i] != a[k])           {             System.out.println(a[i]+&quot;not the same with&quot;+a[k]+&quot;\n&quot;);         }     } }

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__raspberry_pi_install_node_js__?
+//Doing this regularly will keep your Raspberry Pi installation up to date.
+
+  //add store
+	curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+  //install node
+    sudo apt install -y nodejs
+  //check version
+    node -v
+    //or
+    node --versionnode --version

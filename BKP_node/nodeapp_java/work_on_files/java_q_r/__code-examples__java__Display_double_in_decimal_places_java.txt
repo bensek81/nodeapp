@@ -1,0 +1,2 @@
+__code-examples__java__Display_double_in_decimal_places_java__?
+double input = 3.14159265359; System.out.format(&quot;double : %.2f&quot;, input); // 3.14 System.out.println(&quot;double : &quot; + String.format(&quot;%.2f&quot;, input)); // 3.14

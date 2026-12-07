@@ -1,0 +1,2 @@
+__code-examples__html__how_to_display_an_array_in_html__?
+&lt;p id=&quot;display-array&quot;&gt;&lt;/p&gt; &lt;script type=&quot;text/javascript&quot;&gt;   // array to be displayed   var array = [1, 2, 3, 4, 5];   // access the textContent of the HTML element and set it to the   // value of the array seperated with a comma and a space   document.getElementById(&quot;display-array&quot;).textContent = array.join(&quot;, &quot;); &lt;/script&gt;

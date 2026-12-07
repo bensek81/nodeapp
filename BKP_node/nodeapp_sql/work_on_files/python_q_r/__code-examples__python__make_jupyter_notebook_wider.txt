@@ -1,0 +1,2 @@
+__code-examples__python__make_jupyter_notebook_wider__?
+from IPython.core.display import display, HTML display(HTML(&quot;&lt;style&gt;.container { width:100% !important; }&lt;/style&gt;&quot;))

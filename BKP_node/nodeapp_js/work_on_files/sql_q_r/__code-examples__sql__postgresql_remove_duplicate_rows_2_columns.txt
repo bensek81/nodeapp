@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_remove_duplicate_rows_2_columns__?
+DELETE FROM sf_table WHERE id IN     (SELECT id     FROM          (SELECT id,          ROW_NUMBER() OVER( PARTITION BY tosp, icd         ORDER BY  id ) AS row_num         FROM sf_table ) t         WHERE t.row_num &gt; 1 );

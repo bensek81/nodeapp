@@ -1,0 +1,2 @@
+__code-examples__sql__clickhouse_disk_usage__?
+  SELECT database,           table,          formatReadableSize(sum(bytes)) as size     FROM system.parts    WHERE active GROUP BY database,          table ORDER BY sum(bytes) desc  /* ┌─database─┬─table───────────┬─size────────┐ │ system   │ query_log       │ 41.87 MiB   │ │ tmp      │ test            │ 305.00 B    │ └──────────┴─────────────────┴─────────────┘ */

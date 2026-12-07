@@ -1,0 +1,4 @@
+__code-examples__php__laravel_trim_string_blade__?
+{{Str::limit($category-&gt;name, 20)}}  if to end     {{Str::limit($category-&gt;name, 20, $end='.......')}}               or    {{\Illuminate\Support\Str::limit($category-&gt;name, 20)}}            
+#at AppServiceProvider  Blade::directive('trim', function ($string) {             $string = urldecode($string);             $string = trim($string);             return &quot;&lt;?php echo $string; ?&gt;&quot;;         });  #And use on Blade template  @trim('Hello world !')
+{{ \Illuminate\Support\Str::limit($productVal, 20, $end='...') }}

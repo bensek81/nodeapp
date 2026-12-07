@@ -1,0 +1,2 @@
+__code-examples__javascript__joi.validate_is_not_a_function__?
+// Try this. Syntax is changed for new version of joi const schema = Joi.object({ name: Joi.string() .min(6) .required(), email: Joi.string() .min(6) .required() .email(), password: Joi.string() .min(6) .required() });  const validation = schema.validate(req.body); res.send(validation);

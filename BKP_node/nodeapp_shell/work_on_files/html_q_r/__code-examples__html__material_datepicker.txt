@@ -1,0 +1,5 @@
+__code-examples__html__material_datepicker__?
+&lt;mat-form-field class=&quot;example-full-width&quot; appearance=&quot;fill&quot;&gt;   &lt;mat-label&gt;Choose a date&lt;/mat-label&gt;   &lt;input matInput [matDatepicker]=&quot;picker&quot;&gt;   &lt;mat-datepicker #picker&gt;&lt;/mat-datepicker&gt; &lt;/mat-form-field&gt; &lt;button mat-raised-button (click)=&quot;picker.open()&quot;&gt;Open&lt;/button&gt;
+&lt;input mdc-datetime-picker=&quot;&quot; date=&quot;true&quot; time=&quot;true&quot; type=&quot;text&quot; id=&quot;datetime&quot; placeholder=&quot;Date&quot; show-todays-date=&quot;&quot; minutes=&quot;true&quot; min-date=&quot;date&quot; show-icon=&quot;true&quot; ng-model=&quot;dateTime&quot; class=&quot; dtp-no-msclear dtp-input md-input&quot;&gt;
+$ npm install material-ui-datetime-range-picker 
+&lt;mat-date-range-input&gt;   &lt;input matStartDate placeholder=&quot;Start date&quot;&gt;   &lt;input matEndDate placeholder=&quot;End date&quot;&gt; &lt;/mat-date-range-input&gt; 

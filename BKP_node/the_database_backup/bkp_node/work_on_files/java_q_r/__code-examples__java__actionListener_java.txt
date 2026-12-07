@@ -1,0 +1,4 @@
+__code-examples__java__actionListener_java__?
+import java.awt.event.ActionEvent; import java.awt.event.ActionListener;  /*in main*/ button.addActionListener(new ActionListener() {   public void actionPerformed(ActionEvent e) { 			System.out.println('x');   } });
+button.addActionListener(new ActionListener() {             @Override             public void actionPerformed(ActionEvent actionEvent)              {                            }         });
+JButton Button = new JButton(); Button.setSize(300,300); Button.addActionListener(new ActionListener() { 	public void actionPerformed(ActionEvent e)      System.out.println(BlockNumber)   	} });

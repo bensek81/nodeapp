@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_vector_size__?
+#include &lt;vector&gt;  int main () {     std::vector&lt;int&gt; v;     auto size = v.size(); }
+#include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myVector = { 666, 1337, 420 };      size_t size = myVector.size(); // 3      myVector.push_back(399); // Add 399 to the end of the vector      size = myVector.size(); // 4 }
+#include &lt;iostream&gt; #include &lt;vector&gt; using namespace std;  int main() {   //vector element size   const int size = 4;    //vector with int data type   //all elements are equal to 4   vector&lt;int&gt; myVect (size, 4);    for (int i=0; i&lt;size; i++) {     cout &lt;&lt; &quot;Vector index(&quot; &lt;&lt; i &lt;&lt;&quot;) is: &quot;&lt;&lt; myVect[i] &lt;&lt; endl;    }   return 0; }
+vector&lt;int&gt; a; //to directly find the size of the vector; //use  a.size(;  cout &lt;&lt;&quot; &quot; &lt;&lt; a.size();
+#include &lt;iostream&gt; #include &lt;vector&gt;  using namespace std;  int main(void) {    vector&lt;int&gt; v;     cout &lt;&lt; &quot;Initial vector size = &quot; &lt;&lt; v.size() &lt;&lt; endl;     v.resize(5, 10);    cout &lt;&lt; &quot;Vector size after resize = &quot; &lt;&lt; v.size() &lt;&lt; endl;     cout &lt;&lt; &quot;Vector contains following elements&quot; &lt;&lt; endl;    for (int i = 0; i &lt; v.size(); ++i)       cout &lt;&lt; v[i] &lt;&lt; endl;     return 0; }
+vectorName.size();

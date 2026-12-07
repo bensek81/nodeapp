@@ -1,0 +1,3 @@
+__code-examples__html__html_input_box_integer_only__?
+&lt;input type=&quot;number&quot; name=&quot;someid&quot; /&gt;
+&lt;input type=&quot;text&quot; class=&quot;number&quot; /&gt;  &lt;script&gt; function degitOnly(e){     var unicode = e.charCode ? e.charCode : e.keyCode;       if (unicode!=8 &amp;&amp; unicode!=9)      {      	 if (unicode&lt;46||unicode&gt;57||unicode==47)      		 return false     } }  $(&quot;.number&quot;).inputFilter(function(value) {     return /^-?\d*$/.test(value); }); &lt;/script&gt;

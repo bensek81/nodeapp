@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_refresh_page_on_click_of_button__?
+&lt;button type=&quot;button&quot; onClick=&quot;refreshPage()&quot;&gt;Close&lt;/button&gt;  &lt;script&gt; function refreshPage(){     window.location.reload(); }  &lt;/script&gt; 
+&lt;button type=&quot;button&quot; onClick=&quot;refreshPage()&quot;&gt;Close&lt;/button&gt;   &lt;script&gt; function refreshPage(){     window.location.reload(); }  &lt;/script&gt;    
+&lt;button type=&quot;button&quot; onClick=&quot;window.location.reload();&quot;&gt;Close&lt;/button&gt;

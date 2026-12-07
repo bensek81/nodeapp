@@ -1,0 +1,4 @@
+__code-examples__shell__shell_script_to_count_number_of_lines_in_a_file__?
+$ somecommand | wc -l
+$ wc -l &lt; /dir/file.txt 3272485
+echo Enter the filename read file w=`cat $file | wc -w` c=`cat $file | wc -c` l=`grep -c &quot;.&quot; $file` echo Number of characters in $file is $c echo Number of words in $file is $w echo Number of lines in $file is $l 

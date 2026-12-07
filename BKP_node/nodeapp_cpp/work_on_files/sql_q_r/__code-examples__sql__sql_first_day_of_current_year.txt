@@ -1,0 +1,2 @@
+__code-examples__sql__sql_first_day_of_current_year__?
+SELECT DATEADD(yy, DATEDIFF(yy, 0, GETDATE()), 0);			-- SQL Server SELECT TRUNC(sysdate, 'YEAR') FROM DUAL;					-- Oracle SELECT MAKEDATE(year(now()), 1);							-- MySQL

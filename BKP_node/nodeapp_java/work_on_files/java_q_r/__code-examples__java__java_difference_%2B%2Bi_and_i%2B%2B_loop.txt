@@ -1,0 +1,2 @@
+__code-examples__java__java_difference_%2B%2Bi_and_i%2B%2B_loop__?
+//no difference in a loop. for (int i = 0; i &lt; 100; i++) { }  for (int i = 0; i &lt; 100; ++i) { } //however when doing: int a = 0; int b = a++; // b = 0; a = 1  a = 0; b = ++a; // b = 1; a = 1 

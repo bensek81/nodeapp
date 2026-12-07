@@ -1,0 +1,4 @@
+__code-examples__shell__install_ssh-copy-id__?
+type $env:USERPROFILE\.ssh\id_rsa.pub | ssh {IP-ADDRESS-OR-FQDN} &quot;cat &gt;&gt; .ssh/authorized_keys&quot; 
+ssh-copy-id root@&lt;host-ip&gt;
+ssh-copy-id user@hostname.example.com 

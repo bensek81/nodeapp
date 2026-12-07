@@ -1,0 +1,34 @@
+__code-examples__javascript__frameworks__jquery__append_before_parent_jquery__?
+$( "h2" ).insertBefore( $( ".container" ) );
+__code-examples__javascript__frameworks__jquery__append_before_parent_jquery__?
+$('ElementBeforeYouWantToInsert').prepend('<div>the element you want to insert</div>');__code-examples__javascript__frameworks__jquery__append_before_parent_jquery__?
+Consider the following HTML:
+
+Html:
+---------------
+<h2>Greetings</h2>
+<div class="container">
+  <div class="inner">Hello</div>
+  <div class="inner">Goodbye</div>
+</div>
+
+You can create content and insert it into several elements at once:
+
+jquery:
+--------------
+$( ".inner" ).prepend( "<p>Test</p>" );
+
+Each <div class="inner"> element gets this new content:
+
+Html Result:
+<h2>Greetings</h2>
+<div class="container">
+  <div class="inner">
+    <p>Test</p>
+    Hello
+  </div>
+  <div class="inner">
+    <p>Test</p>
+    Goodbye
+  </div>
+</div>

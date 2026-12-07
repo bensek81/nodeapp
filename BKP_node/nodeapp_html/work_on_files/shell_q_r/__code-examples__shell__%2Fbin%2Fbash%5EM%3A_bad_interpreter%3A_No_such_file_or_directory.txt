@@ -1,0 +1,5 @@
+__code-examples__shell__%2Fbin%2Fbash%5EM%3A_bad_interpreter%3A_No_such_file_or_directory__?
+if you cannot run a script called yourScript.sh run the following command in terminal  sed -i -e 's/\r$//' yourScript.sh  Then your script should run
+#The ^M is a carriage return character. Linux uses the line feed character to mark the end of a line, whereas Windows uses the two-character sequence CR LF. Your file has Windows line endings, which is confusing Linux. #remove the cariage character  sed -i -e 's/\r$//' NAME-OF-FILE.sh 
+dos2unix FILENAME
+sed -i -e 's/\r$//' create_mgw_3shelf_6xIPNI1P.sh 

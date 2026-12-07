@@ -1,0 +1,7 @@
+__code-examples__css__aos_css__?
+CSS &lt;link href=&quot;https://unpkg.com/aos@2.3.1/dist/aos.css&quot; rel=&quot;stylesheet&quot;&gt;  JS &lt;script src=&quot;https://unpkg.com/aos@2.3.1/dist/aos.js&quot;&gt;&lt;/script&gt;  INITIALIZE AOS: &lt;script&gt;   AOS.init(); &lt;/script&gt;
+// In your terminal yarn add aos@next or npm install --save aos@next  // In your JS file import AOS from 'aos'; import 'aos/dist/aos.css';  AOS.init();  // then, you can add data-aos attributes in your html
+&lt;div data-aos=&quot;zoom-in-left&quot;&gt;&lt;/div&gt;
+/*Add styles in &lt;head&gt;: */    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://unpkg.com/aos@next/dist/aos.css&quot; /&gt;  /*Add script right before closing &lt;/body&gt; tag, and initialize AOS:*/   &lt;script src=&quot;https://unpkg.com/aos@next/dist/aos.js&quot;&gt;&lt;/script&gt;   &lt;script&gt;     AOS.init();   &lt;/script&gt;
+&lt;div data-aos=&quot;new-animation&quot;&gt;&lt;/div&gt;
+&lt;div data-aos=&quot;zoom-in-right&quot;&gt;&lt;/div&gt;

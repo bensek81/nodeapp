@@ -1,0 +1,5 @@
+__code-examples__java__string_to_localdate_in_java__?
+package com.mkyong.date;  import java.time.LocalDate;  public class JavaDateExample1 {      public static void main(String[] args) {          String date = &quot;2016-08-16&quot;;          //default, ISO_LOCAL_DATE         LocalDate localDate = LocalDate.parse(date);          System.out.println(localDate);      } } Copy
+// Localdate to Date Date.from(localdate.atStartOfDay(ZoneId.systemDefault()).toInstant())
+   DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;d/MM/yyyy&quot;);   String date = &quot;16/08/2016&quot;;    //convert String to LocalDate   LocalDate localDate = LocalDate.parse(date, formatter); 
+public LocalDateTime convertToLocalDateTimeViaMilisecond(Date dateToConvert) {     return Instant.ofEpochMilli(dateToConvert.getTime())       .atZone(ZoneId.systemDefault())       .toLocalDateTime(); }

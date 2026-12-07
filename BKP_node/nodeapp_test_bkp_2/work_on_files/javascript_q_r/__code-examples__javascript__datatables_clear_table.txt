@@ -1,0 +1,2 @@
+__code-examples__javascript__datatables_clear_table__?
+const table = $(&quot;#yourTable&quot;).DataTable();  table.clear().draw(); // make sure to call draw() to see the table empty

@@ -1,0 +1,2 @@
+__code-examples__python__combine_date_and_time_python__?
+import datetime date = datetime.date(2012, 2, 12) time = datetime.time(1, 30) combined = datetime.datetime.combine(date, time)

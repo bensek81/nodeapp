@@ -1,0 +1,7 @@
+__code-examples__sql__psql_create_user__?
+sudo -u postgres psql postgres=# create database mydb; postgres=# create user myuser with encrypted password 'mypass'; postgres=# grant all privileges on database mydb to myuser;
+CREATE DATABASE yourdbname;CREATE USER youruser WITH ENCRYPTED PASSWORD 'yourpass';GRANT ALL PRIVILEGES ON DATABASE yourdbname TO youruser;
+# https://www.postgresql.org/docs/8.0/sql-createuser.html CREATE USER &lt;username&gt; WITH PASSWORD '&lt;password&gt;' VALID UNTIL '&lt;date here&gt;';
+CREATE USER visualscrapy WITH PASSWORD '123456'; # it will create the new user in postgres
+CREATE USER jonathan; CREATE USER davide WITH PASSWORD 'jw8s0F4'; CREATE USER miriam WITH PASSWORD 'jw8s0F4' VALID UNTIL '2005-01-01'; CREATE USER manuel WITH PASSWORD 'jw8s0F4' CREATEDB;
+psql=# grant all privileges on database &lt;dbname&gt; to &lt;username&gt;

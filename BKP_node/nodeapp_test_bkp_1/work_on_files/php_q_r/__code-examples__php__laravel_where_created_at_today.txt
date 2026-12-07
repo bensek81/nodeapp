@@ -1,0 +1,4 @@
+__code-examples__php__laravel_where_created_at_today__?
+$posts = Post::whereDate('created_at', Carbon::today())-&gt;get();
+$q-&gt;whereDay('created_at', '=', date('d')); $q-&gt;whereMonth('created_at', '=', date('m')); $q-&gt;whereYear('created_at', '=', date('Y'));
+$q-&gt;where('created_at', '&gt;=', date('Y-m-d').' 00:00:00'));

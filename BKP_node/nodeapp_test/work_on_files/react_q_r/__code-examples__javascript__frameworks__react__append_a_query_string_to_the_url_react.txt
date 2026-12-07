@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__append_a_query_string_to_the_url_react__?
+history.push({
+  pathname: '/dresses',
+  search: '?color=blue'
+})

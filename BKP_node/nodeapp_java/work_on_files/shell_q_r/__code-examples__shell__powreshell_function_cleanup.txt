@@ -1,0 +1,2 @@
+__code-examples__shell__powreshell_function_cleanup__?
+function  CleanUp {    # Delete directory content    Get-ChildItem -Path ($PSScriptRoot + &quot;\Files&quot;) -Recurse | ForEach-Object { $_.Delete()}    Get-ChildItem -Path ($PSScriptRoot + &quot;\Temp&quot;) -Recurse | ForEach-Object { $_.Delete()}    Get-ChildItem -Path ($PSScriptRoot + &quot;\Out&quot;) -Recurse | ForEach-Object { $_.Delete()} }

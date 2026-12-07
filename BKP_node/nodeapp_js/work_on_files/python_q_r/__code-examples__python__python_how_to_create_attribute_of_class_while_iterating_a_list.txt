@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_create_attribute_of_class_while_iterating_a_list__?
+&gt;&gt;&gt; class c(object): ...     for i in range(10): ...         locals()['A' + str(i)] = i ...  &gt;&gt;&gt; c.A0 0 &gt;&gt;&gt; c.A7 7

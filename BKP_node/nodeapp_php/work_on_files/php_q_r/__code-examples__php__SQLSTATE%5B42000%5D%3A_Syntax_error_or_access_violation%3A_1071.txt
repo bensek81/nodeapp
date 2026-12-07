@@ -1,0 +1,4 @@
+__code-examples__php__SQLSTATE%5B42000%5D%3A_Syntax_error_or_access_violation%3A_1071__?
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 
+// Update your /app/Providers/AppServiceProvider.php to contain:  use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); }  //ON this error  //   PDOException::(&quot;SQLSTATE[42S01]: Base table or view already exists: 1050 Table 'users' already exists&quot;) // After run -&gt;  php artisan migrate:fresh  &lt;- ! Note this will reset all tables in db
+use Illuminate\Support\Facades\Schema;  /**  * Bootstrap any application services.  *  * @return void  */ public function boot() {     Schema::defaultStringLength(191); } 

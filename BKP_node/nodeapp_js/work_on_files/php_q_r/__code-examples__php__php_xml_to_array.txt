@@ -1,0 +1,3 @@
+__code-examples__php__php_xml_to_array__?
+public function xmlToArray($xmlstring){        $xml = simplexml_load_string($xmlstring, &quot;SimpleXMLElement&quot;, LIBXML_NOCDATA);   $json = json_encode($xml);   $array = json_decode($json,TRUE);    return $array;  }
+$xmlfile = file_get_contents($path); 		$ob= simplexml_load_string($xmlfile); 		$json&nbsp;&nbsp;= json_encode($ob); 		$configData = json_decode($json, true); 

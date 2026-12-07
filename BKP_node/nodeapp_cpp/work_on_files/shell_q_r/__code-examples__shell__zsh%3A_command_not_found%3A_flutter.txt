@@ -1,0 +1,4 @@
+__code-examples__shell__zsh%3A_command_not_found%3A_flutter__?
+#Set environment $PATH of flutter 1- Open the file $HOME/.zshrc  2- Add the following line in the opened file: export PATH=&quot;$PATH:/YOUR_FLUTTER_DIR/flutter/bin&quot; 3- Save changes and restart your terminal
+Open Terminal nano ~/.zshrc Add: export PATH=[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin:$PATH  Run: source ~/.zshrc restart terminal Run: flutter doctor -v
+PATH=/bin:/usr/bin:/usr/local/bin:${PATH} export PATH

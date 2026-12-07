@@ -1,0 +1,3 @@
+__code-examples__java__get_text_from_edittext_android__?
+EditText myEditText =  (EditText) findViewById(R.id.vnosEmaila);  String text = myEditText.getText().toString(); 
+EditText editText = (EditText)findViewById(R.id.edit_text); editText.setText(&quot;This sets the text.&quot;, TextView.BufferType.EDITABLE); 

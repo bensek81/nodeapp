@@ -1,0 +1,4 @@
+__code-examples__python__convert_grayscale_to_rgb_python__?
+backtorgb = cv2.cvtColor(gray,cv2.COLOR_GRAY2RGB)
+import cv2 &nbsp;&nbsp; image = cv2.imread('C:/Users/N/Desktop/Test.jpg') gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY) &nbsp;&nbsp; cv2.imshow('Original image',image) cv2.imshow('Gray image', gray) &nbsp;&nbsp; cv2.waitKey(0) cv2.destroyAllWindows() 
+from PIL import Image img = Image.open('image.png').convert('LA') img.save('greyscale.png')

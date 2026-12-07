@@ -1,0 +1,7 @@
+__code-examples__php__echo_new_line__?
+# Using echo echo -e &quot;Line 1\nLine 2&quot; echo &quot;Line 1 $HOME expanded Line 2&quot; echo 'Line 1 $HOME not expanded Line 2'  # Similar result, using cat cat &lt;&lt;EOF Line 1 $HOME expanded Line 2 EOF cat &lt;&lt;'EOF' Line 1 $HOME not expanded Line 2 EOF 
+echo $'username=user\npassword=pass' &gt; ~/samba-credentials
+echo -e &quot;hello\nworld&quot;
+echo -e &quot;hello\nworld&quot; # Output   /*    * hello    * world    */
+echo -e &quot;Line 1\nLine 2&quot;
+echo $'hello\nworld'

@@ -1,0 +1,4 @@
+__code-examples__html__how_to_hide_div_in_html__?
+#elementID{ display:none; }
+document.getElementById('elementName').hide();
+&lt;div id=&quot;main&quot;&gt;    &lt;p&gt; Hide/show this div &lt;/p&gt; &lt;/div&gt;  ('#main').hide(); //to hide  // 2nd way, by injecting css using jquery $(&quot;#main&quot;).css(&quot;display&quot;, &quot;none&quot;);

@@ -1,0 +1,2 @@
+__code-examples__sql__declaring_variables_in_pl_sql__?
+# variableName variableType := Value; # EG : DECLARE 	name varchar(15) := 'Name'; BEGIN 	DBMS_OUTPUT.PUT_LINE(name) END;  

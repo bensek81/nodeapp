@@ -1,0 +1,2 @@
+__code-examples__python__python_format_string_zero_pad__?
+&gt;&gt;&gt; n = '4' &gt;&gt;&gt; print(n.zfill(3)) # 004 &gt;&gt;&gt; n = 4 &gt;&gt;&gt; print(f'{n:03}') # Preferred method, python &gt;= 3.6 #004 &gt;&gt;&gt; print('%03d' % n) #004 &gt;&gt;&gt; print(format(n, '03')) # python &gt;= 2.6 #004 &gt;&gt;&gt; print('{0:03d}'.format(n))  # python &gt;= 2.6 + python 3 #004 &gt;&gt;&gt; print('{foo:03d}'.format(foo=n))  # python &gt;= 2.6 + python 3 #004 &gt;&gt;&gt; print('{:03d}'.format(n))  # python &gt;= 2.7 + python3 #004

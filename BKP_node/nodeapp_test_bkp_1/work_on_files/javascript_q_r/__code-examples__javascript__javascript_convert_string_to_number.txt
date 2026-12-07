@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_convert_string_to_number__?
+let string = &quot;1&quot;; let num = parseInt(string); //num will equal 1 as a int
+var myInt = parseInt(&quot;10.256&quot;); //10  var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+// Method - 1 ### parseInt() ### var text = &quot;42px&quot;; var integer = parseInt(text, 10); // returns 42  // Method - 2 ### parseFloat() ### var text = &quot;3.14someRandomStuff&quot;; var pointNum = parseFloat(text); // returns 3.14  // Method - 3 ### Number() ### Number(&quot;123&quot;); // returns 123 Number(&quot;12.3&quot;); // returns 12.3 Number(&quot;3.14someRandomStuff&quot;); // returns NaN Number(&quot;42px&quot;); // returns NaN
+const numberInString = &quot;20&quot;;  console.log(typeof(numberInString)) // typeof is string this is string in double quote &quot; &quot; const numInNum = parseInt(numberInString) // now numberInStrings variable converted in an Integer due to parseInt console.log(typeof(numInNum)) // this tell us the type of numInNum which is now a number
+var myInt = parseInt(&quot;10.256&quot;); //10 var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+let int = &quot;16&quot;; int = +int;  console.log(int); // Output: 16 console.log(typeof int); Output: &quot;number&quot; 

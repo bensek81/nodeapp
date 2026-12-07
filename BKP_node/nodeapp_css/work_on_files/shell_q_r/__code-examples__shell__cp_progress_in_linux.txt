@@ -1,0 +1,2 @@
+__code-examples__shell__cp_progress_in_linux__?
+# There isn't. See here as to why. Although it does more than you need, # rsync has a --progress parameter. The -a will keep permissions,etc,  # and -h will be human readable.  rsync -ah --progress source destination 

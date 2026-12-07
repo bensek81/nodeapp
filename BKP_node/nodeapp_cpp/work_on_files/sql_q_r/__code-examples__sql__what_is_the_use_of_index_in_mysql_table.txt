@@ -1,0 +1,2 @@
+__code-examples__sql__what_is_the_use_of_index_in_mysql_table__?
+Indexes are used to find rows with specific column values quickly. Without an index, MySQL must begin with the first row and then read through the entire table to find the relevant rows. The larger the table, the more this costs.

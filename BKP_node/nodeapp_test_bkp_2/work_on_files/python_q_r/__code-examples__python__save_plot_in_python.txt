@@ -1,0 +1,5 @@
+__code-examples__python__save_plot_in_python__?
+In [5]: plt.savefig('books_read.png')
+In [5]: plt.savefig('books_read.png') 
+plt.savefig('books_read.png')
+#where to save the figures PROJECT_ROOT_DIR = &quot;.&quot; CHAPTER_ID = &quot;classification&quot; IMAGES_PATH = os.path.join(PROJECT_ROOT_DIR, &quot;images&quot;, CHAPTER_ID) os.makedirs(IMAGES_PATH, exist_ok = True)  def save_fig(fig_id, tight_layout=True, fig_extension=&quot;png&quot;, resolution=300):     path = os.path.join(IMAGES_PATH, fig_id + &quot;.&quot; + fig_extension)     print(&quot;Saving figure&quot;, fig_id)     if tight_layout:         plt.tight_layout()     plt.savefig(path, format=fig_extension, dpi=resolution)

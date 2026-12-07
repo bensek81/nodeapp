@@ -1,0 +1,2 @@
+__code-examples__php__a_non_well_formed_numeric_value_encountered__?
+// when working with datetime php got below error,  A non well formed numeric value encountered  // please add strtotime  // your code =&gt; date('H:i', '10:00');  // INCORRECT  // date('H:i', strtotime('10:00'))); // CORRECT (add strtotime)   

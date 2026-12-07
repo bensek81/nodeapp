@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__open_websute_react_native__?
+import { Linking, Button } from "react-native";
+{/*Insert the rest of your code :)*/}
+<Button
+  title="Open Motorola Website"
+  onPress={() => Linking.openURL('https://www.motorola.com')}
+  />
+{/*Hello Moto*/}__code-examples__javascript__frameworks__react__open_websute_react_native__?
+Linking
+  .openURL('https://link.com')
+  .catch(err => console.error('Error', err));

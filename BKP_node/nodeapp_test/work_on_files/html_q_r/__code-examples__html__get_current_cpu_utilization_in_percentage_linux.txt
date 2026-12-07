@@ -1,0 +1,4 @@
+__code-examples__html__get_current_cpu_utilization_in_percentage_linux__?
+top -bn1 | grep &quot;Cpu(s)&quot; | \            sed &quot;s/.*, *\([0-9.]*\)%* id.*/\1/&quot; | \            awk '{print 100 - $1&quot;%&quot;}' 
+awk '{u=$2+$4; t=$2+$4+$5; if (NR==1){u1=u; t1=t;} else print ($2+$4-u1) * 100 / (t-t1) &quot;%&quot;; }' \ &lt;(grep 'cpu ' /proc/stat) &lt;(sleep 1;grep 'cpu ' /proc/stat) 
+$ sudo cpulimit --pid 17918 --limit 50    Process 17918 detected 

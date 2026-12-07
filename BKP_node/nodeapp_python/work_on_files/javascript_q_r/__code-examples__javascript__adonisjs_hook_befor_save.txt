@@ -1,0 +1,2 @@
+__code-examples__javascript__adonisjs_hook_befor_save__?
+static boot() {   super.boot();   this.addHook('beforeSave', async userInstance =&gt; {     ....   }) }

@@ -1,0 +1,3 @@
+__code-examples__cpp__prints_out_the_elements_in_the_array_c%2B%2B__?
+void printArray(int a[],int n){ 	for(int i=0;i&lt;n;i++)       cout&lt;&lt;a[i]&lt;&lt;&quot; &quot;;   	cout&lt;&lt;endl; }
+for (auto i : a){ //C++11 	cout &lt;&lt; i&lt;&lt; &quot; &quot;; } 

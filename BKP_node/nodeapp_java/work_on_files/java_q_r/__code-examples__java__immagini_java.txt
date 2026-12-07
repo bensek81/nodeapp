@@ -1,0 +1,2 @@
+__code-examples__java__immagini_java__?
+	public static void main(String[] args) { 		JFrame frame = new JFrame(); 		frame.setTitle(&quot;titolo&quot;); 		frame.setLayout(new FlowLayout()); 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);  		ImageIcon imageIcon = new ImageIcon(&quot;percorso&quot;); 		JLabel label = new JLabel(imageIcon);  		frame.add(label); 		frame.pack(); 		frame.setVisible(true); 	}

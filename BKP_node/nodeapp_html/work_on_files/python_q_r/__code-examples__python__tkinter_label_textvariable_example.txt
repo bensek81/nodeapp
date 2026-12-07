@@ -1,0 +1,2 @@
+__code-examples__python__tkinter_label_textvariable_example__?
+var = StringVar() var.set('hello')  l = Label(root, textvariable = var) l.pack()

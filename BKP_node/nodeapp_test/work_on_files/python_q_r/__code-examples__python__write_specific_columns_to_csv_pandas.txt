@@ -1,0 +1,2 @@
+__code-examples__python__write_specific_columns_to_csv_pandas__?
+df[['col1', 'col3']].to_csv('some_file.csv') 

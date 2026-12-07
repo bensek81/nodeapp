@@ -1,0 +1,2 @@
+__code-examples__java__java_test_if_a_string_is_a_int__?
+public static boolean isInt(String str) { 	   	try {       	@SuppressWarnings(&quot;unused&quot;)     	int x = Integer.parseInt(str);       	return true; //String is an Integer 	} catch (NumberFormatException e) {     	return false; //String is not an Integer 	}   	 }

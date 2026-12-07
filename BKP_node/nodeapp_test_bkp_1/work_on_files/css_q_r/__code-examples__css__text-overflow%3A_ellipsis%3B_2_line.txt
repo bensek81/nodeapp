@@ -1,0 +1,3 @@
+__code-examples__css__text-overflow%3A_ellipsis%3B_2_line__?
+p {     display: -webkit-box;     -webkit-line-clamp: 4;     -webkit-box-orient: vertical;     overflow: hidden;     text-overflow: ellipsis; }
+display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;

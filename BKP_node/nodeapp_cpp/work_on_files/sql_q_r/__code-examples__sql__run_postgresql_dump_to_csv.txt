@@ -1,0 +1,2 @@
+__code-examples__sql__run_postgresql_dump_to_csv__?
+                                     \copy (SELECT * FROM persons) to 'C:\tmp\persons_client.csv' with csv

@@ -1,0 +1,6 @@
+__code-examples__html__class_binding_vue__?
+&lt;div v-bind:style=&quot;{ color: activeColor, fontSize: fontSize + 'px' }&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:class=&quot;{ active: isActive }&quot;&gt;&lt;/div&gt; 
+&lt;div class=&quot;static&quot;   v-bind:class=&quot;{ active: isActive, 'text-danger': hasError }&quot; &gt;&lt;/div&gt;
+&lt;div class=&quot;defaultclass&quot; :class=&quot;condition?' conditionalclasstoappend':''&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:class=&quot;[{ active: isActive }, errorClass]&quot;&gt;&lt;/div&gt;

@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_loop_over_class__?
+var els = document.getElementsByClassName(&quot;myClass&quot;); for(var i = 0; i &lt; els.length; i++) {   console.log(els[i]); }
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+var myElements = document.getElementsByClassName(&quot;some_class_name&quot;); for(var i = 0; i &lt; myElements.length; i++){ 	console.log(myElements[i]); }

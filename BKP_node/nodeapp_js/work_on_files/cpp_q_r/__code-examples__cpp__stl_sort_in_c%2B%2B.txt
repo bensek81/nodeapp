@@ -1,0 +1,7 @@
+__code-examples__cpp__stl_sort_in_c%2B%2B__?
+ // STL IN C++ FOR SORING #include &lt;bits/stdc++.h&gt;  #include &lt;iostream&gt;  using namespace std;  int main()  {      int arr[] = {1, 5, 8, 9, 6, 7, 3, 4, 2, 0};      int n = sizeof(arr)/sizeof(arr[0]);      sort(arr, arr+n);  // ASCENDING SORT     reverse(arr,arr+n);   //REVERESE ARRAY      sort(arr, arr + n, greater&lt;int&gt;());// DESCENDING SORT   } 
+ int arr[]= {2,3,5,6,1,2,3,6,10,100,200,0,-10};     int n = sizeof(arr)/sizeof(int);       sort(arr,arr+n);      for(int i: arr)     {         cout &lt;&lt; i &lt;&lt; &quot; &quot;;     } 
+sort(arr, arr+n); // sorts in ascending order
+sort(arr, arr+n, greater&lt;int&gt;()); // sorts in descending order
+#include &lt;algorithm&gt;    // std::sort  int myints[] = {32,71,12,45,26,80,53,33}; // using default comparison (operator &lt;): std::sort (myvector.begin(), myvector.begin()+4);           //(12 32 45 71)26 80 53 33  // fun returns some form of a&lt;b std::sort (myvector.begin()+4, myvector.end(), myfunction); // 12 32 45 71(26 33 53 80)
+std::vector s = {5, 1, 3, 6, 2,}; std::sort(s.begin(), s.end());

@@ -1,0 +1,7 @@
+__code-examples__sql__update_sql__?
+--update query example  UPDATE table_name  SET column1 = value1, column2 = value2, ...  WHERE condition; 
+# SQL Server UPDATE     Sales_Import SET     Sales_Import.AccountNumber = RAN.AccountNumber FROM     Sales_Import SI INNER JOIN     RetrieveAccountNumber RAN ON      SI.LeadID = RAN.LeadID; # MySQL &amp; MariaDB UPDATE     Sales_Import SI,     RetrieveAccountNumber RAN SET     SI.AccountNumber = RAN.AccountNumber WHERE     SI.LeadID = RAN.LeadID;
+UPDATE YourTable  SET Col1 = OtherTable.Col1,      Col2 = OtherTable.Col2  FROM (     SELECT ID, Col1, Col2      FROM other_table) AS OtherTable WHERE      OtherTable.ID = YourTable.ID
+UPDATE table_name SET column1 = value1, column2 = value2, ... WHERE condition
+UPDATE table SET nom_colonne_1 = 'nouvelle valeur' WHERE condition
+-- sql update using string format  String = &quot;UPDATE yourtable SET yourcolumn = '&quot; + yourvealueintext + &quot;' WHERE column = &quot; + item_to_compare_the_position_of_Your_Column;                                            -- or                                             String = &quot;UPDATE yourtable SET yourcolumn = &quot; + yourvalue_in_number + &quot; WHERE column = &quot; + item_to_compare_the_position_of_Your_Column;

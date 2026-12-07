@@ -1,0 +1,3 @@
+__code-examples__php__laravel_sortby_relationship_column__?
+$users = User::with(['student' =&gt; function ($q) {             $q-&gt;orderBy('id', 'desc');         }]);
+add the code to relationship in the method of the model    public function room(){       return $this-&gt;hasMany(room::class,  'id')-&gt;orderBy('id', 'DESC') ; }

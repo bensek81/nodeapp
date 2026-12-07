@@ -1,0 +1,2 @@
+__code-examples__sql__sqlalchemy_on_delete_set_null__?
+category_id = db.Column(db.Integer, db.ForeignKey('category.id', ondelete='SET NULL'))

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__node_save_wav_base64__?
+fs.writeFileSync('file.ogg', Buffer.from(base64data.replace('data:audio/ogg; codecs=opus;base64,', ''), 'base64'));

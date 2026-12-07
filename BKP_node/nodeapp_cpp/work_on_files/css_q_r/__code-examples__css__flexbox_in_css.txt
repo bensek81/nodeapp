@@ -1,0 +1,7 @@
+__code-examples__css__flexbox_in_css__?
+justify-content: space-between;
+Display: flex  Flex-direction: row | row-reverse | column | column-reverse align-self: flex-start | flex-end | center | baseline | stretch justify-content: start |  center | space-between | space-around | space-evenly
+/*    Most Common Flexbox properties:      display: flex;      flex-direction: row / column;     --&gt; used to justify the direction of content     flex-wrap: wrap;                  --&gt; holds the content inside flexbox container    These Properties are also part of flexbox and only apply on a container which contain flexbox property    Justify content:     center     start     end     baseline     space-around --&gt;commonly used    Align items:     center       baseline        fr = fill up any available space  */  .flexbox {     display: flex;     flex-direction: row;     flex-wrap: wrap;     justify-content: space-around;     /* column-count: 2;   columns: 2; */ }
+.container {   flex-direction: row | row-reverse | column | column-reverse; }
+.container {   justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly | start | end | left | right ... + safe | unsafe; }
+flex-box by order .item {   order: 5; /* default is 0 */ }

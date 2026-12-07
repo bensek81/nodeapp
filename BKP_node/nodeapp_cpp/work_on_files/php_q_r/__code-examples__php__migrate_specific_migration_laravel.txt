@@ -1,0 +1,7 @@
+__code-examples__php__migrate_specific_migration_laravel__?
+php artisan migrate --path=/database/migrations/fileName.php
+php artisan migrate --path=/database/migrations/2020_04_10_130703_create_test_table.php
+php artisan migrate --path=/database/migrations/my_migration.php
+php artisan migrate  --path=/database/migrations/selected
+php artisan migrate:refresh --path=/database/migrations/fileName.php
+php artisan migrate:refresh --path=/database/migrations/2021_06_23_093317_create_users_table.php

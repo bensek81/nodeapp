@@ -1,0 +1,3 @@
+__code-examples__php__woocommerce_get_my_account_url__?
+&lt;a href=&quot;&lt;?php echo get_permalink( get_option('woocommerce_myaccount_page_id') ); ?&gt;&quot; title=&quot;&lt;?php _e('My Account',''); ?&gt;&quot;&gt;&lt;?php _e('My Account',''); ?&gt;&lt;/a&gt; 
+&lt;a href=&quot;&lt;?php echo get_permalink( get_option('woocommerce_myaccount_page_id') ); ?&gt;&quot; title=&quot;&lt;?php _e('My account', 'woocommerce'); ?&gt;&quot;&gt;&lt;?php _e('My account', 'woocommerce'); ?&gt;&lt;/a&gt;

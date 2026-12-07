@@ -1,0 +1,7 @@
+__code-examples__css__button__?
+.button {   position: absolute;   left: 100px;   top: 150px; }
+&lt;a href=&quot;#&quot; class=&quot;myButton&quot;&gt;Search&lt;/a&gt;  .myButton { 	background:linear-gradient(to bottom, #8ca0c2 5%, #476e9e 100%); 	background-color:#8ca0c2; 	border-radius:13px; 	display:inline-block; 	cursor:pointer; 	color:#ffffff; 	font-family:Times New Roman; 	font-size:16px; 	font-weight:bold; 	padding:10px 15px; 	text-decoration:none; 	&amp;:hover { 	background:linear-gradient(to bottom, #476e9e 5%, #8ca0c2 100%); 	background-color:#476e9e; }  &amp;:active { 	position:relative; 	top:1px; }  }         
+    &lt;androidx.appcompat.widget.AppCompatButton         android:text=&quot;ok&quot;         android:id=&quot;@+id/appcompatbutton&quot;         android:layout_width=&quot;wrap_content&quot;         android:layout_height=&quot;wrap_content&quot;          android:layout_marginTop=&quot;150dp&quot;/&gt;
+&lt;div data-aos=&quot;fade-up&quot;&gt;&lt;button class=&quot;buton&quot;&gt;Prendre rendez-vous&lt;/button&gt; &lt;/div&gt;
+const button = document.querySelector('main button'); const output = document.querySelector('main pre');  button.addEventListener('click', function (e) {     console.log('button is clicked');     output.innerHTML += 'button is clicked&lt;br&gt;'; }); 
+&lt;androidx.appcompat.widget.AppCompatButton

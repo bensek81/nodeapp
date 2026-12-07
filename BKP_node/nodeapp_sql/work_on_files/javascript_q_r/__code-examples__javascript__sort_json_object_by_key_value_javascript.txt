@@ -1,0 +1,2 @@
+__code-examples__javascript__sort_json_object_by_key_value_javascript__?
+ var json = [{     &quot;name&quot;: &quot;user1&quot;,     &quot;id&quot;: 3 }, {     &quot;name&quot;: &quot;user2&quot;,     &quot;id&quot;: 6 }, {     &quot;name&quot;: &quot;user3&quot;,     &quot;id&quot;: 1 }];  // Asc. order json.sort(function(a, b){     return a.id - b.id; });  // desc order json.sort(function(a, b){     return b.id - a.id; });

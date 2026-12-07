@@ -1,0 +1,2 @@
+__code-examples__html__html_button_that_hide_and_show__?
+&lt;button onclick=&quot;toggleText()&quot;&gt;button&lt;/button&gt; &lt;p id=&quot;Myid&quot;&gt;Text&lt;/p&gt; &lt;script&gt; function toggleText(){   var x = document.getElementById(&quot;Myid&quot;);   if (x.style.display === &quot;none&quot;) {     x.style.display = &quot;block&quot;;   } else {     x.style.display = &quot;none&quot;;   } } &lt;/script&gt;

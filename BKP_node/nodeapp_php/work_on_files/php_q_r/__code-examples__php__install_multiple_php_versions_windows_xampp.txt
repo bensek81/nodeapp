@@ -1,0 +1,7 @@
+__code-examples__php__install_multiple_php_versions_windows_xampp__?
+extension_dir = &quot;ext&quot;
+Listen 8056 &lt;VirtualHost *:8056&gt;     &lt;FilesMatch &quot;\.php$&quot;&gt;         SetHandler application/x-httpd-php56-cgi     &lt;/FilesMatch&gt; &lt;/VirtualHost&gt;
+&lt;VirtualHost localhost56:80&gt;     DocumentRoot &quot;C:\xampp\htdocs56&quot;     ServerName localhost56     &lt;Directory &quot;C:\xampp\htdocs56&quot;&gt;         Require all granted         &lt;/Directory&gt;     &lt;FilesMatch &quot;\.php$&quot;&gt;         SetHandler application/x-httpd-php56-cgi     &lt;/FilesMatch&gt; &lt;/VirtualHost&gt;
+ScriptAlias /php56 &quot;C:/xampp/php56&quot; Action application/x-httpd-php56-cgi /php56/php-cgi.exe &lt;Directory &quot;C:/xampp/php56&quot;&gt;     AllowOverride None     Options None     Require all denied     &lt;Files &quot;php-cgi.exe&quot;&gt;         Require all granted     &lt;/Files&gt; &lt;/Directory&gt;
+&lt;Directory &quot;C:\xampp\htdocs\my_old_project1&quot;&gt;     &lt;FilesMatch &quot;\.php$&quot;&gt;         SetHandler application/x-httpd-php56-cgi     &lt;/FilesMatch&gt; &lt;/Directory&gt;  &lt;Directory &quot;C:\xampp\htdocs\my_old_project2&quot;&gt;     &lt;FilesMatch &quot;\.php$&quot;&gt;         SetHandler application/x-httpd-php56-cgi     &lt;/FilesMatch&gt; &lt;/Directory&gt;
+SetEnv PHPRC &quot;\\path\\to\\xampp\\php&quot;

@@ -1,0 +1,4 @@
+__code-examples__python__how_to_say_that_an_input_needs_to_be_a_number_python__?
+try:    val = int(userInput) except ValueError:    print(&quot;That's not an int!&quot;)
+user_input = input(&quot;Enter something:&quot;)  if type(user_input) == int:     return user_input else:     print(&quot;Not a number&quot;)
+user_input = input(&quot;Enter something:&quot;)  if type(user_input) == int:     print(&quot;Is a number&quot;) else:     print(&quot;Not a number&quot;)

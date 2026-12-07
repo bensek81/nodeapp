@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__how_to_add_debounce_in_react_redux_js__?
+function SearchInput() {
+  const [realTimeValue, setRealTimeValue] = useState('');
+
+  const debouncedValue = useDebouncedValue(realTimeValue, 500); // this value will pick real time value, but will change it's result only when it's seattled for 500ms
+
+  useEffect(() => {
+    // this effect will be called on seattled values
+    api.fetchSearchResults(debouncedValue);
+  }, [debouncedValue])
+
+  return <input onChange={event => setRealTimeValue(event.target.value)} />
+}

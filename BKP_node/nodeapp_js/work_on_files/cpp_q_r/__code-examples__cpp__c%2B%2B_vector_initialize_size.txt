@@ -1,0 +1,6 @@
+__code-examples__cpp__c%2B%2B_vector_initialize_size__?
+vector&lt;vector&lt;int&gt;&gt; v(10, vector&lt;int&gt;(10));
+#include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myVector = { 666, 1337, 420 };      size_t size = myVector.size(); // 3      myVector.push_back(399); // Add 399 to the end of the vector      size = myVector.size(); // 4 }
+vector&lt;vector&lt;vector&lt;double&gt;&gt;&gt; f(3, vector&lt;vector&lt;double&gt;&gt;(4, vector&lt;double&gt;(5))); 
+std::vector&lt;std::string&gt; vec(20000); 
+vector&lt;Entry&gt; array(1000);//size of 1000 

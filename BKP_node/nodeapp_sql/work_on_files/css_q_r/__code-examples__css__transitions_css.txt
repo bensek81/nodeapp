@@ -1,0 +1,7 @@
+__code-examples__css__transitions_css__?
+-webkit-transition: all .3s ease-in-out; -moz-transition:    all .3s ease-in-out; -o-transition:      all .3s ease-in-out; -ms-transition:     all .3s ease-in-out; transition:         all .3s ease-in-out;
+&lt;style&gt; div {   background-color: blue;   padding: 40px;   color: white;   cursor: pointer;   -webkit-transition: all 0.5s 0s ease;   -moz-transition: all 0.5s 0s ease;   -o-transition: all 0.5s 0s ease;   transition: all 0.5s 0s ease; } /*transition: property duration timing-function delay|initial|inherit;*/  .hidden {   visibility: visible;   opacity: 0.1;   max-width: 12%; }  .hidden:hover {   visibility: visible;   opacity: 1; 	max-width: 100%; } &lt;/style&gt;  &lt;div class=&quot;hidden&quot;&gt;HOVER ME!&lt;/div&gt;
+/* Transition Transform */ .section:hover {   transform: translateX(0px) translateY(75px); }  .section {   transition: transform 500ms ease-in-out 25ms; }
+div:hover {   background-color: #000;   transition: background-color 400ms; } 
+.selector {   transition: transform 1s; }
+ div { &nbsp;&nbsp;transition: width 2s, height 2s, transform 2s; } 

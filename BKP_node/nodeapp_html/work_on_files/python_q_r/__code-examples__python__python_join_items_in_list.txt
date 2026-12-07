@@ -1,0 +1,4 @@
+__code-examples__python__python_join_items_in_list__?
+l = ['aaa', 'bbb', 'ccc']  s = ''.join(l) print(s) # aaabbbccc  s = ','.join(l) print(s) # aaa,bbb,ccc  s = '-'.join(l) print(s) # aaa-bbb-ccc  s = '\n'.join(l) print(s) # aaa # bbb # ccc 
+&gt;&gt;&gt; sentence = ['this','is','a','sentence'] &gt;&gt;&gt; '-'.join(sentence) 'this-is-a-sentence'
+first_list = [&quot;1&quot;, &quot;2&quot;] second_list = [&quot;3&quot;, &quot;4&quot;]  # Multiple ways to do this: first_list += second_list first_list = first_list + second_list first_list.extend(second_list) 

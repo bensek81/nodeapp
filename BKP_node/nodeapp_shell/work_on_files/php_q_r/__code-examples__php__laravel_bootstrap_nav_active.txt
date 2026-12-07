@@ -1,0 +1,3 @@
+__code-examples__php__laravel_bootstrap_nav_active__?
+{{ Route::currentRouteNamed('about') ? 'active' : '' }}
+&lt;li class=&quot;{{ (request()-&gt;is('admin/cities')) ? 'active' : '' }}&quot;&gt;   //view page for more examples a good use cases

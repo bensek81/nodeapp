@@ -1,0 +1,2 @@
+__code-examples__python__remove_all_pycache_files__?
+find . | grep -E &quot;(__pycache__|\.pyc|\.pyo$)&quot; | xargs rm -rf

@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__evaluating_%27_reactNativeImageCropPicker.default.openCamera__?
+@Override
+    protected List<ReactPackage> getPackages() {
+      return Arrays.<ReactPackage>asList(
+          new MainReactPackage(),
+            new PickerPackage(), // <== add this
+            ....
+__code-examples__javascript__frameworks__react__evaluating_%27_reactNativeImageCropPicker.default.openCamera__?
+@Override
+    protected List<ReactPackage> getPackages() {
+      return Arrays.<ReactPackage>asList(
+          new MainReactPackage(),
+            new PickerPackage(), // <== add this
+            ....

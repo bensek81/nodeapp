@@ -1,0 +1,4 @@
+__code-examples__css__background_isn%27t_working_if_in_separate_css_file__?
+background-image: url(../picture-folder/your-picture.png) 0 0;  //No quotes, two dots before &quot;/&quot; //Also make sure that your &lt;img&gt; in html has some transparent image as src
+background-image: url(nickcage.jpg); // No quotes around the file name so just write it down without &quot;nickcage&quot;.jpg
+background-image: url(nickcage.jpg); // first problem may be missing quotation mark // Second may be wrong path  // check the name of the file if there is any error // check whether you are using proper extension of the file 

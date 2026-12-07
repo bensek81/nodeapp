@@ -1,0 +1,2 @@
+__code-examples__sql__ms_sql_print_more_than_1_variable__?
+declare @first INT = 1, @second int = 2 PRINT '1st var ' + CAST(@first AS VARCHAR) + ' 2nd var ' + CAST(@second AS VARCHAR)

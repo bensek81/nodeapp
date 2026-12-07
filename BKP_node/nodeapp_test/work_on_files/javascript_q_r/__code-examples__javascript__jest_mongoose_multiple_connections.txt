@@ -1,0 +1,2 @@
+__code-examples__javascript__jest_mongoose_multiple_connections__?
+import mongoose from 'mongoose';  const opts = { useMongoClient: true }; // remove this option if you use mongoose 5 and above const conn = mongoose.createConnection(); // just create connection instance const User = conn.model('User', new mongoose.Schema({ name: String })); // define model conn.open(uri, opts); // open connection to database (NOT `connect` method!)

@@ -1,0 +1,4 @@
+__code-examples__php__make_a_object_php__?
+$x = (object) [     'a' =&gt; 'test',     'b' =&gt; 'test2',     'c' =&gt; 'test3' ]; var_dump($x);  /* object(stdClass)#1 (3) {   [&quot;a&quot;]=&gt;   string(4) &quot;test&quot;   [&quot;b&quot;]=&gt;   string(5) &quot;test2&quot;   [&quot;c&quot;]=&gt;   string(5) &quot;test3&quot; } */
+   $object = new stdClass();    $object-&gt;property = 'Here we go';     var_dump($object);    /*    outputs:     object(stdClass)#2 (1) {       [&quot;property&quot;]=&gt;       string(10) &quot;Here we go&quot;     }    */
+//object init   $object = (object) [     'propertyOne' =&gt; 'foo',     'propertyTwo' =&gt; 42,   ];

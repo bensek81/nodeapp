@@ -1,0 +1,7 @@
+__code-examples__python__numpy_list_to_array__?
+import numpy as np my_list = [2,4,6,8,10] my_array = np.array(my_list) # printing my_array print my_array # printing the type of my_array print type(my_array)
+# importing library  import numpy      # initilizing list  lst = [1, 7, 0, 6, 2, 5, 6]     # converting list to array  arr = numpy.array(lst)     # displaying list  print (&quot;List: &quot;, lst)     # displaying array  print (&quot;Array: &quot;, arr) 
+# Basic syntax: numpy_array.tolist()  # Example usage: your_array = np.array([[1, 2, 3], [4, 5, 6]]) your_array --&gt; array([[1, 2, 3],            [4, 5, 6]])  your_array.tolist() --&gt; [[1, 2, 3], [4, 5, 6]]
+&gt;&gt;&gt; a = [1, 2] &gt;&gt;&gt; np.asarray(a) array([1, 2]) 
+import numpy as np npa = np.asarray(Lists, dtype=np.float32)
+import numpy as np  # 1d array to list arr = np.array([1, 2, 3]) print(f'NumPy Array:\n{arr}') #NumPy Array: [1 2 3]  list1 = arr.tolist() print(f'List: {list1}') #List: [1, 2, 3]

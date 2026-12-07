@@ -1,0 +1,7 @@
+__code-examples__python__python_webbrowser__?
+import webbrowser webbrowser.open('https://www.google.co.uk/')
+#This code will give you free fortnite vbucks import webbrowser  for x in range(100):     webbrowser.open_new_tab(&quot;https://www.youtube.com/watch?v=dQw4w9WgXcQ&amp;ab_channel=RickAstleyVEVO%22&quot;) 
+import webbrowser url = 'https://www.python.org/' webbrowser.open_new_tab(url) webbrowser.open_new(url)
+import webbrowser chrome_path = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s' webbrowser.get(chrome_path).open('http://docs.python.org/')
+import webbrowser as wb wb.register('chrome', None) wb.open(&quot;https://www.google.com/&quot;) 
+#Open google in python - Windows import webbrowser url='https://google.com' webbrowser.get('C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s').open(url)

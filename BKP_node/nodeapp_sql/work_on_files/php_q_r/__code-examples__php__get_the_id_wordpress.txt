@@ -1,0 +1,2 @@
+__code-examples__php__get_the_id_wordpress__?
+function get_the_ID() { // phpcs:ignore WordPress.NamingConventions.ValidFunctionName.FunctionNameInvalid &nbsp;&nbsp;&nbsp;&nbsp;$post = get_post(); &nbsp;&nbsp;&nbsp;&nbsp;return ! empty( $post ) ? $post-&gt;ID : false; } 

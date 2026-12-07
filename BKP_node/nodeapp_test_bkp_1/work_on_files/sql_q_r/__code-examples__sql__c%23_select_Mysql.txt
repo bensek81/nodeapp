@@ -1,0 +1,2 @@
+__code-examples__sql__c%23_select_Mysql__?
+DataSet ds = new DataSet(); using (MySqlConnection con = new MySqlConnection(connectionstr)) {     using (MySqlCommand cmd = con.CreateCommand())     {         con.Open();         cmd.CommandText = &quot;select * from mysql.user;&quot;;         MySqlDataAdapter adapter = new MySqlDataAdapter(cmd);         adapter.Fill(ds);     } }

@@ -1,0 +1,4 @@
+__code-examples__php__php_array_reverse_keep_keys__?
+for($i = count($array) - 1; $i &gt;= 0; $i--){  }
+ &lt;?php $input&nbsp;&nbsp;=&nbsp;array(&quot;php&quot;,&nbsp;4.0,&nbsp;array(&quot;green&quot;,&nbsp;&quot;red&quot;)); $reversed&nbsp;=&nbsp;array_reverse($input); $preserved&nbsp;=&nbsp;array_reverse($input,&nbsp;true);  print_r($input); print_r($reversed); print_r($preserved); ?&gt;  
+$array = array_reverse($array); foreach($array as $currentElement) {}

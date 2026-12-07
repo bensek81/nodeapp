@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_get_ram_detail_in_linux__?
+sudo lshw -short -C memory
+sudo dmidecode --type 17
+cat /proc/meminfo | grep Mem

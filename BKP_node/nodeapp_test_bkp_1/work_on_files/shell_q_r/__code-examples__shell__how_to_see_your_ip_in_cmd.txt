@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_see_your_ip_in_cmd__?
+ipconfig   BE AWARE! : This is only your local ip, if you want to see your public ip you can  go to https://ipchicken.com
+ipconfig/all
+@echo off setlocal mode con:cols=110 lines=30  :start cls  set /p localWireless=add adb local wireless usb ip address ? &amp; echo %localWireless% | findstr /i /r [A-za-z] cls  if %errorlevel% equ 1 (   msg %username% 'ip address is valid'   goto start ) else (   msg %username% 'ip address is not valid'   goto start )  pause goto start

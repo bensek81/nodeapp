@@ -1,0 +1,7 @@
+__code-examples__shell__listen_EADDRINUSE%3A_address_already_in_use_%3A%3A%3A8081__?
+netstat -ano | findstr :&lt;PORT&gt; taskkill //PID &lt;PID&gt; //F OR taskkill /PID &lt;PID&gt; /F
+sudo lsof -i :&lt;PORT&gt; kill -9 &lt;PID&gt;
+kill -9 {PID}
+ps aux | grep node //gets all the nodes and list of PID kill -9 {PID}
+Find server pid: 	lsof -i tcp:5000 (the 5000 is the port number) kill the server: 	kill -9 111119 (the 111119 is the pid)
+step-1 Enter commond to see running ports &amp; processes ps -ef step-2 To stop port and processes sudo kill {PID}

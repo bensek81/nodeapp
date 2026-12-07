@@ -1,0 +1,3 @@
+__code-examples__javascript__react_player_disable_download__?
+// credit goes to CookPete &lt;ReactPlayer    url={[{src: Video, type: 'video/mp4'}]} // video location   controls  // gives the front end video controls    width='100%'    height='100%'   config={{ file: {        attributes: {         controlsList: 'nodownload'  //&lt;- this is the important bit       }   }}}   onEnded={()=&gt;this.onEnded()} /&gt;  /* Ez game */
+hstr1782@gmail.

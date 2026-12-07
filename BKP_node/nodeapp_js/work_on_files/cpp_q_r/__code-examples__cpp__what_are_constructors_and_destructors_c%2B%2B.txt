@@ -1,0 +1,2 @@
+__code-examples__cpp__what_are_constructors_and_destructors_c%2B%2B__?
+class A {     // constructor     A()     {         cout &lt;&lt; &quot;Constructor called&quot;;     }      // destructor     ~A()     {         cout &lt;&lt; &quot;Destructor called&quot;;     } };  int main() {     A obj1;   // Constructor Called     int x = 1     if(x)     {         A obj2;  // Constructor Called     }   // Destructor Called for obj2 } //  Destructor called for obj1 

@@ -1,0 +1,7 @@
+__code-examples__php__blade_if__?
+@if($user-&gt;status =='active')                &lt;td&gt;{{ $user-&gt;name }}&lt;/td&gt;          @else       &lt;td&gt; Guest &lt;/td&gt;         @endif
+//LARAVEL - BLADE:  @guest     // The user is not authenticated... @endguest    @auth     // The user is authenticated... @endauth
+@forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse
+@if (count($records) === 1)     I have one record! @elseif (count($records) &gt; 1)     I have multiple records! @else     I don't have any records! @endif
+@if ($dummy == 1)    we have 1 record@elseif ($dummy ==10)    we have 10 record@else    No record found.@endif
+      @if($order-&gt;status == 'NEEDS REVISION')                     &lt;td&gt;{{$order-&gt;status}}&lt;/td&gt;                 @else                     &lt;td id=&quot;revision-status&quot;&gt;{{$order-&gt;status}}&lt;/td&gt;                 @endif

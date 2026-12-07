@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_trigger_button_click_using_class_name__?
+//The following code assumes that the given element has both of those classes; document.querySelector('.rateRecipe.btns-one-small').click();  //In the following code, the space is meant to imply an ancestor-descendant relationship document.querySelector('.rateRecipe .btns-one-small').click();

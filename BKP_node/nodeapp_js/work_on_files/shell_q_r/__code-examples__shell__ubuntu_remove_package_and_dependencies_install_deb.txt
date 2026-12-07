@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_remove_package_and_dependencies_install_deb__?
+#For Ubuntu the correct method to remove packages through the console is: apt-get &ndash;-purge remove skypeforlinux. dpkg &ndash;-remove skypeforlinux. dpkg &ndash;r packagename.deb. apt-get clean &amp;&amp; apt-get autoremove. sudo apt-get -f install. ... #apt-get update. #dpkg &ndash;-configure -a. ... apt-get -u dist-upgrade. apt-get remove &ndash;dry-run packagename.

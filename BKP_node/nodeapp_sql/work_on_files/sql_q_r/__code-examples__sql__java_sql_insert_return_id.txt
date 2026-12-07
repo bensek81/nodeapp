@@ -1,0 +1,2 @@
+__code-examples__sql__java_sql_insert_return_id__?
+Resultset result; PreparedStatement prep; String query = &quot;INSERT INTO myRel (data) VALUES (?)&quot;;  prep = db.prepareStatement(query ,Statement.RETURN_GENERATED_KEYS);  result = prep.getGeneratedKeys();  if(result.next() &amp;&amp; result != null){    System.out.println(&quot;Key: &quot; + result.getInt(1)); } else {    System.out.println(&quot;No, Nop nada&quot;); } 

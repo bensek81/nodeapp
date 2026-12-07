@@ -1,0 +1,2 @@
+__code-examples__javascript__momentjs_number_of_days_between_two_dates__?
+var given = moment(&quot;2018-03-10&quot;, &quot;YYYY-MM-DD&quot;); var current = moment().startOf('day');  //Difference in number of days moment.duration(given.diff(current)).asDays();

@@ -1,0 +1,2 @@
+__code-examples__sql__cross_schema_query_oracle_2_users__?
+-- Most likely, you need your DBA to grant user A access to whatever tables in the PCT schema that you need. Something like: GRANT SELECT ON pct.pi_int TO a;

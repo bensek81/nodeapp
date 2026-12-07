@@ -1,0 +1,4 @@
+__code-examples__java__loop_through_string_in_java__?
+String str = &quot;hello&quot;; for (char c : str.toCharArray())   //process c
+String s = &quot;...stuff...&quot;;  for (int i = 0; i &lt; s.length(); i++){     char c = s.charAt(i);             //Process char }
+String s = &quot;...stuff...&quot;;  for (int i = 0; i &lt; s.length(); i++){     char c = s.charAt(i);             //Process char } 

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_list_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;list&gt;  std::list&lt;int&gt; listOfNumbers = {1, 2, 3, 4};  for (int item : listOfNumbers)   std::cout &lt;&lt; item &lt;&lt; &quot; &quot;; 

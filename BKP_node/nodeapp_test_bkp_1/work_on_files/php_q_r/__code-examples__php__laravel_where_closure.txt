@@ -1,0 +1,4 @@
+__code-examples__php__laravel_where_closure__?
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+$externalValue = &quot;User&quot;; $users = User::where(function ($query) use($externalValue) {             return $query-&gt;where('type','Admin')-&gt;orWhere('type',$externalValue);         })-&gt;where(&quot;role&quot;,1)-&gt;get();
+DB::table('users')-&gt;where('name', Input::get('name'))-&gt;get(); 

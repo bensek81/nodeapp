@@ -1,0 +1,2 @@
+__code-examples__php__TRANSACTON_LARAVEL_QUERY_BUILDER__?
+DB::beginTransaction();  try {     DB::insert(...);         DB::commit(); } catch (\Throwable $e) {     DB::rollback();     throw $e; }

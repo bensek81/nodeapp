@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__nodejs__node_js_read_file_stream_line_by_line__?
+const readline = require('readline');
+const fs = require('fs');
+
+// create instance of readline
+// each instance is associated with single input stream
+let rl = readline.createInterface({
+    input: fs.createReadStream('products.txt')
+});
+
+let line_no = 0;
+
+// event is emitted after each line
+rl.on('line', function(line) {
+    line_no++;
+    console.log(line);
+});
+
+// end
+rl.on('close', function(line) {
+    console.log('Total lines : ' + line_no);
+});

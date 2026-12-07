@@ -1,0 +1,4 @@
+__code-examples__sql__How_to_check_current_user_in_mySQL__?
+SELECT User, Host FROM mysql.user;
+-- mysql current user: SELECT USER(); -- or SELECT CURRENT_USER();
+SELECT USER(); 

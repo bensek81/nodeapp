@@ -1,0 +1,2 @@
+__code-examples__javascript__inject_javascript_to_webpage__?
+$.ajax({     url: `chrome-extension://${chrome.runtime.id}/index.html`,     success: function(data){          //Simple note: the injected id is there so if you wanted to remove the injection you could do that :D         document.getElementsByTagName('body').innerHTML += &quot;&lt;script id='injected'&gt;&quot; + data + &quot;&lt;/script&gt;&quot;;     },     error: function(err){         alert(err);     } });

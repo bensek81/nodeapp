@@ -1,0 +1,5 @@
+__code-examples__shell__extract_gz_file_ubuntu__?
+gunzip -k file.gz 
+gzip -d file.gz
+#Untar to the specific dirctory -C qualifier for customized directory #You must cd into the directory containg the file first tar -xf archive.tar.gz -C /home/linuxize/files #Untar specific files from  archive.tar.gz tar -xf archive.tar.gz file1 file2
+Unzip a . GZ file by typing &quot;gunzip&quot; into the &quot;Terminal&quot; window

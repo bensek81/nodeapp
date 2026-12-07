@@ -1,0 +1,4 @@
+__code-examples__css__css_affect_all_child_elements__?
+.wrapper * {     color: blue;     margin: 0 100px; /* Only for demo */ } .myTestClass &gt; * {     color:red;     margin: 0 20px; }
+div.class, div.class &gt; * {     // CSS Property }
+//Will select all li under ul //&lt;ul&gt; 	&lt;li&gt; 		&lt;ul&gt; 			&lt;li&gt;&lt;/li&gt; 			&lt;li&gt;&lt;/li&gt; 		&lt;/ul&gt; 	&lt;/li&gt; &lt;/ul&gt; Affected li = 4 ul li { margin: 0 0 5px 0; }  //Will only select the childer li of the ul //&lt;ul&gt; 	&lt;li&gt; 		&lt;ul&gt; 			&lt;li&gt;&lt;/li&gt; 			&lt;li&gt;&lt;/li&gt; 		&lt;/ul&gt; 	&lt;/li&gt; &lt;/ul&gt; Affected li = 1 ul &gt; li { margin: 0 0 5px 0; }

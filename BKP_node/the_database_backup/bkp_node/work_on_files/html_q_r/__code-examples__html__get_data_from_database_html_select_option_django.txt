@@ -1,0 +1,2 @@
+__code-examples__html__get_data_from_database_html_select_option_django__?
+&lt;select name=&quot;food_status&quot;&gt; 	{% for id, choice in order.FoodStatus %} 		&lt;option value=&quot;{{ id }}&quot;{% if order.food_status == id %} selected=&quot;selected&quot;{% endif %}&gt;{{ choice }}&lt;/option&gt;     {% endfor %} &lt;/select&gt;  https://stackoverflow.com/questions/56196937/select-data-from-drop-down-list-and-save-it-to-database-in-django

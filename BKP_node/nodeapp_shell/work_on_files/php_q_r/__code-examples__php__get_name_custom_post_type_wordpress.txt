@@ -1,0 +1,2 @@
+__code-examples__php__get_name_custom_post_type_wordpress__?
+$pt = get_post_type_object( 'books' );  // These two usually contain the post type name in plural.  // They may differ though. echo $pt-&gt;label; echo $pt-&gt;labels-&gt;name;  // This one holds the post type name in singular. echo $pt-&gt;labels-&gt;singular_name;

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_addeventlistener_useeffect__?
+//101-Example
+const callback = useCallback((event: any) => {
+      event.data.status === "complete" ? setProgress(0) : setProgress(event.data.uploadProgress);
+    },[])
+  
+  useEffect(() => {
+    window.addEventListener("file-upload", callback);
+    return () => window.removeEventListener("file-upload", callback);
+  }, [window, callback]);

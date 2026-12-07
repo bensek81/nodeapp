@@ -1,0 +1,5 @@
+__code-examples__php__larael_drop_foreign_key__?
+Schema::table('posts', function (Blueprint $table) { 	$table-&gt;dropForeign(['category_id']); });
+$table-&gt;dropForeign('posts_user_id_foreign');
+// Searched, laravel drop foreign column Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn(['votes', 'avatar', 'location']); });
+$table-&gt;dropIndex(['state']); // Drops index 'geo_state_index'

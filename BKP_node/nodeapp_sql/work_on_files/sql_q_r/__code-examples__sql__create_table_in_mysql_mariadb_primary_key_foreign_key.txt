@@ -1,0 +1,2 @@
+__code-examples__sql__create_table_in_mysql_mariadb_primary_key_foreign_key__?
+CREATE TABLE IF NOT EXISTS `scores` (   `ID` int(11) NOT NULL AUTO_INCREMENT,   UserId int(11) NOT NULL,   `NICKNAME` varchar(50) NOT NULL,   `HIGHSCORE` int(11) NOT NULL,   PRIMARY KEY (`ID`),   FOREIGN KEY (UserId) REFERENCES USER(Id) );

@@ -1,0 +1,3 @@
+__code-examples__css__command_line_download_file_from_google_drive__?
+$ wget &quot;https://drive.google.com/uc?export=download&amp;id=&lt;fileId&gt;&quot; -O &lt;fileName&gt; 
+function saveFile() {   var url = &quot;http://www.ferc.gov/docs-filing/eqr/soft-tools/sample-csv/contract.txt&quot;;   var blob = UrlFetchApp.fetch(url).getBlob();   DriveApp.createFile(blob); }

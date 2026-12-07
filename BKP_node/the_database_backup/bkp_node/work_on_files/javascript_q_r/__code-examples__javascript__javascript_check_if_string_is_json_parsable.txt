@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_check_if_string_is_json_parsable__?
+var isJsonParsable = string =&gt; {     try {         JSON.parse(string);     } catch (e) {         return false;     }     return true; }
+function isJson(str) {             try {                 return JSON.parse(str);             } catch (e) {                 return false;             }         }
+function isValidJSONString(str) {      try {          JSON.parse(str);      } catch (e) {          return false;      }      return true;  }  //usage  var personJSONString = '{&quot;first_name&quot;:&quot;Tony&quot;,&quot;last_name&quot;:&quot;Hawk&quot;,&quot;age&quot;:31}';  if(isValidJSONString(personJSONString)){   //cool we are valid, lets parse   var person= JSON.parse(personJSONString);  }  

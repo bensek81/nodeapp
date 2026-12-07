@@ -1,0 +1,2 @@
+__code-examples__cpp__flutter_convert_datetime_in_day_of_month__?
+import 'package:intl/intl.dart';  DateTime now = DateTime.now(); String formattedDate = DateFormat('yyyy-MM-dd &ndash; kk:mm').format(now);

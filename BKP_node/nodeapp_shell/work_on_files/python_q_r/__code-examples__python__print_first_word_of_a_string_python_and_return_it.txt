@@ -1,0 +1,2 @@
+__code-examples__python__print_first_word_of_a_string_python_and_return_it__?
+def print_first_word():     words = &quot;All good things come to those who wait&quot;     print(words.split().pop(0))     #to print the last word use pop(-1) print_first_word()

@@ -1,0 +1,2 @@
+__code-examples__javascript__Twilio_room_does_not_disconnect_%2F_Webcam_LED_remains_on__?
+room.localParticipant.tracks.forEach(publication =&gt; {     publication.track.stop();     const attachedElements = publication.track.detach();     console.log(&quot;unsubscribed from: &quot; + publication.track)     attachedElements.forEach(element =&gt; element.remove()); }); 

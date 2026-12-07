@@ -1,0 +1,2 @@
+__code-examples__html__html_table_tr_as_link__?
+&lt;!-- You can't do that. It is invalid HTML.  You can't put a &lt;a&gt; in between a &lt;tbody&gt; and a &lt;tr&gt;. Try this instead: --&gt; &lt;tr onclick=&quot;window.location='#';&quot;&gt;         ... &lt;/tr&gt; &lt;!-- add style for pointer view --&gt;  [data-href] { cursor: pointer; } &lt;!-- When you work up to it, you'd want to use JavaScript to assign the click handler outside of the HTML --&gt;

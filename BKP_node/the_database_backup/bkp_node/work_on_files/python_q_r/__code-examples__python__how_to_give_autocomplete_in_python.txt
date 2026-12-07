@@ -1,0 +1,2 @@
+__code-examples__python__how_to_give_autocomplete_in_python__?
+import readline readline.parse_and_bind(&quot;tab: complete&quot;)  def complete(text,state):     volcab = ['dog','cat','rabbit','bird','slug','snail']     results = [x for x in volcab if x.startswith(text)] + [None]     return results[state]  readline.set_completer(complete)  line = input('prompt&gt; ')

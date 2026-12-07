@@ -1,0 +1,2 @@
+__code-examples__java__java_retirer_derniere_caractere_sting__?
+public static String removeLastChar(String s) {     return (s == null || s.length() == 0)       ? null       : (s.substring(0, s.length() - 1)); }

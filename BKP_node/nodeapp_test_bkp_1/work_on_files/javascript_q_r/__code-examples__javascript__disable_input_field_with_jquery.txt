@@ -1,0 +1,4 @@
+__code-examples__javascript__disable_input_field_with_jquery__?
+//jQuery 1.6+ use:  $(&quot;#inputID&quot;).prop('disabled', true); //disable   $(&quot;#inputID&quot;).prop('disabled', false); //enable    //jQuery 1.5 and below use:  $(&quot;#inputID&quot;).attr('disabled','disabled'); //disable   $(&quot;#inputID&quot;).removeAttr('disabled'); //enable
+// Disable #x $( &quot;#x&quot; ).prop( &quot;disabled&quot;, true );   // Enable #x $( &quot;#x&quot; ).prop( &quot;disabled&quot;, false );
+$('input').prop('disabled', false);

@@ -1,0 +1,3 @@
+__code-examples__css__create_variable_in_css__?
+:root {   --main-bg-color: coral; }  #div1 {   background-color: var(--main-bg-color); }  #div2 {   background-color: var(--main-bg-color); }
+:root {   --tab-count: 5; }  #div1 {   width: calc(100% - var(--tab-count)); }

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__change_color_jquery_css__?
+$(document).ready(function() {
+  $("button").mouseover(function() {
+    var p = $("p#44.test").css("background-color", "yellow");
+    p.hide(1500).show(1500);
+    p.queue(function() {
+      p.css("background-color", "red");
+    });
+  });
+});
+__code-examples__javascript__frameworks__jquery__change_color_jquery_css__?
+$('#element').css('display', 'block'); /* Single style */
+$('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style */ __code-examples__javascript__frameworks__jquery__change_color_jquery_css__?
+$("#co").click(function(){
+   $(this).css({"backgroundColor" : "blue"});
+});__code-examples__javascript__frameworks__jquery__change_color_jquery_css__?
+$('.ama').css('color','red');
+__code-examples__javascript__frameworks__jquery__change_color_jquery_css__?
+$(document).ready(function(){
+  $("div").mouseover(function(){$(this).css("color","blue")
+   $("div").mouseover(function(){$(this).css("color","black")
+});

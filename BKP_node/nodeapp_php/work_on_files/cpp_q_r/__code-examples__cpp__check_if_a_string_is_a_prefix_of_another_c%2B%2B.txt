@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_a_string_is_a_prefix_of_another_c%2B%2B__?
+std::string prefix = &quot;foo&quot;; std::string string = &quot;foobar&quot;;  bool isPrefix = std::mismatch(prefix.begin(), prefix.end(),     string.begin(), string.end()).first == prefix.end(); 

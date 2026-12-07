@@ -1,0 +1,2 @@
+__code-examples__sql__list_tables_sqlite__?
+&gt;sqlite3 c:\db\my_base						-- opens database sqlite&gt; .tables								-- all tables sqlite&gt; .table '%es'						-- tables ending with 'es' -- Via SQL: SELECT name FROM  sqlite_master  WHERE type ='table' AND name NOT LIKE 'sqlite_%';

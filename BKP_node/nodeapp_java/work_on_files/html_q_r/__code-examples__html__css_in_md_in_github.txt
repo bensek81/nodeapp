@@ -1,0 +1,2 @@
+__code-examples__html__css_in_md_in_github__?
+&lt;!-- if you want to use css in your README file but don't want the css to show up as raw text when looking at the README in github you can put it in a summary  and the make the summary transparent using css --&gt; &lt;details&gt;   &lt;summary id = &quot;css&quot;&gt;css is disabled in this preview&lt;/summary&gt;    &lt;style&gt; #css{     color: rgba(0,0,0,0.0); } /*css goes here*/ &lt;/style&gt; &lt;/details&gt; 

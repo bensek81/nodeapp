@@ -1,0 +1,7 @@
+__code-examples__php__get_url_parameters_in_laravel_blade__?
+request('variable')
+/** resources/my_view.blade.php */  {{ request()-&gt;id }} 
+public function update($name) {     User::where('name', $name)-&gt;first();     return view('test')-&gt;with('user', $user); } 
+url('path') . '?' . http_build_query(['param1' =&gt; 'value', 'param2' =&gt; 'value']); 
+Route::put('user/{name}', 'UserController@show'); 
+Route::get('/posts/{post}/comments/{comment}', function ($postId, $commentId) {     return view('name of the view')-&gt;with('postId',$postId); });

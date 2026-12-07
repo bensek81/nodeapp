@@ -1,0 +1,4 @@
+__code-examples__css__css_odd_even_child__?
+tr:nth-child(even) {background: #CCC} tr:nth-child(odd) {background: #FFF}
+li:nth-child(even) { /* Selects only even elements */     color: green;    }
+li:nth-child(odd) { /* Selects only odd elements */     color: green;    }

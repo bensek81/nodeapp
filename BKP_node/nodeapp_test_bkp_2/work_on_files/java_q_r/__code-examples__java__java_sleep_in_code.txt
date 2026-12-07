@@ -1,0 +1,4 @@
+__code-examples__java__java_sleep_in_code__?
+import java.util.concurrent.TimeUnit  TimeUnit.SECONDS.sleep(1); or TimeUnit.MINUTES.sleep(1);
+ package com.journaldev.threads;  public class ThreadSleep {      public static void main(String[] args) throws InterruptedException {         long start = System.currentTimeMillis();         Thread.sleep(2000);         System.out.println(&quot;Sleep time in ms = &quot;+(System.currentTimeMillis()-start));              }  } 
+Thread.sleep(2000);

@@ -1,0 +1,2 @@
+__code-examples__python__python_plotting_moving_average__?
+#Plot the moving average that is the result of the rolling window r90 = data.rolling(window=90).mean() #&lt;---- Moving Average data.join(r90.add_suffix(' MA 90')).plot(figsize=(8,8)) plt.show()

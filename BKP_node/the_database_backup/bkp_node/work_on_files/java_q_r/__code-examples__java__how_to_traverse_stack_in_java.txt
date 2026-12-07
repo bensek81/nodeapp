@@ -1,0 +1,3 @@
+__code-examples__java__how_to_traverse_stack_in_java__?
+Iterator value = stack.iterator(); // Displaying the values // after iterating through the stack System.out.println(&quot;The iterator values are: &quot;); while (value.hasNext()) { 	System.out.println(value.next()); }
+Just get the Iterator via iterator():  Stack&lt;YourObject&gt; stack = ...  Iterator&lt;YourObject&gt; iter = stack.iterator();  while (iter.hasNext()){     System.out.println(iter.next()); } Or alternatively, if you just want to print them all use the enhanced-for loop:  for(YourObject obj : stack) {     System.out.println(obj); }

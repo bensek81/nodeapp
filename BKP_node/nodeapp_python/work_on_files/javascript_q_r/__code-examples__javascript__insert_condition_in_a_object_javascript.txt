@@ -1,0 +1,4 @@
+__code-examples__javascript__insert_condition_in_a_object_javascript__?
+const a = {    ...(someCondition &amp;&amp; {b: 5}) } 
+const a = {    ...(someCondition? {b: 5}: {} ) }
+const arr = [   ...(isConditionTrue() ? [{     key: 'value'   }] : []) ];  const obj = {   ...(isConditionTrue() ? {key: 'value'} : {}) }; 

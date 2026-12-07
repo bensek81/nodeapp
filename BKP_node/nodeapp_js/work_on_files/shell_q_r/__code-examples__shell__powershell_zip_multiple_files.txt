@@ -1,0 +1,3 @@
+__code-examples__shell__powershell_zip_multiple_files__?
+Compress-Archive -Path C:\Reference -DestinationPath C:\Archives\Draft.zip
+$compress = @{   Path = &quot;C:\Reference\Draftdoc.docx&quot;, &quot;C:\Reference\Images\*.vsd&quot;   CompressionLevel = &quot;Fastest&quot;   DestinationPath = &quot;C:\Archives\Draft.Zip&quot; } Compress-Archive @compress

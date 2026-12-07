@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__how_to_filter_array_objesct_in_express_node_js__?
+var data = [
+  // the array to be filtered
+];
+
+var filteredArray = data.filter(item => (item.name === req.query.q));

@@ -1,0 +1,4 @@
+__code-examples__java__compareto_method_java__?
+public int compareTo(Jedi jedi){     return this.age &gt; jedi.age ? 1 : this.age &lt; jedi.age ? -1 : 0; } 
+******Java String compareTo()******    The Java String class compareTo() method compares the given    string with the current string lexicographically.    It returns a positive number, negative number, or 0.   ___________________________________________   	if s1 &gt; s2, it returns positive number   	if s1 &lt; s2, it returns negative number   	if s1 == s2, it returns 0     ___________________________________________      
+String myStr1 = &quot;Hello&quot;; String myStr2 = &quot;Hello&quot;; System.out.println(myStr1.compareTo(myStr2)); // Returns 0 because they are equal

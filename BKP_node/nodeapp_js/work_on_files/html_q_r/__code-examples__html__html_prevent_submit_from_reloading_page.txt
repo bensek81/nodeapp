@@ -1,0 +1,4 @@
+__code-examples__html__html_prevent_submit_from_reloading_page__?
+&lt;form onSubmit=&quot;return false; // Returning false stops the page from reloading&quot;&gt; 	&lt;button type=&quot;submit&quot;&gt;&lt;/button&gt; &lt;/form&gt;
+$(&quot;#prospects_form&quot;).submit(function(e) {     e.preventDefault(); });
+&lt;form onsubmit=&quot;return false;&quot;&gt;Form stuff in here&lt;/form&gt;

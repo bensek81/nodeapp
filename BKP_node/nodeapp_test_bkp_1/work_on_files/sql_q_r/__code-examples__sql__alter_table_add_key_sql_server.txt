@@ -1,0 +1,3 @@
+__code-examples__sql__alter_table_add_key_sql_server__?
+ALTER TABLE Persons ADD CONSTRAINT PK_Person PRIMARY KEY (ID,LastName);
+PRIMARY KEY    -- unique identifier for the entire row of record in a table    --  can not be null and must be unique 

@@ -1,0 +1,2 @@
+__code-examples__php__wp_display_custom_fields__?
+&lt;?php // assign variables for each custom field $your_custom_field_name1 = get_post_meta(get_the_ID(), 'your_custom_field_name', true); $your_custom_field_name2 = get_post_meta(get_the_ID(), 'your_custom_field_name', true);  // if is not empty, echo html if (!empty($your_custom_field_name1)) {     echo '&lt;h3&gt;Label: ' . $your_custom_field_name1 . '&lt;h3&gt;';     } if (!empty($your_custom_field_name2)) {     echo '&lt;p&gt;ISBN: ' . $your_custom_field_name2 . '&lt;/p&gt;'; } ?&gt;

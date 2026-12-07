@@ -1,0 +1,2 @@
+__code-examples__javascript__jest_expect_href__?
+expect(getByText('Click Me').closest('a')).toHaveAttribute('href', 'https://www.test.com/')

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_change_top_of_window_in_java__?
+UIDefaults uiDefaults = UIManager.getDefaults(); uiDefaults.put(&quot;activeCaption&quot;, new javax.swing.plaf.ColorUIResource(Color.gray)); uiDefaults.put(&quot;activeCaptionText&quot;, new javax.swing.plaf.ColorUIResource(Color.white)); JFrame.setDefaultLookAndFeelDecorated(true);

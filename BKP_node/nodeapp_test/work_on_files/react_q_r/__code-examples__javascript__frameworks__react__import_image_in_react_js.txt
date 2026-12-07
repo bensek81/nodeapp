@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__import_image_in_react_js__?
+import image from './path-to-image';
+
+<img src={image} height={100} width={100} />__code-examples__javascript__frameworks__react__import_image_in_react_js__?
+//if you have images in src folder
+import shoe1 from './img/shoe_01.jpg'
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src={shoe1} alt=""/>
+        </div>
+    );
+}
+//if you have images in public folder:
+//will look in folder /public/img/shoe_01.jpg
+const Shoe = (e) => {
+	return ( 
+        <div className="shoe-container">
+            <img src="/img/shoe_01.jpg" alt=""/>
+        </div>
+    );
+}
+__code-examples__javascript__frameworks__react__import_image_in_react_js__?
+//import imgs in a different js file
+import lostImage from './assets/img/illustrations/lost.svg';
+export { lostImage }; 
+
+//import in the component to use it
+import {lostImage} from './images.js'
+
+__code-examples__javascript__frameworks__react__import_image_in_react_js__?
+ <script src="../node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.js"></script>

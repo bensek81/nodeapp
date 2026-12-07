@@ -1,0 +1,2 @@
+__code-examples__java__list_to_lowercase_java__?
+List&lt;String&gt; result = strings.stream()                              .map(String::toLowerCase)                              .collect(Collectors.toList()); 

@@ -1,0 +1,6 @@
+__code-examples__css__css_set_background_opacity__?
+background: rgba(255, 255, 255, 0.25);
+.opacity30 {   opacity: 0.3;   filter: alpha(opacity=30); /* For IE8 and earlier */ }
+/*   You have to fake it, as there is no such property */  div {   width: 200px;  /* Image Width */   height: 200px; /* Image Height */   display: block;   position: relative; }  div::after {   content: &quot;&quot;;   background: url(image.jpg);   opacity: 0.5;   top: 0;   left: 0;   bottom: 0;   right: 0;   position: absolute;   z-index: -1;    }
+/*background color opacity with explainations */ rgba(51, 170, 51, .1)    /*  10% opaque green */  rgba(51, 170, 51, .4)    /*  40% opaque green */  rgba(51, 170, 51, .7)    /*  70% opaque green */  rgba(51, 170, 51,  1)    /* full opaque green */  
+div {   width: 200px;   height: 200px;   display: block;   position: relative; }  div::after {   content: &quot;&quot;;   background: url(image.jpg);   opacity: 0.5;   top: 0;   left: 0;   bottom: 0;   right: 0;   position: absolute;   z-index: -1;    }

@@ -1,0 +1,2 @@
+__code-examples__java__java_list_addAll_stream%28%29_filtereted__?
+List&lt;Person&gt; beerDrinkers = persons.stream()     .filter(p -&gt; p.getAge() &gt; 16).collect(Collectors.toList()); 

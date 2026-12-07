@@ -1,0 +1,2 @@
+__code-examples__sql__get_from_database_the_most_recent_data_limit_by_5__?
+$result = mysql_query(&quot;SELECT * FROM notes WHERE note_author_id='$u_id' ORDER BY date_time DESC LIMIT 0, 10&quot;); 

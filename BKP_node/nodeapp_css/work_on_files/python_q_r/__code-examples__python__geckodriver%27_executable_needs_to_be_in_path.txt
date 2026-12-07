@@ -1,0 +1,2 @@
+__code-examples__python__geckodriver%27_executable_needs_to_be_in_path__?
+from selenium import webdriver driver = webdriver.Firefox(executable_path=r'your\path\geckodriver.exe') driver.get('http://inventwithpython.com') 

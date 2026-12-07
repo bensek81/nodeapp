@@ -1,0 +1,2 @@
+__code-examples__python__selenium_scroll_element_into_view_inside_overflow_python__?
+element = d.find_element_by_xpath(&quot;//span[.='Most popular']&quot;) d.execute_script(&quot;return arguments[0].scrollIntoView();&quot;, element) 

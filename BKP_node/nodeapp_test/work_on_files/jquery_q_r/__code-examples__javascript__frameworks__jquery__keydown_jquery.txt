@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__keydown_jquery__?
+    $(document).keydown(function(event) {
+       // Your code
+    });__code-examples__javascript__frameworks__jquery__keydown_jquery__?
+eventTarget.addEventListener("keydown", event => {
+  if (event.isComposing || event.keyCode === 229) {
+    return;
+  }
+  // do something
+});__code-examples__javascript__frameworks__jquery__keydown_jquery__?
+  // Similar to KeyUp but just called on input change (optimal for AJAX calls)
+  var input = $('#formID').find('input[type="text"]');
+  input.on('input',
+    function(){
+      console.log (input.val());
+    });

@@ -1,0 +1,2 @@
+__code-examples__sql__create_a_plsql_function_and_call__?
+CREATE OR REPLACE FUNCTION welcome_msgJune ( p_name IN VARCHAR2) RETURN VAR.CHAR2 IS BEGIN RETURN (&lsquo;Welcome &lsquo;|| p_name); END; / DECLARE lv_msg VARCHAR2(250); BEGIN lv_msg := welcome_msg_func (&lsquo;Guru99&rsquo;); dbms_output.put_line(lv_msg); END; SELECT welcome_msg_func(&lsquo;Guru99:) FROM DUAL; 

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__get_the_value_of_a_checkbox_jquery__?
+if ($('#check_id').is(":checked"))
+{
+  // it is checked
+}__code-examples__javascript__frameworks__jquery__get_the_value_of_a_checkbox_jquery__?
+$('#checkbox_id:checked').val();
+//if checkbox is selected than gets its value

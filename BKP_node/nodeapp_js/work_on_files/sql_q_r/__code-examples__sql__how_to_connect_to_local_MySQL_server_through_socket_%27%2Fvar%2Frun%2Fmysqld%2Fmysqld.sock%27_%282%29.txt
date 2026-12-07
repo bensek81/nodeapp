@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_connect_to_local_MySQL_server_through_socket_%27%2Fvar%2Frun%2Fmysqld%2Fmysqld.sock%27_%282%29__?
+#/usr/sbin/mysqld --defaults-file=/etc/mysql/my.cnf --basedir=/usr --datadir=/var/lib/mysql --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/run/mysqld/mysqld.sock 

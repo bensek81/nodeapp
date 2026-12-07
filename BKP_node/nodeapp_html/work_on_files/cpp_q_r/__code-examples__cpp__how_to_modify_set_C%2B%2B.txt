@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_modify_set_C%2B%2B__?
+auto cmp = [](int a, int b) {return a &gt; b;}; //somethings you want to do with your set set&lt;int, decltype(cmp)&gt; s(cmp);

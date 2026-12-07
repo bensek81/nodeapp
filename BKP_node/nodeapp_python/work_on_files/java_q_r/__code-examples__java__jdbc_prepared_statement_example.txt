@@ -1,0 +1,2 @@
+__code-examples__java__jdbc_prepared_statement_example__?
+String query = &quot;INSERT INTO artikel VALUES (?, ?, ?, ?, ?)&quot;; try {   PreparedStatement ps = con.prepareStatement(query);   ps.setInt(1, aNumb);   ps.setString(2, aName);   ps.setFloat(3, aPrice);   ps.setInt(4, aAvailable);   ps.setString(5, aInfo);   ps.executeUpdate();    ps.close();   disconnectDB(); }catch(SQLException e){   System.out.println(e.getMessage()); }

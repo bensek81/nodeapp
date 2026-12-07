@@ -1,0 +1,2 @@
+__code-examples__css__css_grid-area_names__?
+.grid {   display: grid;   grid-gap: 20px;   grid-template-rows: [header-start] 20vh [header-end] ;   grid-template-columns: [sidebar-start] 1fr 2fr [sidebar-end] 1fr 2fr 1fr 2fr; }  .header {   grid-row: header-start;   grid-column: 1 / -1; }  .sidebar {   grid-row: 2;   grid-column: sidebar-start / sidebar-end; } 

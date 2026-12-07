@@ -1,0 +1,7 @@
+__code-examples__python__python_remove_last_character_from_string__?
+str =  &quot;string&quot; str = str[:-1]  # Returns &quot;strin&quot;
+st =  &quot;abcdefghij&quot; st = st[:-1]  # Returns string with last character removed
+string = &quot;Hello World&quot; string = string[:-1]  # This overwrite the string to have the last letter removed. print(string)# Then we print the variable string
+#Removing last three characters foo = foo[:-3]
+str = &quot;abc&quot; str = str[:-1] print(str)  &gt;&gt;&gt; ab
+your_string = &quot;hello&quot; your_string = your_string[:-1] # this removes the last character from your string 

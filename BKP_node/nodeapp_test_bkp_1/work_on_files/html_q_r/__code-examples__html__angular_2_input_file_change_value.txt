@@ -1,0 +1,2 @@
+__code-examples__html__angular_2_input_file_change_value__?
+&lt;input #FileDialog accept=&quot;.xlsx&quot; type=&quot;file&quot; class=&quot;d-none&quot; (change)=&quot;selected_file($event)&quot;&gt;

@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_a_char%5B%5D_to_string__?
+char[] chars = { 'A', 'B', 'C', 'D', 'E', 'F' };  String str1 = String.valueOf(chars); //&quot;ABCDEF&quot; String str2 = new String(chars);// &quot;ABCDEF&quot;  System.out.println(str1.equals(str2)); //&quot;true&quot;

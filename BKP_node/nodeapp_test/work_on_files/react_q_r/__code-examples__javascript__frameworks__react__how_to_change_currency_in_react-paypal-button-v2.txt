@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__how_to_change_currency_in_react-paypal-button-v2__?
+      <PayPalButton
+           amount={total}
+           currency={currency}
+           options={{
+             currency: currency.toUpperCase(),
+             clientId: PAYPAL_CLIENT_ID,
+           }}
+...

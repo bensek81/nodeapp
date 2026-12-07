@@ -1,0 +1,2 @@
+__code-examples__php__array_combine_function_in_php__?
+/* Array_combine is inbuilt function in php, which is use to combine two array in key value pair */ /* make sure both array should be of same length */  &lt;?php $fname=array(&quot;Peter&quot;,&quot;Ben&quot;,&quot;Joe&quot;); $age=array(&quot;35&quot;,&quot;37&quot;,&quot;43&quot;);  $c=array_combine($fname,$age); print_r($c); ?&gt;  /* Output: Array ( [Peter] =&gt; 35 [Ben] =&gt; 37 [Joe] =&gt; 43 ) */    /* I hope it will help you. Namaste Stay home stay safe */

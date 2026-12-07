@@ -1,0 +1,3 @@
+__code-examples__php__php_string_underscore_into_camelcase__?
+echo ucwords(&quot;hello world&quot;); 
+function dashesToCamelCase($string, $capitalizeFirstCharacter = false)  {      $str = str_replace(' ', '', ucwords(str_replace('-', ' ', $string)));      if (!$capitalizeFirstCharacter) {         $str[0] = strtolower($str[0]);     }      return $str; }  echo dashesToCamelCase('this-is-a-string');

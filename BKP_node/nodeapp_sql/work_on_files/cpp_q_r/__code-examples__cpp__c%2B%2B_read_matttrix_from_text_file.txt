@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_read_matttrix_from_text_file__?
+	 ifstream f(&quot;matrix.txt&quot;); f &gt;&gt; m &gt;&gt; n;  if ((m != 4) || (n != 3))   {   cout &lt;&lt; &quot;Matrix not 4 by 3!n&quot;;   return 1;   }  for (int i = 0; i &lt; m; i++) for (int j = 0; j &lt; m; j++)   f &gt;&gt; A[i][j];

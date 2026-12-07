@@ -1,0 +1,2 @@
+__code-examples__shell__fsl_nans__?
+#!/bin/sh  # Any image containing NANs may not be read correctly  # by fslmaths or fslstats. # -nan : replace NaNs (improper numbers) with 0  fslmaths img -nan img_no_nans

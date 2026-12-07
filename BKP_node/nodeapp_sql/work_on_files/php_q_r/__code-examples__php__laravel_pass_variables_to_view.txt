@@ -1,0 +1,4 @@
+__code-examples__php__laravel_pass_variables_to_view__?
+return view(&quot;blog&quot;, [&quot;posts&quot;=&gt;$posts]); Or: return view(&quot;blog&quot;, compact(&quot;posts&quot;));
+return view('home')-&gt;with('userName',$userName);
+Route::get('/', function () {     return view('greeting', ['name' =&gt; 'James']); });

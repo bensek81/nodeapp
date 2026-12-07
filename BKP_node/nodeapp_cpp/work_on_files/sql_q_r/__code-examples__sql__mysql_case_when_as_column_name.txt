@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_case_when_as_column_name__?
+SELECT CASE lower(col1) 	WHEN 'agree' THEN 'Ok' 	WHEN 'disagree' THEN 'Ko'     ELSE         CASE              WHEN col2 = 1 THEN 'Ko'             ELSE 'Maybe'         END END AS my_result FROM table_name;

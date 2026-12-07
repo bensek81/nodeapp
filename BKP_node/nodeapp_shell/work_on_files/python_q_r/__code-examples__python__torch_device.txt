@@ -1,0 +1,2 @@
+__code-examples__python__torch_device__?
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')

@@ -1,0 +1,2 @@
+__code-examples__php__check_if_logged_laravel__?
+use Illuminate\Support\Facades\Auth;  if (Auth::check()) {     // The user is logged in... }

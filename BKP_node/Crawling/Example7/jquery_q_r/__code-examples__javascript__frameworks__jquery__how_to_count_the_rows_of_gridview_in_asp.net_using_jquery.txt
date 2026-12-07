@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__how_to_count_the_rows_of_gridview_in_asp.net_using_jquery__?
+<script type="text/javascript">
+    $(function () {
+        $("[id*=btnGetCount]").click(function () {
+            var totalRowCount = $("[id*=GridView1] tr").length;
+            var rowCount = $("[id*=GridView1] td").closest("tr").length;
+            var message = "Total Row Count: " + totalRowCount;
+            message += "\nRow Count: " + rowCount;
+            alert(message);
+            return false;
+        });
+    });
+</script>

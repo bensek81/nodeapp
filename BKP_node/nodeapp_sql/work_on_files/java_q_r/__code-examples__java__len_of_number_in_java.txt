@@ -1,0 +1,4 @@
+__code-examples__java__len_of_number_in_java__?
+int length = (int) (Math.log10(number) + 1); 
+Scanner s = new Scanner(System.in); 		int n = s.nextInt(); 		 		int length = String.valueOf(n).length(); 		System.out.print(length);
+int length = 0; long temp = 1; while (temp &lt;= number) { &nbsp;&nbsp;&nbsp;&nbsp;length++; &nbsp;&nbsp;&nbsp;&nbsp;temp *= 10; } return length; 

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__disable_split_screen_react_native__?
+//React-Native
+
+//In your androidManifest.xml
+
+<activity android:name=".MainApplication"
+    android:label="@string/app_name"
+    android:resizeableActivity="false"//<<-- ADD THIS
+/>

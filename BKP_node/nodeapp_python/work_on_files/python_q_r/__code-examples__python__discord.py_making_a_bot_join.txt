@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_making_a_bot_join__?
+@bot.command() async def join(ctx):     channel = ctx.author.voice.channel     await channel.connect() @bot.command() async def leave(ctx):     await ctx.voice_client.disconnect()

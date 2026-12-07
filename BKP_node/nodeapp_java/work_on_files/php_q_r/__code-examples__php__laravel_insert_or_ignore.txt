@@ -1,0 +1,2 @@
+__code-examples__php__laravel_insert_or_ignore__?
+&lt;?php DB::table('users')-&gt;insertOrIgnore([     ['id' =&gt; 1, 'email' =&gt; 'taylor@example.com'],     ['id' =&gt; 2, 'email' =&gt; 'dayle@example.com'] ]); 

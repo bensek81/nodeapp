@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_delete_dangling_docker_images__?
+sudo docker rmi $(sudo docker images -f &quot;dangling=true&quot; -q) 
+docker image prune
+sudo sh -c 'docker rmi $(docker images -f &quot;dangling=true&quot; -q)' 

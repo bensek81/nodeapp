@@ -1,0 +1,2 @@
+__code-examples__javascript__dropzone_add_download_button__?
+myDropzone.on(&quot;success&quot;, function(file) {     var a = document.createElement('a');     a.setAttribute('href',&quot;/uploads/&quot; + file.fullname);     a.innerHTML = &quot;&lt;br&gt;download&quot;;     file.previewTemplate.appendChild(a); });

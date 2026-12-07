@@ -1,0 +1,2 @@
+__code-examples__php__check_if_post_request_php__?
+Better use $_SERVER['REQUEST_METHOD']:  if ($_SERVER['REQUEST_METHOD'] === 'POST') {     // &hellip; }

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_access_child_img_src_in_jquery__?
+$('#carousel div').click(function(event) {
+  alert($(this).find('img').attr('src'));
+});

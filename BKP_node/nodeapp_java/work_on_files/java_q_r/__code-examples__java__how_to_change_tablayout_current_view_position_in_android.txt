@@ -1,0 +1,2 @@
+__code-examples__java__how_to_change_tablayout_current_view_position_in_android__?
+void selectPage(int pageIndex){     tabLayout.setScrollPosition(pageIndex,0f,true);     viewPager.setCurrentItem(pageIndex); }

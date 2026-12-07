@@ -1,0 +1,5 @@
+__code-examples__cpp__floor__?
+console.log(Math.floor(5.95)); // expected output: 5  console.log(Math.floor(5.05)); // expected output: 5  console.log(Math.floor(5)); // expected output: 5  console.log(Math.floor(-5.05)); // expected output: -6
+#include &lt;iostream&gt; #include &lt;cmath&gt;  using namespace std;  int main() {     int x = 15;     double result;     result = floor(x);     cout &lt;&lt; &quot;Floor of &quot; &lt;&lt; x &lt;&lt; &quot; = &quot; &lt;&lt; result &lt;&lt; endl;      return 0; } 
+Math.floor(1.6);  result: 1
+ function myArrayMax(arr) {    &nbsp; return Math.max.apply(null, arr); }  

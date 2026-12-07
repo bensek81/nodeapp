@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__reactive_localstorage_in_react__?
+function useStorageWatcher(key) {
+  const [val, setVal] = useState(localStorage.get(key));
+
+  useEffect(() => {
+    const handler = () => val !== localStorage.get(key) && setVal(localStorage.get(key));
+    window.addEventListener("storage", handle);
+    () => window.removeEventListener("storage", handler);
+  }, []);
+
+  useEffect(() => {
+    setVal(localStorage.get(key));
+  }, [key]);
+
+  return val;
+
+}
+
+

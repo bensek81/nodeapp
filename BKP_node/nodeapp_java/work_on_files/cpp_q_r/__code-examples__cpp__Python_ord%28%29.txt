@@ -1,0 +1,7 @@
+__code-examples__cpp__Python_ord%28%29__?
+chr()
+# The ord() function returns an integer representing the Unicode character. res = ord('A') print(res) # output 65
+if x==1 or y==1:   print(x,y)
+'''note the integer representation of unicode character  of capital letters and small letters are completely different'''  # example print( ord('A') ) # output 65 print( ord('a') ) # output 97
+print(chr(97)) print(ord('a'))
+print('Unicode value of lower case alphabet a is ', ord('a')) # lower case alphabet  print('Unicode value of bumber 5 is ', ord('5')) # Number print('Unicode value of symobol $ is ', ord('$')) # dollar print('Unicode value of upper case alphabet A is ', ord('A')) # Upper case alphabet print('Unicode value of zero is ', ord('0')) # Number Zero 

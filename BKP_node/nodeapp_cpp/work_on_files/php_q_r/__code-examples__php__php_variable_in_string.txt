@@ -1,0 +1,7 @@
+__code-examples__php__php_variable_in_string__?
+$a = '12345';  // This works: echo &quot;qwe{$a}rty&quot;; // qwe12345rty, using braces echo &quot;qwe&quot; . $a . &quot;rty&quot;; // qwe12345rty, concatenation used  // Does not work: echo 'qwe{$a}rty'; // qwe{$a}rty, single quotes are not parsed echo &quot;qwe$arty&quot;; // qwe, because $a became $arty, which is undefined
+&lt;?php   $string = 'string';   $number = 1; ?&gt;
+$string3 = $string1 . $string2;
+phpCopy# php 7.* &lt;?php $txt = &quot;salt&quot;; echo &quot;{$txt}y&quot;; ?&gt; 
+phpCopy#php 7.x &lt;?php $prefix = &quot;Comfort&quot;; $suffix = &quot;able&quot;; echo &quot;{$prefix}{$suffix}&quot;; ?&gt; 
+phpCopy#php 7.x &lt;?php $taste = &quot;ie&quot;; echo sweet.$taste; ?&gt; 

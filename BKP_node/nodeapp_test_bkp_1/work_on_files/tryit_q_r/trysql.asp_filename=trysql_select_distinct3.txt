@@ -1,0 +1,5 @@
+trysql.asp?filename=trysql_select_distinct3__?
+SELECT Count(*) AS DistinctCountries
+FROM (SELECT DISTINCT Country FROM Customers);
+
+        

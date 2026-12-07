@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__nodejs__node_express_dynamic_route_and_error_handler__?
+app.use(function (req, res, next) {
+  res.status(404).send("Sorry can't find that!")
+})

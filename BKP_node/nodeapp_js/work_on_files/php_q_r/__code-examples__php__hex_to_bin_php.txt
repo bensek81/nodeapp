@@ -1,0 +1,2 @@
+__code-examples__php__hex_to_bin_php__?
+$hexadecimal = 'afc758';  $binary = base_convert($hexadecimal, 16, 2);  echo $hexadecimal . ' -&gt; binary value is: ' . $binary;

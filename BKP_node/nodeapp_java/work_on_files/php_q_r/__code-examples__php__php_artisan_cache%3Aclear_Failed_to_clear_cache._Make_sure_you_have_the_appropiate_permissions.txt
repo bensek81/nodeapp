@@ -1,0 +1,2 @@
+__code-examples__php__php_artisan_cache%3Aclear_Failed_to_clear_cache._Make_sure_you_have_the_appropiate_permissions__?
+alias larclear='php artisan cache:clear &amp;&amp; php artisan config:cache &amp;&amp; php artisan permission:cache-reset &amp;&amp; php artisan config:clear &amp;&amp; php artisan view:clear &amp;&amp; php artisan route:clear &amp;&amp; php artisan telescope:clear &amp;&amp; php artisan debugbar:clear' 

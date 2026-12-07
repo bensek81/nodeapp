@@ -1,0 +1,7 @@
+__code-examples__java__how_to_write_a_method_inside_main_in_java__?
+public class Test {  public static void main(String[] args){  	System.out.println(&quot;Hello World&quot;); 	 } } 
+public class Program {   public static void main(String[] args){     System.out.println(&quot;Hello, World!&quot;);   } }
+public static void main(String args[]){}
+public class Test {  public static void main(String[] args){  	System.out.println(&quot;Hello Luggas&quot;); 	 	} }
+public class Test {  static void main(String[] args){  	System.out.println(&quot;Hello World&quot;); 	 } } 
+public class Main {   static void myMethod() {     System.out.println(&quot;I just got executed!&quot;);   }    public static void main(String[] args) {     myMethod();   } }  // Outputs &quot;I just got executed!&quot;   

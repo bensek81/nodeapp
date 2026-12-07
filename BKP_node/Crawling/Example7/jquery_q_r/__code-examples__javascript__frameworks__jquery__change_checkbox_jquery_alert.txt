@@ -1,0 +1,39 @@
+__code-examples__javascript__frameworks__jquery__change_checkbox_jquery_alert__?
+//jQuery listen for checkbox change
+$("#myCheckBoxID").change(function() {
+    if(this.checked) {
+        //I am checked
+    }else{
+        //I'm not checked
+    }
+});__code-examples__javascript__frameworks__jquery__change_checkbox_jquery_alert__?
+$(document).ready(function() {
+    //set initial state.
+    $('#textbox1').val($(this).is(':checked'));
+
+    $('#checkbox1').change(function() {
+        if($(this).is(":checked")) {
+            var returnVal = confirm("Are you sure?");
+            $(this).attr("checked", returnVal);
+        }
+        $('#textbox1').val($(this).is(':checked'));        
+    });
+});__code-examples__javascript__frameworks__jquery__change_checkbox_jquery_alert__?
+$('#checkbox1').mousedown(function() {
+    if (!$(this).is(':checked')) {
+        this.checked = confirm("Are you sure?");
+        $(this).trigger("change");
+    }
+});__code-examples__javascript__frameworks__jquery__change_checkbox_jquery_alert__?
+$(document).ready(function() {
+    //set initial state.
+    $('#textbox1').val(this.checked);
+
+    $('#checkbox1').change(function() {
+        if(this.checked) {
+            var returnVal = confirm("Are you sure?");
+            $(this).prop("checked", returnVal);
+        }
+        $('#textbox1').val(this.checked);        
+    });
+});

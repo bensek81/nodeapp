@@ -1,0 +1,4 @@
+__code-examples__python__How_do_I_set_Conda_to_activate_the_base_environment_by_default%3F__?
+conda config --set auto_activate_base true
+conda create -n [env-name] python
+conda activate myenv

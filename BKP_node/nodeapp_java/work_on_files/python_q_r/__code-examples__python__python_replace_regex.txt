@@ -1,0 +1,7 @@
+__code-examples__python__python_replace_regex__?
+import re s = &quot;Example String&quot; replaced = re.sub('[ES]', 'a', s) print replaced  # will print 'axample atring'
+import re line = re.sub(r&quot;&lt;/?\[\d+&gt;&quot;, &quot;&quot;, line)  # Comented version line = re.sub(r&quot;&quot;&quot;   (?x) # Use free-spacing mode.   &lt;    # Match a literal '&lt;'   /?   # Optionally match a '/'   \[   # Match a literal '['   \d+  # Match one or more digits   &gt;    # Match a literal '&gt;'   &quot;&quot;&quot;, &quot;&quot;, line) 
+import re s = &quot;Example String&quot; replaced = re.sub('[ES]', 'a', s) print replaced 
+import re  s = 'aaa@xxx.com bbb@yyy.com ccc@zzz.com'  print(re.sub('[a-z]*@', 'ABC@', s)) # ABC@xxx.com ABC@yyy.com ABC@zzz.com 
+result = re.sub(r&quot;Pulp Fiction&quot;, &quot;Forrest Gump&quot;, text) 
+# Limit the maximum number of pattern occurrences to be replaced # replace three occurrence of space with '-' target_str = &quot;a b c d e f&quot; res_str = re.sub(r&quot;\s&quot;, &quot;-&quot;, target_str, count=3) print(res_str) # Output a-b-c-d e f

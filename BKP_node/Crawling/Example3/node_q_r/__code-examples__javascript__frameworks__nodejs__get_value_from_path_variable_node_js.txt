@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__get_value_from_path_variable_node_js__?
+exports.doIt = function(req, res, next) {
+    var group = new Group(req.body);
+
+    console.log(req.params);
+
+    group.userId = req.params.userId;
+
+    group.save(new dataCallbacks(req, res, next, "Group").insert());
+});

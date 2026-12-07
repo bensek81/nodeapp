@@ -1,0 +1,5 @@
+__code-examples__html__how_to_right_align_a_text_button__?
+&lt;input type=&quot;button&quot; value=&quot;Click Me&quot; style=&quot;float: right;&quot;&gt;
+.flex-box {   display:flex;   justify-content:space-between; //button with flex box   outline: 2px dashed blue; }  .flex-box-2 {   display:flex;   justify-content: flex-end;   outline: 2px deeppink dashed; }
+&lt;p align=&quot;right&quot;&gt;   &lt;input type=&quot;button&quot; value=&quot;Click Me&quot; /&gt; &lt;/p&gt;
+&lt;h1&gt;Button with Text&lt;/h1&gt; &lt;div class=&quot;flex-box&quot;&gt; &lt;p&gt;Once upon a time in a ...&lt;/p&gt; &lt;button&gt;Read More...&lt;/button&gt; &lt;/div&gt;  &lt;h1&gt;Only Button&lt;/h1&gt;         //button with flex box &lt;div class=&quot;flex-box-2&quot;&gt;   &lt;button&gt;The Button&lt;/button&gt; &lt;/div&gt;  &lt;h1&gt;Multiple Buttons&lt;/h1&gt; &lt;div class=&quot;flex-box-2&quot;&gt;   &lt;button&gt;Button 1&lt;/button&gt;   &lt;button&gt;Button 2&lt;/button&gt; &lt;/div&gt;

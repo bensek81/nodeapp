@@ -1,0 +1,7 @@
+__code-examples__java__what_is_constructor_in_java__?
+class Other{     public Other(String message){         System.out.println(message);     } }  class scratch{     public static void main(String[] args) {         Other method = new Other(&quot;Hey&quot;);         //prints Hey to the console     } }
+class MyClass {   public MyClass () {     //constructor code   } }
+A constructor is a special method used to initialize objects in java. we use constructors to initialize all variables in the class  when an object is created. As and when an object is created it is initialized automatically with the help of  constructor in java.    We have two types of constructors: Default Constructor Parameterized Constructor  public classname(){ } public classname(parameters list){ }
+class Huso {   public Huso() {   	//constructor code about a huso   } }
+class Vehicle {                public int mYear;               public String mBrand;               public String mModel;               public int mMiles;               public int mPrice;                public Vehicle(int year, String brand, String model, int miles, int price) {                 mYear = year;                 mBrand = brand;                 mModel = model;                 mMiles = miles;                 mPrice = price;               }                public boolean worthBuying(int maxPrice){                 return (mPrice &lt; maxPrice);               }              }            
+A constructor in Java is a block of code similar to a method that's called when an instance of an object is created.

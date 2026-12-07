@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_install_docker_ubuntu__?
+sudo apt-get update sudo apt-get upgrade sudo apt install docker.io systemctl start docker systemctl enable docker docker --version
+$ sudo apt-get remove docker docker-engine docker.io $ sudo apt-get update $ sudo apt install docker.io $ sudo snap install docker $ docker --version
+systemctl start docker # to start docker from terminal
+$ sudo apt-get update  $ sudo apt-get install \     apt-transport-https \     ca-certificates \     curl \     gnupg \     lsb-release 
+$ curl -L https://github.com/docker/machine/releases/download/v0.16.0/docker-machine-`uname -s`-`uname -m` &gt;/tmp/docker-machine &amp;&amp; chmod +x /tmp/docker-machine &amp;&amp; sudo cp /tmp/docker-machine /usr/local/bin/docker-machine 
+$ sudo add-apt-repository \    &quot;deb [arch=amd64] https://download.docker.com/linux/ubuntu \    $(lsb_release -cs) \    stable&quot; 

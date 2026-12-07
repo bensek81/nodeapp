@@ -1,0 +1,2 @@
+__code-examples__php__drupal_8_get_taxonomy_terms_by_vocabulary_name__?
+$terms = \Drupal::entityTypeManager()-&gt;getStorage('taxonomy_term')-&gt;loadByProperties([   'vid' =&gt; 'vocabulary__machine_name' ]);

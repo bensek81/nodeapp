@@ -1,0 +1,2 @@
+__code-examples__java__java_ee_check_if_session_exists_or_is_new__?
+if(session.getAttribute(&quot;foo&quot;) == null){   // Session does not exist (Actually, the attribute just isn't set, but it works) }else{   // Session does exist }

@@ -1,0 +1,2 @@
+__code-examples__php__nested_resources_laravel__?
+Sometimes you may need to define routes to a nested resource.  For example, a photo resource may have multiple comments that may be attached to the photo. To nest the resource controllers,  you may use &quot;dot&quot; notation in your route declaration:  Route::resource('photos.comments', PhotoCommentController::class); //return Route : /photos/{photo}/comments/{comment}

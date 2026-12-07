@@ -1,0 +1,6 @@
+__code-examples__php__php_artisan_migration_refresh__?
+php artisan migrate:rollback
+php artisan migrate:refresh --step=1
+Try this command it works for me  php artisan migrate:fresh However, be careful! This command will drop all data from your DB:
+$ php artisan migrate:fresh  Dropped all tables successfully. Migration table created successfully. Migrating: 2014_10_12_000000_create_users_table Migrated:  2014_10_12_000000_create_users_table Migrating: 2014_10_12_100000_create_password_resets_table Migrated:  2014_10_12_100000_create_password_resets_table 
+php artisan make:Model Product -m -c  --resource

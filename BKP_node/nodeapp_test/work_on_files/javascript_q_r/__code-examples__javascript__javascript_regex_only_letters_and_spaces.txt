@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_regex_only_letters_and_spaces__?
+//regex expression: var reg_name_lastname = /^[a-zA-Z\s]*$/;  //Validation to the user_name input field if(!reg_name_lastname.test($('#user_name').val())){ //     alert(&quot;Correct your First Name: only letters and spaces.&quot;);     valid = false; } 

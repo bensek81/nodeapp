@@ -1,0 +1,4 @@
+__code-examples__python__python_dictionary_default_value_if_key_doesn%27t_exist__?
+value = d.get(key)				# Null value = d.get(key, &quot;empty&quot;)		# empty
+d = {} r = d.get('missing_key', None) 
+value = d.get(key, &quot;Default value&quot;) if key not found in dictonary ,it will return default value

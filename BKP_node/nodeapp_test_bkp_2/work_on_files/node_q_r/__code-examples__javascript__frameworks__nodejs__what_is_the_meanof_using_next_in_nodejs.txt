@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__what_is_the_meanof_using_next_in_nodejs__?
+/*
+Some people always write return next() is to ensure that the execution stops after triggering the callback.
+
+If you don't do it, you risk triggering the callback a second time later, which usually has devastating results. 
+*/
+
+app.get('/users/:id?', function(req, res, next){
+    var id = req.params.id;
+
+    if(!id)
+        return next();
+
+    // do something
+});
+

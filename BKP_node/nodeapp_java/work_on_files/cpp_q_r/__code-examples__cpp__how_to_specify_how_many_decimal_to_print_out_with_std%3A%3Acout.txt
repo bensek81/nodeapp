@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_specify_how_many_decimal_to_print_out_with_std%3A%3Acout__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     double d = 122.345;     std::cout &lt;&lt; std::fixed &lt;&lt; std::setprecision(2) &lt;&lt; d; }  //result that get print out: 122.34

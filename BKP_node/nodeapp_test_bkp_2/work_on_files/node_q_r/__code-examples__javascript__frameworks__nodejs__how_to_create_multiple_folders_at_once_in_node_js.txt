@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__nodejs__how_to_create_multiple_folders_at_once_in_node_js__?
+'use strict';
+
+const { mkdir } = require('fs').promises;
+
+(async function main() {
+  try {
+    const parent = '.';
+    const dirnames  = ['pdfs', 'fonts', 'err/or', 'users'];
+
+    await Promise.all(
+      dirnames.map(dirname => mkdir(`${parent}/${dirname}`).catch(console.error))
+    );
+
+    // All dirs are created here or errors reported.
+  } catch (err) {
+    console.error(err);
+  }
+})();

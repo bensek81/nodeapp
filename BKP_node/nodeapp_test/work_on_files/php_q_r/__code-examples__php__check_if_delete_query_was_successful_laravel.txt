@@ -1,0 +1,2 @@
+__code-examples__php__check_if_delete_query_was_successful_laravel__?
+try {     DB::table('user_')-&gt;where('column',$something)-&gt;delete();     $queryStatus = &quot;Successful&quot;; } catch(Exception $e) {     $queryStatus = &quot;Not success&quot;; }

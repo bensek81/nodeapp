@@ -1,0 +1,7 @@
+__code-examples__php__laravel_for_loop__?
+&lt;div&gt;     @for ($i = 0; $i &lt; $max; $i++) //Where $max is whatever you need as break condition.         &lt;p&gt;{{ $i }}&lt;/p&gt; //This would print $i in a paragraph. You do whatever you need here.     @endfor &lt;/div&gt;
+// For @for ($i = 0; $i &lt; max_value; $i++)      //your code @endfor //Foreach @foreach ($items as $item)      //your code @endforeach
+@for ($i = 0; $i &lt; 10; $i++)     The current value is {{ $i }} @endfor  @foreach ($users as $user)     &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach  @forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse  @while (true)     &lt;p&gt;I'm looping forever.&lt;/p&gt; @endwhile
+&lt;ul&gt; @foreach ($pages as $page)     &lt;li&gt;{{ $loop-&gt;iteration }}: {{ $page-&gt;title }}         @if ($page-&gt;hasChildren())         &lt;ul&gt;         @foreach ($page-&gt;children() as $child)             &lt;li&gt;{{ $loop-&gt;parent-&gt;iteration }}.{{ $loop-&gt;iteration }}:                 {{ $child-&gt;title }}&lt;/li&gt;         @endforeach         &lt;/ul&gt;         @endif     &lt;/li&gt; @endforeach &lt;/ul&gt;
+foreach ($users as $user) {     // stuff here }
+@each('view.name', $jobs, 'job', 'view.empty')

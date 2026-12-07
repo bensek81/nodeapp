@@ -1,0 +1,2 @@
+__code-examples__shell__rsync_skipping_non-regular_file__?
+# Error: rsync skipping non-regular file  # Explanation: # As mentioned in the source, this error often occurs when trying # to copy symlinks.  # Solutions: # - To copy them as symlinks, use --links # - To copy the files they are pointing to, use --copy-links # - Use -a instead of -r. -a means to reproduce file hierarchies,  #	including special files and permissions. -r only means to recurse #   on directories. For a backup, you want -a.

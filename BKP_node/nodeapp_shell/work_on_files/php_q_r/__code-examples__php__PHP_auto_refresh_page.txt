@@ -1,0 +1,3 @@
+__code-examples__php__PHP_auto_refresh_page__?
+&lt;?php     $url1=$_SERVER['REQUEST_URI'];     header(&quot;Refresh: 5; URL=$url1&quot;); ?&gt;
+header(&quot;Refresh:0&quot;);

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_click_event_notifications__?
+var message = new Notification(&quot;RandomString&quot;); message.onclick = function(){     alert(&quot;Random Message&quot;) };

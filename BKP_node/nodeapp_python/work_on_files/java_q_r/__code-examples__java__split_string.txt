@@ -1,0 +1,7 @@
+__code-examples__java__split_string__?
+//split into array of strings. var str = &quot;Well, how, are , we , doing, today&quot;; var res = str.split(&quot;,&quot;);
+var myString = 'no,u'; var MyArray = myString.split(',');//splits the text up in chunks 
+// bad example https://stackoverflow.com/questions/6484670/how-do-i-split-a-string-into-an-array-of-characters/38901550#38901550  var arr = foo.split('');  console.log(arr); // [&quot;s&quot;, &quot;o&quot;, &quot;m&quot;, &quot;e&quot;, &quot;s&quot;, &quot;t&quot;, &quot;r&quot;, &quot;i&quot;, &quot;n&quot;, &quot;g&quot;]
+var str = &quot;12,15,16,78,59&quot;; var res = str.split(&quot;,&quot;); console.log(res[0]); // result: 12 console.log(res[2]); // result: 16
+const str = 'The quick brown fox jumps over the lazy dog.';  const words = str.split(' '); console.log(words[3]); // expected output: &quot;fox&quot;  const chars = str.split(''); console.log(chars[8]); // expected output: &quot;k&quot;  const strCopy = str.split(); console.log(strCopy); // expected output: Array [&quot;The quick brown fox jumps over the lazy dog.&quot;] 
+     String[] result = &quot;this is a test&quot;.split(&quot;\\s&quot;);      for (int x=0; x&lt;result.length; x++)          System.out.println(result[x]);  

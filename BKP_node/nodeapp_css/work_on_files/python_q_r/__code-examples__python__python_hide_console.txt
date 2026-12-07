@@ -1,0 +1,4 @@
+__code-examples__python__python_hide_console__?
+# pip install pywin32 -&gt; This will install the libs that are required import win32gui, win32con  hide = win32gui.GetForegroundWindow() win32gui.ShowWindow(hide , win32con.SW_HIDE)
+import ctypes ctypes.windll.user32.ShowWindow( ctypes.windll.kernel32.GetConsoleWindow(), 0 )
+Simply save it with a .pyw extension. This will prevent the console window from opening.

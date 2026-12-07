@@ -1,0 +1,3 @@
+__code-examples__sql__docker_create_postgres_db__?
+$ docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -p 5432:5432 -d postgres
+# inside Dockerfile COPY your_sql_file.sql /docker-entrypoint-initdb.d/

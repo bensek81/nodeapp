@@ -1,0 +1,7 @@
+__code-examples__python__python_last_element_of_list__?
+# To get the last element in a list you use -1 as position bikes = ['trek', 'redline', 'giant'] bikes[-1] # Output: # 'giant'
+some_list[-1]
+print(list[-1])
+&gt;&gt;&gt; list[-1:] # returns indexed value     [3] &gt;&gt;&gt; list[-1]  # returns value     3
+import operator # Python code to access the last element # in a list using itemgetter() method    # Declaring and  initializing list  number_list = [2, 1, 7, 4, 5, 3,6]    print (&quot;List of elements are : &quot; + str(number_list))  getLastElement = operator.itemgetter(-1)   # using [] operator to print last element print(&quot;The last element of list using reverse method are : &quot;                             +  str(getLastElement(number_list))) 
+# to print the last item from a list print(list[-1])

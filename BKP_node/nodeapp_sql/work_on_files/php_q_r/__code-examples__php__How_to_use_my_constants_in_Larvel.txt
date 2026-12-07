@@ -1,0 +1,2 @@
+__code-examples__php__How_to_use_my_constants_in_Larvel__?
+Create a file constants.php inside app/config/ and put your settings in an array:  &lt;?php //file : app/config/constants.php  return [ 	'ADMIN_NAME' =&gt; 'administrator' ];  Then anywhere in your controllers or views you can get the value by using Config Facade:  echo Config::get('constants.ADMIN_NAME');

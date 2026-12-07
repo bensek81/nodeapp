@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_limit__?
+SELECT * FROM `members` LIMIT 1, 2; or  $sql = &quot;SELECT * FROM Orders LIMIT 30&quot;;
+SELECT &lt;select_list&gt; FROM &lt;table_name&gt; LIMIT [offset,] row_count;
+SELECT * FROM `members` LIMIT 1, 2;
+SELECT * FROM table LIMIT 50, 10;

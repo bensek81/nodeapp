@@ -1,0 +1,3 @@
+__code-examples__php__laravel_query_with_trashed__?
+$affected = DB::table('users')               -&gt;where('id', 1)               -&gt;update(['votes' =&gt; 1]);
+$user-&gt;roles()-&gt;withTrashed()-&gt;get();

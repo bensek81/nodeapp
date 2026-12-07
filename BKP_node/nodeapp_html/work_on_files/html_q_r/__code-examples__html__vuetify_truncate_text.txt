@@ -1,0 +1,3 @@
+__code-examples__html__vuetify_truncate_text__?
+filters: {         truncate: function (text, length, suffix) {             if (text.length &gt; length) {                 return text.substring(0, length) + suffix;             } else {                 return text;             }         },     }
+&lt;!-- For Vue/Vuetify --&gt; &lt;!-- Requires display: inline-block or display: block --&gt;  &lt;span   class=&quot;d-inline-block text-truncate&quot;   style=&quot;max-width: 150px;&quot; &gt;   Suspendisse faucibus, nunc et pellentesque egestas, lacus ante convallis tellus. &lt;/span&gt;

@@ -1,0 +1,5 @@
+__code-examples__html__vue_js_v-for_array_index__?
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;
+&lt;ul&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ index }} - {{ item }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;ul&gt;   &lt;li v-for=&quot;(val, index) in arr&quot;&gt;     &lt;!-- Do something... --&gt;   &lt;/li&gt; &lt;/ul&gt;
+&lt;option v-for=&quot;(location, index) in locations&quot; v-bind:value=&quot;location.id&quot; v-bind:selected=&quot;index === 0&quot;&gt;   {{ location.from }} - {{ location.to }} &lt;/option&gt;

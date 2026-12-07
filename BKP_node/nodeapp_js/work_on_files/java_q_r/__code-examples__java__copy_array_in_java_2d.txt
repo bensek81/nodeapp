@@ -1,0 +1,2 @@
+__code-examples__java__copy_array_in_java_2d__?
+int[][] copy = Arrays.stream(matrix).map(int[]::clone).toArray(int[][]::new);

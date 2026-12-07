@@ -1,0 +1,5 @@
+__code-examples__shell__git_update_upstream_url__?
+# change remote url git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+# Overwriting an existing git url: git remote set-url origin &lt;git_url&gt;
+git remote set-url upstream https://hostname/USERNAME/REPOSITORY.git

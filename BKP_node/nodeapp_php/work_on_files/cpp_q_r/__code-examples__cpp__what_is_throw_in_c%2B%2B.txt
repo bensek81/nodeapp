@@ -1,0 +1,4 @@
+__code-examples__cpp__what_is_throw_in_c%2B%2B__?
+#include &lt;stdexcept&gt;  int compare( int a, int b ) {     if ( a &lt; 0 || b &lt; 0 ) {         throw std::invalid_argument( &quot;received negative value&quot; );     } }
+//throw &quot;throws&quot; an exception.    It is usually used like:  if(something isnt right){   throw somethingee; }  /*(std::)*/cout &lt;&lt; somethingee;
+// using standard exceptions #include &lt;iostream&gt; #include &lt;exception&gt; using namespace std;  class myexception: public exception {   virtual const char* what() const throw()   {     return &quot;My exception happened&quot;;   } } myex;  int main () {   try   {     throw myex;   }   catch (exception&amp; e)   {     cout &lt;&lt; e.what() &lt;&lt; '\n';   }   return 0; }

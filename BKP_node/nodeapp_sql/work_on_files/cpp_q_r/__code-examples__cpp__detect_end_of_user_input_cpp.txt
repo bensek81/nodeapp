@@ -1,0 +1,2 @@
+__code-examples__cpp__detect_end_of_user_input_cpp__?
+while (cin.peek() != EOF) {   // To do your stuff...   // NOTE: peek() will set failbit when peeking end of stream and return EOF(-1). }

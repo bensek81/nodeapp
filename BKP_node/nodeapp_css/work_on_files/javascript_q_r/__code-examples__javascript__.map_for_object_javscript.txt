@@ -1,0 +1,2 @@
+__code-examples__javascript__.map_for_object_javscript__?
+var myObject = { 'a': 1, 'b': 2, 'c': 3 };  Object.keys(myObject).map(function(key, index) {   myObject[key] *= 2; });  console.log(myObject); // =&gt; { 'a': 2, 'b': 4, 'c': 6 }

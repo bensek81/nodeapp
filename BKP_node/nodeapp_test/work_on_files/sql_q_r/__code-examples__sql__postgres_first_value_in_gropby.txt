@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_first_value_in_gropby__?
+try using &quot;DISTINCT&quot; instead of &quot;GROUP BY&quot;, then use the &quot;PARTITION BY&quot; clause inside the first_value.

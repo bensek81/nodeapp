@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_remove_all_docker_container_at_once__?
+to remove all the docker containers at once. $docker rm $(docker ps -a -q)  to remove all the docker images at once. $docker rmi $(docker images -a -q)

@@ -1,0 +1,3 @@
+__code-examples__java__delay_a_function_call_in_java__?
+Syntax : ========================================================= 	Thread.sleep(1000); // 1000 milliseconds..          | ========================================================= int i=0; for(;;){ 	Thread.sleep(2000); // set time delay to 2 seconds..    	System.out.println(i++); // output : every output will display after 2 seconds..   	 }
+new java.util.Timer().schedule(          new java.util.TimerTask() {             @Override             public void run() {                 // your code here             }         },          5000  );

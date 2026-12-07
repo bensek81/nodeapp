@@ -1,0 +1,7 @@
+__code-examples__php__php_timestamp_to_date__?
+$today = date(&quot;F j, Y, g:i a&quot;);                   // March 10, 2001, 5:16 pm $today = date(&quot;m.d.y&quot;);                           // 03.10.01 $today = date(&quot;j, n, Y&quot;);                         // 10, 3, 2001 $today = date(&quot;Ymd&quot;);                             // 20010310 $today = date('h-i-s, j-m-y, it is w Day');       // 05-16-18, 10-03-01, 1631 1618 6 Satpm01 $today = date('\i\t \i\s \t\h\e jS \d\a\y.');     // It is the 10th day (10&egrave;me jour du mois). $today = date(&quot;D M j G:i:s T Y&quot;);                 // Sat Mar 10 17:16:18 MST 2001 $today = date('H:m:s \m \e\s\t\ \l\e\ \m\o\i\s'); // 17:03:18 m est le mois $today = date(&quot;H:i:s&quot;);                           // 17:16:18 $today = date(&quot;Y-m-d H:i:s&quot;);                     // 2001-03-10 17:16:18 (le format DATETIME de MySQL)
+&lt;?php  echo date('m/d/Y H:i:s', 1541843467);  ?&gt; 
+$time = '2021-03-31 23:59:00'; strtotime($time);
+$date = new DateTime(); echo $date-&gt;getTimestamp();
+ &lt;?php $date&nbsp;=&nbsp;new&nbsp;DateTime(); echo&nbsp;$date-&gt;format('U&nbsp;=&nbsp;Y-m-d&nbsp;H:i:s')&nbsp;.&nbsp;&quot;\n&quot;;  $date-&gt;setTimestamp(1171502725); echo&nbsp;$date-&gt;format('U&nbsp;=&nbsp;Y-m-d&nbsp;H:i:s')&nbsp;.&nbsp;&quot;\n&quot;; ?&gt;  
+// 1. create a date instance $date = new DateTime;  // 2. set the date using the setDate(year, month, date) method on the //    $date instance $date-&gt;setDate(1999,02,19);

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_wait_for_a_element_to_load_in_selenium__?
+from selenium import webdriver from selenium.webdriver.common.by import By from selenium.webdriver.support.ui import WebDriverWait from selenium.webdriver.support import expected_conditions as EC  driver = webdriver.Firefox() driver.get(&quot;http://somedomain/url_that_delays_loading&quot;) try:     element = WebDriverWait(driver, 10).until(       # Please Change These Down Below         EC.presence_of_element_located((By.AnyElementYouWant, &quot;ElementName&quot;))     ) finally:     driver.quit() 

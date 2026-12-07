@@ -1,0 +1,2 @@
+__code-examples__sql__sql_check_deadlock_query__?
+SELECT    xed.value('@timestamp', 'datetime2(3)') as CreationDate,    xed.query('.') AS XEvent FROM (    SELECT CAST([target_data] AS XML) AS TargetData    FROM sys.dm_xe_session_targets AS st       INNER JOIN sys.dm_xe_sessions AS s          ON s.address = st.event_session_address       WHERE s.name = N'system_health'          AND st.target_name = N'ring_buffer' ) AS Data CROSS APPLY TargetData.nodes('RingBufferTarget/event[@name=&quot;xml_deadlock_report&quot;]') AS XEventData (xed) ORDER BY CreationDate DESC

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__callbacks_in_jquery__?
+$(document).ready(function(){
+  $("button").click(function(){
+    //First paragraph hide slowly
+    $("p").hide("slow", function(){
+      //alert display after paragraph is hide
+      alert("The paragraph is now hidden");
+    });    
+  });

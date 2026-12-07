@@ -1,0 +1,4 @@
+__code-examples__python__python_find_second_occurrence_in_string__?
+# string replace() function perfectly solves this problem:  # string.replace(s, old, new[, maxreplace])  # Return a copy of string s with all occurrences of substring old replaced  # by new. If the optional argument maxreplace is given, the first maxreplace  # occurrences are replaced.  &gt;&gt;&gt; u'longlongTESTstringTEST'.replace('TEST', '?', 1) u'longlong?stringTEST'
+# find index of second occurence of substring in string idx = string.find(substring, string.find(substring) + 1) 
+#iterate through list for item in yourlist:     #if item is equal to a value     if item == 'value':         #store the item in a variable         yourvar = item         #break out of loop         break

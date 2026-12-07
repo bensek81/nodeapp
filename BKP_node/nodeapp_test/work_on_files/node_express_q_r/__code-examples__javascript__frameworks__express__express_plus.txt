@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__express__express_plus__?
+NodeJs
+
+import { Service , Router } from '@ulvimemmeedov/expressjsplus';
+
+Router.get("/",(request,response) => response.json("Hello Express.Js Plus"));
+
+Service.use(Router).listen(port,calback);        NodeJs 
+    import { Service , Router }  from '@ulvimemmeedov/expressjsplus';
+
+    Router.get("/",(request,response) => response.json("Hello Express.Js Plus"));
+
+    Service.use(Router).listen(port,calback);
+  
+    
+      

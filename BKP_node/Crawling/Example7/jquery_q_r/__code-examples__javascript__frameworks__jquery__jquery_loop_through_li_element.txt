@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_loop_through_li_element__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})

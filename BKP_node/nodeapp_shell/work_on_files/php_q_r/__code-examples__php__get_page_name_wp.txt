@@ -1,0 +1,2 @@
+__code-examples__php__get_page_name_wp__?
+$slug = basename(get_permalink()); //or $wp_query-&gt;queried_object-&gt;post_name

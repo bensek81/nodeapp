@@ -1,0 +1,2 @@
+__code-examples__java__android_check_if_app_is_running__?
+private fun isAppRunning() : Boolean {         val services = (getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager).runningAppProcesses         return services.firstOrNull{it.processName.equals(packageName,true)} != null     }

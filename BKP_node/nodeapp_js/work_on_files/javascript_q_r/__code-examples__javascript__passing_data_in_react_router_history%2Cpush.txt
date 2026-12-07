@@ -1,0 +1,6 @@
+__code-examples__javascript__passing_data_in_react_router_history%2Cpush__?
+this.props.history.push({   pathname: '/template',   search: '?query=abc',   state: { detail: response.data } }) 
+import { useHistory } from &quot;react-router-dom&quot;;  const FirstPage = props =&gt; {     let history = useHistory();      const someEventHandler = event =&gt; {        history.push({            pathname: '/secondpage',            search: '?query=abc',            state: { detail: 'some_value' }        });     };  };  export default FirstPage;  
+this.props.location.state.detail 
+&lt;Link to={{       pathname: '/template',       search: '?query=abc',       state: { detail: response.data }     }}&gt; My Link &lt;/Link&gt; 
+&lt;Link to={{  pathname: &quot;/register&quot;,  state: data_you_need_to_pass }}&gt; Register&lt;/Link&gt;

@@ -1,0 +1,3 @@
+__code-examples__java__remove_action_bar_android_studio__?
+// In your Styles.xml file, change: parent=&quot;Theme.AppCompat.Light.DarkActionBar&quot;   // to: parent=&quot;Theme.AppCompat.Light.NoActionBar&quot;
+    ActionBar actionBar=getSupportActionBar();     actionBar.hide();

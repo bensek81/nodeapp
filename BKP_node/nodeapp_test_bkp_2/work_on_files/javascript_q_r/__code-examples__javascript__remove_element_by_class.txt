@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_element_by_class__?
+function removeElementsByClass(className){     var elements = document.getElementsByClassName(className);     while(elements.length &gt; 0){         elements[0].parentNode.removeChild(elements[0]);     } }

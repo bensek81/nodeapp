@@ -1,0 +1,2 @@
+__code-examples__sql__can%27t_create_table_errno%3A_13_permission_denied_mysql__?
+#1-fix permission $ mysql -u root -p -e 'SHOW VARIABLES WHERE Variable_Name=&quot;datadir&quot;'  #output +---------------+-----------------------+ | Variable_name | Value                 | +---------------+-----------------------+ | datadir       | /var/lib/mysql/ | +---------------+-----------------------+   #2- Check owner of each file $ ls -lh /var/lib/mysql/   #3- Update to correct owner $ sudo chown -R db_admin:server_name /var/lib/mysql/* 

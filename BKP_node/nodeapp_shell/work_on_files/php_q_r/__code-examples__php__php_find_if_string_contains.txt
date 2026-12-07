@@ -1,0 +1,7 @@
+__code-examples__php__php_find_if_string_contains__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+if (strpos($string, 'substring') !== false) { 	// do stuff  }
+$mystring = 'abc'; $findme   = 'a'; $pos = strpos($mystring, $findme);
+// returns true if $needle is a substring of $haystack function contains($haystack, $needle){     return strpos($haystack, $needle) !== false; }
+$myString = 'Hello Bob how are you?'; if (strpos($myString, 'Bob') !== false) {     echo &quot;My string contains Bob&quot;; }
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;;  if (strpos($mystring, &quot;program.&quot;) !== false) {     echo(&quot;True&quot;); } ?&gt; 

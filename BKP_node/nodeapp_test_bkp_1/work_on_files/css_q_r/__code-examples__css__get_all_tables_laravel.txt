@@ -1,0 +1,3 @@
+__code-examples__css__get_all_tables_laravel__?
+$tables = DB::select('SHOW TABLES'); foreach($tables as $table) {       echo $table-&gt;Tables_in_db_name; } 
+DB::select('SHOW TABLES')

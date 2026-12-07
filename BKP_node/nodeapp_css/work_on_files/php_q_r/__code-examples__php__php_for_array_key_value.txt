@@ -1,0 +1,3 @@
+__code-examples__php__php_for_array_key_value__?
+&lt;?php $array = array(1=&gt;&quot;apple&quot;,2=&gt;&quot;Orange&quot;,3=&gt;&quot;Banana&quot;);  foreach($array as $key =&gt; $value){ 	echo &quot;The value for &quot; . $key . &quot; is &quot; . $value; } /*The value for 1 is apple The value for 2 is Orange The value for 3 is Banana  $array = [1 =&gt; &quot;apple&quot;, 2 =&gt; &quot;Orange&quot;, 3 =&gt; &quot;Banana&quot;         Is also valid ];*/   ?&gt;
+$arr = array( 	'key1' =&gt; 'val', 	'key2' =&gt; 'another', 	'another' =&gt; 'more stuff'  ); foreach ($arr as $key =&gt; $val){ 	//do stuff }  //or alt syntax foreach ($arr as $key =&gt; $val) :    //do stuff here as well endforeach; 

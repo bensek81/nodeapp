@@ -1,0 +1,5 @@
+__code-examples__java__specify_decimal_places_java__?
+DecimalFormat df = new DecimalFormat(); df.setMaximumFractionDigits(2); System.out.println(df.format(decimalNumber));
+d % 1 == 0 //THIS CHECKS IF VARIABLE D IS A WHOLE NUMBER
+double test = 12.15; DecimalFormat df = new DecimalFormat(&quot;#.0&quot;); System.out.println(df.format(test)); // Console: 12.2 // # - prints a digit if provided, nothing otherwise // . - indicates where to put the decimal seperator // 0 - prints a digit if provided, 0 otherwise
+total = (double) 100 / listMember.size(); DecimalFormat df = new DecimalFormat(&quot;#.##&quot;); String dx = df.format(total); total = Double.valueOf(dx);

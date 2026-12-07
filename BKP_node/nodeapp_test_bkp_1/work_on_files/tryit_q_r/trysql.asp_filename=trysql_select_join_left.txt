@@ -1,0 +1,8 @@
+trysql.asp?filename=trysql_select_join_left__?
+SELECT Customers.CustomerName, Orders.OrderID
+FROM Customers
+LEFT JOIN Orders
+ON Customers.CustomerID=Orders.CustomerID
+ORDER BY Customers.CustomerName;
+
+        

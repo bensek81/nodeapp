@@ -1,0 +1,4 @@
+__code-examples__php__php_limit_string_length__?
+$result = substr(&quot;Hello How are you&quot;, 0, 5); //first 5 chars &quot;Hello&quot;
+if (strlen($str) &gt; 10)    $str = substr($str, 0, 7) . '...';
+&lt;?php $name&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $string&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;

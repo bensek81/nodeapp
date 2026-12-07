@@ -1,0 +1,2 @@
+__code-examples__java__java_rgb_color_to_int__?
+//If your RGB values are in form of a float percentage between  //0 and 1 consider the following method:  public int getIntFromColor(float Red, float Green, float Blue){     int R = Math.round(255 * Red);     int G = Math.round(255 * Green);     int B = Math.round(255 * Blue);      R = (R &lt;&lt; 16) &amp; 0x00FF0000;     G = (G &lt;&lt; 8) &amp; 0x0000FF00;     B = B &amp; 0x000000FF;      return 0xFF000000 | R | G | B; }

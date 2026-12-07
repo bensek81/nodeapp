@@ -1,0 +1,3 @@
+__code-examples__sql__sql_server_date_format_yyyy-MM-ddThh%3Amm%3Ass__?
+select REPLACE(convert(varchar, getdate() , 20), ' ', 'T')  
+convert(varchar, [column_date], 20) --(date or datetime) to yyyy-MM-dd HH:mm:ss convert(varchar, [column_date], 23) --(date or datetime) to yyyy-MM-dd  --ref https://www.mssqltips.com/sqlservertip/1145/date-and-time-conversions-using-sql-server/

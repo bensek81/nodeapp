@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__first_letter_uppercase_in_jquery__?
+// Define function to capitalize the first letter of a string
+function capitalizeFirstLetter(string){
+  return string.charAt(0).toUpperCase() + string.slice(1);
+}
+
+// Calling function and display the result
+var str1 = 'hi there!';
+str1 = capitalizeFirstLetter(str1);
+document.write(str1); // Print: Hi there!__code-examples__javascript__frameworks__jquery__first_letter_uppercase_in_jquery__?
+$('#test').css('text-transform', 'capitalize');

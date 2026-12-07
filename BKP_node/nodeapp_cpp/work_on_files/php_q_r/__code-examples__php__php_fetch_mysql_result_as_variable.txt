@@ -1,0 +1,2 @@
+__code-examples__php__php_fetch_mysql_result_as_variable__?
+&lt;?php $result = mysql_query(&quot;SELECT id,email FROM people WHERE id = '42'&quot;); if (!$result) {     echo 'Could not run query: ' . mysql_error();     exit; } ?&gt;

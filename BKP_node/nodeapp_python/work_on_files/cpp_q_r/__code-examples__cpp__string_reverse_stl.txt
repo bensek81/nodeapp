@@ -1,0 +1,2 @@
+__code-examples__cpp__string_reverse_stl__?
+int main() {      string str = &quot;foobarbaz&quot;;     reverse(str.begin(), str.end());      cout &lt;&lt; str; // prints &quot;zabraboof&quot;     return 0;  } 

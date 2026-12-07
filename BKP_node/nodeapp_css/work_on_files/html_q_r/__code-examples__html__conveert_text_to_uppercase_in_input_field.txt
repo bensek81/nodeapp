@@ -1,0 +1,3 @@
+__code-examples__html__conveert_text_to_uppercase_in_input_field__?
+&lt;input type=&quot;text&quot; class=&quot;normal&quot;         name=&quot;Name&quot; size=&quot;20&quot; maxlength=&quot;20&quot;         style=&quot;text-transform:uppercase&quot; /&gt; 
+//for angular (input)=&quot;onInput($event)&quot;    onInput(event) {     event.target.value = event.target.value.toLocaleUpperCase(); }  //for HTML (onInput)=&quot;onInput($event)&quot;    onInput(event) {     event.target.value = event.target.value.toLocaleUpperCase(); }

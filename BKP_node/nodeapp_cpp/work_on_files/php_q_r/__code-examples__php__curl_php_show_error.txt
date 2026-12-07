@@ -1,0 +1,2 @@
+__code-examples__php__curl_php_show_error__?
+if(curl_exec($ch) === false) {     echo 'Curl error: ' . curl_error($ch); } else {     echo 'Operation completed without any errors'; }

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__reactjs_change_fill_color_.svg__?
+// https://stackoverflow.com/questions/54519654/how-do-i-add-color-to-my-svg-image-in-react
+
+import { ReactComponent as Logo } from './logo.svg';
+const App = () => (
+  <div>
+    {/* Logo is an actual React component */}
+    <Logo />
+  </div>
+);

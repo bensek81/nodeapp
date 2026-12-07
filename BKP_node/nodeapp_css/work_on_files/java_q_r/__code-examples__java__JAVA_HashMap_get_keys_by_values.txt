@@ -1,0 +1,2 @@
+__code-examples__java__JAVA_HashMap_get_keys_by_values__?
+    Map&lt;String, String&gt; map = new HashMap&lt;String, String&gt;();          map.put(&quot;abc&quot;, &quot;123&quot;);     map.put(&quot;xyz&quot;, &quot;456&quot;);          for(Entry&lt;String, String&gt; entry : map.entrySet()) {         if(entry.getValue().equalsIgnoreCase(&quot;456&quot;)) {             System.out.println(entry.getKey());         }     } 

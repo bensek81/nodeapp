@@ -1,0 +1,2 @@
+__code-examples__sql__regex_mongoose__?
+db.products.find( { description: { $regex: /string/, $options: 'si' } } ) db.products.find( { 'description.key': { $regex: /string/, $options: 'si' } } ) db.products.find({&quot;name&quot; : { $regex:&quot;Cola&quot;, $options:&quot;i&quot; }})

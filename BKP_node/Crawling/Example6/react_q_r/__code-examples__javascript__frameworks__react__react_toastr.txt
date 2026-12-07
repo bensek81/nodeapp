@@ -1,0 +1,64 @@
+__code-examples__javascript__frameworks__react__react_toastr__?
+// toast in react
+// create toast.js component
+
+import { toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+toast.configure()
+
+const options = {
+  autoClose: 2000,
+  className: '',
+  position: toast.POSITION.TOP_RIGHT,
+};
+
+export const toastSuccess = message => {
+  console.log("Hello0 success toast")
+  toast.success(message, options);
+}
+
+export const toastError = message => {
+  toast.error(message, options);
+}
+
+export const toastWarning = message => {
+  toast.warn(message, options);
+}
+
+export const toastInformation = message => {
+  toast.info(message, options);
+}
+
+export const toastDark = message => {
+  toast.dark(message, options);
+}
+
+export const toastDefault = message => {
+  toast(message, options);
+}
+
+// wherever in need that toast use like this 
+
+import { toastError, toastSuccess } from "./Toast";
+toastSuccess("User successfully registered");
+toastError("User is not created try again");
+__code-examples__javascript__frameworks__react__react_toastr__?
+import { ToastProvider } from 'react-toast-notifications';
+import { Snack } from '../snackbar';
+
+const App = () => (
+  <ToastProvider
+    autoDismiss
+    autoDismissTimeout={6000}
+    components={{ Toast: Snack }}
+    placement="bottom-center"
+	appearance: 'success',
+    autoDismiss: true,
+  >
+    ...
+  </ToastProvider>
+);
+__code-examples__javascript__frameworks__react__react_toastr__?
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/2.1.3/toastr.min.css">

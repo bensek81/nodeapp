@@ -1,0 +1,3 @@
+__code-examples__javascript__remove_extra_space_in_string_javascript__?
+const sentence = '    My string with a    lot   of Whitespace.  '.replace(/\s+/g, ' ').trim()  // 'My string with a lot of Whitespace.' 
+newString = string.replace(/\s+/g,' ').trim();

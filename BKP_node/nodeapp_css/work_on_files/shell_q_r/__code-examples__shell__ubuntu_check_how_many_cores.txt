@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_check_how_many_cores__?
+cat /proc/cpuinfo | grep processor | wc -l 

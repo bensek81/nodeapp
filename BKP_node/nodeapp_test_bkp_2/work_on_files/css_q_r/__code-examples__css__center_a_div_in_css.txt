@@ -1,0 +1,7 @@
+__code-examples__css__center_a_div_in_css__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.element {   position: absoloute;   margin: auto;   left: 0;   right: 0;   top: 0;   bottom: 0; }
+/* Centering an element without flexbox */ .parent-element {   position: relative; }  .child-element { 	position: absolute;   	left: 50%;   	top: 50%;   	transform: translate(-50%, -50%); }  /* Centering an element using flexbox */ .parent-element { 	display: flex;   	align-items: center;   	justify-content: center; }

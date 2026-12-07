@@ -1,0 +1,2 @@
+__code-examples__php__get_number_of_chars_ina__string_php__?
+$name = &quot;Per&uacute;&quot;; // With accent mark echo strlen($name); // Display 5, because &quot;&uacute;&quot; require 2 bytes.  $name = &quot;Peru&quot;; // Without accent mark echo strlen($name); // Display 4

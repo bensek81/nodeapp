@@ -1,0 +1,3 @@
+__code-examples__java__Index_through_2d_array__?
+int[][]x;//define for(int i=0;i&lt;x.length;i++){   for(int j=0;j&lt;x[i].length;j++){     //dp something with x[i][j]   } }
+int[][]x;//define for(int []y:x){   for(int a:y){     //do something with a   } }

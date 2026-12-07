@@ -1,0 +1,2 @@
+__code-examples__sql__create_a_table_with_an_id_in_mysql__?
+CREATE TABLE DemoT (     Personid int NOT NULL AUTO_INCREMENT,     LastName varchar(111) NOT NULL,     FirstName varchar(111),     Age int,     PRIMARY KEY (Personid) );

@@ -1,0 +1,2 @@
+__code-examples__shell__grep_2_matches_or__?
+Just use one of following forms with grep or egrep commands :) grep &quot;PATTERN1\|PATTERN2&quot; FILE grep -E &quot;PATTERN1|PATTERN2&quot; FILE grep -e PATTERN1 -e PATTERN2 FILE egrep &quot;PATTERN1|PATTERN2&quot; FILE

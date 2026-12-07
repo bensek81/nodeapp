@@ -1,0 +1,2 @@
+__code-examples__php__carbon_subdays__?
+$users = Users::where('status_id', 'active')            -&gt;where( 'created_at', '&gt;', Carbon::now()-&gt;subDays(30))            -&gt;get(); 

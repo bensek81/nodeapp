@@ -1,0 +1,7 @@
+__code-examples__php__laravel_route_pattern__?
+Route::pattern('id', '[0-9]+'); Route::get('user/{id}', function ($id) {     // Only executed if {id} is numeric... });
+Route::get('user/{id}', function ($id) {     return 'User '.$id; });
+# Using Request Route::get('user/{name}', function (Request $request) {     return $request-&gt;route('name'); });
+Route::get('user/profile', [UserProfileController::class, 'show'])-&gt;name('profile');
+Route::view('/welcome', 'welcome');  Route::view('/welcome', 'welcome', ['name' =&gt; 'Taylor']);
+Route::get('posts/{post}/comments/{comment}', function ($postId, $commentId) {     // });

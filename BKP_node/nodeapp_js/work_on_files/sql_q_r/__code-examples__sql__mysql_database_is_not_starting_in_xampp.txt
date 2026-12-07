@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_database_is_not_starting_in_xampp__?
+sudo service mysql stop sudo /opt/lampp/lampp restart 
+18   1 If you have MySQL already installed on your windows then go to services.msc file on your windows and right click the MySQL file and stop the service, now open your XAMPP and start MySQL. Now MySQL will start on the port 3306.

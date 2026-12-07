@@ -1,0 +1,7 @@
+__code-examples__css__css_first_element__?
+:first-child { 	//styles here }  :nth-child(1) { //the benefit of this is you can do it for 2nd, 3rd etc... 	//styles here  }
+:first-of-type { 	//styles here }  :first-child { 	//styles here }  :nth-child(1) { //the benefit of this is you can do it for 2nd, 3rd etc... 	//styles here  }
+p:first-child {   font-size: 1.5em; }
+p:first-of-type {   font-size: 1.25em; }
+#content div:first-child { /*css*/ }
+#content_id div.class_name:first-child { 	/*your style*/ }

@@ -1,0 +1,2 @@
+__code-examples__java__String_indexOf%28String_str_int_fromIndex%29_method_in_java__?
+import java.util.*; public class StringIndexOfMethodExample {    public static void main(String[] args)    {       String strInput = new String(&quot;hello world core java&quot;);       String strSub = new String(&quot;core&quot;);       System.out.print(&quot;Index found: &quot; );       System.out.println(strInput.indexOf(strSub, 3));    } }   

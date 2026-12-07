@@ -1,0 +1,3 @@
+__code-examples__python__how_to_encrypt_a_string_python__?
+from cryptography.fernet import Fernet message = &quot;my deep dark secret&quot;.encode()  f = Fernet(key) encrypted = f.encrypt(message) 
+def load_key():     &quot;&quot;&quot;     Loads the key named `secret.key` from the current directory.     &quot;&quot;&quot;     return open(&quot;secret.key&quot;, &quot;rb&quot;).read() 

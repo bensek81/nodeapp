@@ -1,0 +1,2 @@
+__code-examples__shell__remove_space_at_end_of_each_line_file__?
+Use either one of both next commands with sed 's/to_replace/replace/': sed 's/ *$//' file sed 's/[[:blank:]]*$//' file

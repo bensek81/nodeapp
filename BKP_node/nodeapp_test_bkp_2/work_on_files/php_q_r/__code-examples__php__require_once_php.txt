@@ -1,0 +1,5 @@
+__code-examples__php__require_once_php__?
+require_once('var.php');
+// Require_once is ignored if the required file has already been added by any of the include statements. &lt;?php  require_once 'require_oncefile.php'; ?&gt;
+define('__ROOT__', dirname(dirname(__FILE__))); require_once(__ROOT__.'whatever');
+define('__ROOT__', dirname(dirname(__FILE__))); //call define untill you get to the root directory require_once (__ROOT__.&quot;/Path/To/File.php&quot;); //append __ROOT__ to the string

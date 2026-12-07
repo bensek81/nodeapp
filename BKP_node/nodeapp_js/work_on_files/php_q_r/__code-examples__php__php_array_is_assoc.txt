@@ -1,0 +1,2 @@
+__code-examples__php__php_array_is_assoc__?
+function isAssoc(array $arr) {     if (array() === $arr) return false;     return array_keys($arr) !== range(0, count($arr) - 1); }  var_dump(isAssoc(['a', 'b', 'c'])); // false var_dump(isAssoc([&quot;0&quot; =&gt; 'a', &quot;1&quot; =&gt; 'b', &quot;2&quot; =&gt; 'c'])); // false var_dump(isAssoc([&quot;1&quot; =&gt; 'a', &quot;0&quot; =&gt; 'b', &quot;2&quot; =&gt; 'c'])); // true var_dump(isAssoc([&quot;a&quot; =&gt; 'a', &quot;b&quot; =&gt; 'b', &quot;c&quot; =&gt; 'c'])); // true 

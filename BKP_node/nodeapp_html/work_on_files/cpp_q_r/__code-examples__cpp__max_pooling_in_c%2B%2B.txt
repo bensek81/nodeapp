@@ -1,0 +1,2 @@
+__code-examples__cpp__max_pooling_in_c%2B%2B__?
+for (size_t y = 0; y &lt; out_height; ++y) {     for (size_t x = 0; x &lt; out_width; ++x) {         for (size_t i = 0; i &lt; pool_y; ++i) {             for (size_t j = 0; j &lt; pool_x; ++j) {                 for (size_t c = 0; c &lt; depth; ++c) {                     float value = in[y * pool_y + i][x * pool_x + j][c];                     out[y][x][c] = max(out[y][x][c], value);                 }             }         }     } } 

@@ -1,0 +1,2 @@
+__code-examples__php__phpexcel_set_font_color__?
+$this-&gt;PhpExcel-&gt;createSheet($page); $this-&gt;PhpExcel-&gt;setActiveSheetIndex($page); $sheet = $this-&gt;PhpExcel-&gt;getActiveSheet();  $sheet-&gt;getStyle(&quot;A8:C8&quot;)-&gt;getFont()-&gt;setBold(true) -&gt;setName('Arial') -&gt;setSize(14) -&gt;getColor() -&gt;setRGB('FFFFFF'); $sheet-&gt;getStyle(&quot;A8:C8&quot;)-&gt;getAlignment()-&gt;setHorizontal(PHPExcel_Style_Alignment::HORIZONTAL_CENTER); 

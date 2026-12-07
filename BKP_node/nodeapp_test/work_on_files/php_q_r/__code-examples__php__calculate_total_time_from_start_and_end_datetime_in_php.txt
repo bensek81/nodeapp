@@ -1,0 +1,2 @@
+__code-examples__php__calculate_total_time_from_start_and_end_datetime_in_php__?
+date1 = new DateTime('2006-04-12T12:30:00'); $date2 = new DateTime('2006-04-14T11:30:00');  $diff = $date2-&gt;diff($date1);  $hours = $diff-&gt;h; $hours = $hours + ($diff-&gt;days*24);  echo $hours;

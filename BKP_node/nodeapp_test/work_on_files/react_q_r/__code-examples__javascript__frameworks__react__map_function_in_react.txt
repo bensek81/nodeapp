@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__map_function_in_react__?
+function NameList() {
+	const names = ['Bruce', 'Clark', 'Diana']
+    return (
+    	<div>
+      {names.map(name => <h2>{name}</h2>)}
+      	</div>
+    )
+}__code-examples__javascript__frameworks__react__map_function_in_react__?
+{this.state.data.map((person) => <TableRow key = {shortid.generate()} data = {person} />)}

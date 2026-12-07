@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__how_to_pass_a_value_to_a_react_funtion_without_immediately_firing_it__?
+<button onClick={(e) => {
+     this.clickMe(e, someParameter)
+}}>Click Me!</button>

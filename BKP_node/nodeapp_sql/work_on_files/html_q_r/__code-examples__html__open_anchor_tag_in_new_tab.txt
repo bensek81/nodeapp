@@ -1,0 +1,7 @@
+__code-examples__html__open_anchor_tag_in_new_tab__?
+&lt;a href=&quot;https://www.google.com/&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;google.com&lt;/a&gt;  dont use just target=&quot;_blank&quot; without  rel=&quot;noopener noreferrer&quot;  It Makes Your Site Vulnerable to Phishing Attacks _________________________________________________________________ &lt;a href=&quot;#&quot; target=&quot;_blank&quot;&gt;By this you can open your document in new tab&lt;/a&gt; &lt;a href=&quot;#&quot; target=&quot;_self&quot;&gt; by this linked document in the same frame as it was clicked (this is default)&lt;/a&gt; &lt;a href=&quot;#&quot; target=&quot;_parent&quot;&gt;by this linked document in the parent frame&lt;/a&gt; &lt;a href=&quot;#&quot; target=&quot;_top&quot;&gt;Opens the linked document in the full body of the window&lt;/a&gt;
+&lt;a href=&quot;https://youtu.be/dQw4w9WgXcQ&quot; target=&quot;_blank&quot;&gt;Use _blank&lt;/a&gt;
+&lt;a target=&quot;_blank&quot; href=&quot;https://example.com&quot;&gt;Link text&lt;/a&gt;
+&lt;a href=&quot;thislink.com&quot; target=&quot;_blank&quot;&gt;My Link&lt;/a&gt;
+//Just add the target=&quot;_blank&quot; attribute in your anchor tag eg. &lt;a target=&quot;_blank&quot; href=&quot;https://www.somesite.com&quot;&gt;This is a link&lt;/a&gt;
+&lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;http://your_url_here.html&quot;&gt;Link&lt;/a&gt;

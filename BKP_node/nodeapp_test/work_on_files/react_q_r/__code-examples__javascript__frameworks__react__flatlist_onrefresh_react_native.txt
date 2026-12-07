@@ -1,0 +1,88 @@
+__code-examples__javascript__frameworks__react__flatlist_onrefresh_react_native__?
+const [isFetching, setIsFetching] = useState(false);
+
+const fetchData = () => {
+  dispatch(getAllTopicAction(userParamData));
+  setIsFetching(false);
+};
+
+const onRefresh = () => {
+  setIsFetching(true);
+  fetchData();
+};
+
+<FlatList
+  data={topics}
+  keyExtractor={(item) => item.id.toString()}
+  renderItem={renderItem}
+  onRefresh={onRefresh}
+  refreshing={isFetching}
+  progressViewOffset={100}
+  ListEmptyComponent={<Empty message="No data found." />}
+/>;
+__code-examples__javascript__frameworks__react__flatlist_onrefresh_react_native__?
+const [isFetching, setIsFetching] = useState(false);
+
+const fetchData = () => {
+  dispatch(getAllDataAction(userParamData));
+  setIsFetching(false);
+};
+
+const onRefresh = () => {
+  setIsFetching(true);
+  fetchData();
+};
+
+<FlatList
+  data={topics}
+  keyExtractor={(item) => item.id.toString()}
+  renderItem={renderItem}
+  onRefresh={onRefresh}
+  refreshing={isFetching}
+  progressViewOffset={100}
+  ListEmptyComponent={<Empty message="No data found." />}
+/>;
+__code-examples__javascript__frameworks__react__flatlist_onrefresh_react_native__?
+const [isFetching, setIsFetching] = useState(false);
+
+const fetchData = () => {
+  dispatch(getAllTopicAction(userParamData));
+  setIsFetching(false);
+};
+
+const onRefresh = () => {
+  setIsFetching(true);
+  fetchData();
+};
+
+<FlatList
+  data={topics}
+  keyExtractor={(item) => item.id.toString()}
+  renderItem={renderItem}
+  onRefresh={onRefresh}
+  refreshing={isFetching}
+  progressViewOffset={100}
+  ListEmptyComponent={<Empty message="No data found." />}
+/>;
+__code-examples__javascript__frameworks__react__flatlist_onrefresh_react_native__?
+const [isFetching, setIsFetching] = useState(false);
+
+const fetchData = () => {
+  dispatch(getAllDataAction(userParamData));
+  setIsFetching(false);
+};
+
+const onRefresh = () => {
+  setIsFetching(true);
+  fetchData();
+};
+
+<FlatList
+  data={topics}
+  keyExtractor={(item) => item.id.toString()}
+  renderItem={renderItem}
+  onRefresh={onRefresh}
+  refreshing={isFetching}
+  progressViewOffset={100}
+  ListEmptyComponent={<Empty message="No data found." />}
+/>;

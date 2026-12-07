@@ -1,0 +1,5 @@
+__code-examples__python__python_os_remove_file__?
+import os filePath = '/home/somedir/Documents/python/logs'  if os.path.exists(filePath):     os.remove(filePath) else:     print(&quot;Can not delete the file as it doesn't exists&quot;)
+import os import shutil  if os.path.exists(&quot;demofile.txt&quot;):   os.remove(&quot;demofile.txt&quot;) # one file at a time  os.rmdir(&quot;test_directory&quot;) # removes empty directory shutil.rmtree(&quot;test_directory&quot;) # removes not empty directory and its content 
+import os os.remove(&quot;filename.txt&quot;)
+import os os.system(f&quot;rm -rf {filename.txt}&quot;)

@@ -1,0 +1,2 @@
+__code-examples__cpp__what_is_the_associative_property_of_an_operator__?
+Left Associative means we evaluate our expression from left to right  Right Associative means we evaluate our expression from right to left  We know *, /, and % have same precedence, but as per associativity, answer may change:  For eg: We have expression: 4 * 8 / 2 % 5  Left associative:   (4 * 8) / 2 % 5 ==&gt; (32 / 2) % 5 ==&gt; 16 % 5 ==&gt; 1  Right associative:  4 * 8 /(2 % 5) ==&gt;  4 * ( 8 / 2) ==&gt; 4 * 4 ==&gt; 16

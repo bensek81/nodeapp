@@ -1,0 +1,4 @@
+__code-examples__php__laravel_foreach_loop_index__?
+@foreach ($items as  $item) {{ $loop-&gt;index }} @endforeach
+@foreach ($teams as $key =&gt; $team) {{ str_ordinal($key + 1) }} @endforeach 
+//If you are working with a collection you can do something like this: foreach($collection as $item) {     if($collection-&gt;last() == $item) {         // last iteration     } }  //If you are working with an array (it also works with collections) you can do this: foreach($array as $item) {     if(end($array) == $item) {         // last iteration     } }

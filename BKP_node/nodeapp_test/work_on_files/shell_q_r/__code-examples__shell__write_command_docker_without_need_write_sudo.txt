@@ -1,0 +1,3 @@
+__code-examples__shell__write_command_docker_without_need_write_sudo__?
+$ sudo groupadd docker $ sudo usermod -aG docker $USER $ newgrp docker 
+#for write command docker without need write sudo  #add all command in your terminal sudo groupadd docker sudo usermod -aG docker $USER newgrp docker 

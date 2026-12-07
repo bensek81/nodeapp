@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__jest_simulate_toggle_switch_react_native__?
+const Switch = wrapper.find('[testID="switch"]');
+
+Switch.simulate('valueChange');__code-examples__javascript__frameworks__react__jest_simulate_toggle_switch_react_native__?
+fireEvent(getByTestId('switch-element-id'), 'valueChange', true || false);__code-examples__javascript__frameworks__react__jest_simulate_toggle_switch_react_native__?
+const Switch = wrapper.find('[testID="switch"]');
+
+Switch.simulate('valueChange');__code-examples__javascript__frameworks__react__jest_simulate_toggle_switch_react_native__?
+fireEvent(getByTestId('switch-element-id'), 'valueChange', true || false);

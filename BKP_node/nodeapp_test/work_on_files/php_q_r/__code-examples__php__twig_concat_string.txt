@@ -1,0 +1,2 @@
+__code-examples__php__twig_concat_string__?
+{{ 'http://' ~ app.request.host }}  // To add a filter - like 'trans' - in the same tag use {{ ('http://' ~ app.request.host) | trans }}  // You can also use string interpolation, this does require double quoted strings: {{ &quot;http://#{app.request.host}&quot; }}

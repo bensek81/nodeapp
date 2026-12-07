@@ -1,0 +1,3 @@
+__code-examples__cpp__auto_in_cpp__?
+int foo = 0; auto bar = foo;  // the same as: int bar = foo;  // type of bar is the type of the value used to initialize it
+#include&lt;iostream&gt; #incllude&lt;vector&gt; using namespace std;  int main() { &nbsp; &nbsp;vector&lt;int&gt; vec(10); &nbsp; &nbsp; &nbsp; // Auto deduce type to be iterator of a vector of ints. &nbsp; &nbsp;for(auto it = vec.begin(); it != vec.end(); vec ++) &nbsp; &nbsp;{ &nbsp; &nbsp; &nbsp; cin &gt;&gt; *it; &nbsp; &nbsp;} &nbsp; &nbsp;return 0; }

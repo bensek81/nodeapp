@@ -1,0 +1,8 @@
+176
+
+Tue Oct 12 2021 10:53:50 GMT+0100 (GMT+01:00)
+
+ ORACLE RIGHT TWO DIGITS
+
+-- ORACLE SQL - Get the 2 digits at the right end of a string SELECT SUBSTR('TN0001234567890345',-2) FROM DUAL;
+

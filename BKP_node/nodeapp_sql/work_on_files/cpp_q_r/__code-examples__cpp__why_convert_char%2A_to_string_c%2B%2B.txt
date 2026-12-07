@@ -1,0 +1,4 @@
+__code-examples__cpp__why_convert_char%2A_to_string_c%2B%2B__?
+// example char sczName[] = {&quot;Jakes&quot;}; std::string strName = std::string(sczName);  /* SYNTAX #include &lt;string&gt; std::string(&lt;char-to-convert&gt;) */
+char *cStr = &quot;C++&quot;; std::string Str = std::string(cStr);
+#include &lt;iostream&gt; using namespace std;  int main() {   char c = 'l';   string str;   str.push_back(c); }

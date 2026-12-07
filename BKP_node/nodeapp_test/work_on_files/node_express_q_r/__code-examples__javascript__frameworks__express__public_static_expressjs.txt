@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__public_static_expressjs__?
+app.use('/', express.static('public'));//please read the expressjs docs
+//  https://expressjs.com/en/starter/static-files.htmlapp.use('/static', express.static(__dirname + '/public'));
+
+const path = require('path')
+app.use('/static', express.static(path.join(__dirname, 'public')))

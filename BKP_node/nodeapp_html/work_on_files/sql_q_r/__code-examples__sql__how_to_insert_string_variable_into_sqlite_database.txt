@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_insert_string_variable_into_sqlite_database__?
+def create_db():     with con:         cur = con.cursor()         cur.execute(&quot;DROP TABLE IF EXISTS Contacts&quot;)         cur.execute(&quot;CREATE TABLE Contacts (First Name TEXT, Last Name TEXT, Phone TEXT, Email TEXT);&quot;)         cur.execute(&quot;INSERT INTO Contacts VALUES (?, ?, ?, ?);&quot;, (firstname, lastname, phone, email))          ## call commit on the connection...         con.commit()

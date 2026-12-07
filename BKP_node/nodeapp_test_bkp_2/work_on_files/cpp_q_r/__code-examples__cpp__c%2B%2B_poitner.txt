@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_poitner__?
+// A pointer in c++ is a variable whose value is a memory address.   int main() {   	int x;      // 'regular' int   	int *y;     // 'pointer-to-an-int        x = 5;      // assign x some value which is an integer     y = &amp;x;     // use the address-of operator to get the address of x;                 // store that value as the value of y.  	return 0;  }

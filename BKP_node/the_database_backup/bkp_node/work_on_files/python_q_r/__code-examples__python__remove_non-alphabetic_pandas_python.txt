@@ -1,0 +1,2 @@
+__code-examples__python__remove_non-alphabetic_pandas_python__?
+import pandas as pd  ded = pd.DataFrame({'strings': ['a#bc1!', 'a(b$c']})  ded.strings.str.replace('[^a-zA-Z0-9]', '')

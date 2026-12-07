@@ -1,0 +1,2 @@
+__code-examples__python__python_urlencode_with_requests__?
+&gt;&gt;&gt; import requests &gt;&gt;&gt; requests.utils.quote('test+user@gmail.com') 'test%2Buser%40gmail.com' 

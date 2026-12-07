@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__placeholder_text_disappear_when_click_in_react__?
+placeholder="Search..."
+              onFocus={(e) => e.target.placeholder = ''}
+              onBlur={(e) => e.target.placeholder = 'Search...'}

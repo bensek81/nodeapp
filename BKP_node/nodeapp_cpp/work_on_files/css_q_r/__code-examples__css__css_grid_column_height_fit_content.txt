@@ -1,0 +1,2 @@
+__code-examples__css__css_grid_column_height_fit_content__?
+.grid-2 {   display: grid;   grid-template-columns: repeat(2, 1fr);   grid-auto-rows: minmax(min-content, max-content); }  /* ---OR--- */ .grid-3 {   display: grid;   grid-template-columns: 1fr 1fr 1fr;   grid-auto-rows: minmax(min-content, max-content); }

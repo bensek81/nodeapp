@@ -1,0 +1,7 @@
+__code-examples__javascript__combine_two_arrays_javascript__?
+let arr1 = [0, 1, 2]; let arr2 = [3, 5, 7]; let primes = arr1.concat(arr2);  // &gt; [0, 1, 2, 3, 5, 7]
+//for ES5 var array1 = [&quot;Rahul&quot;, &quot;Sachin&quot;]; var array2 = [&quot;Sehwag&quot;, &quot;Kohli&quot;];  var output = array1.concat(array2); console.log(output);  //for ES6, we use spread operators to concat arrays  var array1 = [&quot;Dravid&quot;, &quot;Tendulkar&quot;]; var array2 = [&quot;Virendra&quot;, &quot;Virat&quot;];  var output = [...array1, ...array2]; console.log(output); 
+// ES5 version use Array.concat: let array1 = [&quot;a&quot;, &quot;b&quot;] let array2 = [&quot;1&quot;, &quot;2&quot;] let combinedArray = array1.concat(array2); // combinedArray == [&quot;a&quot;, &quot;b&quot;, &quot;1&quot;, &quot;2&quot;]  // ES6 version use destructuring: let array1 = [&quot;a&quot;, &quot;b&quot;] let array2 = [&quot;1&quot;, &quot;2&quot;] let combinedArray = [...array1, ...array2] // combinedArray == [&quot;a&quot;, &quot;b&quot;, &quot;1&quot;, &quot;2&quot;]
+const array1 = [&quot;Vijendra&quot;,&quot;Singh&quot;]; const array2 = [&quot;Singh&quot;, &quot;Shakya&quot;]; const array3 = [...array1, ...array2];
+//ES6 const array3 = [...array1, ...array2];
+var array1 = [&quot;Vijendra&quot;, &quot;Singh&quot;]; var array2 = [&quot;Singh&quot;, &quot;Shakya&quot;];  console.log(array1.concat(array2));

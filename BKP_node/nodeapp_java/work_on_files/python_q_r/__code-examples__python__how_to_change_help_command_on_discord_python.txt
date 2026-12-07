@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_help_command_on_discord_python__?
+client = commands.Bot(command_prefix = '~', help_command=None)  @client.command() async def help(ctx):     await context.send('`Whatever`')

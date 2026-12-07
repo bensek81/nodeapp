@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_check_for_value_in_multiple_columns__?
+SELECT * FROM table WHERE 123 IN(col1, col2, col3, col4);

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_before_submit__?
+$('#myform').submit(function(event) {
+ 	event.preventDefault(); 			// Prevents the default submit
+  	// your code here (not asynchronous)
+	$(this).unbind('submit').submit(); 	// continue the submit unbind preventDefault
+})__code-examples__javascript__frameworks__jquery__jquery_before_submit__?
+$('#myform').submit(function() {
+  // your code here
+});

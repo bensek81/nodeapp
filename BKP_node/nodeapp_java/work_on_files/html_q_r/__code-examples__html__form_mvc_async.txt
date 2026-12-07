@@ -1,0 +1,2 @@
+__code-examples__html__form_mvc_async__?
+@using (Html.BeginForm(&quot;Something&quot;,&quot;Student&quot;,FormMethod.Post,new { id=&quot;studForm&quot;})) {     @Html.LabelFor(model =&gt; model.Thing)     @Html.EditorFor(model =&gt; model.Thing)     &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; }

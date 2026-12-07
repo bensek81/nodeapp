@@ -1,0 +1,4 @@
+__code-examples__shell__remove_stash_files_git__?
+# remove all stashed files at once: git stash clear # remove a single stashed state from the stash list git stash drop 'stash@{index}'
+git stash clear
+git stash drop stash@{index}   // here index will be shown after getting stash list.

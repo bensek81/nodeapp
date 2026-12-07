@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_option_if_not_exist__?
+var optionExists = ($('#columnsAvailable option[value=' + $(this).val() + ']').length > 0);
+
+if(!optionExists)
+{
+    $('#columnsAvailable').append("<option value='"+$(this).val()+"'>"+$(this).text()+"</option>");
+}

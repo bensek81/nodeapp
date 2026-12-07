@@ -1,0 +1,6 @@
+__code-examples__shell__remove_git_from_project__?
+rm -rf .git 
+/* Remove Git tracking from an entire folder/directory */  cd project-name // Navigate to the project directory rm -rf .git // Remove git tracking  
+rm -rf .git* 
+// On windows del /F /S /Q /A .git
+//Windows: del /F /S /Q /A .git  rmdir .git

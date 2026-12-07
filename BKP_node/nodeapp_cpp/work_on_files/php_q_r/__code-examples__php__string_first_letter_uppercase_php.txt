@@ -1,0 +1,4 @@
+__code-examples__php__string_first_letter_uppercase_php__?
+ &lt;?php $foo&nbsp;=&nbsp;'hello&nbsp;world!'; $foo&nbsp;=&nbsp;ucfirst($foo);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Hello&nbsp;world!  $bar&nbsp;=&nbsp;'HELLO&nbsp;WORLD!'; $bar&nbsp;=&nbsp;ucfirst($bar);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;HELLO&nbsp;WORLD! $bar&nbsp;=&nbsp;ucfirst(strtolower($bar));&nbsp;//&nbsp;Hello&nbsp;world! ?&gt;  
+ucwords(&quot;hello world&quot;); // Hello World ucfirst(&quot;hello world&quot;); // Hello world
+ucfirst(&quot;hello world!&quot;);

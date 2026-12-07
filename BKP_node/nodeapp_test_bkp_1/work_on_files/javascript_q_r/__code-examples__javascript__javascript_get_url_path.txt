@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_get_url_path__?
+var currentUrl = window.location.href;
+window.location.pathname
+var newURL = window.location.protocol + &quot;//&quot; + window.location.host + &quot;/&quot; + window.location.pathname + window.location.search
+var reg = /.+?\:\/\/.+?(\/.+?)(?:#|\?|$)/; var pathname = reg.exec( 'http://www.somedomain.com/account/search?filter=a#top' )[1]; 

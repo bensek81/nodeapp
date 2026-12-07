@@ -1,0 +1,4 @@
+__code-examples__php__write_in_a_file_using_php__?
+$myfile = fopen(&quot;newfile.txt&quot;, &quot;w&quot;) or die(&quot;Unable to open file!&quot;); fwrite($myfile, &quot;Content to write to file&quot;); fclose($myfile);
+$myFile = &quot;testFile.txt&quot;; $fh = fopen($myFile, 'w') or die(&quot;can't open file&quot;); $stringData = &quot;Bobby Bopper\n&quot;; fwrite($fh, $stringData); $stringData = &quot;Tracy Tanner\n&quot;; fwrite($fh, $stringData); fclose($fh); 
+&lt;?php $myfile = fopen(&quot;file_name.txt&quot;, &quot;w&quot;) or die(&quot;Unable to open file!&quot;); $txt = &quot;Hello world\n&quot;; fwrite($myfile, $txt); $txt = &quot; Php.\n&quot;; fwrite($myfile, $txt); fclose($myfile); ?&gt;

@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_display_numbers_as_binary__?
+#include &lt;bitset&gt; ...  char a = -58;     std::bitset&lt;8&gt; x(a); std::cout &lt;&lt; x &lt;&lt; '\n';  short c = -315; std::bitset&lt;16&gt; y(c); std::cout &lt;&lt; y &lt;&lt; '\n';
+#include &lt;iostream&gt; #include &lt;bitset&gt;  int main() {     int a = -58, b = a&gt;&gt;3, c = -315;      std::cout &lt;&lt; &quot;a = &quot; &lt;&lt; std::bitset&lt;8&gt;(a)  &lt;&lt; std::endl;     std::cout &lt;&lt; &quot;b = &quot; &lt;&lt; std::bitset&lt;8&gt;(b)  &lt;&lt; std::endl;     std::cout &lt;&lt; &quot;c = &quot; &lt;&lt; std::bitset&lt;16&gt;(c) &lt;&lt; std::endl; } 

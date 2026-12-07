@@ -1,0 +1,2 @@
+__code-examples__sql__sql_create_new_guid__?
+-- Creating a local variable with DECLARE/SET syntax.   DECLARE @myid uniqueidentifier   SET @myid = NEWID()   PRINT 'Value of @myid is: '+ CONVERT(varchar(255), @myid)   

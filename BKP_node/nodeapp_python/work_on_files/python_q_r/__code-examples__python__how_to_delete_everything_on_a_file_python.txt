@@ -1,0 +1,2 @@
+__code-examples__python__how_to_delete_everything_on_a_file_python__?
+f = open('file.txt', 'r+') f.truncate(0) # need '0' when using r+

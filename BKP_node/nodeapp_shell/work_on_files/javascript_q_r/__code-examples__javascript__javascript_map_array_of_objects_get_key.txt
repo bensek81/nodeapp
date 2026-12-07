@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_map_array_of_objects_get_key__?
+var foo = {   'alpha': 'puffin',   'beta': 'beagle' };  var keys = Object.keys(foo); console.log(keys) // ['alpha', 'beta']  // (or maybe some other order, keys are unordered).

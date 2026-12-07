@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__firestore_return_the_content_of_an_aarray_Nodejs__?
+admin.firestore().collection("User").doc(uid_player_1).collection("User Info").doc("UsernameToken").get().then(queryResult =>{
+
+ console.log(queryResult.data());
+
+});

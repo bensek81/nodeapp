@@ -1,0 +1,5 @@
+__code-examples__shell__find_out_which_procses_is_using_port_linux__?
+sudo lsof -i:22
+sudo lsof -i:&lt;port_number&gt;
+sudo ss -lptn 'sport = :80'
+$ sudo ss -lptn 'sport = :80' State   Local Address:Port  Peer Address:Port               LISTEN  127.0.0.1:80        *:*                users:((&quot;nginx&quot;,pid=125004,fd=12)) LISTEN  ::1:80              :::*               users:((&quot;nginx&quot;,pid=125004,fd=11)) 

@@ -1,0 +1,2 @@
+__code-examples__javascript__json_enum_string__?
+using Newtonsoft.Json; using Newtonsoft.Json.Converters;  [JsonConverter(typeof(StringEnumConverter))] public Gender Gender { get; set; }

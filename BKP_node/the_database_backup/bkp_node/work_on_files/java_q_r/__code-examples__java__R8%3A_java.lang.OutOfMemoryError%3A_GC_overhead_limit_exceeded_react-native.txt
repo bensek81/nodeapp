@@ -1,0 +1,3 @@
+__code-examples__java__R8%3A_java.lang.OutOfMemoryError%3A_GC_overhead_limit_exceeded_react-native__?
+Add this line to gradle properties file  org.gradle.jvmargs=-Xms128m -Xmx1024m -XX:+CMSClassUnloadingEnabled
+android { //snip //add this into your existing 'android' block  dexOptions {  javaMaxHeapSize &quot;4g&quot;  } //snip } 

@@ -1,0 +1,2 @@
+__code-examples__shell__arhlinux_python.h__?
+gcc $(pkg-config --cflags python3) testing.c -o testing

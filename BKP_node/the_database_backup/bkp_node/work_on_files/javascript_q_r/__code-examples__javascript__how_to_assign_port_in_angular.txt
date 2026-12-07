@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_assign_port_in_angular__?
+ng serve --port 4401     
+&quot;projects&quot;: {     &quot;my-cool-project&quot;: {         ... rest of project config omitted         &quot;architect&quot;: {             &quot;serve&quot;: {                 &quot;options&quot;: {                     &quot;port&quot;: 1337                 }             }         }     } } 

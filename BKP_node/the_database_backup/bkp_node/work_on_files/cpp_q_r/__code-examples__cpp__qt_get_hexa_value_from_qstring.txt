@@ -1,0 +1,2 @@
+__code-examples__cpp__qt_get_hexa_value_from_qstring__?
+const QString str = QLatin1String(&quot;AA110011&quot;); bool ok; const unsigned int parsedValue = str.toUInt(&amp;ok, 16); //16 because hex is base 16 if (!ok) {     //Parsing failed, handle error here }

@@ -1,0 +1,2 @@
+__code-examples__css__css_%3E_symbol__?
+The &lsquo;&gt;&rsquo; symbol is called the child selector. CSS rules will be applied to  elements which are direct children of the particular element.  Example The following code will target all the &lt;p&gt; tags which are immediate children of container  &lt;div&gt;.  div.container &gt; p {   border-bottom: 1px dashed black; }

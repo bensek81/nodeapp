@@ -1,0 +1,2 @@
+__code-examples__java__android_how_to_split_string__?
+String currentString = &quot;Fruit: they taste good&quot;; String[] separated = currentString.split(&quot;:&quot;); separated[0]; // this will contain &quot;Fruit&quot; separated[1]; // this will contain &quot; they taste good&quot;

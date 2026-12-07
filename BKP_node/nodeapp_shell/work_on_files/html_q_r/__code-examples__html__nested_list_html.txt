@@ -1,0 +1,3 @@
+__code-examples__html__nested_list_html__?
+&lt;!-- Creat a list inside list --&gt;  &lt;ul&gt;   &lt;li&gt;Coffee&lt;/li&gt;   &lt;li&gt;Tea     &lt;!-- nested list --&gt;     &lt;ul&gt;       &lt;li&gt;Black tea&lt;/li&gt;       &lt;li&gt;Green tea&lt;/li&gt;     &lt;/ul&gt;   &lt;/li&gt;   &lt;li&gt;Milk&lt;/li&gt; &lt;/ul&gt;  
+&lt;ul&gt;   &lt;!-- main item list --&gt;   &lt;li&gt;Coffee&lt;/li&gt;   &lt;li&gt;Tea     &lt;ul&gt;       &lt;!-- items nested under tea --&gt;       &lt;li&gt;Black tea&lt;/li&gt;       &lt;li&gt;Green tea&lt;/li&gt;     &lt;/ul&gt;   &lt;/li&gt;   &lt;li&gt;Milk&lt;/li&gt; &lt;/ul&gt;

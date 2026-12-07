@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_add_style__?
+//revising Ankur's answer //Syntax: $(selector).css({property-name:property-value});  //Example: $('.bodytext').css({'color':'red'});
+$('#element').css('display', 'block'); /* Single style */ $('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style */ 
+$(&quot;selector&quot;).css(&quot;property&quot;, &quot;value&quot;);  // Example: $(&quot;div&quot;).css(&quot;background-color&quot;, &quot;red&quot;);
+//Set one style attribute $('#element').css('display', 'block'); //Set multiple style attributes $('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style *
+$(&quot;.example&quot;).width(&quot;px&quot;);
+$('.ama').css('color','red'); 

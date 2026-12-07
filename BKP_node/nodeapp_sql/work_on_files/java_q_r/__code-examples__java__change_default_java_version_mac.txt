@@ -1,0 +1,4 @@
+__code-examples__java__change_default_java_version_mac__?
+/usr/libexec/java_home -V # Matching Java Virtual Machines (2): #    16.0.1, x86_64:     &quot;Java SE 16.0.1&quot; #    11.0.11.1, x86_64:  &quot;Amazon Corretto 11&quot; #    	 ^ #        | #     VERSION export JAVA_HOME=`/usr/libexec/java_home -v [VERSION]`
+nano ~/.zshrc  export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0) 
+/usr/libexec/java_home -V   export JAVA_HOME=`/usr/libexec/java_home -v 1.6.0_65-b14-462` //java 8

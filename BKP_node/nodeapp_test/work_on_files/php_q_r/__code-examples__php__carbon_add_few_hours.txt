@@ -1,0 +1,2 @@
+__code-examples__php__carbon_add_few_hours__?
+Carbon::now('UTC')-&gt;addHour($hours)-&gt;format('Y-m-d H:i:s')

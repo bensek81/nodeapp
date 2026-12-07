@@ -1,0 +1,2 @@
+__code-examples__css__change_order_columns_bootstrap__?
+&lt;div class=&quot;row&quot;&gt;     &lt;div class=&quot;col-md-3&quot;&gt;         sidebar     &lt;/div&gt;     &lt;div class=&quot;col-md-9 &quot;&gt;         main     &lt;/div&gt; &lt;/div&gt;  //  CSS  .row{    display: flex;     flex-flow: column-reverse;      }

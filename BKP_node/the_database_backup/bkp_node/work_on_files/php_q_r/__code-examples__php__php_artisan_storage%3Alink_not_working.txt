@@ -1,0 +1,2 @@
+__code-examples__php__php_artisan_storage%3Alink_not_working__?
+Route::get('/linkstorage', function () {     Artisan::call('storage:link'); }); 

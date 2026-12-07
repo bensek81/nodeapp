@@ -1,0 +1,2 @@
+__code-examples__cpp__user_inptu_in_cpp__?
+#include&lt;iostream&gt; int main(){ int input = 0; // you should aways store inptu in a variable or the inptu won't work  std::cout &lt;&lt; &quot;put the input/n&quot;  std::cin &gt;&gt; input;  std::cout &lt;&lt; &quot;input accepted it is&quot; &lt;&lt; input &lt;&lt; &quot;thankyou&quot;;    }

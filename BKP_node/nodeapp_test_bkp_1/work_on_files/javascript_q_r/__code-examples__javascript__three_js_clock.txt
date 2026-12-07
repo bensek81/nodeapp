@@ -1,0 +1,2 @@
+__code-examples__javascript__three_js_clock__?
+var clock = new THREE.Clock(); var speed = 2; //units a second var delta = 0;  render(); function render(){   requestAnimationFrame(render);    delta = clock.getDelta();   object.position.z += speed * delta;    renderer.render(scene, camera); }

@@ -1,0 +1,7 @@
+__code-examples__cpp__if_statement_C%2B%2B__?
+if (20 &gt; 18) {   cout &lt;&lt; &quot;20 is greater than 18&quot;; }
+   if( a == 10 ) {       cout &lt;&lt; &quot;Value of a is 10&quot; &lt;&lt; endl;    } else if( a == 20 ) {       // if else if condition is true       cout &lt;&lt; &quot;Value of a is 20&quot; &lt;&lt; endl;    } 
+if (condition) {     // block of code if condition is true } else {     // block of code if condition is false }
+#include&lt;iostream&gt; using namespace std;  int main() {     int grade;      cin &gt;&gt; grade;      if( grade &gt;= 60 )         cout &lt;&lt; &quot;You Pass!&quot; &lt;&lt; endl;     else         cout &lt;&lt; &quot;You Fail...&quot; &lt;&lt; endl;      return 0; } 
+// Program to check whether an integer is positive or negative // This program considers 0 as a positive number  #include &lt;iostream&gt; using namespace std;  int main() {      int number;      cout &lt;&lt; &quot;Enter an integer: &quot;;     cin &gt;&gt; number;     if (number &gt;= 0) {         cout &lt;&lt; &quot;You entered a positive integer: &quot; &lt;&lt; number &lt;&lt; endl;     }     else {         cout &lt;&lt; &quot;You entered a negative integer: &quot; &lt;&lt; number &lt;&lt; endl;     }     cout &lt;&lt; &quot;This line is always printed.&quot;;     return 0; }
+if (condition) { 	// block of code } else if (condition) { 	// block of code } else { 	// block of code }

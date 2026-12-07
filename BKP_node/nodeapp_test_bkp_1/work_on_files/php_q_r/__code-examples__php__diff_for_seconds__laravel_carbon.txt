@@ -1,0 +1,2 @@
+__code-examples__php__diff_for_seconds__laravel_carbon__?
+    echo $tz = Carbon::now('Australia/Perth');     $local='2017-04-11 12:39:50';     echo $emitted = Carbon::parse($local);     echo $diff = $tz-&gt;diffInSeconds($emitted);     

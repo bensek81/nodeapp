@@ -1,0 +1,2 @@
+__code-examples__html__vuejs_import_component__?
+&lt;template&gt;   &lt;your-component&gt;&lt;/your-component&gt; &lt;/template&gt;  &lt;script&gt;   import YourComponent from '../components/YourComponent.vue'      export default { 	components: {       YourComponent // &lt;=&gt; YourComponent: 'YourComponent'     }	   }; &lt;/script&gt;  &lt;!-- OR --&gt;  &lt;script&gt;   export default { 	components: {       YourComponent: () =&gt; import('your/component/path')     }   } &lt;/script&gt;

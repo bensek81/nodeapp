@@ -1,0 +1,2 @@
+__code-examples__cpp__stock_a_file_in_a_vector_cpp__?
+#include&lt;fstream&gt;  #include&lt;vector&gt;  using namespace std;  int main()  {  	ifstream file;  	string inputString;  	vector&lt;string&gt; data;  	file.open(&quot;/path/to/file&quot;);  	while(file&gt;&gt;inputString) //reads one string at a time  		data.push_back(inputString); //add it to data vector  	file.close();  }

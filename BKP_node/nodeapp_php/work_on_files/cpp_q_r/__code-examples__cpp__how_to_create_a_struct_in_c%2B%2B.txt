@@ -1,0 +1,7 @@
+__code-examples__cpp__how_to_create_a_struct_in_c%2B%2B__?
+struct Student {     string Nom;     int Surn;     int Age; };
+//Struct is a compound data type that contains different variables of different types. struct Student {     char stuName[30];     int stuRollNo;     int stuAge; }; 
+struct product {   int weight;   double price; } ;  product apple; product banana, melon;
+ #include &lt;bits/stdc++.h&gt; #include &lt;iostream&gt;  #define ll long long  using namespace std;  struct student{ 	int roll; 	string name; 	int age; 	 	void studentDetails(){ 		cout&lt;&lt;&quot;Name is &quot;&lt;&lt;name&lt;&lt;&quot; Age is &quot;&lt;&lt;age&lt;&lt;&quot; roll no is &quot;&lt;&lt;roll&lt;&lt;endl; 	} };   int main(){ 	 	student sumant; 	sumant.roll = 30; 	sumant.name = &quot;Sumant Tirkey&quot;; 	sumant.age = 18; 	 	sumant.studentDetails(); 	cout&lt;&lt;endl;      return 0; }
+struct Person {     char name[50];     int age;     float salary; };
+struct product {   int weight;   double price; } apple, banana, melon;

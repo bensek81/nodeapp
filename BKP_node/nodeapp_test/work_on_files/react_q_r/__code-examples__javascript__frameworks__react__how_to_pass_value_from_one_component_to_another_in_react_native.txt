@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__how_to_pass_value_from_one_component_to_another_in_react_native__?
+##### Inside ParentComponent.js
+
+import React from 'react'
+import ChildComponent from './ChildComponent';
+
+class ParentComponent extends React.Component {
+render(){
+    return(
+    <div>
+        <ChildComponent message="Data from first component"/>
+    </div>
+      );
+   }
+}
+
+export default ParentComponent;
+
+
+##### Inside ChildComponent.js
+
+import React from 'react';
+const ChildComponent = (props) => {
+    return(
+          <h2> {props.message} </h2>
+    );
+}
+export default ChildComponent;

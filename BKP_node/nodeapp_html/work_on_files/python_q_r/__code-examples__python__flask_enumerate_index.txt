@@ -1,0 +1,2 @@
+__code-examples__python__flask_enumerate_index__?
+&gt;&gt;&gt; from jinja2 import Template  &gt;&gt;&gt; t1 = &quot;&quot;&quot; ... {% for val in ['a', 'b', 'c'] %} ...     &lt;td&gt; ...         {{ loop.index0 }} {{ val }} ...     &lt;/td&gt; ... {% endfor %} ... &quot;&quot;&quot; &gt;&gt;&gt; Template(t1).render() 

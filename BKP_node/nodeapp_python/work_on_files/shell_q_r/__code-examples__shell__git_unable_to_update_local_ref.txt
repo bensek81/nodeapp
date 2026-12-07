@@ -1,0 +1,2 @@
+__code-examples__shell__git_unable_to_update_local_ref__?
+git gc --prune=now git remote prune origin rm .git/refs/remotes/origin/master git fetch git pull origin master

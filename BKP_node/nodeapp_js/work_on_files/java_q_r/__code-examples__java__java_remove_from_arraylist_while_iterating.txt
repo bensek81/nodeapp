@@ -1,0 +1,2 @@
+__code-examples__java__java_remove_from_arraylist_while_iterating__?
+ListIterator&lt;Book&gt; iter = books.listIterator(); while(iter.hasNext()){     if(iter.next().getIsbn().equals(isbn)){         iter.remove();     } }

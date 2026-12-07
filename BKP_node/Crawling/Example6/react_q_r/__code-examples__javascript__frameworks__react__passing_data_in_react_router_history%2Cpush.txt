@@ -1,0 +1,34 @@
+__code-examples__javascript__frameworks__react__passing_data_in_react_router_history%2Cpush__?
+this.props.history.push({
+  pathname: '/template',
+  search: '?query=abc',
+  state: { detail: response.data }
+})
+__code-examples__javascript__frameworks__react__passing_data_in_react_router_history%2Cpush__?
+import { useHistory } from "react-router-dom";
+
+const FirstPage = props => {
+    let history = useHistory();
+
+    const someEventHandler = event => {
+       history.push({
+           pathname: '/secondpage',
+           search: '?query=abc',
+           state: { detail: 'some_value' }
+       });
+    };
+
+};
+
+export default FirstPage;
+
+__code-examples__javascript__frameworks__react__passing_data_in_react_router_history%2Cpush__?
+this.props.location.state.detail
+__code-examples__javascript__frameworks__react__passing_data_in_react_router_history%2Cpush__?
+<Link to={{
+      pathname: '/template',
+      search: '?query=abc',
+      state: { detail: response.data }
+    }}> My Link </Link>
+__code-examples__javascript__frameworks__react__passing_data_in_react_router_history%2Cpush__?
+<Link to={{  pathname: "/register",  state: data_you_need_to_pass }}> Register</Link>

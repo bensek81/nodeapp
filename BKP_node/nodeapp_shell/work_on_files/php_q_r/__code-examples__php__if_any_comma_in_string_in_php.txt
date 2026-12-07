@@ -1,0 +1,2 @@
+__code-examples__php__if_any_comma_in_string_in_php__?
+php function strpos return position of string if it's not false or -1 then your string contain character.  $searchForValue = ','; $stringValue = '115,251';  if( strpos($stringValue, $searchForValue) !== false ) {      echo &quot;Found&quot;; }

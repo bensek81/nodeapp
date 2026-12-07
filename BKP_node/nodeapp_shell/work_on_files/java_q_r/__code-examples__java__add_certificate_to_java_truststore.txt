@@ -1,0 +1,2 @@
+__code-examples__java__add_certificate_to_java_truststore__?
+# Copy the certificate into the directory Java_home\Jre\Lib\Security # Change your directory to Java_home\Jre\Lib\Security&gt; # Import the certificate to a trust store.  keytool -import -alias ca -file somecert.cer -keystore cacerts -storepass changeit [Return]  Trust this certificate: [Yes] 

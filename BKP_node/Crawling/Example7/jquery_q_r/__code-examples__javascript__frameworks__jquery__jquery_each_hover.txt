@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__jquery_each_hover__?
+$('.picture').each(function(){
+    $('.picture').hover(function(){
+        $('.picture span').animate({
+            'padding-top' : '20px'
+        },'fast');
+    });
+
+    $('.picture').mouseout(function(){
+        $('.picture span').animate({
+            'padding-top' : '10px'
+        },'fast');
+    });
+});

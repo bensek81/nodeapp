@@ -1,0 +1,5 @@
+__code-examples__shell__xrandr_add_1366__?
+xrandr --newmode &quot;1366&quot; 75.61  1366 1406 1438 1574  768 771 777 800  -HSync +Vsync # if DP-2 not found, you can choose vga display in xrandr xrandr --addmode DP-2 1366 xrandr --output DP-2 --mode 1366 --rate 59.79 # refresh rate 59,79 Hz
+xrandr --newmode &quot;1366&quot; 75.61  1366 1406 1438 1574  768 771 777 800  -HSync +Vsync &amp;&amp; xrandr --addmode DP-2 1366 &amp;&amp; xrandr --output DP-2 --mode 1366 --rate 59.79
+xrandr --newmode &quot;1366&quot; 75.61  1366 1406 1438 1574  768 771 777 800  -HSync +Vsync &amp;&amp; xrandr --addmode DP-2 1366 &amp;&amp; xrandr --output DP-2 --mode 1366
+xrandr --newmode &quot;1366x768-0abc&quot; 75.61  1366 1406 1438 1574  768 771 777 800 -hsync -vsync &amp;&amp; xrandr --addmode DP-2 &quot;1366x768-0abc&quot; &amp;&amp; xrandr --output DP-2 --mode &quot;1366x768-0abc&quot; #OR xrandr --newmode &quot;1366x768-0abc&quot; 75.61  1366 1406 1438 1574  768 771 777 800 -hsync -vsync xrandr --addmode DP-2 &quot;1366x768-0abc&quot; xrandr --output DP-2 --mode &quot;1366x768-0abc&quot;

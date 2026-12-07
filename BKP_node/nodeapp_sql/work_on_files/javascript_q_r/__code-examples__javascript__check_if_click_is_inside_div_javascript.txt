@@ -1,0 +1,2 @@
+__code-examples__javascript__check_if_click_is_inside_div_javascript__?
+var container = document.getElementsByClassName('container')[0]; document.addEventListener('click', function( event ) {   if (container !== event.target &amp;&amp; !container.contains(event.target)) {         console.log('clicking outside the div');   } }); 

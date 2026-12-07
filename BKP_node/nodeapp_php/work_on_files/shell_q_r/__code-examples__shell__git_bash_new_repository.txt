@@ -1,0 +1,4 @@
+__code-examples__shell__git_bash_new_repository__?
+git init git add -A git commit -m 'Added my project' git remote add origin git@github.com:sammy/my-new-project.git git push -u -f origin master git clone url git fetch git push (to check)
+# New local repository git init git add . git commit -m &quot;Initial commit&quot;  # New remote repository git remote add origin git@github.com:username/new_repo #ssh # Now push git push -u origin master
+git init git add -A git commit -m 'Added my project' git remote add origin git@github.com:sammy/my-new-project.git git push -u -f origin master 

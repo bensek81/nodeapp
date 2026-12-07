@@ -1,0 +1,2 @@
+__code-examples__python__python3_return_a_list_of_indexes_of_a_specific_character_in_a_string__?
+string='mississippi' s='s' lst= [] for i in range(len(string)):     if (string[i] == s):         lst.append(i) print(lst) #result: [2, 3, 5, 6]

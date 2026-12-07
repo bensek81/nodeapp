@@ -1,0 +1,3 @@
+__code-examples__javascript__Required_a_safe_HTML%2C_got_a_ResourceURL__?
+  transform(url) {     return this.sanitizer.bypassSecurityTrustResourceUrl(url);   }
+use .bypassSecurityTrustHtml instead

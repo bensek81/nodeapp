@@ -1,0 +1,5 @@
+__code-examples__shell__Cannot_connect_to_the_Docker_daemon_at_tcp%3A%2F%2Flocalhost%3A2375._Is_the_docker_daemon_running%3F__?
+docker-machine env --shell cmd default 
+Add this to the bitbucket-pipeline.yaml file, on the right step: services:   - docker
+echo &quot;export DOCKER_HOST=tcp://localhost:2375&quot; &gt;&gt; ~/.bashrc &amp;&amp; source ~/.bashrc
+Nothing works!!! Just install Linux directly on your system

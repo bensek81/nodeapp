@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__how_to_compare_previous_value_with_current_in_jquery__?
+var previousText = null;
+function foo() {
+  var currentText = $(".showText").text();
+  if (previousText == currentText) {
+    $(".showText").html("same text");
+  }
+  previousText = currentText;
+}

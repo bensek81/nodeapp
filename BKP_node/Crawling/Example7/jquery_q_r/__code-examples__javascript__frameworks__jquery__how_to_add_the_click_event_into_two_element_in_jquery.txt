@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_add_the_click_event_into_two_element_in_jquery__?
+$('.class1, .class2').on('click', some_function);
+__code-examples__javascript__frameworks__jquery__how_to_add_the_click_event_into_two_element_in_jquery__?
+$('.class1').add('.class2').on('click', some_function);

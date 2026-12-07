@@ -1,0 +1,2 @@
+__code-examples__javascript__force_update_react_hooks__?
+const forceUpdate = React.useReducer(() =&gt; ({}), {})[1] as () =&gt; void 

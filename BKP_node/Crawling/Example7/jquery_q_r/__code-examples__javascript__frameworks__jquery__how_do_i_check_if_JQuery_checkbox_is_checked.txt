@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_do_i_check_if_JQuery_checkbox_is_checked__?
+$('#isAgeSelected').click(function() {
+    $("#txtAge").toggle(this.checked);
+});
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js">
+  </script>
+<input type="checkbox" id="isAgeSelected"/>
+<div id="txtAge" style="display:none">Age is something</div>

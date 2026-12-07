@@ -1,0 +1,4 @@
+__code-examples__python__how_to_get_distinct_value_in_a_column_dataframe_in_python__?
+df.column.unique()
+note:df is syour dataframe   print(df['emp_title'].isnull().sum())
+df.iloc[1:3, 5:7]

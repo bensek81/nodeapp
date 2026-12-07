@@ -1,0 +1,3 @@
+__code-examples__java__set_path_in_windows__?
+set path=C:\Program Files\Java\jdk1.6.0_23\bin 
+ FOR MAC:   1&ordm; - Open Finder  2&ordm; - Choose Go &gt; Go to folder  3&ordm; - Go to ~/Library/  4&ordm; - Look for hidden files: Cmd + Shift + . (dot)   5&ordm; - Depending on the shell you use, the file can be .bash_profile, or .bashrc, or .zshrc, ...  6&ordm; - Open that file in the text editor  7&ordm; - Add the new path like: export PATH=&quot;$PATH:&quot;User/new_path/...&quot;  8&ordm; - Test in your command line if it worked: echo $PATH  

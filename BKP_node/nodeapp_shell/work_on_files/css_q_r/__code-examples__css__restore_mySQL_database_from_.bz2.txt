@@ -1,0 +1,2 @@
+__code-examples__css__restore_mySQL_database_from_.bz2__?
+bunzip2 &lt; db_filename.sql.bz2 | mysql -u root -p target_db_name 

@@ -1,0 +1,2 @@
+__code-examples__sql__capitalize_1st_letter_in_sql_server__?
+mysql&gt; Select CONCAT(UPPER(SUBSTRING(name,1,1)),LOWER(SUBSTRING(name,2))) AS Name from emp_tbl; +----------------+ | Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | +----------------+ | Rahul singh &nbsp; &nbsp;| | Gaurav kumar &nbsp; | | Yashpal sharma | | Krishan kumar &nbsp;| | Kuldeep rai &nbsp; &nbsp;| | Munish nayak &nbsp; | +----------------+ 6 rows in set (0.00 sec)

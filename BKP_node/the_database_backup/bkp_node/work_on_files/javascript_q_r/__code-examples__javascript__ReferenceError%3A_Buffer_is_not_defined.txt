@@ -1,0 +1,2 @@
+__code-examples__javascript__ReferenceError%3A_Buffer_is_not_defined__?
+(window as any).global = window; // @ts-ignore window.Buffer = window.Buffer || require('buffer').Buffer;

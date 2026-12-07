@@ -1,0 +1,2 @@
+__code-examples__python__how_to_capture_an_image_with_web_cam_open_cv__?
+cam = cv2.VideoCapture(0)  image = cam.read()[1]  cv2.imshow(&quot;image&quot;, image)  cv2.waitKey(0) cv2.destroyAllWindows()

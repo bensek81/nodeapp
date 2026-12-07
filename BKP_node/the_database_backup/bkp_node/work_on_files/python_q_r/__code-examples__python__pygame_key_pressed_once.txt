@@ -1,0 +1,3 @@
+__code-examples__python__pygame_key_pressed_once__?
+import pygame events = pygame.event.get() for event in events:     if event.type == pygame.KEYDOWN:         if event.key == pygame.K_LEFT:             location -= 1         if event.key == pygame.K_RIGHT:             location += 1 
+# Outside loop pressed = False  # Inside loop if event.type == pygame.KEYDOWN: 	if event.key == pygame.K_a and not pressed: #K_a can be replaced by any key 		# Do something 		pressed = True 	elif event.key != pygame.K_a:     	pressed = False

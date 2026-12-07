@@ -1,0 +1,2 @@
+__code-examples__java__sum_of_arraylist_java_8__?
+int total = numbers.stream().mapToInt(i -&gt; i.intValue()).sum(); 		System.out.print(total);

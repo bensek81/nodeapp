@@ -1,0 +1,5 @@
+__code-examples__shell__zoom_download_ubuntu__?
+#For Ubuntu 14.04+ 64 Bit cd Downloads wget https://zoom.us/client/latest/zoom_amd64.deb sudo apt install ./zoom_amd64.deb #For Other Configs: #https://support.zoom.us/hc/en-us/articles/204206269-Installing-or-updating-Zoom-on-Linux
+sudo apt update sudo apt install snapd sudo snap install zoom-client
+#Installs zoom and all the required dependencies cd Downloads wget https://zoom.us/client/latest/zoom_amd64.deb sudo apt-get -f install ./zoom_amd64.deb
+sudo apt install ./zoom_amd64.deb

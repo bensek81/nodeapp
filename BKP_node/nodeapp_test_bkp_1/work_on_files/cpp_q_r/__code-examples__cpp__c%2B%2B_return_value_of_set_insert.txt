@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_return_value_of_set_insert__?
+set&lt;int&gt; st; auto p = st.insert(2); // p.first - iterator to the inserted element // p.second - true if 2 don't exists in the set otherwise false

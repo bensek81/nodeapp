@@ -1,0 +1,2 @@
+__code-examples__php__if_first_php__?
+$x = 1; $length = count($data);   foreach($data as $value){         echo&quot;             &lt;button class='btn&quot;;                 if($x === 1){                     echo &quot; first&quot;;                 }                 else if($x === $length){                     echo &quot; last&quot;;                  }                 $x++;         echo&quot;            '&gt;$value-&gt;services_name&lt;/button&gt;         &quot;;     }

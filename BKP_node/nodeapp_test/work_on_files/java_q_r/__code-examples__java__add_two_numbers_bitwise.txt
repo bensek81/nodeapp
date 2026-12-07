@@ -1,0 +1,2 @@
+__code-examples__java__add_two_numbers_bitwise__?
+public class Bitwise_Addition{     int add(int a, int b){         int c;     while(b!=0){         c=a&amp;b;         a=a^b;         b=c&lt;&lt;1;         }     return a;     } }

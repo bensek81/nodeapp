@@ -1,0 +1,3 @@
+__code-examples__python__simple_flask_hello_world__?
+#Save the file as app.py from flask import Flask app=Flask(__name__)  @app.route('/',methods=['GET','POST'])  def Home():   return &quot;Hello World&quot;  #Run on command Prompt following commands(Windows): #   &gt;&gt;cd Desktop/ #   &gt;&gt;cd FlaskFolder #   &gt;&gt;py -3 -m venv venv #   &gt;&gt;venv\Scripts\activate #   &gt;&gt;python app.py
+from flask import Flask  app = Flask(__name__)  @app.route(&quot;/&quot;) def hello_world():     return &quot;&lt;p&gt;Hello, World!&lt;/p&gt;&quot;  if __name__ == &quot;__main__&quot;: 	app.run(debug=True)

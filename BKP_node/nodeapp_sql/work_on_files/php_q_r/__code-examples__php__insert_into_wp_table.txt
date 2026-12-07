@@ -1,0 +1,2 @@
+__code-examples__php__insert_into_wp_table__?
+global $wpdb; $table = $wpdb-&gt;prefix.'you_table_name'; $data = array('column1' =&gt; 'data one', 'column2' =&gt; 123); $format = array('%s','%d'); $wpdb-&gt;insert($table,$data,$format); $my_id = $wpdb-&gt;insert_id; 

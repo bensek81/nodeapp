@@ -1,0 +1,2 @@
+__code-examples__javascript__slug_javascript_input__?
+function convertToSlug(Text) {     return Text         .toLowerCase()         .replace(/ /g,'-')         .replace(/[^\w-]+/g,'')         ; }

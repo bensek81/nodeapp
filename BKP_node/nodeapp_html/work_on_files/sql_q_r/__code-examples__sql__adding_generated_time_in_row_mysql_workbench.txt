@@ -1,0 +1,2 @@
+__code-examples__sql__adding_generated_time_in_row_mysql_workbench__?
+ALTER TABLE  MODIFY dt_created datetime DEFAULT CURRENT_TIMESTAMP  ALTER TABLE  MODIFY dt_modified datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP

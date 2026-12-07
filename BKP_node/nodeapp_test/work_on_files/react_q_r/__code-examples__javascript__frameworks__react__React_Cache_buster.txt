@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__React_Cache_buster__?
+if (caches) {
+  const names = await caches.keys();
+  await Promise.all(names.map(name => caches.delete(name)));
+}
+window.location.reload();

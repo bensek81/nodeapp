@@ -1,0 +1,2 @@
+__code-examples__python__pandas_convert_all_column_names_to_lowercase__?
+# rename Pandas columns to lower case df.columns= df.columns.str.lower() df.columns Index(['column1', 'column2', 'column3'], dtype='object') 

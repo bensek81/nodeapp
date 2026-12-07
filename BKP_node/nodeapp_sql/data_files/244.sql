@@ -1,0 +1,9 @@
+244
+
+Tue Oct 12 2021 10:53:57 GMT+0100 (GMT+01:00)
+
+ T-SQL / AZURE Reseed
+
+DBCC CHECKIDENT ('[TestTable]', RESEED, 0);
+GO
+

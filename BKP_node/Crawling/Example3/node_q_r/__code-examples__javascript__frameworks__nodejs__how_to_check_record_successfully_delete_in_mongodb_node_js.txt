@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__how_to_check_record_successfully_delete_in_mongodb_node_js__?
+Model.remove({ _id: req.body.id }, function(err) {
+    if (!err) {
+            message.type = 'notification!';
+    }
+    else {
+            message.type = 'error';
+    }
+});

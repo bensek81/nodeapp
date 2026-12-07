@@ -1,0 +1,4 @@
+__code-examples__sql__stuff_and_replace_in_sql__?
+##sql query with replace function #syntax UPDATE tableName SET  column_name = REPLACE(column_name, 'fromStringValue', 'toStringValue');  #Example  Update  tbl_employee Set designation = REPLACE(designation, 'SEO', 'Developer');
+UPDATE tableName  SET  fieldName = REPLACE(fieldName, 'fromStringValue', 'toStringValue');
+STUFF Function: This function is used to overwrite existing character or inserts a string into another string.   REPLACE function: This function is used  to replace the existing characters of all the occurrences.

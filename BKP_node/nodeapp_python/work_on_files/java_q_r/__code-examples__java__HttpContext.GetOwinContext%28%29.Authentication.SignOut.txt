@@ -1,0 +1,2 @@
+__code-examples__java__HttpContext.GetOwinContext%28%29.Authentication.SignOut__?
+Request.GetOwinContext().Authentication.SignOut();  Request.GetOwinContext().Authentication.SignOut(Microsoft.AspNet.Identity.DefaultAuthenticationTypes.ApplicationCookie);  HttpContext.Current.GetOwinContext().Authentication.SignOut(Microsoft.AspNet.Identity.DefaultAuthenticationTypes.ApplicationCookie); 

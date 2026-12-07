@@ -1,0 +1,3 @@
+__code-examples__php__how_to_use_plugin_shortcode_in_wordpress_template__?
+function create_shortcode(){     return &quot;&lt;h2&gt;Hello world !&lt;/h2&gt;&quot;; } add_shortcode('my_shortcode', 'create_shortcode'); // Use [my_shortcode]
+&lt;?php echo do_shortcode(&quot;[insert-your-shortcode-here]&quot;); ?&gt; 

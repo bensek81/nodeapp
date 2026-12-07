@@ -1,0 +1,2 @@
+__code-examples__java__int_cannot_be_dereferenced%3F%3F%3F__?
+Primitives (byte, char, short, int, long, float, double, boolean) are not  objects and do not have member variables or methods. They're just simple values. So you cannot do somePrimitive.something() . So in the above example, x is an  int, a primitive, and therefore cannot be dereferenced - meaning x.anything is  invalid syntax in Java.

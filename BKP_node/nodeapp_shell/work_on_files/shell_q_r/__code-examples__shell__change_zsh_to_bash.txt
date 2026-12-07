@@ -1,0 +1,5 @@
+__code-examples__shell__change_zsh_to_bash__?
+chsh -s $(which zsh)
+chsh -s /bin/bash
+chsh -s /bin/bash exec bash --login  
+exec bash

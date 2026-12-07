@@ -1,0 +1,2 @@
+__code-examples__sql__convert_multiple_columns_to_ROws_in_sql_server__?
+select *   from yourTable   unpivot (     Value     for NewCol in (Value1, Value2, Value3,Value4, Value5)   ) up 

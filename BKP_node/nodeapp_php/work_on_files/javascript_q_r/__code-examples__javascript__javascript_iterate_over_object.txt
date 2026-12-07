@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_iterate_over_object__?
+Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );
+// object to loop through let obj = { first: &quot;John&quot;, last: &quot;Doe&quot; };  // loop through object and log each key and value pair //ECMAScript 5 Object.keys(obj).forEach(function(key) {     console.log(key, obj[key]); });  //ECMAScript 6 for (const key of Object.keys(obj)) {     console.log(key, obj[key]); }  //ECMAScript 8 Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );  // OUTPUT /*    first John    last Doe */
+// Looping through arrays created from Object.keys const keys = Object.keys(fruits) for (const key of keys) {   console.log(key) }  // Results: // apple // orange // pear 
+var obj = { first: &quot;John&quot;, last: &quot;Doe&quot; };  Object.keys(obj).forEach(function(key) {     console.log(key, obj[key]); });
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+for (variable in object)   statement

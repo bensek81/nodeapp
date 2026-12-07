@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_program_that_inputs_time_in_seconds_and_converts_it_into_hh-mm-ss_format__?
+#include&lt;iostream&gt; using namespace std; int main() {  int t,h,m,s;  cout&lt;&lt;&quot;\t Changing Time Format &quot;&lt;&lt;endl;  cout&lt;&lt;&quot;\n&quot;;  cout&lt;&lt;&quot;Enter time (in Seconds) &quot;&lt;&lt;endl;  cin&gt;&gt;t;  h=t/3600;  t=t%3600;  m=t/60;  t=t%60;  s=t;  cout&lt;&lt;&quot;\n&quot;;  cout&lt;&lt;&quot;Time in HH:MM:SS is &quot;&lt;&lt;h&lt;&lt;&quot;:&quot;&lt;&lt;m&lt;&lt;&quot;:&quot;&lt;&lt;s&lt;&lt;endl; }

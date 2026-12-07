@@ -1,0 +1,5 @@
+__code-examples__shell__curl_headers__?
+# -i to include response headers in the output. # -H to specify a header # -X to specify the request method curl -i -H &quot;Accept: application/json&quot; -H &quot;Content-Type: application/json&quot; -X GET http://hostname/resource
+curl --header &quot;Host: example.com&quot; http://127.0.0.1/
+curl -H &quot;Accept-Charset: utf-8&quot; -H &quot;Content-Type: application/x-www-form-urlencoded&quot; http://www.some-domain.com 
+Just use '-ISs' flag options I:(only headers), sS:(silence and no errors)  curl www.example -ISs

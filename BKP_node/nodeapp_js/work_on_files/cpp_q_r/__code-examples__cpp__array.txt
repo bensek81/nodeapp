@@ -1,0 +1,11 @@
+__code-examples__cpp__array__?
+double prod(double #1,int #2){    double result= 1;    for(int i = 0;i&lt;length;i++){        result = result * array[i];    }    return result;}
+my_list = [-15, -26, 15, 1, 23, -64, 23, 76] new_list = []  while my_list:     min = my_list[0]       for x in my_list:          if x &lt; min:             min = x     new_list.append(min)     my_list.remove(min)      print(new_list)
+array 7 
+// An array in javascript is basicly a data structure set out like this: const MyArray = {&quot;Object1&quot;, &quot;Object2&quot;, &quot;Object3&quot;};
+// sorting an array of strings var names = [&quot;Adam&quot;, &quot;Jeffrey&quot;, &quot;Fabiano&quot;, &quot;Danil&quot;, &quot;Ben&quot;];  // returns the sorted array console.log(names.sort());  // modifies the array in place console.log(names);  var priceList = [1000, 50, 2, 7, 14]; priceList.sort();  // Number is converted to string and sorted console.log(priceList)
+int[] spam = new int[] { 1, 2, 3 }; Arrays.stream(spam)       .boxed()       .collect(Collectors.toList()); 
+&lt;!DOCTYPE html&gt; &lt;html&gt; &nbsp; &nbsp;&lt;body&gt; &nbsp; &nbsp; &nbsp; &lt;script&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;var str = [&quot;1818-15-3&quot;, &quot;1819-16-3&quot;]; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;var arr = str.split(&quot;:&quot;);  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;document.write(arr[1] + &quot;:&quot; + arr[2]); &nbsp; &nbsp; &nbsp;&lt;/script&gt; &nbsp; &nbsp;&lt;/body&gt; &lt;/html&gt;
+hellow world im here 
+// this is sumple array let array=[1,2,3,4]
+$ git config --global user.name &quot;Yad Sallivann&quot; $ git config --global user.email willdaba20@gmail.com

@@ -1,0 +1,7 @@
+__code-examples__java__how_to_print_array__?
+//print and create new line after System.out.println(&quot;text&quot;); System.out.println(String); //You can use any variable type, not just strings, although //they are the most common  //Print without creating a new line System.out.print(&quot;text&quot;); System.out.print(String);
+import java.util.Arrays;  class Scratch{     public static void main(String[] args){         int[] arr = new int[3];         System.out.println( Arrays.toString( arr ));       	//prints [0, 0, 0]     } }
+import java.util.Arrays;  public class Array {      public static void main(String[] args) {         int[] array = {1, 2, 3, 4, 5};          System.out.println(Arrays.toString(array));     } }
+String[] array = new String[] {&quot;John&quot;, &quot;Mary&quot;, &quot;Bob&quot;}; System.out.println(Arrays.toString(array)); // [John, Mary, Bob]
+System.out.println(Arrays.toString(array));
+var array = [1,2,3]  for(var i = 0; i &lt; array.length ; i++){     console.log(array[i]) }

@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_drop_chain_step__?
+BEGIN     DBMS_SCHEDULER.DROP_CHAIN_STEP(             CHAIN_NAME =&gt; 'chain_name',             STEP_NAME =&gt; 'step_name'         ); END;
+BEGIN   DBMS_SCHEDULER.DROP_CHAIN (chain_name =&gt; 'my_chain1', force =&gt; TRUE); END;

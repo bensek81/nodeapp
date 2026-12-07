@@ -1,0 +1,2 @@
+__code-examples__cpp__create_matrix_cpp__?
+typedef std::vector&lt;std::vector&lt;double&gt; &gt; Matrix; //with initialization Matrix matrix1 = { {0.1,1.1,.2},                  {.4,.5,.6},                   {.8,.9,.10}                 }; //just initiation (3x3) Matrix matrix2(3, std::vector&lt;double&gt;(3) );

@@ -1,0 +1,4 @@
+__code-examples__python__distance_formula_in_python__?
+import math. def calculateDistance(x1,y1,x2,y2): dist = math.sqrt((x2 - x1)**2 + (y2 - y1)**2) return dist. print calculateDistance(x1, y1, x2, y2)
+import math p1 = [4, 0] p2 = [6, 6] distance = math.sqrt( ((p1[0]-p2[0])**2)+((p1[1]-p2[1])**2) )  print(distance)
+from math import sqrt def main(): 	point1x, point1y = eval(input(&quot;Please enter coordinates of Point1 (use commas) &quot;)) 	point2x, point2y = eval(input(&quot;Please enter coordinates of Point2 (use commas)&quot;)) 	 	Distance = sqrt((point1x-point2x)**2 + (point1y-point2y)**2) 	print(&quot;The distance between this two points is&quot;, str(round(Distance, 4))+&quot; units&quot;)

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_allocate_and_free_dynamic_2d_array__?
+// allocate int** matrix = new int*[rowCount]; for(int i = 0; i &lt; rowCount; i++)     matrix[i] = new int[colCount];  // free for(int i = 0 ; i &lt; rowCount; i++)     delete[] matrix[i];	// delete array within matrix delete[] matrix;	// delete actual matrix

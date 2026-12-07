@@ -1,0 +1,7 @@
+__code-examples__css__hide_div__?
+// javascript &lt;script&gt; 	document.getElementById(&quot;id&quot;).style.display = &quot;none&quot;;  //hide 	document.getElementById(&quot;id&quot;).style.display = &quot;block&quot;; //show 	document.getElementById(&quot;id&quot;).style.display = &quot;&quot;; 	   //show &lt;/script&gt;  // html &lt;html&gt; 	&lt;div id=&quot;id&quot; style=&quot;display:none&quot;&gt;     &lt;div id=&quot;id&quot; style=&quot;display:block&quot;&gt; &lt;/html&gt;  // jquery &lt;script&gt; 	$(&quot;#id&quot;).hide();       	$(&quot;#id&quot;).show(); &lt;/script&gt; 
+//If you have jquery, you can use the following method: $(&quot;#mydiv&quot;).hide(); //hides div. $(&quot;#mydiv&quot;).show(); //shows div. //If you don't have jquery... //search up the following: html how to add jquery
+document.getElementById('elementName').hide();
+&lt;div id=&quot;main&quot;&gt;    &lt;p&gt; Hide/show this div &lt;/p&gt; &lt;/div&gt;  ('#main').hide(); //to hide  // 2nd way, by injecting css using jquery $(&quot;#main&quot;).css(&quot;display&quot;, &quot;none&quot;);
+document.getElementById(&quot;payment_period&quot;).style.display = &quot;none&quot;;
+&lt;div style='visibility:hidden; overflow:hidden; height:0; width:0;'&gt;     [content] &lt;/div&gt;

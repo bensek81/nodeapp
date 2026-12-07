@@ -1,0 +1,2 @@
+__code-examples__shell__awk_how_to_print_without_adding_spaces_between_fields__?
+# Short answer: # If you're getting unwanted spaces between the items you're printing  # with awk you probably need to remove commas between the items.  # Example of problem: awk '{print $1, &quot;some-text&quot;, $2}' file_to_parse # $1 and $2 are the  # first and second fields/columns of the the file_to_parse --&gt; field_1 some text field_2 # Output  # If you didn't want spaces, remove the commas: awk '{print $1 &quot;some-text&quot; $2}' file_to_parse --&gt; field_1some-textfield_2 # Output

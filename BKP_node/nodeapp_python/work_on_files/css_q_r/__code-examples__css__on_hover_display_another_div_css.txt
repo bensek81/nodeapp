@@ -1,0 +1,4 @@
+__code-examples__css__on_hover_display_another_div_css__?
+#a:hover + #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt;
+div {     display: none; }      a:hover + div {     display: block; }
+.showme {   display: none; }  .showhim:hover .showme {   display: block; }   &lt;div class=&quot;showhim&quot;&gt;HOVER ME   &lt;div class=&quot;showme&quot;&gt;hai&lt;/div&gt; &lt;/div&gt;

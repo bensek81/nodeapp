@@ -1,0 +1,2 @@
+__code-examples__java__int%5B%5D_array_to_Integer%5B%5D_array__?
+int[] primitiveArray = { 1, 2, 3, 4, 5 };   Integer[] boxedArray = Arrays.stream(primitiveArray) // IntStream   .boxed()                // Stream&lt;Integer&gt;   .toArray(Integer[]::new);  System.out.println(Arrays.toString(boxedArray));

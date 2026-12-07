@@ -1,0 +1,2 @@
+__code-examples__javascript__disable_scroll_jquery__?
+//This will completely disable scrolling: $('html, body').css({     overflow: 'hidden',     height: '100%' });  //To restore: $('html, body').css({     overflow: 'auto',     height: 'auto' }); 

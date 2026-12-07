@@ -1,0 +1,3 @@
+__code-examples__python__how_to_logout_in_django__?
+from django.contrib.auth import logout  def logout_view(request):     logout(request)     # Redirect to a success page.
+from django.contrib.auth import logout  def logout_view(request):     logout(request)     # Redirect to a success page. 

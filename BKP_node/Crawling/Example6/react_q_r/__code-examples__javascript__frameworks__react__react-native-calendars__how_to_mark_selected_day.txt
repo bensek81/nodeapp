@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react-native-calendars__how_to_mark_selected_day__?
+getSelectedDayEvents = date => {
+    let markedDates = {};
+    markedDates[date] = { selected: true, color: '#00B0BF', textColor: '#FFFFFF' };
+    let serviceDate = moment(date);
+    serviceDate = serviceDate.format("DD.MM.YYYY");
+    this.setState({
+        selectedDate: serviceDate,
+        markedDates: markedDates
+    });
+};

@@ -1,0 +1,2 @@
+__code-examples__css__wordpress_header_script_add__?
+/* INSIDE YOUR functions.php theme file -&gt; Add to header some code */ add_action('wp_head', 'your_function_name'); function your_function_name(){ ?&gt; PASTE HEADER CODE HERE &lt;?php };

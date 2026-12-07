@@ -1,0 +1,2 @@
+__code-examples__css__enqueing_another_css_file_in_shild__?
+wp_enqueue_style( 'slider', get_template_directory_uri() . '/css/slider.css',false,'1.1','all'); 

@@ -1,0 +1,6 @@
+__code-examples__shell__ubuntu_open_file_from_terminal__?
+xdg-open file-name  # xdg-open myPicture.png
+open ~/Desktop/filename.txt
+#for short files  cat filename.txt  #for longer files less filename.txt  #to edit files inside terminal open using vim or nano  #using vim vim filename.txt  #using nano nano filename.txt
+cat &lt;path/your_file&gt; 
+nautilus . #or nautilus /home/john/Downloads

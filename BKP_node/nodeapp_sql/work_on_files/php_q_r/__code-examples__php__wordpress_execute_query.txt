@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_execute_query__?
+global $wpdb;     $result = $wpdb-&gt;get_results( &quot;SELECT * FROM wp_usermeta WHERE meta_key = 'points' AND user_id = '1'&quot;); print_r($result);

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__empty_div_react__?
+//called a fragment, syntax is <> to open, </> to close
+class Columns extends React.Component {
+  render() {
+    return (
+      <>        //open fragment
+      <td>Hello</td>
+       <td>World</td>
+      </>           
+      //close fragment on line above
+    );
+  }
+}

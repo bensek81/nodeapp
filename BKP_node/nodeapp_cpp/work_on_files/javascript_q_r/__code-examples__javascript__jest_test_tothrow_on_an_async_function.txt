@@ -1,0 +1,2 @@
+__code-examples__javascript__jest_test_tothrow_on_an_async_function__?
+it('should test async errors', async () =&gt;  {             await expect(failingAsyncTest())     .rejects     .toThrow('I should fail'); }); 

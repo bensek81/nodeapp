@@ -1,0 +1,2 @@
+__code-examples__css__jquery_add_external_css_to_head__?
+$(&quot;&lt;link/&gt;&quot;, {    rel: &quot;stylesheet&quot;,    type: &quot;text/css&quot;,    href: &quot;/styles/yourcss.css&quot; }).appendTo(&quot;head&quot;);

@@ -1,0 +1,2 @@
+__code-examples__html__how_to_get_a_variable_from_php_to_javascript__?
+&lt;script type=&quot;text/javascript&quot;&gt; // boolean outputs &quot;&quot; if false, &quot;1&quot; if true var bool = &quot;&lt;?php echo $bool ?&gt;&quot;;   // numeric value, both with and without quotes var num = &lt;?php echo $num ?&gt;; // 7 var str_num = &quot;&lt;?php echo $num ?&gt;&quot;; // &quot;7&quot; (a string)  var str = &quot;&lt;?php echo $str ?&gt;&quot;; // &quot;A string here&quot; &lt;/script&gt;

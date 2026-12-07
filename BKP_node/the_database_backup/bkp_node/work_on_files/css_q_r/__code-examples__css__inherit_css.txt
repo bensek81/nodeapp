@@ -1,0 +1,3 @@
+__code-examples__css__inherit_css__?
+span {     color: blue; }  .extra span {     color: inherit; }
+.rounded_corners {   -moz-border-radius: 8px;   -webkit-border-radius: 8px;   border-radius: 8px; }  #header {   .rounded_corners; }  #footer {   .rounded_corners; }

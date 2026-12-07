@@ -1,0 +1,2 @@
+__code-examples__javascript__retrieve_object_array_value_based_on_key__?
+let arr = [     { name:&quot;string 1&quot;, value:&quot;this&quot;, other: &quot;that&quot; },     { name:&quot;string 2&quot;, value:&quot;this&quot;, other: &quot;that&quot; } ];  let obj = arr.find(o =&gt; o.name === 'string 1');  console.log(obj);

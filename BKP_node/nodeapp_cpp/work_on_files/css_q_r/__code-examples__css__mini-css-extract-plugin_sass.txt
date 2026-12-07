@@ -1,0 +1,3 @@
+__code-examples__css__mini-css-extract-plugin_sass__?
+//installation npm install --save-dev mini-css-extract-plugin  //configuration const MiniCssExtractPlugin = require('mini-css-extract-plugin');  module.exports = {   plugins: [new MiniCssExtractPlugin()],   module: {     rules: [       {         test: /\.css$/i,         use: [MiniCssExtractPlugin.loader, 'css-loader'],       },     ],   }, };
+npm install --save-dev mini-css-extract-plugin

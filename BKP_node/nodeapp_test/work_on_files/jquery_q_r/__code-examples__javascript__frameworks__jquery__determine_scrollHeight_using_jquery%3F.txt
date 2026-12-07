@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__determine_scrollHeight_using_jquery%3F__?
+$('#leave-reason-input').keyup(function() {
+        var height = $(this).scrollTop();
+        var initHeight = 5;
+    if(initHeight < height ) {
+          $(this).css({'height':'8rem'});
+    }
+})__code-examples__javascript__frameworks__jquery__determine_scrollHeight_using_jquery%3F__?
+$('#leave-reason-input').keyup(function() {
+        var height = $(this).scrollTop();
+        var initHeight = 5;
+    if(initHeight < height ) {
+          $(this).css({'height':'8rem'});
+    }
+})

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__usereducer_not_rerendering_react__?
+// React is sometimes very annoying so you have to
+// **CLONE THE ARRAY** before returning it to the dispatch
+
+// Use
+dispatch([...myArray]);
+
+// Not
+dispatch(myArray)

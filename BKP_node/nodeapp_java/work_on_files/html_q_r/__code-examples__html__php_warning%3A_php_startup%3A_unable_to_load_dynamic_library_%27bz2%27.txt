@@ -1,0 +1,4 @@
+__code-examples__html__php_warning%3A_php_startup%3A_unable_to_load_dynamic_library_%27bz2%27__?
+You just uncomment the extension_dir in php.ini
+extension_dir=&quot;C:\full\path\to\php\ext\dir&quot; 
+comment out this line by adding a semi-colon in front ;extension=apc.so 

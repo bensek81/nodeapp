@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__django_send_and_receive_image_data_to_react__?
+def save(self):
+        encodedString = base64.b64encode(self.item_image.file.read())
+        data = {"key": os.environ.get("IMG_BB"), "image": encodedString.decode("utf-8")}
+        uploadedImageInfo = requests.post("https://api.imgbb.com/1/upload", data=data)
+        jsonResponse = json.loads(uploadedImageInfo.text)
+        self.item_image_url = jsonResponse["data"]["display_url"]
+        super().save()
+__code-examples__javascript__frameworks__react__django_send_and_receive_image_data_to_react__?
+def save(self):
+        encodedString = base64.b64encode(self.item_image.file.read())
+        data = {"key": os.environ.get("IMG_BB"), "image": encodedString.decode("utf-8")}
+        uploadedImageInfo = requests.post("https://api.imgbb.com/1/upload", data=data)
+        jsonResponse = json.loads(uploadedImageInfo.text)
+        self.item_image_url = jsonResponse["data"]["display_url"]
+        super().save()
+__code-examples__javascript__frameworks__react__django_send_and_receive_image_data_to_react__?
+class ProductSerializer(serializers.ModelSerializer):
+  class Meta:
+    model = Product
+    fields= ('id', 'item_title', 'item_desc', 'item_price', 'item_image_url')
+__code-examples__javascript__frameworks__react__django_send_and_receive_image_data_to_react__?
+class Product(models.Model):
+  item_title= models.CharField(max_length=50)
+  item_desc=models.TextField()
+  item_price=models.IntegerField()
+  item_image=models.ImageField(upload_to='post_images',default='default.png')
+  item_image_url = models.TextField()

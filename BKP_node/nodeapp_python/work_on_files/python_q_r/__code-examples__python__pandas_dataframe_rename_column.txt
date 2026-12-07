@@ -1,0 +1,7 @@
+__code-examples__python__pandas_dataframe_rename_column__?
+df.rename(columns={'oldName1': 'newName1',                    'oldName2': 'newName2'},           inplace=True, errors='raise') # Make sure you set inplace to True if you want the change # to be applied to the dataframe
+# Basic syntax: # Assign column names to a Pandas dataframe: pandas_dataframe.columns = ['list', 'of', 'column', 'names'] # Note, the list of column names must equal the number of columns in the # 	dataframe and order matters  # Rename specific column names of a Pandas dataframe: pandas_dataframe.rename(columns={'column_name_to_change':'new_name'}) # Note, with this approach, you can specify just the names you want to # 	change and the order doesn't matter  # For rows, use &quot;index&quot;. E.g.: pandas_dataframe.index = ['list', 'of', 'row', 'names'] pandas_dataframe.rename(index={'row_name_to_change':'new_name'})
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;})
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;}, inplace=True)
+&gt;&gt;&gt; df = pd.DataFrame({&quot;A&quot;: [1, 2, 3], &quot;B&quot;: [4, 5, 6]}) &gt;&gt;&gt; df.rename(columns={&quot;A&quot;: &quot;a&quot;, &quot;B&quot;: &quot;c&quot;})    a  c 0  1  4 1  2  5 2  3  6 
+df = df.rename(columns={'oldName1': 'newName1', 'oldName2': 'newName2'}) # Or rename the existing DataFrame (rather than creating a copy)  df.rename(columns={'oldName1': 'newName1', 'oldName2': 'newName2'}, inplace=True) 

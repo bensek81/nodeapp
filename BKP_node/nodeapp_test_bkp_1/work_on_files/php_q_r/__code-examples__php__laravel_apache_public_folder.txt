@@ -1,0 +1,2 @@
+__code-examples__php__laravel_apache_public_folder__?
+//Laravel -&gt; Jump to /public by default //On the root file create an htaccess file with this data: RewriteEngine On RewriteCond %{REQUEST_URI} !^/public/ RewriteRule ^(.*)$ /public/$1 [L,QSA]

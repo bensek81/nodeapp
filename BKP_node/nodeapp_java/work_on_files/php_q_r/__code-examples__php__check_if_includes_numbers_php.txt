@@ -1,0 +1,4 @@
+__code-examples__php__check_if_includes_numbers_php__?
+$var_num = &quot;1&quot;; $var_str = &quot;Hello World&quot;;  var_dump( is_numeric($var_num), is_numeric($var_str) );  /*  Output -  bool(true)  bool(false) */
+if (preg_match('~[0-9]+~', $string)) {     echo 'string with numbers'; } 
+if (preg_match('/[A-Za-z]/', $myString) &amp;&amp; preg_match('/[0-9]/', $myString)) {     echo 'Contains at least one letter and one number'; }

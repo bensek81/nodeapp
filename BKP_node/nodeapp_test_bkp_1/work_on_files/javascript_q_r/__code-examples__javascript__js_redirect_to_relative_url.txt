@@ -1,0 +1,4 @@
+__code-examples__javascript__js_redirect_to_relative_url__?
+window.location.href = '/path'; //relative to domain
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+//To get just the relative path of a window location.  const RELATIVE_PATH = window.location.pathname; 

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_stop_screen_going_off_android_studio__?
+getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);  to disable keep screen on: getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);

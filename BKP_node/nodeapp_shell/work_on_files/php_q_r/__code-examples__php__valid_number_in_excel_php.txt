@@ -1,0 +1,2 @@
+__code-examples__php__valid_number_in_excel_php__?
+// $val['number'] =&gt; cell on excel   $start_y 						= intval($val[5]) == 0 ? date(&quot;Y&quot;) : $val[5]; $start_m						= intval($val[6]) == 0 ? date(&quot;m&quot;) : $val[6]; $start_d 						= intval($val[7]) == 0 ? date(&quot;d&quot;) : $val[7]; $end_y 							= intval($val[8]) == 0 ? date(&quot;Y&quot;) + 1 : $val[8]; $end_m							= intval($val[9]) == 0 ? date(&quot;m&quot;) : $val[9]; $end_d 							= intval($val[10]) == 0 ? date(&quot;d&quot;) : $val[10];

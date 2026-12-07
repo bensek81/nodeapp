@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__how_to_get_all_the_divs_in_page_in_node_js__?
+ // Get the element with id="myDIV" (a div), then get all elements inside div with class="example"
+var x = document.getElementById("myDIV").querySelectorAll(".example");  
+
+
+ // Set the background color of the first element with class="example" (index 0) in div
+
+ x[0].style.backgroundColor = "red";   

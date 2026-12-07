@@ -1,0 +1,2 @@
+__code-examples__cpp__print_all_subsets_of_a_string__?
+#include &lt;iostream&gt;  using namespace std; void solve(string s,string op) {     if(s.size()==0)     {         cout&lt;&lt;op&lt;&lt;endl;         return;     }     string op1=op;     string op2=op;     op2.push_back(s[0]);     s.erase(s.begin()+0);     solve(s,op1);     solve(s,op2); } int main() {     string s;     cin&gt;&gt;s;     string op=&quot;&quot;;     solve(s,op);     return 0; } 

@@ -1,0 +1,7 @@
+__code-examples__python__python_get_dir__?
+import os  path = os.getcwd()  print(path) # /Users/mbp/Documents/my-project/python-snippets/notebook  print(type(path)) # &lt;class 'str'&gt; 
+import os  dir_path = os.path.dirname(os.path.realpath(__file__))
+import os os.getcwd() 
+import os  #full path dir_path = os.path.dirname(os.path.realpath(__file__))  #current dir cwd = os.getcwd() 
+# print current working directory in python import os cwd = os.getcwd() print(cwd)
+import os print(os.path.abspath('')) 

@@ -1,0 +1,5 @@
+__code-examples__php__print_array_items_in_php__?
+&lt;?php $a = array ('a' =&gt; 'apple', 'b' =&gt; 'banana', 'c' =&gt; array ('x', 'y', 'z')); echo &quot;&lt;pre&gt;&quot;; print_r ($a); echo &quot;&lt;/pre&gt;&quot;; ?&gt;    Output:  Array (     [a] =&gt; apple     [b] =&gt; banana     [c] =&gt; Array         (             [0] =&gt; x             [1] =&gt; y             [2] =&gt; z         ) ) 
+// raw array output print_r($arr);  // the above well-formatted echo '&lt;pre&gt;'; print_r($array); echo '&lt;/pre&gt;';  // more details like datatype and length var_dump($arr);  // output that PHP understands var_export($arr);  // by foreach loop foreach($arr as $key=&gt;$value)   echo $key, '=&gt;', $value;	// $value must be convertible to string
+foreach($results['data'] as $result) { &nbsp; &nbsp; echo $result['type'], '&lt;br&gt;'; }
+&lt;?php $data = array('a'=&gt;'apple','b'=&gt;'banana','c'=&gt;'orange');?&gt; &lt;pre&gt;&lt;?php print_r($data); ?&gt;&lt;/pre&gt; 

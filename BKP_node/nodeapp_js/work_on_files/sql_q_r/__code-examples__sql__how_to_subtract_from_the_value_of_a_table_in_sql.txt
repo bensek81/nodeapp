@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_subtract_from_the_value_of_a_table_in_sql__?
+ UPDATE Inventory    SET Quantity = Quantity - 1  WHERE InventoryID = 2 

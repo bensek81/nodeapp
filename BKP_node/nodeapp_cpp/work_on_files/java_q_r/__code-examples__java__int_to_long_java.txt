@@ -1,0 +1,4 @@
+__code-examples__java__int_to_long_java__?
+Long l= new Long(i); //first way Long l2=Long.valueOf(i); //second way
+// auto-unboxing does not go from Long to int directly, so Integer i = (int) (long) theLong; 
+(long) intValue;

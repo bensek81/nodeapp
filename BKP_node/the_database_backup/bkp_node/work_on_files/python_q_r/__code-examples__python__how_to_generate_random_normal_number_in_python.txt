@@ -1,0 +1,2 @@
+__code-examples__python__how_to_generate_random_normal_number_in_python__?
+from scipy.stats import norm data = norm.rvs(loc=52, scale=4.5, size=100)

@@ -1,0 +1,3 @@
+__code-examples__html__eslint_ignore_v-html__?
+    &lt;!-- eslint-disable-next-line vue/no-v-html --&gt;     &lt;p class=&quot;post-excerpt&quot; v-html=&quot;post.excerpt || post.frontmatter.description || '' &quot; /&gt;
+module.exports = {   root: true,   env: {     browser: true,     node: true   },   parserOptions: {     parser: 'babel-eslint'   },   extends: [     '@nuxtjs',     'plugin:nuxt/recommended'   ],   // add your custom rules here   rules: {     'nuxt/no-cjs-in-config': 'off',     'vue/no-v-html': 0,     'no-console': 0   } } 

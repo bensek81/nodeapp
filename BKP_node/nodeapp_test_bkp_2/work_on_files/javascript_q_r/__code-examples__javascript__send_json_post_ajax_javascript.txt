@@ -1,0 +1,2 @@
+__code-examples__javascript__send_json_post_ajax_javascript__?
+$.ajax({     url: 'users.php',     dataType: 'json',     type: 'post',     contentType: 'application/json',     data: JSON.stringify( { &quot;first-name&quot;: $('#first-name').val(), &quot;last-name&quot;: $('#last-name').val() } ),     processData: false,     success: function( data, textStatus, jQxhr ){         $('#response pre').html( JSON.stringify( data ) );     },     error: function( jqXhr, textStatus, errorThrown ){         console.log( errorThrown );     } });

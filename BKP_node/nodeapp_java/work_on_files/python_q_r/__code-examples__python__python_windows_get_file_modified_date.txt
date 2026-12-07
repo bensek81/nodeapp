@@ -1,0 +1,2 @@
+__code-examples__python__python_windows_get_file_modified_date__?
+# note: test.txt can also be a file path import os.path, time print(&quot;Last modified: %s&quot; % time.ctime(os.path.getmtime(&quot;test.txt&quot;))) print(&quot;Created: %s&quot; % time.ctime(os.path.getctime(&quot;test.txt&quot;)))

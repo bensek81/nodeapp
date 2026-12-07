@@ -1,0 +1,2 @@
+__code-examples__java__string_buffer_in_java__?
+StringBuffer buffer = new StringBuffer(&quot;Harvard&quot;);  // mutable we modify object         buffer.append(&quot; School&quot;);  // append method we are calling from Buffer ** synchronized means slow          System.out.println(buffer); // Harvard School

@@ -1,0 +1,2 @@
+__code-examples__css__laravel_reference_css_in_public__?
+{{ URL::asset('js/scrollTo.js'); }} // Generates the path to public directory public/js/scrollTo.js  {{ URL::asset('css/css.css'); }}   // Generates the  path to public directory public/css/css.css 

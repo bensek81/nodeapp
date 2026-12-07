@@ -1,0 +1,2 @@
+__code-examples__javascript__send_file_discord.js__?
+message.channel.send(&quot;Testing message.&quot;, { files: [&quot;./images/headpat1.png&quot;] }); //pls like if this worked!  // The file variable has to be an array  // even if you want to send one file.  // But because it is an array you can send multiples files.   // For exemple: message.channel.send(&quot;Testing message.&quot;, {   files: [     &quot;./images/headpat1.png&quot;,     &quot;./images/headpat2.png&quot;   ] }); 

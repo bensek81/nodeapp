@@ -1,0 +1,2 @@
+__code-examples__php__php_array_equality__?
+$arraysAreEqual = ($a == $b); 	// TRUE if $a and $b have the same key/value pairs. $arraysAreEqual = ($a === $b); 	// TRUE if $a and $b have the same key/value pairs  								//		in the same order and of the same types. $arraysAreEqual = (array_diff($a, $b)==[] &amp;&amp; array_diff($a, $b) == []);

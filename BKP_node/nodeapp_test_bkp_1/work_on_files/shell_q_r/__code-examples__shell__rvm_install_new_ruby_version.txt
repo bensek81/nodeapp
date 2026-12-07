@@ -1,0 +1,3 @@
+__code-examples__shell__rvm_install_new_ruby_version__?
+$ ruby -v 						# Check ruby version  $ rvm install ruby-X.X.X        # Install specific ruby version $ rvm list						# List ruby versions $ rvm use ruby-X.X.X			# Choose a version to use $ rvm use ruby-X.X.X --default  # Set a version as default
+$ \curl https://raw.githubusercontent.com/rvm/rvm/master/binscripts/rvm-installer | bash -s stable

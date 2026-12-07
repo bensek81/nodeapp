@@ -1,0 +1,3 @@
+__code-examples__python__slugify_python__?
+# shell/bash pip install python-slugify # or  pip3 install python-slugify  # python from slugify import slugify
+from django.template.defaultfilters import slugify  # in the view maybe while saving the form... def savedata()     form = someform(request.POST or None)   	if form.is_valid():         new_post = form.save(commit=False) #for holding it before actually saving         # slugify returns elephant-is-big if passed slugify(&quot;elephant is big&quot;)         # and therefore a hyphened slug         new_post.slug = slugify(form.title)          new_post.save()  # model may look like this class SomeModel(models.Model):     title = models.Charfield()     slug = models.SlugField(unique=True)     ## other fields

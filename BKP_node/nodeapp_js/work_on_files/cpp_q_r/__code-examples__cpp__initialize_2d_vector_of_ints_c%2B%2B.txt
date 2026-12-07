@@ -1,0 +1,2 @@
+__code-examples__cpp__initialize_2d_vector_of_ints_c%2B%2B__?
+auto M = 4;	// num of rows auto N = 3; // num of cols in each row auto default_value = 1; // default value of all int elements std::vector&lt;std::vector&lt;int&gt;&gt; matrix(M, std::vector&lt;int&gt;(N, default_value));

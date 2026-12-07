@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__react_native_webview__?
+// How to make a simple webview app using React Native
+// Added a statusbar also
+// It's simple, Just pass the URL.
+// Change the App component and replace the following code on it.
+
+import React, {Component} from 'react';
+import {StatusBar} from 'react-native';
+import {WebView} from 'react-native-webview';
+
+class App extends Component {
+  render() {
+    return (
+      <>
+        <StatusBar
+          animated={true}
+          backgroundColor="#0fc7f0"
+          showHideTransition={true}
+        />
+        <WebView source={{uri: 'https://devsenv.com'}} />
+      </>
+    );
+  }
+}
+
+export default App;

@@ -1,0 +1,3 @@
+__code-examples__cpp__use_sleep_in_c_in_windows__?
+//sleep function provided by &lt;unistd.h&gt; #include &lt;stdio.h&gt; #include &lt;stdlib.h&gt; #include &lt;unistd.h&gt; &nbsp; int main(){    	printf(&quot;Sleeping for 5 seconds \n&quot;); 	sleep(5); 	printf(&quot;Wake up \n&quot;);   }
+#include &lt;Windows.h&gt;   int main() {     Sleep(500); }

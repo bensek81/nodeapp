@@ -1,0 +1,3 @@
+__code-examples__php__php_check_internet_connection__?
+$response = null; system(&quot;ping -c 1 google.com&quot;, $response); if($response == 0) {     // this means you are connected }
+function is_connected() {     $connected = @fsockopen(&quot;www.example.com&quot;, 80);                                          //website, port  (try 80 or 443)     if ($connected){         $is_conn = true; //action when connected         fclose($connected);     }else{         $is_conn = false; //action in connection failure     }     return $is_conn;  }

@@ -1,0 +1,3 @@
+__code-examples__javascript__javascrip_reverse_text__?
+function reverseString(s){      return s.split(&quot;&quot;).reverse().join(&quot;&quot;);  }  reverseString(&quot;Hello&quot;);//&quot;olleH&quot;
+//more compact way:  &quot;my example text&quot;.split(&quot;&quot;).reverse().join(&quot;&quot;);

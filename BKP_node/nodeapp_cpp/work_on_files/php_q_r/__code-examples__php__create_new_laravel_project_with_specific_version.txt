@@ -1,0 +1,4 @@
+__code-examples__php__create_new_laravel_project_with_specific_version__?
+composer create-project laravel/laravel=&quot;5.1.*&quot; appName
+composer create-project laravel/laravel=7.0 my-project-name --prefer-dist
+composer create-project laravel/laravel=4.1.27 your-project-name --prefer-dist

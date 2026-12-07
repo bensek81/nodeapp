@@ -1,0 +1,2 @@
+__code-examples__python__scikit_learn_dataset_into_pandas_dataframe__?
+def answer_one():      import numpy as np     import pandas as pd     from sklearn.datasets import load_breast_cancer      cancer = load_breast_cancer()          data = np.c_[cancer.data, cancer.target]     columns = np.append(cancer.feature_names, [&quot;target&quot;])     return pd.DataFrame(data, columns=columns)  answer_one()

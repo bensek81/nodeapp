@@ -1,0 +1,2 @@
+__code-examples__java__How_can_I_put_a_parameter_into_a_localized_string_in_Android%3F__?
+// I use this in my string resource.  &lt;string name=&quot;duration&quot;&gt;&lt;xliff:g id=&quot;minutes&quot; example=&quot;42&quot; &gt;%s&lt;/xliff:g&gt; mins &lt;xliff:g id=&quot;seconds&quot; example=&quot;28&quot; &gt;%s&lt;/xliff:g&gt; secs&lt;/string&gt; // Which prints xx mins yy secs when you call:  getString(R.string.duration, minutes, seconds); 

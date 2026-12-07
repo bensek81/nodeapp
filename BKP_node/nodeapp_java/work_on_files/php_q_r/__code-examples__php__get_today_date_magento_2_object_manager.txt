@@ -1,0 +1,2 @@
+__code-examples__php__get_today_date_magento_2_object_manager__?
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance(); $objDate = $objectManager-&gt;create('Magento\Framework\Stdlib\DateTime\DateTime'); $date = $objDate-&gt;gmtDate();

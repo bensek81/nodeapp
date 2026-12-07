@@ -1,0 +1,2 @@
+__code-examples__php__change_field_name_in_validation_laravel_8__?
+$this-&gt;validate([   'userid' =&gt;'required|min:3|max:100',   'username' =&gt;'required|min:3',   'password' =&gt;'required|max:15|confirmed', ], [], [   'userid' =&gt; 'User ID' ]);

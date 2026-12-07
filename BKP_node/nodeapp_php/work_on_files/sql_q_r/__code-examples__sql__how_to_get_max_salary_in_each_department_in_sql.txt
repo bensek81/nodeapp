@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_get_max_salary_in_each_department_in_sql__?
+SELECT MAX(SALARY) 'SECOND_MAX' FROM EMPLOYEES WHERE SALARY &lt;&gt; (SELECT MAX(SALARY) FROM EMPLOYEES);
+SELECT MAX(SALARY) FROM EMPLOYEES UNION SELECT MIN(SALARY) FROM EMPLOYEES;
+--Find out the name of top earner in each departments --Output has Name, Department name and max salary of the department  SELECT E.FIRST_NAME , D.DEPARTMENT_NAME, E.SALARY FROM EMPLOYEES E JOIN DEPARTMENTS D ON E.DEPARTMENT_ID = D.DEPARTMENT_ID WHERE SALARY IN(SELECT MAX(E.SALARY) FROM EMPLOYEES E JOIN DEPARTMENTS D ON E.DEPARTMENT_ID = D.DEPARTMENT_ID GROUP BY DEPARTMENT_NAME);
+SELECT firstname, MAX(salary) FROM department d LEFT OUTER JOIN employee e ON (d.department_id = e.department_id) GROUP BY department_id; 

@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_run_code_after_5_seconds__?
+$(document).ready(function() {   setTimeout(function() {     $(&quot;#signInButton&quot;).trigger('click');   }, 5000); });

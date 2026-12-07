@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_put_0_or_000_depending_IDCustomer_length_in_sql_server__?
+SELECT FORMAT(EmployeeID, '000000') FROM dbo.RequestItems WHERE ID=0 

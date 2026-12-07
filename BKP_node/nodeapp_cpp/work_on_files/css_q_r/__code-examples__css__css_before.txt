@@ -1,0 +1,7 @@
+__code-examples__css__css_before__?
+window.addEventListener(&quot;beforeunload&quot;, function(event) { ... }); window.onbeforeunload = function(event) { ... };
+The ::before and ::after pseudo-elements in CSS allows you to insert content onto a page without it needing to be in the HTML. While the end result is not actually in the DOM, it appears on the page as if it is, and would essentially be like this:  div::before {   content: &quot;before&quot;; } div::after {   content: &quot;after&quot;; } &lt;div&gt;   before   &lt;!-- Rest of stuff inside the div --&gt;   after &lt;/div&gt;  The only reasons to use one over the other are:  You want the generated content to come before the element content, positionally. The ::after content is also &ldquo;after&rdquo; in source-order, so it will position on top of ::before if stacked on top of each other naturally.
+.chart ul:after{   content: &quot;&quot;;   border:1px solid #f30; }
+p::before { &nbsp; content: &quot;Read this: &quot;; }
+/* for child  */  .custom_img:after {     content: &quot;&quot;;     background-color: #2359cf;     height: 400px;     width: 70%;     top: -15px;     right: -6px;     position: absolute;     z-index: 999; } 
+h2:before {      content: &quot;Read: &quot;; &lt;span class=&quot;Apple-converted-space&quot;&gt;    color: #F00;&lt;/span&gt; }

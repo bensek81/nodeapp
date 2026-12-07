@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_connect_to_database_command_line__?
+user@user-pc:~$ sudo -i -u postgres postgres@user-pc:~$ psql psql (9.3.5, server 9.3.6) Type &quot;help&quot; for help. 
+For Windows users using the SQL shell  \c DB_NAME USER_NAME HOST PORT  // to get the connection details such as your username, host and port simply use the &quot;\conninfo&quot; command  eg : \c test1 john_doe localhost 5432

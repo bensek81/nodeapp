@@ -1,0 +1,2 @@
+__code-examples__java__check_if_a_string_contains_a_charater_java__?
+ javaCopyimport java.util.*; import java.lang.*; import java.io.*;  public class Example1 {     public static void main(String[] args) {         String str = &quot;Character&quot;;         System.out.println(str.contains(&quot;h&quot;));         System.out.println(str.contains(&quot;Char&quot;));         System.out.println(str.contains(&quot;ac&quot;));         System.out.println(str.contains(&quot;v&quot;));         System.out.println(str.contains(&quot;vl&quot;));      } }   

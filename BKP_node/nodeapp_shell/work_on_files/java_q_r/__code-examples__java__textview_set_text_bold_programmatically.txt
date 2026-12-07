@@ -1,0 +1,2 @@
+__code-examples__java__textview_set_text_bold_programmatically__?
+textView.setTypeface(null, Typeface.BOLD_ITALIC); textView.setTypeface(null, Typeface.BOLD); textView.setTypeface(null, Typeface.ITALIC); textView.setTypeface(null, Typeface.NORMAL);  //To keep the previous typeface  textView.setTypeface(textView.getTypeface(), Typeface.BOLD_ITALIC)

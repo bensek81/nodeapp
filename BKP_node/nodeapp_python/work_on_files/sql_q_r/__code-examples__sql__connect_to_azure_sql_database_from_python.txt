@@ -1,0 +1,2 @@
+__code-examples__sql__connect_to_azure_sql_database_from_python__?
+import pyodbc server = '&lt;server&gt;.database.windows.net' database = '&lt;database&gt;' username = '&lt;username&gt;' password = '&lt;password&gt;'    driver= '{ODBC Driver 17 for SQL Server}'  with pyodbc.connect('DRIVER='+driver+';SERVER='+server+';PORT=1433;DATABASE='+database+';UID='+username+';PWD='+ password) as conn:     with conn.cursor() as cursor:     	# code...         # ex: cursor.execute(&quot;SELECT TOP 3 name, collation_name FROM sys.databases&quot;) 

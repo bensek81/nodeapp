@@ -1,0 +1,3 @@
+__code-examples__java__java_how_to_split_a_string_into_letters__?
+//Java program to show the use of Split method (Java 8 and above) public class SplitString{    public static void main(String[] args)    {     //Initialize the String which needs to be split     String str = &quot;Enlighter&quot;;          //Use the Split method and store the array of Strings returned in a String array.     String[] arr = str.split(&quot;&quot;);          //Printing the characters using for-each loop     for(String character : arr)       System.out.print(char);
+String s=&quot;abcd&quot;; char[] a=s.toCharArray();

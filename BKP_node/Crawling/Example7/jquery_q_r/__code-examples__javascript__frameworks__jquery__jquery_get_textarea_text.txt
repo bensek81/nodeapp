@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_textarea_text__?
+$('input#mybutton').click(function() {
+    var text = $('textarea#mytextarea').val();
+    //send to server and process response
+});__code-examples__javascript__frameworks__jquery__jquery_get_textarea_text__?
+$("textarea").val()__code-examples__javascript__frameworks__jquery__jquery_get_textarea_text__?
+var message = $('textarea#message').val();

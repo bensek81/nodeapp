@@ -1,0 +1,2 @@
+__code-examples__cpp__vector_remove_class__?
+carVec.erase(std::remove_if(carVec.begin(), carVec.end(), [&amp;id_to_delete](const Car&amp; ele)-&gt;bool             {                 return ele.getnewId() == id_to_delete;             }), carVec.end()); 

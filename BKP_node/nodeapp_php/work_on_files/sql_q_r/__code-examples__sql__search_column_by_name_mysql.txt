@@ -1,0 +1,2 @@
+__code-examples__sql__search_column_by_name_mysql__?
+select table_name, column_name  from information_schema.columns  where column_name like '%search_keyword%'; -- change search_keyword accordingly 

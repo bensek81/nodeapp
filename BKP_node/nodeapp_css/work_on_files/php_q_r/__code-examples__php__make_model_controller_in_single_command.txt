@@ -1,0 +1,2 @@
+__code-examples__php__make_model_controller_in_single_command__?
+# to make only Model Class php artisan make:model Customer  # to make resource controller php artisan make:controller CustomersController --resource  # make controller for already existing Model Class (binded to model) php artisan make:controller CustomersController --model=Customer  # to make  model, migration and controller all in one command php artisan make:model User -mcr # here m for migration, c for controller, r for resource methods in controller 

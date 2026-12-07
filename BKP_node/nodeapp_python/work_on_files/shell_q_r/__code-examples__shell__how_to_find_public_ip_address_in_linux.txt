@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_find_public_ip_address_in_linux__?
+$ wget -qO- http://ipecho.net/plain | xargs echo $ wget -qO - icanhazip.com  120.88.41.175 
+wget -qO- http://ipecho.net/plain | xargs echo

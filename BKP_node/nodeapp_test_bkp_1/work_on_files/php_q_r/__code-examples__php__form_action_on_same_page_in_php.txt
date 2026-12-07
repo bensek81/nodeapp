@@ -1,0 +1,2 @@
+__code-examples__php__form_action_on_same_page_in_php__?
+&lt;form action=&quot;&lt;php echo $_SERVER['php_shelf'] ?&gt;&quot; method=&quot;POST&quot;&gt;   &lt;--   Your inputs here   --!&gt;        &lt;/form&gt;     &lt;?php   if(isset($_POST['your input name']){   	$input = $_POST['input name'];   }      ?&gt;

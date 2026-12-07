@@ -1,0 +1,2 @@
+__code-examples__php__doctrine_orm_get_all__?
+$records = $em-&gt;getRepository(&quot;Entities\YourTargetEntity&quot;)-&gt;findAll();

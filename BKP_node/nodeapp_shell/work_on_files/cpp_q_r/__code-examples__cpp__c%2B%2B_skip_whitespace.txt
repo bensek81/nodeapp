@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_skip_whitespace__?
+// skipws flag example #include &lt;iostream&gt;     // std::cout, std::skipws, std::noskipws #include &lt;sstream&gt;      // std::istringstream  int main () {   char a, b, c;    std::istringstream iss (&quot;  123&quot;);   iss &gt;&gt; std::skipws &gt;&gt; a &gt;&gt; b &gt;&gt; c;   std::cout &lt;&lt; a &lt;&lt; b &lt;&lt; c &lt;&lt; '\n';    iss.seekg(0);   iss &gt;&gt; std::noskipws &gt;&gt; a &gt;&gt; b &gt;&gt; c;   std::cout &lt;&lt; a &lt;&lt; b &lt;&lt; c &lt;&lt; '\n';   return 0; }

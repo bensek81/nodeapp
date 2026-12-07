@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__how_to_detect_onend_reach_of_scrollview_in_react_native__?
+import React from 'react';
+import {ScrollView, Text} from 'react-native';
+
+const isCloseToBottom = ({layoutMeasurement, contentOffset, contentSize}) => {
+  const paddingToBottom = 20;
+  return layoutMeasurement.height + contentOffset.y >=
+    contentSize.height - paddingToBottom;
+};
+
+const MyCoolScrollViewComponent = ({enableSomeButton}) => (
+  <ScrollView
+    onScroll={({nativeEvent}) => {
+      if (isCloseToBottom(nativeEvent)) {
+        enableSomeButton();
+      }
+    }}
+    scrollEventThrottle={400}
+  >
+    <Text>Here is very long lorem ipsum or something...</Text>
+  </ScrollView>
+);
+
+export default MyCoolScrollViewComponent;
+__code-examples__javascript__frameworks__react__how_to_detect_onend_reach_of_scrollview_in_react_native__?
+import React from 'react';
+import {ScrollView, Text} from 'react-native';
+
+const isCloseToBottom = ({layoutMeasurement, contentOffset, contentSize}) => {
+  const paddingToBottom = 20;
+  return layoutMeasurement.height + contentOffset.y >=
+    contentSize.height - paddingToBottom;
+};
+
+const MyCoolScrollViewComponent = ({enableSomeButton}) => (
+  <ScrollView
+    onScroll={({nativeEvent}) => {
+      if (isCloseToBottom(nativeEvent)) {
+        enableSomeButton();
+      }
+    }}
+    scrollEventThrottle={400}
+  >
+    <Text>Here is very long lorem ipsum or something...</Text>
+  </ScrollView>
+);
+
+export default MyCoolScrollViewComponent;
+__code-examples__javascript__frameworks__react__how_to_detect_onend_reach_of_scrollview_in_react_native__?
+import React from 'react';
+import {ScrollView, Text} from 'react-native';
+
+const isCloseToBottom = ({layoutMeasurement, contentOffset, contentSize}) => {
+  const paddingToBottom = 20;
+  return layoutMeasurement.height + contentOffset.y >=
+    contentSize.height - paddingToBottom;
+};
+
+const MyCoolScrollViewComponent = ({enableSomeButton}) => (
+  <ScrollView
+    onScroll={({nativeEvent}) => {
+      if (isCloseToBottom(nativeEvent)) {
+        enableSomeButton();
+      }
+    }}
+    scrollEventThrottle={400}
+  >
+    <Text>Here is very long lorem ipsum or something...</Text>
+  </ScrollView>
+);
+
+export default MyCoolScrollViewComponent;

@@ -1,0 +1,4 @@
+__code-examples__java__ascii_in_java__?
+public class AsciiValue {      public static void main(String[] args) {          char ch = 'z';         int ascii = ch;         // You can also cast char to int         int castAscii = (int) ch;          System.out.println(&quot;The ASCII value of &quot; + ch + &quot; is: &quot; + ascii);         System.out.println(&quot;The ASCII value of &quot; + ch + &quot; is: &quot; + castAscii);     } }
+public class AsciiValue {      public static void main(String[] args) {          char ch = 'a';         int ascii = ch;         // You can also cast char to int         int castAscii = (int) ch;          System.out.println(&quot;The ASCII value of &quot; + ch + &quot; is: &quot; + ascii);         System.out.println(&quot;The ASCII value of &quot; + ch + &quot; is: &quot; + castAscii);     } }
+char a = 97+1; char b = 'a'+2; r = (char)(1+5)

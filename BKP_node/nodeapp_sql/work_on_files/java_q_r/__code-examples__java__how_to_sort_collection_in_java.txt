@@ -1,0 +1,2 @@
+__code-examples__java__how_to_sort_collection_in_java__?
+// Use Collections.sort() import java.util.*; ArrayList&lt;String&gt; al = new ArrayList&lt;String&gt;(); al.add(&quot;teach&quot;); al.add(&quot;sleep&quot;); al.add(&quot;geek&quot;); Collections.sort(al);//just pass any collection object reference System.out.println(al);//output :- [geek,sleep,teach]  or /* ArrayList&lt;Integer&gt; intal = new ArrayList&lt;Integer&gt;(); al.add(4); al.add(8); al.add(2); Collections.sort(intal); System.out.println(intal);//output :- [2,4,8] */

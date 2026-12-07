@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_activate_utf16_in_powershell__?
+$OutputEncoding = New-Object -typename System.Text.UTF8Encoding or  &gt;chcp 65001

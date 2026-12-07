@@ -1,0 +1,3 @@
+__code-examples__shell__delete_all_migrations_django__?
+### Source: https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html  # Delete migrations find . -path &quot;*/migrations/*.py&quot; -not -name &quot;__init__.py&quot; -delete find . -path &quot;*/migrations/*.pyc&quot;  -delete  # Drop database # (delete db.sqlite3 or see https://stackoverflow.com/questions/34576004/simple-way-to-reset-django-postgresql-database  # Create migrations and generate DB schema ./manage.py makemigrations ./manage.py migrate
+python3 manage.py rm -r name/migrations

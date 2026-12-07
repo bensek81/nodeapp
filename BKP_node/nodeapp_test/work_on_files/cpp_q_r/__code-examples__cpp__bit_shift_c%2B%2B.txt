@@ -1,0 +1,2 @@
+__code-examples__cpp__bit_shift_c%2B%2B__?
+int main() {     int val = 25;        //  011001 == 25     int lft = val &lt;&lt; 1;  // 0110010 == 50     int rht = val &gt;&gt; 1;  //   01100 == 12 }

@@ -1,0 +1,6 @@
+__code-examples__java__iterate_over_string_java__?
+String str = &quot;hello&quot;; for (char c : str.toCharArray())   //process c
+String scientistName = &quot;Isaac Newton&quot;;   for (int i = 0; i &lt; scientistName.length(); i++) {     System.out.print(scientistName.charAt(i) + &quot; &quot;); // I s a a c   N e w t o n }  //********************************************************* // you can cast a string into a char[] String str = &quot;strings are not primitive types!&quot;;    for (char ch : str.toCharArray()) {     	System.out.print(scientistName.charAt(i) + &quot; &quot;);     } }     
+String s = &quot;...stuff...&quot;;  for (int i = 0; i &lt; s.length(); i++){     char c = s.charAt(i);             //Process char }
+String s = &quot;...stuff...&quot;;  for (int i = 0; i &lt; s.length(); i++){     char c = s.charAt(i);             //Process char } 
+String s = &quot;Techie Delight&quot;;  // convert string to `char[]` array char[] chars = s.toCharArray();  // iterate over `char[]` array using enhanced for-loop for (char ch: chars) {     System.out.print(ch); }

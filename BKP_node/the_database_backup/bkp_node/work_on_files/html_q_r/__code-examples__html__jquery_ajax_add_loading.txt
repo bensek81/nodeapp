@@ -1,0 +1,2 @@
+__code-examples__html__jquery_ajax_add_loading__?
+var $loading = $('#loadingDiv').hide(); $(document)   .ajaxStart(function () {     $loading.show();   })   .ajaxStop(function () {     $loading.hide();   }); 

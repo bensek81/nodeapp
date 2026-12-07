@@ -1,0 +1,7 @@
+__code-examples__java__android_java_get_current_date__?
+Calendar c = Calendar.getInstance(); SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss&quot;); String strDate = sdf.format(c.getTime()); Log.d(&quot;Date&quot;,&quot;DATE : &quot; + strDate)
+import java.time.*; LocalDateTime datetime = LocalDateTime.now(); 
+import java.time.*; LocalDate date = LocalDate.now();
+String currentTime = new SimpleDateFormat(&quot;HH:mm:ss&quot;, Locale.getDefault()).format(new Date());
+String date = new SimpleDateFormat(&quot;yyyy-MM-dd&quot;, Locale.getDefault()).format(new Date());
+String currentDateTimeString = java.text.DateFormat.getDateTimeInstance().format(new Date());  // textView is the TextView view that should display it textView.setText(currentDateTimeString);

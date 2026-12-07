@@ -1,0 +1,2 @@
+__code-examples__php__php_create_from_format__?
+ &lt;?php $date&nbsp;=&nbsp;DateTime::createFromFormat('j-M-Y',&nbsp;'15-Feb-2009'); echo&nbsp;$date-&gt;format('Y-m-d'); ?&gt;  

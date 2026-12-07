@@ -1,0 +1,5 @@
+__code-examples__javascript__settimeout_es6__?
+setTimeout(function(){  	alert(&quot;Sup!&quot;);  }, 2000);//wait 2 seconds
+// set  	var timerid = setTimeout(() =&gt; { 	  console.log('hi :D '); 	}, 1000); // clear 	clearTimeout(timerid); // Syntax 	// set 	myVar = setTimeout(&quot;javascript function&quot;, milliseconds);     // clear 	clearTimeout(id_of_settimeout); / Rnadco.ir /
+doWork(callback) {     setTimeout(() =&gt; callback(this.name), 15);  }
+if (timerid) {   clearTimeout(timerid); }  timerid = setTimeout(() =&gt; {   this.reqMaq(obj['fkmaqid']) }, 2000);

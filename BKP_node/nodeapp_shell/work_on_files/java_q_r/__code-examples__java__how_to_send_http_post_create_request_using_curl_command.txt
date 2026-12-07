@@ -1,0 +1,5 @@
+__code-examples__java__how_to_send_http_post_create_request_using_curl_command__?
+$ curl -X POST -d @filename http://locahost:8080/weather
+$ curl --data &quot;param1=value1&para;m2=value2&quot; http://locahost:8080/weather
+$ curl --form &quot;fileupload=@filename.txt&quot; http://locahost:8080/weather
+curl --data &quot;param1=value1&quot; --data &quot;param2=value2&quot; https://example.com/resource.cgi 

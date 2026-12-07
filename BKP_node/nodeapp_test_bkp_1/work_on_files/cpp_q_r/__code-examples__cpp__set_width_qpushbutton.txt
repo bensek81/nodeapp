@@ -1,0 +1,2 @@
+__code-examples__cpp__set_width_qpushbutton__?
+//Use this:  QPushButton* const button = new QPushButton(QString(&quot;&lt;&quot;), this);  const QSize BUTTON_SIZE = QSize(22, 22); button-&gt;setMinimumSize(BUTTON_SIZE);  //or:  button-&gt;setSize(BUTTON_SIZE);  //or:  button-&gt;setMinimumSize(BUTTON_SIZE);  

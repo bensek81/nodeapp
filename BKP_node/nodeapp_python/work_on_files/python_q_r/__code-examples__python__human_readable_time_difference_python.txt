@@ -1,0 +1,2 @@
+__code-examples__python__human_readable_time_difference_python__?
+# pip install humanize import humanize  date = datetime(2021, 6, 2, 8, 15, 0) now = datetime.now()  humanize.precisedelta(date - now, minimum_unit=&quot;seconds&quot;, format=&quot;%d&quot;) # '9 hours, 28 minutes and 59 seconds'

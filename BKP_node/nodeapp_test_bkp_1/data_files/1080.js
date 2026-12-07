@@ -1,0 +1,30 @@
+1080
+
+Fri Oct 15 2021 11:21:41 GMT+0100 (GMT+01:00)
+
+js string split
+
+< !DOCTYPE html >
+    <
+    html >
+    <
+    body >
+
+    <
+    h2 > JavaScript String Methods < /h2> <
+    p > Display the first array element, after a string split: < /p>
+
+    <
+    p id = "demo" > < /p>
+
+    <
+    script >
+    let text = "a,b,c,d,e,f";
+const myArray = text.split(",");
+document.getElementById("demo").innerHTML = myArray[0]; <
+/script>
+
+<
+/body> <
+/html>
+

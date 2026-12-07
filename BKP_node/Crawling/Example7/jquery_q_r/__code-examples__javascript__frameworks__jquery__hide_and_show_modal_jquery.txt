@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__hide_and_show_modal_jquery__?
+$(document).ready(function(){
+        $(".btn").click(function(){
+            $("#myModal").modal('hide');
+        });
+});
+__code-examples__javascript__frameworks__jquery__hide_and_show_modal_jquery__?
+$('#myModal').modal('toggle');
+$('#myModal').modal('show');
+$('#myModal').modal('hide');

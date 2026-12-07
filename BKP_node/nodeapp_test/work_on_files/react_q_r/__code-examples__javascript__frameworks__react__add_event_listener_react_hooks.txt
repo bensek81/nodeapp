@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__add_event_listener_react_hooks__?
+import { useEffect } from "react"
+
+export default function useEvent(event, handler, passive = false) {
+  useEffect(() => {
+    // initiate the event handler
+    window.addEventListener(event, handler, passive)
+
+    // this will clean up the event every time the component is re-rendered
+    return function cleanup() {
+      window.removeEventListener(event, handler)
+    }
+  })
+}

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_native_listview_date_separator_site%3Astackoverflow.com__?
+          <FlatList
+            data={newsData}
+            renderItem={({ item, index }) => (
+              item.featured === null && this.renderNews(item)
+            )}
+            keyExtractor={item => item.id.toString()}
+            style={styles.container}
+            ItemSeparatorComponent={(index===0 || index === newsData.length - 1) ? null : this.renderSeparator}
+            ListHeaderComponent={this.renderFeaturedNews}
+          />

@@ -1,0 +1,3 @@
+__code-examples__php__max_execution_time_exceeded_php__?
+//place this before any script you want to calculate time $time_start = microtime(true);   //sample script for($i=0; $i&lt;1000; $i++){  //do anything }  $time_end = microtime(true); $execution_time = ($time_end - $time_start); echo '&lt;b&gt;Total Execution Time:&lt;/b&gt; '.($execution_time*1000).'Milliseconds'; 
+ini_set('max_execution_time', '300'); //300 seconds = 5 minutes

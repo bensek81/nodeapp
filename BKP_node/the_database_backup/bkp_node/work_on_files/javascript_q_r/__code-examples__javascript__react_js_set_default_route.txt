@@ -1,0 +1,2 @@
+__code-examples__javascript__react_js_set_default_route__?
+&lt;Router history={history}&gt;               &lt;div&gt;                 &lt;Route path=&quot;/&quot;&gt;                   &lt;Redirect to=&quot;/Campaign&quot;&gt;&lt;/Redirect&gt;                 &lt;/Route&gt;                 &lt;Route path=&quot;/Campaign&quot; component={CampaignLayout} /&gt;                 &lt;Route path=&quot;/Error&quot; component={Error500} /&gt;                 &lt;Route path=&quot;/success&quot; component={Success} /&gt;               &lt;/div&gt; &lt;/Router&gt;

@@ -1,0 +1,15 @@
+1362
+
+Tue Oct 12 2021 10:55:52 GMT+0100 (GMT+01:00)
+
+ how to get all table names in sql query
+
+BY LOVE SINGH
+SELECT
+  TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_TYPE = 'BASE TABLE'
+  AND TABLE_CATALOG = 'YOUR_Database_name'
+

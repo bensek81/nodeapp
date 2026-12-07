@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_minutes_in_date_in_java__?
+// Adding 10 mins using Date constructor. Calendar date = Calendar.getInstance(); System.out.println(&quot;Current Date and TIme : &quot; + date.getTime()); long timeInSecs = date.getTimeInMillis(); Date afterAdding10Mins = new Date(timeInSecs + (10 * 60 * 1000)); System.out.println(&quot;After adding 10 mins : &quot; + afterAdding10Mins);

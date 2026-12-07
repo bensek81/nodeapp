@@ -1,0 +1,7 @@
+__code-examples__java__string_reverse_in_java__?
+public class ReverseString {     public static void main(String[] args) {         String s1 = &quot;neelendra&quot;;         for(int i=s1.length()-1;i&gt;=0;i--)             {                 System.out.print(s1.charAt(i));             }     } }
+String rev = new StringBuilder(&quot;Your String&quot;).reverse().toString();
+String str = &quot;Hello&quot;; String reverse(String str){   StringBuilder sb = new StringBuilder();   sb.append(str);   sb.reverse();   return sb.toString(); }
+StringBuilder sb1 = new StringBuilder(&quot;Mahmut&quot;);         sb1.reverse();         System.out.println(sb1); // tumhaM
+// reverse string array in java using collections import java.util.ArrayList; import java.util.Collections; import java.util.List; public class ReverseStringArrayUsingCollections {    public static void main(String[] args)    {       // creating list of strings       List&lt;String&gt; li = new ArrayList&lt;String&gt;();       li.add(&quot;java&quot;);       li.add(&quot;core&quot;);       li.add(&quot;world&quot;);       li.add(&quot;hello&quot;);       System.out.println(&quot;Given list: &quot; + li);       Collections.reverse(li);       System.out.println(&quot;After using collections: &quot; + li);    } }
+1) String str = &quot;Hello&quot;; String result = &quot;&quot;;    for(int i = str.length()-1; i&gt;=0; i--){      result += str.charAt(i); // first solution, charAt method  //  result += str1.substring(i, i+1); // first solution,  substring method    }    System.out.println(result); }  

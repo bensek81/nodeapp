@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__how_to_detect_div_scroll_and_also_detect_scrolled_at_bottom_in_jquery_and_bootstrap__?
+// html (bootstrap used for quick design)
+
+
+<div class="row mx-auto">
+  <div class="col-4 border overflow-auto scrolling" id="one" style="height: 300px;">
+    <div class="min-vh-100 bg-danger scroll-body" data-fetch="{url}" >
+     <!- your data here -->
+    </div>
+  </div>  
+</div>
+
+
+// jquery code
+
+$(document).ready(function(){  
+	$(".scrolling, window").scroll(function(){    
+    	  var position = $(this).scrollTop();    
+        var bottom = $(this).children(".scroll-body").height() - $(this).height();  
+        if (position == bottom)
+        {
+          	// do something
+         	console.log(
+            	'position : ' + $(this).scrollTop() + '<br>' +
+            	'bottom : ' + ( $(this).children(".scroll-body").height() - $(this).height() )
+            );	
+        }
+	});  
+});

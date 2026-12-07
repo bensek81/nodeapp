@@ -1,0 +1,5 @@
+__code-examples__css__css_darken_color__?
+.myElement:hover {   filter: brightness(150%); }
+// Darker a color rgba(var(--color-variable), 0.5);
+  .your-css-class:hover {     background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25));   }
+There is &quot;opacity&quot; which will make the background shine through:  opacity: 0.5;(change the value according to your needs)

@@ -1,0 +1,5 @@
+__code-examples__shell__chmod_777__?
+chmod -R 777 directory
+find /opt/lampp/htdocs -type d -exec chmod 755 {} \; find /opt/lampp/htdocs -type f -exec chmod 644 {} \;
+chmod -R 777 your_directory_name 
+Setting 777 permissions to a file or directory  means that it will be readable, writable and executable by all users and may pose a huge security risk

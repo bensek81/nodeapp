@@ -1,0 +1,3 @@
+__code-examples__css__print_media_query_css__?
+@media print {   /* styling goes here */   .example {     display: none;   } }
+@media print {   /* All your print styles go here */  #header, #footer, #nav { display: none !important; }  }

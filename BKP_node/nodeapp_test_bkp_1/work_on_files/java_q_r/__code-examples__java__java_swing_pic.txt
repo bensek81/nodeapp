@@ -1,0 +1,2 @@
+__code-examples__java__java_swing_pic__?
+BufferedImage myPicture = ImageIO.read(new File(&quot;path-to-file&quot;)); JLabel picLabel = new JLabel(new ImageIcon(myPicture)); add(picLabel);

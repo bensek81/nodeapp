@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_to_array_with_key__?
+var obj = {};
+
+$.getJSON("displayjson.php",function (data) {
+    $.each(data.news, function (i, news) {
+        obj[news.title] = news.link;
+    });                      
+});
+
+// later:
+$.each(obj, function (index, value) {
+    alert( index + ' : ' + value );
+});

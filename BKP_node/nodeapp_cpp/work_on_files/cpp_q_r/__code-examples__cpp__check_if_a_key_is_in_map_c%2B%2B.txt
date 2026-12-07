@@ -1,0 +1,5 @@
+__code-examples__cpp__check_if_a_key_is_in_map_c%2B%2B__?
+if ( m.find(&quot;f&quot;) == m.end() ) {   // not found } else {   // found }
+#include&lt;map&gt;  int main(){    	map&lt;int,char&gt; m;   	   	char ch = '!';    	if (m.find(ch) != m.end()) { 		std::cout &lt;&lt; &quot;Key found&quot;; 	} else { 		std::cout &lt;&lt; &quot;Key not found&quot;; 	}    	return 0; }
+if ( m.find(&quot;f&quot;) == m.end() ) {   // not found } else {   // found } 
+#include &lt;iostream&gt; #include &lt;unordered_map&gt; #include &lt;algorithm&gt; &nbsp; int main() { &nbsp;&nbsp;&nbsp;&nbsp;std::unordered_map&lt;char,int&gt; m; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;std::string s(&quot;abcba&quot;); &nbsp;&nbsp;&nbsp;&nbsp;std::for_each(s.begin(), s.end(), [&amp;m](char &amp;c) { m[c]++; }); &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;char ch = 's'; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;if (m.find(ch) != m.end()) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;std::cout &lt;&lt; &quot;Key found&quot;; &nbsp;&nbsp;&nbsp;&nbsp;} else { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;std::cout &lt;&lt; &quot;Key not found&quot;; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;return 0; } 

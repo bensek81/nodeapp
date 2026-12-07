@@ -1,0 +1,7 @@
+__code-examples__cpp__sum_of_vector_c%2B%2B__?
+accumulate(a.begin(), a.end(), 0);
+accumulate(a.begin(), a.end(), 0)
+  vector&lt;int&gt; v{1,2,3,4,5,6,7,8,9};   int sum = 0; //Method 1:   sum = accumulate(v.begin(), v.end(), 0); //Method 2:    for(auto&amp; i : v) sum+=i;
+//Syntax accumulate(first, last, sum); accumulate(first, last, sum, myfun);   first, last : first and last elements of range                whose elements are to be added sum :  initial value of the sum myfun : a function for performing any          specific task. For example, we can         find product of elements between         first and last. //Example   int a[] = {5 , 10 , 15} ;   int res = accumulate(a,a+3,0); // 30
+for (auto&amp; n : vector)     sum_of_elems += n;
+#include &lt;numeric&gt;  sum_of_elems = std::accumulate(vector.begin(), vector.end(), 0); 

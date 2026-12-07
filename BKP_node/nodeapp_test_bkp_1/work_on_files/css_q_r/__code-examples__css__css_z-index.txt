@@ -1,0 +1,7 @@
+__code-examples__css__css_z-index__?
+z-index: 2147483647;
+#div1 { &nbsp;&nbsp;&nbsp;&nbsp;z-index: 1; } &nbsp; #div2{ &nbsp;&nbsp;&nbsp;&nbsp;z-index: 10; } 
+img {   position: absolute;    /*position: relative;   //position: fixed;*/   left: 0px;   top: 0px;   z-index: -1; }  The z-index property specifies the stack order of an element.
+/* The z-index CSS property sets the z-order of a positioned element and its descendants or flex items. Overlapping elements with a larger z-index cover those with a smaller one. */  /* Keyword value */ z-index: auto;  /* &lt;integer&gt; values */ z-index: 0; z-index: 3; z-index: 289; z-index: -1; /* Negative values to lower the priority */  /* Global values */ z-index: inherit; z-index: initial; z-index: unset;
+the default z-index is 0. 
+#nav {   position: fixed;   ...   z-index: 2; } #main {   position: absolute;   ...   z-index: 1; }

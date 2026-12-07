@@ -1,0 +1,2 @@
+__code-examples__python__text_to_speech_to_specific_language_python__?
+from gtts import gTTS from playsound import  playsound  mytext=&quot;Hello Geek! How are you doing??&quot; language='en' myobj=gTTS(text=mytext,lang=language,slow=True) myobj.save(&quot;welcome1.mp3&quot;) playsound(&quot;welcome1.mp3&quot;)

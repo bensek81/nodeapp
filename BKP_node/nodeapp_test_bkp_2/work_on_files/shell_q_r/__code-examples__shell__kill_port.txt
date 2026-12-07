@@ -1,0 +1,11 @@
+__code-examples__shell__kill_port__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+kill -9 $(sudo lsof -t -i:8080) 
+npx kill-port 3000 
+sudo kill -9 $(sudo lsof -t -i:8080) 
+kill -9 $(lsof -t -i tcp:8080) 
+# Print PID of process bound on that port. fuser 8080/tcp  # Kill that process fuser -k 8080/tcp
+netstat -aon | findstr 8080 taskkill /f /pid 77777 
+kill -9 $(sudo lsof -t -i:'portName') //Ex. if portname is 3000 //then we will execute &quot;kill -9 $(sudo lsof -t -i:3000)&quot;
+// Option 1: if you have npm@5.2.0^ version npx kill-port 8080  // Linux kill -9 $(lsof -t -i tcp:8080)  // Windows command line: for /f &quot;tokens=5&quot; %a in ('netstat -aon ^| find &quot;:8080&quot; ^| find &quot;LISTENING&quot;') do taskkill /f /pid %a  // Windows bat-file: for /f &quot;tokens=5&quot; %%a in ('netstat -aon ^| find &quot;:8080&quot; ^| find &quot;LISTENING&quot;') do taskkill /f /pid %%a 
+:8080. C:\Users\psmith&gt;netstat -ano|findstr &quot;PID :8080&quot; Proto Local Address Foreign Address State PID TCP 0.0.0.0:8081 0.0.0.0:0 LISTENING 18264  taskkill /pid 18264 /f

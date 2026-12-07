@@ -1,0 +1,2 @@
+__code-examples__cpp__json%3A%3Aiterator_c%2B%2B__?
+for (auto it = RecentFiles.begin(); it != RecentFiles.end(); ++it) {     std::cout &lt;&lt; it.key() &lt;&lt; &quot;\n&quot;;     std::cout &lt;&lt; (*it)[&quot;Name&quot;].get&lt;std::string&gt;() &lt;&lt; &quot;\n&quot;;     std::cout &lt;&lt; (*it)[&quot;Last modified&quot;].get&lt;std::string&gt;() &lt;&lt; &quot;\n&quot;; } 

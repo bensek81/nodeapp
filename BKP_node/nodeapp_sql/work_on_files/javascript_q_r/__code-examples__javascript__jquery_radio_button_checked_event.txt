@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_radio_button_checked_event__?
+$('input[type=radio][name=bedStatus]').change(function() {     if (this.value == 'allot') {         alert(&quot;Allot Thai Gayo Bhai&quot;);     }     else if (this.value == 'transfer') {         alert(&quot;Transfer Thai Gayo&quot;);     } });
+$('#element').click(function() {    if($('#radio_button').is(':checked')) { alert(&quot;it's checked&quot;); } }); 
+$('#radio-button-id').click(function() {   if($('#radio-button-id').is(':checked'))    {      //input where you put a value     $('#program').val(&quot;radio-button-text&quot;);   }                       });
+$('input:radio[name=&quot;postage&quot;]').change(function(){          if ($(this).val() == 'Yes') {             //true         }         else {             //false         }     });
+$(document).ready(function(){   $('#submit_button').click(function() {     if (!$(&quot;input[name='name']:checked&quot;).val()) {        alert('Nothing is checked!');         return false;     }     else {       alert('One of the radio buttons is checked!');     }   }); });
+$(&quot;.nameOfTheClass&quot;).prop('checked', true); 

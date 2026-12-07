@@ -1,0 +1,5 @@
+__code-examples__php__419_page_expired_laravel__?
+dont forget to put @csrf in your form
+&lt;meta name=&quot;csrf-token&quot; content=&quot;{{ csrf_token() }}&quot;&gt; //if not work composer dump-autoload
+&lt;meta name=&quot;csrf-token&quot; content=&quot;{{ csrf_token() }}&quot;&gt;
+$this-&gt;renderable(function (\Exception $e) {     if ($e-&gt;getPrevious() instanceof \Illuminate\Session\TokenMismatchException) {         return redirect()-&gt;route('login');     }; });

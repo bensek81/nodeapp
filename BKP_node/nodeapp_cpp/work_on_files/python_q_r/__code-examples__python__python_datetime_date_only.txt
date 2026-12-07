@@ -1,0 +1,4 @@
+__code-examples__python__python_datetime_date_only__?
+# Use the date() method: datetime.datetime.now().date()
+from datetime import datetime  custom_date_time = datetime(2021, 7, 23, 17, 30, 29, 431717) print(custom_date_time)  # Output: # 2021-07-23 17:30:29.431717 
+datetime.datetime.now().date()

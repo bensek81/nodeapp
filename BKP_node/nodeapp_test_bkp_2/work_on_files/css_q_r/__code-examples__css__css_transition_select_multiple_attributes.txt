@@ -1,0 +1,3 @@
+__code-examples__css__css_transition_select_multiple_attributes__?
+.myclass {   	/* ... */     transition: all 200ms ease;     transition-property: box-shadow, height, width, background, font-size; }
+/*You can add more and more using commas*/ .class-name {   /* element transitions top and font-size for two seconds */   transition: height 2s ease-in-out, font-size 2s ease-in-out; } 

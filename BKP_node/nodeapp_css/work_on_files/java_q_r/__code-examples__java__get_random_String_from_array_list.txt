@@ -1,0 +1,2 @@
+__code-examples__java__get_random_String_from_array_list__?
+    Random r = new Random();      int randomitem = r.nextInt(myList.size());     String randomElement = myList.get(randomitem); 

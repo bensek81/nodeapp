@@ -1,0 +1,6 @@
+__code-examples__html__Each_child_in_a_list_should_have_a_unique_%22key%22_prop.__?
+&lt;ul&gt;   {[&quot;Item1&quot;, &quot;Item2&quot;, &quot;Item3&quot;].map(item =&gt;   &lt;li key=&quot;{item}&quot;&gt;{item}&lt;/li&gt;   )} &lt;/ul&gt; 
+const numbers = [1, 2, 3, 4, 5]; const listItems = numbers.map((number) =&gt;   &lt;li key={number.toString()}&gt;    {number}   &lt;/li&gt; );
+&lt;ul&gt;   {[&quot;Item1&quot;, &quot;Item2&quot;, &quot;Item3&quot;].map(item =&gt;   &lt;li&gt;{item}&lt;/li&gt;   )} &lt;/ul&gt; 
+&lt;ul&gt;   {[&quot;Item1&quot;, &quot;Item2&quot;, &quot;Item3&quot;].map(item =&gt;   &lt;li key=&quot;{item}&quot;&gt;{item}&lt;/li&gt;   )} &lt;/ul&gt;
+Warning: Each child in a list should have a unique &quot;key&quot; prop 

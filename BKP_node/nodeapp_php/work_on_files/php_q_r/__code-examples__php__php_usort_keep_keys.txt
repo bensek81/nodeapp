@@ -1,0 +1,2 @@
+__code-examples__php__php_usort_keep_keys__?
+// Use &quot;uasort&quot; instead of &quot;usort&quot; function order_asc($a, $b) {   return $b[&quot;popularity&quot;] - $a[&quot;popularity&quot;]; } uasort(array, &quot;order_asc&quot;);

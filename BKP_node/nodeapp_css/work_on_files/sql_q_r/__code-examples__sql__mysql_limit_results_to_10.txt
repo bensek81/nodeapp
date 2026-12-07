@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_limit_results_to_10__?
+SELECT      customerNumber,      customerName,      creditLimit FROM     customers ORDER BY creditLimit DESC LIMIT 10;

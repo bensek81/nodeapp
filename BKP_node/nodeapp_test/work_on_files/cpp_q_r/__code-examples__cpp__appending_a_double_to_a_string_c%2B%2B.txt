@@ -1,0 +1,2 @@
+__code-examples__cpp__appending_a_double_to_a_string_c%2B%2B__?
+std::ostringstream strs; strs &lt;&lt; dbl; std::string str = strs.str();

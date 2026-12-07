@@ -1,0 +1,3 @@
+__code-examples__python__django_reset_database__?
+python manage.py flush
+$ python manage.py migrate --fake YourApp zero # This will Reverse all migerations in YourApp

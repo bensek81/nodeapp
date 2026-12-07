@@ -1,0 +1,7 @@
+__code-examples__css__center_a_div__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); }
+&lt;div class=&quot;container&quot;&gt;   &lt;div class=&quot;child&quot;&gt;&lt;/div&gt; &lt;/div&gt; .container {   ...   display: flex;   justify-content: center;   align-items: center; }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.container{ 	margin: 0 auto;     display: flex;     align-items: center; }
+&lt;div id=&quot;outer&quot;&gt;   &lt;div id=&quot;inner&quot;&gt;Foo foo&lt;/div&gt; &lt;/div&gt; //css:, demo with border &lt;style&gt; #inner {   display: table;   margin: 0 auto;   border: 1px solid black; }  #outer {   border: 1px solid red;   width:100% } &lt;/style&gt;

@@ -1,0 +1,2 @@
+__code-examples__python__Set_up_and_run_a_two-sample_independent_t-test__?
+# Import the libraries import numpy as np from scipy import stats np.random.seed(42)  # Generate the random variables with the specified mean, std, and sample size rvs1 = stats.norm.rvs(loc=5, scale=10,size=500) rvs2 = stats.norm.rvs(loc=5, scale=20, size=500)  # Calculate the t statistic for these two sample populations stats.ttest_ind(rvs1, rvs2)

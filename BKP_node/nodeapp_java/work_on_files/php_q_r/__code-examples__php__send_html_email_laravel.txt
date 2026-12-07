@@ -1,0 +1,2 @@
+__code-examples__php__send_html_email_laravel__?
+// $data =&gt; array of information passed to view Mail::send('email_view', $data, function ($m) use ($user) {                 $m-&gt;from(&quot;example@gmail.com&quot;, config('app.name', 'APP Name'));                 $m-&gt;to($user-&gt;email, $user-&gt;email)-&gt;subject('Email Subject!');             });

@@ -1,0 +1,3 @@
+__code-examples__php__show_user_only_those_product_which_he_hasn%27t_buyed_laravel_eloquest__?
+$user_id = auth()-&gt;user()-&gt;id;  Product::where('status', 'active')   -&gt;whereNotIn('id', function($query) use ($user_id) {     $query-&gt;select('product_id')-&gt;from(new OrderProduct-&gt;getTable())       -&gt;where('user_id', $user_id)-&gt;where('status', 'delivered') 		-&gt;pluck('product_id')-&gt;toArray();   });
+$user_id = auth()-&gt;user()-&gt;id;  Product::where('status', 'active')   -&gt;whereNotIn('id', function($query) use ($user_id) {     $query-&gt;select('product_id')-&gt;from((new OrderProduct)-&gt;getTable())       -&gt;where('user_id', $user_id)-&gt;where('status', 'delivered') 		-&gt;pluck('product_id')-&gt;toArray();   });

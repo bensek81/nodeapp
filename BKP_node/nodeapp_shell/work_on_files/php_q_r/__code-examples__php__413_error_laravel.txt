@@ -1,0 +1,2 @@
+__code-examples__php__413_error_laravel__?
+// Need to increase or set client_max_body_size in your nginx config file.  http {     #...         client_max_body_size 100m;     #... } // Restart nginx

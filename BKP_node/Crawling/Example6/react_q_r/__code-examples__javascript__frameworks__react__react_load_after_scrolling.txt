@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react_load_after_scrolling__?
+componentWillMount(){
+  window.addEventListener('scroll', this.loadMore);
+}
+
+componentWillUnmount(){
+    window.removeEventListener('scroll', this.loadMore);
+}
+
+loadMore(){
+    if (window.innerHeight + document.documentElement.scrollTop === document.scrollingElement.scrollHeight) {
+        // Do load more content here!
+    }
+}

@@ -1,0 +1,3 @@
+__code-examples__shell__styled_components_props_typescript__?
+# to prevent typescript error, install this yarn add @types/styled-components  # NPM npm install @types/styled-components
+interface YourProps {   invalid: boolean }  const Input = styled.input`   border: ${(p: YourProps) =&gt; p.invalid ? 'red' : 'blue'}; ` 

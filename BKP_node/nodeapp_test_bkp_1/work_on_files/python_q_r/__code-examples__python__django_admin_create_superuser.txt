@@ -1,0 +1,7 @@
+__code-examples__python__django_admin_create_superuser__?
+$ python manage.py createsuperuser
+python3 manage.py createsuperuser
+$ python manage.py createsuperuser 
+from django.core.management.base import BaseCommand, CommandError from django.contrib.auth.models import User  class Command(BaseCommand):      def handle(self, *args, **options):          # The magic line         User.objects.create_user(username= 'rmx',                                 email='superuser@super.com',                                 password='rmx55',                                 is_staff=True,                                 is_active=True,                                 is_superuser=True         ) 
+Password: ********** Password (again): ********* Superuser created successfully. 
+Username: admin 

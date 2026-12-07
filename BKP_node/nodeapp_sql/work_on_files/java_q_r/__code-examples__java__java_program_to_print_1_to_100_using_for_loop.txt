@@ -1,0 +1,2 @@
+__code-examples__java__java_program_to_print_1_to_100_using_for_loop__?
+class JavaExample {    public static void main(String args[]) { 	int n = 100; 	System.out.print(&quot;Numbers from 1 to &quot;+n+&quot; are: &quot;); 	for (int i = 1; i &lt;= n; i++) { 		System.out.print(i + &quot; &quot;); 	}    } }

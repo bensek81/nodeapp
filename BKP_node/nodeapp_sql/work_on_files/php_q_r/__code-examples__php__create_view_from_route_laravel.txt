@@ -1,0 +1,2 @@
+__code-examples__php__create_view_from_route_laravel__?
+Route::get('/', function () {     return view('greeting', ['name' =&gt; 'James']); });

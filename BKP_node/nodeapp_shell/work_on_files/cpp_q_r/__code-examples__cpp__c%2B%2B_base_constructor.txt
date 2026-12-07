@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_base_constructor__?
+class Derived: public Base { public: &nbsp;&nbsp;&nbsp;&nbsp;double m_cost; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;Derived(double cost=0.0, int id=0) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Base{ id }, // Call Base(int) constructor with value id! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;m_cost{ cost } &nbsp;&nbsp;&nbsp;&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;double getCost() const { return m_cost; } };

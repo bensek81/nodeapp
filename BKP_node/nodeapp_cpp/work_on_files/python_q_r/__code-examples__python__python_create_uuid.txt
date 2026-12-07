@@ -1,0 +1,6 @@
+__code-examples__python__python_create_uuid__?
+&gt;&gt;&gt; import uuid &gt;&gt;&gt; uuid.uuid4() UUID('bd65600d-8669-4903-8a14-af88203add38') &gt;&gt;&gt; str(uuid.uuid4()) 'f50ec0b7-f960-400d-91f0-c42a6d44e3d0' &gt;&gt;&gt; uuid.uuid4().hex '9fe2c4e93f654fdbb24c02b15259716c' 
+# Python3 code to generate the  # random id using uuid1()     import uuid     # Printing random id using uuid1()  print (&quot;The random id using uuid1() is : &quot;,end=&quot;&quot;)  print (uuid.uuid1()) 
+&gt;&gt;&gt; import uuid  &gt;&gt;&gt; # make a random UUID &gt;&gt;&gt; uuid.uuid4() UUID('bd65600d-8669-4903-8a14-af88203add38')  &gt;&gt;&gt; # Convert a UUID to a string of hex digits in standard form &gt;&gt;&gt; str(uuid.uuid4()) 'f50ec0b7-f960-400d-91f0-c42a6d44e3d0'  &gt;&gt;&gt; # Convert a UUID to a 32-character hexadecimal string &gt;&gt;&gt; uuid.uuid4().hex '9fe2c4e93f654fdbb24c02b15259716c' 
+import uuid; uuid.uuid4()
+import uuid; uuid.uuid1()

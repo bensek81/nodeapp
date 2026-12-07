@@ -1,0 +1,2 @@
+__code-examples__php__laravel_stoage_link_brakes_when_pushed_on_production__?
+Route::get('/linkstorage', function () {     Artisan::call('storage:link'); }); 

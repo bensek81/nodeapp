@@ -1,0 +1,2 @@
+__code-examples__sql__ERROR_2002_%28HY000%29%3A_Can%27t_connect_to_local_MySQL_server_through_socket_%27%2Fvar%2Frun%2Fmysqld%2Fmysql.sock%27_%282%29_Ask__?
+##	ERROR 2002 (HY000):  ##	Can't connect to local MySQL server through socket   #### Follow below steps and you good to go... #### sudo dpkg-reconfigure mysql-server-{version_number} ##version_number should be mysql version number installed ## Now try login in mysql shell sudo mysql -u root -p 

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__bootstrap_tabs_click_event_jquery__?
+$('a[data-toggle="tab"]').on('shown.bs.tab', function (e) {
+  var target = $(e.target).attr("href") // activated tab
+  alert(target);
+});

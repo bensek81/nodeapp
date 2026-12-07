@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_kth_bit_is_set_or_not_code__?
+#include &lt;iostream&gt; using namespace std;  //! Using LeftShift Operator  void kthBit(int n, int k) {     if (n &amp; (1 &lt;&lt; k - 1) != 0)     {         cout &lt;&lt; &quot;Yes&quot; &lt;&lt; endl;     }     else     {         cout &lt;&lt; &quot;No&quot; &lt;&lt; endl;     } }  int main() {     int n, k;     cin &gt;&gt; n &gt;&gt; k;     kthBit(n, k);     return 0; }

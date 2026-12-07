@@ -1,0 +1,2 @@
+__code-examples__php__laravel_createmany_example__?
+$post = Post::find(1);  $post-&gt;comments()-&gt;createMany([     ['message' =&gt; 'A new comment.'],     ['message' =&gt; 'Another new comment.'], ]);

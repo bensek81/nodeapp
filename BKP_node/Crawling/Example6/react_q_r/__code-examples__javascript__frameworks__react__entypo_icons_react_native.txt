@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__entypo_icons_react_native__?
+In 'android/app/build.gradle' (not in android/build.gradle),
+
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+
+Then,
+react-native link react-native-vector-icons 
+react-native run-android
+react-native start__code-examples__javascript__frameworks__react__entypo_icons_react_native__?
+import Icon from 'react-native-vector-icons/Entypo';

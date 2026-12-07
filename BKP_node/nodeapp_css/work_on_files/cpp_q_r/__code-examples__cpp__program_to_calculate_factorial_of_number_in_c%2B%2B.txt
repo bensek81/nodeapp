@@ -1,0 +1,4 @@
+__code-examples__cpp__program_to_calculate_factorial_of_number_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; #include&lt;stdio.h&gt; using namespace std;  int fact(int i){ 	if (i &lt;= 1) return 1;   	else return i*fact(i-1); }  int main(){   	ios::sync_with_stdio(0);   	cin.tie(0);   	int N;   	cin &gt;&gt; N;   	cout &lt;&lt; fact(N) &lt;&lt; &quot;\n&quot;;   	return 0; }
+#include &lt;iostream&gt; using namespace std;  int main() {     unsigned int n;     unsigned long long factorial = 1;      cout &lt;&lt; &quot;Enter a positive integer: &quot;;     cin &gt;&gt; n;      for(int i = 1; i &lt;=n; ++i)     {         factorial *= i;     }      cout &lt;&lt; &quot;Factorial of &quot; &lt;&lt; n &lt;&lt; &quot; = &quot; &lt;&lt; factorial;         return 0; }
+#include &lt;cmath&gt;  int fact(int n){     return std::tgamma(n + 1);   }     // for n = 5 -&gt; 5 * 4 * 3 * 2 = 120  //tgamma performas factorial with n - 1 -&gt; hence we use n + 1

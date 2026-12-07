@@ -1,0 +1,2 @@
+__code-examples__css__edge_media_query__?
+For Internet Explorer @media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {     .banner-wrapper {     	background: rgba(0, 0, 0, 0.16); 	} }  For Edge @supports (-ms-ime-align:auto) {     .banner-wrapper {     	background: rgba(0, 0, 0, 0.16);   	} }

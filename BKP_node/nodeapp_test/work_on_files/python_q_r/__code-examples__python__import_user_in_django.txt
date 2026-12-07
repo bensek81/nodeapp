@@ -1,0 +1,7 @@
+__code-examples__python__import_user_in_django__?
+&gt;&gt;&gt; from django.contrib.auth.models import User &gt;&gt;&gt; user = User.objects.create_user('john', 'lennon@thebeatles.com', 'johnpassword')  # At this point, user is a User object that has already been saved # to the database. You can continue to change its attributes # if you want to change other fields. &gt;&gt;&gt; user.last_name = 'Lennon' &gt;&gt;&gt; user.save() 
+from django.contrib.auth import authenticate, login  def my_view(request):     username = request.POST['username']     password = request.POST['password']     user = authenticate(request, username=username, password=password)     if user is not None:         login(request, user)         # Redirect to a success page.         ...     else:         # Return an 'invalid login' error message.         ... 
+from django.contrib.auth.mixins import LoginRequiredMixin  LOGIN_URL = 'your_url'
+def sample_view(request):     current_user = request.user     print current_user.id
+from django.contrib.auth.mixins import LoginRequiredMixin  class MyView(LoginRequiredMixin, View):     login_url = '/login/'     redirect_field_name = 'redirect_to' 
+myuser.groups.set([group_list]) myuser.groups.add(group, group, ...) myuser.groups.remove(group, group, ...) myuser.groups.clear() myuser.user_permissions.set([permission_list]) myuser.user_permissions.add(permission, permission, ...) myuser.user_permissions.remove(permission, permission, ...) myuser.user_permissions.clear() 

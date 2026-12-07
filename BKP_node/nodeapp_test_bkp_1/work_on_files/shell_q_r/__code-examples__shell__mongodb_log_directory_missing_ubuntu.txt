@@ -1,0 +1,2 @@
+__code-examples__shell__mongodb_log_directory_missing_ubuntu__?
+Check the MongoDB config file at /etc/mongod.conf or /yourMongoDBpath/mongod.conf, the logpath defined where to log.  sudo chown mongodb /var/log/mongodb 

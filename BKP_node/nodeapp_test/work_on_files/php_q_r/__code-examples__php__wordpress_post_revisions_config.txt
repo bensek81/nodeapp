@@ -1,0 +1,3 @@
+__code-examples__php__wordpress_post_revisions_config__?
+// on wp-config.php --&gt; define( 'WP_POST_REVISIONS', 5 ); // Save max 5 revisions define('AUTOSAVE_INTERVAL', 120 ); // Save revision automatically after 2 minutes (default 60 sec.)
+// Inside wp-config.php -&gt; LIMIT POST REVISIONS to 8 define( 'WP_POST_REVISIONS', 8 );

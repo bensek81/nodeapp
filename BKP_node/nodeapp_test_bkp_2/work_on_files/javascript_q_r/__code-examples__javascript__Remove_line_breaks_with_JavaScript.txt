@@ -1,0 +1,4 @@
+__code-examples__javascript__Remove_line_breaks_with_JavaScript__?
+var stringWithLineBreaks = `  O boy   I've got   Breaks  `;  var stringWithoutLineBreaks = stringWithLineBreaks.replace(/(\r\n|\n|\r)/gm, &quot;&quot;);//remove those line breaks
+String.replace(/(\r\n|\n|\r)/gm,&quot; &quot;)
+let multilineString = `My text\r1\r\n2\n3\n\r4 is here`;  let htmlText = multilineString.replace(/(\r\n|\n\r|\r|\n)/g, '&lt;br&gt;');  console.log('Multiline string: ' + multilineString); console.log('HTML text: ' + htmlText);

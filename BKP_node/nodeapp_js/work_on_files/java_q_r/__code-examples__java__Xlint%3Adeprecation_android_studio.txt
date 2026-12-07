@@ -1,0 +1,2 @@
+__code-examples__java__Xlint%3Adeprecation_android_studio__?
+//add to android project level build.gradle allprojects {     gradle.projectsEvaluated {         tasks.withType(JavaCompile) {             options.compilerArgs &lt;&lt; &quot;-Xlint:unchecked&quot; &lt;&lt; &quot;-Xlint:deprecation&quot;         }     } }

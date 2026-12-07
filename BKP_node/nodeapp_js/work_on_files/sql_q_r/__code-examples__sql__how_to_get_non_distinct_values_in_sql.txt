@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_non_distinct_values_in_sql__?
+SELECT [EmailAddress], [CustomerName] FROM [Customers] WHERE [EmailAddress] IN   (SELECT [EmailAddress] FROM [Customers] GROUP BY [EmailAddress] HAVING COUNT(*) &gt; 1)

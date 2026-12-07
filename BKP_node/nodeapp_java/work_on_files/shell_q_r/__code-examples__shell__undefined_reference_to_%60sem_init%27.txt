@@ -1,0 +1,2 @@
+__code-examples__shell__undefined_reference_to_%60sem_init%27__?
+If you are on a linux system, you will need to compile and link with  the -pthread flag to link the pthreads library.   $ gcc -pthread FileName.c

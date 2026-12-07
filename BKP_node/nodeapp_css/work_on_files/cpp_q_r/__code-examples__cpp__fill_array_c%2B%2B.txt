@@ -1,0 +1,3 @@
+__code-examples__cpp__fill_array_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;array&gt; using namespace std; main () {   array&lt;int,6&gt; myarray;   myarray.fill(5);   cout &lt;&lt; &quot;myarray contains:&quot;;   for (int&amp; x : myarray) {        cout &lt;&lt; ' ' &lt;&lt; x;    }   cout &lt;&lt; '\n';   //myarray contains: 5 5 5 5 5 5   return 0; }
+fill(arr,arr+n,0)

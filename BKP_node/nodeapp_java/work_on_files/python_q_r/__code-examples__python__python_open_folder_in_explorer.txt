@@ -1,0 +1,6 @@
+__code-examples__python__python_open_folder_in_explorer__?
+import subprocess subprocess.Popen(r'explorer /select,&quot;C:\path\of\folder\file&quot;')
+import os import subprocess FILEBROWSER_PATH = os.path.join(os.getenv('WINDIR'), 'explorer.exe')  def explore(path):     # explorer would choke on forward slashes     path = os.path.normpath(path)      if os.path.isdir(path):         subprocess.run([FILEBROWSER_PATH, path])     elif os.path.isfile(path):         subprocess.run([FILEBROWSER_PATH, '/select,', os.path.normpath(path)])
+import sys path = r'C:\Program Files (x86)\IronPython 2.7\Lib' sys.path.append(path)  import subprocess subprocess.Popen('explorer &quot;C:\temp&quot;')
+import webbrowser  path = &quot;C:/Users/Username/PycharmProjects&quot; webbrowser.open(path) # Opens 'PycharmProjects' folder.
+import easygui file = easygui.fileopenbox()

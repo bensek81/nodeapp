@@ -1,0 +1,2 @@
+__code-examples__java__spring_boot_procfile_run_profile__?
+web: java -Dspring.profiles.active=prod -Dserver.port=$PORT $JAVA_OPTS -jar target/*.jar

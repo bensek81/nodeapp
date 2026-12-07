@@ -1,0 +1,7 @@
+__code-examples__php__php_check_if_string_contains_word__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$a = 'Hello world?';  if (strpos($a, 'Hello') !== false) { //PAY ATTENTION TO !==, not !=     echo 'true'; } if (stripos($a, 'HELLO') !== false) { //Case insensitive     echo 'true'; }
+if (strpos($haystack,$needle) !== false) {     echo &quot;$haystack contains $needle&quot;; }
+// returns true if $needle is a substring of $haystack function contains($haystack, $needle){     return strpos($haystack, $needle) !== false; }
+$myString = 'Hello Bob how are you?'; if (strpos($myString, 'Bob') !== false) {     echo &quot;My string contains Bob&quot;; }
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;;  if (strpos($mystring, &quot;program.&quot;) !== false) {     echo(&quot;True&quot;); } ?&gt; 

@@ -1,0 +1,3 @@
+__code-examples__cpp__C%2B%2B_Split_String_By_Space_into_Vector__?
+string s, tmp;  stringstream ss(s); vector&lt;string&gt; words;  // If there is one element (so komma) then push the whole string if(getline(ss, tmp, ',').fail()) {   words.push_back(s); } while(getline(ss, tmp, ',')){     words.push_back(tmp); } 
+std::string s = &quot;What is the right way to split a string into a vector of strings&quot;; std::stringstream ss(s); std::istream_iterator&lt;std::string&gt; begin(ss); std::istream_iterator&lt;std::string&gt; end; std::vector&lt;std::string&gt; vstrings(begin, end); std::copy(vstrings.begin(), vstrings.end(), std::ostream_iterator&lt;std::string&gt;(std::cout, &quot;\n&quot;)); 

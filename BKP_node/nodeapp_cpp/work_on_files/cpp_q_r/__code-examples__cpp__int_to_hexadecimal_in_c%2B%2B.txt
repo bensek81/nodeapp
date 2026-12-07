@@ -1,0 +1,2 @@
+__code-examples__cpp__int_to_hexadecimal_in_c%2B%2B__?
+#include &lt;sstream&gt; std::stringstream sstream; sstream &lt;&lt; std::hex &lt;&lt; my_integer; std::string result = sstream.str();

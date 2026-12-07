@@ -1,0 +1,5 @@
+__code-examples__cpp__reverse_iterator_c%2B%2B__?
+// Using iterators for (auto it = s.crbegin() ; it != s.crend(); ++it) {   std::cout &lt;&lt; *it; }  // Naive for (int i = s.size() - 1; i &gt;= 0; i--) {   std::cout &lt;&lt; s[i]; } 
+// string::rbegin/rend #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;now step live...&quot;);   for (std::string::reverse_iterator rit=str.rbegin(); rit!=str.rend(); ++rit)     std::cout &lt;&lt; *rit;   return 0; }
+// A reverse_iterator example using vectors  #include &lt;iostream&gt; #include &lt;vector&gt;  int main() { 	std::vector&lt;int&gt; vec = {1, 2, 3, 4, 5};   	std::vector&lt;int&gt;::reverse_iterator r_iter;        // rbegin() points to the end of the vector, and rend()     // points to the front. Use crbegin() and crend() for   	// the const versions of these interators.     for (r_iter = vec.rbegin(); r_iter != vec.rend(); r_iter++) {         std::cout &lt;&lt; *r_iter &lt;&lt; std::endl;     }   	   	return 0; }
+...evil pets won 

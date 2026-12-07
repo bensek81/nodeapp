@@ -1,0 +1,2 @@
+__code-examples__java__Bukkit_debug_message__?
+//Two methods: //Method one: broadcast to server-good for testing out things quickly: Bukkit.broadcastMessage(&quot;Something&quot;) //Method two: log to console: instanceOfJavaPlugin.getLogger().log(Level.WARN, &quot;something&quot;)

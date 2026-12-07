@@ -1,0 +1,2 @@
+__code-examples__python__python_random_randint_except_a_number__?
+import random  x = int(raw_input(&quot;Number(1-6): &quot;)) # note I made x an int  while True:     y = random.randint(1, 6)     if x != y: break 

@@ -1,0 +1,2 @@
+__code-examples__php__live_update_mysql_data_in_php__?
+$(document).ready(function(){         loadstation(); });  function loadstation(){     $(&quot;#station_data&quot;).load(&quot;station.php&quot;);     setTimeout(loadstation, 2000); }

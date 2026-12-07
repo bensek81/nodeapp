@@ -1,0 +1,2 @@
+__code-examples__html__fetch%28%27https%3A%2F%2Fwww.example.com%2Findex.html%27%29___.then%28res_%3D%3E_res.text%28%29%29___.then%28html_%3D%3E_console.log%28html%29%29%3B__?
+fetch('https://www.gs1us.org')   .then(res =&gt; res.text())   .then(html =&gt; console.log(html));

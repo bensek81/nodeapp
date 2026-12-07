@@ -1,0 +1,2 @@
+__code-examples__sql__check_constraint_to_check_if_date_greater_than_todays_date__?
+ ALTER TABLE donation ADD CONSTRAINT   chk_date CHECK (ddate &gt;= CURRENT_DATE);

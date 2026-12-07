@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B%2C_for-loop_over_an_array_array__?
+/*sizeof(array_scores) is a pointer to array_scores[],  and has to be divided by each first-object[0]*/ for(int a = 0; a &lt; sizeof(array_scores)/sizeof(array_scores[0]); a = a + 1 ){ 	cout &lt;&lt; &quot;for loop, a = &quot; &lt;&lt; array_scores[a] &lt;&lt; &quot; at position &quot; &lt;&lt; a &lt;&lt; &quot;\n&quot;; } //https://stackoverflow.com/questions/20234898/correct-way-of-looping-through-c-arrays

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_make_a_modal_stay_center_of_screen__?
+//add a  onclick function to your modal button &lt;button type=&quot;button&quot; class=&quot;header__button&quot; data-toggle=&quot;modal&quot; data-target=&quot;#signUpModal&quot; onclick=&quot;modalCenter()&quot;&gt; 	signup &lt;/button&gt; //add below function to your scripts function modalCenter() {         $('#signUpModal').css({             'display': 'flex',             'justify-content': 'center',             'align-items': 'center'         })     }

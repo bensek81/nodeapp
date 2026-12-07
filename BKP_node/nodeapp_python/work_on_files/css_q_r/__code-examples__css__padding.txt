@@ -1,0 +1,7 @@
+__code-examples__css__padding__?
+padding: top right bottom left;  padding: 1em 3px 30px 5px;  /* top:    1em padding  */                             /* right:  3px padding  */                             /* bottom: 30px padding */                             /* left:   5px padding  */                                                       
+padding: 5px 10px 15px 20px; //top right bottom left  padding: 10px 20px;//top &amp; bottom then left &amp; right  padding-top: 5px; //just top padding padding-right: 10px; //just right padding padding-bottom: 15px; //just bottom padding padding-left: 20px; //just left padding
+padding-top: 25px;
+/* Individual Padding */ padding-top: 1px; // just top padding padding-right: 2px; // just right padding padding-bottom: 3px; // just bottom padding padding-left: 4px; // just left padding  /* Shorthand padding */ padding: 25px 50px 75px 100px;   /*top padding is 25px   right padding is 50px   bottom padding is 75px   left padding is 100px*/ padding: 25px 50px 75px;   /*top padding is 25px   right and left paddings are 50px   bottom padding is 75px*/ padding: 25px 50px;   /*top and bottom paddings are 25px   right and left paddings are 50px*/ padding: 25px; 	/*all four paddings are 25px*/
+Padding is how much an element is away from itself &mdash;  how much distance an element wants to keep with the elements inside it.
+padding: top right bottom left;

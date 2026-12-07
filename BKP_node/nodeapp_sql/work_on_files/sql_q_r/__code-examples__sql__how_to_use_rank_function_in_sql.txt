@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_use_rank_function_in_sql__?
+BY LOVE SINGH, Here, name and id is the column name of the table tbltest.  SELECT 	name, 	RANK () OVER (  		ORDER BY id DESC 	) price_rank  FROM 	tbltest;

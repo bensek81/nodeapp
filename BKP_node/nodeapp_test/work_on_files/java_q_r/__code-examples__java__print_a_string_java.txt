@@ -1,0 +1,4 @@
+__code-examples__java__print_a_string_java__?
+//print and create new line after System.out.println(&quot;text&quot;); System.out.println(String); //You can use any variable type, not just strings, although //they are the most common  //Print without creating a new line System.out.print(&quot;text&quot;); System.out.print(String);
+ public class hello {      public static void main(String[] args) { 	String hello = &quot;Hello&quot;;       System.out.println(hello);      } }  or   public class hello {      public static void main(String[] args) { 	 	System.out.println(&quot;Hello&quot;);     } }
+String data = &quot;Some string&quot;; System.out.println(data);

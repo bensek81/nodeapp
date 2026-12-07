@@ -1,0 +1,5 @@
+__code-examples__cpp__c%2B%2B_power_operator__?
+#include &lt;iostream&gt; #include &lt;cmath&gt; using namespace std; int main () {   double base, exponent, result;		   base = 3.4;	   exponent = 4.4;	   result = pow(base, exponent);		   cout &lt;&lt; base &lt;&lt; &quot;^&quot; &lt;&lt; exponent &lt;&lt; &quot; = &quot; &lt;&lt; result;		   return 0; }
+#include&lt;cmath&gt; //header file for pow fun      pow(a,b)    // a^b   
+#include &lt;iostream&gt; #include &lt;cmath&gt;  using std::cout; using std::cin;  int main() {   int base, exponent;   cout &lt;&lt; &quot;Enter Base&quot;;   cin &gt;&gt; base;   cout &lt;&lt; &quot;Enter Exponent&quot;;   cin &gt;&gt; exponent;   cout &lt;&lt; pow(base, exponent); }  // Enter Base : 2 // Enter Exponent : 4 // 16
+// If not using any extra libraries // Powers of 2. If finding 2^n int main() {   int ans = 1 &gt;&gt; n; } // Suppose we want to find x ^ y void power(int x, int y) {   int ans = 1;   for (int i = 0; i &lt; y; i++) {     ans *= x;   }   return ans; }

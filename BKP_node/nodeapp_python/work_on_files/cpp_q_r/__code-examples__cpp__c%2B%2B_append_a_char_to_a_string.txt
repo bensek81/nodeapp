@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_append_a_char_to_a_string__?
+// string::operator+= #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string name (&quot;John&quot;);   std::string family (&quot;Smith&quot;);   name += &quot; K. &quot;;         // c-string   name += family;         // string   name += '\n';           // character    std::cout &lt;&lt; name;   return 0; }

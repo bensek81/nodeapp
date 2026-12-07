@@ -1,0 +1,2 @@
+__code-examples__java__how_do_i_scan_for_n_times_in_java__?
+//Link: https://www.quora.com/How-do-I-can-get-n-lines-of-text-as-input-from-the-user-in-java  //using Scanner  import java.util.Scanner;  public class ScannerDemo  {    public static void main(String args[])    {       Scanner sc = new Scanner(System.in);       int n;       n=Integer.parseInt(sc.nextLine());      for(int i=1; i&lt;=n; i++)      {         System.out.print(&quot;Enter input:&quot;);       String input = sc.nextLine();       System.out.println(input);      }    }  }  

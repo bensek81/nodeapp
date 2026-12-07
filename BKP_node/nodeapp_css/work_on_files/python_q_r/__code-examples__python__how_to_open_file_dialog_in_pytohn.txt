@@ -1,0 +1,2 @@
+__code-examples__python__how_to_open_file_dialog_in_pytohn__?
+from tkinter import Tk from tkinter.filedialog import askopenfilename  Tk().withdraw() # Added so Tk window doesn't appear on opening the dialog filePath = askopenfilename() # Full pile will be returned as string 

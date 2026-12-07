@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_stop_process_on_port__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+sudo kill -9 `sudo lsof -t -i:{PORT_NUMBER}`
+sudo kill -9 $(sudo lsof -t -i:9001) 

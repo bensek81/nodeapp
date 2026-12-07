@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_disable_safe_mode__?
+SET SQL_SAFE_UPDATES = 0;
+SET SQL_SAFE_UPDATES = 0; 
+UPDATE tablename SET columnname=1;

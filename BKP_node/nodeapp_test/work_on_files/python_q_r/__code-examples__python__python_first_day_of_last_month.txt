@@ -1,0 +1,4 @@
+__code-examples__python__python_first_day_of_last_month__?
+from datetime import date, timedelta  last_day_of_prev_month = date.today().replace(day=1) - timedelta(days=1)  start_day_of_prev_month = date.today().replace(day=1) - timedelta(days=last_day_of_prev_month.day)  # For printing results print(&quot;First day of prev month:&quot;, start_day_of_prev_month) print(&quot;Last day of prev month:&quot;, last_day_of_prev_month)
+from datetime import datetime  datetime.today().replace(day=1)
+&gt;&gt;import calendar &gt;&gt;year, month = 2016, 12 &gt;&gt;calendar.monthrange(year, month)[1] 31 

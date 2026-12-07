@@ -1,0 +1,4 @@
+__code-examples__shell__git_reset_keep_changes__?
+git reset HEAD^ --soft
+git reset HEAD^
+git reflog is your friend. Find the commit that you want to be on in that list and you can reset to it for example:git reset --hard e870e41  (If you didn't commit your changes... you might be in trouble - commit early, and commit often!)

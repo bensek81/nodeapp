@@ -1,0 +1,3 @@
+__code-examples__shell__permission_denied_running_shell_script__?
+`# Try:` chmod +rx script.sh `# This will make the file executable. Then try:` ./script.sh
+chmod -R +x folder/* # give execution permission for all scripts in the directory

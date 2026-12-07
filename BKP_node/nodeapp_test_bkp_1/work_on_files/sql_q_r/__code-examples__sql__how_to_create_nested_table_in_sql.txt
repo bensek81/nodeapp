@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_create_nested_table_in_sql__?
+CREATE OR REPLACE TYPE my_tab_t AS TABLE OF VARCHAR2(30); / CREATE TABLE nested_table (id NUMBER, col1 my_tab_t)        NESTED TABLE col1 STORE AS col1_tab; 

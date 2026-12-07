@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_measure_time_in_microseconds__?
+auto start = std::chrono::high_resolution_clock::now(); ... auto elapsed = std::chrono::high_resolution_clock::now() - start;  long long microseconds = std::chrono::duration_cast&lt;std::chrono::microseconds&gt;(elapsed).count();

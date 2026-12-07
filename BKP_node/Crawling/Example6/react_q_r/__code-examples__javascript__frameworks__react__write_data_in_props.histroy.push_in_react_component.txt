@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__write_data_in_props.histroy.push_in_react_component__?
+history.push({pathname:"/yourroute",state: {_id: "0001", name: "AZ"}})
+__code-examples__javascript__frameworks__react__write_data_in_props.histroy.push_in_react_component__?
+import React from 'react';
+
+const YourRoute = props=> {
+    const { _id, name } = (props.location && props.location.state) || {};
+        //_id and name will contain the passed data
+     .
+     .
+     .
+
+}

@@ -1,0 +1,2 @@
+__code-examples__php__laravel%3A_get_last_id__?
+DB::table('myTable')-&gt;orderBy('id','desc')-&gt;first();

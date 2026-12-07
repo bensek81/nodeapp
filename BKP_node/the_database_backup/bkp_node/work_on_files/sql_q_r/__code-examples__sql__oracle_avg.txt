@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_avg__?
+SELECT AVG(col_name) FROM table_name;  SELECT customer, AVG(prices)  FROM buys  GROUP BY customer;

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_pagination_with_get_parameters__?
+Suppose $users is a paginated eloquent collection  $users = User::paginate(10);  You can append attributes to the pagination links;  {{ $users-&gt;appends(['sort' =&gt; 'votes'])-&gt;links() }}  This would result in a url like /users?page=2&amp;sort=votes  You can get the total record count with $users-&gt;total()
+{{ $users-&gt;withQueryString()-&gt;links() }} 

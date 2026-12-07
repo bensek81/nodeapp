@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_aws_s3_stream_upload__?
+inputStream
+  .pipe(uploadFromStream(s3));
+
+function uploadFromStream(s3) {
+  var pass = new stream.PassThrough();
+
+  var params = {Bucket: BUCKET, Key: KEY, Body: pass};
+  s3.upload(params, function(err, data) {
+    console.log(err, data);
+  });
+
+  return pass;
+}

@@ -1,0 +1,2 @@
+__code-examples__php__update_checkbox_value_in_laravel__?
+in controller : $shop= shop::find($request['id']); $shop-&gt;update($request-&gt;all()); In edit mode When I checkbox true work correctly but when I unchecked checkbox dose not work

@@ -1,0 +1,7 @@
+__code-examples__shell__pip_upgrade_all_packages__?
+pip list --outdated --format=freeze | %{$_.split('==')[0]} | %{pip install --upgrade $_}
+pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U
+py2 $ pip install pip-review  $ pip-review --local --interactive  py3 $ pip3 install pip-review  $ py -3 -m pip_review --local --interactive
+import pkg_resources from subprocess import call  packages = [dist.project_name for dist in pkg_resources.working_set] call(&quot;pip install --upgrade &quot; + ' '.join(packages), shell=True) 
+pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1  | xargs -n1 pip install -U 
+# Open your command shell and enter the below command. This will upgrade all packages system-wide to the latest or newer version available in the Python Package Index (PyPI) pip freeze | %{$_.split('==')[0]} | %{pip install --upgrade $_}  #outputs the list of installed packages pip freeze &gt; requirements.txt  #updates all packages pip install -r requirements.txt --upgrade 

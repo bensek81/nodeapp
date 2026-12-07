@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_a_set_to_array__?
+	  Set&lt;String&gt; set = new HashSet&lt;String&gt;();       set.add(&quot;Apple&quot;);       set.add(&quot;Orange&quot;);       set.add(&quot;Banana&quot;);               String[] myArray = new String[set.size()];       set.toArray(myArray);

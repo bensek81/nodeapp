@@ -1,0 +1,4 @@
+__code-examples__php__factory_laravel_tinker__?
+php artisan tinker    User::factory()-&gt;count(5)-&gt;create()
+php artisan tinkerProduct::factory()-&gt;count(500)-&gt;create()
+$users = User::factory()-&gt;count(3)-&gt;make();

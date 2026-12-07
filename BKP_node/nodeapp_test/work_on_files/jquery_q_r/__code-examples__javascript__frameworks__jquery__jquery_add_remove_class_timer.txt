@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_remove_class_timer__?
+$("#loadmore").click(function () {
+    cap += 10;
+    loadfeed();
+}).addClass("loading").delay(10000).queue(function(){
+    $(this).removeClass("loading");
+    $(this).dequeue();
+});

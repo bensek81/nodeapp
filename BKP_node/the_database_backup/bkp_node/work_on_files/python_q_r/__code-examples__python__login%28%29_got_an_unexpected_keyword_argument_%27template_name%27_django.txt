@@ -1,0 +1,2 @@
+__code-examples__python__login%28%29_got_an_unexpected_keyword_argument_%27template_name%27_django__?
+url(r'^$', LoginView.as_view(template_name='landing.html'), name='landing')

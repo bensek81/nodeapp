@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__jest_create_react_app_only_run_one_test__?
+npm run test -- -t 'test-name'
+Where test-name is the value used in the describe function in jest -
+
+describe('test-name', () => {
+  it('does something', () => { ... });
+});

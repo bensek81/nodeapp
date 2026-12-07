@@ -1,0 +1,2 @@
+__code-examples__php__add_sucssess_message_laravel__?
+return redirect()-&gt;back()-&gt;with('message', 'IT WORKS!');  Displaying message if it exists:  @if(session()-&gt;has('message'))     &lt;div class=&quot;alert alert-success&quot;&gt;         {{ session()-&gt;get('message') }}     &lt;/div&gt; @endif

@@ -1,0 +1,3 @@
+__code-examples__javascript__dom_element_get_attribute__?
+//HTML //&lt;div id=&quot;elem&quot; data-id=&quot;4hJ3s&quot;&gt;&lt;/div&gt;  var elem = document.getElementById(&quot;elem&quot;); elem.getAttribute(&quot;data-id&quot;); // &quot;4hJ3s&quot;
+document.getElementById('id1').getAttribute('attribute');

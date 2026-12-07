@@ -1,0 +1,2 @@
+__code-examples__php__php_regex_remove_file_extension__?
+$withoutExt = preg_replace('/\\.[^.\\s]{3,4}$/', '', $filename);  This matches a dot followed by three or four characters which are not a dot or a space.    

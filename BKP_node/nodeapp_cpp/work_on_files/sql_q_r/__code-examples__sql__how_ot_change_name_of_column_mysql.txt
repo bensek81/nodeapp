@@ -1,0 +1,4 @@
+__code-examples__sql__how_ot_change_name_of_column_mysql__?
+ALTER TABLE your_table_name RENAME COLUMN original_column_name TO new_column_name;
+ALTER TABLE tableName CHANGE `oldcolname` `newcolname` datatype(length);
+alter table product change price price_kg float;

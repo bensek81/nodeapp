@@ -1,0 +1,3 @@
+__code-examples__php__array_push_object_php__?
+$myArray = [];  array_push($myArray, (object)[         'key1' =&gt; 'someValue',         'key2' =&gt; 'someValue2',         'key3' =&gt; 'someValue3', ]);  return $myArray;
+$myArray = array(&quot;name&quot; =&gt; &quot;my name&quot;); echo json_encode($myArray);

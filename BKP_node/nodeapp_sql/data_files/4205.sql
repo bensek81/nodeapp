@@ -1,0 +1,13 @@
+4205
+
+Tue Oct 12 2021 11:00:43 GMT+0100 (GMT+01:00)
+
+ sql server find columns list in tables
+
+SELECT
+  *
+FROM
+  INFORMATION_SCHEMA.COLUMNS
+WHERE
+  TABLE_NAME = N 'DIM_VENDING_MATERIALS'
+

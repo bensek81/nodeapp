@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_print_to_standard_error__?
+#include &lt;iostream&gt;  int main(){ 	std::cerr &lt;&lt; &quot;this is a message for stdandard error&quot; &lt;&lt; std::endl;   	return 0; }

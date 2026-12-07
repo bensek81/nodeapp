@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_create_date_column_in_page_using_command_prompt__?
+mysql&gt; create table DemoTable &nbsp; &nbsp;( &nbsp; &nbsp;StudentId int NOT NULL AUTO_INCREMENT PRIMARY KEY, &nbsp; &nbsp;StudentName varchar(20), &nbsp; &nbsp;StudentAdmissionDate DATE &nbsp; &nbsp;); Query OK, 0 rows affected (0.47 sec)

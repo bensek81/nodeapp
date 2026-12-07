@@ -1,0 +1,5 @@
+__code-examples__python__sine_python__?
+import math  math.sin() #sine function | Note this function won't work without a number between the parentheses  #In Practice: ans = math.sin(90) print(ans)
+math.sin(value) # value must be in radians ,1 degree = 0.0174533 radians
+math.sin()
+import fnmatch import os from typing import List   def find_files(pattern, path) -&gt; List[str]:     &quot;&quot;&quot;Takes a shell pattern and a path and returns a list of file path strings&quot;&quot;&quot;     result: List[str] = []     for root, dirs, files in os.walk(path):         for name in files:             if fnmatch.fnmatch(name, pattern):                 result.append(os.path.join(root, name))     return result 

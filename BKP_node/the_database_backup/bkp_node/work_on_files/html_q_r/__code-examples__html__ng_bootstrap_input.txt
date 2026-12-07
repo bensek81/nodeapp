@@ -1,0 +1,2 @@
+__code-examples__html__ng_bootstrap_input__?
+&lt;!-- Html --&gt; &lt;label for=&quot;title&quot;&gt;Title:&lt;/label&gt; &lt;input id=&quot;title&quot; type=&quot;text&quot; class=&quot;form-control&quot; [(ngModel)]=&quot;title&quot; /&gt;  &lt;!-- Typescript --&gt; voteItem: string;    constructor() { }

@@ -1,0 +1,4 @@
+__code-examples__python__column_dataframe_to_int__?
+df[[column_name]].astype(int)
+# convert all columns of DataFrame df = df.apply(pd.to_numeric) # convert all columns of DataFrame  # convert just columns &quot;a&quot; and &quot;b&quot; df[[&quot;a&quot;, &quot;b&quot;]] = df[[&quot;a&quot;, &quot;b&quot;]].apply(pd.to_numeric)
+# convert Series my_series = pd.to_numeric(my_series)  # convert column &quot;a&quot; of a DataFrame df[&quot;a&quot;] = pd.to_numeric(df[&quot;a&quot;]) 

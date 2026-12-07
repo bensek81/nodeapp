@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__run_react_native_app_in_production_mode__?
+if (__DEV__) {
+    console.log('Development');
+} else {
+    console.log('Production');
+}__code-examples__javascript__frameworks__react__run_react_native_app_in_production_mode__?
+react-native run-android --variant release #android
+react-native run-ios --configuration Release #ios

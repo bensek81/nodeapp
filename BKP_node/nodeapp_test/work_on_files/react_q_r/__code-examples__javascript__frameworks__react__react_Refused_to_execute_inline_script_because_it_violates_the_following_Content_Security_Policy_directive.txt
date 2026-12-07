@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react_Refused_to_execute_inline_script_because_it_violates_the_following_Content_Security_Policy_directive__?
+If you are using React:
+
+create a .env file in project root
+
+Add variable as follows: INLINE_RUNTIME_CHUNK=false
+
+Build the project again and load the extension again.

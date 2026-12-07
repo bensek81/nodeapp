@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_enable_disable_trigger__?
+ALTER TRIGGER my_trigger ENABLE; ALTER TRIGGER my_trigger DISABLE; -- Associated with a table: ALTER TABLE my_trigger ENABLE ALL TRIGGERS; ALTER TABLE my_trigger DISABLE ALL TRIGGERS;

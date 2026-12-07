@@ -1,0 +1,2 @@
+__code-examples__javascript__run_js_in_blazor__?
+await JSRuntime.Current.InvokeAsync&lt;string&gt;(&quot;SayHelloJS&quot;, &quot;Peter&quot;);

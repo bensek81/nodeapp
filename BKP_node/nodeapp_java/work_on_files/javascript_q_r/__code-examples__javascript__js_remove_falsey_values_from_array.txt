@@ -1,0 +1,2 @@
+__code-examples__javascript__js_remove_falsey_values_from_array__?
+const a =[3,,null, false, undefined, 1];  // Remove falsey a.filter(Boolean);   // Remove specific (undefined) a.filter(e =&gt; e !== undefined);

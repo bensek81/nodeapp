@@ -1,0 +1,4 @@
+__code-examples__html__type_animation_js__?
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/typed.js@2.0.12&quot;&gt;&lt;/script&gt; &lt;script&gt; var typed = new Typed('#type_text', {     strings: [&quot;PLAY&quot;, &quot;WATCH&quot;, &quot;DOWNLOAD&quot;],     startDelay: 900,     backSpeed: 70,     typeSpeed: 50,     loop: true, }); &lt;/script&gt;
+/*   Creating a Typing Effect ----------------------------- 1) Add HTML: */ &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt; &lt;button onclick=&quot;typeWriter()&quot;&gt;Click me&lt;/button&gt; /*  2) Add JavaScript: */ var i = 0; var txt = 'Lorem ipsum typing effect!'; /* The text */ var speed = 50; /* The speed/duration of the effect in milliseconds */  function typeWriter() {   if (i &lt; txt.length) {     document.getElementById(&quot;demo&quot;).innerHTML += txt.charAt(i);     i++;     setTimeout(typeWriter, speed);   } } 
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/typed.js@2.0.11&quot;&gt;&lt;/script&gt;

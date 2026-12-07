@@ -1,0 +1,4 @@
+__code-examples__python__drop_columnd_python__?
+cols = [1,2,4,5,12] df.drop(df.columns[cols],axis=1,inplace=True) 
+&gt;&gt;&gt; df.drop(columns=['B', 'C'])    A   D 0  0   3 1  4   7 2  8  11 
+df = df.drop(df.columns[[0, 1, 3]], axis=1)  # df.columns is zero-based pd.Index 

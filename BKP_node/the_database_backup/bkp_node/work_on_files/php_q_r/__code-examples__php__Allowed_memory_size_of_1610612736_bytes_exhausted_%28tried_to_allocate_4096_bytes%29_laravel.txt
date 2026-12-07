@@ -1,0 +1,4 @@
+__code-examples__php__Allowed_memory_size_of_1610612736_bytes_exhausted_%28tried_to_allocate_4096_bytes%29_laravel__?
+export COMPOSER_MEMORY_LIMIT=-1
+Fatal error: Allowed memory size of 1610612736 bytes exhausted  export COMPOSER_MEMORY_LIMIT=-1 and restart composer update 
+1. Firstly i find which php.ini is working because i was using multiple xampp,   so using : php --ini 2. after that in that file i updated the memory_limit = -1    

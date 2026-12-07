@@ -1,0 +1,2 @@
+__code-examples__php__determine_special_characters_in_php__?
+&lt;?php  $string = 'foo';  if (preg_match('/[\'^&pound;$%&amp;*()}{@#~?&gt;&lt;&gt;,|=_+&not;-]/', $string)) {     // one or more of the 'special characters' found in $string } 

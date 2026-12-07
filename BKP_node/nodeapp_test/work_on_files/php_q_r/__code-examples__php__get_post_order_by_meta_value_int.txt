@@ -1,0 +1,2 @@
+__code-examples__php__get_post_order_by_meta_value_int__?
+$defaults = array(   	'numberposts'      =&gt; -1, 	'post_type'        =&gt; 'agent_listing',   	'meta_key'	       =&gt; 'oepl_order_no',   	'orderby'          =&gt; 'meta_value_num',   	'order'            =&gt; 'ASC',   	'suppress_filters' =&gt; false );  'orderby' =&gt; 'meta_value_num', // for int field 'orderby' =&gt; 'meta_value', // text field

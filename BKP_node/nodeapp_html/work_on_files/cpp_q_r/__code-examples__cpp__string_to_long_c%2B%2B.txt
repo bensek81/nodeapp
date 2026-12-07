@@ -1,0 +1,2 @@
+__code-examples__cpp__string_to_long_c%2B%2B__?
+//stol(string , nullptr,  base);  string str = &quot;100&quot;; long int num = stol(str, nullptr,  10); cout &lt;&lt; num &lt;&lt; std;//output 100  //Base goes over ten with letters: string str = &quot;F&quot;; long int num = stol(str, nullptr,  16); cout &lt;&lt; num &lt;&lt; std;//output 15

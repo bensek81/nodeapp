@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_create_2d_array_using_vector_in_c%2B%2B__?
+// Create a vector containing n  //vectors of size m, all u=initialized with 0 vector&lt;vector&lt;int&gt; &gt; vec( n , vector&lt;int&gt; (m, 0));  
+vector&lt;vector&lt;int&gt;&gt; vec(N, vector&lt;int&gt; (M, INT_MAX));  Explanation:: vector&lt;vector&lt;int&gt;&gt; -- will take the formed container N -- Think like row of 2d Matrix vector&lt;int&gt; (M, INT_MAX) -- In each row, there is again a vector associated with it,  that will formed 2d array.
+2D vector

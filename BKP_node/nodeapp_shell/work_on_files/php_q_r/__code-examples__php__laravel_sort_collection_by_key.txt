@@ -1,0 +1,2 @@
+__code-examples__php__laravel_sort_collection_by_key__?
+$collection = collect([     ['name' =&gt; 'Desk', 'price' =&gt; 200],     ['name' =&gt; 'Chair', 'price' =&gt; 100],     ['name' =&gt; 'Bookcase', 'price' =&gt; 150], ]);  $sorted = $collection-&gt;sortBy('price');  $sorted-&gt;values()-&gt;all();  /*     [         ['name' =&gt; 'Chair', 'price' =&gt; 100],         ['name' =&gt; 'Bookcase', 'price' =&gt; 150],         ['name' =&gt; 'Desk', 'price' =&gt; 200],     ] */

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_remove_identity_from_a_column_in_sql_server__?
+If you need to keep the data, but remove the IDENTITY column, you will need to: Create a new column. Transfer the data from the existing IDENTITY column to the new column. Drop the existing IDENTITY column. Rename the new column to the original column name. 

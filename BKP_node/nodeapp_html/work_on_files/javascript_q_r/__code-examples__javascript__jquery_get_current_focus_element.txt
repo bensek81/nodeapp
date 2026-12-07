@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_get_current_focus_element__?
+// Get the focused element: var $focused = $(':focus');  // No jQuery: var focused = document.activeElement;  // Does the element have focus: var hasFocus = $('foo').is(':focus');  // No jQuery: elem === elem.ownerDocument.activeElement;

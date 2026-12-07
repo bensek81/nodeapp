@@ -1,0 +1,2 @@
+__code-examples__python__why_when_I_merge_my_label_cluster_with_my_dataframe_i_get_more_row__?
+Your indices are probably not unique. You could try pd.merge(Historie, Kmeans, on='SKU_NR', how='left') 

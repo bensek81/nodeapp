@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_write_to_file_in_directory__?
+ofstream myFile(&quot;/Your/File/Path/YourFilename.txt&quot;);//writing to this file if (myFile.is_open()) {    myFile &lt;&lt; &quot;This is a line.&quot; &lt;&lt; &quot;\n&quot;;    myFile &lt;&lt; &quot;This is another line.&quot; &lt;&lt; &quot;\n&quot;;    myFile.close(); } else    std::cout &lt;&lt; &quot;Unable to open file&quot;;   

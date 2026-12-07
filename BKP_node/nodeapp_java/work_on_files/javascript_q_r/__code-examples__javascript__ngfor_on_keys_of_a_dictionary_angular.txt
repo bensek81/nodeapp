@@ -1,0 +1,2 @@
+__code-examples__javascript__ngfor_on_keys_of_a_dictionary_angular__?
+&lt;div *ngFor=&quot;let item of testObject | keyvalue&quot;&gt;     Key: &lt;b&gt;{{item.key}}&lt;/b&gt; and Value: &lt;b&gt;{{item.value}}&lt;/b&gt; &lt;/div&gt;

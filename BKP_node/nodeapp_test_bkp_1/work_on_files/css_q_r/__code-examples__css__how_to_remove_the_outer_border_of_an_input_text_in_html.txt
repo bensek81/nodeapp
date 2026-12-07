@@ -1,0 +1,4 @@
+__code-examples__css__how_to_remove_the_outer_border_of_an_input_text_in_html__?
+border-width:0px; border:none; outline:none;
+textarea {     border: none;     background-color: transparent;     resize: none;     outline: none; }
+input:focus, textarea:focus, select:focus{         outline: none;     }

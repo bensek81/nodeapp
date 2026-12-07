@@ -1,0 +1,5 @@
+__code-examples__java__java_substring_one_parameter__?
+String s = &quot;Let's Get This Bread&quot;;  String subString = s.substring(6, 9); 				// (start index inclusive, end index exclusive)  // subString == &quot;Get&quot;
+&quot;Chaitanya&quot;.substring(2)//=&gt;aitanya  //make me a SubString starting from index 2 to the end of the string!
+class Main {   public static void main (String[] args) {          String str = &quot;Hello World!&quot;;          String firstWord = str.substring(0, 5);     //two parameters are start and end index: (inclusive, non-inclusive)          String secondWord = str.substring(6, 11);          //firstWord has string &quot;Hello&quot;     //secondWord has string &quot;World&quot;   } }
+class scratch{     public static void main(String[] args) {         String hey = &quot;Hello World&quot;;         System.out.println( hey.substring(0, 5) );         // prints Hello;     } }

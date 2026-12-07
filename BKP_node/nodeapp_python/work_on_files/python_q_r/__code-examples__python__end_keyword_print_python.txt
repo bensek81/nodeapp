@@ -1,0 +1,3 @@
+__code-examples__python__end_keyword_print_python__?
+# This Python program must be run with # Python 3 as it won't work with 2.7. &nbsp;&nbsp; # by default, each string in print() will end in a new line # you can change this as below # ends the output with a &lt;space&gt;&nbsp; print(&quot;Welcome to&quot; , end = ' ')&nbsp; print(&quot;GeeksforGeeks&quot;, end = ' ')  #Output: Welcome to GeeksforGeeks  # without the &quot;end&quot; keyword: print(&quot;Welcome to&quot;) print(&quot;GeeksforGeeks&quot;)  #Output: Welcome to  GeeksforGeeks
+print('Checking file integrity...', end='') # (...) print('ok') 

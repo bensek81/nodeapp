@@ -1,0 +1,3 @@
+__code-examples__shell__bash%3A_%2Fbin%2Frm%3A_Argument_list_too_long__?
+// aviod Argument list too long find . -maxdepth 1 -type f -name &quot;temp_file_name_*&quot; -delete
+# Non recursive  # [1] rm specific file extension find . -maxdepth 1 -name &quot;*.pdf&quot; -print0 | xargs -0 rm  # [2] chmod files find . -maxdepth 1 -name &quot;*.html&quot; -print0 | xargs -0 chmod 777

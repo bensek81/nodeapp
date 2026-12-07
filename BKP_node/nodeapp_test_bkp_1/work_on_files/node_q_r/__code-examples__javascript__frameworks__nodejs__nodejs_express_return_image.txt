@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_express_return_image__?
+var filepath = '~/path/to/file.png'
+
+app.get('/path/for/site', function (req, res) {
+    res.sendFile(filepath);
+})

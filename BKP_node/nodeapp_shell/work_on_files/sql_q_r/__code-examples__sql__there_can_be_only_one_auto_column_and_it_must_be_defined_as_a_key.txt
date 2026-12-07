@@ -1,0 +1,2 @@
+__code-examples__sql__there_can_be_only_one_auto_column_and_it_must_be_defined_as_a_key__?
+CREATE TABLE book (    id INT AUTO_INCREMENT NOT NULL,    accepted_terms BIT(1) NOT NULL,    accepted_privacy BIT(1) NOT NULL,    primary key (id) ) ENGINE=InnoDB DEFAULT CHARSET=latin1;

@@ -1,0 +1,3 @@
+__code-examples__cpp__cpp_code_for_array_sorting__?
+#include &lt;bits/stdc++.h&gt;  using namespace std;   #define size(arr) sizeof(arr)/sizeof(arr[0]);   int main(){      int a[5] = {5, 2, 6,3 ,5};     int n = size(a);     sort((a), a + n);     for(int i = 0; i &lt; n; i++){         cout &lt;&lt; a[i];     }       return 0;  } 
+harami.exe

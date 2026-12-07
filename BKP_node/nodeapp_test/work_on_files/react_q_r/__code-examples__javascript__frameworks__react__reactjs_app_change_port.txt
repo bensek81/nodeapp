@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__reactjs_app_change_port__?
+//in package.json
+
+"start": "react-scripts start"
+t0
+//linux
+"start": "PORT=3006 react-scripts start"
+or 
+"start": "export PORT=3006 react-scripts start"
+//windows
+"start": "set PORT=3006 && react-scripts start"
+
+__code-examples__javascript__frameworks__react__reactjs_app_change_port__?
+"start": "react-scripts start"
+t0
+//linux
+"start": "PORT=3006 react-scripts start"
+or 
+"start": "export PORT=3006 react-scripts start"
+//windows
+"start": "set PORT=3006 && react-scripts start"

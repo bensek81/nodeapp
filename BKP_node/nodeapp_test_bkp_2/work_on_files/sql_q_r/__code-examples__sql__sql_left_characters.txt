@@ -1,0 +1,3 @@
+__code-examples__sql__sql_left_characters__?
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,1,&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',1,10) -- OUTPUT: Useless st  -- practical example SELECT SUBSTR('Useless stuff',1,10) FROM DUAL;
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,-&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',-9) -- OUTPUT: ess stuff  -- practical example SELECT SUBSTR('Useless stuff',-9) FROM DUAL;

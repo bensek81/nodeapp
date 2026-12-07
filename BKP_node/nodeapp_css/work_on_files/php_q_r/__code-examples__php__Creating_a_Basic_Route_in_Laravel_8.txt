@@ -1,0 +1,4 @@
+__code-examples__php__Creating_a_Basic_Route_in_Laravel_8__?
+use App\Http\Controllers\PagesController;  // Create route for About Page Route::get('about-us', [PagesController::class, 'aboutPage'])-&gt;name('pages.about');
+Route::get(     '/user/profile',     [UserProfileController::class, 'show'] )-&gt;name('profile');
+Route::match(['get', 'post'], '/', function () {     // });

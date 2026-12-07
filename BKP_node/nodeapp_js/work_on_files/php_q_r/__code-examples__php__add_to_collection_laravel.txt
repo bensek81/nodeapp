@@ -1,0 +1,5 @@
+__code-examples__php__add_to_collection_laravel__?
+$item = collect(); $item-&gt;push($product);
+$name = DB::table('users')-&gt;where('name', 'John')-&gt;pluck('name');
+$collection = collect([1, 2, 3, 4]);  $collection-&gt;push(5);  $collection-&gt;all();  // [1, 2, 3, 4, 5]
+$collection = collect([1,2,3,4]);  $collection-&gt;each(function($item){     return $item*$item; });  // [1,4,9,16]

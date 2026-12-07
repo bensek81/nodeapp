@@ -1,0 +1,5 @@
+__code-examples__css__disable_click_css__?
+.avoid-clicks {   pointer-events: none; }
+button.disabled{   pointer-events: none; }
+a.isDisabled {   pointer-events: none; }
+document.oncontextmenu = new Function(&quot;return false;&quot;); 

@@ -1,0 +1,2 @@
+__code-examples__php__php_load_specific_post_id_on_language__?
+// 1- retrieve the right post ID $my_postid = apply_filters( 'wpml_object_id', 1416 , 'post', false ); //wpml $my_postid = icl_object_id(1416 , 'post', false ); //polylang @deprecated  $content_post = get_post($my_postid); // 2-use post id

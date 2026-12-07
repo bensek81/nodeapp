@@ -1,0 +1,2 @@
+__code-examples__css__how_can_i_reset_the_paswd_of_my_subrion_admin_panel__?
+$iaUsers = $iaCore-&gt;factory('users');$iaCore-&gt;iaDb-&gt;update(array('password' =&gt; $iaUsers-&gt;encodePassword('PASSWORD')), iaDb::convertIds('REAL_USERNAME', 'username'), null, iaUsers::getTable());

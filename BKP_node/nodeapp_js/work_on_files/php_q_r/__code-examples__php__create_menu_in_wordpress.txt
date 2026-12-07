@@ -1,0 +1,4 @@
+__code-examples__php__create_menu_in_wordpress__?
+function wpb_custom_new_menu() { &nbsp;&nbsp;register_nav_menus( &nbsp;&nbsp;&nbsp;&nbsp;array( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'my-custom-menu' =&gt; __( 'My Custom Menu' ), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'extra-menu' =&gt; __( 'Extra Menu' ) &nbsp;&nbsp;&nbsp;&nbsp;) &nbsp;&nbsp;); } add_action( 'init', 'wpb_custom_new_menu' ); 
+function wpb_custom_new_menu() {   register_nav_menus(     array(       'my-custom-menu' =&gt; __( 'My Custom Menu' ),       'extra-menu' =&gt; __( 'Extra Menu' )     )   ); } add_action( 'init', 'wpb_custom_new_menu' ); &lt;?php wp_nav_menu( array(      'theme_location' =&gt; 'my-custom-menu',      'container_class' =&gt; 'custom-menu-class' ) );  ?&gt;
+&lt;?php wp_nav_menu( array(  &nbsp;&nbsp;&nbsp;&nbsp;'theme_location' =&gt; 'my-custom-menu',  &nbsp;&nbsp;&nbsp;&nbsp;'container_class' =&gt; 'custom-menu-class' ) );  ?&gt; 

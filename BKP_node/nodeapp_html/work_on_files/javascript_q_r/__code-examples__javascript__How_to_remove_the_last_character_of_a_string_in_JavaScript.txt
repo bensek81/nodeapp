@@ -1,0 +1,7 @@
+__code-examples__javascript__How_to_remove_the_last_character_of_a_string_in_JavaScript__?
+var str = 'mystring';  // the character 'g' will be removed str = str.slice(0, -1);
+let str = &quot;Hello Worlds&quot;; str = str.slice(0, -1);
+const text = 'abcdef' const editedText = text.slice(0, -1) //'abcde' 
+str=str.slice(0, -1);
+str = str.substring(0, str.length - 1);
+var str = &quot;Hello TecAdmin!&quot;; var newStr = str.slice(0, -1);

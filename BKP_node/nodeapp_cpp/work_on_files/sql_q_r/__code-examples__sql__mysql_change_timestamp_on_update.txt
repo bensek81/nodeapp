@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_change_timestamp_on_update__?
+ALTER TABLE whatevertable      CHANGE whatevercolumn              whatevercolumn TIMESTAMP NOT NULL                            DEFAULT CURRENT_TIMESTAMP                             ON UPDATE CURRENT_TIMESTAMP;

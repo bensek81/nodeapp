@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__regex_to_get_part_of_word_nodejs__?
+/\(\{#(.*?)#\})\)/g.exec("({#test#})")[1] === "test"

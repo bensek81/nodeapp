@@ -1,0 +1,7 @@
+__code-examples__css__css_font-size__?
+.class { 	font-size: 12px; }
+p { 	font-size: 150% /*px, cm, in, etc.*/;  }
+font-size: 2em;
+#selector{     font-size:20px; }
+/* &lt;absolute-size&gt; values */ font-size: xx-small; font-size: x-small; font-size: small; font-size: medium; font-size: large; font-size: x-large; font-size: xx-large; font-size: xxx-large;  /* &lt;relative-size&gt; values */ font-size: smaller; font-size: larger;  /* &lt;length&gt; values */ font-size: 12px; font-size: 0.8em;  /* &lt;percentage&gt; values */ font-size: 80%;  /* Global values */ font-size: inherit; font-size: initial; font-size: unset;
+/* you can set the font size using font-size: and a number followed by px */  .class {   font-size: 60px; }

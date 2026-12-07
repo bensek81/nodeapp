@@ -1,0 +1,2 @@
+__code-examples__java__mockito_verify_not_called__?
+import static org.mockito.Mockito.never; import static org.mockito.Mockito.verify;  // ...  verify(dependency, never()).someMethod(); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__set_a_discord_js_v12_bot_activity__?
+// Set the client user's activity client.user.setActivity('some activity ', { type: 'WATCHING' })   .then(presence =&gt; console.log(`Activity set to ${presence.activities[0].name}`))   .catch(console.error);

@@ -1,0 +1,2 @@
+__code-examples__python__type_object_%27datetime.datetime%27_has_no_attribute_%27timedelta%27__?
+# Use either import datetime datetime.datetime.timedelta() # or from datetime import datetime datetime.timedelta() # But do not use (as you currently are): from datetime import datetime datetime.datetime.timedelta()

@@ -1,0 +1,2 @@
+__code-examples__javascript__nodejs_remove_unsafe_string__?
+const str = &quot;abc's test#s&quot;; console.log(str.replace(/[^a-zA-Z ]/g, &quot;&quot;));

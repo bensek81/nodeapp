@@ -1,0 +1,62 @@
+__code-examples__javascript__frameworks__react__react.js__?
+This is a formatted version of Komadori's answer 
+(https://tinyurl.com/Komadori)
+React is a JavaScript library for building user interfaces. 
+It is maintained by Facebook and a community of 
+individual developers and companies. 
+React can be used as a base in the development of single-page 
+or mobile applications.
+__code-examples__javascript__frameworks__react__react.js__?
+//npm
+npx create-react-app my-app
+
+//yarn
+yarn create react-app my-react-app__code-examples__javascript__frameworks__react__react.js__?
+Open source front end javascript library__code-examples__javascript__frameworks__react__react.js__?
+A JavaScript library for building user interfaces__code-examples__javascript__frameworks__react__react.js__?
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+
+// Example usage: <ShoppingList name="Mark" />__code-examples__javascript__frameworks__react__react.js__?
+// import { Link } from "react-router-dom";
+ import { IBlog as IProp } from "./useFetch"
+
+
+const BlogList: React.FC<IProp> = ({ data }: IProp) => {
+
+    const renderList = () => {
+    return data.map((blogIndex) => {
+        return (
+                <div className='blog-preview' key={blogIndex.id}>
+                    <a href={`/blogs/${blogIndex.id}`}>
+                        <h2>{blogIndex.title}</h2>
+                        <p>Written by {blogIndex.author}</p>
+                    </a>
+
+                </div>
+            )
+            
+        })
+        
+    }
+    return (
+        <ul>
+            {renderList()} 
+        </ul>
+    )
+
+}
+
+export default BlogList;

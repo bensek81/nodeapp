@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_see_what_port_mysql_is_running_on__?
+mysql -u root mysql&gt; SHOW GLOBAL VARIABLES LIKE 'PORT'; # Default port is 3306 for MySQL

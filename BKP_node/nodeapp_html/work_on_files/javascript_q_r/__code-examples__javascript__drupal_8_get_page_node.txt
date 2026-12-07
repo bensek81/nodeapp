@@ -1,0 +1,2 @@
+__code-examples__javascript__drupal_8_get_page_node__?
+// Get page node. $node = \Drupal::routeMatch()-&gt;getParameter('node');  // Get page entity. $params = \Drupal::routeMatch()-&gt;getParameters()-&gt;all(); $entity = reset($params); 

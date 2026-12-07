@@ -1,0 +1,53 @@
+__code-examples__javascript__frameworks__react__react_native_autofocus_on_text_input_with_keyboard_display__?
+  const [isFocused, setIsFocued] = React.useState(true)
+
+  const setFocus = React.useCallback(() => {
+    setIsFocued(true)
+  }, [])
+
+  const setBlur = React.useCallback(() => {
+    setIsFocued(false)
+  }, [])
+
+  const navi = useNavigation()
+
+  React.useEffect(() => {
+    navi.addListener('focus', setFocus)
+    navi.addListener('blur', setBlur)
+    return () => {
+      navi.removeListener('focus', setFocus)
+      navi.removeListener('blur', setBlur)
+    }
+  }, [])
+
+  return (
+    <View>
+        {focused && <TextInput autoFocus />}
+    </View>
+  )__code-examples__javascript__frameworks__react__react_native_autofocus_on_text_input_with_keyboard_display__?
+  const [isFocused, setIsFocued] = React.useState(true)
+
+  const setFocus = React.useCallback(() => {
+    setIsFocued(true)
+  }, [])
+
+  const setBlur = React.useCallback(() => {
+    setIsFocued(false)
+  }, [])
+
+  const navi = useNavigation()
+
+  React.useEffect(() => {
+    navi.addListener('focus', setFocus)
+    navi.addListener('blur', setBlur)
+    return () => {
+      navi.removeListener('focus', setFocus)
+      navi.removeListener('blur', setBlur)
+    }
+  }, [])
+
+  return (
+    <View>
+        {focused && <TextInput autoFocus />}
+    </View>
+  )

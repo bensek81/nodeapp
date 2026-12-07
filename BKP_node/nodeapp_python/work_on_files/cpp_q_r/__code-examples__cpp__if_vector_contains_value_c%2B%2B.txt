@@ -1,0 +1,2 @@
+__code-examples__cpp__if_vector_contains_value_c%2B%2B__?
+#include &lt;algorithm&gt;  if(std::find(v.begin(), v.end(), x) != v.end()) {     /* v contains x */ } else {     /* v does not contain x */ }

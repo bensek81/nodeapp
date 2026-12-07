@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_postion_of_page_where_i_click_in_jquery__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>position demo</title>
+  <style>
+ 
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<div>
+  <p>Hello</p>
+</div>
+<p></p>
+ 
+<script>
+var p = $( "p" ).first();
+var position = p.position();
+$( "p" ).last().text( "left: " + position.left + ", top: " + position.top );
+</script>
+ 
+</body>
+</html>

@@ -1,0 +1,2 @@
+__code-examples__python__left_join_outer_apply__?
+--Script #3 - OUTER APPLY and LEFT OUTER JOIN  SELECT * FROM Department D  OUTER APPLY     (     SELECT * FROM Employee E     WHERE E.DepartmentID = D.DepartmentID     ) A  GO   SELECT * FROM Department D  LEFT OUTER JOIN Employee E ON D.DepartmentID = E.DepartmentID  GO 

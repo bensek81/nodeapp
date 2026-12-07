@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb_select_multiple_rows_into_one_column__?
+SELECT 	GROUP_CONCAT(DISTINCT id SEPARATOR ', ') AS 'ids' FROM 	table_name WHERE 	column_name = 'value' 

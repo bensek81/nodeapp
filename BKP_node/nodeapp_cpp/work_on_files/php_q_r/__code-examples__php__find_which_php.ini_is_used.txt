@@ -1,0 +1,6 @@
+__code-examples__php__find_which_php.ini_is_used__?
+php -i | grep &quot;Loaded Configuration File&quot; 
+for cmd : php --ini    for code : use php_ini_loaded_file() as :=  $inipath = php_ini_loaded_file(); if ($inipath) {     echo 'Loaded php.ini: ' . $inipath; } else {     echo 'A php.ini file is not loaded'; }
+php --ini 
+run: php --ini
+1. Create test.php file with the following content  2. &lt;?php phpinfo(); ?&gt;  3. Put it in the root of the site (or in a public folder)  4. Open the file on your browser &quot;domaine.com/test.php&quot;  4. Look for &quot;Loaded Configuration File&quot;

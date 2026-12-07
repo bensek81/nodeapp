@@ -1,0 +1,7 @@
+__code-examples__shell__git_add_git_commit__?
+git add . git commit -m &quot;intial commit&quot; git push npm run deploy  
+Set GIT_COMMITTER_DATE=&quot;Wed Sep 23 9:40 2015 +0200&quot; git commit --amend --date &quot;Wed Sep 23 9:40 2015 +0200&quot; 
+git add index.html css/styles.css git add . git commit -m &quot;Change titles and styling on homepage&quot;
+git checkout &lt;commit&gt;
+//to add a single file git add &lt;FILE_NAME&gt;  //to add all changed files git add -A
+//to add file to the repository 1. git add youFilePath  //if you want to add all file then 2. git add .

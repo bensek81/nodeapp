@@ -1,0 +1,2 @@
+__code-examples__python__all_permutation_from_2_arrays_python__?
+&gt;&gt;&gt; import itertools &gt;&gt;&gt; a = ['foo', 'bar', 'baz'] &gt;&gt;&gt; b = ['x', 'y', 'z', 'w']  &gt;&gt;&gt; for r in itertools.product(a, b): print r[0] + r[1] foox fooy fooz foow barx bary barz barw bazx bazy bazz bazw 

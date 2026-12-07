@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_find_div_with_data_attribute_value__?
+/* html */
+<a data-id="123">link</a>
+
+/* js */
+$(this).attr("data-id") // returns string "123"
+
+$(this).data("id") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__jquery_find_div_with_data_attribute_value__?
+$("body").find("[data-searchme='" + var_value + "']"); 

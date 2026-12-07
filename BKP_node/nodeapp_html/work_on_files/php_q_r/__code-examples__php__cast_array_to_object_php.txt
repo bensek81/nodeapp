@@ -1,0 +1,4 @@
+__code-examples__php__cast_array_to_object_php__?
+$object = (object) $array;
+$object = json_decode(json_encode($array), FALSE); 
+$arrayResult = array_map(function($array){     return (object)$array; }, $yourOrinalArray);

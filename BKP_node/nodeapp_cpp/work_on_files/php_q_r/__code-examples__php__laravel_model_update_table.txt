@@ -1,0 +1,6 @@
+__code-examples__php__laravel_model_update_table__?
+ModelName::whereId($id)-&gt;update($request-&gt;all());
+$flight = App\Models\Flight::find(1);  $flight-&gt;name = 'New Flight Name';  $flight-&gt;save();
+// Eloquent's Model::query() returns the query builder  Model::where()-&gt;get(); // Is the same as  Model::query()-&gt;where()-&gt;get();  Model::query(); // Can be useful to add query conditions based on certain requirements  // See https://stackoverflow.com/questions/51517203/what-is-the-meaning-of-eloquents-modelquery
+Post::where('id',3)-&gt;update(['title'=&gt;'Updated title']); 
+$post = Post::find(3); $post-&gt;title = &quot;Updated title&quot;; $post-&gt;save();   or          $affectedRows = Post::where(&quot;id&quot;, 3)-&gt;update([&quot;title&quot; =&gt; &quot;Updated title&quot;]); 

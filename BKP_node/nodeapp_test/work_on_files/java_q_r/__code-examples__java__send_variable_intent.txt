@@ -1,0 +1,3 @@
+__code-examples__java__send_variable_intent__?
+String sessionId = getIntent().getStringExtra(&quot;EXTRA_SESSION_ID&quot;);
+Intent intent = new Intent(getBaseContext(), SignoutActivity.class); intent.putExtra(&quot;EXTRA_SESSION_ID&quot;, sessionId); startActivity(intent);

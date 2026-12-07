@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__view_engine_setup_express__?
+// 'ejs' view engine setup in express.js application
+app.set("view engine", "ejs");
+app.set("views", path.join(__dirname, "views"));

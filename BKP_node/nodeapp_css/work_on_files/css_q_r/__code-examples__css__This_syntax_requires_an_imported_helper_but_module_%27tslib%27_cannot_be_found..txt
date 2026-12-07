@@ -1,0 +1,2 @@
+__code-examples__css__This_syntax_requires_an_imported_helper_but_module_%27tslib%27_cannot_be_found.__?
+{   // ...rest of config   &quot;compilerOptions&quot;: {     // ...rest of compiler options     &quot;baseUrl: &quot;.&quot;,     &quot;paths&quot;: {       &quot;tslib&quot; : [&quot;path/to/node_modules/tslib/tslib.d.ts&quot;]     }   } } 

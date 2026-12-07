@@ -1,0 +1,6 @@
+__code-examples__shell__nvm_update_node__?
+nvm install-latest-npm
+//check node version &gt;node -v // let's install a program called n that will let us easily switch  //between Node versions. &gt;npm install -g n //Upgrading to the latest stable version &gt;n stable  //Changing to a specific version &gt;n 10.16.0 
+nvm install latest
+// to see which versions of node you have run: nvm ls  // example: // nvm ls //         v8.10.0 // -&gt;      v8.16.0 //       v10.21.0 //         system // default -&gt; 8.16.0 (-&gt; v8.16.0)  // in this case use nvm use 10.21.0  // you can also uninstall and reinstall if you are having issues // by following the steps in: // https://stackabuse.com/how-to-uninstall-node-js-from-mac-osx/
+#!/bin/sh  set -e  cd ~/.nvm  git fetch --tags TAG=$(git describe --tags `git rev-list --tags --max-count=1`) echo &quot;Checking out tag $TAG...&quot; git checkout &quot;$TAG&quot;  source ~/.nvm/nvm.sh

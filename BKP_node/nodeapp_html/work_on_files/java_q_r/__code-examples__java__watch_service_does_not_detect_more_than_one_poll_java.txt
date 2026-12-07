@@ -1,0 +1,2 @@
+__code-examples__java__watch_service_does_not_detect_more_than_one_poll_java__?
+Path pathBattlesFolder = Paths.get(&quot;filepath&quot;); WatchService watchService = pathBattlesFolder.getFileSystem().newWatchService(); pathBattlesFolder.register(watchService, StandardWatchEventKinds.ENTRY_MODIFY); WatchKey watchKey = null; while(true){    watchKey = watchService.poll();   if (watchKey != null){     if (watchKey.pollEvents().size() &gt; 0){       //if it gets here then something has been changed     }     watchKey.reset();   }  }  **watchKey.reset() should fix the problem.

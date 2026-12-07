@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__get_textarea_value_jquery__?
+$('input#mybutton').click(function() {
+    var text = $('textarea#mytextarea').val();
+    //send to server and process response
+});__code-examples__javascript__frameworks__jquery__get_textarea_value_jquery__?
+<textarea id="myTextarea">
+Hello World
+</textarea>
+
+<script>
+  var x = document.getElementById("myTextarea").value;
+</script>__code-examples__javascript__frameworks__jquery__get_textarea_value_jquery__?
+$("textarea").val()__code-examples__javascript__frameworks__jquery__get_textarea_value_jquery__?
+var message = $('textarea#message').val();

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_migration_rollback__?
+php artisan migrate:rollback --step=1
+php artisan migrate:rollback
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh
+$ php artisan migrate:fresh  Dropped all tables successfully. Migration table created successfully. Migrating: 2014_10_12_000000_create_users_table Migrated:  2014_10_12_000000_create_users_table Migrating: 2014_10_12_100000_create_password_resets_table Migrated:  2014_10_12_100000_create_password_resets_table 
+php artisan migrate:status
+php artisan make:migration CreateUsersTable

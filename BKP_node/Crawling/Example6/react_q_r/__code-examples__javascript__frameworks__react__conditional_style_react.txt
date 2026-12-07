@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__conditional_style_react__?
+class App extends Component {
+  constructor() {
+    super()
+    this.state = { isRed: true }
+  }
+
+  render() {
+    const isRed = this.state.isRed
+
+    return <p style={{ color: isRed ? 'red' : 'blue' }}>Example Text</p>
+  }
+}__code-examples__javascript__frameworks__react__conditional_style_react__?
+style={{ textDecoration: todo.completed && "line-through" }}
+
+style={{ textDecoration: todo.completed ? "line-through" : 'none' }}__code-examples__javascript__frameworks__react__conditional_style_react__?
+<ImageBackground source={Images.bg} style={ (navHeight==0) ? styles.bg1 : styles.bg2}>

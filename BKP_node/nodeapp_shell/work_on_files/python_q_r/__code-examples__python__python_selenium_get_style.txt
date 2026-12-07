@@ -1,0 +1,2 @@
+__code-examples__python__python_selenium_get_style__?
+firefox = webdriver.Firefox() element = firefox.find_element_by_css_selector(&quot;this element css selector here&quot;) attributeValue = element.get_attribute(&quot;style&quot;)

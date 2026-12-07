@@ -1,0 +1,5 @@
+__code-examples__python__reset_index_python__?
+&gt;&gt;&gt; df.reset_index(drop=True)     class  max_speed 0    bird      389.0 1    bird       24.0 2  mammal       80.5 3  mammal        NaN 
+df.reset_index(drop=True) 
+In [194]: df.reset_index(drop=True) Out[194]:    _worker_id  foo 0          A    1 1          B    2 2          C    3
+&gt;&gt;&gt; df.reset_index()     index   class  max_speed 0  falcon    bird      389.0 1  parrot    bird       24.0 2    lion  mammal       80.5 3  monkey  mammal        NaN 

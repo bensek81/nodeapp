@@ -1,0 +1,3 @@
+__code-examples__php__remove_slashes_from_json_php__?
+echo stripslashes('{\&quot;test\&quot;:{\&quot;test1\&quot;:{\&quot;test1\&quot;:[{\&quot;test2\&quot;:\&quot;1\&quot;,\&quot;test3\&quot;: \&quot;foo\&quot;,\&quot;test4\&quot;:\&quot;bar\&quot;,\&quot;test5\&quot;:\&quot;test7\&quot;}]}}}'); 
+json_decode($val, true, JSON_UNESCAPED_SLASHES);

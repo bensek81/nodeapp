@@ -1,0 +1,5 @@
+__code-examples__sql__postgres_update_multiple_columns__?
+UPDATE table SET column1 = value1,     column2 = value2 ,... WHERE 	condition;
+UPDATE table_name  SET column_one = TRUE,     column_two = 'some string',     column_three = 558, WHERE column_four = 'some other string'
+                                     ALTER TABLE customer  ADD COLUMN fax VARCHAR, ADD COLUMN email VARCHAR;
+UPDATE table_name SET column1 = value1,     column2 = value2,     ... WHERE condition;

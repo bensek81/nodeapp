@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_float_value_in_json_java__?
+import java.math.BigDecimal; float mFloat = BigDecimal.valueOf(yourJSONobject.getDouble(&quot;double&quot;)).floatValue(); 

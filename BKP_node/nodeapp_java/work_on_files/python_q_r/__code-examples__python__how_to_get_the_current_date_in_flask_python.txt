@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_the_current_date_in_flask_python__?
+from datetime import date //today is an object so you can get the day, month and year by //treating it as an object. eg: today.day, today.month, today.year today = date.today() print(&quot;Today's date:&quot;, today)

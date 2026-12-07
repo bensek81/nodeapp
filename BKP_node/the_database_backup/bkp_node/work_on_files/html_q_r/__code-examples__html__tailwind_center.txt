@@ -1,0 +1,7 @@
+__code-examples__html__tailwind_center__?
+&lt;div class=&quot;flex justify-between ...&quot;&gt;
+absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 
+&lt;div class=&quot;flex items-center ...&quot;&gt;   &lt;div&gt;1&lt;/div&gt;   &lt;div&gt;2&lt;/div&gt;   &lt;div&gt;3&lt;/div&gt; &lt;/div&gt;
+&lt;span class=&quot;inline-block align-middle ...&quot;&gt;...&lt;/span&gt;
+&lt;div class=&quot;flex justify-center ...&quot;&gt;   &lt;div&gt;1&lt;/div&gt;   &lt;div&gt;2&lt;/div&gt;   &lt;div&gt;3&lt;/div&gt; &lt;/div&gt;
+	Class			Properties items-start		align-items: flex-start; items-end		align-items: flex-end; items-center	align-items: center; items-baseline	align-items: baseline; items-stretch	align-items: stretch;

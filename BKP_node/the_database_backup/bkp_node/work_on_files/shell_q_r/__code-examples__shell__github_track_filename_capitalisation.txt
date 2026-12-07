@@ -1,0 +1,3 @@
+__code-examples__shell__github_track_filename_capitalisation__?
+git config core.ignorecase false
+If you need to commit files renaming, just capitalization, and you have a problems with staging/commiting, as option  - Change capitalization of &quot;file&quot; name and add &quot;1&quot; to the end (or other symbol) - Stage (without commit) = result &quot;File1&quot; - renaming files - Remove &quot;1&quot; from the end - Stage (without commit) = result &quot;File&quot; - renaming files (only capitalization now) - Do commit.

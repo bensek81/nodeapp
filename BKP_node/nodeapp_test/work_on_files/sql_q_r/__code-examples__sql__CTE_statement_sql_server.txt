@@ -1,0 +1,2 @@
+__code-examples__sql__CTE_statement_sql_server__?
+WITH Employee_CTE (EmployeeNumber, Title) AS (SELECT NationalIDNumber,         JobTitle  FROM&nbsp;&nbsp; HumanResources.Employee) SELECT EmployeeNumber,        Title FROM&nbsp;&nbsp; Employee_CTE

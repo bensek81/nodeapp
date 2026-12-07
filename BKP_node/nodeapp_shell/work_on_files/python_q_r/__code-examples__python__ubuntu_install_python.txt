@@ -1,0 +1,7 @@
+__code-examples__python__ubuntu_install_python__?
+# first do: sudo apt-get update # after do: sudo apt-get install python3.6 # then it should be installed
+sudo apt-get install python3.7
+sudo apt update sudo apt install software-properties-common sudo add-apt-repository ppa:deadsnakes/ppa sudo apt update sudo apt install python3.8
+sudo apt install python3.8
+wget https://www.python.org/ftp/python/3.7.5/Python-3.7.5.tgz
+cd /tmp curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py python get-pip.py

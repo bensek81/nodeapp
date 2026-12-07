@@ -1,0 +1,2 @@
+__code-examples__shell__load_a_dump_in_postgres_12__?
+# To reload the dump in the database newdb.  pg_restore -d newdb mydumpfile # To reload the dump in a created db. psql -Umyuser mydatabase &lt; mydumpfile

@@ -1,0 +1,7 @@
+__code-examples__css__css_background_image_size_to_fit_screen__?
+html {     height: 100% } body {     background-image:url(&quot;../images/myImage.jpg&quot;);     background-repeat: no-repeat;     background-size: 100% 100%; }
+html {    background: url(images/bg.jpg) no-repeat      center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+#example1 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+html {     height: 100%; } body {     color: #999;     background: url('../images/background/main_bg.jpg') no-repeat center center fixed;     font-family: 'Roboto', sans-serif;     -webkit-background-size: cover;     -moz-background-size: cover;     -o-background-size: cover;     background-size: cover; }

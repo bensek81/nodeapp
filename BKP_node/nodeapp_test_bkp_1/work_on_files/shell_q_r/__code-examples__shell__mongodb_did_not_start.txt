@@ -1,0 +1,2 @@
+__code-examples__shell__mongodb_did_not_start__?
+sudo rm /var/lib/mongodb/mongod.lock mongod --repair sudo service mongodb start  This should solve the problem    

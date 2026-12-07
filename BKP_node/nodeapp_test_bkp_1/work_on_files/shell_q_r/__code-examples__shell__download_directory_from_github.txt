@@ -1,0 +1,4 @@
+__code-examples__shell__download_directory_from_github__?
+# use the web app below; simply copy and paste the github directory url https://downgit.github.io/#/home
+svn checkout https://github.com/user/repo/branches/mybranch/folder Or just use: https://download-directory.github.io/
+curl {url for downloading zip file} | 7z a -tzip {project name}-{branch name}/{folder path in that branch} 

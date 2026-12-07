@@ -1,0 +1,2 @@
+__code-examples__java__how_to_destroy_activity_in_android__?
+Intent intent = new Intent(this, NextActivity.class); startActivity(intent); finish(); 

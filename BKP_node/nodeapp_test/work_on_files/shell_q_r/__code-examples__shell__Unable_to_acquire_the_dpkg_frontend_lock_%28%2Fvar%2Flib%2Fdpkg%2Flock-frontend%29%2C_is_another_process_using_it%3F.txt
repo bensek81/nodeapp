@@ -1,0 +1,7 @@
+__code-examples__shell__Unable_to_acquire_the_dpkg_frontend_lock_%28%2Fvar%2Flib%2Fdpkg%2Flock-frontend%29%2C_is_another_process_using_it%3F__?
+ps aux | grep -i dpkg  // Kill processes which are running sudo kill -9 &lt;pid&gt;  // Restart the accounts daemon sudo systemctl restart accounts-daemon
+Method 1 ps aux | grep -i apt sudo kill -9 &lt;process_id&gt;  Method 2  sudo lsof /var/lib/dpkg/lock sudo lsof /var/lib/apt/lists/lock sudo lsof /var/cache/apt/archives/lock  sudo kill -9 &lt;process_id&gt;  sudo rm /var/lib/apt/lists/lock sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock  sudo dpkg --configure -a  sudo apt update  
+ps aux | grep -i apt  sudo kill &lt;process_id&gt; # Check if the process was killed by running the &lsquo;ps aux | grep -i apt&rsquo; command. If it is still running, force kill it with SIGKILL signal:  sudo kill -9 &lt;process_id&gt; # Another, easier way would be to use the killall command. This will kill all the instances of a running program:  sudo killall apt apt-get
+sudo kill -9 PID sudo rm /var/lib/dpkg/lock-frontend sudo apt update
+sudo lsof /var/lib/dpkg/lock sudo lsof /var/lib/apt/lists/lock sudo lsof /var/cache/apt/archives/lock
+sudo rm /var/lib/apt/lists/lock sudo rm /var/cache/apt/archives/lock sudo rm /var/lib/dpkg/lock* 

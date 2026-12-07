@@ -1,0 +1,14 @@
+phptryit.asp?filename=tryphp_oper_arr_equality__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+$x = array("a" => "red", "b" => "green");  
+$y = array("c" => "blue", "d" => "yellow");  
+
+var_dump($x == $y);
+?>  
+
+</body>
+</html>

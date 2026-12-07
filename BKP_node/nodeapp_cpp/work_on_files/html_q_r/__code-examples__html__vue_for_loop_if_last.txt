@@ -1,0 +1,2 @@
+__code-examples__html__vue_for_loop_if_last__?
+&lt;span v-for=&quot;(val,key,index) of person&quot;&gt;   key: {{key}}, val: {{val}}, index: {{index}}   &lt;span v-if=&quot;index != Object.keys(person).length - 1&quot;&gt;, &lt;/span&gt; &lt;/span&gt; 

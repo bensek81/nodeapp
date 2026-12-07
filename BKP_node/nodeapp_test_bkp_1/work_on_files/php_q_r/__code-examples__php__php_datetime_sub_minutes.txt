@@ -1,0 +1,2 @@
+__code-examples__php__php_datetime_sub_minutes__?
+$datetime = new DateTime();  //PT 'TIME' M //PT30S -&gt; 30 Seconds //PT30M -&gt; 30 Minutes //PT30H -&gt; 30 Hours $datetime-&gt;sub(new DateInterval('PT12H30M')); 

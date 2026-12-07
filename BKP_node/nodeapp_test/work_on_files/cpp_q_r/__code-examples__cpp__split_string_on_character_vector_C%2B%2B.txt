@@ -1,0 +1,2 @@
+__code-examples__cpp__split_string_on_character_vector_C%2B%2B__?
+string s, tmp;  stringstream ss(s); vector&lt;string&gt; words;  // If there is one element (so komma) then push the whole string if(getline(ss, tmp, ',').fail()) {   words.push_back(s); } while(getline(ss, tmp, ',')){     words.push_back(tmp); } 

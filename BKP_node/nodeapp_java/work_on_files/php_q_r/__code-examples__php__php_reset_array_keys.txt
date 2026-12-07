@@ -1,0 +1,4 @@
+__code-examples__php__php_reset_array_keys__?
+$arr = array_values($arr)
+unset($foo[0]); // remove item at index 0 $foo2 = array_values($foo); // 'reindex' array
+foreach($input as &amp;$val) {    $val = array_values($val); }

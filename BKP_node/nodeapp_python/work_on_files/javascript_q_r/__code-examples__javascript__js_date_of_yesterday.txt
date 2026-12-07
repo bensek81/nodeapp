@@ -1,0 +1,4 @@
+__code-examples__javascript__js_date_of_yesterday__?
+var yesterday = new Date((new Date()).valueOf() - 1000*60*60*24); 
+var d = new Date(); d.setDate(d.getDate() - 1); 
+let today = new Date(); let yesterday = new Date();  yesterday.setDate(today.getDate() - 1);  console.log('Today: ' + today); console.log('Yesterday: ' + yesterday);

@@ -1,0 +1,3 @@
+__code-examples__shell__windows_delete_all_docker_images__?
+$ docker system prune --all 
+$images = docker images -a -q foreach ($image in $images) { docker image rm $image -f } 

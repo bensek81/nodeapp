@@ -1,0 +1,4 @@
+__code-examples__php__all_php_error_report__?
+// Report all PHP errors error_reporting(E_ALL); //or error_reporting(-1); //or error_reporting(0);
+//PHP functions ini_set('display_errors', 1); ini_set('display_startup_errors', 1); error_reporting(E_ALL);  //.htaccess php_flag display_startup_errors on php_flag display_errors on php_flag html_errors on php_flag log_errors on php_value error_log  /home/path/public_html/domain/PHP_errors.log
+// Report simple running errors error_reporting(E_ERROR | E_WARNING | E_PARSE);

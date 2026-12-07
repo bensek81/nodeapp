@@ -1,0 +1,6 @@
+__code-examples__php__php_unset_array_key__?
+$colors = array(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;);  //delete element in array by value &quot;green&quot; if (($key = array_search(&quot;green&quot;, $colors)) !== false) {     unset($colors[$key]); }
+unset($dataArray['key']); 
+$array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; unset($array[1]); //Key which you want to delete /* $array: [     [0] =&gt; a     [2] =&gt; c ] */ //OR $array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; array_splice($array, 1, 1);//Offset which you want to delet /* $array: [     [0] =&gt; a     [1] =&gt; c ] */
+unset($array['key-here']);
+$result_Member = $this-&gt;Member-&gt;get_list_member_belong_to_company($id);  /*  $result_Member = array( 	[10] =&gt; 10,     [20] =&gt; 11,     [30] =&gt; 12, ) */  // remove key, get values only $member_ids = array_values($result_Member);  /* $result_Member = array( 	[0] =&gt; 10,     [1] =&gt; 11,     [2] =&gt; 12, ) */

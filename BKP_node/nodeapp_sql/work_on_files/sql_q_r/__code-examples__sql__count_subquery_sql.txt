@@ -1,0 +1,2 @@
+__code-examples__sql__count_subquery_sql__?
+/*count sub query Depends on the use case, here are a few options*/  Select Count(*) from  ( --Sub query Select id from users  ) as userCount  Select * from  ( --Sub query select count(id) as cnt from Users where LastPasswordChangedDate &lt; '2021-01-01' ) as LastPasswordChangedDate  Select  ( 	--Sub query 	select count(id) as cnt from Users where LastPasswordChangedDate &lt; '2021-01-01' ) as LastPasswordChangedDateCount , * from Users where LastPasswordChangedDate &lt; '2021-01-01' 

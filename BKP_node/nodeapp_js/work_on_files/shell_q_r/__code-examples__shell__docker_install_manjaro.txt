@@ -1,0 +1,4 @@
+__code-examples__shell__docker_install_manjaro__?
+sudo pacman -S docker sudo usermod -aG docker $USER sudo systemctl enable --now docker sudo systemctl status docker
+pamac install docker docker-compose docker-machine sudo usermod -aG docker $USER sudo systemctl enable --now docker sudo systemctl status docker
+sudo pacman -S docker sudo usermod -aG docker $USER

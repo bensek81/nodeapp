@@ -1,0 +1,4 @@
+__code-examples__shell__linux_list_directories__?
+for d in */ ; do     echo &quot;$d&quot; done
+ls -d */
+find . -type f -follow -print

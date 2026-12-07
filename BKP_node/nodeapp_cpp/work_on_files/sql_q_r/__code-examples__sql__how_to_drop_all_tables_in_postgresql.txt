@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_drop_all_tables_in_postgresql__?
+DROP SCHEMA public CASCADE; CREATE SCHEMA public;
+DROP TABLE IF EXISTS tablename;
+DROP SCHEMA public CASCADE; CREATE SCHEMA public;  GRANT ALL ON SCHEMA public TO postgres; GRANT ALL ON SCHEMA public TO public;
+DO $$    DECLARE      r RECORD; BEGIN   FOR r IN      (       SELECT table_name        FROM information_schema.tables        WHERE table_schema=current_schema()     )    LOOP      EXECUTE 'DROP TABLE IF EXISTS ' || quote_ident(r.table_name) || ' CASCADE';   END LOOP; END $$ ;

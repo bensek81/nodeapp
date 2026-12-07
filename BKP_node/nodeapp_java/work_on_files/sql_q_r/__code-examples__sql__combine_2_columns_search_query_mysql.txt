@@ -1,0 +1,2 @@
+__code-examples__sql__combine_2_columns_search_query_mysql__?
+Select Contacts.*, Contacts.ID as CID  from Contacts  left join website_Data  on Contacts.ID = website_Data.ContactID  where CONCAT(Contacts.FirstName,' ', Contacts.LastName) LIKE '%Illusion Softwares%'  order by Contacts.`Created` DESC  

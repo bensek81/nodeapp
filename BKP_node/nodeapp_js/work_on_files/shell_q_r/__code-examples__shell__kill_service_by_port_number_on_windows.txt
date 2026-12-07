@@ -1,0 +1,4 @@
+__code-examples__shell__kill_service_by_port_number_on_windows__?
+netstat -ano | findstr &quot;PORT_NUMBER&quot;  taskkill /PID PORT_NUMBER /f
+taskkill /F /PID PORT_NUMBER
+kill $(lsof -t -i:8080) //kill port 8080

@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_std%3A%3Astring_find_and_replace__?
+#include &lt;string&gt; #include &lt;regex&gt;  using std::string;  string do_replace( string const &amp; in, string const &amp; from, string const &amp; to ) {   return std::regex_replace( in, std::regex(from), to ); }  string test = &quot;Remove all spaces&quot;; std::cout &lt;&lt; do_replace(test, &quot; &quot;, &quot;&quot;) &lt;&lt; std::endl; 

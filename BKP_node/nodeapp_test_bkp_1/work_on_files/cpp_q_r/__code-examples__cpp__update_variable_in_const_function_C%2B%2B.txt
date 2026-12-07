@@ -1,0 +1,2 @@
+__code-examples__cpp__update_variable_in_const_function_C%2B%2B__?
+//declare x mutable class A (){    mutable int x; public:    void func () const {       //change value of x here    } }; 

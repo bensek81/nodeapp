@@ -1,0 +1,2 @@
+__code-examples__shell__loop_from_array_bash__?
+#!/bin/bash # declare an array called array and define 3 values array=( one two three ) for i in &quot;${array[@]}&quot; do 	echo $i done

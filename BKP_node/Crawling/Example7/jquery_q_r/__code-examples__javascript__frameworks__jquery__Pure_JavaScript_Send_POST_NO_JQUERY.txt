@@ -1,0 +1,124 @@
+__code-examples__javascript__frameworks__jquery__Pure_JavaScript_Send_POST_NO_JQUERY__?
+const data = JSON.stringify({
+  example_1: 123,
+  example_2: 'Hello, world!',
+});
+
+fetch('example.php', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+  },
+  body: data,
+}).then(response => {
+  if (response.ok) {
+    response.text().then(response => {
+      console.log(response);
+    });
+  }
+});
+__code-examples__javascript__frameworks__jquery__Pure_JavaScript_Send_POST_NO_JQUERY__?
+/*create an XMLHttpRequest object*/
+
+let GethttpRequest=function(){  
+  let httpRequest=false;
+  if(window.XMLHttpRequest){
+    httpRequest   =new XMLHttpRequest();
+    if(httpRequest.overrideMimeType){
+    httpRequest.overrideMimeType('text/xml');
+    }
+  }else if(window.ActiveXObject){
+    try{httpRequest   =new ActiveXObject("Msxml2.XMLHTTP");
+  }catch(e){
+      try{
+        httpRequest   =new ActiveXObject("Microsoft.XMLHTTP");
+      }catch(e){}
+    }
+  }
+  if(!httpRequest){return 0;}
+  return httpRequest;
+}
+
+  /*Defining a function to make the request every time when it is needed*/
+
+  function MakeRequest(){
+
+    let uriPost       ="myURL";
+    let xhrPost       =GethttpRequest();
+    let fdPost        =new FormData();
+    let date          =new Date();
+
+    /*data to be sent on server*/
+    let data          = { 
+                        "name"      :"name",
+                        "lName"     :"lName",
+                        "phone"     :"phone",
+                        "key"       :"key",
+                        "password"  :"date"
+                      };
+
+    let JSONdata =JSON.stringify(data);             
+    fdPost.append("data",JSONdata);
+    xhrPost.open("POST" ,uriPost, true);
+    xhrPost.timeout = 9000;/*the time you need to quit the request if it is not completed*/
+    xhrPost.onloadstart = function (){
+      /*do something*/
+    };
+    xhrPost.onload      = function (){
+      /*do something*/
+    };
+    xhrPost.onloadend   = function (){
+      /*do something*/
+    }
+    xhrPost.onprogress  =function(){
+      /*do something*/
+    }
+
+    xhrPost.onreadystatechange =function(){
+
+      if(xhrPost.readyState < 4){
+
+      }else if(xhrPost.readyState === 4){
+
+        if(xhrPost.status === 200){
+
+          /*request succesfull*/
+
+        }else if(xhrPost.status !==200){
+
+          /*request failled*/
+
+        }
+
+      }
+
+
+   }
+  xhrPost.ontimeout = function (e){
+    /*you can stop the request*/
+  }
+  xhrPost.onerror = function (){
+    /*you can try again the request*/
+  };
+  xhrPost.onabort = function (){
+    /*you can try again the request*/
+  };
+  xhrPost.overrideMimeType("text/plain; charset=x-user-defined-binary");
+  xhrPost.setRequestHeader("Content-disposition", "form-data");
+  xhrPost.setRequestHeader("X-Requested-With","xmlhttprequest");
+  xhrPost.send(fdPost);
+}
+
+/*PHP side
+<?php
+  //check if the variable $_POST["data"] exists isset() && !empty()
+  $data        =$_POST["data"];
+  $decodedData =json_decode($_POST["data"]);
+  //show a single item from the form
+  echo $decodedData->name;
+
+?>
+*/
+
+/*Usage*/
+MakeRequest();

@@ -1,0 +1,2 @@
+__code-examples__php__use_guzzle_http_client_laravel__?
+public function putGuzzleRequest()  {      $client = new \GuzzleHttp\Client();      $url = &quot;http://myexample.com/api/posts/1&quot;;      $myBody['name'] = &quot;Demo&quot;;      $request = $client-&gt;put($url,  ['body'=&gt;$myBody]);      $response = $request-&gt;send();        dd($response);  }

@@ -1,0 +1,2 @@
+__code-examples__php__php_read_zip_file_without_extracting__?
+As found as a comment on http://www.php.net/ziparchive:  The following code can be used to get a list of all the file names in a zip file.  &lt;?php $za = new ZipArchive();   $za-&gt;open('theZip.zip');   for( $i = 0; $i &lt; $za-&gt;numFiles; $i++ ){      $stat = $za-&gt;statIndex( $i );      print_r( basename( $stat['name'] ) . PHP_EOL );  } ?&gt;

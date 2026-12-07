@@ -1,0 +1,2 @@
+__code-examples__sql__implode_in_sql_query__?
+$sql = &quot;SELECT * FROM table WHERE comp_id IN ('&quot;       . implode(&quot;','&quot;, array_map('mysql_real_escape_string', $arr))       . &quot;')&quot;; 

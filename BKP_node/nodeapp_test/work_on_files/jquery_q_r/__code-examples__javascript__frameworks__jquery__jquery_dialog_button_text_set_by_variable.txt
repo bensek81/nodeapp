@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__jquery__jquery_dialog_button_text_set_by_variable__?
+$("#dialog_box").dialog({
+    autoOpen: false,
+    modal: true,
+    resizable: false,
+    buttons: [{
+        text: "Ok",
+        "id": "btnOk",
+        click: function () {
+            //okCallback();
+        },
+
+    }, {
+        text: "Cancel",
+        click: function () {
+            //cancelCallback();
+        },
+    }],
+    close: function () {
+        //do something
+    }
+});
+
+var newLabel = "Updated Label";
+$("#btnOk").html('<span class="ui-button-text">'+ newLabel +'</span>')

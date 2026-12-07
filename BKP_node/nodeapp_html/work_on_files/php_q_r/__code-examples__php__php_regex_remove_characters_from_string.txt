@@ -1,0 +1,2 @@
+__code-examples__php__php_regex_remove_characters_from_string__?
+// not case sensetive replace // use &quot;/[..]/i&quot; for case sensetivie result $string = preg_replace(&quot;/[aeiou]/&quot;, '', $string);

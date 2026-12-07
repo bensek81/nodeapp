@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__Inject_Javascript_Function_not_working_in_Android_React_Native_WebView_but_work_fine_in_iOS_React_Native__?
+For android, while adding the javascript function we need to add it as part of DOM. For that, replace `function` with `document` in jsCode.  
+Ex:
+let jsCode = `docuement.doPopUp() {
+                        document.querySelector('#myBody').style.backgroundColor = 'red';
+                        alert('hello world from webview');
+                        }`;
+

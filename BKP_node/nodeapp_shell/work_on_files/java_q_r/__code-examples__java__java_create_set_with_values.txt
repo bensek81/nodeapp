@@ -1,0 +1,6 @@
+__code-examples__java__java_create_set_with_values__?
+Set&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList(&quot;a&quot;, &quot;b&quot;, &quot;c&quot;));
+//Creating HashSet  HashSet&lt;String&gt; set = new HashSet();   //adding elements   set.add(&quot;One&quot;);     set.add(&quot;Two&quot;);      //Removing element); set.remove(&quot;One&quot;);   //Removing all the elements available in the set   set.clear();  
+Set&lt;String&gt; h = new HashSet&lt;&gt;(Arrays.asList(&quot;a&quot;, &quot;b&quot;)); 
+Set&lt;E&gt; h = new HashSet&lt;E&gt;();
+HashSet&lt;String&gt; h = new HashSet&lt;String&gt;();

@@ -1,0 +1,4 @@
+__code-examples__javascript__Can%27t_find_Node.js_binary_%22node%22%3A_path_does_not_exist._Make_sure_Node.js_is_installed_and_in_your_PATH%2C_or_set_the_%22runtimeExecutable%22_in_your_launch.json__?
+    &quot;runtimeExecutable&quot;: &quot;/usr/local/bin/node&quot; 
+// inside launch.json {   	...   	&quot;configurations&quot;: [     	{           	... 			// add this line: 			&quot;runtimeExecutable&quot;: &quot;/usr/local/bin/node&quot; 	        ...         }     ] }
+# VS CODE  ### Debugging  // launch.json {   &quot;version&quot;: &quot;15.4.0&quot;,   &quot;configurations&quot;: [     {       &quot;type&quot;: &quot;node&quot;,       &quot;runtimeVersion&quot;: &quot;15.4.0&quot;,       &quot;request&quot;: &quot;launch&quot;,       &quot;name&quot;: &quot;Launch&quot;,       &quot;program&quot;: &quot;${workspaceFolder}/index.js&quot;     }   ] }

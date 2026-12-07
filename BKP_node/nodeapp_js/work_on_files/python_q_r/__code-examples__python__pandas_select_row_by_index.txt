@@ -1,0 +1,7 @@
+__code-examples__python__pandas_select_row_by_index__?
+#for single row df.loc[ index , : ]  # for multiple rows indices = [1, 20, 33, 47, 52 ] new_df= df.iloc[indices, :]
+df.iloc[[index]] 
+row_data = df.loc[ 'a' , : ]
+dfObj.iloc[: , [0, 2]] 
+from pandas import DataFrame  boxes = {'Color': ['Green','Green','Green','Blue','Blue','Red','Red','Red'],          'Shape': ['Rectangle','Rectangle','Square','Rectangle','Square','Square','Square','Rectangle'],          'Price': [10,15,5,5,10,15,15,5]         }  df = DataFrame(boxes, columns= ['Color','Shape','Price'])  select_color = df.loc[df['Color'] == 'Green'] print (select_color) 
+iloc - default indexes (system generated) loc - table indexes or we manually given indexes 

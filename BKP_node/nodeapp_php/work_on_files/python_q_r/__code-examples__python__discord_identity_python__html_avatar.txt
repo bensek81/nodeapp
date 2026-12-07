@@ -1,0 +1,2 @@
+__code-examples__python__discord_identity_python__html_avatar__?
+@client.command() async def avatar(ctx, *,  avamember : discord.Member=None):     userAvatarUrl = avamember.avatar_url     await ctx.send(userAvatarUrl)

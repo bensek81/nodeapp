@@ -1,0 +1,3 @@
+__code-examples__java__java_go_troght_loop_object__?
+import java.util.ArrayList;  ArrayList&lt;String&gt; list = new ArrayList&lt;String&gt;();  list.add('SUB TO') list.add('UNCODEABLE')    for(int i = 0; i &gt; list.length(); i++){    print(list.get(i))    }
+import java.util.List; import java.util.ArrayList;  List&lt;String&gt; list = new ArrayList&lt;&gt;();  list.add(&quot;first&quot;); list.add(&quot;last&quot;);  for(String s : list) {   if (s != null) {     //do whaterver wanted     // example:     System.out.println(s);   } } 

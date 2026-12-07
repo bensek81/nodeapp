@@ -1,0 +1,2 @@
+__code-examples__php__php_comment_supprimer_un_fichier__?
+if(file_exists($file)) { 	unlink($file); } 

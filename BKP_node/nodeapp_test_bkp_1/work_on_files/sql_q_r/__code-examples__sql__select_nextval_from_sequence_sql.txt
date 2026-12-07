@@ -1,0 +1,2 @@
+__code-examples__sql__select_nextval_from_sequence_sql__?
+SELECT schema.seq_name.NEXTVAL FROM dual;  INSERT INTO table_name (VALUE1) VALUES ( 	schema.seq_name.NEXTVAL AS VALUE1 );

@@ -1,0 +1,10 @@
+__code-examples__javascript__javascript_replace_spaces_with_dashes__?
+title = title.replace(/\s/g , &quot;-&quot;);
+// replaces space with '-' str = str.replace(/ /g, &quot;-&quot;); // or str = str.split(' ').join('-');
+let originalText = 'This is my text'; let dashedText = originalText.replace(/ /g, '-');
+title = title.replace(/\s/g , &quot;-&quot;); var html = &quot;&lt;div&gt;&quot; + title + &quot;&lt;/div&gt;&quot;; // ...
+__code-examples__javascript__javascript_replace_spaces_with_dashes__?
+title = title.replace(/\s/g , &quot;-&quot;);
+// replaces space with '-' str = str.replace(/ /g, &quot;-&quot;); // or str = str.split(' ').join('-');
+let originalText = 'This is my text'; let dashedText = originalText.replace(/ /g, '-');
+title = title.replace(/\s/g , &quot;-&quot;); var html = &quot;&lt;div&gt;&quot; + title + &quot;&lt;/div&gt;&quot;; // ...

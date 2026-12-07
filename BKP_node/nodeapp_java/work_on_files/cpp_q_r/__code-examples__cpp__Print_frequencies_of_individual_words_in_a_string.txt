@@ -1,0 +1,2 @@
+__code-examples__cpp__Print_frequencies_of_individual_words_in_a_string__?
+void printFrequency(string str) {     map&lt;string, int&gt; FW;     stringstream s(str);      string Word;      while (s &gt;&gt; Word)         FW[Word]++;     for (auto m : FW)         cout &lt;&lt; m.first &lt;&lt; &quot; -&gt; &quot; &lt;&lt; m.second &lt;&lt; &quot;\n&quot;; }     // Input: One Two Three One Three    	// Output One -&gt; 2     //        Three -&gt; 2     //        Two -&gt; 1

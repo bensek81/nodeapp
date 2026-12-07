@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_input_from_user_in_pyqt5__?
+name, result = QtWidgets.QInputDialog.getText(MainWindow, &quot;Name of the Team&quot;,                                                           &quot;Enter the name of your team:&quot;) # Put this code inside a function and connect it to any signal.

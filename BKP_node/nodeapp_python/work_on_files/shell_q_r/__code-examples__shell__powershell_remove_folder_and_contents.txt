@@ -1,0 +1,4 @@
+__code-examples__shell__powershell_remove_folder_and_contents__?
+Remove-Item -LiteralPath &quot;foldertodelete&quot; -Force -Recurse 
+Remove-Item 'D:\temp\Test Folder1'
+rmdir &lt;directory_name&gt;  # If you have something (files, other directories etc) in the directory you'll be asked if you want to delete those too.

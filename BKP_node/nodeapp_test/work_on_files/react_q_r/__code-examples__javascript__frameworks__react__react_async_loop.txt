@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__react_async_loop__?
+const promises = [];
+
+for (let i=30; i >= 1; i--) {
+    const date = new Date();
+    const previousDay = Math.floor(date.setDate(date.getDate() - i) / 1000);
+    const url = `/api/darksky?latitude=${current.latitude}&longitude=${current.longitude},${previousDay}`;
+    promises.push(darkSky(url, this.onTimeRequestSuccess, this.onError));
+}
+
+Promise.all(promises).then(arrOfResults => {
+  // setState here
+});
+__code-examples__javascript__frameworks__react__react_async_loop__?
+public async Task RunAsync()
+{
+    var tasks = new List<Task>();
+ 
+    foreach (var x in new[] { 1, 2, 3 })
+    {
+        var task = DoSomethingAsync(x);
+        tasks.Add(task);
+    }
+ 
+    await Task.WhenAll();
+}

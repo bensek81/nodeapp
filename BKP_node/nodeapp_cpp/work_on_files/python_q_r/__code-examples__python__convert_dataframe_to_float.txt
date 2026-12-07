@@ -1,0 +1,6 @@
+__code-examples__python__convert_dataframe_to_float__?
+# convert all columns of DataFrame df = df.apply(pd.to_numeric) # convert all columns of DataFrame  # convert just columns &quot;a&quot; and &quot;b&quot; df[[&quot;a&quot;, &quot;b&quot;]] = df[[&quot;a&quot;, &quot;b&quot;]].apply(pd.to_numeric)
+df[&quot;data&quot;] = df[&quot;data&quot;].astype(float) 
+df_raw['PricePerSeat_Outdoor'] = pd.to_numeric(df_raw['PricePerSeat_Outdoor'], errors='coerce')
+You have four main options for converting types in pandas:  to_numeric() - provides functionality to safely convert non-numeric types (e.g. strings) to a suitable numeric type. (See also to_datetime() and to_timedelta().)  astype() - convert (almost) any type to (almost) any other type (even if it's not necessarily sensible to do so). Also allows you to convert to categorial types (very useful).  infer_objects() - a utility method to convert object columns holding Python objects to a pandas type if possible.  convert_dtypes() - convert DataFrame columns to the &quot;best possible&quot; dtype that supports pd.NA (pandas' object to indicate a missing value).  Read on for more detailed explanations and usage of each of these methods.
+df[df.columns[1:]] = df[df.columns[1:]].replace('[\$,]', '', regex=True).astype(float)

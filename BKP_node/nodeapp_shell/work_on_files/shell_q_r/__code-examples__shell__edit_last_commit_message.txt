@@ -1,0 +1,7 @@
+__code-examples__shell__edit_last_commit_message__?
+$ git commit --amend -m &quot;New and correct message&quot; 
+git commit --amend -m &quot;New commit message.&quot;
+$ git commit --amend -m &quot;New and correct message&quot;
+git commit --amend // press enter, editor would open
+# Displays a list of the last 3 commits on the current branch $ git rebase -i HEAD~3
+git commit --amend git push --force-with-lease &lt;repository&gt; &lt;branch&gt;

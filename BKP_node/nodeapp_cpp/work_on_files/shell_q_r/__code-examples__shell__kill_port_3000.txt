@@ -1,0 +1,7 @@
+__code-examples__shell__kill_port_3000__?
+#First run this, to get port information (with the port you want to kill) sudo lsof -i :3000   #Then run this, with &lt;PID&gt; replaced by the value in the column returned by previous command. kill -9 &lt;PID&gt;
+sudo kill -9 `sudo lsof -t -i:9001` 
+sudo lsof -i tcp:3000  
+kill -9 $(sudo lsof -t -i:8080) 
+npx kill-port 3000 
+kill $(lsof -t -i:3000)

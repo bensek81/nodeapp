@@ -1,0 +1,3 @@
+__code-examples__cpp__matrix_in_vector_c%2B%2B__?
+vector&lt;vector &lt;int&gt; &gt; matrix;  cout &lt;&lt; &quot;Row's Length: &quot; &lt;&lt; matrix.size(); cout&lt;&lt; &quot;Column's Length: &quot;&lt;&lt; matrix[0].size();
+std::vector&lt;vector&lt;int&gt;&gt; d; //std::vector&lt;int&gt; d; cout&lt;&lt;&quot;Enter the N number of ship and port:&quot;&lt;&lt;endl; cin&gt;&gt;in; cout&lt;&lt;&quot;\Enter preference etc..:\n&quot;; for(i=0; i&lt;in; i++){  cout&lt;&lt;&quot;ship&quot;&lt;&lt;i+1&lt;&lt;&quot;:&quot;&lt;&lt;' ';     for(j=0; j&lt;in; j++){     cin&gt;&gt;temp;     d.push_back(temp);// I don't know how to push_back here!!     } }

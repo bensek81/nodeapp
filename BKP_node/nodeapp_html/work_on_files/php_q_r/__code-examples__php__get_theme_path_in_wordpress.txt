@@ -1,0 +1,4 @@
+__code-examples__php__get_theme_path_in_wordpress__?
+&lt;img src=&quot;&lt;?php echo get_template_directory_uri(); ?&gt;/images/logo.png&quot; width=&quot;&quot; height=&quot;&quot; alt=&quot;&quot; /&gt; 
+// Get template directory example: &lt;img src=&quot;&lt;?php echo get_template_directory_uri(); ?&gt;/images/logo.png&quot; /&gt;  // If you use child theme you will have to use another function: &lt;img src=&quot;&lt;?php echo get_stylesheet_directory_uri(); ?&gt;/images/logo.png&quot; /&gt;   
+include( get_template_directory_uri() . '/includes/my_file.php' );

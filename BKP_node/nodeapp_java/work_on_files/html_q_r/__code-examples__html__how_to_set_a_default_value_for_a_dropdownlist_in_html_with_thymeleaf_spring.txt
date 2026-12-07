@@ -1,0 +1,2 @@
+__code-examples__html__how_to_set_a_default_value_for_a_dropdownlist_in_html_with_thymeleaf_spring__?
+    &lt;label for=&quot;drink&quot;&gt;Drink&lt;/label&gt;     &lt;select id=&quot;drink&quot; name=&quot;drink&quot;&gt;         &lt;option th:each=&quot;drink : ${drinks}&quot; th:text=&quot;${drink.name}&quot;                //drinks are an array of ENUMs here, drink.name are the lowercase equivalent                 th:value=&quot;${drink}&quot; th:selected=${drink==customer.drink}&gt;&lt;/option&gt; //the customer's last drink will be the default     &lt;/select&gt;

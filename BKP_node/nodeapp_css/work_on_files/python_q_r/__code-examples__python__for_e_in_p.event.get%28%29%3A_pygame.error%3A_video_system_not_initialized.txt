@@ -1,0 +1,2 @@
+__code-examples__python__for_e_in_p.event.get%28%29%3A_pygame.error%3A_video_system_not_initialized__?
+import pygame as p import sys  p.init() screen = p.display.set_mode((800, 800))  while True:     for e in p.event.get():         if e.type == p.QUIT:             p.quit()             sys.exit(1) 

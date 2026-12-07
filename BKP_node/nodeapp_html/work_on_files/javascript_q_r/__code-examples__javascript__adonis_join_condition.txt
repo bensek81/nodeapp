@@ -1,0 +1,2 @@
+__code-examples__javascript__adonis_join_condition__?
+let posts = await Posts   .query()   .leftJoin(&lsquo;post_titles&rsquo;, function () {   this       .on(&lsquo;post_titles.post_id&rsquo;, &lsquo;posts.id&rsquo;)       .andOn(&lsquo;post_titles.lang_code&rsquo;, Database.raw(&rsquo;?&rsquo;, [&lsquo;EN&rsquo;]))   })

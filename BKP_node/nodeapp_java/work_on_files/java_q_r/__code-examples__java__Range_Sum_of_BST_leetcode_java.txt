@@ -1,0 +1,2 @@
+__code-examples__java__Range_Sum_of_BST_leetcode_java__?
+class Solution {     public int rangeSumBST(TreeNode root, int low, int high) {     if(root == null)         return 0;          if(root.val &gt; high)     {         return rangeSumBST(root.left,low,high);     }       else if(root.val &lt; low)     {         return rangeSumBST(root.right,low,high);     }     else     {        return root.val + rangeSumBST(root.left,low,high) + rangeSumBST(root.right,low,high);     }          } }

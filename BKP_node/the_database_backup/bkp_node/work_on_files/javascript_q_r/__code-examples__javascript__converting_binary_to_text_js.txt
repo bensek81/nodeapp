@@ -1,0 +1,2 @@
+__code-examples__javascript__converting_binary_to_text_js__?
+function binaryAgent(str) {  var newBin = str.split(&quot; &quot;); var binCode = [];  for (i = 0; i &lt; newBin.length; i++) {     binCode.push(String.fromCharCode(parseInt(newBin[i], 2)));   } return binCode.join(&quot;&quot;); } binaryAgent('01000001 01110010 01100101 01101110 00100111 01110100'); //translates to &quot;Aren't&quot; 

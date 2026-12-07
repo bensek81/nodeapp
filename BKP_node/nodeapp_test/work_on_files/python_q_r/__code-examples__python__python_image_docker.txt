@@ -1,0 +1,2 @@
+__code-examples__python__python_image_docker__?
+FROM python:3.10.0a7-alpine3.13  WORKDIR /app  COPY requirements.txt .  RUN pip install -r requirements.txt   COPY . /app  EXPOSE 5000  ENTRYPOINT [ &quot;python&quot; ]   CMD [ &quot;app.py&quot; ]

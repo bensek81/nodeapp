@@ -1,0 +1,7 @@
+__code-examples__sql__sql_delete_column__?
+ALTER TABLE `claims_user_settings` DROP COLUMN `super_user`;
+ALTER TABLE &quot;table_name&quot; DROP &quot;column_name&quot;;
+ALTER TABLE tableName DROP COLUMN columnName;
+ALTER TABLE tableName DROP columnName;
+UPDATE TableName SET ColumnName = NULL
+Deletes a column from a table. Example: Removes the first_name column from the users table. ALTER TABLE users DROP COLUMN first_name

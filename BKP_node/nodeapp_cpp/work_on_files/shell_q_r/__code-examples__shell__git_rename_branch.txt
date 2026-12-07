@@ -1,0 +1,7 @@
+__code-examples__shell__git_rename_branch__?
+git branch -m &lt;oldname&gt; &lt;newname&gt; # Any Branch git branch -m &lt;newname&gt; # Current Branch  # For windows if you get &quot;Branch already exists&quot; error git branch -M &lt;newname&gt;
+# Rename the local branch to the new name git branch -m &lt;old_name&gt; &lt;new_name&gt;  # Delete the old branch on remote - where &lt;remote&gt; is, for example, origin git push &lt;remote&gt; --delete &lt;old_name&gt;  # Or shorter way to delete remote branch [:] git push &lt;remote&gt; :&lt;old_name&gt;  # Push the new branch to remote git push &lt;remote&gt; &lt;new_name&gt;  # Reset the upstream branch for the new_name local branch git push &lt;remote&gt; -u &lt;new_name&gt; 
+git branch -m &lt;new_name&gt;
+git branch &ndash;m old-name new-name  git push origin :old-name new-name git push origin &ndash;u new-name
+git push origin :old-name new-name
+git push origin &ndash;u new-name

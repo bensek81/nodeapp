@@ -1,0 +1,2 @@
+__code-examples__python__matplotlib.pyplot_imshow_size__?
+from matplotlib import pyplot as plt  plt.figure(figsize = (20,2)) plt.imshow(random.rand(8, 90), interpolation='nearest')

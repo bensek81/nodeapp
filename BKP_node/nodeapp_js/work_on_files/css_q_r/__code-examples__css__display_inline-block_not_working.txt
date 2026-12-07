@@ -1,0 +1,2 @@
+__code-examples__css__display_inline-block_not_working__?
+.ex, .ex2, .ex3 {     display: inline-block;     vertical-align: top;     margin: 0;     padding: 0;     height: 100%;  /* no need of height: 200px; here */ }                  /* if you need to extend it to parent height */                    /* then use height: 100% */ 

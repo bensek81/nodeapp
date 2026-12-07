@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_detach_and_appendto__?
+var alldivs = $("#first,#second,#third,#fourth");
+var wrapper = $(".operation");
+alldivs.hide();
+
+ var divs = $(alldivs).detach();
+    jQuery("input[name='gentype']").change(function () {
+        var label = $(this).val();
+        $(divs).each(function(){
+            if($(this).prop('id') == label){
+                $(wrapper).html('');
+                $(this).appendTo(wrapper).show();
+            }
+        });
+    })

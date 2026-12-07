@@ -1,0 +1,3 @@
+__code-examples__java__code_to_include_layout_from_java_in_android__?
+&lt;ViewStub     android:id=&quot;@+id/layout_stub&quot;     android:inflatedId=&quot;@+id/message_layout&quot;     android:layout_width=&quot;match_parent&quot;     android:layout_height=&quot;match_parent&quot;     android:layout_weight=&quot;0.75&quot; /&gt;
+ViewStub stub = (ViewStub) findViewById(R.id.layout_stub); stub.setLayoutResource(R.layout.whatever_layout_you_want); View inflated = stub.inflate();

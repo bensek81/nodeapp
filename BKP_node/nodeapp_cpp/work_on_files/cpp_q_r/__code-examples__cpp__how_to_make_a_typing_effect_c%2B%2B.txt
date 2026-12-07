@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_a_typing_effect_c%2B%2B__?
+int main() { string hello = &quot;Your text goes here&quot;; int x=0; while ( hello[x] != '\0') { 	cout &lt;&lt; hello[x]; 	Sleep(500); 	x++; }; 	return 0; }

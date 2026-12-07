@@ -1,0 +1,2 @@
+__code-examples__cpp__add_two_constant_char_pointers_c%2B%2B__?
+const char *one = &quot;Hello &quot;; const char *two = &quot;World&quot;;  string total( string(one) + two );  // to use the concatenation as const char*, use: total.c_str() 

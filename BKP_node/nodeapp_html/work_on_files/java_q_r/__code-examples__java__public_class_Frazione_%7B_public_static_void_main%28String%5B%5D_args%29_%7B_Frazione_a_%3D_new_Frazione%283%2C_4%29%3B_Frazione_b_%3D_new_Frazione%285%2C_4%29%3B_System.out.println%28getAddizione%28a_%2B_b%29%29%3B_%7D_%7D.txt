@@ -1,0 +1,2 @@
+__code-examples__java__public_class_Frazione_%7B_public_static_void_main%28String%5B%5D_args%29_%7B_Frazione_a_%3D_new_Frazione%283%2C_4%29%3B_Frazione_b_%3D_new_Frazione%285%2C_4%29%3B_System.out.println%28getAddizione%28a_%2B_b%29%29%3B_%7D_%7D__?
+public class Frazione {   public static void main(String[] args) { 	Frazione a = new Frazione(3, 4); 	Frazione b = new Frazione(5, 4);     System.out.println(getAddizione(a + b));   } }

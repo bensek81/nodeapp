@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_how_to_loop_through_a_vector_but_not_the_last_element__?
+std::vector&lt;int&gt; vec{1,2,3}; for (int* it{vec.begin()} ; it != std::prev(vec.end()) ; it++)   #Do something

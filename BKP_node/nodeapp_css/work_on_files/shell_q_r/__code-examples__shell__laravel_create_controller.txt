@@ -1,0 +1,7 @@
+__code-examples__shell__laravel_create_controller__?
+php artisan make:controller MyController
+php artisan make:controller UserController
+php artisan make:controller NameController
+php artisan make:controller ShowProfile
+php artisan make:controller MyController php artisan make:controller CompanyController --resource //To create with a Model php artisan make:controller CompanyController --resource --model=CompanyModel 
+class UserController extends Controller {     /**      * Instantiate a new controller instance.      *      * @return void      */     public function __construct()     {         $this-&gt;middleware('auth');          $this-&gt;middleware('log')-&gt;only('index');          $this-&gt;middleware('subscribed')-&gt;except('store');     } }

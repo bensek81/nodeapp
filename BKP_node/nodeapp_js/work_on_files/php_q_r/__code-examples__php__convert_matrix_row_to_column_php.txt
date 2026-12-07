@@ -1,0 +1,2 @@
+__code-examples__php__convert_matrix_row_to_column_php__?
+	public function flip($arr) { 		$out = array(); 	   		foreach ($arr as $key =&gt; $subarr) { 			foreach ($subarr as $subkey =&gt; $subvalue) { 				$out[$subkey][$key] = $subvalue; 			} 		} 	   		return $out; 	}

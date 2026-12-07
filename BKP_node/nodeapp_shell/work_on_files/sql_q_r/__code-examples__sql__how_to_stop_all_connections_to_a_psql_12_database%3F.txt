@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_stop_all_connections_to_a_psql_12_database%3F__?
+# Works for psql 12 select pg_terminate_backend(pid) from pg_stat_activity where datname='&lt;db_name&gt;';

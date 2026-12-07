@@ -1,0 +1,2 @@
+__code-examples__php__test_laravel_scheduler__?
+Set the cron to run after every minute: * * * * * cd /path-to-your-project &amp;&amp; php artisan schedule:run &gt;&gt; /dev/null 2&gt;&amp;1    Then inisde you kernel.php //For every minute $schedule-&gt;call(function () { 	Log::info('I ran after every 1 minute'); })-&gt;everyMinute(); //For every five minute $schedule-&gt;call(function () { 	Log::info('I ran after every 5 minute'); })-&gt;everyFiveMinutes();

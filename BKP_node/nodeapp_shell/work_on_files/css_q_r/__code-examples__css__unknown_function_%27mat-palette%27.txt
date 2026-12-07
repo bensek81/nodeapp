@@ -1,0 +1,2 @@
+__code-examples__css__unknown_function_%27mat-palette%27__?
+There is another way to define it for Angular 8+  Needed imports:  @import '~@angular/material/theming'; @use '~@angular/material' as mat; @include mat.core();  To define a palette: old way: $candy-app-warn:    mat-palette($mat-red); new way: $candy-app-warn:    mat.define-palette(mat.$red-palette);  More detailed here: https://material.angular.io/guide/theming

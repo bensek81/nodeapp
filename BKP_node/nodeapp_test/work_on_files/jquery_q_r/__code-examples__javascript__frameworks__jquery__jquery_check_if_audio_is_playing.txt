@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_audio_is_playing__?
+$("audio").on({
+    play:function(){ 
+      // the audio is playing!
+}});

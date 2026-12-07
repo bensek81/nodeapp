@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_custom_compare_in_set__?
+struct compare {     bool operator() (const int&amp; x, const int&amp; y) const {         return x&lt;y; // if x&lt;y then x will come before y. Change this condition as per requirement     } }; int main() {   set&lt;int,compare&gt; s; //use the comparator like this }

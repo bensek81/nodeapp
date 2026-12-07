@@ -1,0 +1,2 @@
+__code-examples__html__html_counter_input__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;form&gt;   &lt;label for=&quot;points&quot;&gt;Points:&lt;/label&gt;   &lt;input type=&quot;number&quot; id=&quot;points&quot; name=&quot;points&quot; step=&quot;3&quot;&gt;   &lt;button onclick='console.log(document.getElementById(&quot;points&quot;).value)'&gt;Count&lt;/button&gt; &lt;/form&gt; &lt;/body&gt; &lt;/html&gt; 

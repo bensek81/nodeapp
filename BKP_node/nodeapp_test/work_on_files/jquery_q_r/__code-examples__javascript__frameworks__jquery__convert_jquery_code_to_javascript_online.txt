@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__jquery__convert_jquery_code_to_javascript_online__?
+//it works for small pieces of code, you still have to do most by hand. Just like you do at night
+https://properprogramming.com/tools/jquery-to-javascript-converter/__code-examples__javascript__frameworks__jquery__convert_jquery_code_to_javascript_online__?
+$(document).ready(function () {
+        $('#menu').click(function () {
+            $(this).toggleClass('fa-times');
+            $('header').toggleClass('toggle');
+        });
+        $(window).on('scroll load', function () {
+            $('#menu').removeClass('fa-times');
+            $('header').removeClass('toggle');
+            if($(window).scrollTop() > 0){
+                $('.top').show();
+            }else{
+              $('.top').hide();
+            }
+        });
+        $('a[]href*="#"]').on('click',function (e) {
+            e.preventDefault();
+            $('html, body').animate({
+                scrolltop : $($(this).attr('href')).offset().top,
+
+            },
+            500,
+                'linear'
+            );
+        });
+    });

@@ -1,0 +1,3 @@
+__code-examples__sql__create_a_db__?
+CREATE DATABASE databasename;
+#TO Create a DB : CREATE DATABASE &lt;DB_NAME&gt;; #example : CREATE DATABASE MyDataBase ; #To Create a Table : CREATE TABLE &lt;TB_NAME&gt;(     &lt;Elem 0&gt; &lt;Type_of_Elem created&gt; &lt;ADD_PROPRETIES&gt;, #Don't forget the comma   	...   	...   	...     &lt;Elem n&gt; &lt;Type_of_Elem created&gt; #last elems don't need a comma  ); /*example : CREATE TABLE city (     id int  NOT NULL IDENTITY(1, 1),     city_name char(128)  NOT NULL,     lat decimal(9,6)  NOT NULL,     long decimal(9,6)  NOT NULL,     country_id int  NOT NULL,     CONSTRAINT city_pk PRIMARY KEY  (id) ); */ 

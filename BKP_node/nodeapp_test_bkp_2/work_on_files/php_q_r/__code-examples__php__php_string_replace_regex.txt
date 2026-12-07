@@ -1,0 +1,4 @@
+__code-examples__php__php_string_replace_regex__?
+ &lt;?php $string&nbsp;=&nbsp;'The&nbsp;quick&nbsp;brown&nbsp;fox&nbsp;jumps&nbsp;over&nbsp;the&nbsp;lazy&nbsp;dog.'; $patterns&nbsp;=&nbsp;array(); $patterns[0]&nbsp;=&nbsp;'/quick/'; $patterns[1]&nbsp;=&nbsp;'/brown/'; $patterns[2]&nbsp;=&nbsp;'/fox/'; $replacements&nbsp;=&nbsp;array(); $replacements[2]&nbsp;=&nbsp;'bear'; $replacements[1]&nbsp;=&nbsp;'black'; $replacements[0]&nbsp;=&nbsp;'slow'; echo&nbsp;preg_replace($patterns,&nbsp;$replacements,&nbsp;$string); ?&gt;  
+ &lt;?php $string&nbsp;=&nbsp;'April&nbsp;15,&nbsp;2003'; $pattern&nbsp;=&nbsp;'/(\w+)&nbsp;(\d+),&nbsp;(\d+)/i'; $replacement&nbsp;=&nbsp;'${1}1,$3'; echo&nbsp;preg_replace($pattern,&nbsp;$replacement,&nbsp;$string); 
+preg_replace($pattern,&nbsp;$replacement,&nbsp;$string);

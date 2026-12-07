@@ -1,0 +1,2 @@
+__code-examples__javascript__express_static_auth__?
+app.use(function(req, res, next) {     if (req.user == null &amp;&amp; req.path.indexOf('/admin') === 0)     {         res.redirect('/login');     }     next();  }); 

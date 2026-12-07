@@ -1,0 +1,2 @@
+__code-examples__php__linux_php_script_create_directory_if_doesn%27t_exist__?
+$path = &quot;sample/path/newfolder&quot;; if (!file_exists($path)) {     mkdir($path, 0777, true); }

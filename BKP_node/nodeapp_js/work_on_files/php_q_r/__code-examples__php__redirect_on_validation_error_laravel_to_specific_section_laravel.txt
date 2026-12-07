@@ -1,0 +1,2 @@
+__code-examples__php__redirect_on_validation_error_laravel_to_specific_section_laravel__?
+$validator = Validator::make($request-&gt;all(), [   'name' =&gt; 'required', ]);  if ($validator-&gt;fails()) {   return redirect()-&gt;to(url()-&gt;previous() . '#section')-&gt;withErrors($validator)-&gt;withInput(); }

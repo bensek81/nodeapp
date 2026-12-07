@@ -1,0 +1,4 @@
+__code-examples__python__python_mkdir__?
+if not os.path.exists(path):   os.mkdir(path)
+import os import errno if not os.path.exists(value):     try:         os.makedirs(value, 0o700)     except OSError as e:         if e.errno != errno.EEXIST:             raise
+#the os module provides an operating system interface from Python import os #prints the name of the operating system print(os.name) #prints the absolute path for the module print(os.getcwd())

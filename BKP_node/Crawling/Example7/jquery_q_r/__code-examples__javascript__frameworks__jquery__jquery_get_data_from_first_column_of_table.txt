@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_data_from_first_column_of_table__?
+var arr = [];
+$("#ItemsTable tr").each(function(){
+    arr.push($(this).find("td:first").text()); //put elements into array
+});

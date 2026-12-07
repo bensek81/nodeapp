@@ -1,0 +1,4 @@
+__code-examples__cpp__2d_vector_c%2B%2B_declaration__?
+vector&lt; vector&lt;int&gt;&gt; a(rows, vector&lt;int&gt; (cols));
+vector&lt;vector&lt;int&gt;&gt; vec(N, vector&lt;int&gt; (M, INT_MAX));  Explanation:: vector&lt;vector&lt;int&gt;&gt; -- will take the formed container N -- Think like row of 2d Matrix vector&lt;int&gt; (M, INT_MAX) -- In each row, there is again a vector associated with it,  that will formed 2d array.
+myVector[   Vector[0, 4, 2, 5],   Vector[1, 4, 2] ];  /*When you call for myVector[1].size() it would return 3 and [0] would return 4.  For the amount of rows (int vectors) in the 2d vector, you can just use myVector.size()  You can run this to see it in actions*/

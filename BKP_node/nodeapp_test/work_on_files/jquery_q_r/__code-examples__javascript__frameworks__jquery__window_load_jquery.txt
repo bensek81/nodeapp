@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__window_load_jquery__?
+$(document).ready(function () {
+  // Function code here.
+});__code-examples__javascript__frameworks__jquery__window_load_jquery__?
+$(window).on('load', function() {
+    console.log('All assets are loaded')
+})

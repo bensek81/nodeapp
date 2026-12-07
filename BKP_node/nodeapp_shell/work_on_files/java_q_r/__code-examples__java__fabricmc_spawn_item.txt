@@ -1,0 +1,2 @@
+__code-examples__java__fabricmc_spawn_item__?
+// Spawn an ItemEntity (dropped item) at the specified position in the specified world. //	World			            	 World  Double Double Double ItemStack				 	world.spawnEntity(new ItemEntity(world, x,     y,     z,     stack))

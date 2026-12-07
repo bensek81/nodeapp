@@ -1,0 +1,3 @@
+__code-examples__cpp__ue4_enum_c%2B%2B__?
+UENUM() enum class EResourceId : uint8 { 	IronOre     UMETA(DisplayName = &quot;Iron Ore&quot;), 	CopperOre   UMETA(DisplayName = &quot;Copper Ore&quot;), 	Limestone   UMETA(DisplayName = &quot;Limestone&quot;), 	Coal        UMETA(DisplayName = &quot;Coal&quot;) };
+UENUM() enum Status {   Stopped     UMETA(DisplayName = &quot;Stopped&quot;),   Moving      UMETA(DisplayName = &quot;Moving&quot;),   Attacking   UMETA(DisplayName = &quot;Attacking&quot;), };

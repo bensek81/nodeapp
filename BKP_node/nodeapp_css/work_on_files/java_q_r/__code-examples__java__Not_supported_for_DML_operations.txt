@@ -1,0 +1,2 @@
+__code-examples__java__Not_supported_for_DML_operations__?
+public interface LimitRepository extends JpaRepository&lt;CLimit, Long&gt; {    @Transactional   @Modifying   @Query(&quot;delete from CLimit l where l.trader.id =:#{#trader.id}&quot;)   void deleteLimitsByTrader(@Param(&quot;trader&quot;) CTrader trader);  } 

@@ -1,0 +1,6 @@
+__code-examples__java__how_to_format_a_double_in_java_to_2_decimal_places__?
+&nbsp; package org.arpit.java2blog; &nbsp; public class StringFromatformatDouble { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double d = 2.456534; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;Double upto 2 decimal places: &quot;+String.format(&quot;%.2f&quot;,d)); &nbsp;&nbsp;&nbsp;&nbsp;} } &nbsp; 
+DecimalFormat df = new DecimalFormat(); df.setMaximumFractionDigits(2); System.out.println(df.format(decimalNumber));
+double input = 3.14159265359; System.out.format(&quot;double : %.2f&quot;, input); // 3.14 System.out.println(&quot;double : &quot; + String.format(&quot;%.2f&quot;, input)); // 3.14
+DecimalFormat df = new DecimalFormat(&quot;#.00&quot;); 
+printf(%.2f);

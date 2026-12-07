@@ -1,0 +1,5 @@
+__code-examples__shell__for_each_line_in_file_bash__?
+while read p; do   echo &quot;$p&quot; done &lt;peptides.txt 
+while read p; do   echo &quot;$p&quot; done &lt;peptides.txt
+#!/bin/bash filename='peptides.txt' echo Start while read p; do      echo $p done &lt; $filename 
+for word in $(cat peptides.txt); do echo $word; done

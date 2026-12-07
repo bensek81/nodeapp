@@ -1,0 +1,2 @@
+__code-examples__shell__Habilitar_la_ejecuci%C3%B3n_de_scripts_para_Powershell__?
+'Abrimos el Windows PowerShell como administrador y ejecutamos:' Get-ExecutionPolicy 'Nos tendr&iacute;a que devolver &laquo;restricted&raquo;. (Restringido)' 'Para cambiar esta configuraci&oacute;n basta con ejecutar:' Set-ExecutionPolicy Unrestricted

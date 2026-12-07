@@ -1,0 +1,2 @@
+__code-examples__javascript__replace_backward_slash_in_javascript__?
+const data = { &quot;\\id\\&quot;: &quot;\\23232\\&quot;, &quot;\\pass\\&quot;: &quot;\\1434\\&quot; }; console.log(data); const b = JSON.stringify(data); str = b.replace(/\\/g, ''); console.log(str);

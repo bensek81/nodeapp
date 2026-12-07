@@ -1,0 +1,2 @@
+__code-examples__python__sns_figsize__?
+from matplotlib import pyplot as plt import seaborn as sns  plt.figure(figsize=(15,8)) ax = sns.barplot(x=&quot;Word&quot;, y=&quot;Frequency&quot;, data=boxdata) 

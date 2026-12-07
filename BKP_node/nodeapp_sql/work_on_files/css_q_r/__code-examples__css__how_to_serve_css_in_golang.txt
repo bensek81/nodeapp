@@ -1,0 +1,3 @@
+__code-examples__css__how_to_serve_css_in_golang__?
+http.Handle(&quot;/&quot;, http.FileServer(http.Dir(&quot;css/&quot;)))
+// if you keep all css and js in a static folder // you can use this  func main() {   http.Handle(&quot;/static/&quot;, http.StripPrefix(&quot;/static/&quot;, http.FileServer(http.Dir(&quot;static&quot;)))) }

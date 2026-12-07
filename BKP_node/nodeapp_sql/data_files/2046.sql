@@ -1,0 +1,8 @@
+2046
+
+Tue Oct 12 2021 10:57:03 GMT+0100 (GMT+01:00)
+
+ mysql current time
+
+CURRENT_TIME return HH: ii: ss format time in mysql
+

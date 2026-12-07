@@ -1,0 +1,2 @@
+__code-examples__python__python_namespace_packages__?
+from setuptools import find_packages, setup  setup(     name='mynamespace-subpackage-a',     ...     packages=find_packages()     namespace_packages=['mynamespace'] ) 

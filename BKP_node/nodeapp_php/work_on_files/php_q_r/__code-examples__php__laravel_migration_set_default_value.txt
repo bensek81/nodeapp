@@ -1,0 +1,5 @@
+__code-examples__php__laravel_migration_set_default_value__?
+$table-&gt;string('name')-&gt;default('Hello World!');
+$table-&gt;increments('id');             $table-&gt;string('name');             $table-&gt;string('url');             $table-&gt;string('country');             $table-&gt;tinyInteger('status')-&gt;default('1');             $table-&gt;timestamps(); 
+Schema::table('users', function ($table) {     $table-&gt;integer('active')-&gt;default(0)-&gt;change(); });
+Schema::table('users', function ($table) {     $table-&gt;integer('active')-&gt;default(0)-&gt;change(); }); 

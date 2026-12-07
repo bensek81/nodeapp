@@ -1,0 +1,4 @@
+__code-examples__javascript__firebase_timestamp__?
+import firebase from 'firebase';  { 	timestamp: firebase.firestore.FieldValue.serverTimestamp(), }
+Add toDate();   created_at.toDate()
+// Example 4: Compute Timestamp from Java `System.currentTimeMillis()`.  long millis = System.currentTimeMillis();  Timestamp timestamp =    Timestamp.newBuilder()            .setSeconds(millis / 1000)            .setNanos((int)(millis % 1000 * 1_000_000))            .build(); 

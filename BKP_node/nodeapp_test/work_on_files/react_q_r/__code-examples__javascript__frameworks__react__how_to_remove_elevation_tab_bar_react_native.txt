@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__react__how_to_remove_elevation_tab_bar_react_native__?
+<>
+<Header /> //App name custom component
+<Tabs.Navigator
+        ...
+        tabBarOptions={{
+          ....
+          style: {
+            elevation: 0,
+            shadowColor: "#000000",
+            shadowOffset: { width: 0, height: 10 }, // change this for more shadow
+            shadowOpacity: 0.4,
+            shadowRadius: 6
+          },
+        }}>__code-examples__javascript__frameworks__react__how_to_remove_elevation_tab_bar_react_native__?
+<>
+<Header /> //App name custom component
+<Tabs.Navigator
+        ...
+        tabBarOptions={{
+          ....
+          style: {
+            elevation: 0,
+            shadowColor: "#000000",
+            shadowOffset: { width: 0, height: 10 }, // change this for more shadow
+            shadowOpacity: 0.4,
+            shadowRadius: 6
+          },
+        }}>

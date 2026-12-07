@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_count_words_in_string__?
+var str = &quot;your long string with many words.&quot;; var wordCount = str.match(/(\w+)/g).length; alert(wordCount); //6  //    \w+    between one and unlimited word characters //    /g     greedy - don't stop after the first match

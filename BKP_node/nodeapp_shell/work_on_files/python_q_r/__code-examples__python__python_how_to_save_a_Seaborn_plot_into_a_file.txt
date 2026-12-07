@@ -1,0 +1,4 @@
+__code-examples__python__python_how_to_save_a_Seaborn_plot_into_a_file__?
+# Basic syntax: plt.savefig(&quot;output.png&quot;)  # Example usage: plt.figure() plt.plot(range(5)) plt.savefig(&quot;output.png&quot;, dpi=300)  # Note, savefig comes from matplotlib.pyplot and plt is an  # 	abbreviation for this, e.g. import matplotlib.pyplot as plt
+sns.distplot(df['mpg']) plt.savefig('saving-a-high-resolution-seaborn-plot.png', dpi=300)
+swarm_plot = sns.swarmplot(...) fig = swarm_plot.get_figure() fig.savefig(...) 

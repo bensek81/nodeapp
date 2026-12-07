@@ -1,0 +1,4 @@
+__code-examples__java__how_to_add_elements_in_array_in_java_using_for_loop__?
+int[] nums = new int[5]; for(int i = 0; i &lt; nums.length; i++){   nums[i] = i + 2;   System.out.println(nums[i]); } /*   OUTPUT:   2 3 4 5 6   each time i is increased by 2 */
+// A better solution would be to use an ArrayList which can grow as you need it.  // The method ArrayList.toArray( T[] a )  // gives you back your array if you need it in this form.  List&lt;String&gt; where = new ArrayList&lt;String&gt;(); where.add(element); where.add(element);  // If you need to convert it to a simple array...  String[] simpleArray = new String[ where.size() ]; where.toArray( simpleArray );
+car redCar = new Car(&quot;Red&quot;); car Garage [] = new Car [100]; Garage[0] = redCar;

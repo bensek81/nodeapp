@@ -1,0 +1,4 @@
+__code-examples__css__grid-template-columns%3A_repeat%28auto-fit%2C_minmax%28200px%2C_1fr%29%29%3B__?
+grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+/* To achieve wrapping, we can use the auto-fit or auto-fill keywords. */  grid-template-columns: repeat( auto-fit, minmax(250px, 1fr) );
+grid-template-columns: repeat( 12, minmax(250px, 1fr) );

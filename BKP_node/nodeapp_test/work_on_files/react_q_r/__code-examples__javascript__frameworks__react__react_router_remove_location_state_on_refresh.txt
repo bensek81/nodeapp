@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_router_remove_location_state_on_refresh__?
+import createHistory from 'history/createBrowserHistory'
+
+...
+
+componentDidMount(){
+    const history = createHistory();
+    if (history.location.state && history.location.state.transaction) {
+        let state = { ...history.location.state };
+        delete state.transaction;
+        history.replace({ ...history.location, state });
+    }
+}

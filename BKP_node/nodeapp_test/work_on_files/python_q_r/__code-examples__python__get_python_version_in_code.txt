@@ -1,0 +1,4 @@
+__code-examples__python__get_python_version_in_code__?
+import sys print(sys.version)
+import platform  print(platform.python_version())
+# To check Python version  python -V ----or---- python --version

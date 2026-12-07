@@ -1,0 +1,3 @@
+__code-examples__java__android_arraylist__?
+import java.util.ArrayList;  &nbsp;&nbsp; &nbsp;//Integer ArrayList ArrayList&lt;Integer&gt; aList = new ArrayList&lt;Integer&gt;();  aList.add(5); aList.add(11); aList.add(17);  System.out.println(&quot;Integer Number Added in ArrayList= &quot; + aList);  //String ArrayList ArrayList&lt;String&gt; sList = new ArrayList&lt;String&gt;();  sList.add(&quot;Learning&quot;); sList.add(&quot;JAVA&quot;);  System.out.println(&quot;String Added in ArrayList= &quot;+ sList);
+public void ensureCapacity (int minCapacity)

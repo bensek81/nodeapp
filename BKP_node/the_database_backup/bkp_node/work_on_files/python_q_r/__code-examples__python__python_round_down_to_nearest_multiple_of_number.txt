@@ -1,0 +1,4 @@
+__code-examples__python__python_round_down_to_nearest_multiple_of_number__?
+# Basic syntax: import math math.floor(larger_number / multiple) * multiple  # Example usage: # Say you want to get the nearest multiple of 5 less than 29 import math math.floor(29 / 5) * 5 --&gt; 25  # Note, you can also do this with div if you don't want to import math 29 // 5 * 5  # Note, to get the nearest multiple of 5 greater than 29 run: math.ceil(29 / 5) * 5 --&gt; 30
+def rof(x):   '''round up to multiple of 5'''     if x%5==4:         x+=1     elif x%5==3:         x+=2     print(x)
+#round up to multiple of 5 from both end def rof(x,y,z):     if x%5==4:         x+=1     elif x%5==1:         x-=1     elif x%5==2:         x-=2  

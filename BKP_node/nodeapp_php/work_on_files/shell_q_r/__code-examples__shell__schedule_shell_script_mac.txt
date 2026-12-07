@@ -1,0 +1,2 @@
+__code-examples__shell__schedule_shell_script_mac__?
+env EDITOR=nano crontab -e 0  3  *  *  *  sh /path/to/your/file ----- (format: min  hour  day_of_month  month  day_of_week  your_command)

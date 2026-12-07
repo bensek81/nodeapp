@@ -1,0 +1,4 @@
+__code-examples__javascript__read_json_pandas__?
+df = pd.read_json('data.json') 
+data_df = pd.read_json('C:/Users/Alberto/nutrients.json', lines=True)
+pd.read_json('Path/to/File.json')

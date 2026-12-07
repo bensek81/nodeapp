@@ -1,0 +1,2 @@
+__code-examples__python__how_to_send_json_in_django_response__?
+from django.http import JsonResponse  def someviewfunction(request):   ...   return JsonResponse({'foo':'bar'})

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_run_schedule_only_on_production__?
+php artisan schedule:list php artisan schedule:run
+if (App::environment('production')) {    $schedule-&gt;command('file:generate')          -&gt;daily();    //run your commands here  }

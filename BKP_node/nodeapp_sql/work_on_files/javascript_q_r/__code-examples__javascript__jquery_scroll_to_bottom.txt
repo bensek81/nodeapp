@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_scroll_to_bottom__?
+$(window).load(function() {   $(&quot;html, body&quot;).animate({ scrollTop: $(document).height() }, 1000); });

@@ -1,0 +1,2 @@
+__code-examples__python__dictionaries_to_http_data_python__?
+dictionary = {&quot;a&quot;:2,&quot;b&quot;:3,&quot;kirekhar&quot;:&quot;kireasb&quot;}  #WAY NUMBER ONE: result = &quot;&quot; for key,val in zip(dic.keys(),dic.values()): 	result+=key+&quot;=&quot;+str(val)+&quot;;&quot; print(result) # OUTPUT : 'a=2;b=3;kirekhar=kireasb;' requests.post(url, data=result)  #WAY NUMBER TWO: import json requests.post(url, data=json.dumps(dictionary))  #WAY NUMBER THREE: requests.post(url, json=dictionary)

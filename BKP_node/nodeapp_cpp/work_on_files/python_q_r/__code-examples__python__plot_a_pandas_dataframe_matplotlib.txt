@@ -1,0 +1,3 @@
+__code-examples__python__plot_a_pandas_dataframe_matplotlib__?
+import pandas as pd import matplotlib.pyplot as plt df = pd.Dataframe(Data) df.plot(kind='bar',x=&quot;dataframe_1&quot;,y=&quot;dataframe_2&quot;) # bar can be replaced by  # scatter or line or even left as default plt.show()
+import pandas as pd  data = pd.Dataframe(   # Data )  data.plot()

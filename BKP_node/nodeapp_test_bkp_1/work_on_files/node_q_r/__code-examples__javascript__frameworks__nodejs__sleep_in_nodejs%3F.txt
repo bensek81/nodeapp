@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__sleep_in_nodejs%3F__?
+await sleep(1000)
+function sleep(ms) {
+  return new Promise((resolve) => {
+    setTimeout(resolve, ms);
+  });
+} 

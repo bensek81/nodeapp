@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__how_to_get_file_size_in_node_js__?
+var fs = require("fs"); //Load the filesystem module
+var stats = fs.statSync("myfile.txt")
+var fileSizeInBytes = stats["size"]
+//Convert the file size to megabytes (optional)
+var fileSizeInMegabytes = fileSizeInBytes / 1000000.0var fs = require("fs"); //Load the filesystem module
+var stats = fs.statSync("myfile.txt")
+var fileSizeInBytes = stats.size;
+// Convert the file size to megabytes (optional)
+var fileSizeInMegabytes = fileSizeInBytes / (1024*1024);

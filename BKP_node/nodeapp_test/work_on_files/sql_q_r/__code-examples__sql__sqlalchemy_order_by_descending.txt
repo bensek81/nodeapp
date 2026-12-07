@@ -1,0 +1,2 @@
+__code-examples__sql__sqlalchemy_order_by_descending__?
+from sqlalchemy import desc someselect.order_by(desc(table1.mycol))

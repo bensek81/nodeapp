@@ -1,0 +1,4 @@
+__code-examples__sql__alter_user_root_mysql__?
+-- In case the UPDATE command returns &quot;Column 'Password' is not updatable&quot; run ALTER USER 'root'@'localhost' IDENTIFIED BY 'newPassword'; flush privileges;
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'New-Password';
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'newPassword'; 

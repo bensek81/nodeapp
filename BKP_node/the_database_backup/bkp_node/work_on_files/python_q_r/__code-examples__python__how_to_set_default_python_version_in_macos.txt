@@ -1,0 +1,4 @@
+__code-examples__python__how_to_set_default_python_version_in_macos__?
+ln -s -f /usr/local/bin/python3.7 /usr/local/bin/python 
+$ brew update &amp;&amp; brew upgrade python 
+$ brew install pyenv 

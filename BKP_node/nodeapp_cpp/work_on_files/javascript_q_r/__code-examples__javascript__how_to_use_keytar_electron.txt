@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_use_keytar_electron__?
+const keytar = require('keytar');  keytar.setPassword('KeytarTest', 'AccountName', 'secret');  const secret = keytar.getPassword('KeytarTest', 'AccountName'); secret.then((result) =&gt; {     console.log(&quot;result: &quot;+ result); // result will be 'secret' });

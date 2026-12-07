@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_add_permission_to_folder__?
+sudo chmod -R 777 /var/DirectoryName
+sudo chmod -R a+rwx /path/to/folder
+sudo chmod -R 777 DirectoryName
+sudo chmod u+w myfolder 

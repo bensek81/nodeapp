@@ -1,0 +1,6 @@
+__code-examples__shell__ssh-copy-id__?
+ssh-copy-id -i ~/.ssh/mykey.pub user@host
+ssh-copy-id root@&lt;host-ip&gt;
+ssh-copy-id -i ~/.ssh/mykey user@host
+ssh-copy-id -i ~/.ssh/your_key.pub root@123.456.789
+ssh-copy-id user@hostname.example.com 

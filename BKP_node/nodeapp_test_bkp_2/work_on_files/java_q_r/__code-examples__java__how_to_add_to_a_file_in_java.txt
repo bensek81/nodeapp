@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_to_a_file_in_java__?
+ File file = new File(&quot;append.txt&quot;); FileWriter fr = new FileWriter(file, true); BufferedWriter br = new BufferedWriter(fr); PrintWriter pr = new PrintWriter(br); pr.println(&quot;data&quot;); pr.close(); br.close(); fr.close(); 

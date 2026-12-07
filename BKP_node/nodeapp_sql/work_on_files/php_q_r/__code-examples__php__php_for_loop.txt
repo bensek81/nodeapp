@@ -1,0 +1,7 @@
+__code-examples__php__php_for_loop__?
+&lt;?php 	$fruits = [&quot;apple&quot;, &quot;banana&quot;, &quot;orange&quot;]; 	for($i=0;$i&lt;count($fruits);$i++){     echo &quot;Index of &quot;.$i.&quot;= &quot;.$fruits[$i].&quot;&lt;br&gt;&quot;;     }   ?&gt;
+ &lt;?php /*&nbsp;example&nbsp;1&nbsp;*/  for&nbsp;($i&nbsp;=&nbsp;1;&nbsp;$i&nbsp;&lt;=&nbsp;10;&nbsp;$i++)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;$i; }  /*&nbsp;example&nbsp;2&nbsp;*/  for&nbsp;($i&nbsp;=&nbsp;1;&nbsp;;&nbsp;$i++)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;if&nbsp;($i&nbsp;&gt;&nbsp;10)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;$i; }  /*&nbsp;example&nbsp;3&nbsp;*/  $i&nbsp;=&nbsp;1; for&nbsp;(;&nbsp;;&nbsp;)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;if&nbsp;($i&nbsp;&gt;&nbsp;10)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;$i; &nbsp;&nbsp;&nbsp;&nbsp;$i++; }  /*&nbsp;example&nbsp;4&nbsp;*/  for&nbsp;($i&nbsp;=&nbsp;1,&nbsp;$j&nbsp;=&nbsp;0;&nbsp;$i&nbsp;&lt;=&nbsp;10;&nbsp;$j&nbsp;+=&nbsp;$i,&nbsp;print&nbsp;$i,&nbsp;$i++); ?&gt;  
+/* For loop in php */  &lt;?php for ($i = 0; $i &lt; 10; $i++) {      echo $i.&quot;&lt;br&gt;&quot;; }  ?&gt;
+for($i = 0; $i &lt;=10; $i++){ 	echo &quot;The index is $i&quot;; }
+&lt;?php      for ($i = 1; $i &lt;= 10; $i++) {     echo $i;   }
+for($i = 1; $i &gt; 10; $i++){   //show i value 	echo &quot;Your Number Is :$i&quot;; }

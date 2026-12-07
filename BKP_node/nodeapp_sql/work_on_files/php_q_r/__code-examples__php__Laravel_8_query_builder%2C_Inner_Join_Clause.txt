@@ -1,0 +1,3 @@
+__code-examples__php__Laravel_8_query_builder%2C_Inner_Join_Clause__?
+use Illuminate\Support\Facades\DB;  $users = DB::table('users')             -&gt;join('contacts', 'users.id', '=', 'contacts.user_id')             -&gt;join('orders', 'users.id', '=', 'orders.user_id')             -&gt;select('users.*', 'contacts.phone', 'orders.price')             -&gt;get();
+//Left join $users = DB::table('users')             -&gt;leftJoin('posts', 'users.id', '=', 'posts.user_id')             -&gt;get(); //Right join $users = DB::table('users')             -&gt;rightJoin('posts', 'users.id', '=', 'posts.user_id')             -&gt;get();

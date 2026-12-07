@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_filter_null_values_from_array__?
+let array = [0, 1, null, 2, 3];  function removeNull(array) { return array.filter(x =&gt; x !== null) };
+var colors=[&quot;red&quot;,&quot;blue&quot;,,null,undefined,,&quot;green&quot;];    //remove null and undefined elements from colors  var realColors = colors.filter(function (e) {return e != null;});  console.log(realColors);
+var array = [0, 1, null, 2, &quot;&quot;, 3, undefined, 3,,,,,, 4,, 4,, 5,, 6,,,,];  var filtered = array.filter(function (el) {   return el != null; });  console.log(filtered);

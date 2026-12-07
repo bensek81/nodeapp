@@ -1,0 +1,2 @@
+__code-examples__cpp__built_in_function_in_c%2B%2B_for_binary_to_decimal__?
+#include &lt;bits/stdc++.h&gt;  using namespace std;  int main(void){     bitset&lt;8&gt; bits(&quot;1000&quot;);     int ab = bits.to_ulong();     cout &lt;&lt; ab &lt;&lt; &quot;\n&quot;;          return 0; }

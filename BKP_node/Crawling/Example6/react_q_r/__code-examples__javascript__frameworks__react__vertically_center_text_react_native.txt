@@ -1,0 +1,46 @@
+__code-examples__javascript__frameworks__react__vertically_center_text_react_native__?
+  headline: {
+    textAlign: 'center', // <-- the magic
+    fontWeight: 'bold',
+    fontSize: 18,
+    marginTop: 0,
+    width: 200,
+    backgroundColor: 'yellow',
+  }__code-examples__javascript__frameworks__react__vertically_center_text_react_native__?
+import React, { Component } from 'react';
+import { Platform, StyleSheet, View, Text, } from 'react-native';
+
+export default class App extends Component {
+
+  render() {
+
+    return (
+      <View style={styles.container}>
+        <Text style={styles.headerText}>Welcome to skptricks.com</Text>
+      </View>
+    );
+  }
+}
+
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center'
+  },
+  headerText: {
+    fontSize: 20,
+    textAlign: "center",
+    margin: 10,
+    fontWeight: "bold"
+  },
+  
+});__code-examples__javascript__frameworks__react__vertically_center_text_react_native__?
+<View style={{flex: 1,textAlign: 'center',alignItems: 'center', textAlignVertical: 'center' }}>
+__code-examples__javascript__frameworks__react__vertically_center_text_react_native__?
+style={{textAlignVertical: 'top'}}
+__code-examples__javascript__frameworks__react__vertically_center_text_react_native__?
+<View style={{justifyContent: 'center'}}>
+   <Text>Vertically Centered Text</Text>
+</View>

@@ -1,0 +1,4 @@
+__code-examples__java__java_insert_into_arraylist__?
+ArrayList&lt;Integer&gt; str=new ArrayList&lt;Integer&gt;(); str.add(0); str.add(1);  // Result = [0, 1]      str.add(1, 11);  // Result = [0, 11, 1]
+ArrayList&lt;String&gt; arrayList = new ArrayList&lt;&gt;(); // Adds element at the back of the list arrayList.add(&quot;foo&quot;); arrayList.add(&quot;bar&quot;); // Result = [&quot;foo&quot;, &quot;bar&quot;]  // Adds element at the specified index arrayList.add(1, &quot;baz&quot;); // Result = [&quot;foo&quot;, &quot;baz&quot;, &quot;bar&quot;]
+public void add(int index, E element) // adding element 25 at third position arrlist.add(2,25);

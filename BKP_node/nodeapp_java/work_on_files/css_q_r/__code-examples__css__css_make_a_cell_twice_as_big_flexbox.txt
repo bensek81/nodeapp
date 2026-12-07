@@ -1,0 +1,2 @@
+__code-examples__css__css_make_a_cell_twice_as_big_flexbox__?
+.container {   display: grid;   grid-template-columns: 1fr 1fr;   grid-gap: 10px; }  .child.featured {   grid-row-end: span 2; }   /* non-essential decorative styles */ .container {   padding: 10px;   border: 2px solid gray;   background-color: lightgray;   height: 50vh; } .child {   background-color: deepskyblue;   display: flex;   align-items: center;   justify-content: center;   font-size: 1.3em; }

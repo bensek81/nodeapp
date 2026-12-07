@@ -1,0 +1,2 @@
+__code-examples__javascript__findbyid_and_delete_mongoose_await__?
+Subscriber.findByIdAndRemove(subscriberId)    .then(() =&gt; {     res.locals.redirect = &quot;/subscribers&quot;;     next();    })    .catch(error =&gt; {     console.log(`Error deleting subscriber by ID: ${error.message}`);     next();    }); 

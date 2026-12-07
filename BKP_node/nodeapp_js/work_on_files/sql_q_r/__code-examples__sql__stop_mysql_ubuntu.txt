@@ -1,0 +1,5 @@
+__code-examples__sql__stop_mysql_ubuntu__?
+service mysqld status service mysqld stop service mysqld start  
+sudo service mysql-server
+sudo /etc/init.d/mysql stop 
+sudo stop mysql # The service must be running 

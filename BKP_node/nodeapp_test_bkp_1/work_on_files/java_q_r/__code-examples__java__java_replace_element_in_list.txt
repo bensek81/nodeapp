@@ -1,0 +1,3 @@
+__code-examples__java__java_replace_element_in_list__?
+list.set(1,&quot;new value&quot;);  //example ..  List&lt;String&gt; list = new ArrayList&lt;&gt;(); list.add(&quot;one&quot;); list.add(&quot;two&quot;); list.add(&quot;three&quot;); System.out.println(list); // [one,two,three] list.set(1,&quot;new&quot;); System.out.println(list); //[one,new,three]
+list.set(4, &quot;element at index 4 is replaced by this string&quot;);

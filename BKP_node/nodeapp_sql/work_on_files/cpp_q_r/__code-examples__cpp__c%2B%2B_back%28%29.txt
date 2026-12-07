@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_back%28%29__?
+// string::back #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;hello world.&quot;);   str.back() = '!';   std::cout &lt;&lt; str &lt;&lt; '\n';   return 0; }

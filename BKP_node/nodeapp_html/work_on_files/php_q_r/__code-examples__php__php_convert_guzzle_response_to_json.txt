@@ -1,0 +1,2 @@
+__code-examples__php__php_convert_guzzle_response_to_json__?
+$response = GuzzleHttp\get('http://httpbin.org/get'); if ($response-&gt;getBody()) {     echo $response-&gt;getBody();     // JSON string: { ... } } 

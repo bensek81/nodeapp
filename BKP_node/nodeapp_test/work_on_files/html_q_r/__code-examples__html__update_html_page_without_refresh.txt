@@ -1,0 +1,2 @@
+__code-examples__html__update_html_page_without_refresh__?
+$(function(){     // don't cache ajax or content won't be fresh     $.ajaxSetup ({         cache: false     });     var ajax_load = &quot;&lt;img src='http://automobiles.honda.com/images/current-offers/small-loading.gif' alt='loading...' /&gt;&quot;;      // load() functions     var loadUrl = &quot;http://fiddle.jshell.net/deborah/pkmvD/show/&quot;;     $(&quot;#loadbasic&quot;).click(function(){         $(&quot;#result&quot;).html(ajax_load).load(loadUrl);     });  // end   }); 

@@ -1,0 +1,7 @@
+__code-examples__shell__git_undo_merge__?
+git merge --abort
+$ git reset --hard HEAD~1 
+git reset --hard HEAD~1 
+git revert -m 1 &lt;merge-commit&gt; 
+git reset --merge HEAD~1
+git reset --hard HEAD~1 git reset --hard &lt;commit_sha&gt;

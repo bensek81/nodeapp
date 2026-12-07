@@ -1,0 +1,3 @@
+__code-examples__php__log_facade_laravel__?
+use Illuminate\Support\Facades\Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+use Monolog\Logger;  $orderLog = new Logger('order'); $orderLog-&gt;pushHandler(new StreamHandler(storage_path('logs/mylogs.log')), Logger::INFO); $orderLog-&gt;info(&quot;Order id: ${orderId}&quot;);

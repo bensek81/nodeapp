@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_numbers_from_string__?
+$words = preg_replace('/[0-9]+/', '', $words);

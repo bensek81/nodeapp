@@ -1,0 +1,2 @@
+__code-examples__java__spring_security_antmatchers_id__?
+antMatchers(&quot;/account/{\\d+}/download&quot;).access(&quot;hasAnyAuthority('ROLE_TOKENSAVED')&quot;)

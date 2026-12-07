@@ -1,0 +1,4 @@
+__code-examples__java__bukkit_scheduler__?
+Bukkit.getScheduler().scheduleSyncRepeatingTask(this, new Runnable() {     public void run() {              } }, 20, 20);  
+// 20L = 1 Second Bukkit.getScheduler().runTaskLater(main, new Runnable() { 	public void run() { 		System.out.println(&quot;Plugin has been enabled for 5 seconds!&quot;); 	} }, 100L);
+Bukkit.getScheduler().scheduleSyncRepeatingTask(instance, new Runnable() {   @Override   public void run() {     //Your Code Here   } }, 0L, 20L);

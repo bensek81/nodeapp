@@ -1,0 +1,5 @@
+__code-examples__python__how_to_access_element_in_tuple_python__?
+tuple1 = (1,2,3) element = tuple1[0] #first element, same as list
+# A tuple is a sequence of immutable Python objects. Tuples are # sequences, just like lists. The differences between tuples # and lists are, the tuples cannot be changed unlike lists and # tuples use parentheses, whereas lists use square brackets. tup1 = ('physics', 'chemistry', 1997, 2000); tup2 = &quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;;  # To access values in tuple, use the square brackets for # slicing along with the index or indices to obtain value # available at that index. tup1[0] # Output: 'physics'
+tupel = ('banana',10,True) print(tupel[2])
+#A tuple is essentailly a list with limited uses. They are popular when making variables  #or containers that you don't want changed, or when making temporary variables. #A tuple is defined with parentheses.

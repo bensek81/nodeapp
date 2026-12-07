@@ -1,0 +1,5 @@
+__code-examples__shell__linux_set_date_timezone__?
+# To view timezone timedatectl  # list all available timezones timedatectl list-timezones  # update timezone sudo timedatectl set-timezone your_time_zone 
+sudo timedatectl set-timezone &lt;your_time_zone&gt;
+sudo timedatectl set-timezone America/New_York
+timedatectl  Output ------------                       Local time: Tue 2019-12-03 16:30:44 UTC                   Universal time: Tue 2019-12-03 16:30:44 UTC                         RTC time: Tue 2019-12-03 16:30:44                        Time zone: Etc/UTC (UTC, +0000)        System clock synchronized: no systemd-timesyncd.service active: yes                  RTC in local TZ: no

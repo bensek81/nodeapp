@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_vectors_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;vector&gt; using namespace std;  int main() {   //vector element size   const int size = 4;    //vector with int data type   //all elements are equal to 4   vector&lt;int&gt; myVect (size, 4);    for (int i=0; i&lt;size; i++) {     cout &lt;&lt; &quot;Vector index(&quot; &lt;&lt; i &lt;&lt;&quot;) is: &quot;&lt;&lt; myVect[i] &lt;&lt; endl;    }   return 0; }

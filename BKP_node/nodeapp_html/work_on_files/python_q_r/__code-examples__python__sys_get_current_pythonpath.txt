@@ -1,0 +1,4 @@
+__code-examples__python__sys_get_current_pythonpath__?
+import os os.path.dirname(os.path.abspath(__file__))
+Just specify all posible files names in current directory with regex *: findstr string_to_search *
+import sys print(sys.version) print(sys.path)

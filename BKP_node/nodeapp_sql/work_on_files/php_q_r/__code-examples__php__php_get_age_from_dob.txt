@@ -1,0 +1,2 @@
+__code-examples__php__php_get_age_from_dob__?
+Simple method for calculating Age from dob: $_age = floor((time() - strtotime('1986-09-16')) / 31556926); 31556926 is the number of seconds in a year.

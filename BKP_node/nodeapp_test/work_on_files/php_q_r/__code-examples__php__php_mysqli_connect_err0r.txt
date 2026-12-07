@@ -1,0 +1,2 @@
+__code-examples__php__php_mysqli_connect_err0r__?
+&lt;?php $link = mysqli_connect('localhost', 'fake_user', 'my_password', 'my_db');  if (!$link) {     die('Connect Error: ' . mysqli_connect_error()); } ?&gt;   //The mysqli_connect_error() will return a list of connection error(s) if the connection to the db fails

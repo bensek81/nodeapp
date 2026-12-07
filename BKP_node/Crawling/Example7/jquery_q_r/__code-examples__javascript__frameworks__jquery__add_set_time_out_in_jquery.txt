@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__add_set_time_out_in_jquery__?
+$(".submit_wide").click(function () {
+    $(this).val('Please wait..');
+    $(this).attr('disabled', true);
+    setTimeout(function() { 
+        $(this).attr('disabled', false);
+        $(this).val('Submit');
+    }, 2000);
+});

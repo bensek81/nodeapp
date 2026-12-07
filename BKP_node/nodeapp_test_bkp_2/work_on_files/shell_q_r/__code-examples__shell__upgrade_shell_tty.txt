@@ -1,0 +1,4 @@
+__code-examples__shell__upgrade_shell_tty__?
+python -c 'import pty; pty.spawn(&quot;/bin/bash&quot;)' 
+stty raw -echo $ export SHELL=bash $ export TERM=xterm256-color $ stty rows 38 columns 116
+# In reverse shell $ python -c 'import pty; pty.spawn(&quot;/bin/bash&quot;)' Ctrl-Z  # In Kali $ stty raw -echo $ fg  # In reverse shell $ reset $ export SHELL=bash $ export TERM=xterm-256color $ stty rows &lt;num&gt; columns &lt;cols&gt; 

@@ -1,0 +1,2 @@
+__code-examples__python__Module_%27torch%27_has_no_%27stack%27_memberpylint%28no-member%29__?
+# On VScode: CTRL + Shift + P # Choose &quot;Preferences: Open Settings (JSON)&quot; # Add this line into JSON file:  &quot;python.linting.pylintArgs&quot;: [ &quot;--generated-members=numpy.* ,torch.*&quot; ] 

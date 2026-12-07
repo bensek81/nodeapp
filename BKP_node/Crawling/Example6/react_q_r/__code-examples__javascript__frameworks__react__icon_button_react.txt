@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__icon_button_react__?
+import * as React from 'react';
+import { IconButton, Colors } from 'react-native-paper';
+
+const MyComponent = () => (
+  <IconButton
+    icon="camera"
+    color={Colors.red500}
+    size={20}
+    onPress={() => console.log('Pressed')}
+  />
+);
+
+export default MyComponent;

@@ -1,0 +1,3 @@
+__code-examples__python__python_iterate_directory__?
+import os directory = 'the/directory/you/want/to/use'  for filename in os.listdir(directory):     if filename.endswith(&quot;.txt&quot;):       #do smth       continue     else:     continue
+import os  directory = r'C:\Users\admin' for filename in os.listdir(directory):     if filename.endswith(&quot;.jpg&quot;) or filename.endswith(&quot;.png&quot;):         print(os.path.join(directory, filename))     else:         continue

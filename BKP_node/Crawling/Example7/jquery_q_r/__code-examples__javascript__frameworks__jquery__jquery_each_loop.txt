@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+var arr = ['one','two','three','four','five'];
+$.each(arr, function(index, value){
+	console.log('The value at arr[' + index + '] is: ' + value);
+});__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+$('.testimonial').each(function(){
+    //if statement here 
+    // use $(this) to reference the current div in the loop
+    //you can try something like...
+    if(condition){
+    }
+ });__code-examples__javascript__frameworks__jquery__jquery_each_loop__?
+$( "li" ).each( function( index, element ){
+    console.log( $( this ).text() );
+});
+ 
+// Logs the following:
+// Link 1
+// Link 2
+// Link 3

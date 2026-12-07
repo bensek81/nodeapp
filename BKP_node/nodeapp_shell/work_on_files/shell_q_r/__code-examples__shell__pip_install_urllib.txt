@@ -1,0 +1,4 @@
+__code-examples__shell__pip_install_urllib__?
+pip install urllib3
+import requests  print('Beginning file download with requests')  url = 'http://i3.ytimg.com/vi/J---aiyznGQ/mqdefault.jpg' r = requests.get(url)  with open('/Users/scott/Downloads/cat3.jpg', 'wb') as f:     f.write(r.content)  # Retrieve HTTP meta-data print(r.status_code) print(r.headers['content-type']) print(r.encoding) 
+#Used to make requests import urllib.request  x = urllib.request.urlopen('https://www.google.com/') print(x.read())

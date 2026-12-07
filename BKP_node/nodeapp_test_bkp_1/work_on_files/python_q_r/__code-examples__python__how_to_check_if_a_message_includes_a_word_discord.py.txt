@@ -1,0 +1,2 @@
+__code-examples__python__how_to_check_if_a_message_includes_a_word_discord.py__?
+@bot.event async def on_message(msg):     if 'word' in msg.content:         print('Keyword found')         # Do stuff here

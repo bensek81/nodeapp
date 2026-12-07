@@ -1,0 +1,2 @@
+__code-examples__python__use_beautifulsoup__?
+#start   from bs4 import BeautifulSoup import requests  req = requests.get('https://www.slickcharts.com/sp500') soup = BeautifulSoup(req.text, 'html.parser')

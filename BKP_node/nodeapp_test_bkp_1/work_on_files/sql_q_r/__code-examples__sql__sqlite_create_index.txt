@@ -1,0 +1,3 @@
+__code-examples__sql__sqlite_create_index__?
+-- CREATE [UNIQUE] INDEX index_name ON table_name(column_list); CREATE UNIQUE INDEX idx_contacts_email ON contacts (email); CREATE INDEX customer_idx ON customers (state, city);
+CREATE INDEX index_name ON tableName (tableColumn);

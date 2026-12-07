@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_know__the_number_of_a_certain_substring_in_a_string_in_c%2B%2B__?
+int nPos = str_to_search.find(str, 0);  while (nPos != string::npos) { 	count++; 	nPos = str_to_search.find(str, nPos + str.size()); }

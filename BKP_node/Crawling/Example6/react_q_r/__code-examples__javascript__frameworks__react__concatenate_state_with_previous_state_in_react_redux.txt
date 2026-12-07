@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__concatenate_state_with_previous_state_in_react_redux__?
+const Initial_State = { images: [] };
+
+export default (state = Initial_State, action) => {
+
+    switch (action.type) {
+
+        case 'ImagesFetch':
+
+            return {
+                ...state,
+                images: [...state.images, action.payload]
+            };
+
+        default:
+            return state;
+    }
+}
+

@@ -1,0 +1,4 @@
+__code-examples__php__php_index_of_last_element_in_array__?
+&lt;?php  $source_array = ['key1' =&gt; 'value1', 'key2' =&gt; 'value2', 'key3' =&gt; 'value3'];  $result = end($source_array);  echo &quot;Last element: &quot;.$result;  ?&gt;
+&lt;?php  $source_array = [   'key1' =&gt; 'value1',   'key2' =&gt; 'value2',   'key3' =&gt; 'value3' ];  echo &quot;Last index: &quot; . array_key_last($source_array);  ?&gt;
+echo end(['Gon', 'Killua', 'Hisoka']) // print Hisoka

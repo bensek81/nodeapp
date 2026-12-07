@@ -1,0 +1,71 @@
+__code-examples__javascript__frameworks__react__react_image_upload__?
+//ReactJs
+
+import {useState } from "react";
+
+export default function Home() {
+	 const [file,  setFile] = useState("")
+     
+     const handleChange = (e) =>{
+       setFile(URL.createObjectURL(e.target.files[0]))
+     }
+     
+     return (
+         <div>
+          <input type="file" onChange={handleChange}/>
+          <img src={file}/>
+        </div>
+     )
+	
+}
+
+
+__code-examples__javascript__frameworks__react__react_image_upload__?
+<!-- html + Javascript -->
+
+//js
+<script>
+  const handleChange = (e) =>{
+     const file = URL.createObjectURL(e.target.files[0])
+     document.getElementById("preview-img").src = file;
+  }
+  document.getElementById("file-input").addEventListener("change", handleChange);
+</script>
+     
+
+ //html
+ <div>
+  <input id="file-input" type="file"/>
+  <img id="preview-img" src="" width="200"/>
+</div>
+__code-examples__javascript__frameworks__react__react_image_upload__?
+/* Answer to: "react image upload" */
+
+/*
+  "react-images-upload" is a simple component for upload and
+  validate (client side) images with preview built with React.js.
+  This package use "react-flip-move [1]" for animate the file preview
+  images.
+  
+  Download it here:
+  https://www.npmjs.com/package/react-images-upload
+  
+  or if you need help or don't want to use packages,
+  you can watch this video:
+  https://www.youtube.com/watch?v=XeiOnkEI7XI
+
+  [1] Link to "react-flip-move", mentioned in the 
+  "react-images-upload" summary:
+  https://github.com/joshwcomeau/react-flip-move
+*/__code-examples__javascript__frameworks__react__react_image_upload__?
+import FileBase64 from "react-file-base64";
+// FileBase64 <- use as component
+
+<FileBase64 
+	type="file"
+    multiple={false} <- if want to upload multiple images set "true"
+    onDone={} <- take callback function
+/>
+
+// onDone return an object of: filename, fileType, base64 data
+// use the setState or function of useState to grap the base64 data

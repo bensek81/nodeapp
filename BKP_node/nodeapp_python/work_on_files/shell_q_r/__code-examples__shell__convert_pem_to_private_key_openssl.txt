@@ -1,0 +1,2 @@
+__code-examples__shell__convert_pem_to_private_key_openssl__?
+openssl rsa -outform der -in private.pem -out private.key 

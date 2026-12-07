@@ -1,0 +1,6 @@
+trysql.asp?filename=trysql_select_join_inner__?
+SELECT Orders.OrderID, Customers.CustomerName
+FROM Orders
+INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID;
+
+        

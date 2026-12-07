@@ -1,0 +1,4 @@
+__code-examples__python__remove_x_label_matplotlib__?
+plt.gca().axes.get_xaxis().set_visible(False) plt.gca().axes.get_yaxis().set_visible(False)
+plt.xticks(x, &quot; &quot;)
+# Basic syntax: ax.set_yticklabels([]) ax.set_xticklabels([])  # Example usage: import matplotlib.pyplot as plt  # Create Figure and Axes instances fig,ax = plt.subplots(1)  # Make your plot, set your axes labels ax.plot(range(1, 10),range(10, 1, -1)) ax.set_ylabel('Y Label') ax.set_xlabel('X Label')  # Turn off tick labels &mdash; tick marks remain but values are removed ax.set_yticklabels([]) ax.set_xticklabels([])  plt.show()

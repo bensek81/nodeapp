@@ -1,0 +1,3 @@
+__code-examples__python__pandas_sort_values_group_by__?
+df.groupby(['job']).apply(lambda x: (x.groupby('source')                                       .sum()                                       .sort_values('count', ascending=False))                                      .head(3))
+import pandas as pd  df = pd.DataFrame({'A':[1, 2, 3, 4, 5, 6],                    'B':[0, 1, 2, 0, 1, 2]})  df.groupby('B').apply(lambda x: x.sort_values('A', ascending = True))

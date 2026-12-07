@@ -1,0 +1,2 @@
+__code-examples__java__string_to_date_conversion_java__?
+import java.text.SimpleDateFormat;   import java.util.Date;   public class StringToDateExample1 {   public static void main(String[] args)throws Exception {       String sDate1=&quot;31/12/1998&quot;;       Date date1=new SimpleDateFormat(&quot;dd/MM/yyyy&quot;).parse(sDate1);       System.out.println(sDate1+&quot;\t&quot;+date1);   }   }  

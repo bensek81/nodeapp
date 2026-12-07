@@ -1,0 +1,2 @@
+__code-examples__html__fluid_foreach_sort__?
+{namespace v=FluidTYPO3\Vhs\ViewHelpers}&nbsp;[...]&nbsp;&lt;f:for each=&quot;{kunden-&gt;v:iterator.sort(order: 'ASC', sortBy: 'name')}&quot; as=&quot;kunde&quot;&gt;  &lt;tr&gt;    &lt;f:for each=&quot;{myext:misc.explode(string:'{settings.list.fields}')}&quot; as=&quot;field&quot;&gt;      &lt;f:render partial=&quot;Kunde/List/{myext:misc.upper(string:'{field}')}&quot; arguments=&quot;{_all}&quot; /&gt;    &lt;/f:for&gt;  &lt;/tr&gt;&lt;/f:for&gt;&nbsp;[...]

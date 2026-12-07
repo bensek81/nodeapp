@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_detect_js_module_was_required__?
+if (require.main === module) {     console.log('called directly'); } else {     console.log('required as a module'); } 

@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_remove_all_folders_but_keep_some__?
+find ./myfolder -mindepth 1 ! -regex '^./myfolder/test2\(/.*\)?' -delete

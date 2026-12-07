@@ -1,0 +1,4 @@
+__code-examples__php__how_to_change_existing_migration_laravel__?
+php artisan make:migration add_paid_to_users_table --table=users 
+php artisan make:migration update_user_guide_in_product_translations_table
+php artisan make:migration update_description_in_products_table

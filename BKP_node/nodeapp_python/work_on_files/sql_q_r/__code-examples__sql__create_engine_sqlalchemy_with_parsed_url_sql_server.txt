@@ -1,0 +1,2 @@
+__code-examples__sql__create_engine_sqlalchemy_with_parsed_url_sql_server__?
+import urllib params = urllib.parse.quote_plus(&quot;DRIVER={SQL Server Native Client 10.0};SERVER=dagger;DATABASE=test;UID=user;PWD=password&quot;)  engine = create_engine(&quot;mssql+pyodbc:///?odbc_connect=%s&quot; % params)

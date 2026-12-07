@@ -1,0 +1,2 @@
+__code-examples__css__remove_hover_effect_from_mobile__?
+/* REMOVE HOVER FROM MOBILE*/  @media (hover: hover) {  /* Write the styling which you want WITH hover.*/   .button2:hover{ 	color: rgb(221, 25, 25);   } } @media (hover: none) {   /* Write the styling which you want WITHOUT hover.*/   .button2:active{ 	color: #735bc1;   } }

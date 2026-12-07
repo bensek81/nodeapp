@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__node_js_mongoose_text_index__?
+mongoose.set('useCreateIndex', true)
+// ...
+schema.index({ title: 'text' })var schema = new Schema({
+  name: String,
+  email: String,
+  profile: {
+    something: String,
+    somethingElse: String
+  }
+});
+schema.index({name: 'text', 'profile.something': 'text'});

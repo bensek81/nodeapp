@@ -1,0 +1,2 @@
+__code-examples__php__convert_date_to_reverse_date_in_php__?
+&lt;?php  //This function convert date from any format to any format function reformatDate($date, $from_format = 'd/m/Y', $to_format = 'Y-m-d') {     $date_aux = date_create_from_format($from_format, $date);     return date_format($date_aux,$to_format); }  //Calling Funciton  reformatDate($date); ?&gt;

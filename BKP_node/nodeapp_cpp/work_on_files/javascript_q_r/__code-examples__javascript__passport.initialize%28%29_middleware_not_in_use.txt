@@ -1,0 +1,2 @@
+__code-examples__javascript__passport.initialize%28%29_middleware_not_in_use__?
+its because you have declared the middleware after you have intialised the routes  in the index file the correct order is app.use(passport.initialize()); app.use(passport.session()); app.use(passport.setAuthenticatedUser);   app.use('/', require('./routes'));

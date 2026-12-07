@@ -1,0 +1,2 @@
+__code-examples__php__laravel_validation_number_greater_than_0__?
+//amount must be greater than 0 laravel validation  function store(Request $request) {   $request-&gt;validate([      'product_price' =&gt; 'required|numeric|gt:0'    ]);  }  //@sujay

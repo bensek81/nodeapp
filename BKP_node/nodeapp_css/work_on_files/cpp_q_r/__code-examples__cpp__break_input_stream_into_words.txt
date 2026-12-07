@@ -1,0 +1,2 @@
+__code-examples__cpp__break_input_stream_into_words__?
+int countWords(string str) {     stringstream s(str);     string word;     int count = 0;     while (s &gt;&gt; word)         count++;     return count; }

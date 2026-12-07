@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__how_to_use_custom_stylesheets_express_node__?
+app.use(express.static(__dirname + '/public'));
+
+<link rel='stylesheet' href='/style.css' />

@@ -1,0 +1,2 @@
+__code-examples__php__oci_execute%28%29%3A_ORA-01810%3A_format_code_appears_twice_in__?
+//Using oci8 to connect to Oracle Database. //oci_execute(): ORA-01810: format code appears twice   SQL&gt; SELECT  TO_TIMESTAMP('20151206 00:00:00', 'yyyy/mm/dd hh:mm:ss') FROM dual; SELECT  TO_TIMESTAMP('20151206 00:00:00', 'yyyy/mm/dd hh:mm:ss') FROM dual                                           * ERROR at line 1: ORA-01810: format code appears twice    //Reason for error is that 'mm' appear in ('yyyymmdd') and ('hh:mm:ss') while  //minutes are denoted as 'mi and 'mm' as months. 

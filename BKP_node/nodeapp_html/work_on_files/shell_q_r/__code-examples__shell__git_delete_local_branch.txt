@@ -1,0 +1,7 @@
+__code-examples__shell__git_delete_local_branch__?
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName 
+git branch -d test
+$ git push -d &lt;remote_name&gt; &lt;branch_name&gt; $ git branch -d &lt;branch_name&gt; 
+$ git for-each-ref --format '%(refname:short) %(upstream:track)' |   awk '$2 == &quot;[gone]&quot; {print $1}' |   xargs -r git branch -D  Deleted branch fix-typo (was 7b57d4f). Deleted branch grammar-fix (was 01257bd). 
+# HowTo delete multiple git branches on MAC / Linux / Unix environments  # git branch | grep &quot;&lt;RegXpattern&gt;&quot; | xargs git branch -D # here's an example to delete multiple branches that starts with &quot;branch&quot; git branch | grep &quot;branch*&quot; | xargs git branch -D
+[alias]   gone = ! &quot;git fetch -p &amp;&amp; git for-each-ref --format '%(refname:short) %(upstream:track)' | awk '$2 == \&quot;[gone]\&quot; {print $1}' | xargs -r git branch -D&quot; 

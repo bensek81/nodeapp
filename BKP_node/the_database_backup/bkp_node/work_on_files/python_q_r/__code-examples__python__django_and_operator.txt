@@ -1,0 +1,3 @@
+__code-examples__python__django_and_operator__?
+Model.objects.filter(Q(id='test1') &amp; Q(id='test2'))
+Model.objects.filter(Q(id='test1') | Q(id='test2'))

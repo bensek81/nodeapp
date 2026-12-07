@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_cast_as_int__?
+SELECT CAST(PROD_CODE AS INT) FROM PRODUCT
+SELECT CAST(column AS UNSIGNED);
+SELECT CAST(aField as UNSIGNED) from table;  -- for VARCHAR use CHAR(50), INT use UNSIGNED

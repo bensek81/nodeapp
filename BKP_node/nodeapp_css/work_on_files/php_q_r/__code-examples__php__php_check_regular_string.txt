@@ -1,0 +1,2 @@
+__code-examples__php__php_check_regular_string__?
+//You should use a regex filter with preg_match who returns 1 or 0  // this filter works for most of cases  /* use this regex */ preg_match(&quot;/^[a-z ,.'-]+$/i&quot;, your_string);  if you want more regex filters you can make yours on 'https://regex101.com/'

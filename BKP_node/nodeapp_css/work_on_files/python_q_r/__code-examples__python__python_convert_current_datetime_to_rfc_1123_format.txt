@@ -1,0 +1,2 @@
+__code-examples__python__python_convert_current_datetime_to_rfc_1123_format__?
+from wsgiref.handlers import format_date_time from datetime import datetime from time import mktime  now = datetime.now() stamp = mktime(now.timetuple()) print format_date_time(stamp) #--&gt; Wed, 22 Oct 2008 10:52:40 GMT 

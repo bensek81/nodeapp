@@ -1,0 +1,2 @@
+__code-examples__python__how_to_remove_text_in_brackets_of_python__?
+&gt;&gt;&gt; import re  &gt;&gt;&gt; x = &quot;This is a sentence. (once a day) [twice a day]&quot; &gt;&gt;&gt; re.sub(&quot;[\(\[].*?[\)\]]&quot;, &quot;&quot;, x) 'This is a sentence.  '

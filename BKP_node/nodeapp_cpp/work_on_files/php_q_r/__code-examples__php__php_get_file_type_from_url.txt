@@ -1,0 +1,2 @@
+__code-examples__php__php_get_file_type_from_url__?
+$file_info = new finfo(FILEINFO_MIME_TYPE); $mime_type = $file_info-&gt;buffer(file_get_contents($image_url)); echo $mime_type; 

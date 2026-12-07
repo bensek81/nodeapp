@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_run_behind__proxy__?
+# Create Proxy file proxy.conf.json in root folder with the below content  {   &quot;/api/*&quot;: {     &quot;target&quot;: &quot;http://localhost:8080&quot;,     &quot;secure&quot;: false,     &quot;logLevel&quot;: &quot;debug&quot;,     &quot;changeOrigin&quot;: true,     &quot;pathRewrite&quot;: { &quot;^/api&quot;: &quot;&quot; } // needed if you want to change api to empty when calling your backend service   } }  # when you run use  ng serve --proxy-config proxy.conf.json

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_concatinate_two_strings_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt;  std::string text = &quot;hello&quot;; std::string moretext = &quot;there&quot;; std::string together = text + moretext; std::cout &lt;&lt; together &lt;&lt; std::endl;  &gt;&gt; hello there

@@ -1,0 +1,3 @@
+__code-examples__java__java_vs_python__?
+// Both languages are great for beginners. However, they have their // differences. Java is an object-oriented programming language, // whereas Python is often considered to be a scripting language.
+Getting input from user , python &amp; java  JAVA:   class HelloWorld {   public static void main(String[] args) {     Scanner myObj = new Scanner(System.in);  // Create a Scanner object     System.out.println(&quot;Enter username&quot;);      String userName = myObj.nextLine();  // Read user input     System.out.println(&quot;Username is: &quot; + userName);  // Output user input   } }  PYTHON:  input = input('Enter username:') print('Username is:', input)

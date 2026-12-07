@@ -1,0 +1,2 @@
+__code-examples__php__check_if_date_is_past_php__?
+$date = new DateTime($event['date']); $now = new DateTime(); if($date &lt; $now) {     echo 'Date is in the past'; }

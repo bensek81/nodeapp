@@ -1,0 +1,2 @@
+__code-examples__cpp__programs_using_vectors_in_c%2B%2B__?
+#include&lt;iostream&gt;   #include&lt;vector&gt;   using namespace std;   int main()   {   vector&lt;string&gt; v1;   v1.push_back(&quot;vectors&quot;);   v1.push_back(&quot;are useful&quot;);   for(vector&lt;string&gt;::iterator itr=v1.begin();itr!=v1.end();++itr)   cout&lt;&lt;*itr;   return 0;    }  

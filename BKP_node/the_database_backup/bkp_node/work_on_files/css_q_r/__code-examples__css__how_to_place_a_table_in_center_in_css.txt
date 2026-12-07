@@ -1,0 +1,4 @@
+__code-examples__css__how_to_place_a_table_in_center_in_css__?
+table#yourTable {     position: fixed;     left: 50%;     top: 50%;     margin: -(H/2)px -(W/2)px;     width: Wpx;     height: Hpx; }
+.center {   margin-left: auto;   margin-right: auto; }
+  &lt;table align=&quot;center&quot;&gt;     ...   &lt;/table&gt; 

@@ -1,0 +1,6 @@
+__code-examples__javascript__react_conditional_classname__?
+&lt;div className={`banner ${active ? &quot;active&quot; : &quot;&quot;}`}&gt;{children}&lt;/div&gt;
+&lt;div className={`btn-group pull-right ${this.props.showBulkActions ? 'shown' : 'hidden'}`}&gt; 
+&lt;span className={todo.completed ? &quot;true&quot; : &quot;&quot;}&gt;
+&lt;div className={&quot;btn-group pull-right &quot; + (this.props.showBulkActions ? 'show' : 'hidden')}&gt;
+&lt;div className={`btn-group pull-right ${this.props.showBulkActions ? 'shown' : 'hidden'}`}&gt;

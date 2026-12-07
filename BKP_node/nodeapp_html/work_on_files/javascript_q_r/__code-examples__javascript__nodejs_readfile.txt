@@ -1,0 +1,6 @@
+__code-examples__javascript__nodejs_readfile__?
+const fs = require('fs')  try {   const data = fs.readFileSync('/Users/joe/test.txt', 'utf8')   console.log(data) } catch (err) {   console.error(err) }
+const fs = require('fs');  fs.writeFile(&quot;/tmp/test&quot;, &quot;Hey there!&quot;, function(err) {     if(err) {         return console.log(err);     }     console.log(&quot;The file was saved!&quot;); });   // Or fs.writeFileSync('/tmp/test-sync', 'Hey there!');
+const fs = require('fs');  fs.readFile('/Users/joe/test.txt', 'utf8' , (err, data) =&gt; {   if (err) {     console.error(err);     return   }   console.log(data); });
+// macOS, Linux, and Windows fs.readFileSync('&lt;directory&gt;'); // =&gt; [Error: EISDIR: illegal operation on a directory, read &lt;directory&gt;]  //  FreeBSD fs.readFileSync('&lt;directory&gt;'); // =&gt; &lt;data&gt;
+fs.readFile('filename', function read(err, data) {     if (err) {         throw err;     }     var content = data;        console.log(content);       });

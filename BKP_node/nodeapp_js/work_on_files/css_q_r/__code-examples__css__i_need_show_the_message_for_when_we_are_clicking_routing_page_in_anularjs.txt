@@ -1,0 +1,2 @@
+__code-examples__css__i_need_show_the_message_for_when_we_are_clicking_routing_page_in_anularjs__?
+.component('app', {   template:     '&lt;nav&gt;\n' +     '  &lt;a&gt;Crisis Center&lt;/a&gt;\n' +     '  &lt;a ng-link=&quot;[\'Heroes\']&quot;&gt;Heroes&lt;/a&gt;\n' +     '&lt;/nav&gt;\n' +     '&lt;ng-outlet&gt;&lt;/ng-outlet&gt;\n',   $routeConfig: [     {path: '/heroes/...', name: 'Heroes', component: 'heroes'},   ] });

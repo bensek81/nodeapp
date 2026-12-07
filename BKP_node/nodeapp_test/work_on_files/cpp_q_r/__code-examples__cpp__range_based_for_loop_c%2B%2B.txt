@@ -1,0 +1,6 @@
+__code-examples__cpp__range_based_for_loop_c%2B%2B__?
+array&lt;int, 5&gt; values = {1, 2, 3, 4, 10}; // the type declaration below must be consistent with the array type for (int x : values){ //we use a colon instead of in cout &lt;&lt; x &lt;&lt; endl; }
+for (int i=0; i&lt;5; ++i) {   cout &lt;&lt; i &lt;&lt; &quot; &quot;; } // output is 0 1 2 3 4; note 5 is excluded since &lt; is used and not &lt;=
+1 #include &lt;iostream&gt; 2 #include &lt;array&gt; 3 #include &lt;cstdlib&gt; 4 5 using namespace std; 6 7 int main(){ 8 array&lt;int, 5&gt; d = {1, 2, -1, 3, 5}; 9 cout &lt;&lt; &quot;Items before modification: &quot; &lt;&lt; endl; 10 for (int item : d){ 11 cout &lt;&lt; item &lt;&lt; &quot; &quot;; 12 } 13 //multiple elements of d by 3 14 for (int &amp;itemRef : d){ 15 itemRef *= 3; 16 } 17 cout &lt;&lt; endl &lt;&lt; &quot;Items after modification: &quot; &lt;&lt; endl; 18 for (int item : d){ 19 cout &lt;&lt; item &lt;&lt; &quot; &quot;; 20 } 21 cout &lt;&lt; endl; 22 return 0; 23 }
+for (&lt;variable_declaration&gt; : expression){ //statements }
+for(auto&amp; i : arr)    cout &lt;&lt; i &lt;&lt; &quot; &quot;;

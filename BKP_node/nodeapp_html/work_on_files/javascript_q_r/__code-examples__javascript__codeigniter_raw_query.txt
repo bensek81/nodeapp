@@ -1,0 +1,3 @@
+__code-examples__javascript__codeigniter_raw_query__?
+    $sql=&quot;Select * from my_table where 1&quot;;         $query = $this-&gt;db-&gt;query($SQL);     return $query-&gt;result_array();
+$query = $db-&gt;query('YOUR QUERY HERE'); 

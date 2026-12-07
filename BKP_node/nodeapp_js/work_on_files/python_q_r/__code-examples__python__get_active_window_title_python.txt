@@ -1,0 +1,2 @@
+__code-examples__python__get_active_window_title_python__?
+import win32gui w=win32gui w.GetWindowText (w.GetForegroundWindow())

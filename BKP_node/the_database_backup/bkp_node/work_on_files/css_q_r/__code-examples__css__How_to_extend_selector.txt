@@ -1,0 +1,2 @@
+__code-examples__css__How_to_extend_selector__?
+.error {   border: 1px #f00;   background-color: #fdd;    &amp;--serious {     @extend .error;     border-width: 3px;   } } 

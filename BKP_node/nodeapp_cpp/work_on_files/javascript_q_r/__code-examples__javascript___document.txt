@@ -1,0 +1,2 @@
+__code-examples__javascript___document__?
+import Document, { Html, Head, Main, NextScript } from 'next/document'  class MyDocument extends Document {   static async getInitialProps(ctx) {     const initialProps = await Document.getInitialProps(ctx)     return { ...initialProps }   }    render() {     return (       &lt;Html&gt;         &lt;Head /&gt;         &lt;body&gt;           &lt;Main /&gt;           &lt;NextScript /&gt;         &lt;/body&gt;       &lt;/Html&gt;     )   } }  export default MyDocument  by instagram : @siddheshkukade

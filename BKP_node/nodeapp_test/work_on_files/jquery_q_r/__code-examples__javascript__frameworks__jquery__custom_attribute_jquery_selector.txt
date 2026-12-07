@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__custom_attribute_jquery_selector__?
+$("ul[data-group='Companies'] li[data-company='Microsoft']") //Get all elements with data-company="Microsoft" below "Companies"
+
+$("ul[data-group='Companies'] li:not([data-company='Microsoft'])") //get all elements with data-company!="Microsoft" below "Companies"

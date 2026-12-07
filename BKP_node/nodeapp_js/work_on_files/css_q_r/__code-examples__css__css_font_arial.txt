@@ -1,0 +1,5 @@
+__code-examples__css__css_font_arial__?
+font-family: Arial, Helvetica, sans-serif;
+p{     font-family:garamond,serif; }
+font-family: &quot;Times New Roman&quot;, Georgia, serif; /* If the browser does not support the first font (ie: Times New Roman), it will then try the next font (ie: Georgia). The last font should always be a &quot;generic-family&quot; font (ie: serif, sans-serif, etc..). /* If font is more then one word, it must be put into quotes. */
+font-family: &quot;Comic Sans MS&quot;, cursive, sans-serif;  Add More Fonts Here : - https://fonts.google.com/

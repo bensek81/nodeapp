@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_reload_webview_in_react_native__?
+You can set a key to the webview
+
+key={this.state.key}
+and then you can reload it by updating the state
+
+this.setState({ key: this.state.key + 1 }); 

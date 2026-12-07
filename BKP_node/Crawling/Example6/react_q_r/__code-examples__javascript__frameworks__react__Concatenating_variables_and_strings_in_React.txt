@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__Concatenating_variables_and_strings_in_React__?
+href={"#demo" + this.state.id}
+
+//You can also use ES6 string interpolation/template literals with 
+//` (backticks) and ${expr} (interpolated expression),
+
+href={`#demo${this.state.id}`}
+
+source
+https://stackoverflow.com/questions/39523040/concatenating-variables-and-strings-in-react

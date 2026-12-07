@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__how_to_return_when_child_process_is_complete_in_node_js__?
+var child = require('child_process').exec('python celulas.py')
+child.stdout.pipe(process.stdout)
+child.on('exit', function() {
+  process.exit()
+})var execSync = require('exec-sync');
+
+var user = execSync('python celulas.py');

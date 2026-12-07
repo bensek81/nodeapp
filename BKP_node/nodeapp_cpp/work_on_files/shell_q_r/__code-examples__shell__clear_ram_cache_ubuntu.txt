@@ -1,0 +1,5 @@
+__code-examples__shell__clear_ram_cache_ubuntu__?
+# clear pagecache only. sync; echo 1 &gt; /proc/sys/vm/drop_caches  # clear dentries and inodes. sync; echo 2 &gt; /proc/sys/vm/drop_caches  # clear pagecache, dentries and inodes. sync; echo 3 &gt; /proc/sys/vm/drop_caches 
+sync &amp;&amp; echo 3 | sudo tee /proc/sys/vm/drop_caches 
+sync; echo 1 &gt; /proc/sys/vm/drop_caches
+sync; echo 2 &gt; /proc/sys/vm/drop_caches 

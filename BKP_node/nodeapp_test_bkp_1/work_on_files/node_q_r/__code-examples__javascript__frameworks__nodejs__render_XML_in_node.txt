@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__render_XML_in_node__?
+app.get('/sitemap.xml', function (req, res) {
+  fs.readFile("./path/to/sitemap.xml", "utf-8", (err, data) => {
+    if (err) {
+      console.error(err);
+      return
+    }
+    console.log(data);
+    res.end(data) // Send Data
+  });
+});

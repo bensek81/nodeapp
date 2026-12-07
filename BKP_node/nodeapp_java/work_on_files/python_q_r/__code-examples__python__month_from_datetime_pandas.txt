@@ -1,0 +1,2 @@
+__code-examples__python__month_from_datetime_pandas__?
+#Exctract month and create a dedicated column df[&quot;Month&quot;] from a  #column in datetime format df[&quot;Date&quot;] df['Month'] = pd.DatetimeIndex(df['Date']).month  

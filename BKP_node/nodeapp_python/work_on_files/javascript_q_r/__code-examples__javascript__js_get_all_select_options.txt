@@ -1,0 +1,4 @@
+__code-examples__javascript__js_get_all_select_options__?
+//looping through options select with jQuery  $(&quot;#mySelectID option&quot;).each(function(){      var thisOptionValue=$(this).val();  });
+var options = document.getElementById('mySelectID').options; for (let i = 0; i &lt; options.length; i++) {    console.log(options[i].value);//log the value }
+x.options.length

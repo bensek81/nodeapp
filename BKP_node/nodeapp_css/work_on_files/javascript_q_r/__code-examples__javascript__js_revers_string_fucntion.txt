@@ -1,0 +1,6 @@
+__code-examples__javascript__js_revers_string_fucntion__?
+function reverseString(s){      return s.split(&quot;&quot;).reverse().join(&quot;&quot;);  }  reverseString(&quot;Hello&quot;);//&quot;olleH&quot;
+//more compact way:  &quot;my example text&quot;.split(&quot;&quot;).reverse().join(&quot;&quot;);
+return str.split(&quot;&quot;).reverse().join(&quot;&quot;);
+const solution = (str) =&gt; str.split(&quot;&quot;).reverse().join(&quot;&quot;);
+function reverseString(s){     return s.split(&quot;&quot;).reverse().join(&quot;&quot;); } reverseString(&quot;Hello&quot;);//&quot;olleH&quot;

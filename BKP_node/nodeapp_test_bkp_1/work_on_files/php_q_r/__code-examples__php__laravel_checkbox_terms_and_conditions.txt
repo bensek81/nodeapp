@@ -1,0 +1,2 @@
+__code-examples__php__laravel_checkbox_terms_and_conditions__?
+&lt;form action=&quot;/checkbox-example&quot; method=&quot;POST&quot;&gt;         @csrf         &lt;label&gt;Your Name&lt;/label&gt;         &lt;input type=&quot;text&quot; name=&quot;name&quot;/&gt;&lt;br/&gt;&lt;br/&gt;         &lt;input type=&quot;checkbox&quot; name=&quot;terms&quot;&gt;         &lt;label&gt;Do you agree to Terms &amp; Conditions&lt;/label&gt;&lt;br/&gt;&lt;br/&gt;         &lt;button type=&quot;submit&quot;&gt;Submit&lt;/button&gt;  &lt;/form&gt;

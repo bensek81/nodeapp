@@ -1,0 +1,2 @@
+__code-examples__python__add_search_field_to_django_admin__?
+class Admin(admin.ModelAdmin):     search_fields = ['name', 'last_name',...]

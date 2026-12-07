@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__add_padding_to_a_div_slow_jquery__?
+$("#inner").mouseleave(function () {
+  $("#outer").animate({ 
+    'padding-top' : 0,
+    'padding-right' : 0,
+    'padding-bottom' : 0,
+    'padding-left' : 0,
+  }, "slow");
+});

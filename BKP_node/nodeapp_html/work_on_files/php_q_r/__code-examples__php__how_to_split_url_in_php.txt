@@ -1,0 +1,2 @@
+__code-examples__php__how_to_split_url_in_php__?
+&lt;?php $url = 'http://www.example.com/news?q=string&amp;f=true&amp;id=1233&amp;sort=true';  $values = parse_url($url);  $host = explode('.',$values['host']);  echo $host[1];  ?&gt; 

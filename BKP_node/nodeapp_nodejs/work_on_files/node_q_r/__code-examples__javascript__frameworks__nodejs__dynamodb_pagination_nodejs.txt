@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__nodejs__dynamodb_pagination_nodejs__?
+const getAllData = async (params) => { 
+
+    console.log("Querying Table");
+    let data = await docClient.query(params).promise();
+
+    if(data['Items'].length > 0) {
+        allData = [...allData, ...data['Items']];
+    }
+
+    if (data.LastEvaluatedKey) {
+        params.ExclusiveStartKey = data.LastEvaluatedKey;
+        return await getAllData(params);
+
+    } else {
+        return data;
+    }
+}

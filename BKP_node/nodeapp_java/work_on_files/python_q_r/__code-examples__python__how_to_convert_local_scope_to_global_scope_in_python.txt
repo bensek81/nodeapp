@@ -1,0 +1,2 @@
+__code-examples__python__how_to_convert_local_scope_to_global_scope_in_python__?
+#local scope enemy = 5 def increase_enemy():     enemy = 10     return (f&quot;enemy inside the function {enemy}&quot;)  print(increase_enemy()) print(f&quot;Enemy out side the function {enemy}&quot;)  #converting local scope to global scope enemy = 5 def increase_enemy():     global enemy     enemy = 10     return (f&quot;enemy inside the function {enemy}&quot;)  print(increase_enemy()) print(f&quot;Enemy out side the function {enemy}&quot;)

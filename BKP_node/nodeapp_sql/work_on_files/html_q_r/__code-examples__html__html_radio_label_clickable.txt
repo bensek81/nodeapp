@@ -1,0 +1,2 @@
+__code-examples__html__html_radio_label_clickable__?
+&lt;!-- Wrap elements without giving them each an ID --&gt; &lt;label&gt;    &lt;input type=&quot;radio&quot; name=&quot;mode&quot; value=&quot;create&quot;&gt;    &lt;i&gt;create table&lt;/i&gt; &lt;/label&gt;  &lt;!--You can use &lt;label&gt; elements, which are designed to do exactly that--&gt; &lt;input type=&quot;radio&quot; id=&quot;radCreateMode&quot; name=&quot;mode&quot; value=&quot;create&quot; /&gt; &lt;label for=&quot;radCreateMode&quot;&gt;&lt;i&gt;create table&lt;/i&gt;&lt;/label&gt;

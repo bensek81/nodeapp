@@ -1,0 +1,7 @@
+__code-examples__css__css_center_image_in_div__?
+.centered {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); } 
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+IMG.displayed {     display: block;     margin-left: auto;     margin-right: auto }  ... &lt;IMG class=&quot;displayed&quot; src=&quot;...&quot; alt=&quot;...&quot;&gt;
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+&lt;div style=&quot;width: 300px; height: 300px;&quot;&gt;   &lt;img src=&quot;./image.png&quot; class=&quot;center&quot;&gt; &lt;/div&gt;  .center{   object-fit: scale-down;   max-width: 100%;   max-height: 100%;   height: 15em; /*set your constraint to height/width and set the other to auto*/   width: auto;  }

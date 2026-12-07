@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_get_value_of_radio_input__?
+$('input[name=&quot;name_of_your_radiobutton&quot;]:checked').val();
+$('form input[type=radio]:checked').val();

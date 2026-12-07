@@ -1,0 +1,2 @@
+__code-examples__javascript__navigate_to_route_and_refresh_angular_6__?
+this.router.navigate(['path/to'])   .then(() =&gt; {     window.location.reload();   }); 

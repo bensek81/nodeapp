@@ -1,0 +1,7 @@
+__code-examples__shell__get_all_remote_branches__?
+# track all remote branches: git branch -r | grep -v '\-&gt;' | while read remote; do git branch --track &quot;${remote#origin/}&quot; &quot;$remote&quot;; done # update all local copies of remote branches git fetch --all # update all local tracking branches git pull --all 
+git branch -r 
+git fetch --all 
+You can fetch all branches from all remotes like this: git fetch --all 
+$ git branch -a. If you require only listing the remote branches from Git Bash then use this command: $ git branch -r. You may also use the show-branch command for seeing the branches and their commits as follows: $ git show-branch.
+git remote show &lt;remote-name&gt; 

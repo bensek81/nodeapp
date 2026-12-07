@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+// jQuery document ready
+$(document).ready(function() {
+    
+});__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+document.addEventListener("DOMContentLoaded", function(event) { 
+  //do work
+});__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+$(function(){ 
+	//jQuery code here 
+});__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+document.addEventListener("DOMContentLoaded", function(event) { 
+  //we ready baby
+});__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+The .ready() method is typically used with an anonymous function:
+$( document ).ready(function() {
+  // Handler for .ready() called.
+});
+
+Which is equivalent to the recommended way of calling:
+$(function() {
+  // Handler for .ready() called.
+});__code-examples__javascript__frameworks__jquery__document_ready_without_jquery__?
+document.addEventListener("DOMContentLoaded", function(event) { 
+  //do work
+});

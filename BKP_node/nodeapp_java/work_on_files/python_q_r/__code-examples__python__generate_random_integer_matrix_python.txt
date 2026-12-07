@@ -1,0 +1,2 @@
+__code-examples__python__generate_random_integer_matrix_python__?
+import numpy as np  randi_arr = np.random.randint(start, end, dimensions) #random integers will be sampled from [start, end) (end not inclusive) #end is optional; if end is not specified, random integers will be sampled from [0, start) (start not inclusive) #dimensions can be specified as shown here; (m,n) #2D array with size 'm x n'

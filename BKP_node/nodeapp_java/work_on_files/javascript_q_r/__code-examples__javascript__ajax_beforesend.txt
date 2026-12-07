@@ -1,0 +1,4 @@
+__code-examples__javascript__ajax_beforesend__?
+beforeSend: function() {         // setting a timeout         $(placeholder).addClass('loading');     },
+$.ajax({   type: &quot;POST&quot;,   url: url,   data: data,   success: success,   dataType: dataType }); 
+var xhr = $.ajax({      type: &quot;GET&quot;,      url: &quot;https://www.codegrepper.com/myapi.php&quot;,      success: function(response){         //do something      }  });    xhr.abort(); //kill the request

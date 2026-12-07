@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_make_each_element_in_array_distinct__?
+SELECT ARRAY(SELECT DISTINCT unnest(t_column)) FROM t_name;
+SELECT ARRAY(SELECT DISTINCT e FROM unnest(ARRAY[a,b,c,d]) AS a(e)) FROM ( VALUES   ('foo', 'bar', 'foo', 'baz' ) ) AS t(a,b,c,d);

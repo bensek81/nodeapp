@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__how_to_simulate_dropodown_click_in_react_testing__?
+document.body.innerHTML = `
+      <select>
+        <option value="hello">Hello</option>
+        <option value="goodbye" selected>Goodbye</option>
+      </select>
+    `;
+    const props = {
+      node: document.querySelector('select'),
+    };
+    const wrapper = mount(<Component {...props} />);
+    expect(wrapper.render().find('select [selected]').val()).to.equal('goodbye');
+    wrapper.find('select').node.value = 'hello';
+    wrapper.find('select').simulate('change');
+    expect(wrapper.render().find('select [selected]').val()).to.equal('hello');
+  });

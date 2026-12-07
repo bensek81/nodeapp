@@ -1,0 +1,2 @@
+__code-examples__java__how_to_break_out_for_loop_java__?
+//Java Program to demonstrate the use of break statement     //inside the for loop.   public class BreakExample {   public static void main(String[] args) {       //using for loop       for(int i=1;i&lt;=10;i++){           if(i==5){               //breaking the loop               break;           }           System.out.println(i);       }   }   } 

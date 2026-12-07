@@ -1,0 +1,2 @@
+__code-examples__java__java_get_jar_execution_directory__?
+return new File(MyClass.class.getProtectionDomain().getCodeSource().getLocation()     .toURI()).getPath(); 

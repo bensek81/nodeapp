@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_class_member_initialization__?
+class Test  { private:   std::string data; public:   test(std::string data) : data(data) {}   std::string getData() {     return data;   } };  int main() {   Test test(&quot;This is just some random Text&quot;);   std::cout &lt;&lt; test.getData() &lt;&lt; std::endl;   return 0; }

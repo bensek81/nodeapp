@@ -1,0 +1,2 @@
+__code-examples__sql__SQL%3A_merging_multiple_row_data_in_string__?
+DECLARE @Names VARCHAR(8000)  SELECT @Names = COALESCE(@Names + ', ', '') +      ISNULL(Name, 'N/A') FROM People 

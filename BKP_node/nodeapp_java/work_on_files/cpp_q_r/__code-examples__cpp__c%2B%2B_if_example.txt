@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_if_example__?
+if (20 &gt; 18) {   cout &lt;&lt; &quot;20 is greater than 18&quot;; }
+int x = 20; int y = 18; if (x &gt; y) {   cout &lt;&lt; &quot;x is greater than y&quot;; }
+#include&lt;iostream&gt; using namespace std; int main(){ 	int eta;  	cout&lt;&lt;&quot;Ciao Utente inserisci la tua eta'! &quot;&lt;&lt;&quot;\n&quot;; 	cin&gt;&gt;eta; 	if(eta &gt;= 18){ 		cout&lt;&lt;&quot;Benvenuto al cinema!&quot;; 	} }

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_insert__?
+DB::table('users')-&gt;insert([     'email' =&gt; 'kayla@example.com',     'votes' =&gt; 0 ]);
+$affected = DB::table('users')               -&gt;where('id', 1)               -&gt;update(['votes' =&gt; 1]);
+DistrictModel::insert([                 'code' =&gt; $data-&gt;code,                 'name' =&gt; $data-&gt;name,                 'region_id' =&gt; $data-&gt;region_id,                 'sorting' =&gt; $data-&gt;sorting,             ]);
+# The easiest way to create a model instance is using the  # make:model Artisan command:  php artisan make:model Flight  # If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+$users = DB::table('users')                     -&gt;whereIn('id', [1, 2, 3])                     -&gt;get();

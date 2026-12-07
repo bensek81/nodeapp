@@ -1,0 +1,2 @@
+__code-examples__cpp__cout_char32_t_c%2B%2B__?
+#include &lt;iostream&gt;  using namespace std;  int main() {   wcout &lt;&lt; (wchar_t)0x41 &lt;&lt; endl;   return 0; }

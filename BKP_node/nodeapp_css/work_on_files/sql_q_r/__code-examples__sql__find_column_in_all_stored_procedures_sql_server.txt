@@ -1,0 +1,2 @@
+__code-examples__sql__find_column_in_all_stored_procedures_sql_server__?
+-- Search column in All Objects SELECT OBJECT_NAME(OBJECT_ID), definition FROM sys.sql_modules WHERE definition LIKE '%' + 'BusinessEntityID' + '%' GO 

@@ -1,0 +1,3 @@
+__code-examples__sql__t-sql_random_number_for_each_row__?
+SELECT FLOOR(RAND()*(b-a+1))+a;
+ABS(CHECKSUM(NewId())) % 14

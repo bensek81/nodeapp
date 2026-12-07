@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__get_ip_of_user_in_node_js__?
+//In your request object there is a property called connection, 
+//which is a net.Socket object. The net.Socket object has a property 
+//remoteAddress, therefore you should be able to get the IP with this call:
+
+request.connection.remoteAddress

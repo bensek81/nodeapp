@@ -1,0 +1,2 @@
+__code-examples__cpp__operator_overloading_outside_class__?
+//Overloading an operator ouside a class //Note that unlike when it's done inside a class //the + operator requires 2 arguments instead of 1 //this is because there is no &quot;this&quot; object to be the  //default lvalue  class Vector2 { public:     float x, y ; } ;  Vector2 operator+( const Vector2&amp; v1, const Vector2&amp; v2 ) {     Vector2 ans ;     ans.x = v1.x + v2.x ;     ans.y = v1.y + v2.y ;     return ans ; } 

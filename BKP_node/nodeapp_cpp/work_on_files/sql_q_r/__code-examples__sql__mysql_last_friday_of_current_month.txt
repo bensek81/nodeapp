@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_last_friday_of_current_month__?
+SELECT LAST_DAY(NOW()) - ((7 + WEEKDAY(LAST_DAY(NOW())) - 4) % 7); 

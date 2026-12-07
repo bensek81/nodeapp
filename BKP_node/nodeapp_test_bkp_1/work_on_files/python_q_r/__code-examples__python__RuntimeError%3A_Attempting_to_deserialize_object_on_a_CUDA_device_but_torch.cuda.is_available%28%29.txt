@@ -1,0 +1,2 @@
+__code-examples__python__RuntimeError%3A_Attempting_to_deserialize_object_on_a_CUDA_device_but_torch.cuda.is_available%28%29__?
+model = torch.load('mymodel.pt',map_location=torch.device('cpu'))

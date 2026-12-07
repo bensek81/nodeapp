@@ -1,0 +1,3 @@
+__code-examples__shell__heroku_logs__?
+heroku logs --tail
+# Display all logs live heroku logs -t -a YOUR_APP_NAME  # Only display stdout of your app heroku logs -t -s app -a YOUR_APP_NAME

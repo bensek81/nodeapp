@@ -1,0 +1,3 @@
+__code-examples__javascript__mongodb_find_like__?
+db.users.find({&quot;name&quot;: /.*m.*/});  db.users.find({&quot;name&quot;: /m/});  Items.find({&quot;description&quot;: {$regex: &quot;.*&quot; + variable + &quot;.*&quot;}}).fetch();
+db.users.find({&quot;name&quot;: /.*m.*/})

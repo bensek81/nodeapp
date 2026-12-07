@@ -1,0 +1,2 @@
+__code-examples__shell__Failed_to_start_Docker_Application_Container_Engine__?
+#Failed to start Docker Application Container Engine sudo dockerd --debug # this command will show error # if error is==&gt; Error starting daemon: error while opening volume store metadata database: timeout ps axf | grep docker | grep -v grep | awk '{print &quot;kill -9 &quot; $1}' | sudo sh # Run above command it will fix the error sudo systemctl start docker # it will start the docker sudo systemctl status docker  # to check the satus of docker

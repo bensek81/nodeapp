@@ -1,0 +1,24 @@
+1827
+
+Tue Oct 12 2021 10:56:40 GMT+0100 (GMT+01:00)
+
+ min and max salary and name in sql
+
+SELECT
+  FIRST_NAME,
+  SALARY
+FROM
+  EMPLOYEES
+WHERE
+  SALARY IN (
+    SELECT
+      MAX(SALARY) AS RESULT
+    FROM
+      EMPLOYEES
+    UNION
+    SELECT
+      MIN(SALARY) AS RESULT
+    FROM
+      EMPLOYEES
+  );
+

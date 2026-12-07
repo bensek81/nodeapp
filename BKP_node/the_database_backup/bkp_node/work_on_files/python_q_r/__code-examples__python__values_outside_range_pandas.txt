@@ -1,0 +1,2 @@
+__code-examples__python__values_outside_range_pandas__?
+# Get rid of values inside a range for a defined column df = df[~df['column_name'].between(lower_boundary,upper_boundary)]

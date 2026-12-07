@@ -1,0 +1,2 @@
+__code-examples__sql__plsql_add_check_TWO_VALUES__?
+ALTER TABLE suppliers ADD CONSTRAINT check_supplier_name   CHECK (supplier_name IN ('IBM', 'Microsoft', 'NVIDIA'));

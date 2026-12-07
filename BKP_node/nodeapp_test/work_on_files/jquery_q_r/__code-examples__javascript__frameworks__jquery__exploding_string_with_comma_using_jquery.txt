@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__exploding_string_with_comma_using_jquery__?
+var myString = 'IE, Firefox, Opera, Chrome, Safari';
+var myStringArray = myString.split(',');
+
+The values are now in myStringArray - myStringArray[0] would be 'IE'

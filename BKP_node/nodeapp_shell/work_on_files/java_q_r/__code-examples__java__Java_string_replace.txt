@@ -1,0 +1,7 @@
+__code-examples__java__Java_string_replace__?
+public static void main(String args[]){   String s1=&quot;my name is khan my name is java&quot;;   String replaceString=s1.replace(&quot;is&quot;,&quot;was&quot;);//replaces all occurrences of &quot;is&quot; to &quot;was&quot;   System.out.println(replaceString);   }}   
+String str1 = &quot;abc123abc123&quot;; String str2 = str1.replace(&quot;abc&quot;, &quot;0&quot;); System.out.println(str2); // 01230123 
+String str = &quot;..............................&quot;;           int index = 5;             char ch = '|';            StringBuilder string = new StringBuilder(str);          string.setCharAt(index, ch);           System.out.println(string); 
+String s1 = &quot;my name is khan and my name is java&quot;; String replaceString = s1.replace(&quot;is&quot;,&quot;was&quot;); //replaces all occurrences of &quot;is&quot; to &quot;was&quot; System.out.println(replaceString);
+String a = &quot;Cool&quot;; a = a.replace(&quot;o&quot;,&quot;yy&quot;); 
+public static void main(String args[]){   String s1=&quot;my name is khan my name is java&quot;;   String replaceString=s1.replace(&quot;is&quot;,&quot;was&quot;);//replaces all occurrences of &quot;is&quot; to &quot;was&quot;   System.out.println(replaceString);   }}  

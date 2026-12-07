@@ -1,0 +1,2 @@
+__code-examples__php__retrive_acf_from_taxonomy__?
+&lt;?php // ACF in Taxonomy  // get the current taxonomy term $term = get_queried_object();   // vars $image = get_field('image', $term); $color = get_field('color', $term);  ?&gt; &lt;style type=&quot;text/css&quot;&gt; 	 	.entry-title a { 		color: &lt;?php echo $color; ?&gt;; 	} 	 	&lt;?php if( $image ): ?&gt; 	.site-header { 		background-image: url(&lt;?php echo $image['url']; ?&gt;); 	} 	&lt;?php endif; ?&gt; 	 &lt;/style&gt; &lt;div class=&quot;wrap&quot;&gt; 	 	&lt;?php // Remaining template removed from example ?&gt;

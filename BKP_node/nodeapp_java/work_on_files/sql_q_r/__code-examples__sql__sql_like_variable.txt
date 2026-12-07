@@ -1,0 +1,2 @@
+__code-examples__sql__sql_like_variable__?
+ALTER PROCEDURE &lt;Name&gt; (     @PartialName VARCHAR(50) = NULL )  SELECT Name      FROM &lt;table&gt;     WHERE Name LIKE '%' + LTRIM(RTRIM(@PartialName)) + '%'

@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__get_file_name_nodejs__?
+const fs = require('fs')
+
+const dir = '/Users/flavio/folder'
+const files = fs.readdirSync(dir)
+
+for (const file of files) {
+  console.log(file)
+}
+var path = require('path');
+var scriptName = path.basename(__filename);
+const path = require('path')
+
+//...
+
+//inside the `for` loop
+const stat = fs.lstatSync(path.join(dir, file))

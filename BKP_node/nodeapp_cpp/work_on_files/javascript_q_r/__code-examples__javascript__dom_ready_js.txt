@@ -1,0 +1,14 @@
+__code-examples__javascript__dom_ready_js__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function() {   // code });
+// A $( document ).ready() block. $( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+$(document).ready(function(){   $(&quot;button&quot;).click(function(){     $(&quot;p&quot;).slideToggle();   }); });
+window.onload = function() {  };
+// without jQuery (doesn't work in older IEs) document.addEventListener('DOMContentLoaded', function(){      // your code goes here }, false); 
+__code-examples__javascript__dom_ready_js__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function() {   // code });
+// A $( document ).ready() block. $( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+$(document).ready(function(){   $(&quot;button&quot;).click(function(){     $(&quot;p&quot;).slideToggle();   }); });
+window.onload = function() {  };
+// without jQuery (doesn't work in older IEs) document.addEventListener('DOMContentLoaded', function(){      // your code goes here }, false); 

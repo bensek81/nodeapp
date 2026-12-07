@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_Insufficient_privilege%3A_7_ERROR%3A_permission_denied_for_table__?
+ # One Table  GRANT ALL PRIVILEGES ON TABLE side_adzone TO jerry;    # All Tables of schema  GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO jerry;

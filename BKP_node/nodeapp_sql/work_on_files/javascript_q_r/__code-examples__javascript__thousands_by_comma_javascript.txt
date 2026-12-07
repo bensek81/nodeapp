@@ -1,0 +1,4 @@
+__code-examples__javascript__thousands_by_comma_javascript__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+value.toLocaleString() &quot;1,000&quot;
+var number = 3500;  console.log(number.toLocaleString());

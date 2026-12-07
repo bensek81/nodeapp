@@ -1,0 +1,3 @@
+__code-examples__php__raw_query_in_laravel_with_parameters__?
+$someVariable = Input::get(&quot;some_variable&quot;); $results = DB::select( DB::raw(&quot;SELECT * FROM some_table WHERE some_col = :somevariable&quot;), array(    'somevariable' =&gt; $someVariable,  ));  DB::statement( 'ALTER TABLE HS_Request AUTO_INCREMENT=:incrementStart', array('incrementStart' =&gt; 9999) );
+@php     $counter = 1; @endphp

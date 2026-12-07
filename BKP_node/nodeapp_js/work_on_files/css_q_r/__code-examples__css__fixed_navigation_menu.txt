@@ -1,0 +1,3 @@
+__code-examples__css__fixed_navigation_menu__?
+.navigation {    /* fixed keyword is fine too */    position: sticky;    top: 0;    z-index: 100;    /* z-index works pretty much like a layer:    the higher the z-index value, the greater    it will allow the navigation tag to stay on top    of other tags */ }
+* {   margin: 0;   padding: 0;   box-sizing: border-box; }  body {   height: 1200px;   font-size: 18px;   font-family: sans-serif;   color: #5D6063; }  a:link, a:visited {   color: #5D6063;   text-decoration: none; } a:hover {   text-decoration: underline; }  .header {   position: fixed;   display: flex;   justify-content: space-between;      width: 100%;   padding: 50px;   background: #D6E9FE; } 

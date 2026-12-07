@@ -1,0 +1,2 @@
+__code-examples__java__java_get_enum_from_string__?
+public enum Hello {   A, B, C };  val = Hello.valueOf(&quot;A&quot;) // Case sensitive and cannot have spaces in the string val.equals(Hello.A) // returns true

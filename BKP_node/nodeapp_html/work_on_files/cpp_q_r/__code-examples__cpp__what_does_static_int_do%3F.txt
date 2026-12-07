@@ -1,0 +1,2 @@
+__code-examples__cpp__what_does_static_int_do%3F__?
+#include &lt;iostream&gt; using namespace std;  void fun() {   static int i = 10;		//static makes it global throughout the program   i++;   cout &lt;&lt; i; }  int main() {   fun();   fun();   fun();   return 0; }  ans: 111213

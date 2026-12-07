@@ -1,0 +1,2 @@
+__code-examples__php__show_all_terms_of_a_custom_taxonomy__?
+$terms = get_terms( array(   'taxonomy' =&gt; 'taxonomy_name_or_slug',   'hide_empty' =&gt; true, ) ); foreach ($terms as $term){   echo $term-&gt;slug;   echo $term-&gt;name;   echo &quot;&lt;br&gt;&lt;br&gt;&quot;; }

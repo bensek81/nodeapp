@@ -1,0 +1,7 @@
+__code-examples__cpp__online_compiler_c%2B%2B_with_big_O_calculator__?
+Best Site With auto compile : https://godbolt.org/z/nEo4j7
+for (int i = 1 ; i &lt;= N-1 ; i++) { 	if ( i &lt; 1 )		//assume always False 	{ 		A = i + 10; 		B = A + N; 	} 	else if ( i &gt; N)		//assume always False { 	A = i +5; 	B = A + 10; } else { 	A = i + 20; 	B = A + 5; } } 
+for(int i = 0; i &lt; N-1; i++) { if (data[i] &gt;= 0) //Assume always true { Count(i,N); Display(); } else { Console.Write(&ldquo;Wrong input&rdquo;); data[i] = 0; } } public void Count(int first, int second) { hasil = first * second; data[first] = hasil; } public void Display() { for(int y=0; y &lt; N; y++) { Console.Write(data[i]); Console.Write(hasil); } } 
+int i=0; int sum=0; while (i &lt; 100) { if (i % 2 == 0) { for (int k = 0; k &lt; n; k++) { sum += vec[i]; } } else { for (int k=0; k&lt;i; k++) { sum += vec[i]; } } }
+ Algorithm1(int  n)  for  (i=0;  i&lt;n;  i+=3)  print(i)  
+#include &lt;iostream&gt; using namespace std;  int recursive_sum(int m, int n) { 	if (m == n) 	 return m; 	return m + recursive_sum(m + 1, n); 	 }  int main() { 	int m=1, n=5; 	cout&lt;&lt;&quot;Sum = &quot;&lt;&lt;recursive_sum(m, n); } 

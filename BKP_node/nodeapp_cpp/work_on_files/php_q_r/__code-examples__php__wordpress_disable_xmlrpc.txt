@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_disable_xmlrpc__?
+/* Disable WordPress XML-RPC for better security */ add_filter('xmlrpc_enabled', '__return_false');

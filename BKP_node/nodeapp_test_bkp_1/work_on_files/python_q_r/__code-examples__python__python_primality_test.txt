@@ -1,0 +1,2 @@
+__code-examples__python__python_primality_test__?
+# Time Efficient Primality Check in Python  def primeCheck(n):     # 0, 1, even numbers greater than 2 are NOT PRIME     if n==1 or n==0 or (n % 2 == 0 and n &gt; 2):         return &quot;Not prime&quot;     else:         # Not prime if divisable by another number less         # or equal to the square root of itself.         # n**(1/2) returns square root of n         for i in range(3, int(n**(1/2))+1, 2):             if n%i == 0:                 return &quot;Not prime&quot;         return &quot;Prime&quot;

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_loop_through_int_array__?
+#include &lt;iostream&gt; #include &lt;array&gt;  int main() { 	int aNumbers[] = { 0, 1, 2, 3, 4, 5 }; 	int count = 0;	 	 	for (int aNumber : aNumbers) 	{		 		std::cout &lt;&lt; &quot;Element &quot;&lt;&lt; count &lt;&lt; &quot; : &quot; &lt;&lt; aNumber &lt;&lt; std::endl; 		count++; 	} }

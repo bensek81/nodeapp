@@ -1,0 +1,54 @@
+__code-examples__javascript__frameworks__react__how_to_hide_a_screen_from_drawer_in_react_navigation_5__?
+import { DrawerItems } from 'react-navigation';
+
+const visibleItems = ['HomeScreen', 'SettingsScreen', 'HelpScreen'];
+
+const getVisible = item => contains(item.key, visibleItems);
+
+const getFilteredAndStyledItems = ({ items, ...other }) => (
+  <DrawerItems
+    items={filter(getVisible, items)}
+    {...other}
+  />
+);__code-examples__javascript__frameworks__react__how_to_hide_a_screen_from_drawer_in_react_navigation_5__?
+//custom drawer content
+export default props => {
+    const { state, ...rest } = props;
+    const newState = { ...state}  //copy from state before applying any filter. do not change original state
+    newState.routes = newState.routes.filter(item => item.name !== 'Login') //replace "Login' with your route name
+
+    return (
+         <DrawerContentScrollView {...props}>
+             <DrawerItemList state={newState} {...rest} />
+        </DrawerContentScrollView>
+    )
+}__code-examples__javascript__frameworks__react__how_to_hide_a_screen_from_drawer_in_react_navigation_5__?
+function DrawerNavigator() {
+  return (
+    <NavigationContainer>
+      <Drawer.Navigator
+        initialRouteName="Home"
+        drawerContent={props => {
+          const filteredProps = {
+            ...props,
+            state: {
+              ...props.state,
+              routeNames: props.state.routeNames.filter(routeName => {
+                routeName !== 'Home';
+              }),
+              routes: props.state.routes.filter(route => route.name !== 'Home'),
+            },
+          };
+          return (
+            <DrawerContentScrollView {...filteredProps}>
+              <DrawerItemList {...filteredProps} />
+            </DrawerContentScrollView>
+          );
+        }}>
+        <Drawer.Screen name="Notifications" component={ProfileScreen} />
+        <Drawer.Screen name="Notifications2" component={ProfileScreen} />
+        <Drawer.Screen name="Home" component={StackNavigator} />
+      </Drawer.Navigator>
+    </NavigationContainer>
+  );
+}

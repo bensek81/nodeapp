@@ -1,0 +1,2 @@
+__code-examples__html__vue_emit_composition_api__?
+// App.vue &lt;template&gt;   &lt;div id=&quot;app&quot; style={{ width: widthPixel, height: heightPixel }}&gt;     dynamic window size: {width}, {height}   &lt;/div&gt; &lt;/template&gt;  &lt;script&gt; import { watch } from '@vue/composition-api'  export default {   setup(props, { emit }) {     const { width, height, widthPixel, heightPixel } = useWindowSize()      watch(() =&gt; {       emit('window-width-changed', width)     })          return { width, height, widthPixel, heightPixel }   } } &lt;/script&gt;

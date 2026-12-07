@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_check_if_a_number_is_float_javascript__?
+function isInt(n){     return Number(n) === n &amp;&amp; n % 1 === 0; }  function isFloat(n){     return Number(n) === n &amp;&amp; n % 1 !== 0; } 

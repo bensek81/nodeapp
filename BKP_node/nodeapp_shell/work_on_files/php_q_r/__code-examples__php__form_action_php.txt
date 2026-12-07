@@ -1,0 +1,2 @@
+__code-examples__php__form_action_php__?
+// Page containing a form: &lt;form action=&quot;myaction.php&quot; method=&quot;post&quot;&gt;  &lt;p&gt;Your name : &lt;input type=&quot;text&quot; name=&quot;name&quot; /&gt;&lt;/p&gt;  &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;  // myaction.php Hello &lt;?php echo htmlspecialchars($_POST['name']); ?&gt;

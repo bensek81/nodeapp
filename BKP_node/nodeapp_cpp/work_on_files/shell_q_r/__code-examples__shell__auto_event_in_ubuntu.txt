@@ -1,0 +1,2 @@
+__code-examples__shell__auto_event_in_ubuntu__?
+sudo apt-get install -y xvkbd while true; do xvkbd -text &quot;\A\S&quot;; sleep 5; done;

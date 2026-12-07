@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_check_if_attribute_exists__?
+var attr = $(this).attr('name');  // For some browsers, `attr` is undefined; for others, // `attr` is false.  Check for both. if (typeof attr !== typeof undefined &amp;&amp; attr !== false) {     // ... }
+if ( $('html').attr('lang') == 'fr-FR' ) {     // do this } else {     // do that }
+                                     let result = element.hasAttribute(name); 

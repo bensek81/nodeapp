@@ -1,0 +1,5 @@
+__code-examples__javascript__load_js__?
+window.addEventListener('load', (event) =&gt; {   console.log('page is fully loaded'); });
+// Log a message when the page is fully loaded:  window.addEventListener('load', (event) =&gt; {   console.log('page is fully loaded'); });
+// The same, but using the onload event handler property:  window.onload = (event) =&gt; {   console.log('page is fully loaded'); }; 
+const log = document.querySelector('.event-log-contents'); const reload = document.querySelector('#reload');  reload.addEventListener('click', () =&gt; {   log.textContent ='';   window.setTimeout(() =&gt; {       window.location.reload(true);   }, 200); });  window.addEventListener('load', (event) =&gt; {     log.textContent = log.textContent + 'load\n'; });  document.addEventListener('readystatechange', (event) =&gt; {     log.textContent = log.textContent + `readystate: ${document.readyState}\n`; });  document.addEventListener('DOMContentLoaded', (event) =&gt; {     log.textContent = log.textContent + `DOMContentLoaded\n`; });  

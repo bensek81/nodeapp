@@ -1,0 +1,2 @@
+__code-examples__html__select_all_text_in_textarea_javascript__?
+&lt;textarea onclick=&quot;this.focus();this.select()&quot;&gt;&lt;/textarea&gt;  &lt;!-- To copy the text --&gt; &lt;textarea onclick=&quot;this.focus();this.select();document.execCommand('copy')&quot;&gt;&lt;/textarea&gt;

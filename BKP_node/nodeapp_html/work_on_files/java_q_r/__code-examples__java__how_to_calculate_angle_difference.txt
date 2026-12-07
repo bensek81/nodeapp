@@ -1,0 +1,2 @@
+__code-examples__java__how_to_calculate_angle_difference__?
+public static double angleDiff(double a, double b) {     return ((((a - b) % 360F) + 540F) % 360F) - 180F; }

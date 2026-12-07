@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_find_the_longest_word_in_a_string__?
+  function findLongestWordLength(str) {     let words = str.split(' ');     let maxLength = 0;        for (let i = 0; i &lt; words.length; i++) {       if (words[i].length &gt; maxLength) {         maxLength = words[i].length;       }     }     return maxLength;   }       findLongestWordLength(&quot;The quick brown fox jumped over the lazy dog&quot;);  // 6
+function findLongestWordLength(str) {   return Math.max(...str.split(' ').map(word =&gt; word.length)); }
+ function data(str){            var show = str.split(&quot; &quot;);             show.sort(function (a,b){                 return b.length - a.length;              })             return show[0];       }       console.log(data(str = &quot;javascript is my favourite language &quot;));

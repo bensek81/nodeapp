@@ -1,0 +1,7 @@
+__code-examples__shell__count_number_of_files_in_directory_linux__?
+ls | wc -l
+du -a | cut -d/ -f2 | sort | uniq -c | sort -nr
+find DIR_NAME -type f | wc -l
+ls -1q  | wc -l
+ls -1q log* | wc -l
+find . -type d -print0 | while read -d '' -r dir; do     files=(&quot;$dir&quot;/*)     printf &quot;%5d files in directory %s\n&quot; &quot;${#files[@]}&quot; &quot;$dir&quot; done

@@ -1,0 +1,6 @@
+__code-examples__java__java_string_from_int__?
+String myString = &quot;1234&quot;; int foo = Integer.parseInt(myString);
+int i = 1234;  String s = String.ValueOf(i)
+class Scratch{     public static void main(String[] args){         String str = &quot;50&quot;;         System.out.println( Integer.parseInt( str ));   // Integer.parseInt()     } }
+Integer.toString(n) // converts n to String
+String.valueOf(i)

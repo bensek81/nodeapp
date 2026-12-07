@@ -1,0 +1,3 @@
+__code-examples__php__check_directory_exists_in_php__?
+&lt;?php $directory = &quot;./videos/category/&quot;; if (!file_exists($directory)) {   mkdir($directory, 0777, true); } ?&gt;
+ &lt;?php $filename&nbsp;=&nbsp;'/path/to/foo.txt';  if&nbsp;(file_exists($filename))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;file&nbsp;$filename&nbsp;exists&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;file&nbsp;$filename&nbsp;does&nbsp;not&nbsp;exist&quot;; } ?&gt;  

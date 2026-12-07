@@ -1,0 +1,2 @@
+__code-examples__shell__ssh-add_could_not_open_a_connection_to_your_authentication_agent_centos__?
+##1 $ cd ~/.ssh ##2 #ubuntu $ eval $(ssh-agent) #CentOS $ exec ssh-agent bash ##3 $ ssh-add my_id_rsa 

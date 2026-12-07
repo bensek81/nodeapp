@@ -1,0 +1,2 @@
+__code-examples__sql__strict_mode_in_mysql__?
+SHOW VARIABLES LIKE 'sql_mode';		-- enabled if STRICT_TRANS_TABLES is present SET GLOBAL sql_mode='';							-- disables strict mode SET GLOBAL sql_mode='STRICT_TRANS_TABLES';		-- enables strict mode

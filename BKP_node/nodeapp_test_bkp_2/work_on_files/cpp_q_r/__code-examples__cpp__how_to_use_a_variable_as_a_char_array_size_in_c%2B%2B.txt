@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_a_variable_as_a_char_array_size_in_c%2B%2B__?
+string strOne; 	cin &gt;&gt; strOne; 	string::size_type count = strOne.size(); 	char *x = new char[count]();  	for (int i = 0; i &lt; count; i++){ 		x[i] = strOne.at(i); 	} 	for (int i = 0; i &lt; count; i++){ 		cout &lt;&lt; x[i]; 	}

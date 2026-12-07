@@ -1,0 +1,4 @@
+__code-examples__html__react_ternary_operator_in_html__?
+render () {   return (     &lt;div className=&quot;row&quot;&gt;       { //Check if message failed         (this.state.message === 'failed')           ? &lt;div&gt; Something went wrong &lt;/div&gt;            : &lt;div&gt; Everything in the world is fine &lt;/div&gt;        }     &lt;/div&gt;   ); }
+render() {   const isLoggedIn = this.state.isLoggedIn;   return (     &lt;div&gt;       The user is &lt;b&gt;{isLoggedIn ? 'currently' : 'not'}&lt;/b&gt; logged in.     	&lt;/div&gt;   ); }
+ render () {   return (     &lt;div className=&quot;row&quot;&gt;       { //Check if message failed         (this.state.message === 'failed')           ? &lt;div&gt; Something went wrong &lt;/div&gt;            : &lt;div&gt; Everything in the world is fine &lt;/div&gt;        }     &lt;/div&gt;   ); }

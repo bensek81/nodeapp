@@ -1,0 +1,2 @@
+__code-examples__php__php_parse_str__?
+&lt;?php $str = &quot;first=value&amp;arr[]=foo+bar&amp;arr[]=baz&quot;;  // Recommended parse_str($str, $output); echo $output['first'];  // value echo $output['arr'][0]; // foo bar echo $output['arr'][1]; // baz  // DISCOURAGED parse_str($str); echo $first;  // value echo $arr[0]; // foo bar echo $arr[1]; // baz ?&gt;

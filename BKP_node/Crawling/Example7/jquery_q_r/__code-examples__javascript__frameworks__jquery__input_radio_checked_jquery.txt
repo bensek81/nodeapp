@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+// jQuery version 1.6 or above use:  
+$("#myRadioID").prop("checked", true);
+ 
+//jQuery versions below 1.6 use:
+$("#myRadioID").attr('checked', 'checked');__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+By LOVE
+Here , name=Gender is the name attribute value of the radio button
+
+$("input[name='Gender']:checked").val()__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+$('#element').click(function() {
+   if($('#radio_button').is(':checked')) { alert("it's checked"); }
+});
+__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+$('#radio-button-id').click(function() {
+  if($('#radio-button-id').is(':checked')) 
+  { 
+    //input where you put a value
+    $('#program').val("radio-button-text");
+  }                      
+});__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+$(function() {
+    var $radios = $('input:radio[name=gender]');
+    if($radios.is(':checked') === false) {
+        $radios.filter('[value=Male]').prop('checked', true);
+    }
+});
+__code-examples__javascript__frameworks__jquery__input_radio_checked_jquery__?
+!$("input:radio[value='7'][name='employee-type']").prop('checked')

@@ -1,0 +1,4 @@
+__code-examples__html__back_button_ionic__?
+&lt;ion-header&gt;   &lt;ion-toolbar&gt;     &lt;ion-buttons slot=&quot;start&quot;&gt;       &lt;ion-back-button&gt;&lt;/ion-back-button&gt;     &lt;/ion-buttons&gt;   &lt;/ion-toolbar&gt; &lt;/ion-header&gt;
+this.platform.backButton.subscribe(() =&gt; {   // do something here });
+Here i add full source code to set this android hardware back button issue. https://bootstraphelpcenter.blogspot.com/2021/05/ionic-5-angular-10-hardware-back-button.html

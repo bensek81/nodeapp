@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_custom_php_use_wp_query__?
+if ( ! defined('ABSPATH') ) {     /** Set up WordPress environment */     require_once( dirname( __FILE__ ) . '/wp-load.php' ); }  global $wpdb; $results = $wpdb-&gt;get_results( &quot;SELECT * FROM {$wpdb-&gt;prefix}options WHERE option_id = 1&quot;, OBJECT );

@@ -1,0 +1,4 @@
+__code-examples__python__python_get_image_size__?
+from PIL import Image  im = Image.open('whatever.png') width, height = im.size
+from PIL import Image  img = Image.open('path/to/image') width, height = img.size im.close()
+img = Image.open(&quot;test.png&quot;) img = img.size # img.size is a tuple

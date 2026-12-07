@@ -1,0 +1,5 @@
+__code-examples__html__html_a_link_to_section_on_page__?
+&lt;!--1. create link tag with href containing &quot;[#][section to direct] with name--&gt; &lt;a href = #about-section&gt;About&lt;/a&gt;  &lt;!--2. create identifier for the section you would like to navigate to with &quot;id&quot; = name--&gt; &lt;section id = &quot;about-section&quot;&gt; &lt;h1&gt;This is the about section&lt;/h1&gt; &lt;/section&gt;  
+&lt;!-- #top is the ID of the div where u wanna link to --&gt; &lt;a href=&quot;#top&quot;&gt;Go back to the top!&lt;/a&gt;  &lt;div id=&quot;top&quot;&gt;&lt;/div&gt;
+&lt;a href=&quot;#sushi&quot;&gt;Sushi&lt;/a&gt; &lt;a href=&quot;#bbq&quot;&gt;BBQ&lt;/a&gt;  Sample section: &lt;div id='sushi'&gt;&lt;a name='sushi'&gt;&lt;/a&gt;&lt;/div&gt; &lt;div id='bbq'&gt;&lt;a name='bbq'&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;a href=&quot;#google&quot;&gt;&lt;/a&gt;  &lt;div id=&quot;google&quot;&gt;&lt;/div&gt;

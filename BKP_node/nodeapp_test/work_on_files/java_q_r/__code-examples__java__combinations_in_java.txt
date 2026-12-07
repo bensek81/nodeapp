@@ -1,0 +1,2 @@
+__code-examples__java__combinations_in_java__?
+private void helper(List&lt;int[]&gt; combinations, int data[], int start, int end, int index) {       if (index == data.length) {             int[] combination = data.clone();             combinations.add(combination);       }    else if (start &lt;= end) {             data[index] = start;             helper(combinations, data, start + 1, end, index + 1);             helper(combinations, data, start + 1, end, index);       } }

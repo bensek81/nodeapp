@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_failed_to_login_as_root%40localhost__?
+UPDATE mysql.user SET plugin = 'mysql_native_password' WHERE user = 'root' AND plugin = 'unix_socket'; FLUSH PRIVILEGES; 

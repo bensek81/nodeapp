@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_if_array_key_exists__?
+var person={&quot;name&quot;:&quot;Billy&quot;,&quot;age&quot;:20}  person.hasOwnProperty(&quot;name&quot;); // true  person.hasOwnProperty(&quot;sex&quot;); // false
+if (obj.hasOwnProperty(&quot;key1&quot;)) {   ... }
+&quot;key&quot; in obj // true, regardless of the actual value

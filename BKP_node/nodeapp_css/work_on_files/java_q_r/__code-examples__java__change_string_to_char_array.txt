@@ -1,0 +1,4 @@
+__code-examples__java__change_string_to_char_array__?
+String str = &quot;example&quot;; char[] ch = str.toCharArray(); 
+String myString = &quot;Hello, world!&quot;; char[] myCharArray = myString.toCharArray();
+String s=&quot;Welcome to Java Programming&quot;; char arr[]=s.toCharArray(); for(int i=0;i&lt;arr.length;i++){     System.out.println(&quot;Data at [&quot;+i+&quot;]=&quot;+arr[i]); } 

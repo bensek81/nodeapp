@@ -1,0 +1,2 @@
+__code-examples__html__buefy_button__?
+&lt;template&gt;     &lt;section&gt;         &lt;b-button @click=&quot;clickMe&quot;&gt;Click Me&lt;/b-button&gt;     &lt;/section&gt; &lt;/template&gt;  &lt;script&gt;     export default {         methods: {             clickMe() {                 this.$buefy.notification.open('Clicked!!')             }         }     } &lt;/script&gt;

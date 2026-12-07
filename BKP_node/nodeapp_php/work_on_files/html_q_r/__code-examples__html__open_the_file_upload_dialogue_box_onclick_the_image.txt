@@ -1,0 +1,2 @@
+__code-examples__html__open_the_file_upload_dialogue_box_onclick_the_image__?
+&lt;input type=&quot;file&quot; id=&quot;imgupload&quot; style=&quot;display:none&quot;/&gt;  &lt;button id=&quot;OpenImgUpload&quot;&gt;Image Upload&lt;/button&gt;  $('#OpenImgUpload').click(function(){ $('#imgupload').trigger('click'); });

@@ -1,0 +1,7 @@
+__code-examples__css__media_query_css__?
+@media only screen and (max-width: 1200px){     /*Tablets [601px -&gt; 1200px]*/ } @media only screen and (max-width: 600px){ 	/*Big smartphones [426px -&gt; 600px]*/ } @media only screen and (max-width: 425px){ 	/*Small smartphones [325px -&gt; 425px]*/ }
+/* Max-width */ @media only screen and (max-width: 600px)  {...}  /* Min-width */ @media only screen and (min-width: 600px)  {...}  /* Combining media query expressions */ @media only screen and (max-width: 600px) and (min-width: 400px)  {...}
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+@media only screen and (max-width: 768px) { }
+ media screen and (min-width: 1300px) { media screen and (min-width: 400px) and (max-width: 700px) { 
+   /* These classes can be added to HTML Elements    * to affect visibility on certain displays.    */   .hide-on-small-only   .hide-on-small-and-down   .hide-on-med-and-down   .hide-on-med-and-up   .hide-on-med-only   .hide-on-large-only   .show-on-large   .show-on-medium   .show-on-small   .show-on-medium-and-up   .show-on-medium-and-down             

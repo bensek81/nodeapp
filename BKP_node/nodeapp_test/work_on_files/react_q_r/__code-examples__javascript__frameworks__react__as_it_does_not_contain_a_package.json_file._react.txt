@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__as_it_does_not_contain_a_package.json_file._react__?
+This error occurs usually when name of the PC contains a space.
+To solve fix it, redefine your npm cache root:
+npm config set cache "C:\Users\mycomputer~1name\AppData\Roaming\npm-cache" --global

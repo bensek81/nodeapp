@@ -1,0 +1,2 @@
+__code-examples__sql__update_left_join_mysql__?
+UPDATE  t1 LEFT JOIN         t2 ON      t2.id = t1.id SET     t1.col1 = newvalue WHERE   t2.id IS NULL

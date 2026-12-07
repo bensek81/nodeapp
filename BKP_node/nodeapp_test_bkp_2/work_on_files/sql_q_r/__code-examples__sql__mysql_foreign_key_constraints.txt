@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_foreign_key_constraints__?
+ ALTER TABLE Orders ADD CONSTRAINT FK_PersonOrder FOREIGN KEY (PersonID) REFERENCES Persons(PersonID); 

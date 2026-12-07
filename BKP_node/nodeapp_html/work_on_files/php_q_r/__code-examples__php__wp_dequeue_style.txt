@@ -1,0 +1,2 @@
+__code-examples__php__wp_dequeue_style__?
+add_action( 'wp_enqueue_scripts', function() {   if (! is_front_page()) { // allow widget style only in front page       wp_dequeue_style('fpw_styles_css');   } }); 

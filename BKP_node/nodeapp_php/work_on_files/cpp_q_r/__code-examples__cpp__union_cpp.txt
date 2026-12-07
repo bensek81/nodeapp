@@ -1,0 +1,2 @@
+__code-examples__cpp__union_cpp__?
+union S {     std::string str;     std::vector&lt;int&gt; vec;     ~S() {} // needs to know which member is active, only possible in union-like class  };          // the whole union occupies max(sizeof(string), sizeof(vector&lt;int&gt;)) &nbsp;

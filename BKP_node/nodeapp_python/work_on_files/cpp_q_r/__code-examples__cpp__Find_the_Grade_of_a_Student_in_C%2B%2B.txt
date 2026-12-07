@@ -1,0 +1,2 @@
+__code-examples__cpp__Find_the_Grade_of_a_Student_in_C%2B%2B__?
+#include &lt;iostream&gt;using namespace std;int main (){    int marks;    cout &lt;&lt;&quot;enter your marks. &quot;;    cin&gt;&gt;marks;    if (marks&gt;=90)    cout &lt;&lt;&quot;A grade&quot;;    else if(marks&gt;=90)        cout&lt;&lt;&quot;B grade&quot;;    else if(marks&gt;=80)        cout&lt;&lt;&quot;C grade&quot;;    else if (marks&gt;=70)        cout&lt;&lt;&quot;D grade&quot;;    else         cout&lt;&lt;&quot;F grade.&quot;;    return 0;                                           }

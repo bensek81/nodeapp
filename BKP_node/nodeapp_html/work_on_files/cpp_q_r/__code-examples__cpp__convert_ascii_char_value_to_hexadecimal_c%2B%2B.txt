@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_ascii_char_value_to_hexadecimal_c%2B%2B__?
+#include &lt;sstream&gt; std::stringstream sstream; sstream &lt;&lt; std::hex &lt;&lt; (my_char - 0); std::string result = sstream.str();  // result = hexadecimal string value of the ascii value of my_char

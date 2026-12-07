@@ -1,0 +1,2 @@
+__code-examples__sql__sql_column_contains_special_character__?
+SELECT Col1 FROM TABLE WHERE Col1 like '%[^a-Z0-9]%' 

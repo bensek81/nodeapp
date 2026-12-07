@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_redirect_to_url__?
+// In Express
+router.get('*',function(req,res){  
+    res.redirect('http://exmple.com'+req.url)
+})
+response.writeHead(301,
+  {Location: 'http://whateverhostthiswillbe:8675/'+newRoom}
+);
+response.end();

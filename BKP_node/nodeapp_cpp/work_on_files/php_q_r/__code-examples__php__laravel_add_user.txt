@@ -1,0 +1,2 @@
+__code-examples__php__laravel_add_user__?
+php artisan tinker DB::table('users')-&gt;insert(['name'=&gt;'MyUsername','email'=&gt;'thisis@myemail.com','password'=&gt;Hash::make('123456')])

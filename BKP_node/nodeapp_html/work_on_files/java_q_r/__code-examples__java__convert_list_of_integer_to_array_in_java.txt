@@ -1,0 +1,4 @@
+__code-examples__java__convert_list_of_integer_to_array_in_java__?
+int[] array = list.stream().mapToInt(i-&gt;i).toArray();
+int[] arr = {1,2,3}; IntStream.of(arr).boxed().collect(Collectors.toList());
+List&lt;Integer&gt; al = new ArrayList&lt;Integer&gt;();  Integer[] arr = new Integer[al.size()];  arr = al.toArray(arr); 

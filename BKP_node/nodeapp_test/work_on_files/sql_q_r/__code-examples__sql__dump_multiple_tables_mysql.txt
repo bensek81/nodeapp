@@ -1,0 +1,2 @@
+__code-examples__sql__dump_multiple_tables_mysql__?
+mysqldump -h&lt;hostname&gt; -u&lt;username&gt; -p  &lt;databasename&gt;  &lt;table1&gt; &lt;table2&gt; &lt;table3&gt; --single-transaction --no-create-info &gt; dumpfile.sql 

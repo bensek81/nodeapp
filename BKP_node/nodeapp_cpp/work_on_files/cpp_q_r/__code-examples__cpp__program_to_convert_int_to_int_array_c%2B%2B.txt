@@ -1,0 +1,2 @@
+__code-examples__cpp__program_to_convert_int_to_int_array_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;vector&gt; using namespace std;  vector &lt;int&gt; integerToArray(int x) {     vector &lt;int&gt; resultArray;     while (true)     {     resultArray.insert(resultArray.begin(), x%10);     x /= 10;     if(x == 0)         return resultArray;     } }  int main() {     vector &lt;int&gt; temp = integerToArray(1234567);     for (auto const &amp;element : temp)         cout &lt;&lt; element &lt;&lt; &quot; &quot; ;     return 0; }  //outputs 1 2 3 4 5 6 7  

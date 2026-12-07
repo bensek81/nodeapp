@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_to_find_duplicates_in_column__?
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1

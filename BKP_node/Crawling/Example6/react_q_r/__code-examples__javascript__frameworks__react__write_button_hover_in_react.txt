@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__write_button_hover_in_react__?
+var Category = React.createClass({displayName: 'Category',
+  render: function () {
+      return (
+        React.createElement("div", {className: "row"}, 
+        React.createElement("button", null, "Search",   {OnMouseEnter://I have no idea until here})
+      )
+    );
+  }
+});
+
+React.render(React.createElement(Category), contain);

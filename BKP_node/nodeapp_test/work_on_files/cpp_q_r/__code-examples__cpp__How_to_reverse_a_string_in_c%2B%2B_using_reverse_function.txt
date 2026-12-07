@@ -1,0 +1,2 @@
+__code-examples__cpp__How_to_reverse_a_string_in_c%2B%2B_using_reverse_function__?
+#include &lt;iostream&gt; //The library below must be included for the reverse function to work #include&lt;bits/stdc++.h&gt;  using namespace std;  int main() {      string greeting = &quot;Hello&quot;;   //Note that it takes the iterators to the start and end of the string as arguments   reverse(greeting.begin(),greeting.end());   cout&lt;&lt;greeting&lt;&lt;endl; }

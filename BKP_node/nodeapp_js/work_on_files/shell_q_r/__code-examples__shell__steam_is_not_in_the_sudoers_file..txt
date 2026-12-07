@@ -1,0 +1,2 @@
+__code-examples__shell__steam_is_not_in_the_sudoers_file.__?
+1. 	Open sudoers file using command : sudo nano /etc/sudoers  2. 	Then add  	&quot;YourUsername ALL=(ALL)  ALL&quot;  	below the root user

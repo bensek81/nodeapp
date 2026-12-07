@@ -1,0 +1,2 @@
+__code-examples__python__python_datetime_now_only_hour_and_minute__?
+from datetime import datetime hour_and_minute = datetime.now().strftime(&quot;%H:%M&quot;) # &quot;14:09&quot;

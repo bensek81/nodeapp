@@ -1,0 +1,4 @@
+__code-examples__php__php_redirect_after_specific_seconds__?
+header(&quot;refresh:5;url=wherever.php&quot;);
+header(&quot;url=thepage.php;refresh:3&quot;); exit(); // The user will be redirected after 3 seconds to thepage.php
+header( &quot;refresh:5;url=wherever.php&quot; );

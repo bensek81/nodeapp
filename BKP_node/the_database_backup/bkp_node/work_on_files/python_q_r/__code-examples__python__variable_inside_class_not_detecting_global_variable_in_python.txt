@@ -1,0 +1,2 @@
+__code-examples__python__variable_inside_class_not_detecting_global_variable_in_python__?
+some_global_variable  class TestClass():     def run(self):         #we can access it by defining the variable as global inside the function         global some_global_variable          for i in range(10):             some_global_variable = 1             print(some_global_variable)

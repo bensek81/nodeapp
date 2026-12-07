@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__node_schedule_every_minute__?
+var rule = new schedule.RecurrenceRule();
+
+rule.minute = new schedule.Range(0, 59, 5);
+
+schedule.scheduleJob(rule, function(){
+    console.log(rule);
+    console.log('Today is recognized by Rebecca Black!---------------------------');
+});

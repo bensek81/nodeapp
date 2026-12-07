@@ -1,0 +1,2 @@
+__code-examples__php__attach_multiple_files_in_laravel_mailable__?
+public function build() {     $email = $this-&gt;view('emails.employment_mailview')-&gt;subject('Employment Application');      // $attachments is an array with file paths of attachments     foreach($attachments as $filePath){         $email-&gt;attach($filePath);     }     return $email; } 

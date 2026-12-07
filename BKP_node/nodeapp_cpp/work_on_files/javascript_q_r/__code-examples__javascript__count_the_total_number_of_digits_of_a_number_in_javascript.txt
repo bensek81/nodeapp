@@ -1,0 +1,2 @@
+__code-examples__javascript__count_the_total_number_of_digits_of_a_number_in_javascript__?
+const count = n =&gt; String((Math.abs(n))).length;  count(123); // ➞ 3 count(-45678); // ➞ 5 count(8912); // ➞ 4

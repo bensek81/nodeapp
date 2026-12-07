@@ -1,0 +1,3 @@
+__code-examples__php__laravel_groupby_and_latest__?
+$user_info = DB::table('usermetas')                  -&gt;select('browser', DB::raw('count(*) as total'))                  -&gt;groupBy('browser')                  -&gt;get();
+//If You want the latest id of records then you can use unique() after get(), //don't use group by if you use groupBy  //then you lose your control from id. I hope this is useful for you  myModel::select('id','purch','name','prcvalue')   -&gt;where('purch','=','10234')   -&gt;orderBy('prcvalue','DESC')   -&gt;get()   -&gt;unique('name'); 

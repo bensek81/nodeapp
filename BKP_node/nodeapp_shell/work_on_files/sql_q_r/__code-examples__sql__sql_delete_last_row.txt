@@ -1,0 +1,2 @@
+__code-examples__sql__sql_delete_last_row__?
+DELETE FROM my_table WHERE my_col_id = (SELECT MAX(my_col_id) FROM my_table);

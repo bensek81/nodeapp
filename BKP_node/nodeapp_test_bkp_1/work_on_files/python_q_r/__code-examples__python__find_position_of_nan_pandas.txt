@@ -1,0 +1,2 @@
+__code-examples__python__find_position_of_nan_pandas__?
+# position of NaN values in terms of index df.loc[pandas.isna(df[&quot;b&quot;]), :].index  # position of NaN values in terms of rows that cotnain NaN df.loc[pandas.isna(df[&quot;b&quot;]), :]

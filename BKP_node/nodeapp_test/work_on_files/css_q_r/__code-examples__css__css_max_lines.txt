@@ -1,0 +1,5 @@
+__code-examples__css__css_max_lines__?
+.text {    overflow: hidden;    text-overflow: ellipsis;    display: -webkit-box;    -webkit-line-clamp: 2; /* number of lines to show */    -webkit-box-orient: vertical; }
+.class{    word-break: break-word;    overflow: hidden;    text-overflow: ellipsis;    display: -webkit-box;    line-height: 16px; /* fallback */    max-height: 32px; /* fallback */    -webkit-line-clamp: 2; /* number of lines to show */    -webkit-box-orient: vertical; }
+body {    margin: 20px; }  .text {    overflow: hidden;    text-overflow: ellipsis;    display: -webkit-box;    -webkit-line-clamp: 2; /* number of lines to show */    -webkit-box-orient: vertical; }
+.className{   overflow: hidden;   text-overflow: ellipsis;   display: -webkit-box;   -webkit-line-clamp: 2;   -webkit-box-orient: vertical;     line-height: 16px; /* Height taken by one line */    max-height: 32px; /* (line-height * numberOfLineYouWant) In this case we want 2 lines so we will multiply lineHeight by 2 so 16 * 2 = 32 =&gt; 32px */ 						/* Remember if you have more height then it'll render new line so match height of container with =&gt; lineHeight * numberOfLines */ }

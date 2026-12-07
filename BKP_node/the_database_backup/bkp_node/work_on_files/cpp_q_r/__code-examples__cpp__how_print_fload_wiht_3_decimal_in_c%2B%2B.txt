@@ -1,0 +1,5 @@
+__code-examples__cpp__how_print_fload_wiht_3_decimal_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     double d = 122.345;      std::cout &lt;&lt; std::fixed;     std::cout &lt;&lt; std::setprecision(2);     std::cout &lt;&lt; d; }
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     double d = 122.345;     std::cout &lt;&lt; std::fixed &lt;&lt; std::setprecision(2) &lt;&lt; d; }  //result that get print out: 122.34
+#include &lt;iostream&gt; #include &lt;cstdio&gt; using namespace std;  int main()  {     // This code helps you to print a number with desired decimal     double Number=10.3454;     printf(&quot;%.3lf&quot;,Number);      return 0; }
+std::cout &lt;&lt; std::setprecision(2) &lt;&lt; std::fixed; // where the 2 is how many decimal places you want // note you need to &lt;iomanip&gt;

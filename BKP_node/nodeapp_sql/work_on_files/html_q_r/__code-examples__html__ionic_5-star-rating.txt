@@ -1,0 +1,2 @@
+__code-examples__html__ionic_5-star-rating__?
+    &lt;ionic-rating-component #rating         activeIcon = &quot;ios-star&quot;         defaultIcon = &quot;ios-star-outline&quot;         activeColor = &quot;#488aff&quot;          defaultColor = &quot;#f4f4f4&quot;         readonly=&quot;false&quot;         rating=&quot;3&quot;         fontSize = &quot;32px&quot;         (ratingChanged)=&quot;onRatingChange($event)&quot;&gt;     &lt;/ionic-rating-component&gt; 

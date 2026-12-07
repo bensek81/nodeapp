@@ -1,0 +1,7 @@
+__code-examples__php__php_regex__?
+&lt;?php // First Verif your regex code with https://regex101.com/ $str = &quot;Visit W3Schools&quot;; $pattern = &quot;/w3schools/i&quot;; echo preg_match($pattern, $str); // Outputs 1  // test email with REGEX if (!preg_match(&quot;/[-0-9a-zA-Z.+_]+@[-0-9a-zA-Z.+_]+.[a-zA-Z]{2,4}/&quot;, $emailAddress)){     //Email address is invalid. }  // use filter var to valide Email if(filter_var($emailAddress, FILTER_VALIDATE_EMAIL))  {      //The email address is valid. } else{      //The email address is invalid. }   ?&gt; 
+&lt;?php //Syntex : int preg_match( $pattern, $input, $matches, $flags, $offset)    // Declare a variable and initialize it  $str = &quot;Check For Testing.&quot;;     // case-Insensitive search for the word &quot;Check&quot;  if (preg_match(&quot;/\bCheck\b/i&quot;, $str, $match))       echo &quot;Matched!&quot;;  else     echo &quot;not matched&quot;;        // Output : Matched ?&gt;
+if (preg_match(&quot;/\bweb\b/i&quot;, &quot;PHP is the web scripting language of choice.&quot;)) {     echo &quot;A match was found.&quot;; } else {     echo &quot;A match was not found.&quot;; }
+if(!preg_match('/^\[a-zA-Z]+$/',$input)) {    // String contains not allowed characters ... }
+preg_match('/(foo)(bar)(baz)/',&nbsp;'foobarbaz',&nbsp;$matches,&nbsp;PREG_OFFSET_CAPTURE);
+preg_match ( string $pattern , string $subject [, array &amp;$matches [, int $flags = 0 [, int $offset = 0 ]]] ) : int

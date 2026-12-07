@@ -1,0 +1,3 @@
+__code-examples__sql__storing_timezones_in_postgres__?
+SET TIME ZONE 'Europe/Moscow';
+select name from pg_timezone_names where name not like 'posix%' and name not ilike 'system%' order by name;

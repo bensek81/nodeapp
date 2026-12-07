@@ -1,0 +1,7 @@
+__code-examples__python__virtual_env_create_python__?
+#------FOR LINUX/MAC---------# #installing venv  sudo apt-get install python3.6-venv #creating virtual env python3 -m venv env #activating virtual env source env/bin/activate   #-------FOR WINDOWS----------# #installing venv py -m pip install --user virtualenv #creating virtual env py -m venv env #activating virtual env .\env\Scripts\activate 
+pip install virtualenv cd projectfolder #go to project folder virtualenv projectname #create the folder projectname  source projectname/bin/activate
+pip install virtualenv # install first cd projectfolder # go to project folder python -m venv ./venv # Create a virtual environment named venv Activate.ps1 # (powershell) start the file  to start the environment activate.bat # (cmd) start the file  to start the environment # if it worked you'll see a (venv) in front of your cursor path
+# First install virtualenv !pip3 install virtualenv  # Go to the desired directory which you wish you run your virtual environment. cd project_directory  # create a virtual environment called my_virtualenv virtualenv my_virtualenv  ### to run the virtual environemt run &quot;activate&quot; as in the following command .\my_virtualenv\Scripts\activate
+virtualenv -p python3 envname
+source env/bin/activate 

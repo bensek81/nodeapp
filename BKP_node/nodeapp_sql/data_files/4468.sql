@@ -1,0 +1,8 @@
+4468
+
+Tue Oct 12 2021 11:01:11 GMT+0100 (GMT+01:00)
+
+ t-sql find object by name
+
+-- SEARCHING FOR A SPECIFIC OBJECT CROSS DATABASE SELECT 	* FROM 	Sys.Objects WHERE 1=1 	AND name = '%HERE_THE_NAME_OF_OBJECT%'
+

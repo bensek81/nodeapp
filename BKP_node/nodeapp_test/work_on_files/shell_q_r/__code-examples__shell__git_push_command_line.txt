@@ -1,0 +1,7 @@
+__code-examples__shell__git_push_command_line__?
+1. git init  2. git add .  3. git status  4. git commit -m 'your message'  5. git remote add origin 'your_url_name'   6. git push -u origin master //then login w/ your creds
+git push origin --force
+git:    git add .    git commit -m &quot;$m&quot;    git push -u origin master 
+git remote add origin https://github.com/tqisjim/google-oauth.git git push -u origin master
+$ git commit -m &quot;Add existing file&quot; # Commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
+git push -u githubrepo master

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__node_main__?
+// main.js / main.ts (the filename doesn't matter)
+
+function main() {
+  console.log("Hello world");
+}
+
+if (require.main === module) {
+  main();
+}

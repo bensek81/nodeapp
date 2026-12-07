@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__get_all_input_values_by_class_jquery__?
+$(".test .text-field").each(function() {
+    alert($(this).val());
+});__code-examples__javascript__frameworks__jquery__get_all_input_values_by_class_jquery__?
+$(".test .text-field")

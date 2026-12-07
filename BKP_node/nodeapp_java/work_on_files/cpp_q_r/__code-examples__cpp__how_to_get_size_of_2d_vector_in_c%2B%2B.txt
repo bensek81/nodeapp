@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_get_size_of_2d_vector_in_c%2B%2B__?
+// Create a vector containing n  //vectors of size m, all u=initialized with 0 vector&lt;vector&lt;int&gt; &gt; vec( n , vector&lt;int&gt; (m, 0));  
+// finding size of a square matrix myVector[0].size();
+myVector[   Vector[0, 4, 2, 5],   Vector[1, 4, 2] ];  /*When you call for myVector[1].size() it would return 3 and [0] would return 4.  For the amount of rows (int vectors) in the 2d vector, you can just use myVector.size()  You can run this to see it in actions*/
+// Initializing 2D vector &quot;vect&quot; with  // values  vector&lt;vector&lt;int&gt; &gt; vect{ { 1, 2, 3 },                             { 4, 5, 6 },                             { 7, 8, 9 } }; 

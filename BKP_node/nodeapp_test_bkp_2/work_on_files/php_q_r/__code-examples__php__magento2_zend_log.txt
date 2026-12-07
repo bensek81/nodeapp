@@ -1,0 +1,3 @@
+__code-examples__php__magento2_zend_log__?
+&lt;?php   $writer = new \Zend\Log\Writer\Stream(BP . '/var/log/MYLOGFILE.log');   $logger = new \Zend\Log\Logger();   $logger-&gt;addWriter($writer);   $logger-&gt;info('Your text message'); ?&gt;
+\Magento\Framework\App\ObjectManager::getInstance()-&gt;get(\Psr\Log\LoggerInterface::class)-&gt;debug('Your message here');

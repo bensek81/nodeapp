@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_each__?
+var arr = ['one','two','three','four','five']; $.each(arr, function(index, value){ 	console.log('The value at arr[' + index + '] is: ' + value); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); }); 
+//Array $.each( arr, function( index, value ){     sum += value; });  //Object $.each( obj, function( key, value ) {     sum += value; });
+$('.testimonial').each(function(){     //if statement here      // use $(this) to reference the current div in the loop     //you can try something like...     if(condition){     }  });
+ $(querySelector).each(( index, value ) =&gt; {     // do stuff }); 

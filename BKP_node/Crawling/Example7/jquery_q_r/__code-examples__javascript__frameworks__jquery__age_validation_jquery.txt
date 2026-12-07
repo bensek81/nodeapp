@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__age_validation_jquery__?
+var day = 12;
+var month = 12;
+var year = 2006;
+var age = 18;
+var setDate = new Date(year + age, month - 1, day);
+var currdate = new Date();
+
+if (currdate >= setDate) {
+  // you are above 18
+  alert("above 18");
+} else {
+  alert("below 18");
+}

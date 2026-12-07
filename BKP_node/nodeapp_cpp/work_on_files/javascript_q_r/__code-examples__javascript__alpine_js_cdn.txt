@@ -1,0 +1,6 @@
+__code-examples__javascript__alpine_js_cdn__?
+&lt;script src=&quot;https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js&quot; defer&gt;&lt;/script&gt;
+&lt;div x-data=&quot;{ open: false }&quot;&gt;     &lt;button @click=&quot;open = true&quot;&gt;Open Dropdown&lt;/button&gt;      &lt;ul         x-show=&quot;open&quot;         @click.away=&quot;open = false&quot;     &gt;         Dropdown Body     &lt;/ul&gt; &lt;/div&gt;
+__code-examples__javascript__alpine_js_cdn__?
+&lt;script src=&quot;https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js&quot; defer&gt;&lt;/script&gt;
+&lt;div x-data=&quot;{ open: false }&quot;&gt;     &lt;button @click=&quot;open = true&quot;&gt;Open Dropdown&lt;/button&gt;      &lt;ul         x-show=&quot;open&quot;         @click.away=&quot;open = false&quot;     &gt;         Dropdown Body     &lt;/ul&gt; &lt;/div&gt;

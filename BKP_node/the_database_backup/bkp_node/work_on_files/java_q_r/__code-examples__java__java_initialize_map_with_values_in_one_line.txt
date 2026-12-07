@@ -1,0 +1,4 @@
+__code-examples__java__java_initialize_map_with_values_in_one_line__?
+Map&lt;String, String&gt; emptyMap = Map.of(); Map&lt;String, String&gt; singletonMap = Map.of(&quot;key1&quot;, &quot;value&quot;); Map&lt;String, String&gt; map = Map.of(&quot;key1&quot;,&quot;value1&quot;, &quot;key2&quot;, &quot;value2&quot;); 
+Map&lt;String, Integer&gt; map = Stream.of(   new AbstractMap.SimpleEntry&lt;&gt;(&quot;idea&quot;, 1),    new AbstractMap.SimpleEntry&lt;&gt;(&quot;mobile&quot;, 2))   .collect(Collectors.toMap(Map.Entry::getKey, Map.Entry::getValue));
+Map&lt;String, Integer&gt; map = Stream.of(   new AbstractMap.SimpleImmutableEntry&lt;&gt;(&quot;idea&quot;, 1),       new AbstractMap.SimpleImmutableEntry&lt;&gt;(&quot;mobile&quot;, 2))   .collect(Collectors.toMap(Map.Entry::getKey, Map.Entry::getValue));

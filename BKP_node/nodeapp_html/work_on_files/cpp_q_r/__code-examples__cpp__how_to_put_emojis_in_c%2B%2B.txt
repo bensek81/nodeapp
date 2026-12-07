@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_put_emojis_in_c%2B%2B__?
+/* C++ Program - Print Smiling Face on Screen */ 		 #include&lt;iostream.h&gt; #include&lt;conio.h&gt; void main() { 	clrscr(); 	int sml=1, i, limit; 	char ch=sml; 	cout&lt;&lt;&quot;How many smiley face you want to print ? &quot;; 	cin&gt;&gt;limit; 	for(i=0; i&lt;limit; i++) 	{ 		cout&lt;&lt;ch&lt;&lt;&quot; &quot;; 	} 	getch(); }

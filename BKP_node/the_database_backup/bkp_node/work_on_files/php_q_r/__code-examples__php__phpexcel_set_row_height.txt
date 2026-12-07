@@ -1,0 +1,2 @@
+__code-examples__php__phpexcel_set_row_height__?
+for ($i = 1; $i &lt;= 12; $i ++) {   $sheet-&gt;getRowDimension($i)-&gt;setRowHeight(35); } 					

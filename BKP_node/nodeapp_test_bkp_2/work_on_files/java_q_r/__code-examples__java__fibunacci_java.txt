@@ -1,0 +1,2 @@
+__code-examples__java__fibunacci_java__?
+// WARNING: The function assumes that 'fib(0)=0' and 'fib(1)=1' // Returns the number of the fibonacci sequence at index 'n' public static int fib(int n) { 	if (n &lt; 2) // No difference if '&lt;' or '&lt;=', because 'fib(2)=2'. 		return n; 	return fib(n-1) + fib(n-2); // Uses the recursion method for solving }

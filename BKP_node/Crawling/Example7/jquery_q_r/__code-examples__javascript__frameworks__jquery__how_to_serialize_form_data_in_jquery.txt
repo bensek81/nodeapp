@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_serialize_form_data_in_jquery__?
+  
+    $("button").click(function(){
+
+  $("div").text($("form").serialize());
+
+ });
+  
+ __code-examples__javascript__frameworks__jquery__how_to_serialize_form_data_in_jquery__?
+var data = {};
+$(".form-selector").serializeArray().map(function(x){data[x.name] = x.value;}); 

@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_import_sql_file__?
+mysql -u username -p database_name &lt; file.sql
+mysql -u username -p database_name &lt; file.sql ; OR  mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+ mysql&gt; use db_name;  mysql&gt; source file_name.sql;
+Source : https://www.programmingquest.com/2018/08/how-to-export-mysql-database-using.html open cmd set mysql path in cmd 	set path=c:\wamp\bin\mysql\mysql5.6.17\bin For database import (Restore):  	mysql -u YourUser -p YourDatabaseName &lt; filename.sql
+mysql&gt;create database yourDatabaseName; mysql&gt;use yourDatabaseName;
+zcat /path/to/file.sql.gz | mysql -u 'root' -p your_database

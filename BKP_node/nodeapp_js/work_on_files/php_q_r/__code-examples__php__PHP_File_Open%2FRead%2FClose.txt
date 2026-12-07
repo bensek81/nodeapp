@@ -1,0 +1,4 @@
+__code-examples__php__PHP_File_Open%2FRead%2FClose__?
+$myfile= fopen(&quot;welcom.txt&quot;,&quot;w&quot;); echo fwrite($myfile, filesize(&quot;welcom.txt&quot;)); fclose($myfile);
+require_once &quot;php2/include.php&quot;; echo $varriable;
+&lt;?php     $myfile = fopen (&quot;webdictionary.txt&quot; , &quot;r&quot;) or die (&quot;Unable to open file!&quot;);     echo fread (&quot;$myfile&quot;, filesize (&quot;webdictionary.txt&quot;));     fclose ($myfile);

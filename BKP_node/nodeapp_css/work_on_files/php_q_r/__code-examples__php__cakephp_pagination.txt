@@ -1,0 +1,2 @@
+__code-examples__php__cakephp_pagination__?
+// admin_index  $all_settings = array(   'contain' =&gt; array(     'CreditType' =&gt; array(       'CreditTypeLanguage' =&gt; array(         'conditions' =&gt; array(           'CreditTypeLanguage.alias' =&gt; $this-&gt;lang18, // 'zho', 'eng', 'chi'         ),       ),     ),   ),   'recursive' =&gt; 0, );  $this-&gt;Paginator-&gt;settings = $all_settings; $companyCredits = $this-&gt;paginate(); $this-&gt;set(compact('companyCredits'));

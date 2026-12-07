@@ -1,0 +1,4 @@
+__code-examples__javascript__check_if_localstorage_key_exists__?
+if (localStorage.getItem(&quot;username&quot;) === null) {   //... }
+//If the given key does not exist in the list associated with the object then this method must return null.  if (localStorage.getItem(&quot;infiniteScrollEnabled&quot;) === null) {   //... }
+if(&quot;user&quot; in localStorage){    alert('yes'); } else {    alert('no'); }

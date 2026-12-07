@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__create_a_form_and_submit_it_dynamically_jquery__?
+$(function() {
+   $('<form action="form2.html"></form>').appendTo('body').submit().remove();
+});

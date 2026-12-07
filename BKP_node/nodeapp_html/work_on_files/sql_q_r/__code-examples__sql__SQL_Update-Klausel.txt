@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_Update-Klausel__?
+Mit UPATE werden  Datenwerte in der Datenbank aktualisiert. Nach Bed&uuml;rfnis k&ouml;nnen auch mehrere Datens&auml;tze auf einmal ver&auml;ndert werden. Mit WHERE  werden nur bestimmte Datens&auml;tze zu aktualisiert.    UPDATE suppliers       SET supplier_id = 50,       supplier_name = 'Apple',       city = 'Cupertino'   WHERE       supplier_name = 'Google'; 

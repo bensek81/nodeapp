@@ -1,0 +1,5 @@
+__code-examples__javascript__insertafter_jquery__?
+$( &quot;&lt;p&gt;Test&lt;/p&gt;&quot; ).insertAfter( &quot;.inner&quot; );
+&lt;div class=&quot;container&quot;&gt;   &lt;h2&gt;Greetings&lt;/h2&gt;   &lt;div class=&quot;inner&quot;&gt;Hello&lt;/div&gt;   &lt;div class=&quot;inner&quot;&gt;Goodbye&lt;/div&gt; &lt;/div&gt; &lt;script&gt;$( &quot;&lt;p&gt;Test&lt;/p&gt;&quot; ).insertAfter( &quot;.inner&quot; );&lt;/script&gt;
+$(&quot;p&quot;).after(&quot; &lt;b&gt;You can write your Text Here &lt;/b&gt;.&quot;);
+$( &quot;&lt;p&gt;Test&lt;/p&gt;&quot; ).insertAfter( &quot;.inner&quot; ); 

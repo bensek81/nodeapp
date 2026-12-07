@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_check_if_bottom_tab_is_active_in_react_native_material_bottom_tab__?
+ tabBarIcon: ({ tintColor }) => (  
+                    <View>  
+                        <Icon style={[{color: tintColor}]} size={25} name={'ios-home'}/>  
+                    </View>),  
+            } 

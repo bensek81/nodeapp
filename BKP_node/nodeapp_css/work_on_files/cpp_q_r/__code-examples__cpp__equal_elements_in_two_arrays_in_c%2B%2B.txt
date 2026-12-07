@@ -1,0 +1,2 @@
+__code-examples__cpp__equal_elements_in_two_arrays_in_c%2B%2B__?
+bool equalelementsintwoarrays(int A[], int B[], int N) {     sort(A, A+N);     sort(B, B+N);     int i = 0, j = 0;     while (i &lt; N &amp;&amp; j &lt; N) {         if (A[i] == B[j]) return true;         else if (A[i] &gt; B[j]) j++;         else i++;     }     return false; }

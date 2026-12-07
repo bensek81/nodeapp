@@ -1,0 +1,4 @@
+__code-examples__python__geopandas_set_crs__?
+my_geoseries = my_geoseries.set_crs(&quot;EPSG:4326&quot;) my_geoseries = my_geoseries.set_crs(epsg=4326) 
+geodataframe = geodataframe.to_crs('')
+geodataframe.crs

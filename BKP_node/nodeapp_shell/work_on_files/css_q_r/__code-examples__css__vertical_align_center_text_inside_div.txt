@@ -1,0 +1,4 @@
+__code-examples__css__vertical_align_center_text_inside_div__?
+display: flex; align-items: center
+/*attention, i used this code because i had to center a div with text in another div without text*/ div{   position: relative;   top: 25%;   bottom: 25%; }
+.center {   height: 309px;   line-height: 309px; /* same as height! */ }

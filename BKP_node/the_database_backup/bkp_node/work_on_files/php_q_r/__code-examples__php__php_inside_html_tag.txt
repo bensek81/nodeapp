@@ -1,0 +1,2 @@
+__code-examples__php__php_inside_html_tag__?
+&lt;?php   $param = &quot;test&quot;; ?&gt; &lt;a href=&quot;http://www.whatever.com/&lt;?php echo $param; ?&gt;&quot;&gt;Click Here&lt;/a&gt; 

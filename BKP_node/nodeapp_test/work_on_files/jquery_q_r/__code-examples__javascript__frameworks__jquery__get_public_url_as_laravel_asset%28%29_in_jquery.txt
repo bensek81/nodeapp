@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__jquery__get_public_url_as_laravel_asset%28%29_in_jquery__?
+$("select#lang").css("background-image",
+  '{{ URL::asset('/images/flags/') }}' + $("select#lang").val() + '.png)');

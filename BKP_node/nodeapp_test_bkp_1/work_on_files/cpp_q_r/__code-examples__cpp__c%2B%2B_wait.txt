@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_wait__?
+#include &lt;iostream&gt;     //for using cout #include &lt;Windows.h&gt;     //for using the function Sleep  using namespace std;    //for using cout  int main(void)          {    cout &lt;&lt; &quot;test&quot; &lt;&lt; endl;    Sleep(5000);         //make the programme waiting for 5 seconds    cout &lt;&lt; &quot;test&quot; &lt;&lt; endl;    Sleep(2000);         // wait for 2 seconds before closing     return 0; } 

@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_point_is_left_or_right_of_vector__?
+Check position of point M(X, Y) relative to vector AB with points A(Ax, Ay) and B(Bx, By):  position = sign((Bx - Ax) * (Y - Ay) - (By - Ay) * (X - Ax))  M is: 	+1 left, 		-1 right,     	0 on the vector AB

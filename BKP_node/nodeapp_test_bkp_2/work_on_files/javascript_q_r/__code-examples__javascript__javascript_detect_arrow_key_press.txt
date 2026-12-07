@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_detect_arrow_key_press__?
+//detecting arrow key presses  document.addEventListener('keydown', function(e) {      switch (e.keyCode) {          case 37:              alert('left');              break;          case 38:             alert('up');              break;          case 39:              alert('right');              break;          case 40:              alert('down');              break;      }  });

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_take_continuous_input_in_c%2B%2B_until_any_value._Like_for_example%28taking_input_until_giving_q%29__?
+summ = 0 count = 1 while raw_input(&quot;Enter q to quit or any other key to continue&quot;) != 'q':     summ = summ+input()     count=count+1 print summ/(count*1.0) 

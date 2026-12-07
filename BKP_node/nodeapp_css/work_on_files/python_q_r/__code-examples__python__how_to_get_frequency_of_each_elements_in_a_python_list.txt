@@ -1,0 +1,3 @@
+__code-examples__python__how_to_get_frequency_of_each_elements_in_a_python_list__?
+# easiest way to count the frequency of all elements in a list lst = ['Sam', 'Sam', 'Tim', 'Tim', 'Tim', 'r', 'l']  freq = {} # stores the frequency of elements counting = [freq.update({x: lst.count(x)}) for x in lst]  # output of freq  {'Sam': 2, 'Tim': 3, 'r': 1, 'l': 1}  #credit: buggyprogrammer.com #Note: if you print &quot;counting&quot; it will return a list full of None so ignore it. 
+from collections import Counter  def frequency_table(n):     table = Counter(n)     print('Number\tFrequency')     for number in table.most_common() :         print('{0}\t{1}'.format(number[0], number[1]))          # src : Doing Math With Python

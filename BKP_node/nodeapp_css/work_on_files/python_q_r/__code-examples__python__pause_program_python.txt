@@ -1,0 +1,7 @@
+__code-examples__python__pause_program_python__?
+&gt;&gt;&gt; import time &gt;&gt;&gt; time.sleep(3) # Sleep for 3 seconds 
+import time print(&quot;This is how to pause a program&quot;) time.sleep(5) print(&quot;Did you saw that i slept for 5 seconds&quot;)
+# To delay excusion use the time library import time  time.sleep(secs)
+# Don't use os.system(&quot;pause&quot;), it is very slow because it needs to create # an entire shell process. Use this instead:  import getch  def pause():   print(&quot;Press any key to continue . . . &quot;)   getch.getch()
+import time time.sleep(5) # Wacht 5 seconden
+import time time.sleep(seconds)

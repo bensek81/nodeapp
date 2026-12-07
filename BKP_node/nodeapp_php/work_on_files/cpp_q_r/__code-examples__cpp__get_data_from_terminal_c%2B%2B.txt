@@ -1,0 +1,5 @@
+__code-examples__cpp__get_data_from_terminal_c%2B%2B__?
+// Just some basic format   #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main() {  cout &lt;&lt; &quot;Print a String&quot; &lt;&lt; endl;  }
+// cin with strings #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   string mystr;   cout &lt;&lt; &quot;What's your name? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;Hello &quot; &lt;&lt; mystr &lt;&lt; &quot;.\n&quot;;   cout &lt;&lt; &quot;What is your favorite team? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;I like &quot; &lt;&lt; mystr &lt;&lt; &quot; too!\n&quot;;   return 0; }
+int age; cin &gt;&gt; age;
+  int i;   cout &lt;&lt; &quot;Please enter an integer value: &quot;;   cin &gt;&gt; i;

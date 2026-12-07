@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__There_might_be_a_problem_with_the_project_dependency_tree._It_is_likely_not_a_bug_in_Create_React_App%2C_but_something_you_need_to_fix_locally.__?
+Hi , I am Alamin ! in my case i solve my problem in these way
+Hope  this will work for you :) 
+
+SOLUTION:
+=========
+create a .env at the root of the folder of react APP folder
+type SKIP_PREFLIGHT_CHECK=true in side .env file
+now run in cmd npm start .
+
+
+alaminprogramerr@gmail.com__code-examples__javascript__frameworks__react__There_might_be_a_problem_with_the_project_dependency_tree._It_is_likely_not_a_bug_in_Create_React_App%2C_but_something_you_need_to_fix_locally.__?
+/* Answer to: "There might be a problem with the project dependency tree. It is likely not a bug in Create React App, but something you need to fix locally." */
+
+/*
+  Go to your "package.json" file.
+  Replace
+*/
+  "react-scripts": "<whatever-is-currently-here>",
+/* with */
+  "react-scripts": "1.1.4",
+/*
+  Then run npm install and after that npm start
+*/__code-examples__javascript__frameworks__react__There_might_be_a_problem_with_the_project_dependency_tree._It_is_likely_not_a_bug_in_Create_React_App%2C_but_something_you_need_to_fix_locally.__?
+// first run in terminal:
+ yarn add --dev dotenv
+ 
+// create .env file in root directory 
+// then add below line in the .env file
+ SKIP_PREFLIGHT_CHECK=true 

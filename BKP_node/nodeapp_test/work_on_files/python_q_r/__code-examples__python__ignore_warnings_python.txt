@@ -1,0 +1,4 @@
+__code-examples__python__ignore_warnings_python__?
+import warnings warnings.filterwarnings(&quot;ignore&quot;)
+import warnings  warnings.filterwarnings(action= 'ignore')
+import warnings  def fxn():     warnings.warn(&quot;deprecated&quot;, DeprecationWarning)  with warnings.catch_warnings():     warnings.simplefilter(&quot;ignore&quot;)     fxn()

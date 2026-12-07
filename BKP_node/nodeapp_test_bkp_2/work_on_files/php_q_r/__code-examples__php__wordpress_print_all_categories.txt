@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_print_all_categories__?
+$categories = get_categories(); foreach($categories as $category) {    echo '&lt;div class=&quot;col-md-4&quot;&gt;&lt;a href=&quot;' . get_category_link($category-&gt;term_id) . '&quot;&gt;' . $category-&gt;name . '&lt;/a&gt;&lt;/div&gt;'; }

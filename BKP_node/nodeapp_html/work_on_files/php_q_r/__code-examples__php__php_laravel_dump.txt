@@ -1,0 +1,4 @@
+__code-examples__php__php_laravel_dump__?
+// Add in blade template file {{ dd($YourPassedVariable) }}
+$users = User::all(); dump($users);  echo &quot;shouts&quot;;
+// dump &lt;?php dump($array)?&gt; // dump and die &lt;?php dd($array)?&gt;

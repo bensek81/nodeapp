@@ -1,0 +1,5 @@
+__code-examples__sql__sqlite_rename_column__?
+ALTER TABLE table_name RENAME TO new_table_name;
+-- Oracle, MySQL 8+ ALTER TABLE table_name RENAME COLUMN current_name TO new_name; -- MySQL &lt; 8: ALTER TABLE table_name CHANGE current_name new_name datatype(length); -- SQL Server: EXEC SP_RENAME 'table_name.current_name' , 'new_name', 'COLUMN'
+ALTER TABLE my_table TO new_name;
+ALTER TABLE existing_table RENAME TO new_table;

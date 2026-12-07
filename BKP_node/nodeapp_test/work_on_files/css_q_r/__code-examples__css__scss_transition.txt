@@ -1,0 +1,3 @@
+__code-examples__css__scss_transition__?
+-webkit-transition: all .3s ease-in-out; -moz-transition:    all .3s ease-in-out; -o-transition:      all .3s ease-in-out; -ms-transition:     all .3s ease-in-out; transition:         all .3s ease-in-out;
+div {   transition: all 0.5s ease;   background: red;   padding: 10px; } div:hover {   background: green;   padding: 20px; }

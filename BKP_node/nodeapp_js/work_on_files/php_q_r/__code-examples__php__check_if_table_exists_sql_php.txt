@@ -1,0 +1,2 @@
+__code-examples__php__check_if_table_exists_sql_php__?
+if ($result = $mysqli-&gt;query(&quot;SHOW TABLES LIKE '&quot;.$table.&quot;'&quot;)) {     if($result-&gt;num_rows == 1) {         echo &quot;Table exists&quot;;     } } else {     echo &quot;Table does not exist&quot;; } 

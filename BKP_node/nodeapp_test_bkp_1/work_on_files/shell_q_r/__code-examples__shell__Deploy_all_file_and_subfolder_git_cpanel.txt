@@ -1,0 +1,2 @@
+__code-examples__shell__Deploy_all_file_and_subfolder_git_cpanel__?
+--- deployment:   tasks:     - export DEPLOYPATH=/home/&lt;user_name&gt;/public_html #Add /&lt;sub_folder&gt; if required     - /bin/cp -r * $DEPLOYPATH

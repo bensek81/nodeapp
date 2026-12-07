@@ -1,0 +1,3 @@
+__code-examples__python__scroll_to_element_python_selenium__?
+   for i in range(20): # adjust integer value for need        # you can change right side number for scroll convenience or destination         driver.execute_script(&quot;window.scrollBy(0, 250)&quot;)        # you can change time integer to float or remove        time.sleep(1) 
+from selenium.webdriver.common.action_chains import ActionChains  element = driver.find_element_by_id(&quot;my-id&quot;)  actions = ActionChains(driver) actions.move_to_element(element).perform()

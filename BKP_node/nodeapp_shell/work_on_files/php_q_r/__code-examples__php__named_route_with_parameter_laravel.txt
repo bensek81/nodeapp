@@ -1,0 +1,7 @@
+__code-examples__php__named_route_with_parameter_laravel__?
+&lt;form method=&quot;POST&quot; action=&quot;{{ route('route.name', [ 'id'=&gt; $item-&gt;id ]) }}&quot;&gt;               @csrf               &lt;input type=&quot;hidden&quot; name=&quot;_method&quot; value=&quot;DELETE&quot;&gt;               &lt;button type=&quot;submit&quot; class=&quot;btn btn-danger btn-icon&quot;&gt;                 &lt;i data-feather=&quot;delete&quot;&gt;&lt;/i&gt;               &lt;/button&gt;             &lt;/form&gt;
+Route::get('/menu/{category}/{product}/{item}', ['as' =&gt; 'named.route' , 'uses' =&gt; 'MenuController@listItem']);  // to get the actual linke route('named.route', ['category' =&gt; $category-&gt;id, 'product' =&gt; $product-&gt;id, 'item' =&gt; $item-&gt;id]);
+Route::get('/novanoticia', 'HomeController@getNovaNoticia')-&gt;name('route_name'); Route::get('/novanoticia', ['as' =&gt; 'route_name', 'uses' =&gt; 'HomeController@getNovaNoticia']); 
+Route::get('user/{id}', function ($id) {     return 'User '.$id; });
+# Using Request Route::get('user/{name}', function (Request $request) {     return $request-&gt;route('name'); });
+Route::view('/welcome', 'welcome');  Route::view('/welcome', 'welcome', ['name' =&gt; 'Taylor']);

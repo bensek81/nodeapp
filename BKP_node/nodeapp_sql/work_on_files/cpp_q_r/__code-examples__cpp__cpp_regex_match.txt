@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_regex_match__?
+std::regex re(&quot;Get|GetValue&quot;); std::cmatch m; std::regex_search(&quot;GetValue&quot;, m, re);  // returns true, and m[0] contains &quot;Get&quot; std::regex_match (&quot;GetValue&quot;, m, re);  // returns true, and m[0] contains &quot;GetValue&quot; std::regex_search(&quot;GetValues&quot;, m, re); // returns true, and m[0] contains &quot;Get&quot; std::regex_match (&quot;GetValues&quot;, m, re); // returns false

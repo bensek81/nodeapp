@@ -1,0 +1,4 @@
+__code-examples__shell__Deploying_a_React_App%2A_to_GitHub_Pages__?
+npm install gh-pages --save-dev package.json //... &quot;homepage&quot;: &quot;http://gitname.github.io/react-gh-pages&quot; //... &quot;scripts&quot;: {   //...   &quot;predeploy&quot;: &quot;npm run build&quot;,   &quot;deploy&quot;: &quot;gh-pages -d build&quot; } git init git remote add origin https://github.com/gitname/react-gh-pages.git npm run deploy git add . git commit -m &quot;Create a React app and publish it to GitHub Pages&quot; git push origin master
+npm run deploy
+echo &quot;# instagram-clone&quot; &gt;&gt; README.md git init git add README.md git commit -m &quot;first commit&quot; git branch -M main git remote add origin https://github.com/CoderJakaria/instagram-clone.git git push -u origin main

@@ -1,0 +1,4 @@
+__code-examples__javascript__vscode_tab_size__?
+    &quot;editor.insertSpaces&quot;: true,     &quot;editor.tabSize&quot;: 2,
+// The number of spaces a tab is equal to. This setting is overridden // based on the file contents when `editor.detectIndentation` is true. &quot;editor.tabSize&quot;: 4,  // Insert spaces when pressing Tab. This setting is overriden // based on the file contents when `editor.detectIndentation` is true. &quot;editor.insertSpaces&quot;: true,  // When opening a file, `editor.tabSize` and `editor.insertSpaces` // will be detected based on the file contents. Set to false to keep // the values you've explicitly set, above. &quot;editor.detectIndentation&quot;: false
+#Increase or decrease the visual indention of trees displayed in the workbench. #tree.indent  &quot;workbench.tree.indent&quot;: 40

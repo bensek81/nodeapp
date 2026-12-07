@@ -1,0 +1,4 @@
+__code-examples__html__enter_key_vue__?
+&lt;!-- only call `vm.submit()` when the `key` is `Enter` --&gt; &lt;input v-on:keyup.enter=&quot;submit()&quot;&gt; &lt;input @keyup.enter=&quot;submit()&quot;&gt; vue
+&lt;input type=&quot;text&quot; v-on:keyup.enter=&quot;submit&quot; /&gt; &lt;p&gt; {{ outputValueOnEnter }} &lt;/p&gt;  //In data() : outputValueOnEnter = ''  // In methods:  submit(e) {  this.outputValueOnEnter = e.target.value  e.target.value = '' }   
+&lt;!-- Alt + C --&gt; &lt;input v-on:keyup.alt.67=&quot;clear&quot;&gt;  &lt;!-- Ctrl + Click --&gt; &lt;div v-on:click.ctrl=&quot;doSomething&quot;&gt;Do something&lt;/div&gt;

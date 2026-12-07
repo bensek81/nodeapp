@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__jquery_parse_html__?
+// use for nodejs (without window)
+const jsdom = require("jsdom");
+const { JSDOM } = jsdom;
+const { window } = new JSDOM();
+const { document } = (new JSDOM('')).window;
+global.document = document;
+
+const $ = jQuery = require('jquery')(window);
+
+// and here is your jQuery object of your html string
+const html = $("<div/>").append( html );__code-examples__javascript__frameworks__jquery__jquery_parse_html__?
+const $ = jQuery = require('jquery');
+
+// and here is your jQuery object of your html string
+const html = $("<div/>").append( html );

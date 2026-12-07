@@ -1,0 +1,3 @@
+__code-examples__javascript__select_onchange_jquery_get_the_selected_option_data_attribute__?
+$('#country').on('change', function(){     let id = $(this).find(':selected').data('id');     console.log(id);   });
+$(this).find(':selected').data('id')

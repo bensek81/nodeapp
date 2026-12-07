@@ -1,0 +1,2 @@
+__code-examples__java__string_compare_java_%3D%3D__?
+// These two have the same value new String(&quot;test&quot;).equals(&quot;test&quot;) // --&gt; true   // ... but they are not the same object new String(&quot;test&quot;) == &quot;test&quot; // --&gt; false   // ... neither are these new String(&quot;test&quot;) == new String(&quot;test&quot;) // --&gt; false  

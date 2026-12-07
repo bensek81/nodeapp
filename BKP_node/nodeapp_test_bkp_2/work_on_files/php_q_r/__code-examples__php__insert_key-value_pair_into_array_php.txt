@@ -1,0 +1,4 @@
+__code-examples__php__insert_key-value_pair_into_array_php__?
+// If you are creating new array then try this : $arr = array(&quot;key&quot; =&gt; &quot;value&quot;);  // And if array is already created then try this : $arr[&quot;key&quot;] = &quot;value&quot;;
+// laravel  use Illuminate\Support\Arr;  $array = Arr::add(['name' =&gt; 'Desk'], 'price', 100);  // or this one:       $array = Arr::add($array, 'price', 100);   
+&lt;?php $image[0] = $image[0].','.$filename; ?&gt;

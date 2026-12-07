@@ -1,0 +1,2 @@
+__code-examples__javascript__ScrollController_not_attached_to_any_scroll_views__?
+  flutter - ScrollController not attached to any scroll views  -------------------------   @override   void initState() {     super.initState();  WidgetsBinding.instance.addPostFrameCallback((_){      //code will run when widget rendering complete   });   }

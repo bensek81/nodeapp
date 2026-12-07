@@ -1,0 +1,5 @@
+__code-examples__python__extract_data_from_json_file_python__?
+import json  with open('path_to_file/person.json') as f:   data = json.load(f)  print(data)
+import json   # with json load  (file) info = open('data.json',) res = json.load(info) print(res) print(&quot;Datatype after deserialization : &quot; + str(type(res))) #&gt;&gt;&gt; {'name': 'Dave', 'City': 'NY'} #&gt;&gt;&gt; Datatype of the serialized JSON data : &lt;class 'dict'&gt;
+import json  with open('data.json') as json_file:     data = json.load(json_file)     for p in data['people']:         print('Name: ' + p['name'])         print('Website: ' + p['website'])         print('From: ' + p['from'])         print('')
+with open('distros.json', 'r') as f:     distros_dict = json.load(f)  for distro in distros_dict:     print(distro['Name'])

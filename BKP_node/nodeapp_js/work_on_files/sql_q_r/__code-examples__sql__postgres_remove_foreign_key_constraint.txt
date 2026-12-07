@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_remove_foreign_key_constraint__?
+ALTER TABLE your_tbl DROP constraint your_cnstrnt;
+ALTER TABLE tbl_StudentMarks DISABLE TRIGGER ALL; 
+SET session_replication_role = replica; 

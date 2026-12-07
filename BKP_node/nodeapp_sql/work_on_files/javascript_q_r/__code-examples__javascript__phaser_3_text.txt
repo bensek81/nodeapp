@@ -1,0 +1,2 @@
+__code-examples__javascript__phaser_3_text__?
+let text; let player; create () {   player = this.add.sprite(0,0,'player');      const style = { font: &quot;bold 32px Arial&quot;, fill: &quot;#fff&quot; };   text = this.add.text(0, 0, `Player Coords: ${player.x} ${player.y}`, style); }  update () {   text.setText(     `Player Coords: ${player.x} ${player.y}`;   ); }

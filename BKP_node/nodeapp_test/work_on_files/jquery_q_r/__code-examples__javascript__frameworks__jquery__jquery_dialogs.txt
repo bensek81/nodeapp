@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_dialogs__?
+$( "#dialog" ).dialog({
+  dialogClass: "no-close",
+  buttons: [
+    {
+      text: "OK",
+      click: function() {
+        $( this ).dialog( "close" );
+      }
+    }
+  ]
+});

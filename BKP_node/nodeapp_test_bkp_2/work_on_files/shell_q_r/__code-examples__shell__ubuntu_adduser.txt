@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_adduser__?
+sudo adduser USERNAME # choose password # other fields can be left empty sudo usermod -aG sudo USERNAME  # change user to check if everything is ok su - USERNAME whoami #  output &gt; USERNAME sudo whoami # output &gt; root or an error  # if error switch back to the other account # and do the following to modify /etc/sudoers  sudo visudo # find a line like &quot;root ALL=(ALL:ALL) ALL&quot; (or similar) # add an identical line for USERNAME, like # &quot;USERNAME ALL=(ALL:ALL) ALL&quot; Ctrl+O, Ctrl+X  # save and exit # change user to check if everything is ok
+# add a user and set a password adduser USERNAME  # add user to sudoers / sudo groupe with command below usermod -aG sudo USERNAME 
+sudo adduser username sudo usermod -aG sudo username
+sudo adduser userNameHere

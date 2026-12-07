@@ -1,0 +1,7 @@
+__code-examples__php__php_function_comment__?
+// This is a single-line comment  # This is also a single-line comment  /* This is a multiple-lines comment block that spans over multiple lines */
+/**  * Does something interesting  *  * @param Place   $where  Where something interesting takes place  * @param integer $repeat How many times something interesting should happen  *   * @throws Some_Exception_Class If something interesting cannot happen  * @author Monkey Coder &lt;mcoder@facebook.com&gt;  * @return Status  */  
+&lt;?php // This is a single-line comment  # This is also a single-line comment    /* This is a multiple-lines comment block that spans over multiple lines */    // You can also use comments to leave out parts of a code line $x = 5 /* + 15 */ + 5; echo $x; ?&gt;
+/**  * This function compiles a message that tells you how great coffee is  *  * @param string  $compliment A nice word to describe coffee   * @param integer $score      A score out of 10  */
+// single line comment /* multi line comment hello */
+//For a single line comment use //: //this is a comment too //for multi-line comments use /* and */: /* &lt;--start of multi-line comment this is a comment  this is a comment too (end of multi-line comment)--&gt;*/

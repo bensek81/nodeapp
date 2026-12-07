@@ -1,0 +1,2 @@
+__code-examples__php__how_to_remove_Website_field_from_comments__?
+add_filter('comment_form_default_fields', 'clear_url_box'); function clear_url_box($fields){     if(isset($fields['url']))     unset($fields['url']);     return $fields; }

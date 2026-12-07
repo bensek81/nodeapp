@@ -1,0 +1,4 @@
+__code-examples__python__n-largest_and_n-smallest_in_list_in_python__?
+import heapq  grades = [110, 25, 38, 49, 20, 95, 33, 87, 80, 90]  print(heapq.nlargest(3, grades)) print(heapq.nsmallest(4, grades))  [110, 95, 90] [20, 25, 33, 38]
+#Exercise 3 -  Find the largest and smallest number in a list thislist = input(&quot;How many numbers do you want to enter:&quot;) newlist = [] for x in range (0, int(thislist)):  owl = int(input(&quot;Please Enter your numbers:&quot;))  newlist.append(owl) print (&quot;The max number entered is:&quot;, max(newlist)) print (&quot;The min number entered is:&quot;, min(newlist))
+thislist = [677,8765,8765,876,470,754,6784,56789,7658,] thislist.sort() print (&quot;The smallest number is: &quot; + str(thislist[0])) print (&quot;The largest number is: &quot; + str(thislist[-1]))

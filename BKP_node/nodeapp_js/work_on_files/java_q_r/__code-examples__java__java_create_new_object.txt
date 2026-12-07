@@ -1,0 +1,6 @@
+__code-examples__java__java_create_new_object__?
+Car mycar = new Car();
+myCar = new Car();
+public class Puppy {    public Puppy(String name) {       // This constructor has one parameter, name.       System.out.println(&quot;Passed Name is :&quot; + name );    }     public static void main(String []args) {       // Following statement would create an object myPuppy       Puppy myPuppy = new Puppy( &quot;tommy&quot; );    } }
+ public class HelloWorld {   public static void main(String[] args) {          // how to use class in java     class User{     	     	int score;     	     	// method that can be used outside the class     	public boolean hasWon(){     		if(score &gt;= 100){     			return true;     		} else {     			return false;     		}     	}     }          User dave = new User();          dave.score = 20;          System.out.println(dave.hasWon());          } } 
+MyClass **insert_name** = new MyClass();         insert_name.**method_name**();

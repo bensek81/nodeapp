@@ -1,0 +1,2 @@
+__code-examples__javascript__mongoose_find_multiple_and_delete__?
+Model.deleteMany({ expires: { $lte: Date.now() } })

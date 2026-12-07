@@ -1,0 +1,2 @@
+__code-examples__html__python_change_label_text__?
+ pythonCopyimport tkinter as tk  class Test():     def __init__(self):         self.root = tk.Tk()         self.label = tk.Label(self.root, text=&quot;Text&quot;)          self.button = tk.Button(self.root,                                 text=&quot;Click to change text below&quot;,                                 command=self.changeText)         self.button.pack()         self.label.pack()         self.root.mainloop()      def changeText(self):         self.label.configure(text=&quot;Text Updated&quot;)          app=Test() 

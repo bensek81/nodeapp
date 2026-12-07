@@ -1,0 +1,2 @@
+__code-examples__php__php_isset_post__?
+if (!empty($_POST[&quot;mail&quot;])) {     echo &quot;Yes, mail is set&quot;;     } else {       echo &quot;No, mail is not set&quot;; }

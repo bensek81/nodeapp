@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_console_cursor__?
+#include &lt;windows.h&gt;&nbsp;int main() {    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);    COORD pos = {3, 6};    SetConsoleCursorPosition(hConsole, pos);    WriteConsole(hConsole, &quot;Hello&quot;, 5, NULL, NULL);    return 0;}

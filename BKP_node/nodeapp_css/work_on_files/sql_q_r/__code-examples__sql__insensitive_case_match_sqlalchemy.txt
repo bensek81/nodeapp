@@ -1,0 +1,2 @@
+__code-examples__sql__insensitive_case_match_sqlalchemy__?
+from sqlalchemy import func user = models.User.query.filter(func.lower(User.username) == func.lower(&quot;GaNyE&quot;)).first()

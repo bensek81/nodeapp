@@ -1,0 +1,2 @@
+__code-examples__cpp__kiem_tra_so_hoan_hao_nhanh_nhat__?
+bool KTSHT(long long int n) { 	long long int sum = 1; 	if(n == 1 || n == 0 || n == 2 || n == 3 || n == 4 || n == 5) 		return false; 	for(long long int i = 2; i * i &lt;= n; i++) 	{ 		if(n % i == 0) 		{ 			if(i*i != n) 				sum += i + n/i; 			else 				sum += i; 		} 	} 	if(sum == n &amp;&amp; n != 1) 		return true; 	return false; }

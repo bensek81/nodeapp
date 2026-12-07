@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_pad_with_leading_zeros__?
+function padLeadingZeros(num, size) {      var s = num+&quot;&quot;;      while (s.length &lt; size) s = &quot;0&quot; + s;      return s;  }  padLeadingZeros(57, 3);// &quot;057&quot;  padLeadingZeros(57, 4); //&quot;0057&quot;

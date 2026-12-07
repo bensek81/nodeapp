@@ -1,0 +1,3 @@
+__code-examples__shell__unable_to_resolve_reference_git__?
+git gc --prune=now git remote prune origin rm .git/refs/remotes/origin/master git fetch git pull origin master
+rm .git/refs/remotes/origin/master git fetch --prune

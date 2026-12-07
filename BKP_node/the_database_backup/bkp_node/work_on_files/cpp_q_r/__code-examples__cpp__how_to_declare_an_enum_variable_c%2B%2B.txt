@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_declare_an_enum_variable_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; enum direction {East, West, North, South}; int main(){    direction dir; &nbsp; &nbsp;dir = South;&nbsp;  &nbsp; cout&lt;&lt;dir;&nbsp; &nbsp;    return 0; }

@@ -1,0 +1,2 @@
+__code-examples__sql__get_schema_of_table_sql__?
+SELECT `table_schema`  FROM `information_schema`.`tables`  WHERE `table_name` = 'whatever';

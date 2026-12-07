@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_smooth_scroll_to_anchor_element__?
+//add smooth scrolling when clicking any anchor link  document.querySelectorAll('a[href^=&quot;#&quot;]').forEach(anchor =&gt; {      anchor.addEventListener('click', function (e) {          e.preventDefault();          document.querySelector(this.getAttribute('href')).scrollIntoView({              behavior: 'smooth'          });      });  });  //&lt;a href=&quot;#someOtherElementID&quot;&gt; Go to Other Element Smoothly &lt;/a&gt;

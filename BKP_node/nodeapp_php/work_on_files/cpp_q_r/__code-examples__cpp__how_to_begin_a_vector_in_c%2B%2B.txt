@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_begin_a_vector_in_c%2B%2B__?
+// vector::begin/end #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {   std::vector&lt;int&gt; myvector;   for (int i=1; i&lt;=5; i++) myvector.push_back(i);    std::cout &lt;&lt; &quot;myvector contains:&quot;;   for (std::vector&lt;int&gt;::iterator it = myvector.begin() ; it != myvector.end(); ++it)     std::cout &lt;&lt; ' ' &lt;&lt; *it;   std::cout &lt;&lt; '\n';    return 0; }

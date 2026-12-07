@@ -1,0 +1,3 @@
+__code-examples__cpp__split_text_c%2B%2B__?
+std::stringstream test(&quot;this_is_a_test_string&quot;); std::string segment; std::vector&lt;std::string&gt; seglist;  while(std::getline(test, segment, '_')) {    seglist.push_back(segment); //Spit string at '_' character }
+#include &lt;boost/algorithm/string.hpp&gt;  std::string text =&nbsp;&quot;Let me split this into words&quot;; std::vector&lt;std::string&gt; results;  boost::split(results, text, [](char c){return c == ' ';});

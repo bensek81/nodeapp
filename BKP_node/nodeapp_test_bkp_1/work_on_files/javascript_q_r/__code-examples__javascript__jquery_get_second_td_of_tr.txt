@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_get_second_td_of_tr__?
+$(this).closest('tr').find('td:nth-child(2)').text() 

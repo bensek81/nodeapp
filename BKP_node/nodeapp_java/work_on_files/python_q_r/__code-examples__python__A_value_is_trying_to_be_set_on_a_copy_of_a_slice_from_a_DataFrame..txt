@@ -1,0 +1,5 @@
+__code-examples__python__A_value_is_trying_to_be_set_on_a_copy_of_a_slice_from_a_DataFrame.__?
+# Error: # SettingWithCopyWarning: A value is trying to be set on a copy of a # slice from a DataFrame  # As explained in the Source, this warning is usually safe to ignore. You # can disable it by running the following:  import pandas as pd pd.options.mode.chained_assignment = None  # default='warn'
+import pandas as pd pd.options.mode.chained_assignment = None  # default='warn' 
+df[df['A'] &gt; 2]['B'] = new_val  # new_val not set in df # rewrite it as below df.loc[df['A'] &gt; 2, 'B'] = new_val 
+&gt;&gt;&gt; df = pd.DataFrame(data=data, index=index)  &gt;&gt;&gt; df.loc[mask, &quot;z&quot;] = 0 &gt;&gt;&gt; df     x   y   z a   1   1   0 b   2   3  98 c   4   9   0 d   8  27   0 e  16  81  64 

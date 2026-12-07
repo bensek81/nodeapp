@@ -1,0 +1,2 @@
+__code-examples__python__plot_function_in_numpy__?
+import numpy as np  from matplotlib import pyplot as plt   x = np.arange(1,11)  y = 2 * x + 5  plt.title(&quot;Matplotlib demo&quot;)  plt.xlabel(&quot;x axis caption&quot;)  plt.ylabel(&quot;y axis caption&quot;)  plt.plot(x,y)  plt.show()

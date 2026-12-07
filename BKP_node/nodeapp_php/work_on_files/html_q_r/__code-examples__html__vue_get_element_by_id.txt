@@ -1,0 +1,2 @@
+__code-examples__html__vue_get_element_by_id__?
+&lt;!-- In template --&gt; &lt;div id=&quot;myDiv&quot; ref=&quot;myDiv&quot;&gt;This is a div&lt;/div&gt;  &lt;!-- In script, inside a function or wherever you need it --&gt; &lt;script&gt; 	myDiv = this.$refs.myDiv &lt;/script&gt;

@@ -1,0 +1,2 @@
+__code-examples__cpp__cuda_locks__?
+//d_lock must be initialized to 0 bool success = false; while(!success) {   if (atomicCAS(&amp;d_lock[i], 0, 1) == 0) {      //critical section      	success = true;     atomicExch(&amp;d_lock[i], 0);   } }

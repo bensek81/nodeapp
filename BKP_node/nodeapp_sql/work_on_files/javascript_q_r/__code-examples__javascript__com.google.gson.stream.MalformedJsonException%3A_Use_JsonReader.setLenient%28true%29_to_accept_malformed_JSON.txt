@@ -1,0 +1,2 @@
+__code-examples__javascript__com.google.gson.stream.MalformedJsonException%3A_Use_JsonReader.setLenient%28true%29_to_accept_malformed_JSON__?
+Gson gson = new GsonBuilder()         .setLenient()         .create();  Retrofit retrofit = new Retrofit.Builder()         .baseUrl(BASE_URL)         .client(client)         .addConverterFactory(GsonConverterFactory.create(gson))         .build();

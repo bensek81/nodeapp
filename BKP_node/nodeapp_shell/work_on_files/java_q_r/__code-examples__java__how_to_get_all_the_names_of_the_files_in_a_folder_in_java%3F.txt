@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_all_the_names_of_the_files_in_a_folder_in_java%3F__?
+List&lt;String&gt; results = new ArrayList&lt;String&gt;();   File[] files = new File(&quot;/path/to/the/directory&quot;).listFiles(); //If this pathname does not denote a directory, then listFiles() returns null.   for (File file : files) {     if (file.isFile()) {         results.add(file.getName());     } }

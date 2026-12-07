@@ -1,0 +1,2 @@
+__code-examples__sql__count_number_of_entires_by_months_sql__?
+select month(DepotArrivalDate), count(*) from tbl_CMS_Container WHERE     year(DepotArrivalDate) = '2013'  group by month(DepotArrivalDate) 

@@ -1,0 +1,4 @@
+__code-examples__sql__sql_find_second_highest_salary_employee__?
+Both options you find max as a subset and then exclude from main select sql&gt; SELECT MAX( col ) FROM table  	WHERE col &lt; ( SELECT MAX( col ) FROM table); sql&gt; SELECT MAX(col) FROM table  WHERE col NOT IN (SELECT MAX(col) FROM table);
+/* sql 2nd highest salary employee */ select sal, ename from emp where sal =     (         select max(sal) from emp where sal &lt;             (select max(sal) from emp)     ) ----------------------------------------------- option 2 select * from  (     select ename, sal, dense_rank() over(order by sal desc) rank     from emp ) where rank =2;
+/*  Highest salary by Department/Location   */ SELECT e.ename, e.sal, e.deptno, d.loc FROM emp e JOIN dept d ON e.deptno = d.deptno WHERE e.sal in ( 	   	select max(sal)    	from emp    	group by deptno )

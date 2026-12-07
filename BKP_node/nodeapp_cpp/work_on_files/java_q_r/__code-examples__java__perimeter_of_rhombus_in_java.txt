@@ -1,0 +1,2 @@
+__code-examples__java__perimeter_of_rhombus_in_java__?
+import java.util.Scanner; public class PerimeterOfRhombus {    public static void main(String[] args)    {       Scanner sc = new Scanner(System.in);       System.out.println(&quot;Please enter side of rhombus: &quot;);       double side = sc.nextDouble();       double perimeter = 4 * side;       System.out.println(&quot;Perimeter of Rhombus is: &quot; + perimeter);       sc.close();    } }

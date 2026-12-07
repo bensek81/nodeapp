@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__express__using_multiparty_with_node_js_express__?
+var express = require('express');
+var multiparty = require('connect-multiparty'),
+    multipartyMiddleware = multiparty({ uploadDir: './imagesPath' });
+
+var router = express.Router();
+
+router.post('/', multipartyMiddleware, function(req, res) {
+  console.log(req.body, req.files);
+  var file = req.files.file;
+  console.log(file.name);
+  console.log(file.type);
+  res.status(200).send('OK');
+});
+
+module.exports = router;

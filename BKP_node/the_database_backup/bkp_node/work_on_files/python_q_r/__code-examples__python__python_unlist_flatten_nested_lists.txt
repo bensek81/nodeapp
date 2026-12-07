@@ -1,0 +1,2 @@
+__code-examples__python__python_unlist_flatten_nested_lists__?
+def flatten(x):     if isinstance(x, list):         return [a for i in x for a in flatten(i)]     else:         return [x]

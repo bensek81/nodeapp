@@ -1,0 +1,2 @@
+__code-examples__cpp__3._The_method_indexOf%2C_part_of_the_List_interface%2C_returns_the_index_of_the_first_occurrence_of_an_object_in_a_List._What_does_the_following_code_fragment_do%3F__?
+int indexOfSam = myList.indexOf(&quot;Sam&quot;);  ListIterator&lt;String&gt; iteratorToSam = myListlistIterator(indexOfSam);  iteratorToSam.previous();  iteratorToSam.remove();  

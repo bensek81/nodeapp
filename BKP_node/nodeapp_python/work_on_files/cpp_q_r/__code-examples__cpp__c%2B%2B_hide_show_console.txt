@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_hide_show_console__?
+#include &lt;WinUser.h&gt;  int main {     ShowWindow(GetConsoleWindow(), SW_HIDE);          return 0; }
+#include &lt;WinUser.h&gt;  ShowWindow(GetConsoleWindow(), SW_HIDE);
+#include &lt;windows.h&gt;  int main {     ShowWindow(GetConsoleWindow(), SW_HIDE);     //ShowWindow(GetConsoleWindow(), SW_SHOW);     return 0; }

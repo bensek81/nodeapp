@@ -1,0 +1,2 @@
+__code-examples__php__php_switch_case_multiple_values_per_line__?
+&lt;?php switch ($i) {     case 0:     case 1:     case 2:         echo &quot;i is less than 3 but not negative&quot;;         break;     case 3:         echo &quot;i is 3&quot;; } ?&gt;

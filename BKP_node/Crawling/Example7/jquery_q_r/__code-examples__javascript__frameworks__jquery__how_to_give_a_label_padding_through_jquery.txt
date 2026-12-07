@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__jquery__how_to_give_a_label_padding_through_jquery__?
+$(document).ready(function() {
+    $(".box h3").not(":first").css("paddingTop","10px");
+});
+__code-examples__javascript__frameworks__jquery__how_to_give_a_label_padding_through_jquery__?
+$(document).ready(function() {
+    var paddingTop = 10;
+    $(".box h3").not(":first").each(function() {
+        $(this).css("paddingTop",paddingTop+"px");
+        paddingTop +=10;
+    });
+});
+__code-examples__javascript__frameworks__jquery__how_to_give_a_label_padding_through_jquery__?
+$(document).ready(function() {
+    $(".box h3").not(":first").css("paddingTop","10px");
+});
+__code-examples__javascript__frameworks__jquery__how_to_give_a_label_padding_through_jquery__?
+$(document).ready(function() {
+    var paddingTop = 10;
+    $(".box h3").not(":first").each(function() {
+        $(this).css("paddingTop",paddingTop+"px");
+        paddingTop +=10;
+    });
+});

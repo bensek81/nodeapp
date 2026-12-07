@@ -1,0 +1,2 @@
+__code-examples__php__assign_php_array_into_javascript__?
+&lt;script type=&quot;text/javascript&quot;&gt;  	$(document).ready(function() {       FACILITY_BOOKING.lst_festival_day = new Array();       &lt;?php foreach($festival_day as $key =&gt; $val) { ?&gt;         FACILITY_BOOKING.lst_festival_day.push('&lt;?php echo $val; ?&gt;');       &lt;?php } ?&gt;     }); &lt;/script&gt;

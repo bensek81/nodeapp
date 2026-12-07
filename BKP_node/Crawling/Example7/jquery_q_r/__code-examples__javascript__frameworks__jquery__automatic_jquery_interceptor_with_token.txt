@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__automatic_jquery_interceptor_with_token__?
+$.ajaxSetup({
+    beforeSend: function (xhr) {
+        xhr.setRequestHeader('Authorization', 'Token 123')
+    }
+});

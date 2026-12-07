@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_install_nvm_in_mac__?
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash nvm --version nvm install --lts nvm use --lts 
+//lists all versions nvm ls-remote  //installs the version you want (in this case version 14.0.0) nvm install v14.0.0  //use the version that you installed as the default nvm use v14.0.0 
+$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
+brew updatebrew install nvm
+export NVM_DIR=~/.nvmsource $(brew --prefix nvm)/nvm.sh
+nvm use 11

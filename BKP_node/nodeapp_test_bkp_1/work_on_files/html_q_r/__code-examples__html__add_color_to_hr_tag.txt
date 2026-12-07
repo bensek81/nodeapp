@@ -1,0 +1,4 @@
+__code-examples__html__add_color_to_hr_tag__?
+&lt;style&gt;            hr{         height: 1px;         background-color: #ccc;         border: none;     } &lt;/style&gt; 
+&lt;style&gt; /* Red border */ hr.new1 {   border-top: 1px solid red; }  /* Dashed red border */ hr.new2 {   border-top: 1px dashed red; }  /* Dotted red border */ hr.new3 {   border-top: 1px dotted red; }  /* Thick red border */ hr.new4 {   border: 1px solid red; }  /* Large rounded green border */ hr.new5 {   border: 10px solid green;   border-radius: 5px; } &lt;/style&gt;   &lt;h2&gt;Style HR&lt;/h2&gt; &lt;p&gt;Default:&lt;/p&gt; &lt;hr&gt; &lt;p&gt;Different styles of HR:&lt;/p&gt; &lt;hr class=&quot;new1&quot;&gt; &lt;hr class=&quot;new2&quot;&gt; &lt;hr class=&quot;new3&quot;&gt; &lt;hr class=&quot;new4&quot;&gt; &lt;hr class=&quot;new5&quot;&gt; 
+border: 1px solid red;

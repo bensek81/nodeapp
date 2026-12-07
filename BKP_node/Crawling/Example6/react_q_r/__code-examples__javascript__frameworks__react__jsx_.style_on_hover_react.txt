@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__jsx_.style_on_hover_react__?
+import styles from './Button.css'
+
+const MyButton = ({children, onClick, type='primary', ...rest }) =>
+(
+    <button
+        onClick   = {onClick}
+        className = {styles.primary}
+        {...rest}
+    >
+        {children}
+    </button>
+);

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_select_two_columns_from_table_with_group_by_one_sql_server__?
+SELECT Name, Size, AVG( UnitPrice )    FROM Products    GROUP BY Name, Size;

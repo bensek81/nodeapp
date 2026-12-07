@@ -1,0 +1,3 @@
+__code-examples__python__print_whole_dataframe_python__?
+with pd.option_context('display.max_rows', None, 'display.max_columns', None):  # more options can be specified also     print(df) 
+pd.set_option(&quot;display.max_rows&quot;, None, &quot;display.max_columns&quot;, None)

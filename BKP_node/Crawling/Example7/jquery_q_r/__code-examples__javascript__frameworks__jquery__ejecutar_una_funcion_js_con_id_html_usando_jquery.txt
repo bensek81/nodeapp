@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__ejecutar_una_funcion_js_con_id_html_usando_jquery__?
+//etiqueta html
+<label id="termino"></label>
+
+//código para el js
+$('#termino').on('click', function () {
+    console.log('Hola gracias por darme click');
+});__code-examples__javascript__frameworks__jquery__ejecutar_una_funcion_js_con_id_html_usando_jquery__?
+// Función externa
+function muestraMensaje() {
+  alert('Gracias por pinchar');
+}
+
+// Asignar la función externa al elemento
+document.getElementById("pinchable").onclick = muestraMensaje;
+
+// Elemento HTML puede ser: input, button, span, a, p, label, div, etc.
+<input id="pinchable" type="button" value="Pinchame y verás" />

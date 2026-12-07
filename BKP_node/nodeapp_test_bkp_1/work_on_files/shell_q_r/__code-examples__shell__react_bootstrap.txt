@@ -1,0 +1,8 @@
+__code-examples__shell__react_bootstrap__?
+npm install react-bootstrap bootstrap
+// Install react-bootstrap and bootstrap module  npm i react-bootstrap bootstrap  // Import bootstrap so that the styles work import 'bootstrap/dist/css/bootstrap.min.css';  // Use react-bootstrap import { Button } from 'react-bootstrap'  { // Some Component   &lt;Button /&gt; // Displays a nice blue button :) }
+1.run following commnad in cmd: npm install bootstrap --save  2.after install add this to index.js: import 'bootstrap/dist/css/bootstrap.min.css';
+### Installation ### npm install react-bootstrap@next bootstrap@5.0.2
+*/ npm install react-bootstrap bootstrap  import 'bootstrap/dist/css/bootstrap.min.css';  import Button from 'react-bootstrap/Button';  // or less ideally import { Button } from 'react-bootstrap';  &lt;&gt;   &lt;Button variant=&quot;primary&quot;&gt;Primary&lt;/Button&gt;{' '}   &lt;Button variant=&quot;secondary&quot;&gt;Secondary&lt;/Button&gt;{' '}   &lt;Button variant=&quot;success&quot;&gt;Success&lt;/Button&gt;{' '}   &lt;Button variant=&quot;warning&quot;&gt;Warning&lt;/Button&gt;{' '}   &lt;Button variant=&quot;danger&quot;&gt;Danger&lt;/Button&gt; &lt;Button variant=&quot;info&quot;&gt;Info&lt;/Button&gt;{' '}   &lt;Button variant=&quot;light&quot;&gt;Light&lt;/Button&gt; &lt;Button variant=&quot;dark&quot;&gt;Dark&lt;/Button&gt;{' '}   &lt;Button variant=&quot;link&quot;&gt;Link&lt;/Button&gt; &lt;/&gt;
+{/* The following line can be included in your src/index.js or App.js file*/} import 'bootstrap/dist/css/bootstrap.min.css';
+npm install react-bootstrap bootstrap@4.6.0

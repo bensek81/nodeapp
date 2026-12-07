@@ -1,0 +1,5 @@
+__code-examples__html__videos_in_html__?
+&lt;iframe src=&quot;example.mp4&quot; width=&quot;100px&quot; height=&quot;100px&quot;&gt;&lt;/iframe&gt;
+&lt;video width=&quot;320&quot; height=&quot;240&quot; controls&gt;   &lt;source src=&quot;movie.mp4&quot; type=&quot;video/mp4&quot;&gt;   &lt;source src=&quot;movie.ogg&quot; type=&quot;video/ogg&quot;&gt; Your browser does not support the video tag. &lt;!-- Text to be shown incase browser doesnt support html5 --&gt; &lt;/video&gt;
+&lt;video width=&quot;200&quot; height=&quot;150&quot; controls&gt; &lt;source src=&quot;vid.mp4&quot; type=&quot;video/mp4&quot;&gt; &lt;source src=&quot;vid.ogg&quot; type=&quot;video/ogg&quot;&gt; No video support. &lt;/video&gt; 
+ &lt;video width=&quot;320&quot; height=&quot;240&quot; controls autoplay muted&gt;  &nbsp; &lt;source src=&quot;movie.mp4&quot; type=&quot;video/mp4&quot;&gt;  &nbsp; &lt;source src=&quot;movie.ogg&quot; type=&quot;video/ogg&quot;&gt;  Your browser does not support the video tag.  &lt;/video&gt;  

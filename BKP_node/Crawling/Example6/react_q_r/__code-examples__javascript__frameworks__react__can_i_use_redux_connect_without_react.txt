@@ -1,0 +1,38 @@
+__code-examples__javascript__frameworks__react__can_i_use_redux_connect_without_react__?
+import store from './store';
+
+export function getProtectedThing() {
+  // grab current state
+  const state = store.getState();
+
+  // get the JWT token out of it
+  // (obviously depends on how your store is structured)
+  const authToken = state.currentUser.token;
+
+  // Pass the token to the server
+  return fetch('/user/thing', {
+    method: 'GET',
+    headers: {
+      Authorization: `Bearer ${authToken}`
+    }
+  }).then(res => res.json());
+}
+__code-examples__javascript__frameworks__react__can_i_use_redux_connect_without_react__?
+import store from './store';
+
+export function getProtectedThing() {
+  // grab current state
+  const state = store.getState();
+
+  // get the JWT token out of it
+  // (obviously depends on how your store is structured)
+  const authToken = state.currentUser.token;
+
+  // Pass the token to the server
+  return fetch('/user/thing', {
+    method: 'GET',
+    headers: {
+      Authorization: `Bearer ${authToken}`
+    }
+  }).then(res => res.json());
+}

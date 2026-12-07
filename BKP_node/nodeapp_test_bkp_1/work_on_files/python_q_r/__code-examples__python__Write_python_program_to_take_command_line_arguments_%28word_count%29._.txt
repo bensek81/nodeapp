@@ -1,0 +1,3 @@
+__code-examples__python__Write_python_program_to_take_command_line_arguments_%28word_count%29.___?
+import sys print(&quot;This is the name of the script:&quot;, sys.argv[0]) print(&quot;Number of arguments:&quot;, len(sys.argv)) print(&quot;The arguments are:&quot; , str(sys.argv))  #Example output #This is the name of the script: sysargv.py #Number of arguments in: 3 #The arguments are: ['sysargv.py', 'arg1', 'arg2']
+import sys  print (&quot;the script has the name %s&quot; % (sys.argv[0]) 

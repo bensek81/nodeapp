@@ -1,0 +1,4 @@
+__code-examples__sql__sqlite3.OperationalError%3A_near_%227%22%3A_syntax_error__?
+cur.execute('INSERT INTO &quot;{}&quot; VALUES(?, ?)'.format(group.replace('&quot;', '&quot;&quot;')), (food, 1))
+cur.execute('SELECT COUNT(Name) FROM &quot;{}&quot; WHERE Name=?'.format(group.replace('&quot;', '&quot;&quot;')), (food,))
+cur.execute('UPDATE &quot;{}&quot; SET Times=? WHERE Name=?'.format(group.replace('&quot;', '&quot;&quot;')),             (times_before + 1, food))

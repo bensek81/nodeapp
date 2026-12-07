@@ -1,0 +1,4 @@
+__code-examples__javascript__Setting_a_background_Image_With_React_Inline_Styles__?
+backgroundImage: `url(${Background})`
+style={{     backgroundImage: &quot;url(&quot; + &quot;https://images.pexels.com/photos/34153/pexels-photo.jpg?auto=compress&amp;cs=tinysrgb&amp;h=350&quot; + &quot;)&quot;,   backgroundPosition: 'center',   backgroundSize: 'cover',   backgroundRepeat: 'no-repeat' }}
+style={{backgroundImage: `url(${pencil})`}}

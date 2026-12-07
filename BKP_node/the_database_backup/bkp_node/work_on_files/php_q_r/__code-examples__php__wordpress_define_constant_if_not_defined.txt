@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_define_constant_if_not_defined__?
+&lt;?php define(&quot;AMOUNT_OF_APPLES&quot;, 12); if(defined(&quot;AMOUNT_OF_APPLES&quot;)){    //here you go    echo AMOUNT_OF_APPLES; }  //output: 12 ?&gt;

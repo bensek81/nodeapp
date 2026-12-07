@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_import_jquery_in_js_file__?
+var script = document.createElement('script');
+script.src = 'https://code.jquery.com/jquery-3.4.1.min.js';
+script.type = 'text/javascript';
+document.getElementsByTagName('head')[0].appendChild(script);__code-examples__javascript__frameworks__jquery__how_to_import_jquery_in_js_file__?
+import $ from "jquery";__code-examples__javascript__frameworks__jquery__how_to_import_jquery_in_js_file__?
+var script = document.createElement('script');
+script.src = 'https://code.jquery.com/jquery-3.4.1.min.js';
+script.type = 'text/javascript';
+document.getElementsByTagName('head')[0].appendChild(script);__code-examples__javascript__frameworks__jquery__how_to_import_jquery_in_js_file__?
+import $ from "jquery";

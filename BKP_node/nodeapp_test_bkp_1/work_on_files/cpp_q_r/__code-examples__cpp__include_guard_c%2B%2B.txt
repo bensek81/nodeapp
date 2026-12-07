@@ -1,0 +1,2 @@
+__code-examples__cpp__include_guard_c%2B%2B__?
+#ifndef PHYSICS_H #define PHYSICS_H  #include &quot;GameObject.h&quot; #include &lt;list&gt;   class Physics { private:     double gravity;     list&lt;GameObject*&gt; objects;     list&lt;GameObject*&gt;::iterator i; public:     Physics(void);     void ApplyPhysics(GameObject*);     void UpdatePhysics(int);     bool RectangleIntersect(SDL_Rect, SDL_Rect);     Vector2X CheckCollisions(Vector2X, GameObject*); };  #endif // PHYSICS_H 

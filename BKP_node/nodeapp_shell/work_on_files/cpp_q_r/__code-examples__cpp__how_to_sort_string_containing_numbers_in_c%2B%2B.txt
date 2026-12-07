@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_sort_string_containing_numbers_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;bits/stdc++.h&gt;  #include&lt;string&gt; using namespace std;  int main() {    string s=&quot;4321&quot;;    int a[s.length()];   for(int i=0;i&lt;s.length();i++){     a[i]=s[i]-48;    }   sort(a,a+s.length()); for(int i=0;i&lt;s.length();i++){     cout&lt;&lt;a[i];    }     return 0; } 

@@ -1,0 +1,4 @@
+__code-examples__cpp__max_element_c%2B%2B__?
+*max_element (first_index, last_index); ex:- for an array arr of size n *max_element(arr, arr + n);
+int main()  {      // Get the vector      vector&lt;int&gt; a = { 1, 45, 54, 71, 76, 12 };         // Print the vector      cout &lt;&lt; &quot;Vector: &quot;;      for (int i = 0; i &lt; a.size(); i++)          cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;      cout &lt;&lt; endl;         // Find the max element      cout &lt;&lt; &quot;\nMax Element = &quot;          &lt;&lt; *max_element(a.begin(), a.end());      return 0;  } 
+int arr[] = {1,4,2,10}; int n = 4; //size of array cout&lt;&lt;*max_element(arr,arr+n);  // Output: 10

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_group_routes__?
+Route::group(['prefix'=&gt;'accounts','as'=&gt;'account.'], function(){     Route::get('/', 'AccountController@index')-&gt;name('index');     Route::get('connect', 'AccountController@connect')-&gt;name('connect'); });  Route::group(['prefix'=&gt;'quotes','as'=&gt;'quote.'], function(){     Route::get('/', 'QuoteController@index')-&gt;name('index');     Route::get('connect', 'QuoteController@create')-&gt;name('create'); });
+Route::middleware(['first', 'second'])-&gt;group(function () {     Route::get('/', function () {         // Uses first &amp; second middleware...     });      Route::get('/user/profile', function () {         // Uses first &amp; second middleware...     }); });
+Route::group(['prefix' =&gt; 'admin'], function () {     Route::get('users', function ()    {         // Matches The &quot;/admin/users&quot; URL     }); });
+Route::pattern('id', '[0-9]+'); Route::get('user/{id}', function ($id) {     // Only executed if {id} is numeric... });
+Route::get('user/{id}', function ($id) {     return 'User '.$id; });
+Route::match(['get', 'post'], '/', function () {     // });  Route::any('/', function () {     // });

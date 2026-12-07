@@ -1,0 +1,4 @@
+__code-examples__python__how_to_add_images_in_hml_while_using_flask__?
+&lt;image src=&quot;{{url_for('static',filename = 'images/download.jpg')}}&quot; &gt; &lt;!--filename  = &quot;path of your image in in static folder&quot;--&gt; 
+&lt;img src=&quot;{{url_for('static', filename='MD.png')}}&quot;&gt;
+&lt;image src=&quot;{{url_for('static',filename = 'images/download.jpg')}}&quot; &gt;

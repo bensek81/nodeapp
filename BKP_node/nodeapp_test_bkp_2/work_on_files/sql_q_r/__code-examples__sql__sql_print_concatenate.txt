@@ -1,0 +1,2 @@
+__code-examples__sql__sql_print_concatenate__?
+declare @x INT = 1 /* Declares an integer variable named &quot;x&quot; with the value of 1 */      PRINT 'There are ' + CAST(@x AS VARCHAR) + ' alias combinations did not match a record' /* Prints a string concatenated with x casted as a varchar */ 

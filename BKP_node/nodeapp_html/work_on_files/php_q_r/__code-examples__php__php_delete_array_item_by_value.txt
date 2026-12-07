@@ -1,0 +1,5 @@
+__code-examples__php__php_delete_array_item_by_value__?
+$colors = array(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;);  //delete element in array by value &quot;green&quot; if (($key = array_search(&quot;green&quot;, $colors)) !== false) {     unset($colors[$key]); }
+// matrix array foreach($appsList as $key =&gt; $app) {             if($app[&quot;app_status&quot;] !== &quot;approved&quot;) {                 // remove orange apps                 unset($appsList[$key]);             } }
+$array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; unset($array[1]);
+$colors = arrray(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;); if(($key = array_search(&quot;greeb&quot;,$colors)) !== false) { unset(&quot;$colors[$key]); }

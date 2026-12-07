@@ -1,0 +1,2 @@
+__code-examples__python__pyspark_session__?
+from pyspark.sql import SparkSession spark = SparkSession.builder.master(&quot;yarn&quot;).appName(&quot;my app&quot;).enableHiveSupport().getOrCreate()

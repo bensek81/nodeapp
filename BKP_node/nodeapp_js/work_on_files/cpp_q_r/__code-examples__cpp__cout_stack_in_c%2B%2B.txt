@@ -1,0 +1,2 @@
+__code-examples__cpp__cout_stack_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;stack&gt; #include &lt;string&gt;  int main(int argc, const char *argv[]) {     std::stack&lt;int&gt; stack;     stack.push(1);      stack.push(3);      stack.push(7);      stack.push(19);       for (std::stack&lt;int&gt; dump = stack; !dump.empty(); dump.pop())         std::cout &lt;&lt; dump.top() &lt;&lt; '\n';      std::cout &lt;&lt; &quot;(&quot; &lt;&lt; stack.size() &lt;&lt; &quot; elements)\n&quot;;      return 0; } 

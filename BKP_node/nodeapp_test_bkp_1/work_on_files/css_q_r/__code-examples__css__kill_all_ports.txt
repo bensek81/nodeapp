@@ -1,0 +1,6 @@
+__code-examples__css__kill_all_ports__?
+netstat -ano | findstr :3001 taskkill /PID &lt;yourid&gt; /F
+npx kill-port 8080 
+lsof -ti tcp:2525 | xargs kill
+netstat -ano | findstr :yourPortNumber tskill typeyourPIDhere 
+kill PID kill -s signalName PID kill -signalName PID kill -signalNumber PID  # get PID &gt; run this command sudo ss -tulpn | grep LISTEN  # Source https://www.cyberciti.biz/faq/unix-kill-command-examples/

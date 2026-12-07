@@ -1,0 +1,2 @@
+__code-examples__java__java_swing_menu_click_event__?
+JMenuItem menuItem = new JMenuItem(new AbstractAction(&quot;My Menu Item&quot;) {     public void actionPerformed(ActionEvent e) {         // Button pressed logic goes here     } });

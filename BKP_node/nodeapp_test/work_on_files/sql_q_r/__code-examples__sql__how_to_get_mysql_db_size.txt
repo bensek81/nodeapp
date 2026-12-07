@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_mysql_db_size__?
+SELECT table_schema &quot;DB Name&quot;,         ROUND(SUM(data_length + index_length) / 1024 / 1024, 1) &quot;DB Size in MB&quot;  FROM information_schema.tables  GROUP BY table_schema; 

@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_remove_unique_key_in_mysql__?
+ALTER TABLE tbl_name DROP INDEX index_name
+ALTER TABLE mytable DROP INDEX key_Name;
+DROP INDEX index_name ON tbl_name
+ALTER TABLE tbl_quiz_attempt_master   DROP INDEX `PRIMARY`;

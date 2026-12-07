@@ -1,0 +1,5 @@
+__code-examples__css__css_selector_last_child__?
+li:last-child {     background-color: lime; }
+p:last-child {   font-size: 0.75em; }
+li:last-child {   background-color: lime; }
+/*This will only work if the last child of someEID has  the class .myclassName  if the last child does not have class name us js*/ #someEID .myClassName:last-child {     background: blue; } 

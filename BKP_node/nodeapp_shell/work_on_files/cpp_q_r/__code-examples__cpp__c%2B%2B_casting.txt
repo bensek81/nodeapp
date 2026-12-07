@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_casting__?
+static_cast&lt;int&gt;(some_double);
+static_cast: //does implicit conversions between types. void* data; pointer *pData = static_cast&lt;pointer*&gt;(data);  const_cast: //this can be used to remove or add the const to a variable. const char* characters; const_cast&lt;char*&gt;(characters);  reinterpret_cast: //this cast is dangerous since it turns one type directly into another. struct S1 { int a; } s1; int* p1 = reinterpret_cast&lt;int*&gt;(&amp;s1);

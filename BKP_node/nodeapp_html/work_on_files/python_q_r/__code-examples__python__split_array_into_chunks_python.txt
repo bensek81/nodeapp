@@ -1,0 +1,2 @@
+__code-examples__python__split_array_into_chunks_python__?
+a = [1, 2, 3, 4, 5, 6 ,7 ,8 ,9]  splitedSize = 3 a_splited = [a[x:x+splitedSize] for x in range(0, len(a), splitedSize)]  print(a_splited) # [[1, 2, 3], [4, 5, 6], [7, 8, 9]]

@@ -1,0 +1,6 @@
+__code-examples__css__css_background_image_fit__?
+body {     background-image:    url(images/background.svg);     background-size:     cover;                      /* &lt;------ */     background-repeat:   no-repeat;     background-position: center center;              /* optional, center the image */ }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+#example1 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+&lt;head&gt; &lt;style&gt; #example1{   border: 2px solid black;   padding: 100px;   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 100% 100%; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt; &lt;div id=&quot;example1&quot;&gt; &lt;/div&gt; &lt;/body&gt;

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_last_7_days_including_today__?
+SELECT * FROM `account`  WHERE DATE(created_at) &gt; (NOW() - INTERVAL 7 DAY) 

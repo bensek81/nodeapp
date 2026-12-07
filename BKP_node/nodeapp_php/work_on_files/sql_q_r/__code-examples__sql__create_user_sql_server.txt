@@ -1,0 +1,3 @@
+__code-examples__sql__create_user_sql_server__?
+/*You can also create a login using the T-SQL command.*/ CREATE LOGIN MyLogin WITH PASSWORD = '123'; 
+-- Creates the login AbolrousHazem with password '340$Uuxwp7Mcxo7Khy'.   CREATE LOGIN username        WITH PASSWORD = 'password';   GO    -- Creates a database user for the login created above.   CREATE USER AbolrousHazem FOR LOGIN AbolrousHazem;   GO   

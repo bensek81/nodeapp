@@ -1,0 +1,13 @@
+494
+
+Tue Oct 12 2021 10:54:24 GMT+0100 (GMT+01:00)
+
+ change sql column from null to not null
+
+ALTER TABLE
+  clients
+ALTER COLUMN
+  phone NVARCHAR(20) NOT NULL;
+ALTER TABLE
+  [ TABLE_NAME ] CHANGE [ COLUMN_NAME ] [ COLUMN_NAME ] [ COLUMN_TYPE ] NOT NULL DEFAULT [ DEFAULT ];
+

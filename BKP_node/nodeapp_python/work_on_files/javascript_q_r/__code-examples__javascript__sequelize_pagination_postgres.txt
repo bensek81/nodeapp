@@ -1,0 +1,2 @@
+__code-examples__javascript__sequelize_pagination_postgres__?
+const limit = 10; const offset = (req.body.page - 1) * limit;  const result = await Posts.findAndCountAll({   offset: offset,   limit: limit,   order: [     ['date', 'ASC']   ] });

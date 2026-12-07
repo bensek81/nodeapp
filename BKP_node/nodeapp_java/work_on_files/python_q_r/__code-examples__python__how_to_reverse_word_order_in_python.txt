@@ -1,0 +1,2 @@
+__code-examples__python__how_to_reverse_word_order_in_python__?
+## initializing the string string = &quot;I am a python programmer&quot; ## splitting the string on space words = string.split() ## reversing the words using reversed() function words = list(reversed(words)) ## joining the words and printing print(&quot; &quot;.join(words))

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__create_a_jquery_function_which_changes_only_a_single_paragraph%E2%80%99s_styling__?
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+$('p button').click(function(){
+  $(this).parent('p').css('backgroundcolor', 'red');
+})
+<p>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  <button>Click here</button>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+</p>
+
+<p>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  <button>Click here</button>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+</p>
+
+<p>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  <button>Click here</button>
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+</p>

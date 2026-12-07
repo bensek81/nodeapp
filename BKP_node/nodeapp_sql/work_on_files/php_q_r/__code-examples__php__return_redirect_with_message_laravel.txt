@@ -1,0 +1,7 @@
+__code-examples__php__return_redirect_with_message_laravel__?
+return Redirect::back()-&gt;withErrors(['msg', 'The Message']);  and inside your view call this  @if($errors-&gt;any()) &lt;h4&gt;{{$errors-&gt;first()}}&lt;/h4&gt; @endif
+return redirect()-&gt;back()-&gt;withInput(); 
+Route::post('user/profile', function () {     // Update the user's profile...      return redirect('dashboard')-&gt;with('status', 'Profile updated!'); });
+//redirct to previous page with message at a specific setion :) return redirect(url()-&gt;previous() .'#comments')-&gt;with('success', 'Data Your Comment has been created successfully');
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', [$user]);
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', ['id' =&gt; 1]);

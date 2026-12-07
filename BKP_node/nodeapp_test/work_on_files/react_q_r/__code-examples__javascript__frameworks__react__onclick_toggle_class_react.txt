@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__onclick_toggle_class_react__?
+import React, { useState } from "react";import "./styles.css";
+
+export default function App() {
+  const [isActive, setActive] = useState("false");
+  const handleToggle = () => {
+    setActive(!isActive);  };
+  return (
+    <div className={isActive ? "app" : null}>      <h1>Hello react</h1>
+      <button onClick={handleToggle}>Toggle class</button>    </div>
+  );
+}

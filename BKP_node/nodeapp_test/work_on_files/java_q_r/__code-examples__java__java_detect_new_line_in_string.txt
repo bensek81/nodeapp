@@ -1,0 +1,2 @@
+__code-examples__java__java_detect_new_line_in_string__?
+String word = &quot;A string \n with a new Line inside&quot; String newline = System.getProperty(&quot;line.separator&quot;); boolean hasNewline = word.contains(newline); if(hasNewLine){ 	System.out.println(&quot;Enter has been pressed&quot;); }

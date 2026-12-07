@@ -1,0 +1,2 @@
+__code-examples__javascript__How_to_pass_a_map_from_controller_to_javascript_function_in__VF_page__?
+public String getButtonNameMap() {   Map&lt;String, Id&gt; buttonNameMap = new Map&lt;String, Id&gt;();   for(LiveChatButton chatButton:[SELECT DeveloperName FROM LiveChatButton WHERE DeveloperName =:buttonNamesSet LIMIT :Limits.getLimitQueryRows() - Limits.getQueryRows()] ) {     buttonNameMap.put(chatButton.DeveloperName,chatButton.Id);     }    return JSON.serialize(buttonNameMap); }

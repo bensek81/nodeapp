@@ -1,0 +1,5 @@
+__code-examples__php__How_do_I_check_if_a_string_contains_a_specific_word_php__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$a = 'How are you?';  if (strpos($a, 'are') !== false) {     echo 'true'; }
+$result = strpos(&quot;haystack&quot;, &quot;needle&quot;);  if ($result != false) {   // text found }
+// this method is new with PHP 8 and above $haystack = &quot;Damn, I wonder if this string contains a comma.&quot;; if (str_contains($haystack, &quot;,&quot;)) { 	echo &quot;There is a comma!!&quot;; }

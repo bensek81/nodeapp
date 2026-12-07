@@ -1,0 +1,2 @@
+__code-examples__php__get_if_bowser_supports_webp_php__?
+if( strpos( $_SERVER['HTTP_ACCEPT'], 'image/webp' ) !== false ) {     // webp is supported! }

@@ -1,0 +1,2 @@
+__code-examples__cpp__generate_random_string_in_c%2B%2B__?
+#include &lt;random&gt; #include &lt;string&gt;  std::string random_string() {      std::string str(&quot;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz&quot;);       std::random_device rd;      std::mt19937 generator(rd());       std::shuffle(str.begin(), str.end(), generator);       return str.substr(0, 32);    // assumes 32 &lt; number of characters in str          } 

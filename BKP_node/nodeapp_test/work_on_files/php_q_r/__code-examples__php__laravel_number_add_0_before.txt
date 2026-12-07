@@ -1,0 +1,2 @@
+__code-examples__php__laravel_number_add_0_before__?
+&lt;?php $num = 4; $num_padded = sprintf(&quot;%02d&quot;, $num); echo $num_padded; // returns 04 ?&gt;

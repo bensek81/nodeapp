@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_declare_variable__?
+WITH myconstants (var1, var2) as (    values (5, 'foo') ) SELECT * FROM somewhere, myconstants WHERE something = var1    OR something_else = var2;

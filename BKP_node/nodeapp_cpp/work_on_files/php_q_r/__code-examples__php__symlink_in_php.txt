@@ -1,0 +1,2 @@
+__code-examples__php__symlink_in_php__?
+&lt;?ph   // Symlink() is a function to create a symbolic link   $target = 'path/to/somefile.extension';   $link = 'File New Link Name';   $test = symlink($target, $link);   if($test) {     echo 'Link created Successfuly.';   }else {     echo 'link creation failed.';   } ?&gt;

@@ -1,0 +1,4 @@
+__code-examples__css__how_to_get_rid_of_button_outline_when_clicked__?
+*:focus {     outline: 0 !important; }
+outline:none;
+&lt;button style=&quot;outline: none;&quot;&gt;&lt;/button&gt;

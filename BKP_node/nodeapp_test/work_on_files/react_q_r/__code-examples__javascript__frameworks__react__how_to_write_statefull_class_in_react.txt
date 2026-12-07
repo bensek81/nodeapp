@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__how_to_write_statefull_class_in_react__?
+import React, {Component} from 'react'
+
+class Pigeons extends Component {
+  constructor() {
+    super()
+    this.state = {
+      pigeons: []
+    }
+  }
+  render() {
+    return (
+      <div>
+        <p>Look at all the pigeons spotted today!</p>
+        <ul>
+          {this.state.pigeons.map(pigeonURL => {
+            return <li><img src={pigeonURL} /></li>
+          })}
+        </ul>
+      </div>
+    )
+  }
+}

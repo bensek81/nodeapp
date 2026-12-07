@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_wp_query_orderby_random__?
+$args = array(     'category_name'  =&gt; 'cat1',     'posts_per_page' =&gt; 5,     'orderby'        =&gt; 'rand', );  $pc = new WP_Query( $args );  

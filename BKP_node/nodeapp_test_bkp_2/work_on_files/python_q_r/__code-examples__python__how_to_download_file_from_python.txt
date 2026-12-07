@@ -1,0 +1,2 @@
+__code-examples__python__how_to_download_file_from_python__?
+import wget  url = &quot;https://www.python.org/static/img/python-logo@2x.png&quot;  wget.download(url, 'c:/users/LikeGeeks/downloads/pythonLogo.png')

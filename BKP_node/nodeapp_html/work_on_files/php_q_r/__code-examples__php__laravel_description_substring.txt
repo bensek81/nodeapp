@@ -1,0 +1,4 @@
+__code-examples__php__laravel_description_substring__?
+{{Str::limit($category-&gt;name, 20)}}  if to end     {{Str::limit($category-&gt;name, 20, $end='.......')}}               or    {{\Illuminate\Support\Str::limit($category-&gt;name, 20)}}            
+use Illuminate\Support\Str;  $padded = Str::of('James')-&gt;padRight(10, '-');  // 'James-----'  $padded = Str::of('James')-&gt;padRight(10);  // 'James     '
+php artisan vendor:publish --provider=&quot;Cviebrock\EloquentSluggable\ServiceProvider&quot;

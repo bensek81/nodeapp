@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_disable_option_by_value__?
+$('#pizza_kind').prop('disabled', false);__code-examples__javascript__frameworks__jquery__jquery_disable_option_by_value__?
+//disable by value
+$("#ddlList option[value='jquery']").attr("disabled","disabled");
+
+//disable by text
+$('#ddlList option:contains("HTML")').attr("disabled","disabled");__code-examples__javascript__frameworks__jquery__jquery_disable_option_by_value__?
+$("select option[value='"+ $variable + "']").attr('disabled', true); 
+__code-examples__javascript__frameworks__jquery__jquery_disable_option_by_value__?
+$("select option:contains('Value b')").attr("disabled","disabled");

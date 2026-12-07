@@ -1,0 +1,2 @@
+__code-examples__sql__sql_developer_search_all_packages_for_text__?
+SELECT name, line, text   FROM all_source  WHERE upper(text) like upper('%&lt;&lt;your_phrase&gt;&gt;%') escape '\'  

@@ -1,0 +1,4 @@
+__code-examples__python__how_to_save_python_list_to_file__?
+import json a = [1,2,3] with open('test.txt', 'w') as f:     f.write(json.dumps(a))  #Now read the file back into a Python list object with open('test.txt', 'r') as f:     a = json.loads(f.read())
+with open('your_file.txt', 'w') as f:     for item in my_list:         f.write(&quot;%s\n&quot; % item) 
+# define list of places places = ['Berlin', 'Cape Town', 'Sydney', 'Moscow']  with open('listfile.txt', 'w') as filehandle:     for listitem in places:         filehandle.write('%s\n' % listitem) 

@@ -1,0 +1,15 @@
+4241
+
+Tue Oct 12 2021 11:00:47 GMT+0100 (GMT+01:00)
+
+ sql server rename database
+
+ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy;
+USE master;
+GO ALTER DATABASE MyTestDatabase
+SET
+  SINGLE_USER WITH ROLLBACK IMMEDIATE GO ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy;
+GO ALTER DATABASE MyTestDatabaseCopy
+SET
+  MULTI_USER GO
+

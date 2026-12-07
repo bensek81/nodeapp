@@ -1,0 +1,2 @@
+__code-examples__cpp__Finding_The_Absolute_Value_Of_An_Integer_in_C%2B%2B__?
+#include &lt;iostream&gt;#include &lt;conio.h&gt;using namespace std;int main (){    int Number;    Number=34;    int absoulteval;    if (Number&lt;0)    absoulteval=-absoulteval;    else     absoulteval=Number;    cout&lt;&lt;&quot;The Absolute value of &quot;&lt;&lt;Number&lt;&lt;&quot; is &quot; absoultevalue:    return 0;}

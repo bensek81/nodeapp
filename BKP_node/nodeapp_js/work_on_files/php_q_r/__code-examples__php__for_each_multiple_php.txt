@@ -1,0 +1,2 @@
+__code-examples__php__for_each_multiple_php__?
+foreach($_POST['an_array'] as $key =&gt; $an_array) { 	$another_array = $_POST['another_array'][$key];   		//do whatevercrap you wanna do }

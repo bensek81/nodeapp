@@ -1,0 +1,3 @@
+__code-examples__shell__install_%40angular%2Fcore__?
+npm i @angular/core
+# if during the generation of a new angular project an error occurs #the dependencies needed might not be installed. #to reinstall them in the already created project:  cd [project-name] npm i @angular/core npm i @angular/platform-browser  npm install tslib

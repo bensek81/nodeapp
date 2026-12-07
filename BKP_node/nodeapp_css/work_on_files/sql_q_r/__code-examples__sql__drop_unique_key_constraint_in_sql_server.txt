@@ -1,0 +1,4 @@
+__code-examples__sql__drop_unique_key_constraint_in_sql_server__?
+SHOW CREATE TABLE [tableName] -- Find the constraintID after CONSTRAINT 'constraintID' ALTER TABLE [tableName] DROP FOREIGN KEY constraintID
+/* To Drop Unique Key Constraint*/ ALTER TABLE Table_Name DROP CONSTRAINT Constraint_Name
+example: alter table DropIndex drop index BookId ;

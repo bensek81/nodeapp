@@ -1,0 +1,2 @@
+__code-examples__java__hql_return_new_object_from_query__?
+return em.createQuery(&quot;select new YourClass(yourTable.yourValue, sum(yourTable.yourValueButSum)) from YourTable yourTable &quot; +                                 &quot;where yourTable.yourValue = :value&quot; +                                 &quot; group by yourTable.yourGroup&quot; +                                 &quot; order by yourTable.yourValue desc&quot;,                         Yourclass.class).setParameter(&quot;value&quot;, value);

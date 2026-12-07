@@ -1,0 +1,3 @@
+__code-examples__python__mongodb_aggregate_count__?
+#return the number of documents whose &quot;field&quot; field has a value of A  query = db.collection.aggregate([{           &quot;$match&quot;: {             &quot;field&quot;: &quot;A&quot;           }         },{           &quot;$count&quot;: &quot;number of occurrences&quot; }])
+db.collection.countDocuments( &lt;query&gt;, &lt;options&gt; )

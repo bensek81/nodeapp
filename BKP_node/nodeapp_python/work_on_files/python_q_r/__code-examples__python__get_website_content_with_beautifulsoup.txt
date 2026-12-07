@@ -1,0 +1,2 @@
+__code-examples__python__get_website_content_with_beautifulsoup__?
+from bs4 import BeautifulSoup import requests      URL = 'https://google.com/' content = requests.get(URL) soup = BeautifulSoup(content.text, 'html.parser')  print(soup.text)  #This code will print the website content of google #You can change the website by editing the URL inside the variable named 'URL'

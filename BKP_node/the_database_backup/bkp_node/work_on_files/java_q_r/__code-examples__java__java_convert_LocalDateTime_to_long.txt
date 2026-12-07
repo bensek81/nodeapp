@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_LocalDateTime_to_long__?
+    public long createTimestamp() {         ZoneId zoneId = ZoneId.systemDefault();         return LocalDateTime.now().atZone(zoneId).toEpochSecond();     }

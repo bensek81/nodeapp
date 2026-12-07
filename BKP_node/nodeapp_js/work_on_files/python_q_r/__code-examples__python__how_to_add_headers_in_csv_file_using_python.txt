@@ -1,0 +1,2 @@
+__code-examples__python__how_to_add_headers_in_csv_file_using_python__?
+import csv  f = open(&quot;fruits.csv&quot;, &quot;w&quot;) writer = csv.DictWriter(     f, fieldnames=[&quot;fruit&quot;, &quot;count&quot;]) writer.writeheader() f.close() Outputfruits.csvfruit,count 

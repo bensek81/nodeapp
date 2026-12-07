@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__how_to_bound_a_state_variable_to_a_field_react_final_form__?
+ <Form
+      onSubmit={onSubmit}
+      initialValues={{ field1: "2019-02-02" }}
+      render={({ handleSubmit, form, submitting, pristine, values }) => (
+        <form onSubmit={handleSubmit}>
+          <div>
+            <label>Feild One</label>
+            <Field name="field1" component="input" type="date" />
+          </div>
+          .
+          .
+          .

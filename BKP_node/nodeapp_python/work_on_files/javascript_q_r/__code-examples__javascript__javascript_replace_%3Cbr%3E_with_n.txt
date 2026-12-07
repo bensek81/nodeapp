@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_replace_%3Cbr%3E_with_n__?
+var str = $(&quot;#mydiv&quot;).html(); var regex = /&lt;br\s*[\/]?&gt;/gi; $(&quot;#mydiv&quot;).html(str.replace(regex, &quot;\n&quot;));

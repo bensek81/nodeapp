@@ -1,0 +1,2 @@
+__code-examples__html__play_gif_on_hover_css__?
+&lt;!-- HTML --&gt; &lt;img class=&quot;static&quot; src=&quot;https://lh4.googleusercontent.com/-gZiu96oTuu4/Uag5oWLQHfI/AAAAAAAABSE/pl1W8n91hH0/w140-h165-no/Homer-Static.png&quot;&gt;  &lt;img class=&quot;active&quot; src=&quot;https://lh4.googleusercontent.com/i1RprwcvxhbN2TAMunNxS4RiNVT0DvlD9FNQCvPFuJ0=w140-h165-no&quot;&gt;  &lt;!-- CSS --&gt; &lt;style&gt;   .static {     position: absolute;     background: white;   }    .static:hover {     opacity: 0;   } &lt;/style&gt;

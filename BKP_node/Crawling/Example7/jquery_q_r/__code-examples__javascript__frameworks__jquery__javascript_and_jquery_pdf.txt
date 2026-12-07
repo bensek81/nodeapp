@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__javascript_and_jquery_pdf__?
+$("#data_table_example")
+	.DataTable({
+		dom: 'Bfrtip',						
+        buttons: [
+        	'pageLength', 'copy', 'csv', 'excel', 'pdf', 'print'
+        ]
+	});

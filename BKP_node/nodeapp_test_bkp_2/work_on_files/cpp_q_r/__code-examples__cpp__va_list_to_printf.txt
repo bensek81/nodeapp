@@ -1,0 +1,2 @@
+__code-examples__cpp__va_list_to_printf__?
+/* vprintf example */ #include &lt;stdio.h&gt; #include &lt;stdarg.h&gt;  void WriteFormatted ( const char * format, ... ) {   va_list args;   va_start (args, format);   vprintf (format, args);   va_end (args); }  int main () {    WriteFormatted (&quot;Call with %d variable argument.\n&quot;,1);    WriteFormatted (&quot;Call with %d variable %s.\n&quot;,2,&quot;arguments&quot;);     return 0; }

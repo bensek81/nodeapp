@@ -1,0 +1,2 @@
+__code-examples__css__divi-reverse-column-order-for-mobile__?
+ @media screen and (max-width: 768px) {  /* Add this class in row */ .ReverseEnableRow{ 		display: flex;     flex-direction: column-reverse; 	}    /* Add some space */ 	.ReverseEnableRow&gt;.et_pb_column:first-child {     margin-top: 28px; }   	 }

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_value_and_key_in_a_for_of_loop_in_js__?
+const test = {a: 1, b: 2, c: 3};  for (const [key, value] of Object.entries(test)) {   console.log(key, value); }

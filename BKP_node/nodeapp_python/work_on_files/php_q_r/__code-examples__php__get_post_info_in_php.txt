@@ -1,0 +1,2 @@
+__code-examples__php__get_post_info_in_php__?
+$data = json_decode(file_get_contents('php://input'), true);  // you have all in an array

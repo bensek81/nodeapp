@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__jquery__detecting_screen_width_in_jquery__?
+var windowsize = $(window).width();
+
+$(window).resize(function() {
+  var windowsize = $(window).width();
+});
+
+if (windowsize > 440) {
+  //if the window is greater than 440px wide then turn on jScrollPane..
+    $('#pane1').jScrollPane({
+       scrollbarWidth:15, 
+       scrollbarMargin:52
+    });
+}
+__code-examples__javascript__frameworks__jquery__detecting_screen_width_in_jquery__?
+var windowsize = $(window).width();
+
+$(window).resize(function() {
+  var windowsize = $(window).width();
+});
+
+if (windowsize > 440) {
+  //if the window is greater than 440px wide then turn on jScrollPane..
+    $('#pane1').jScrollPane({
+       scrollbarWidth:15, 
+       scrollbarMargin:52
+    });
+}

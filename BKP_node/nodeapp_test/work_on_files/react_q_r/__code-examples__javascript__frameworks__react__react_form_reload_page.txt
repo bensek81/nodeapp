@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_form_reload_page__?
+afterSubmission(event) {
+    event.preventDefault();
+    let name = this.state.itemName;
+    this.setState ({
+        storedItemName:this.state.itemName
+    }, function() {
+        alert(this.state.storedItemName); // Shows the right value!
+    }
+}

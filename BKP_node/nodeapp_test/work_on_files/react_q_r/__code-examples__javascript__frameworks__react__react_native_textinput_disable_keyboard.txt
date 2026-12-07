@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__react__react_native_textinput_disable_keyboard__?
+<TextInput editable={false} selectTextOnFocus={false} />__code-examples__javascript__frameworks__react__react_native_textinput_disable_keyboard__?
+<TouchableWithoutFeedback onPress={Keyboard.dismiss} >
+    <TextInput />
+</TouchableWithoutFeedback>__code-examples__javascript__frameworks__react__react_native_textinput_disable_keyboard__?
+<TextInput editable={false} />
+__code-examples__javascript__frameworks__react__react_native_textinput_disable_keyboard__?
+            // Step 1: Get Keyboard, TouchableWithoutFeedback from ‘react-native’;
+            import { View, TextInput, StyleSheet, Keyboard,  TouchableWithoutFeedback } from 'react-native';
+
+            // Step 2: Create an arrow function to write dismiss keyboard code
+            const DismissKeyboard = ({ children }) => (
+                <TouchableWithoutFeedback onPress={() => Keyboard.dismiss()}>
+                    {children}
+                </TouchableWithoutFeedback>
+                );
+
+            // Step 3: Wrap all TextInput inside <DismissKeyboard> </DismissKeyboard>
+            //Example
+            <DismissKeyboard>
+                <View style={styles.container}>
+                    <TextInput style={styles.input} placeholder="email" />
+                    <TextInput style={styles.input} placeholder="password" />
+                </View>
+            </DismissKeyboard>

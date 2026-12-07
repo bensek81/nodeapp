@@ -1,0 +1,5 @@
+__code-examples__javascript__for_each_loop_class_jquery__?
+$('.testimonial').each(function(i, obj) {     //test }); 
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); }); 
+var slides = document.getElementsByClassName(&quot;slide&quot;); for (var i = 0; i &lt; slides.length; i++) {    Distribute(slides.item(i)); }
+$('.testimonial').each(function(){     //if statement here      // use $(this) to reference the current div in the loop     //you can try something like...     if(condition){     }  });

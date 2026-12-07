@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_unnest_a_nested_list__?
+# Basic syntax: unnested_list = list(chain(*nested_list)) # Where chain comes from the itertools package and is useful for  #	unnesting any iterables  # Example usage: from itertools import chain nested_list = [[1,2], [3,4]] my_unnested_list = list(chain(*nested_list)) print(my_unnested_list) --&gt; [1, 2, 3, 4]

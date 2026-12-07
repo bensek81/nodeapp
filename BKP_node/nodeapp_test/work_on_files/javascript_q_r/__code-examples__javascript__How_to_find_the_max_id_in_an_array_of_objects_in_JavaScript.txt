@@ -1,0 +1,3 @@
+__code-examples__javascript__How_to_find_the_max_id_in_an_array_of_objects_in_JavaScript__?
+const shots = [   {id: 1, amount: 2},   {id: 2, amount: 4},   {id: 3, amount: 52},   {id: 4, amount: 36},   {id: 5, amount: 13},   {id: 6, amount: 33} ];  shots.reduce((acc, shot) =&gt; acc = acc &gt; shot.amount ? acc : shot.amount, 0); 
+Math.max(...arr.map({ value } =&gt; value));

@@ -1,0 +1,3 @@
+__code-examples__cpp__count_digits_c%2B%2B__?
+template &lt;class T&gt; T countDigits(T number) { 	return T(log10(number) + 1); } //If the number is very large, use string
+int iNums = 12345; int iNumsSize = 5; for (int i=iNumsSize-1; i&gt;=0; i--) {     int y = pow(10, i);     int z = iNums/y;     int x2 = iNums / (y * 10);     printf(&quot;%d-&quot;,z - x2*10 ); }

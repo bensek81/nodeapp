@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_assert__?
+static_assert(true); // if condition is false, then assert go boom this is false and stops the code
+assert(std::is_same_v&lt;int, int&gt;); // error: assert does not take two arguments assert((std::is_same_v&lt;int, int&gt;)); // OK: one argument static_assert(std::is_same_v&lt;int, int&gt;); // OK: not a macro std::complex&lt;double&gt; c; assert(c == std::complex&lt;double&gt;{0, 0}); // error assert((c == std::complex&lt;double&gt;{0, 0})); // OK
+static_assert(sizeof(long) == 8, &quot;long must be 8 bytes&quot;); static_assert(sizeof(int) == 4, &quot;int must be 4 bytes&quot;);   int main() { 	return 0; } 

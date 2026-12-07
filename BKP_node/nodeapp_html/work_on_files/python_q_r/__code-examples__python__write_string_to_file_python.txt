@@ -1,0 +1,4 @@
+__code-examples__python__write_string_to_file_python__?
+price = 33.3 with open(&quot;Output.txt&quot;, &quot;w&quot;) as text_file:     text_file.write(&quot;Purchase Amount: %s price %f&quot; % (TotalAmount, price)) 
+price = 33.3 with open(&quot;Output.txt&quot;, &quot;w&quot;) as text_file:     text_file.write(&quot;Purchase Amount: %s price %f&quot; % (TotalAmount, price))
+&gt;&gt;&gt; with open('workfile') as f: ...     read_data = f.read()  &gt;&gt;&gt; # We can check that the file has been automatically closed. &gt;&gt;&gt; f.closed True 

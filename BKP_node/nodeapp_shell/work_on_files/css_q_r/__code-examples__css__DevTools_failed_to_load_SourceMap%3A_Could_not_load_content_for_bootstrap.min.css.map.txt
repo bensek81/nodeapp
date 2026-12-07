@@ -1,0 +1,3 @@
+__code-examples__css__DevTools_failed_to_load_SourceMap%3A_Could_not_load_content_for_bootstrap.min.css.map__?
+Delete /*# sourceMappingURL=bootstrap.min.css.map */ in css/bootstrap.min.css and delete /*# sourceMappingURL=bootstrap.css.map */ in css/bootstrap.css  It is working for me. I hope it will work for you also. Namaste _/\_
+You need to go into Dev Tools settings and you need to unckeck  &quot;Enable JavaScript source maps&quot; &quot;Enable CSS source maps&quot;

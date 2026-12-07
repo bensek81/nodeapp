@@ -1,0 +1,3 @@
+__code-examples__cpp__convert_hex_to_decimal_arduino__?
+ #include &lt;stdlib.h&gt;  long strtol (const char *__nptr, char **__endptr, int __base) 
+long decimal_answer = strtol(&quot;0005607947&quot;, NULL, 16); 

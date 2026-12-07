@@ -1,0 +1,2 @@
+__code-examples__sql__convert_rows_to_string_sql_server__?
+Select CountryName from Application.Countries  &nbsp; Declare @val Varchar(MAX);  Select @val = COALESCE(@val + ', ' + CountryName, CountryName)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;From Application.Countries Select @val; 

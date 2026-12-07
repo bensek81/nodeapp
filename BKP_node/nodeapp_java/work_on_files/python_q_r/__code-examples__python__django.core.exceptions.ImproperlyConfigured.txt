@@ -1,0 +1,2 @@
+__code-examples__python__django.core.exceptions.ImproperlyConfigured__?
+import os import django  os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'appname.settings') django.setup()  # all imports must go below here

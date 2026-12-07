@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_timestamp_in_laravel_migration__?
+$table-&gt;timestamp('created_at')-&gt;default(DB::raw('CURRENT_TIMESTAMP'));

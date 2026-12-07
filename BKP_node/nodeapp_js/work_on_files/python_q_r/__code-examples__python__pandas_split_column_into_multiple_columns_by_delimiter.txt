@@ -1,0 +1,4 @@
+__code-examples__python__pandas_split_column_into_multiple_columns_by_delimiter__?
+df[['A', 'B']] = df['AB'].str.split(' ', 1, expand=True) 
+d = [pd.DataFrame(df[col].tolist()).add_prefix(col) for col in df.columns] df = pd.concat(d, axis=1)     id0  id1   id2  value0  value1  value2 0   10   10   NaN   apple  orange    None 1   15   67   NaN  banana  orange    None 2   12   34  45.0   apple  banana  orange
+df.Name.str.split(expand=True,) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp; 1 0&nbsp;&nbsp; Steve&nbsp;&nbsp; Smith 1&nbsp;&nbsp; Joe Nadal 2&nbsp;&nbsp; Roger&nbsp;&nbsp; Federer 

@@ -1,0 +1,4 @@
+__code-examples__java__go_to_activity_android__?
+Intent intent = new Intent(this, DisplayMessageActivity.class);         intent.putExtra(key:,value:);         startActivity(intent);
+//going to another activity while ending the  //previous one so that users cannot go back btListe = (ImageButton)findViewById(R.id.Button_Liste);     btListe.setOnClickListener(new OnClickListener()     {    public void onClick(View v)         {             intent = new Intent(main.this, ListViewImage.class);             startActivity(intent);             finish();         }     });
+OnClickListener onClickListener = new OnClickListener() {     @Override     public void onClick(View v) {         startActivity(new Intent(action));     } };  Button button = (Button) findViewById(id); button.setOnClickListener(onClickListener);

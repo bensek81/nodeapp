@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__get_select_option_count_using_jquery__?
+$(document).ready(function(){
+   console.log($('#input1 option').size());
+   console.log($('#input1 option').length);
+});
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<select data-attr="dropdown" id="input1">
+   <option value="Male" id="Male">Male</option>
+   <option value="Female" id="Female">Female</option>
+</select>__code-examples__javascript__frameworks__jquery__get_select_option_count_using_jquery__?
+var count = $("#mySelect :selected").length;

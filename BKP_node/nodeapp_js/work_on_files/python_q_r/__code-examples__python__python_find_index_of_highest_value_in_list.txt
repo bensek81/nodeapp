@@ -1,0 +1,4 @@
+__code-examples__python__python_find_index_of_highest_value_in_list__?
+numbers = [5, 4, 7, 3, 9, 1, 2] biggest_number = max(numbers) print(numbers.index(biggest_number))
+result = numpy.where(arr == numpy.amax(arr))
+numbers = 1,3,11,42,12,4001 highestnumber = -999 for i in numbers:   if i &gt; highestnumber:     highestnumber = i print(numbers.index(highestnumber))

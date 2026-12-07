@@ -1,0 +1,2 @@
+__code-examples__javascript__change_list_of_objects_to_list_js__?
+var inputArray = [{   value: 1 }, {   value: 2 }];  var normalizedArray = inputArray.map((obj) =&gt; {   return obj.value; });  console.log(normalizedArray.join(&quot;,&quot;))

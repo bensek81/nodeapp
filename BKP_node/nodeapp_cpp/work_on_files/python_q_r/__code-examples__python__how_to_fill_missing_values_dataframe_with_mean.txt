@@ -1,0 +1,2 @@
+__code-examples__python__how_to_fill_missing_values_dataframe_with_mean__?
+sub2['income'].fillna((sub2['income'].mean()), inplace=True)

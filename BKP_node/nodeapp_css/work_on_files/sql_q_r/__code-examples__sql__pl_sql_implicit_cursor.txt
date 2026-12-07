@@ -1,0 +1,2 @@
+__code-examples__sql__pl_sql_implicit_cursor__?
+  FOR b IN (SELECT *                FROM sometable)   LOOP     &lt;&lt;do something   b.somevalue&gt;&gt;   END LOOP;

@@ -1,0 +1,2 @@
+__code-examples__shell__bash_use_cat_in_sed_command__?
+# Basic syntax: sed 's/&lt;search_text&gt;/'&quot;`cat replacement.txt`&quot;'/' your_file # Where: #	- The replacement.txt file contains a single line that will be used #		to replace the search_text, where found in your_file.  # Note, this isn't very useful unless combined with other functions like #		find exec, e.g.: find *.txt -exec sed -i 's/search_text/'&quot;`cat replacement.txt`&quot;'/' {} \;

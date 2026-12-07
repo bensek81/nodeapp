@@ -1,0 +1,2 @@
+__code-examples__sql__psql_datetime_grather_than__?
+SELECT * FROM table WHERE update_date &gt;= '2013-05-03'::date AND update_date &lt; ('2013-05-03'::date + '1 day'::interval);

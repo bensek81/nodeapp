@@ -1,0 +1,2 @@
+__code-examples__python__python_saveAsTextFile__?
+samples = sc.parallelize([     (&quot;abonsanto@fakemail.com&quot;, &quot;Alberto&quot;, &quot;Bonsanto&quot;),     (&quot;mbonsanto@fakemail.com&quot;, &quot;Miguel&quot;, &quot;Bonsanto&quot;),     (&quot;stranger@fakemail.com&quot;, &quot;Stranger&quot;, &quot;Weirdo&quot;),     (&quot;dbonsanto@fakemail.com&quot;, &quot;Dakota&quot;, &quot;Bonsanto&quot;) ])  print samples.collect()  samples.saveAsTextFile(&quot;folder/here.txt&quot;) read_rdd = sc.textFile(&quot;folder/here.txt&quot;)  read_rdd.collect()

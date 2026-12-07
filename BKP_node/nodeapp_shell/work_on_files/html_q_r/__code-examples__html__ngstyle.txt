@@ -1,0 +1,6 @@
+__code-examples__html__ngstyle__?
+&lt;div [ngStyle]=&quot;{'background-color':person.country === 'UK' ? 'green' : 'red' }&quot;&gt;&lt;/&lt;div&gt;
+&lt;div [ngStyle]=&quot;{'background-color':'green'}&quot;&gt;&lt;/&lt;div&gt;
+&lt;some-element [ngStyle]=&quot;{'font-style': styleExp}&quot;&gt;...&lt;/some-element&gt;
+[ngStyle]=&quot;{'background-image': 'url(' + data.headerImage + ')'}&quot;
+               content_copy              &lt;some-element [ngStyle]=&quot;{'max-width.px': widthExp}&quot;&gt;...&lt;/some-element&gt;     

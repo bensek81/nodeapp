@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_today_minus_1_day__?
+ var d = new Date();  d.setDate(d.getDate()-1); 
+var myCurrentDate=new Date();  var myPastDate=new Date(myCurrentDate);      myPastDate.setDate(myPastDate.getDate() - 8);//myPastDate is now 8 days in the past
+use moment.js

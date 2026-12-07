@@ -1,0 +1,3 @@
+__code-examples__python__save_machine_learning_model__?
+# fit the model model.fit(X_train, y_train)  # save the model import pickle pickle.dump(model, open(&quot;model.pkl&quot;, &quot;wb&quot;))  # load the model model = pickle.load(open(&quot;model.pkl&quot;, &quot;rb&quot;))  # use model to predict y_pred = model.predict(X_input)
+model.fit(X_train, Y_train) # save the model to disk filename = 'finalized_model.sav' pickle.dump(model, open(filename, 'wb'))   # load the model from disk loaded_model = pickle.load(open(filename, 'rb')) result = loaded_model.score(X_test, Y_test)

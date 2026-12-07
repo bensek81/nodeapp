@@ -1,0 +1,3 @@
+__code-examples__python__or_condition_in_pandas__?
+df2 = df[(df.a != -1) | (df.b != -1)]
+df1 = df[(df.a != -1) &amp; (df.b != -1)]

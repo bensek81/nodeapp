@@ -1,0 +1,3 @@
+__code-examples__javascript__remove_accesnt_and_simbols_and_paranthesis_from_text_js__?
+//Normalize diacritics characters from originalText var originalText = &quot;&eacute;&agrave;&ccedil;&egrave;&ntilde;&quot; var result = originalText.normalize('NFD').replace(/[\u0300-\u036f]/g, &quot;&quot;) console.log(result)
+var originalText = &quot;&eacute;&agrave;&ccedil;&egrave;&ntilde;&quot; var result = originalText.normalize('NFD').replace(/[\u0300-\u036f]/g, &quot;&quot;) console.log(result)

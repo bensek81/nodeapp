@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__get_response_from_form_jquery__?
+$('#myForm')
+    .ajaxForm({
+        url : 'myscript.php', // or whatever
+        dataType : 'json',
+        success : function (response) {
+            alert("The server says: " + response);
+        }
+    })
+;
+__code-examples__javascript__frameworks__jquery__get_response_from_form_jquery__?
+$('#form').submit(function(){
+    $.ajax({
+      url: $('#form').attr('action'),
+      type: 'POST',
+      data : $('#form').serialize(),
+      success: function(){
+        console.log('form submitted.');
+      }
+    });
+    return false;
+});

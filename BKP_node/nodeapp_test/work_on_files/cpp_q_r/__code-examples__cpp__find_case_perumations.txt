@@ -1,0 +1,2 @@
+__code-examples__cpp__find_case_perumations__?
+void change_case(char &amp;c){     if(c &gt;= 'A' and c &lt;= 'Z')         c += 32;     else if(c &gt;= 'a' and c &lt;= 'z')         c -= 32; }  void find_case_permutations(string s, vector&lt;string&gt; &amp;res, size_t index){     res.push_back(s);     for(size_t i = index; i &lt; s.size(); ++i){         string s1 = s;         if(s1[i] &gt;= 'A') change_case(s1[i]);         else continue;         find_case_permutations(s1, res, i+1);     } }  find_case_permutations(&quot;ab7c&quot;, res, 0);

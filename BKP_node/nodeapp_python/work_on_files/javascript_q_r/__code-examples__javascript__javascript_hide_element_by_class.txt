@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_hide_element_by_class__?
+document.getElementsByClassName('class_name')[0].style.visibility='hidden';
+document.getElementsByClassName('className')[0].style.visibility='hidden';
+for (let el of document.querySelectorAll('.appBanner')) el.style.visibility = 'hidden'; 

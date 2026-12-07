@@ -1,0 +1,7 @@
+__code-examples__cpp__ue4_log__?
+UE_LOG(LogTemp, Warning, TEXT(&quot;Some warning message&quot;) ); 
+UE_LOG(LogTemp, Warning, TEXT(&quot;Current values are: vector %s, float %f, and integer %d&quot;), *YourVector.ToString(), YourFloat, YourInteger);
+UE_LOG(LogTemp, Warning, TEXT(&quot;The float value is: %f&quot;), YourFloat);
+UE_LOG(LogTemp, Warning, TEXT(&quot;The Actor's name is %s&quot;), *YourActor-&gt;GetName());
+UE_LOG(LogTemp, Warning, TEXT(&quot;The vector value is: %s&quot;), *YourVector.ToString());
+UE_LOG(LogTemp, Warning, TEXT(&quot;The integer value is: %d&quot;), YourInteger);

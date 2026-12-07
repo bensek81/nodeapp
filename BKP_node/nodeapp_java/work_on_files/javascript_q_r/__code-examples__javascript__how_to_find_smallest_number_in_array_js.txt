@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_find_smallest_number_in_array_js__?
+const arr = [14, 58, 20, 77, 66, 82, 42, 67, 42, 4] const min = Math.min(...arr) console.log(min)
+function sumTwoSmallestNumbers(numbers) {     numbers = numbers.sort((a, b) =&gt; {     return a - b; }); };  //this will turn the numbers list into the 2 lowest numbers
+Array.min = function( array ){     return Math.min.apply( Math, array ); }; 

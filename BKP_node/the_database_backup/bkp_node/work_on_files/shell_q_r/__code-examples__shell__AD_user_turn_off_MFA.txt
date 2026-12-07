@@ -1,0 +1,2 @@
+__code-examples__shell__AD_user_turn_off_MFA__?
+Set-MsolUser -UserPrincipalName user@domain.com -StrongAuthenticationRequirements @() 

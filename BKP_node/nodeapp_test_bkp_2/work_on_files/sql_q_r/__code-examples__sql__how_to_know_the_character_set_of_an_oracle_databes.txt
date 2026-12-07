@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_know_the_character_set_of_an_oracle_databes__?
+SELECT * FROM nls_database_parameters WHERE PARAMETER = 'NLS_CHARACTERSET'; SELECT * FROM v$nls_parameters WHERE PARAMETER = 'NLS_CHARACTERSET'; -- NLS_CHARACTERSET for VARCHAR2, NLS_NCHAR_CHARACTERSET for NVARCHAR2 SELECT * FROM database_properties WHERE PROPERTY_NAME     IN ('NLS_CHARACTERSET', 'NLS_NCHAR_CHARACTERSET');
+select * from database_properties where PROPERTY_NAME in ('NLS_CHARACTERSET', 'NLS_NCHAR_CHARACTERSET')&nbsp;

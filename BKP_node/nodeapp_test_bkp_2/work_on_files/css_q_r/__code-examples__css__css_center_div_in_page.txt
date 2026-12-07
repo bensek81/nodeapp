@@ -1,0 +1,6 @@
+__code-examples__css__css_center_div_in_page__?
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%);   }
+#container {     width: 400px;     margin-left: auto;     margin-right: auto; } 
+/* To center text, you need to use text-align. */  .centerText {   text-align: center; /* This puts the text into the center of the    screen. */ }  /* There are also other things that you can use in text-align: left, right, and justify. Left and right make the test align to the right or left of the screen, while justify makes the text align both sides by spreading out spaces between some words and squishing others. */
+.class { 	text-align: center; }
+div.InSkinAlignCenter { margin: 0 auto; } 

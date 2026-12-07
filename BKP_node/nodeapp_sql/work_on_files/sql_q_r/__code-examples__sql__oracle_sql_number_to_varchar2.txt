@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_number_to_varchar2__?
+-- Number to Varchar2 DECLARE     myString VARCHAR2(10);     myNumber NUMBER := 100.56; BEGIN     myString := to_char(myNumber);     DBMS_OUTPUT.PUT_LINE(myString);     -- 100,56 END;

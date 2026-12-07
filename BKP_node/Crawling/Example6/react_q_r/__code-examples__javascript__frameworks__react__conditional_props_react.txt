@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__conditional_props_react__?
+render() {
+  return (
+    <a className="navbar-brand" {... url ? {href: url} : {}}>Logo</a>
+  )
+}__code-examples__javascript__frameworks__react__conditional_props_react__?
+// single prop
+propName={ condition ? something : somethingElse }
+propName={ condition && something }
+// multiple props
+{ ...( condition ? { ...setOfProps } : { ...setOfOtherProps })}
+{ ...( condition && { ...setOfProps })}

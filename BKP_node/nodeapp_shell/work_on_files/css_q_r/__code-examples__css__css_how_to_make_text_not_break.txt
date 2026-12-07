@@ -1,0 +1,2 @@
+__code-examples__css__css_how_to_make_text_not_break__?
+/* If you don't know why your line is breaking or you just want to make sure this doesn't happen, add the CSS bellow: */ white-space: nowrap;  /* Example: */ /* HTML: */ &lt;p&gt;This is a paragraph&lt;p&gt; /* CSS: */ p { white-space: nowrap; }

@@ -1,0 +1,5 @@
+__code-examples__php__php_const__?
+&lt;?php     define('CONSTANT', 'Hello world !');     const CONSTANT = 'Hello world !';     const NEW_CONSTANT = CONSTANT.' And beyond...';     const ANIMALS = array('dog', 'cat', 'ant');     define('ANIMALS', array('dog', 'cat', 'ant')); ?&gt;
+&lt;?php  define(&quot;GREETING&quot;, &quot;Constant value &quot;); echo GREETING; ?&gt;  
+&lt;?php define(&quot;PI&quot;,3.14); echo PI; echo constant(&quot;PI&quot;); ?&gt;
+class Human {   const TYPE_MALE = 'm';   const TYPE_FEMALE = 'f';   const TYPE_UNKNOWN = 'u'; // When user didn't select his gender      ............. }

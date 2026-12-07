@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_native_store_sensitive_data_in_redux__?
+import { createKeychainStorage } from 'redux-persist-keychain-storage'; 
+const keychainStorage = createKeychainStorage(); 
+const persistConfig = { 
+// Keychain expects a reverse domain name qualifier (app bundle ID) style key  keyPrefix: 'com.myapp.persist.',  storage: keychainStorage,}; 
+  const mainReducer = combineReducers({
+  token: persistReducer({ ...persistConfig,key: 'token' }),
+  }
+ );__code-examples__javascript__frameworks__react__react_native_store_sensitive_data_in_redux__?
+$ yarn add redux-persist-keychain-storage react-native-keychain@^4.0.5

@@ -1,0 +1,2 @@
+__code-examples__java__change_font_size_java_swing__?
+// make sure the new size is a float, not an int (add f at the end of the number) label.setFont(label.getFont().deriveFont(newSize));

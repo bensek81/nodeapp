@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__minimum_flatlist_size_react_native__?
+// Try adding flexGrow: 0 to your FlatList style
+<FlatList
+	data={yourData}
+    renderItem={({item})=><YourItem/>}
+    style={{flexGrow:0}}
+/>

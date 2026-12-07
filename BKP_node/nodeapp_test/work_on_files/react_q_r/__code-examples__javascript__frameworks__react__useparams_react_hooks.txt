@@ -1,0 +1,69 @@
+__code-examples__javascript__frameworks__react__useparams_react_hooks__?
+import React from "react";
+import ReactDOM from "react-dom";
+import {
+  BrowserRouter as Router,
+  Switch,
+  Route,
+  useParams
+} from "react-router-dom";
+
+function BlogPost() {
+  let { slug } = useParams();
+  return <div>Now showing post {slug}</div>;
+}
+
+ReactDOM.render(
+  <Router>
+    <Switch>
+      <Route exact path="/">
+        <HomePage />
+      </Route>
+      <Route path="/blog/:slug">
+        <BlogPost />
+      </Route>
+    </Switch>
+  </Router>,
+  node
+);
+__code-examples__javascript__frameworks__react__useparams_react_hooks__?
+In react-router-dom version 6 
+useHistory() is replaced by useNavigate() ;
+
+import {useNavigate} from 'react-router-dom';
+const navigate = useNavigate();
+navigate('/home')__code-examples__javascript__frameworks__react__useparams_react_hooks__?
+import React from "react";
+import ReactDOM from "react-dom";
+import {
+  BrowserRouter as Router,
+  Switch,
+  Route,
+  useParams
+} from "react-router-dom";
+
+function BlogPost() {
+  let { slug } = useParams();
+  return <div>Now showing post {slug}</div>;
+}
+
+ReactDOM.render(
+  <Router>
+    <Switch>
+      <Route exact path="/">
+        <HomePage />
+      </Route>
+      <Route path="/blog/:slug">
+        <BlogPost />
+      </Route>
+    </Switch>
+  </Router>,
+  node
+);
+__code-examples__javascript__frameworks__react__useparams_react_hooks__?
+In react-router-dom version 6 
+useHistory() is replaced by useNavigate() ;
+
+import {useNavigate} from 'react-router-dom';
+const navigate = useNavigate();
+navigate('/home')

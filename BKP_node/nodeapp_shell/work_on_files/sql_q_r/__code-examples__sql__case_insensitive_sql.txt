@@ -1,0 +1,2 @@
+__code-examples__sql__case_insensitive_sql__?
+-- find everyone with  first_name contains d case insensitive manner Make everthing either lower or upper case  SELECT FIRST_NAME , LAST_NAME  FROM EMPLOYEES  WHERE LOWER(FIRST_NAME) LIKE '%d%' ; 

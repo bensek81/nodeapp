@@ -1,0 +1,4 @@
+__code-examples__php__laravel_add_attribute_to_model__?
+//The problem is caused by the fact that the Model's toArray() method ignores any accessors which do not directly relate to a column in the underlying table.  //As Taylor Otwell mentioned here, &quot;This is intentional and for performance reasons.&quot; However there is an easy way to achieve this:  class EventSession extends Eloquent {      protected $table = 'sessions';     protected $appends = array('availability');      public function getAvailabilityAttribute()     {         return $this-&gt;calculateAvailability();       } } // ||| ||| ||| SOURCE HERE // vvv vvv vvv click here for ...
+$user = User::find(1);  // add occupation to user instance $user-&gt;setAttribute('occupation', 'Web Developer');
+     public function getAvailabilityAttribute()     {         return $this-&gt;calculateAvailability();       }

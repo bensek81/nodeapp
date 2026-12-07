@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__node_google_client_api_to_get_user_profile_with_already_fetched_token__?
+var google = require('googleapis').google;
+var OAuth2 = google.auth.OAuth2;
+var oauth2Client = new OAuth2();
+oauth2Client.setCredentials({access_token: 'ACCESS TOKEN HERE'});
+var oauth2 = google.oauth2({
+  auth: oauth2Client,
+  version: 'v2'
+});
+oauth2.userinfo.get(
+  function(err, res) {
+    if (err) {
+       console.log(err);
+    } else {
+       console.log(res);
+    }
+});

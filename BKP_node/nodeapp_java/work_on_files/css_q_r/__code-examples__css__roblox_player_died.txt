@@ -1,0 +1,2 @@
+__code-examples__css__roblox_player_died__?
+game:GetService('Players').PlayerAdded:Connect(function(player) 	player.CharacterAdded:Connect(function(character) 		character:WaitForChild(&quot;Humanoid&quot;).Died:Connect(function() 			print(player.Name .. &quot; has died!&quot;) 		end) 	end) end) 

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__express__adding_session_to_express__?
+app.use(session({
+  secret: 'keyboard cat',
+  resave: false,
+  saveUninitialized: true,
+  cookie: { secure: true, maxAge: 60000 }
+}))

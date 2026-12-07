@@ -1,0 +1,8 @@
+__code-examples__shell__add_ssh_key_to_github__?
+$ ls -al ~/.ssh # Lists the files in your .ssh directory, if they exist
+$ ssh-keygen -t rsa -b 4096 -C &quot;your_email@example.com&quot;
+### ADD SSH key to Github  ###  # Check if you have a key? ssh-add -l  # If not? then follow steps to generate key ssh-keygen -t rsa -b 4096 -C your__gmail  # Now for copy the key use xclip tool or just goto file and copy sudo apt install xclip xclip -sel clip &lt; ~/.ssh/id_rsa.pub  # Now goto github.com and goto settings  # select  SSH and GPG keys # New SSH key # Enter &quot;your__choice__name&quot; in title field... # Paste your public key into the Key field # Click Add SSH key  DONE!!!     
+&gt; Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]
+ssh-keygen -t ed25519 -C &quot;your_email@example.com&quot;
+&gt; Generating public/private rsa key pair.
+&gt; Enter passphrase (empty for no passphrase): [Type a passphrase] &gt; Enter same passphrase again: [Type passphrase again]

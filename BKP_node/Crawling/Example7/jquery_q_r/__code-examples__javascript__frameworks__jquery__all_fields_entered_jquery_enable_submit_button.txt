@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__all_fields_entered_jquery_enable_submit_button__?
+//jQuery 1.6+ use:
+$("#submitButtonID").prop('disabled', true); //disable 
+$("#submitButtonID").prop('disabled', false); //enable
+
+//jQuery 1.5 and below use:
+$("#submitButtonID").attr('disabled','disabled'); //disable 
+$("#submitButtonID").removeAttr('disabled'); //enable

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_average__?
+// Average of a float  float avg(float numbers[]) {    	int arraylength = sizeof(arr)/sizeof(arr[0]); 	float sum = 0;   	   	for (int i = 0; i &lt; arraylength; i++) {     	sum += numbers[i];     }      	return sum / arraylength; } 

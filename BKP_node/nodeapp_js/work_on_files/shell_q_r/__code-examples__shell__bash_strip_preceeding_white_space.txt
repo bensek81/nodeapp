@@ -1,0 +1,2 @@
+__code-examples__shell__bash_strip_preceeding_white_space__?
+# Basic syntax: sed 's/^ *//g'  # Example usage: echo '                    text' # Printing without sed command --&gt;                     text echo '                    text' | sed 's/^ *//g' # Pipe to sed command --&gt; text

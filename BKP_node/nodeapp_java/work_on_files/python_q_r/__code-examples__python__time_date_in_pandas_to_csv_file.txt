@@ -1,0 +1,2 @@
+__code-examples__python__time_date_in_pandas_to_csv_file__?
+try:     df.to_csv(              path_to_csv + f'\{file_name}_{now.strftime(&quot;%Y-%m-%d&quot;)}_to_{now.strftime(&quot;%H.%M&quot;)}.csv',              date_format='%Y-%m-%d %H:%M:%S', encoding='utf-8', index=False) except OSError as e:              print(&quot;Failed to create the file.......&quot;)              raise SystemExit(e)

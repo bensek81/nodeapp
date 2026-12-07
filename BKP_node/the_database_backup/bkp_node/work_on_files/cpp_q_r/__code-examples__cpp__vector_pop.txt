@@ -1,0 +1,5 @@
+__code-examples__cpp__vector_pop__?
+#include &lt;bits/stdc++.h&gt;  using namespace std; int main(){     vector&lt;int&gt; v1{10, 20, 30, 40, 50};          //removing elemenets     v1.pop_back();  //removes 50     v1.pop_back();  //removes 40  }
+Removes the last element of the vector
+// vector::pop_back #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {   std::vector&lt;int&gt; myvector;   int sum (0);   myvector.push_back (100);   myvector.push_back (200);   myvector.push_back (300);    while (!myvector.empty())   {     std::cout&lt;&lt;myvector.back()&lt;&lt;&quot; &quot;;     myvector.pop_back();   }    std::cout &lt;&lt; &quot;The elements of myvector add up to &quot; &lt;&lt; sum &lt;&lt; '\n';    return 0; }
+The elements of myvector add up to 600 

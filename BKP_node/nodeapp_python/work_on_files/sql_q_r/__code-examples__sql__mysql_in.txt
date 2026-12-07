@@ -1,0 +1,6 @@
+__code-examples__sql__mysql_in__?
+SELECT * FROM `tableName` WHERE `ColumnName` IN (1,2,3);
+SELECT      column1,column2,... FROM     table_name WHERE  	(expr|column_1) IN ('value1','value2',...);
+SELECT  &nbsp;&nbsp;&nbsp;&nbsp;column1,column2,... FROM &nbsp;&nbsp;&nbsp;&nbsp;table_name WHERE  &nbsp;&nbsp;&nbsp;&nbsp;column1 IN ('value1','value2',...); 
+SELECT * from fiberbox where field REGEXP '1740|1938|1940'; 
+GRANT CREATE ON *.* TO 'testuser'@'localhost';  

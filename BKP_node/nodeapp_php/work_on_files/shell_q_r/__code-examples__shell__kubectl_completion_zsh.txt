@@ -1,0 +1,3 @@
+__code-examples__shell__kubectl_completion_zsh__?
+curl -LO https://storage.googleapis.com/kubernetes-release/release/v1.18.0/bin/linux/amd64/kubectl chmod +x ./kubectl sudo mv ./kubectl /usr/local/bin/kubectl kubectl version --client
+echo 'source &lt;(kubectl completion zsh)' &gt;&gt;~/.zshrc  # If you want to enable it with an alias echo 'alias k=kubectl' &gt;&gt;~/.zshrc echo 'complete -F __start_kubectl k' &gt;&gt;~/.zshrc

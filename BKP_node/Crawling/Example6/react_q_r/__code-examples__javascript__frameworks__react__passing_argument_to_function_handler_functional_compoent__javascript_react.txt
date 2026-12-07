@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__passing_argument_to_function_handler_functional_compoent__javascript_react__?
+function MyComponent(props) {
+  function handleChange(event, data){
+    console.log(event.target.value);
+    console.log(data)
+
+  }
+  return <button onClick={(event) => handleChange(event, 'Some Custom Value')} value='Foo'>Click</button>
+}

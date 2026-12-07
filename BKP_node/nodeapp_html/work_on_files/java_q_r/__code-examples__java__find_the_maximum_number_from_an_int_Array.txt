@@ -1,0 +1,4 @@
+__code-examples__java__find_the_maximum_number_from_an_int_Array__?
+def return_largest_element(array):     largest = 0     for x in range(0, len(array)):         if(array[x] &gt; largest):             largest = array[x]     return largest
+---without sort method--- public static int maxValue( int[]  n ) {  int max = Integer.MIN_VALUE;  for(int each: n)  if(each &gt; max)  max = each;    return max;    ---with sort method--- public static int maxValue( int[]  n ) {  Arrays.sort( n );  return  n [ n.lenth-1 ];  }
+int max; max=INT_MIN;  for(int i=0;i&lt;ar.length();i++){ 	if(ar[i]&gt;max){     	max=ar[i];     }         

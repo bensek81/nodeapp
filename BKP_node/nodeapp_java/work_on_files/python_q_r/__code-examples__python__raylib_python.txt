@@ -1,0 +1,3 @@
+__code-examples__python__raylib_python__?
+from raylib.static import *  InitWindow(800, 450, b&quot;Hello Raylib&quot;) SetTargetFPS(60)  camera = ffi.new(&quot;struct Camera3D *&quot;, [[18.0, 16.0, 18.0], [0.0, 0.0, 0.0], [0.0, 1.0, 0.0], 45.0, 0]) SetCameraMode(camera[0], CAMERA_ORBITAL)  while not WindowShouldClose():     UpdateCamera(camera)     BeginDrawing()     ClearBackground(RAYWHITE)     BeginMode3D(camera[0])     DrawGrid(20, 1.0)     EndMode3D()     DrawText(b&quot;Hellow World&quot;, 190, 200, 20, VIOLET)     EndDrawing() CloseWindow()  
+pip install raylib

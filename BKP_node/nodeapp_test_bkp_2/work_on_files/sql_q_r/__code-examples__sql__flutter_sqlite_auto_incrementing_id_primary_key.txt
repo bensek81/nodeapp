@@ -1,0 +1,2 @@
+__code-examples__sql__flutter_sqlite_auto_incrementing_id_primary_key__?
+db.execSQL(&quot;create table &quot; + TABLE__WORK + &quot; (ID INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,Name TEXT, Title TEXT, Time TEXT, Date TEXT)&quot;); 

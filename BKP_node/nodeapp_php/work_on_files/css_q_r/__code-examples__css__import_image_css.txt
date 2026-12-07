@@ -1,0 +1,5 @@
+__code-examples__css__import_image_css__?
+background-image: url(path); background-repeat: no-repeat;
+.element {   background-image: url(&quot;imageFile.png&quot;); }
+div.mydiv:after {   content: url(image.jpg); /*url of your image*/ }  or  div.mydiv {    width:100px; /*width of your image*/    height:100px; /*height of your image*/    background-image:url('image.file'); }
+background-image: url('./image.jpg');

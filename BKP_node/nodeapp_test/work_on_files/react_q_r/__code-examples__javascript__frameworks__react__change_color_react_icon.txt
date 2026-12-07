@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__change_color_react_icon__?
+// Use IconContext as mentioned in the Docs.
+// https://github.com/react-icons/react-icons#configuration
+function BlueLargeIcon() {
+  return (
+    <IconContext.Provider
+      value={{ color: 'blue', size: '50px' }}
+    >
+      <div>
+        <FaBeer />
+      </div>
+    </IconContext.Provider>
+  );
+}

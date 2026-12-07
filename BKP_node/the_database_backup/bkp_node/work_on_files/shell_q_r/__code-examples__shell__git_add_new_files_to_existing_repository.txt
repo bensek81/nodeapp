@@ -1,0 +1,2 @@
+__code-examples__shell__git_add_new_files_to_existing_repository__?
+cd existing_folder git init git remote add origin https://gitlab.com/abc.git git add . git commit -m &quot;Initial commit&quot; git push -u origin master

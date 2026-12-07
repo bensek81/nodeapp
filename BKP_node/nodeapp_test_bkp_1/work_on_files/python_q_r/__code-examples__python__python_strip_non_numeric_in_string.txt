@@ -1,0 +1,2 @@
+__code-examples__python__python_strip_non_numeric_in_string__?
+&gt;&gt;&gt; import re &gt;&gt;&gt; re.sub(&quot;[^0-9]&quot;, &quot;&quot;, &quot;sdkjh987978asd098as0980a98sd&quot;) '987978098098098' 

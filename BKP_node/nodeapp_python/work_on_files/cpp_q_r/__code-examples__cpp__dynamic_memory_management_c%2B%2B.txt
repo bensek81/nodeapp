@@ -1,0 +1,3 @@
+__code-examples__cpp__dynamic_memory_management_c%2B%2B__?
+char* pvalue  = NULL;         // Pointer initialized with null pvalue  = new char[20];       // Request memory for the variable 
+// declare an int pointer int* pointVar;  // dynamically allocate memory // using the new keyword  pointVar = new int;  // assign value to allocated memory *pointVar = 45; 

@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_flush_dns_on_mac__?
+dscacheutil -flushcache; sudo killall -HUP mDNSResponder

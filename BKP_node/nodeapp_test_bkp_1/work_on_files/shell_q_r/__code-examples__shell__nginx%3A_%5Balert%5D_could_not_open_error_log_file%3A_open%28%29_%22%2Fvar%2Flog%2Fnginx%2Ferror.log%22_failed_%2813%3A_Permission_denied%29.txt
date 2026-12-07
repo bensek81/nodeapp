@@ -1,0 +1,2 @@
+__code-examples__shell__nginx%3A_%5Balert%5D_could_not_open_error_log_file%3A_open%28%29_%22%2Fvar%2Flog%2Fnginx%2Ferror.log%22_failed_%2813%3A_Permission_denied%29__?
+sudo chown -R www-data:www-data /var/log/nginx; sudo chmod -R 755 /var/log/nginx;

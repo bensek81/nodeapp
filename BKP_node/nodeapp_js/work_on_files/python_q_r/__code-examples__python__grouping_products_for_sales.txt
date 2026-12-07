@@ -1,0 +1,2 @@
+__code-examples__python__grouping_products_for_sales__?
+data = Item[Item['Bill No'].duplicated(keep=False)]  # Referenced: https://stackoverflow.com/questions/27298178/concatenate-strings-from-several-rows-using-pandas-groupby data['Grouped'] = data.groupby('Bill No')['Item Name'].transform(lambda x: ','.join(x)) data2 = data[['Ending GST Bill No', 'Grouped']].drop_duplicates() data2.head(10)

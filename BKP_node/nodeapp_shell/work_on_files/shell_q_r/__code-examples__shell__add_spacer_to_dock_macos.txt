@@ -1,0 +1,2 @@
+__code-examples__shell__add_spacer_to_dock_macos__?
+# Add spacer to dock defaults write com.apple.dock persistent-apps -array-add '{&quot;tile-type&quot;=&quot;spacer-tile&quot;;}' killall Dock

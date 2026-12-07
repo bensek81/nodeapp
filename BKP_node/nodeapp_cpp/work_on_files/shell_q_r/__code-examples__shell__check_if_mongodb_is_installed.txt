@@ -1,0 +1,4 @@
+__code-examples__shell__check_if_mongodb_is_installed__?
+mongod --version
+Open the command prompt and type &quot;cd c:\program files\mongodb\server\your version\bin&quot;. After you enter the bin folder type &quot;mongo start&quot;. If you get either a successful connection or failed one it means it's installed at least.
+mongo --version

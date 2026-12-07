@@ -1,0 +1,3 @@
+__code-examples__php__php_replace_multiple_spaces_end_chrters_to_one__?
+$ro = preg_replace('/\s+/', ' ',$row['message']);
+$string = preg_replace('/[\s$@_*]+/', '_', $string);

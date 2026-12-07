@@ -1,0 +1,2 @@
+__code-examples__css__react_css_hover_animation__?
+npm install style-it  ********* import React from &quot;react&quot;; import Style from &quot;style-it&quot;;  class UrClass extends React.Component {   render() {     return Style.it(       `       .myDiv:hover {         color:red;         transform: scale(1.001);         background: #f0c14b;       }     `,       &lt;div className=&quot;myDiv&quot;&gt;sample text&lt;/div&gt;     );   } }  export default UrClass;

@@ -1,0 +1,3 @@
+__code-examples__python__shuffle_columns_pandas__?
+#Reshuffle the column names of the dataframe called 'data' data = data[['Year','Sales',  'COGS',  'Operating Exp',  'Other Income',  'Financing Charges',  'Zakat',  'Income Tax',  'Net Income',  'CFO',  'CFI',  'Free Cash Flow',  'Shareholder Equity',  'Dividends',  'EPS']]
+You could also do something like this:  df = df[['mean', '0', '1', '2', '3']] You can get the list of columns with:  cols = list(df.columns.values) The output will produce:  ['0', '1', '2', '3', 'mean']

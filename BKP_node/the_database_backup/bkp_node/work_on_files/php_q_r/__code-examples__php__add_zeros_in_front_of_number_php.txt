@@ -1,0 +1,2 @@
+__code-examples__php__add_zeros_in_front_of_number_php__?
+&lt;?php $num = 4; $num_padded = sprintf(&quot;%02d&quot;, $num); echo $num_padded; // returns 04 ?&gt;

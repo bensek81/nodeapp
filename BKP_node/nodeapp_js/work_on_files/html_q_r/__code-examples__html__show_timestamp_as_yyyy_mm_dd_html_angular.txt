@@ -1,0 +1,4 @@
+__code-examples__html__show_timestamp_as_yyyy_mm_dd_html_angular__?
+{{date  | date:'yyyy-MM-dd'}}
+import { DatePipe } from '@angular/common' ... constructor(public datepipe: DatePipe){} ... myFunction(){  this.date=new Date();  let latest_date =this.datepipe.transform(this.date, 'yyyy-MM-dd'); }
+import { DatePipe } from '@angular/common' ... providers: [DatePipe]

@@ -1,0 +1,2 @@
+__code-examples__php__php_if_no_imagee_exists__?
+&lt;?php $image_path_filename = '/path/images/donate.jpg';  if (file_exists($image_path_filename)) {     echo &quot;The file $image_path_filename exists&quot;; } else {     echo &quot;The file $image_path_filename does not exist&quot;; } ?&gt;

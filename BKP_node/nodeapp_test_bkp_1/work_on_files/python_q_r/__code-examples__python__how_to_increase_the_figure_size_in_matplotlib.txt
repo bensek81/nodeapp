@@ -1,0 +1,7 @@
+__code-examples__python__how_to_increase_the_figure_size_in_matplotlib__?
+plt.figure(figsize=(20,10))
+    plt.figure(figsize=(20,8))
+import matplotlib.pyplot as plt  plt.figure(figsize=(14,7))  plt.bar(x,y)   # if you have plotted you graph directly using dataframe like this &darr; data.plot(kind='bar')  # then use this plt.rcParams[&quot;figure.figsize&quot;] = (14,7)  
+plt.figure(figsize=(14,7))
+from matplotlib.pyplot import figure figure(num=None, figsize=(8, 6), dpi=80, facecolor='w', edgecolor='k')
+import matplotlib.pyplot as plt df.plot(figsize=(12,15))

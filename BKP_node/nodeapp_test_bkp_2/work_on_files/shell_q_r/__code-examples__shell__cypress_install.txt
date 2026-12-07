@@ -1,0 +1,5 @@
+__code-examples__shell__cypress_install__?
+cd /your/project/path npm init npm install cypress --save-dev
+npm install cypress or npm install cypress --save-dev // Make sure that you have already run npm init  ./node_modules/.bin/cypress open  //to open cypress window, will take 30 secs
+./node_modules/.bin/cypress open   // just cypress open wont work
+//Install Cypress npm install cypress --save-dev or yarn add cypress --dev  //Open Cypress node_modules/.bin/cypress open  or  add &quot;cypress&quot;: &quot;cypress open&quot; in your package.json then npm run cypress 

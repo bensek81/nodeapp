@@ -1,0 +1,2 @@
+__code-examples__cpp__Sort_by_the_distance_between_pairs_c%2B%2B__?
+sort(begin(data), end(data),      [](pair&lt;int, int&gt; const&amp; a, pair&lt;int, int&gt; const&amp; b) {      return abs(a.first-a.second)&lt;abs(b.first-b.second); }); 

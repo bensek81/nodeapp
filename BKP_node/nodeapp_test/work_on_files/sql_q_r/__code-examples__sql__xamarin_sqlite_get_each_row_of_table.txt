@@ -1,0 +1,2 @@
+__code-examples__sql__xamarin_sqlite_get_each_row_of_table__?
+    public List&lt;AlbumTable&gt; getalldata() {         try {             using (var connection = new SQLiteConnection(Path.Combine(dir.AbsolutePath, &quot;album.db&quot;))) {                 return connection.Table&lt;AlbumTable&gt;().ToList();             }         }         catch (SQLiteException ex) {             return null;         }     }

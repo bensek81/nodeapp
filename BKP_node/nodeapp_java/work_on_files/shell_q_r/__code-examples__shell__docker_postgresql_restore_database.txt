@@ -1,0 +1,2 @@
+__code-examples__shell__docker_postgresql_restore_database__?
+cat your_dump.sql | docker exec -i your-db-container psql -U postgres 

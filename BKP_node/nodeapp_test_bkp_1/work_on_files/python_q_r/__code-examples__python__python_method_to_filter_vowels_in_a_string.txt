@@ -1,0 +1,2 @@
+__code-examples__python__python_method_to_filter_vowels_in_a_string__?
+def anti_vowel(c):     newstr = c     vowels = ('a', 'e', 'i', 'o', 'u')     for x in c.lower():         if x in vowels:             newstr = newstr.replace(x,&quot;&quot;)      return newstr 

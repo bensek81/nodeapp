@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_upgrade_to_latest_node_in_ubuntu_17.04_using_terminal__?
+# Using Ubuntu curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash - sudo apt-get install -y nodejs  # Using Debian, as root curl -sL https://deb.nodesource.com/setup_13.x | bash - apt-get install -y nodejs 
+sudo npm cache clean -f sudo npm install -g n sudo n stable 

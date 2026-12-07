@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__react_a_function_whose_declared_type_is_neither_%27void%27_nor_%27any%27_must_return_a_value__?
+handleSignIn = (email: string, password: string): void => {
+    console.log('handleSignIn')
+}

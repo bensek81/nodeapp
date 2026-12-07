@@ -1,0 +1,5 @@
+__code-examples__php__how_to_share_a_helper_globally_laravel__?
+php artisan make:provider HelperServiceProvider 
+require_once app_path('Helpers/AnythingHelper.php'); 
+'App\Providers\HelperServiceProvider', 
+&lt;?php function getDomesticCities() { $result = \App\Package::where('type', '=', 'domestic')     -&gt;groupBy('from_city')     -&gt;get(['from_city']);  return $result; } 

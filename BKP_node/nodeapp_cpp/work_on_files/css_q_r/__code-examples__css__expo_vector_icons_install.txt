@@ -1,0 +1,3 @@
+__code-examples__css__expo_vector_icons_install__?
+npm install @expo/vector-icons
+import { Ionicons } from '@expo/vector-icons';  export interface ownWrittenProps {     leftIcon?: keyof typeof Ionicons.glyphMap; }

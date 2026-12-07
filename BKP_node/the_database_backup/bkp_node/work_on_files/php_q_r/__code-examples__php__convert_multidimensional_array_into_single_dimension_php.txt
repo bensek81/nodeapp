@@ -1,0 +1,3 @@
+__code-examples__php__convert_multidimensional_array_into_single_dimension_php__?
+$arrayMult = [ ['a','b'] , ['c', 'd'] ]; $arraySingle = call_user_func_array('array_merge', $arrayMult); // $arraySingle is now = ['a','b', 'c', 'd'];
+$singleArray = [];&nbsp; foreach ($parentArray as $childArray)&nbsp; {&nbsp; &nbsp; &nbsp; foreach ($childArray as $value)&nbsp; &nbsp; &nbsp; {&nbsp; &nbsp; &nbsp; $singleArray[] = $value;&nbsp; &nbsp; &nbsp; }&nbsp; } 

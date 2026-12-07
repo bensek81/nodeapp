@@ -1,0 +1,2 @@
+__code-examples__cpp__job_sequencing_with_deadlines_in_daa__?
+Algorithm: Job-Sequencing-With-Deadline (D, J, n, k)  D(0) := J(0) := 0  k := 1  J(1) := 1   // means first job is selected  for i = 2 &hellip; n do     r := k     while D(J(r)) &gt; D(i) and D(J(r)) &ne; r do        r := r &ndash; 1     if D(J(r)) &le; D(i) and D(i) &gt; r then        for l = k &hellip; r + 1 by -1 do           J(l + 1) := J(l)           J(r + 1) := i           k := k + 1  

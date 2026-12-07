@@ -1,0 +1,2 @@
+__code-examples__javascript__iscolor__?
+function isColor(color){        document.writeln(`&lt;p id=&quot;mhm&quot; style=&quot;display: none; color: `+color+`;&quot;&gt;hi&lt;/p&gt;`);        if(document.getElementById(&quot;mhm&quot;).style.color == color){           console.log(&quot;valid color&quot;)           return true        }else{           console.log(&quot;invalid color&quot;)           return false     } } //checks for rgb, hex, and normal colors

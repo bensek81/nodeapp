@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_check_if_mysql_server_is_running__?
+- Linux, choose: sudo service mysql status mysqladmin -u root -p status /etc/init.d/mysql status  -- Windows, choose: C:\&gt; &quot;C:\Program Files\MySQL\MySQL Server 5.7\bin\mysqlshow&quot; C:\&gt; &quot;C:\Program Files\MySQL\MySQL Server 5.7\bin\mysqlshow&quot; -u root mysql C:\&gt; &quot;C:\Program Files\MySQL\MySQL Server 5.7\bin\mysqladmin&quot; version status proc C:\&gt; &quot;C:\Program Files\MySQL\MySQL Server 5.7\bin\mysql&quot; test

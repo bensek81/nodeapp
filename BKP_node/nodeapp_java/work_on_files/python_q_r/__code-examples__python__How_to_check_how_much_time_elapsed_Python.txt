@@ -1,0 +1,2 @@
+__code-examples__python__How_to_check_how_much_time_elapsed_Python__?
+import time t0= time.clock() print(&quot;Hello&quot;) t1 = time.clock() - t0 print(&quot;Time elapsed: &quot;, t1) # CPU seconds elapsed (floating point)

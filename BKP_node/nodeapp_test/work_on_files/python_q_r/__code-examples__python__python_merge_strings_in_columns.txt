@@ -1,0 +1,2 @@
+__code-examples__python__python_merge_strings_in_columns__?
+df[&quot;period&quot;] = df[&quot;Year&quot;].astype(str) + df[&quot;quarter&quot;] 

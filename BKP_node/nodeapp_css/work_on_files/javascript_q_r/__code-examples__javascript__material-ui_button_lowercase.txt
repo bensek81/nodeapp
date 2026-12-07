@@ -1,0 +1,2 @@
+__code-examples__javascript__material-ui_button_lowercase__?
+// use style={{textTransform: 'lowercase'}} to set to lowercase  import React from &quot;react&quot;; import Button from &quot;@material-ui/core/Button&quot;;  export default function BottonLowercase() {   return (     &lt;Button     style={{textTransform: 'lowercase'}} // You can also use 'none' to disable textTransform     &gt;       Press Me     &lt;/Button&gt;   ); }

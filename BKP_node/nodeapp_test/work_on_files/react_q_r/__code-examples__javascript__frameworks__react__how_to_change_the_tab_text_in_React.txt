@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__how_to_change_the_tab_text_in_React__?
+import { Helmet } from 'react-helmet'
+
+const Total = () => (
+  <div className="text-center">
+    <Helmet>
+      <meta charSet="utf-8" />
+      <title>{this.props.total}</title>
+    </Helmet>
+    <h1>{this.props.total}</h1>
+  </div>
+)

@@ -1,0 +1,2 @@
+__code-examples__sql__docker_ERROR_2003_%28HY000%29%3A_Can%27t_connect_to_MySQL_server_on_%27127.0.0.1%27_%2861%29__?
+# This seems to work... Your milage may vary...  % docker run --rm -d -e MYSQL_ROOT_PASSWORD=pass -p 3325:3306 --name mysql_test mysql:5.7  % mysql -uroot -ppass -h127.0.0.1 -P3325 

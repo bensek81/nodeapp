@@ -1,0 +1,4 @@
+__code-examples__php__for_else_laravel__?
+@if (foo)   // do something @elseif (bar)   // do something else @else   // do some other thing; @endif
+@if($user-&gt;status =='active')                &lt;td&gt;{{ $user-&gt;name }}&lt;/td&gt;          @else       &lt;td&gt; Guest &lt;/td&gt;         @endif
+@foreach ($users as $user)     &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach  @forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse

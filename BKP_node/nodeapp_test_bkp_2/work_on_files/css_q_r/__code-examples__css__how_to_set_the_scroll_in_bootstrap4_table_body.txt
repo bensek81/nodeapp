@@ -1,0 +1,2 @@
+__code-examples__css__how_to_set_the_scroll_in_bootstrap4_table_body__?
+table {     display: flex;     flex-flow: column;     width: 100%; }  thead {     flex: 0 0 auto; }  tbody {     flex: 1 1 auto;     display: block;     overflow-y: auto;     overflow-x: hidden; }  tr {     width: 100%;     display: table;     table-layout: fixed; } 

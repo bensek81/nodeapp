@@ -1,0 +1,2 @@
+__code-examples__javascript__reduce_average_javascript__?
+function average(nums) {   	// nums.length is the important part     return nums.reduce((a, b) =&gt; (a + b)) / nums.length; }

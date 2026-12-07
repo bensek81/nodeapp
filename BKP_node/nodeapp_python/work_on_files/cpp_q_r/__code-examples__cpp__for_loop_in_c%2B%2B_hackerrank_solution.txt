@@ -1,0 +1,2 @@
+__code-examples__cpp__for_loop_in_c%2B%2B_hackerrank_solution__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() {     int a,b;     string c[]={&quot;&quot;,&quot;one&quot;,&quot;two&quot;,&quot;three&quot;,&quot;four&quot;,&quot;five&quot;,&quot;six&quot;,&quot;seven&quot;,&quot;eight&quot;,&quot;nine&quot;};     cin&gt;&gt;a&gt;&gt;b;     for(int i=a;i&lt;=b;i++)         cout&lt;&lt;((i&lt;=9)?c[i]:((i%2==0)?&quot;even&quot;:&quot;odd&quot;))&lt;&lt;endl; }

@@ -1,0 +1,2 @@
+__code-examples__javascript__cypress_clear_session_storage__?
+cy.window().then((win) =&gt; {   win.sessionStorage.clear() })

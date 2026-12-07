@@ -1,0 +1,2 @@
+__code-examples__sql__change_permission_to_database_mysql__?
+UPDATE mysql.user SET Host='%' WHERE Host='localhost' AND User='username'; UPDATE mysql.db SET Host='%' WHERE Host='localhost' AND User='username';

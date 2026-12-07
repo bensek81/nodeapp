@@ -1,0 +1,2 @@
+__code-examples__cpp__crypto_npm_random_bytes__?
+// Asynchronous const crypto = require('crypto'); crypto.randomBytes(256, (err, buf) =&gt; {   if (err) throw err;   console.log(`${buf.length} bytes of random data: ${buf.toString('hex')}`); });

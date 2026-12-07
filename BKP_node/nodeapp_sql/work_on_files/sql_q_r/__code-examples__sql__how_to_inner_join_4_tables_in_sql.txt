@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_inner_join_4_tables_in_sql__?
+# no need to use parentheses - works fine SELECT * FROM names A INNER JOIN address B ON A.personID = B.personID INNER JOIN emailAddress C ON A.personID = C.personID INNER JOIN phoneNumbers D ON A.personID = D.personID;

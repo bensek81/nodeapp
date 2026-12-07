@@ -1,0 +1,2 @@
+__code-examples__php__php_delete_all_files_in_folder__?
+$files = glob('path/to/temp/*'); // get all file names foreach($files as $file){ // iterate files   if(is_file($file)) {     unlink($file); // delete file   } }

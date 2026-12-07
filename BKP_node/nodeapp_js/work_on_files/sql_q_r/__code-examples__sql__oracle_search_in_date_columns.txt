@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_search_in_date_columns__?
+select * from table where es_date=TO_DATE('27-APR-12','dd-MON-yy')

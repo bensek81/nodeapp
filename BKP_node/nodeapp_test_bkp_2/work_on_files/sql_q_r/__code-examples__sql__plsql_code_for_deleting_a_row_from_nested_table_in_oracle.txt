@@ -1,0 +1,2 @@
+__code-examples__sql__plsql_code_for_deleting_a_row_from_nested_table_in_oracle__?
+DELETE TABLE(SELECT &lt;nested table name&gt;   FROM &lt;parent table name&gt; &lt;table alias&gt;   WHERE &lt;clause&gt;) &lt;nested table alias&gt; WHERE &lt;clause&gt;;

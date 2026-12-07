@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_enum_to_string__?
+//There really is no beautiful way of doing this. //Just set up an array of strings indexed by the enum. //If you do a lot of output, you can define an operator&lt;&lt; that- //-takes an enum parameter and does the lookup for you.

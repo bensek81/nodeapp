@@ -1,0 +1,6 @@
+__code-examples__shell__import_tensorflow_as_tf_ModuleNotFoundError%3A_No_module_named_%27tensorflow%27__?
+conda create -n tensorflow python=3.5 activate tensorflow pip install --ignore-installed --upgrade tensorflow
+pip install tensorflow==1.2.0 --ignore-installed
+!pip install -q git+https://github.com/tensorflow/examples.git
+pip install git+https://github.com/tensorflow/docs
+#if you are using bert its only comaptible with python 2.7/pip2  #and tensorflow 1.15.0 so you need to install like so pip2 install tensorflow==1.15.0 --ignore-installed  #also if you have a gpu  pip2 install tensorflow-gpu==1.15.0 --ignore-installed

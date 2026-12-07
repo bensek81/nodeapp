@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_uncheck_checkbox__?
+$(&quot;#myCheckBox&quot;).prop(&quot;checked&quot;, false);
+$('.myCheckbox').prop('checked', true); $('.myCheckbox').prop('checked', false);
+//jQuery 1.6+ use $('.checkbox').prop('checked', true);  //false for uncheck //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);  //false for uncheck
+//jQuery 1.6+ use:  $('.checkboxClass').prop('checked', true);  //jQuery 1.5.x and below use:  $('.checkboxClass').attr('checked', true);
+$('#myCheckbox').prop('checked', true); // Checks it $('#myCheckbox').prop('checked', false); // Unchecks it
+$('#grepperRocks').prop('checked', true);

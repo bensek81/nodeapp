@@ -1,0 +1,2 @@
+__code-examples__css__how_to_apply_hover_through_inline_css__?
+document.getElementById(&quot;mydiv&quot;).onmouseover= function(e){this.className += ' my-special-class'; }; document.getElementById(&quot;mydiv&quot;).onmouseleave= function(e){this.className = this.className.replace('my-special-class',''); };

@@ -1,0 +1,7 @@
+__code-examples__shell__linux_install_pip__?
+apt-get install python-pip	#python 2 apt-get install python3-pip	#python 3
+sudo apt install python3-pip  on Fedora sudo yum install python3-pip
+#Debian/Unbuntu apt-get install python-pip	#python 2 apt-get install python3-pip	#python 3  #CentOS/RHEL yum install epel-release  yum install python-pip  #Fedora dnf install python-pip	#Python 2 dnf install python3		#Python 3  #Arch Linux pacman -S python2-pip	        #Python 2 pacman -S python-pip	        #Python 3  #openSUSE zypper install python-pip	#Python 2 zypper install python3-pip	#Python 3  #Some usefull commands pip install packageName 	# Install &lt;packageName&gt; pip uninstall packageName	# Uninstall &lt;packageName&gt; pip search packageName		# Search &lt;packageName&gt;
+apt install python3-pip # python 3
+# First run sudo apt-get update # And then sudo apt-get install python3-pip # Tested on ubuntun 20 (linux)
+//IF you have problem with your pip try the oldest one :] curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py; python get-pip.py pip install xlrd --upgrade

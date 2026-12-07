@@ -1,0 +1,4 @@
+__code-examples__php__get_current_shipping_method_woocommerce__?
+$rate_table = array();  $shipping_methods = WC()-&gt;shipping-&gt;get_shipping_methods();  foreach($shipping_methods as $shipping_method){     $shipping_method-&gt;init();      foreach($shipping_method-&gt;rates as $key=&gt;$val)         $rate_table[$key] = $val-&gt;label; }  echo $rate_table[WC()-&gt;session-&gt;get( 'chosen_shipping_methods' )[0]]; 
+$chosen_shipping_method_price = WC()-&gt;session-&gt;get('cart_totals')['shipping_total'];
+$shipping_classes = get_terms( array('taxonomy' =&gt; 'product_shipping_class', 'hide_empty' =&gt; false ) );

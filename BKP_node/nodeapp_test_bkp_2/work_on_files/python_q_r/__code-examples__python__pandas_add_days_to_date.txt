@@ -1,0 +1,2 @@
+__code-examples__python__pandas_add_days_to_date__?
+## get the timestamp 5 days later the beginning one from datetime import timedelta  pd.to_datetime('2020-11-28') + timedelta(days=5)  Timestamp('2020-12-05 00:00:00')

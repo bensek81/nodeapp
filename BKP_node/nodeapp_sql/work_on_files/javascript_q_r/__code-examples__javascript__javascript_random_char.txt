@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_random_char__?
+var characters = 'abcdefghijklmnopqrstuvwxyz0123456789'; var result = &quot;&quot; var chaactersLength = characters.length;  for ( var i = 0; i &lt; 5 ; i++ ) {     result += characters.charAt(Math.floor(Math.random() * chaactersLength)); }  console.log(result)
+const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'; function generateRandomCode(){     let result = &quot;&quot;     let charactersLength = characters.length;     for ( var i = 0; i &lt; 6 ; i++ ) {         result += characters.charAt(Math.floor(Math.random() * charactersLength));     }     return result }

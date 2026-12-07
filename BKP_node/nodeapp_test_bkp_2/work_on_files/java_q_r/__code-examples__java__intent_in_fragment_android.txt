@@ -1,0 +1,2 @@
+__code-examples__java__intent_in_fragment_android__?
+Button button = (Button) rootView.findViewById(R.id.button1); button.setOnClickListener(new View.OnClickListener() {     @Override     public void onClick(View view) {         Intent intent = new Intent(getActivity(), AnotherActivity.class);         startActivity(intent);     } });

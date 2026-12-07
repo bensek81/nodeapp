@@ -1,0 +1,4 @@
+__code-examples__cpp__if__?
+#!/bin/bash if [ $# -lt 1 ] then   echo &quot;Usage: $0 file ...&quot;   exit 1 fi  echo &quot;$0 counts the lines of code&quot;   l=0  for f in $* do  l=`wc -l $f | sed 's/^\([0-9]*\).*$/\1/'`  echo &quot;$f: $l&quot; done
+if(a!=b){ c=a+b; }
+if   

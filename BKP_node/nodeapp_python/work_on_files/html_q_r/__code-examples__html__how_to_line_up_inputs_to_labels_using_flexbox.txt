@@ -1,0 +1,2 @@
+__code-examples__html__how_to_line_up_inputs_to_labels_using_flexbox__?
+&lt;style&gt; .wrapper{     display: flex;     justify-content: flex-end; }  .wrapper label{     flex: 1; } .wrapper input{     flex: 2; } &lt;/style&gt;  &lt;form&gt;   &lt;div class=&quot;wrapper&quot;&gt;&lt;label&gt;The Label&lt;/label&gt;&lt;input type='text'/&gt;&lt;/div&gt; &lt;/form&gt;

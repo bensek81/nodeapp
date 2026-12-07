@@ -1,0 +1,2 @@
+__code-examples__cpp__ds1307_rtc_set_time__?
+#include &lt;Time.h&gt; #include &lt;DS1307RTC.h&gt; #include &lt;Wire.h&gt; ... setTime(hr,min,sec,day,month,yr); RTC.set(now()); 

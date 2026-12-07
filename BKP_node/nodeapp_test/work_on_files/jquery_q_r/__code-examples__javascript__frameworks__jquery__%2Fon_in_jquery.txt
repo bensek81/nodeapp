@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__%2Fon_in_jquery__?
+$( "#dataTable tbody tr" ).on( "click", function() {
+  console.log( $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__%2Fon_in_jquery__?
+$( "#target" ).click(function() {
+  alert( "Handler for .click() called." );
+});
+__code-examples__javascript__frameworks__jquery__%2Fon_in_jquery__?
+$('button').on('click', function() {
+  alert('button was clicked!');
+});__code-examples__javascript__frameworks__jquery__%2Fon_in_jquery__?
+$(document).on("click","#test-element",function() {});__code-examples__javascript__frameworks__jquery__%2Fon_in_jquery__?
+function notify () {
+  alert("clicked" );
+}
+$("button").on("click", notify );

@@ -1,0 +1,3 @@
+__code-examples__python__django_read_mesage__?
+{% if messages %} &lt;ul class=&quot;messages&quot;&gt;     {% for message in messages %}     &lt;li{% if message.tags %} class=&quot;{{ message.tags }}&quot;{% endif %}&gt;         {% if message.level == DEFAULT_MESSAGE_LEVELS.ERROR %}Important: {% endif %}         {{ message }}     &lt;/li&gt;     {% endfor %} &lt;/ul&gt; {% endif %} 
+{% if messages %} &lt;ul class=&quot;messages&quot;&gt;     {% for message in messages %}     &lt;li{% if message.tags %} class=&quot;{{ message.tags }}&quot;{% endif %}&gt;{{ message }}&lt;/li&gt;     {% endfor %} &lt;/ul&gt; {% endif %} 

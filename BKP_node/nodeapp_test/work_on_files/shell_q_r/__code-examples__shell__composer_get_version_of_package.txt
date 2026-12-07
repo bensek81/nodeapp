@@ -1,0 +1,4 @@
+__code-examples__shell__composer_get_version_of_package__?
+composer show package/name
+composer show vendor/package |grep 'versions :'  #Simple composer show laravel/framework |grep 'versions :'
+composer show -i 

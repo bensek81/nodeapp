@@ -1,0 +1,7 @@
+__code-examples__php__get_current_route_laravel__?
+Route::currentRouteName()
+Get the current url  here using the Request::url() method. It will return the entire URL, but strip the query string from it.  &lt;p&gt; Url: {{  Request::url() }} &lt;/p&gt; Output  Url: http://localhost:8000/post/demo
+get URL: {{ Request::url() }} // http://localhost/path  get path: {{ Request::path() }} // path
+request()-&gt;route()-&gt;getName()
+\Route::current() ############### OR #################### $request-&gt;getRequestUri()
+&lt;p&gt; Path: {{ Request::path() }} &lt;/p&gt;

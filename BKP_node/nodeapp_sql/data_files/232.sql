@@ -1,0 +1,9 @@
+232
+
+Tue Oct 12 2021 10:53:56 GMT+0100 (GMT+01:00)
+
+ SQL query to convert DD/MM/YYYY to YYYY-MM-DD
+
+SELECT
+  CONVERT(varchar(10), CONVERT(date, '13/12/2016', 103), 120)
+

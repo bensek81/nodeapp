@@ -1,0 +1,7 @@
+__code-examples__php__foreign_key_laravel_migration__?
+$table-&gt;unsignedBigInteger('user_id'); $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users')-&gt;onDelete('cascade');
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); }); OR Schema::table('posts', function (Blueprint $table) {     $table-&gt;foreignId('user_id')-&gt;constrained(); });
+$table-&gt;foreign('column_name')-&gt;references('id')-&gt;on('table_name')-&gt;onDelete('cascade');
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });
+$table-&gt;string('foo')-&gt;nullable(false)-&gt;change();
+use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;  Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });

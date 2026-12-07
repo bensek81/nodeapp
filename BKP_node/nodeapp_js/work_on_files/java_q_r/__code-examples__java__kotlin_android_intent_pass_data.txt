@@ -1,0 +1,2 @@
+__code-examples__java__kotlin_android_intent_pass_data__?
+//Send value from HomeActivity  val intent = Intent(this@HomeActivity,ProfileActivity::class.java) intent.putExtra(&quot;Username&quot;,&quot;John Doe&quot;) startActivity(intent)  //Get values in ProfileActivity  val profileName=intent.getStringExtra(&quot;Username&quot;)

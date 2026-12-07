@@ -1,0 +1,4 @@
+__code-examples__css__normalize__?
+ CDN:   - cloudfare.com [https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css]  - jsdelivr.com  [https://www.jsdelivr.com/package/npm/normalize-css]  original: @github: https://necolas.github.io/normalize.css/                   (A modern alternative to CSS resets) 
+npm install normalize.css
+&lt;script&gt;&nbsp; var a = &quot;Geeks For Geeks&quot;;&nbsp; &nbsp;&nbsp; b = a.normalize('NFC')&nbsp; c = a.normalize('NFD')&nbsp; d = a.normalize('NFKC')&nbsp; e = a.normalize('NFKD')&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; document.write(b,c,d,e);&nbsp; &lt;/script&gt;&nbsp; 

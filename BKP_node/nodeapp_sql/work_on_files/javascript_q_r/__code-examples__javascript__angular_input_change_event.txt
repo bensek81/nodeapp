@@ -1,0 +1,4 @@
+__code-examples__javascript__angular_input_change_event__?
+&lt;input type=&quot;text&quot; [ngModel]=&quot;mymodel&quot; (ngModelChange)=&quot;valuechange($event)&quot; /&gt; {{mymodel}}  valuechange(newValue) {   mymodel = newValue;   console.log(newValue) }
+import { Component } from '@angular/core';  @Component({   selector: 'my-app',   template: `     &lt;input type=&quot;number&quot; [ngModel]=&quot;percent&quot; (ngModelChange)=&quot;onPercentChange($event)&quot; /&gt;   `,   styleUrls: [ './app.component.css' ] }) export class AppComponent  {   percent = 20;    onPercentChange(percent: number) {     console.log('here');        this.percent = percent;   } } 
+&lt;input type=&quot;radio&quot; (change)=&quot;handleChange($event)&quot; /&gt;

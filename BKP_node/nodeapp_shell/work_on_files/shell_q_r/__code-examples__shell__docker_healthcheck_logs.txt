@@ -1,0 +1,2 @@
+__code-examples__shell__docker_healthcheck_logs__?
+docker inspect --format &quot;{{json .State.Health }}&quot; &lt;container name&gt; | jq # Kindly provided by Farhad Farahi on Stack Overflow

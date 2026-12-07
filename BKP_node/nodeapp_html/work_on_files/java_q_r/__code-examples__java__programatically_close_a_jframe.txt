@@ -1,0 +1,2 @@
+__code-examples__java__programatically_close_a_jframe__?
+// Sending a Event with the Window // to be closed this way, will initiate // the **closing** behaviour. frame.dispatchEvent(new WindowEvent(frame, WindowEvent.WINDOW_CLOSING));

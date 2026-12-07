@@ -1,0 +1,7 @@
+__code-examples__css__how_to_insert_gradient_in_css__?
+body{   /*Radial Gradient*/   background-image: radial-gradient(#EA52F8 5.66%, #0066FF 94.35%);   /*Linear Gradient*/   background-image: linear-gradient(45.34deg, #EA52F8 5.66%, #0066FF 94.35%); }
+#grad {   background-image: linear-gradient(to right, #f1b1b1 , #82e6e8);  }
+.foo { 	background-image: linear-gradient(red, blue); }
+/*From bottom to top*/ background: rgb(166,166,166); background: linear-gradient(0deg, rgba(166,166,166,1) 0%, rgba(255,255,255,1) 29%);
+body{   background-image: linear-gradient(45.34deg, #EA52F8 5.66%, #0066FF 94.35%); }
+The general syntax of linear-gradient is- background: linear-gradient(gradient direction, color1 , color2 , color3, .....);  Forexample- background: linear-gradient(46deg,green,blue,yellow,pink);  NOTE: (common mistake) we forget to write the semi-colon (;) 

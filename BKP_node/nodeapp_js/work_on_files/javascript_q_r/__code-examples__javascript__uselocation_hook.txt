@@ -1,0 +1,4 @@
+__code-examples__javascript__uselocation_hook__?
+import { useHistory } from 'react-router-dom';  function Home() {   const history = useHistory();   return &lt;button onClick={() =&gt; history.push('/profile')}&gt;Profile&lt;/button&gt;; }
+import React from &quot;react&quot;; import ReactDOM from &quot;react-dom&quot;; import {   BrowserRouter as Router,   Switch,   useLocation } from &quot;react-router-dom&quot;;  function usePageViews() {   let location = useLocation();   React.useEffect(() =&gt; {     ga.send([&quot;pageview&quot;, location.pathname]);   }, [location]); }  function App() {   usePageViews();   return &lt;Switch&gt;...&lt;/Switch&gt;; }  ReactDOM.render(   &lt;Router&gt;     &lt;App /&gt;   &lt;/Router&gt;,   node ); 
+In react-router-dom version 6  useHistory() is replaced by useNavigate() ;  import {useNavigate} from 'react-router-dom'; const navigate = useNavigate(); navigate('/home')

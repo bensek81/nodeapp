@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_turn_off_php_warnings__?
+ini_set('display_errors','Off'); ini_set('error_reporting', E_ALL ); define('WP_DEBUG', false); define('WP_DEBUG_DISPLAY', false); 

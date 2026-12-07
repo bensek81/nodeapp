@@ -1,0 +1,2 @@
+__code-examples__python__how_to_save_query_data_into_dataframe_pscopg2__?
+import pandas as pd import pandas.io.sql as sqlio import psycopg2  conn = psycopg2.connect(&quot;host='{}' port={} dbname='{}' user={} password={}&quot;.format(host, port, dbname, username, pwd)) sql = &quot;select count(*) from table;&quot; dat = sqlio.read_sql_query(sql, conn) conn = None

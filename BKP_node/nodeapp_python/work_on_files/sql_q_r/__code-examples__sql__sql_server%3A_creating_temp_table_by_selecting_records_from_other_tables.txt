@@ -1,0 +1,3 @@
+__code-examples__sql__sql_server%3A_creating_temp_table_by_selecting_records_from_other_tables__?
+CREATE TABLE #haro_products ( &nbsp;&nbsp;&nbsp;&nbsp;product_name VARCHAR(MAX), &nbsp;&nbsp;&nbsp;&nbsp;list_price DEC(10,2) );
+SELECT * INTO #&lt;Temp_Table_Name&gt; FROM &lt;TableName&gt; WHERE &lt;Conditions&gt; ORDER BY &lt;Col_Names OrderSeq&gt; OPTION &lt;Options&gt;

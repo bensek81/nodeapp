@@ -1,0 +1,7 @@
+__code-examples__python__get_full_path_of_file_python__?
+import os print(os.path.basename(your_path))
+import os # you have to be in the same directory as the file file = 'myfile.txt' # or also file = 'directory/to/myfile.txt'  path = os.path.abspath(file) 
+&gt;&gt;&gt; import os &gt;&gt;&gt; os.path.abspath(&quot;mydir/myfile.txt&quot;) 'C:/example/cwd/mydir/myfile.txt' 
+import pathlib pathlib.Path(__file__).parent.absolute()
+shpfiles = [] for dirpath, subdirs, files in os.walk(path):     for x in files:         if x.endswith(&quot;.shp&quot;):             shpfiles.append(os.path.join(dirpath, x)) 
+&gt;&gt;&gt; f = open('/Users/Desktop/febROSTER2012.xls') &gt;&gt;&gt; f.name '/Users/Desktop/febROSTER2012.xls'

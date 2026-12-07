@@ -1,0 +1,3 @@
+__code-examples__sql__alter_table_add_check_constraint_oracle__?
+ALTER TABLE suppliers ADD CONSTRAINT check_supplier_name   CHECK (supplier_name IN ('IBM', 'Microsoft', 'NVIDIA'));
+ALTER TABLE table_name ADD CONSTRAINT constraint_name CHECK (column_name condition) [DISABLE];

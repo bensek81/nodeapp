@@ -1,0 +1,3 @@
+__code-examples__sql__sqlalchemy_return_id_after_insert__?
+f = Foo(bar='x') session.add(f) session.flush()  print(f.id) # will return the obj id
+session.flush()   print(f.id)

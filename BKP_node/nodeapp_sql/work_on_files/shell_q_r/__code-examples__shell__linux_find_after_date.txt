@@ -1,0 +1,2 @@
+__code-examples__shell__linux_find_after_date__?
+touch --date &quot;2007-01-01&quot; /tmp/start touch --date &quot;2008-01-01&quot; /tmp/end find /data/images -type f -newer /tmp/start -not -newer /tmp/end  find . -type f -newermt 2017-09-24 ! -newermt 2017-09-25

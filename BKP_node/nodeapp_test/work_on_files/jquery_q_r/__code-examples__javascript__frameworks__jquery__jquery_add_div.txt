@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_div__?
+$('#someParent').append('<div>I am new here</div>');    __code-examples__javascript__frameworks__jquery__jquery_add_div__?
+$("p").append(" <b>Appended text</b>.");__code-examples__javascript__frameworks__jquery__jquery_add_div__?
+$('<div>hello</div>').appendTo('#parent');__code-examples__javascript__frameworks__jquery__jquery_add_div__?
+$('#box').append(
+  $('<div/>')
+    .attr("id", "newDiv1")
+    .addClass("newDiv purple bloated")
+    .append("<span/>")
+      .text("hello world")
+);

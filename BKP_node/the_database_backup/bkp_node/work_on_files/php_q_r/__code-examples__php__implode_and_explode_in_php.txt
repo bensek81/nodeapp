@@ -1,0 +1,5 @@
+__code-examples__php__implode_and_explode_in_php__?
+&lt;html&gt;   &lt;body bgcolor=&quot;pink&quot;&gt;   &lt;h3&gt;Implode Function&lt;/h3&gt;   &lt;?php   $arr=array ('I','am','simple','boy!');   echo implode(&quot; &quot;,$arr);   $str=&quot;I am simple boy!&quot;;   print_r(explode(&quot; &quot;,$str));   ?&gt;   &lt;/body&gt;   &lt;/html&gt; 
+$arr = ['Thor','Captain America','Iron Man']; echo implode(', ',$arr); // &quot;Thor, Captain America, Iron Man&quot;
+&lt;?php $str = &quot;Hello world. It's a beautiful day.&quot;; $split = explode(&quot; &quot;,$str); $hello = $split[0]; $world = $split[1]; ?&gt;
+Explode in PHP

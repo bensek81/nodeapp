@@ -1,0 +1,2 @@
+__code-examples__python__python_class_get_attribute_by_name__?
+&gt;&gt;&gt; class c:         pass o = c() &gt;&gt;&gt; setattr(o, &quot;foo&quot;, &quot;bar&quot;) &gt;&gt;&gt; o.foo 'bar' &gt;&gt;&gt; getattr(o, &quot;foo&quot;) 'bar'

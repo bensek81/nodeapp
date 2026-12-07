@@ -1,0 +1,4 @@
+__code-examples__html__angular_javascript_for_loop__?
+&lt;li *ngFor=&quot;let a of fakeArray; let index = index&quot;&gt;Something {{ index }}&lt;/li&gt;
+               content_copy              &lt;h2&gt;Products&lt;/h2&gt;  &lt;div *ngFor=&quot;let product of products&quot;&gt; &lt;/div&gt;     
+let array = [1,2,3]; array.forEach(function (value) {   console.log(value); });

@@ -1,0 +1,7 @@
+__code-examples__php__strtolower_php__?
+/* strtolower() function converts  string to lowercase. */ &lt;?php echo strtolower(&quot;Hello WORLD 123&quot;); ?&gt; // Output:hello world 123
+strtolower ( string $string ) : string  //Returns string with all alphabetic characters converted to lowercase. $string = 'HELLO WORLD'; echo strtolower($string); //Output: 'hello world' $string = 'HeLlO WoRlD'; echo strtolower($string); //Output: 'hello world'
+strtolower ( string $string ) : string  //Returns string with all alphabetic characters converted to lowercase. $string = 'HELLO WORLD'; echo strtolower($string); //Output: 'hello world'
+/* The strtolower() function converts a string to lowercase. Convert all characters to lowercase.*/ &lt;?php echo strtolower(&quot;Hello WORLD.&quot;); ?&gt; // Output: hello world.
+The strtolower() function is used to convert a string into lowercase. This function takes a string as parameter and converts all the uppercase english alphabets present in the string to lowercase.
+/* There is a function in php wich convert all paragraph or  string to lowercase*/ &lt;?php echo strtolower(&quot;Hey Samy, HAVE YOU CHECK THE LATEST MOVIE.&quot;);   // Output: hey samy, have you check the latest movie. ?&gt; 

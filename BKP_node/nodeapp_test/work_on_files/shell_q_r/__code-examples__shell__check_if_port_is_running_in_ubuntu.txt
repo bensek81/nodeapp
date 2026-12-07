@@ -1,0 +1,4 @@
+__code-examples__shell__check_if_port_is_running_in_ubuntu__?
+sudo lsof -i:22
+netstat -tulpn
+# Any of the following sudo lsof -i -P -n | grep LISTEN sudo netstat -tulpn | grep LISTEN sudo lsof -i:22 # Port sudo nmap -sTU -O IP-address-Here

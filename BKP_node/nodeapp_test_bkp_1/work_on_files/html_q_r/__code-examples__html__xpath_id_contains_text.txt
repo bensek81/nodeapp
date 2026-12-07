@@ -1,0 +1,5 @@
+__code-examples__html__xpath_id_contains_text__?
+//*[contains(text(),'ABC')]
+//div[contains(@id,'test')] 
+&quot;//h4/a[contains(text(),'SAP M')]&quot;
+driver.find_elements_by_xpath(&quot;//*[contains(text(),'panel')]&quot;)  

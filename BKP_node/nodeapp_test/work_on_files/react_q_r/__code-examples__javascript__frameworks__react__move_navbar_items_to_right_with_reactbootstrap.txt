@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__move_navbar_items_to_right_with_reactbootstrap__?
+        <Navbar bg="light" variant="light">
+            <Container>
+                <LinkContainer to="/">
+                    <Navbar.Brand>Navbar</Navbar.Brand>
+
+                </LinkContainer>
+               // <Nav className="mr-auto"> to  <Nav className="ml-auto">
+                    <Nav.Link to="/cart">Cart</Nav.Link>
+                    <Nav.Link to="/login">Sign In</Nav.Link>
+                </Nav>
+
+            </Container>
+        </Navbar>
+// just change the margin-right(mr-auto) to margin-left(ml-auto)
+// This should be working fine

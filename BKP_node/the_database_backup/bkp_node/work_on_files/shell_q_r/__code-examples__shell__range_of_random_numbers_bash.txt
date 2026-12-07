@@ -1,0 +1,2 @@
+__code-examples__shell__range_of_random_numbers_bash__?
+$(((RANDOM % $((upperBound - lowerBound))) + lowerBound))

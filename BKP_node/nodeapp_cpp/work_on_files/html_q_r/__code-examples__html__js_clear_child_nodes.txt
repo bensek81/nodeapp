@@ -1,0 +1,5 @@
+__code-examples__html__js_clear_child_nodes__?
+while (myNode.firstChild) {   myNode.removeChild(myNode.lastChild); }
+var myDiv = document.getElementById(&quot;myDivID&quot;);      myDiv.innerHTML = &quot;&quot;;//remove all child elements inside of myDiv
+&lt;script&gt; function removeAllChildNodes(parent) {     while (parent.firstChild) {         parent.removeChild(parent.firstChild);     } }  const container = document.getElementById('container'); removeAllChildNodes(container); &lt;/script&gt;  &lt;div id=&quot;container&quot;&gt;   &lt;p&gt;All elements inside this container will be deleted,&lt;/p&gt;   &lt;p&gt;when removeAllChildNodes(container) is run.&lt;/p&gt; &lt;/div&gt;
+parent.querySelectorAll(&quot;*&quot;).forEach(child -&gt; child.remove());  //Change the value of * if there is a specific class you want to remove  //otherwise leave the * for removing all child elements.

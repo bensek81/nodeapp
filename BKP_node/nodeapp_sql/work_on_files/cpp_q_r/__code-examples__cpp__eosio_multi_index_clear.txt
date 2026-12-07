@@ -1,0 +1,2 @@
+__code-examples__cpp__eosio_multi_index_clear__?
+template&lt;name::raw A, typename B, typename... C&gt; void clear_table(multi_index&lt;A, B, C...&gt;* table) {  	auto it = table-&gt;begin();  	while (it != table-&gt;end()) { it = table-&gt;erase(it); }  };  clear_table(&amp;_table);

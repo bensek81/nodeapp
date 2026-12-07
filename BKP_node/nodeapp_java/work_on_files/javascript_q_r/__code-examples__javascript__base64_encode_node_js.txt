@@ -1,0 +1,3 @@
+__code-examples__javascript__base64_encode_node_js__?
+&gt; console.log(Buffer.from(&quot;Hello World&quot;).toString('base64')); SGVsbG8gV29ybGQ= &gt; console.log(Buffer.from(&quot;SGVsbG8gV29ybGQ=&quot;, 'base64').toString('ascii')) Hello World
+'use strict';  let data = 'stackabuse.com'; let buff = new Buffer(data); let base64data = buff.toString('base64');  console.log('&quot;' + data + '&quot; converted to Base64 is &quot;' + base64data + '&quot;'); 

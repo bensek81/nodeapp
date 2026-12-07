@@ -1,0 +1,3 @@
+__code-examples__cpp__function_in_struct_c%2B%2B__?
+struct Person {     char name[50];     int age;     float salary; };
+struct foo {   int bar;   foo() : bar(3) {}   //look, a constructor   int getBar()    {      return bar;    } };  foo f; int y = f.getBar(); // y is 3

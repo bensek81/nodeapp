@@ -1,0 +1,5 @@
+__code-examples__java__java_joptionpane__?
+JOptionPane d = new JOptionPane(); d.showMessageDialog( laFrame, &quot;le message&quot;,        &quot;le titre&quot;, messageType); 
+import javax.swing.ImageIcon; import javax.swing.JFrame; import javax.swing.JOptionPane;  public class ShowMessageDialogExample1 {   public static void main(String[] args)   {     String backupDir = &quot;/Users/al/backups&quot;;          // create a jframe     JFrame frame = new JFrame(&quot;JOptionPane showMessageDialog example&quot;);          // show a joptionpane dialog using showMessageDialog     JOptionPane.showMessageDialog(frame,         &quot;Problem writing to backup directory: '&quot; + backupDir + &quot;'.&quot;);     System.exit(0);   } } 
+JOptionPane.showMessageDialog(frame, &quot;A basic JOptionPane message dialog&quot;); 
+JOptionPane.showMessageDialog(frame, &quot;Eggs are not supposed to be green.&quot;); 

@@ -1,0 +1,6 @@
+__code-examples__php__wordpress_logout_link__?
+&lt;a href=&quot;&lt;?php echo wp_logout_url( home_url() ); ?&gt;&quot;&gt;Logout&lt;/a&gt; 
+// on your theme -&gt; functions.php --&gt; add_action('wp_logout','auto_redirect_after_logout'); function auto_redirect_after_logout(){   wp_safe_redirect( home_url() );   exit; }
+&lt;a href=&quot;&lt;?php echo wp_logout_url( get_permalink() ); ?&gt;&quot; title=&quot;Logout&quot;&gt;Logout&lt;/a&gt; 
+add_action('wp_logout','auto_redirect_after_logout');  function auto_redirect_after_logout(){   wp_safe_redirect( home_url() );   exit; }
+wp_logout()

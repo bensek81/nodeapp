@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_hover_the_mouse_on_an_element_cypress_mouseover__?
+cy.get('.menu-item').trigger('mouseover') cy.get('.popover').should('be.visible') 

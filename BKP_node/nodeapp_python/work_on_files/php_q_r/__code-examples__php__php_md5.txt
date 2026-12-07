@@ -1,0 +1,3 @@
+__code-examples__php__php_md5__?
+&lt;?php // md5(string, raw)				raw (boolean) is optional   $str = &quot;Hello&quot;;   echo md5($str); // md5_file(file, raw)			raw (boolean) is optional   $filename = &quot;test.txt&quot;;   $md5file = md5_file($filename);   echo $md5file; ?&gt; 
+$pswd = md5($_POST['pswd']);

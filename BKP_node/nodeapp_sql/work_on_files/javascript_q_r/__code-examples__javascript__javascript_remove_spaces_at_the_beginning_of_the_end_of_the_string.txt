@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_remove_spaces_at_the_beginning_of_the_end_of_the_string__?
+const stringWithSpaces = '   I learn JS with Coderslang every day   ';  console.log(stringWithSpaces.trimStart());  //'I learn JS with Coderslang every day   ' console.log(stringWithSpaces.trimEnd());    //'   I learn JS with Coderslang every day' console.log(stringWithSpaces.trim());       //'I learn JS with Coderslang every day'

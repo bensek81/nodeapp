@@ -1,0 +1,2 @@
+__code-examples__javascript__yup_message_when_type_not_match__?
+const schema = Yup.object().shape({ 	valid_since: Yup.date().typeError('Incorrect date'), });

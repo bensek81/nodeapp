@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__how_to_set_state_when_change_viewport_react__?
+import React, { useLayoutEffect, useState } from 'react';
+
+function useWindowSize() {
+  const [size, setSize] = useState([0, 0]);
+  useLayoutEffect(() => {
+    function updateSize() {
+      setSize([window.innerWidth, window.innerHeight]);
+    }
+    window.addEventListener('resize', updateSize);
+    updateSize();
+    return () => window.removeEventListener('resize', updateSize);
+  }, []);
+  return size;
+}
+
+function ShowWindowDimensions(props) {
+  const [width, height] = useWindowSize();
+  return <span>Window size: {width} x {height}</span>;
+}

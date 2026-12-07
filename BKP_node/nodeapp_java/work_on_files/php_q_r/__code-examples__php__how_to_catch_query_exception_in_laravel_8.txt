@@ -1,0 +1,2 @@
+__code-examples__php__how_to_catch_query_exception_in_laravel_8__?
+try {    $results = \DB::connection(&quot;example&quot;)     -&gt;select(\DB::raw(&quot;SELECT * FROM unknown_table&quot;))     -&gt;first();      // Closures include -&gt;first(), -&gt;get(), -&gt;pluck(), etc. } catch(\Illuminate\Database\QueryException $ex){    dd($ex-&gt;getMessage());    // Note any method of class PDOException can be called on $ex. } 

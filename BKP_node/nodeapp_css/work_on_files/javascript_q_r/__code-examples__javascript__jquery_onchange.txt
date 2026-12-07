@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_onchange__?
+You can apply any one approach:  $(&quot;#Input_Id&quot;).change(function(){   // 1st     // do your code here     // When your element is already rendered });   $(&quot;#Input_Id&quot;).on('change', function(){    // 2nd (A)     // do your code here     // It will specifically called on change of your element });  $(&quot;body&quot;).on('change', '#Input_Id', function(){    // 2nd (B)     // do your code here     // It will filter the element &quot;Input_Id&quot; from the &quot;body&quot; and apply &quot;onChange effect&quot; on it });
+$('select').on('change', function() {   alert( this.value ); });
+$(&quot;input&quot;).change(function(){   alert(&quot;The text has been changed.&quot;); });
+//Delete comments After getting help. //You can apply any one approach:   $(&quot;#Input_Id&quot;).change(function(){   // 1st     // do your code here     // When your element is already rendered });   $(&quot;#Input_Id&quot;).on('change', function(){    // 2nd (A)     // do your code here     // It will specifically called on change of your element });  $(&quot;body&quot;).on('change', '#Input_Id', function(){    // 2nd (B)     // do your code here     // It will filter the element &quot;Input_Id&quot; from the &quot;body&quot; and apply &quot;onChange effect&quot; on it });
+$(document).on('change', 'input', function() {   // Does some stuff and logs the event to the console });
+// On element change. $('mydiv').bind('DOMSubtreeModified', function () {   console.log('changed'); });

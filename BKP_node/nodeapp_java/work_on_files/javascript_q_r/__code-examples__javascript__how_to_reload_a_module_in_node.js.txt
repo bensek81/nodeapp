@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_reload_a_module_in_node.js__?
+delete require.cache[require.resolve('./path-of-file')]; require('./path-of-file');

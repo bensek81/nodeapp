@@ -1,0 +1,4 @@
+__code-examples__html__git_stash_pop_name__?
+git stash save &quot;my_stash&quot; 
+git stash save &quot;my_stash&quot; // Where &quot;my_stash&quot; is the stash name.  // Some more useful things to know: All the stashes are stored in a stack. Type: git stash list // This will list down all your stashes.  // To apply a stash and remove it from the stash stack, type: git stash pop stash@{n}
+# save your working copy changes git diff &gt; some.patch  # re-apply it later git apply some.patch

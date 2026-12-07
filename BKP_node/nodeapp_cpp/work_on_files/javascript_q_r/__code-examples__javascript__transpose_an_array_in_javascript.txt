@@ -1,0 +1,3 @@
+__code-examples__javascript__transpose_an_array_in_javascript__?
+array[0].map((_, colIndex) =&gt; array.map(row =&gt; row[colIndex]));
+class Solution {     solve(matrix) {         let arr=[];         for(let i=0;i&lt;matrix.length;i++){             arr.push([])             for(let j=0;j&lt;matrix.length;j++){                 arr[i].push(matrix[j][i])             }         }         return arr     } }

@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_only_number_allowed_to_10_digit__?
+&lt;script type=&quot;text/javascript&quot;&gt;   $(document).ready(function() {	   $(&quot;#phone_work&quot;).attr(&quot;maxlength&quot;, &quot;10&quot;);   $(&quot;#phone_work&quot;).keypress(function(e) {     var kk = e.which;     if(kk &lt; 48 || kk &gt; 57)       e.preventDefault();   }); }); &lt;/script&gt;

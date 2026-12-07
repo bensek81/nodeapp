@@ -1,0 +1,2 @@
+__code-examples__sql__where_date_%3D_max%28date%29_in_sql__?
+SELECT report_id, computer_id, date_entered FROM reports AS a WHERE date_entered = ( SELECT MAX(date_entered) FROM reports );

@@ -1,0 +1,2 @@
+__code-examples__html__html_if_en_change_to_ltr__?
+&lt;?php $language = str_replace('_', '-', app()-&gt;getLocale()); if ($language == 'ar') {     $dir = 'rtl'; } else {     $dir = 'ltr'; } ?&gt; &lt;html lang=&quot;{{ str_replace('_', '-', app()-&gt;getLocale()) }}&quot; dir=&quot;&lt;?php echo $dir; ?&gt;&quot;&gt;  &lt;/html&gt;

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__axios_node_js_set_user_agent__?
+axios
+    .get(`url`, 
+{ headers: { 'User-Agent': 'YOUR-SERVICE-NAME' }  } )
+    .then(response => {
+      
+      // here will be cheerio scraping
+    })
+    .catch(function(e) {
+      console.log(e);
+    });

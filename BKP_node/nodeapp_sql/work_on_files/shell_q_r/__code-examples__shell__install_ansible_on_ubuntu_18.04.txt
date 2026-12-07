@@ -1,0 +1,5 @@
+__code-examples__shell__install_ansible_on_ubuntu_18.04__?
+$ sudo apt update $ sudo apt install software-properties-common $ sudo add-apt-repository --yes --update ppa:ansible/ansible $ sudo apt install ansible 
+On Fedora: $ sudo dnf install ansible  On RHEL and CentOS: $ sudo yum install ansible  On Ubuntu: $ sudo apt-add-repository --yes --update ppa:ansible/ansible $ sudo apt install ansible  Using PIP: $ pip install --user ansible  On Alpine: $ apk add ansible  sudo apt install ansible 
+$ apk add ansible
+[root@ansible ~]# yum install epel-release -y

@@ -1,0 +1,2 @@
+__code-examples__cpp__faster_solutions__?
+#include &lt;bits/stdc++.h&gt; using namespace std;  #define ll long long ll ans = 0;  void solve(){ 	     cout &lt;&lt; ans &lt;&lt; &quot;\n&quot;; }  int main() { 	ios::sync_with_stdio(0); 	cin.tie(0); cout.tie(0);  	int t, i=1; 	cin &gt;&gt; t; 	while(t--) { 		cout &lt;&lt; &quot;Case #&quot; &lt;&lt; i &lt;&lt; &quot;: &quot;; 		solve(); 		++i; 	} }

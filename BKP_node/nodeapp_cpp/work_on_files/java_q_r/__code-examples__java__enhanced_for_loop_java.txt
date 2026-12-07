@@ -1,0 +1,7 @@
+__code-examples__java__enhanced_for_loop_java__?
+class AssignmentOperator {    public static void main(String[] args) {              char[] vowels = {'a', 'e', 'i', 'o', 'u'};       // foreach loop       for (char item: vowels) {          System.out.println(item);       }    } }
+ for(int name: array)         {             System.out.print(name + &quot; &quot;);         }
+for (String element : array) {    System.out.println(&quot;Element: &quot; + element);}
+As of Java 5, the enhanced for loop was introduced. This is mainly used to traverse collection of elements including arrays.   Syntax :  for(declaration : expression) {    // Statements } Declaration &minus; The newly declared block variable, is of a type compatible with the elements of the array you are accessing. The variable will be available within the for block and its value would be the same as the current array element. Expression &minus; This evaluates to the array you need to loop through. The expression can be an array variable or method call that returns an array.
+String[] myArray = {&quot;Enhanced for loops&quot;, &quot;are cool&quot;, &quot;and save time!&quot;};  for (String myValue : myArray) {     System.out.println(myValue); }  /*Result: Enhanced for loops are cool and save time! */
+for (int i=0; i &lt; array.length; i++) {    System.out.println(&quot;Element: &quot; + array[i]);}

@@ -1,0 +1,2 @@
+__code-examples__javascript__datepicker_on_change__?
+$(&quot;#datepicker&quot;).on(&quot;change&quot;,function(){         var selected = $(this).val();         alert(selected);     });

@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_append_text_to_div__?
+$( &quot;#divId&quot; ).append( &quot;&lt;p&gt;Test&lt;/p&gt;&quot; );
+$('#someParent').append('&lt;div&gt;I am new here&lt;/div&gt;');    
+$(&quot;p&quot;).append(&quot; &lt;b&gt;Appended text&lt;/b&gt;.&quot;);
+$( &quot;.inner&quot; ).append( &quot;&lt;p&gt;Test&lt;/p&gt;&quot; );
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js&quot;&gt;&lt;/script&gt; &lt;script&gt; $(document).ready(function(){   $(&quot;#btn1&quot;).click(function(){     $(&quot;p&quot;).append(&quot; &lt;b&gt;Appended text&lt;/b&gt;.&quot;);   });    $(&quot;#btn2&quot;).click(function(){     $(&quot;ol&quot;).append(&quot;&lt;li&gt;Appended item&lt;/li&gt;&quot;);   }); }); &lt;/script&gt; &lt;/head&gt; &lt;body&gt;  &lt;p&gt;This is a paragraph.&lt;/p&gt; &lt;p&gt;This is another paragraph.&lt;/p&gt;  &lt;ol&gt;   &lt;li&gt;List item 1&lt;/li&gt;   &lt;li&gt;List item 2&lt;/li&gt;   &lt;li&gt;List item 3&lt;/li&gt; &lt;/ol&gt;  &lt;button id=&quot;btn1&quot;&gt;Append text&lt;/button&gt; &lt;button id=&quot;btn2&quot;&gt;Append list items&lt;/button&gt;  &lt;/body&gt; &lt;/html&gt;

@@ -1,0 +1,3 @@
+__code-examples__css__open_sublime_text_3_from_terminal_mac__?
+ln -s &quot;/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl&quot; /usr/local/bin/subl 
+export PATH=/bin:/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin:$PATH export EDITOR='subl -w' 

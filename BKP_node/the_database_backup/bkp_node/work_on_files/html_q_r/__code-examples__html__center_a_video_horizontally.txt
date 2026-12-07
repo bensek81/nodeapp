@@ -1,0 +1,3 @@
+__code-examples__html__center_a_video_horizontally__?
+/*option 1:this makes the video responsive*/ .videoDiv {     width: 70%; /*or whatever % you prefer*/     margin: 0 auto;     display: block; }  /* option 2* does not make the video responsive*/  .videoDiv{   margin:0 auto;   display: block; }   
+&lt;div class=&quot;videoDiv&quot;&gt;   &lt;video width=&quot;100%&quot; controls&gt;     &lt;source src=&quot;https://www.w3schools.com/html/mov_bbb.mp4&quot; type=&quot;video/mp4&quot;&gt;     &lt;source src=&quot;https://www.w3schools.com/html/mov_bbb.ogg&quot; type=&quot;video/ogg&quot;&gt;   Your browser does not support the video tag.   &lt;/video&gt; &lt;/div&gt;

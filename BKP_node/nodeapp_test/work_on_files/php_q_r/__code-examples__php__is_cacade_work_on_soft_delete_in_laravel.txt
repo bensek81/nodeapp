@@ -1,0 +1,2 @@
+__code-examples__php__is_cacade_work_on_soft_delete_in_laravel__?
+ put this code in model:  protected static function boot() {     parent::boot();      static::deleting(function($offer) {         $offer-&gt;services()-&gt;delete();     }); }  And added missing     use SoftDeletes; protected $dates = ['deleted_at'];

@@ -1,0 +1,7 @@
+__code-examples__shell__git_set_name_and_email__?
+git config --global user.name &quot;Your Name&quot; git config --global user.email &quot;youremail@yourdomain.com&quot;
+# FOR ALL REPOS ## change username git config --global user.name &quot;John Doe&quot; ## change email address git config --global user.email &quot;johndoe@example.com&quot;  # FOR CURRENT-DIRECTORY REPO ONLY ## change username git config user.name &quot;John Doe&quot; ## change email address git config user.email &quot;johndoe@example.com&quot;
+git config --global user.email &quot;my.adresse@hotmail.com&quot; git config --global user.name &quot;My Name&quot;
+To set your global username/email configuration: Open the command line. Set your username: git config --global user.name &quot;FIRST_NAME LAST_NAME&quot; Set your email address: git config --global user.email &quot;MY_NAME@example.com&quot; To set repository-specific username/email configuration: From the command line, change into the repository directory. Set your username: git config user.name &quot;FIRST_NAME LAST_NAME&quot; Set your email address: git config user.email &quot;MY_NAME@example.com&quot; Verify your configuration by displaying your configuration file: cat .git/config
+git config --global user.name &quot;My Name&quot;
+git config --global user.name &quot;Peter&quot; git config --global user.email &quot;peter@gmail.com&quot; 

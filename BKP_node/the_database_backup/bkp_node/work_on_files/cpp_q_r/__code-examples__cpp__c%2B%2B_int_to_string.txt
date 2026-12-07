@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_int_to_string__?
+#include &lt;string&gt;   std::string s = std::to_string(42);
+#include &lt;iostream&gt; #include&lt;string&gt; using namespace std; int main() { int i = 11; float f = 12.3; string str = to_string(i); strinf fstr = to_string(f); }
+#include &lt;string&gt; using namespace std;  int iIntAsInt = 658; string sIntAsString = to_string(iIntAsInt);
+int x = 5; string str = to_string(x);
+std::to_string(23213.123)
+// ----------------------------------- C++ 11 and onwards // EXAMPLE #include &lt;string&gt; int iIntAsInt = 658; std::string sIntAsString = to_string(iIntAsInt);  /* SYNTAX to_string(&lt;your-integer&gt;) */  // ----------------------------------- BEFORE C++ 11 // EXAMPLE #include &lt;sstream&gt; #include &lt;string&gt; int iYourInt = 5; std::stringstream ssYourInt_AsStream &lt;&lt; iYourInt; std::string sYourInt_AsString = ssYourInt_AsStream.str();

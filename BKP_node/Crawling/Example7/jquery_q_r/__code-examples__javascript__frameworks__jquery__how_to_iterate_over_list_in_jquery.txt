@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_iterate_over_list_in_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__how_to_iterate_over_list_in_jquery__?
+var listItems = $("#productList li");
+listItems.each(function(idx, li) {
+    var product = $(li);
+
+    // and the rest of your code
+});

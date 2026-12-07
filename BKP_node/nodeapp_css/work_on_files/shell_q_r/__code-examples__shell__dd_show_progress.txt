@@ -1,0 +1,4 @@
+__code-examples__shell__dd_show_progress__?
+dd if=/path/to/input of=/path/to/output status=progress
+sudo dd if=input_file of=output_file status=progress
+sudo kill -USR1 $(pgrep ^dd) 

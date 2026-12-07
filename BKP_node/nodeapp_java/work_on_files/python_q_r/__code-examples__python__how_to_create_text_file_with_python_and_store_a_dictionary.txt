@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_text_file_with_python_and_store_a_dictionary__?
+import json  Dict = {'Dict': Dict}  with open('file.txt', 'w') as file:      file.write(json.dumps(Dict))

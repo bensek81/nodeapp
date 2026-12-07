@@ -1,0 +1,2 @@
+__code-examples__javascript__chrome_extension_get_current_tab_url__?
+chrome.tabs.query({currentWindow: true, active: true}, function(tabs){     console.log(tabs[0].url); }); 

@@ -1,0 +1,2 @@
+__code-examples__css__mvc_dynamic_css__?
+&lt;style&gt;     div.col-md-4 {        background-color: @Model.BGColor;        text-decoration: @Model.TextDec;        border-style: @Model.BRDStyle;        border-width: @Model.BRDWidth;      } &lt;/style&gt;

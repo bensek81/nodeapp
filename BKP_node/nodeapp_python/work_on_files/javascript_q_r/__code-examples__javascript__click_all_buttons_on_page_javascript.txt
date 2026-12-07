@@ -1,0 +1,2 @@
+__code-examples__javascript__click_all_buttons_on_page_javascript__?
+   // Get all buttons with the name 'all' and store in a NodeList called 'buttons'    var buttons = document.getElementsByName('all');      // Loop through NodeList and call the click() function on each button     for(var i = 0; i &lt;= buttons.length; i++)          buttons[i].click(); 

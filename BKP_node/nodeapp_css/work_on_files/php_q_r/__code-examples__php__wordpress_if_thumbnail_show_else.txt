@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_if_thumbnail_show_else__?
+&lt;?php if ( has_post_thumbnail() ) { the_post_thumbnail(); } else { ?&gt; &lt;img src=&quot;&lt;?php bloginfo('template_directory'); ?&gt;/images/default-image.jpg&quot; alt=&quot;&lt;?php the_title(); ?&gt;&quot; /&gt; &lt;?php } ?&gt; 

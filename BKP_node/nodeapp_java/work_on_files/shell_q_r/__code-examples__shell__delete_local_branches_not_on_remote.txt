@@ -1,0 +1,5 @@
+__code-examples__shell__delete_local_branches_not_on_remote__?
+git branch -vv | grep ': gone]'|  grep -v &quot;\*&quot; | awk '{ print $1; }' | xargs -r git branch -D
+git fetch -p &amp;&amp; for branch in $(git branch -vv | grep ': gone]' | awk '{print $1}'); do git branch -D $branch; done 
+git fetch --all --prune
+# Fetch changes from all remotes and locally delete  # remote deleted branches/tags etc # --prune will do the job :-; git fetch --all --prune

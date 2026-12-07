@@ -1,0 +1,4 @@
+__code-examples__shell__julia_install_linux__?
+# How does the last version Julia install in Ubuntu 16.04 or above?  # Wget&nbsp;Magic # Copy and paste on your favorite linux console :) cd ~/Downloads &amp;&amp; wget -q -O- https://julialang.org/downloads/ | grep -Po '(?&lt;=href=&quot;)[^&quot;]*' | grep https://julialang-s3.julialang.org/bin/linux/x64/ | head -1 | xargs wget -O julia-x86_64.tar.gz &amp;&amp; mkdir julia-x86_64 &amp;&amp; tar -xvzf julia-x86_64.tar.gz -C julia-x86_64 --strip-components 1 &amp;&amp; sudo cp -r julia-x86_64 /opt/ &amp;&amp; sudo ln -s /opt/julia-x86_64/bin/julia /usr/local/bin/julia &amp;&amp; julia
+sudo apt-get update -y sudo apt-get install -y julia  julia
+# Windows choco install julia --confirm  # Mac brew cask install julia  # Debian/Ubuntu sudo apt install julia

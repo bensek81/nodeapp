@@ -1,0 +1,6 @@
+__code-examples__php__laravel_base_url__?
+{{ URL::previous() }} 
+URL::to('/');
+// Get the base URL. echo url('');  // Get the app URL from configuration which we set in .env file. echo config('app.url');  
+use Illuminate\Support\Facades\URL;  echo URL::current();
+{{ URL::asset('css/css.css') }} 

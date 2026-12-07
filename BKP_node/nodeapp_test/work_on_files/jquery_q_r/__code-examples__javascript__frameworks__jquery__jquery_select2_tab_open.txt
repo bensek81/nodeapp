@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_select2_tab_open__?
+// on first focus (bubbles up to document), open the menu
+$(document).on('focus', '.select2-selection.select2-selection--single', function (e) {
+  $(this).closest(".select2-container").siblings('select:enabled').select2('open');
+});

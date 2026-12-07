@@ -1,0 +1,5 @@
+__code-examples__java__how_to_delete_character_in_string_java__?
+// remove last character from string in java public class SubstringDemo {    public static void main(String[] args)    {       String strInput = &quot;Flower Brackets!&quot;;       String strOutput = strInput.substring(0, strInput.length() - 1);       System.out.println(strOutput);    } }
+// how to remove particular character from string public class RemoveParticularCharacter {    public static void main(String[] args)    {       String strInput = &quot;Hello world java&quot;;       System.out.println(removeCharacter(strInput, 6));    }    public static String removeCharacter(String strRemove, int r)    {       return strRemove.substring(0, r) + strRemove.substring(r + 1);    } }
+# subString(int start, int end);  String a = &quot;Hello!&quot;; b = a.subString(0,a.length()-1) #Remove the last String # b should be &quot;Hello&quot; then
+if(String.charAt(1) == String.charAt(2){    //I want to remove the individual character at index 2.  } 

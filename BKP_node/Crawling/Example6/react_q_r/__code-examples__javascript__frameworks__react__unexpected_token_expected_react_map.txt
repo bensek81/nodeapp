@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__unexpected_token_expected_react_map__?
+<Field keyValues={clients.map(client => ({
+    key: client.Name,
+    value: client.Id 
+}))} />

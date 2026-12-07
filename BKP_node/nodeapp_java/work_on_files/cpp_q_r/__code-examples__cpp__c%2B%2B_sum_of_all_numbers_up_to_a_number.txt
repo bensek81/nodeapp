@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_sum_of_all_numbers_up_to_a_number__?
+// Method 1: Mathematical -&gt; Sum up numbers from 1 to n  int sum(int n){ 	return (n * (n+1)) / 2; }  // Method 2: Using a for-loop -&gt; Sum up numbers from 1 to n  int sum(int n){ 	int tempSum = 0;    	for (int i = n; i &gt; 0; i--){      	tempSum += i;       }   	return tempSum;  }  // Method 3: Using recursion -&gt; Sum up numbers from 1 to n  int sum(int n){ 	return n &gt; 0 ? n + sum(n-1) : 0;  }

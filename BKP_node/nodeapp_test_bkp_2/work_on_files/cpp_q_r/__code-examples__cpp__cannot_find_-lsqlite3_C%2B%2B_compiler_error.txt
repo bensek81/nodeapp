@@ -1,0 +1,2 @@
+__code-examples__cpp__cannot_find_-lsqlite3_C%2B%2B_compiler_error__?
+to use sqlite3 in your C++ / C source code you should download the amalgamation C source file at &quot;https://www.sqlite.org/download.html&quot;    then extract the source files in your source folder.    Then in your code you include sqlite3 with : #include &quot;sqlite3.h&quot;  and finaly you compile your program with : gcc yourSourceFile.cpp sqlite3.c -o yourExeFile.exe

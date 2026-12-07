@@ -1,0 +1,2 @@
+__code-examples__shell__git_checkout_branch_on_different_remote__?
+# First fetch all new_remote refs git fetch new_remote # Then git checkout -b &lt;branchname&gt; --track new_remote/&lt;branchname&gt;

@@ -1,0 +1,5 @@
+__code-examples__css__background-image_linear-gradient_url__?
+body {   background: #eb01a5;   background-image: url(&quot;IMAGE_URL&quot;); /* fallback */   background-image: url(&quot;IMAGE_URL&quot;), linear-gradient(#eb01a5, #d13531); /* W3C */ }
+.background_img {     background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)), url(../Image/bg.jpg);     /* background-image: url(../Image/bg.jpg); */     width: 100%;     height: auto;     background-repeat: no-repeat !important;     background-size: cover !important;     background-position: center !important; }
+background-image: url(&quot;IMAGE_URL&quot;), linear-gradient(#eb01a5, #d13531);
+  body {     background-image: url(&quot;http://www.skrenta.com/images/stackoverflow.jpg&quot;), linear-gradient(red, yellow);     background-image: url(&quot;http://www.skrenta.com/images/stackoverflow.jpg&quot;), -webkit-gradient(linear, left top, left bottom, from(red), to(yellow));     background-image: url(&quot;http://www.skrenta.com/images/stackoverflow.jpg&quot;), -moz-linear-gradient(top, red, yellow);   }

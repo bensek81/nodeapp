@@ -1,0 +1,2 @@
+__code-examples__cpp__qt_can%27t_use_%5E_operator_on_qchar__?
+// ^ operator is not defined for QChar, you have to convert it to char first QChar a = 'x'; char b = a.toLatin1();  char c = b ^ 0x0f;

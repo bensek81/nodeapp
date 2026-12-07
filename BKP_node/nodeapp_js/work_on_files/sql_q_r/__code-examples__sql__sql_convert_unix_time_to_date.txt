@@ -1,0 +1,2 @@
+__code-examples__sql__sql_convert_unix_time_to_date__?
+select FROM_UNIXTIME(UNIX_TIMESTAMP(),'%a %b %d %H:%i:%s UTC %Y');

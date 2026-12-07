@@ -1,0 +1,5 @@
+__code-examples__sql__temp_tables_in_sql_server__?
+CREATE TABLE #haro_products ( &nbsp;&nbsp;&nbsp;&nbsp;product_name VARCHAR(MAX), &nbsp;&nbsp;&nbsp;&nbsp;list_price DEC(10,2) );
+-- CREATE TEMP TABLE  Create Table #MyTempTable (     EmployeeID int ); 
+DECLARE @TempTable AS TABLE(//Mention your columns in here.//) After that you can insert into this table later.
+SELECT * INTO #&lt;Temp_Table_Name&gt; FROM &lt;TableName&gt; WHERE &lt;Conditions&gt; ORDER BY &lt;Col_Names OrderSeq&gt; OPTION &lt;Options&gt;

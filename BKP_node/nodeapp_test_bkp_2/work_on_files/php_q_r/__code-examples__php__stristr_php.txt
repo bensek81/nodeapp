@@ -1,0 +1,4 @@
+__code-examples__php__stristr_php__?
+#Case-insensitive strstr() #stristr(string $haystack, string $needle, bool $before_needle = false): string|false #Returns all of haystack starting from and including the first occurrence of needle to the end.  &lt;?php   $email = 'USER@EXAMPLE.com';   echo stristr($email, 'e'); // outputs ER@EXAMPLE.com   echo stristr($email, 'e', true); // outputs US ?&gt;
+&lt;?php   $string = 'Hello World!';   if(stristr($string, 'terre') === FALSE) {    echo '&quot;terre&quot; non trouv&eacute; dans la cha&icirc;ne de caract&egrave;res';   } // affiche : &quot;terre&quot; non trouv&eacute; dans la cha&icirc;ne de caract&egrave;res ?&gt;
+stristr ( string $haystack , mixed $needle [, bool $before_needle = FALSE ] ) : string 

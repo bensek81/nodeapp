@@ -1,0 +1,5 @@
+__code-examples__cpp__return_use_in_c%2B%2B__?
+Terminates the execution of a function and returns control to the calling function (or to the operating system if you transfer control from the main function). Execution resumes in the calling function at the point immediately following the call
+void printChars(char c, int count) {     for (int i=0; i&lt;count; i++) {        cout &lt;&lt; c;     }//end for         return;  // Optional because it's a void function }//end printChars 
+// Multiple return statements often increase complexity. int max(int a, int b) {     if (a &gt; b) {         return a;     } else {         return b;     } }//end max 
+// Single return at end often improves readability. int max(int a, int b) {     int maxval;     if (a &gt; b) {         maxval = a;     } else {         maxval = b;     }     return maxval; }//end max 

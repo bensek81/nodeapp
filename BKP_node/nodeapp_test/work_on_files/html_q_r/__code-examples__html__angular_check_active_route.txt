@@ -1,0 +1,2 @@
+__code-examples__html__angular_check_active_route__?
+&lt;a [routerLink]=&quot;['/home']&quot; routerLinkActive=&quot;is-active&quot;&gt;Home&lt;/a&gt;  &lt;!-- More than one class: --&gt; &lt;a [routerLink]=&quot;['/home']&quot; [routerLinkActive]=&quot;['is-active']&quot;&gt;Home&lt;/a&gt;

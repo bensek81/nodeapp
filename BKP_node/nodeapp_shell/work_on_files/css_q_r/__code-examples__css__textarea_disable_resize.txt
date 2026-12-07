@@ -1,0 +1,7 @@
+__code-examples__css__textarea_disable_resize__?
+textarea {   resize: none; }
+textarea {   /* for all text* area elements */   resize: none; }  #foo {                  /* for particular id */   resize: none; }
+textarea { 	resize: none; }
+&lt;textarea class=&quot;myTextArea&quot;&gt;&lt;/textarea&gt; &lt;style&gt;   .myTextArea {     resize: none;   } &lt;/style&gt;
+&lt;textarea style=&quot;resize: none;&quot;&gt;&lt;/textarea&gt;
+to disable all  textarea { resize: none; } only vertical resize  textarea { resize: vertical; } only horizontal resize  textarea { resize: horizontal; }  disable vertical and horizontal with limit  textarea { resize: horizontal; max-width: 400px; min-width: 200px; } disable horizontal and vertical with limit  textarea { resize: vertical; max-height: 300px; min-height: 200px; }

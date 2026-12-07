@@ -1,0 +1,2 @@
+__code-examples__shell__remote%3A_Please_see_https%3A%2F%2Fgithub.blog%2F2020-07-30-token-authentication-requirements-for-api-and-git-operations%2F_for_more_information.__?
+#1. Generate access-token from Github  # Settings-&gt;Developer Settings-&gt;Personal access tokens-&gt;Generate new token  #2. Update URL for origin locally:  git remote set-url origin https://&lt;token&gt;@&lt;git_url&gt;.git

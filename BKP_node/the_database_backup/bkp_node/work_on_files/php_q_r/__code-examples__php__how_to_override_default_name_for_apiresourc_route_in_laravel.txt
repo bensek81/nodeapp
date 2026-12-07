@@ -1,0 +1,2 @@
+__code-examples__php__how_to_override_default_name_for_apiresourc_route_in_laravel__?
+Route::resource('photo', 'PhotoController', ['parameters' =&gt; [     'photo' =&gt; 'user_photo' ]]); 

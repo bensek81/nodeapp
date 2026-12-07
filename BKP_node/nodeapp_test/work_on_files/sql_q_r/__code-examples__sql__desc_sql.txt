@@ -1,0 +1,6 @@
+__code-examples__sql__desc_sql__?
+SELECT id,&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;first_name, &nbsp;&nbsp;&nbsp;&nbsp;last_name,  &nbsp;&nbsp;FROM customer &nbsp;&nbsp;ORDER BY last_name ASC; 
+//this_for_descending_order..   SELECT * FROM TableName ORDER BY columnName DESC;  // this_for_ascending_order.. SELECT * FROM TableName ORDER BY columnName ASC;
+Used with ORDER BY to return the data in ascending order. Example: Apples, Bananas, Peaches, Raddish
+  SELECT * FROM Customers ORDER BY CustomerName DESC; 
+Used with ORDER BY to return the data in descending order. Example: Raddish, Peaches, Bananas, Apples

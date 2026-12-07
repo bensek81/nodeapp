@@ -1,0 +1,4 @@
+__code-examples__php__wordpress_wpdb__?
+&lt;?php // 1st Method - Declaring $wpdb as global and using it to execute an SQL query statement that returns a PHP object global $wpdb; $results = $wpdb-&gt;get_results( &quot;SELECT * FROM {$wpdb-&gt;prefix}options WHERE option_id = 1&quot;, OBJECT ); 
+&lt;?php  if ( ! defined('ABSPATH') ) {     /** Set up WordPress environment */     require_once( dirname( __FILE__ ) . '/wp-load.php' ); }  global $wpdb; $results = $wpdb-&gt;get_results( &quot;SELECT * FROM table_bame&quot;, OBJECT );  print_r($results);
+global $wpdb;

@@ -1,0 +1,4 @@
+__code-examples__python__my_django_template_doesnt_want_to_load_the_static_file__?
+STATIC_URL = '/static/' STATIC_ROOT = os.path.join(BASE_DIR, &quot;/static/&quot;)  STATICFILES_DIRS = (      STATIC_ROOT,         ) 
+STATICFILES_DIRS = [BASE_DIR / 'static']
+&lt;html&gt;     &lt;head&gt;        {% load staticfiles %} &lt;!-- Prepare django to load static files --&gt;     &lt;/head&gt;     &lt;body&gt;         &lt;img src={% static &quot;image.jpg&quot; %}&gt;     &lt;/body&gt; &lt;/html&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__bq_show_pretty_json__?
+bq show --format=prettyjson bigquery-public-data:samples.wikipedia | jq '.schema.fields' 

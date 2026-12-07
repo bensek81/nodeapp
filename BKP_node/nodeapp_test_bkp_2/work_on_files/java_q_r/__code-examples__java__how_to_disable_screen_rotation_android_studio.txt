@@ -1,0 +1,6 @@
+__code-examples__java__how_to_disable_screen_rotation_android_studio__?
+android:screenOrientation=&quot;portrait&quot; 
+&lt;activity android:name=&quot;.SomeActivity&quot;     android:label=&quot;@string/app_name&quot;     android:screenOrientation=&quot;portrait&quot; /&gt;
+//put this &lt; this.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);  // &gt; In your MainActivity.java
+&lt;!-- inside of your AndroidManifest.xml --&gt; &lt;activity android:name=&quot;.MainActivity&quot; 		  android:screenOrientation=&quot;portrait&quot;/&gt;
+&lt;activity         ...         ...         android:screenOrientation=&quot;nosensor&quot;&gt;

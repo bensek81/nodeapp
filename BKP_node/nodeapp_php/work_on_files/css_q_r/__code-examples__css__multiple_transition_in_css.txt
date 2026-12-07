@@ -1,0 +1,4 @@
+__code-examples__css__multiple_transition_in_css__?
+.nav a {   transition: color .2s, text-shadow .2s; }
+.nav a { transition-property: color, background-position; transition-duration: .2s; transition-timing-function: ease-in-out; }
+.class-name {   /* element transitions top and font-size for two seconds */   transition: height 2s ease-in-out, font-size 2s ease-in-out; }

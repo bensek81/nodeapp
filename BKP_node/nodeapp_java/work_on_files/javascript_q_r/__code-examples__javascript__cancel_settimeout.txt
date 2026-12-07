@@ -1,0 +1,4 @@
+__code-examples__javascript__cancel_settimeout__?
+var myVar;  function myFunction() {   myVar = setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000); }  function myStopFunction() {   clearTimeout(myVar); }
+var timer1 = setTimeout(function() { removeStatusIndicator(); }, statusTimeout);  clearTimeout(timer1)
+// wait 1000ms and then run func() let myTimeout = setTimeout(func, 1000); // cancel the timeout clearTimeout(myTimeout);

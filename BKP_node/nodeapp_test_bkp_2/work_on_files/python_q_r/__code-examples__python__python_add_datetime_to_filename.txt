@@ -1,0 +1,2 @@
+__code-examples__python__python_add_datetime_to_filename__?
+from datetime import datetime  date = datetime.now().strftime(&quot;%Y_%m_%d-%I:%M:%S_%p&quot;) print(f&quot;filename_{date}&quot;)  'filename_2020_08_12-03:29:22_AM'

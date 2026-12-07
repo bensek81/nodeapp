@@ -1,0 +1,2 @@
+__code-examples__sql__execute_sql_stored_procedure_in_powershell__?
+$rrex = Invoke-Sqlcmd -ServerInstance &quot;OurServer&quot; -Database &quot;OurDatabase&quot; -Query &quot;EXEC stpGetData&quot;  foreach ($rrec in $rrex) {     if ($rrec.IdVar -notmatch &quot;V-[1-8]{1}&quot;)     {         $rrec.Id     } }

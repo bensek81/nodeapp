@@ -1,0 +1,5 @@
+__code-examples__php__eloquent_where_in__?
+$users = DB::table('users')-&gt;whereIn('id', array(1, 2, 3))-&gt;get()
+$users = DB::table('users')-&gt;whereIn('id', array(1, 2, 3))-&gt;get() 
+$users = Users::whereIn('id', array(1, 2, 3))-&gt;get()
+Table::where('Column', Value)-&gt;where('NewColumn', Value)-&gt;get();

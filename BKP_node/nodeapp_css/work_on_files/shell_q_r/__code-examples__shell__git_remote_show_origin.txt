@@ -1,0 +1,7 @@
+__code-examples__shell__git_remote_show_origin__?
+ git config --get remote.origin.url
+git config --get remote.origin.url
+# If you require full output and you are on a network that can reach the remote repo where the origin resides  git remote show origin 
+git remote show origin
+$ git remote -v origin	https://github.com/schacon/ticgit (fetch) origin	https://github.com/schacon/ticgit (push)
+# when you are not connected to the network, you can use this git config --get remote.origin.url 

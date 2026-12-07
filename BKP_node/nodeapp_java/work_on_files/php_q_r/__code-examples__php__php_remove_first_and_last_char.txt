@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_first_and_last_char__?
+&lt;?php  $string = &quot;hello world&quot;;  // create a substring starting 1 character from // the beginning and ending 1 character from the end $trimmed = substr($string, 1, -1);  echo $trimmed; // prints &quot;ello worl&quot;

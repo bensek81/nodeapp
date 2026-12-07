@@ -1,0 +1,5 @@
+__code-examples__php__remove_space_from_start_and_end_of_string_in_php__?
+&lt;?php $stripped = str_replace(' ', '', &quot;10 1000 0000 000&quot;); echo $stripped;
+&lt;?php $phone = preg_replace( '/\s+/', '', &quot;01234 567890&quot; ); echo $phone;
+$words = '      my words     '; $words = trim($words); var_dump($words); // string(8) &quot;my words&quot; 
+  $trimmed&nbsp;=&nbsp;trim($text); var_dump($trimmed);    

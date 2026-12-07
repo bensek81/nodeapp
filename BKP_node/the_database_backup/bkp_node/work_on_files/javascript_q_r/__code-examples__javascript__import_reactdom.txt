@@ -1,0 +1,4 @@
+__code-examples__javascript__import_reactdom__?
+import ReactDOM from 'react-dom';
+ReactDOM.render(element, container[, callback])
+import React from &quot;react&quot;;   import &quot;./index.css&quot;; import App from &quot;./App&quot;;  ReactDOM.render(   &lt;React.StrictMode&gt;     &lt;App /&gt;   &lt;/React.StrictMode&gt;,   document.getElementById(&quot;root&quot;) );

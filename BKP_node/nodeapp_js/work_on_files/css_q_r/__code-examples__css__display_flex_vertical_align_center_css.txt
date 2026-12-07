@@ -1,0 +1,6 @@
+__code-examples__css__display_flex_vertical_align_center_css__?
+/* Answer to: &quot;css flex vertical align&quot; */  .box {   display: flex;   align-items: center; /* Vertical */   justify-content: center; /* Horizontal */ }  .box div {   width: 100px;   height: 100px; }  /*   For more information go to:   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Aligning_Items_in_a_Flex_Container */
+.Aligner {   display: flex;   align-items: center;   justify-content: center; }  .Aligner-item {   max-width: 50%; }  .Aligner-item--top {   align-self: flex-start; }  .Aligner-item--bottom {   align-self: flex-end; } 
+&lt;div class=&quot;align-vertically&quot;&gt;   I am vertically centered! &lt;/div&gt;   /*Css  */  .align-vertically {   background: #13b5ea;   color: #fff;   display: flex;   align-items: center;   height: 200px; }
+justify-content: center; /* Horizontal */
+align-items: center; /* Vertical */

@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_query_to_convert_DD%2FMM%2FYYYY_to_YYYY-MM-DD__?
+SELECT CONVERT(varchar(10), CONVERT(date, '13/12/2016', 103), 120)

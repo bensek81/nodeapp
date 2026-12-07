@@ -1,0 +1,2 @@
+__code-examples__java__how_to_remove_components_from_a_JFRame_java__?
+ private JFrame frame = new JFrame();  ...  ...  frame.getContentPane().removeAll();  frame.repaint();

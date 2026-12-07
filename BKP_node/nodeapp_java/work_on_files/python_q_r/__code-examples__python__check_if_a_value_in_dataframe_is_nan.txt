@@ -1,0 +1,4 @@
+__code-examples__python__check_if_a_value_in_dataframe_is_nan__?
+df[df.isnull().any(axis=1)]
+#return a subset of the dataframe where the column name value == NaN  df.loc[df['column name'].isnull() == True] 
+# to mark NaN column as True df['your column name'].isnull() 

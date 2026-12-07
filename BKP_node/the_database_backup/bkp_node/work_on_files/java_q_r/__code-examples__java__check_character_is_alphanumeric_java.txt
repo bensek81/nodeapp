@@ -1,0 +1,2 @@
+__code-examples__java__check_character_is_alphanumeric_java__?
+ javaCopypublic class CheckCharAlpha {     public static void main(String[] args) {          boolean letterOrDigit = isAlphaNumeric('k');         System.out.println(letterOrDigit);     }      public static boolean isAlphaNumeric(char char1) {         return (char1 &gt;= 'a' &amp;&amp; char1 &lt;= 'z') || (char1 &gt;= 'A' &amp;&amp; char1 &lt;= 'Z') || (char1 &gt;= '0' &amp;&amp; char1 &lt;= '9');     } } 

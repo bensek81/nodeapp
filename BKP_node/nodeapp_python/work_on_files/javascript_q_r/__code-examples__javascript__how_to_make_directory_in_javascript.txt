@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_make_directory_in_javascript__?
+const fs = require('fs');  // directory path const dir = './views';  // create new directory fs.mkdir(dir, (err) =&gt; {     if (err) {         throw err;     }     console.log(&quot;Directory is created.&quot;); });

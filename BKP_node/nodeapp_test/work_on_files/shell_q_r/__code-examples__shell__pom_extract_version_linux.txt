@@ -1,0 +1,2 @@
+__code-examples__shell__pom_extract_version_linux__?
+mvn -q -Dexec.executable=echo -Dexec.args='${project.version}' --non-recursive exec:exec

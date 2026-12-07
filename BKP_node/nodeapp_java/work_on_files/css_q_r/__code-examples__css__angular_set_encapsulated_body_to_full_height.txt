@@ -1,0 +1,2 @@
+__code-examples__css__angular_set_encapsulated_body_to_full_height__?
+/*inside the component.css which html you want to be rendered full screen*/  :host {   display: flex;   flex-direction: column;   position: absolute;   top: 0;   bottom: 0;   left: 0;   right: 0; }

@@ -1,0 +1,2 @@
+__code-examples__java__subaray_in_java_by_slicing__?
+import java.util.Arrays; public class SlicingAnArray { &nbsp; &nbsp;public static void main(String args[]){ &nbsp; &nbsp; &nbsp; int intArray[] = {12, 14, 58, 225, 56, 96 , 3, 45, 8 }; &nbsp; &nbsp; &nbsp; intArray = Arrays.copyOfRange(intArray, 3, 7); &nbsp; &nbsp; &nbsp; System.out.println(Arrays.toString(intArray)); &nbsp; &nbsp;} }

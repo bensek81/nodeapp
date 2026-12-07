@@ -1,0 +1,4 @@
+__code-examples__shell__git_restore_to_remote__?
+git fetch origin git reset --hard origin/master 
+git fetch origin git reset --hard origin/master Remember this forever
+ git reset --hard &lt;commit-hash&gt;  git push -f origin master # only works for unprotected branches that allow force push

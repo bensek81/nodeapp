@@ -1,0 +1,2 @@
+__code-examples__html__boton_en_html_cambiar_texto__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;/head&gt;  &lt;body&gt;  &lt;button type=&quot;button&quot; id=&quot;botonOn&quot; onclick=&quot;FbotonOn()&quot;&gt; on &lt;/button&gt;  &lt;/body&gt; &lt;/html&gt;  &lt;script&gt; var valor = true function FbotonOn() {   var uno = document.getElementById('botonOn');   valor?uno.innerText = &quot;off&quot;:uno.innerText = &quot;on&quot;;   valor=!valor }  &lt;/script&gt;

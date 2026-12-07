@@ -1,0 +1,2 @@
+__code-examples__python__django_user_group_check__?
+from django.contrib.auth.models import User, Group  group = Group(name=&quot;Author&quot;) group.save() # Create a sample group. user = User.objects.get(username=&quot;Johndoe&quot;) # get Some User. user.groups.add(group) # Add User 'Johndoe' to a Group.  # check if user belongs to certain group. if user.groups.filter(name=group):   # do your stuff and give user access. else:   # redirect him

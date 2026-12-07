@@ -1,0 +1,4 @@
+__code-examples__php__return_last_insert_id_in_codeigniter__?
+$id = $this-&gt;db-&gt;insert_id();
+function add_post($post_data){    $this-&gt;db-&gt;insert('posts', $post_data);    $insert_id = $this-&gt;db-&gt;insert_id();     return  $insert_id; }
+$last_inserted_id = $this-&gt;db-&gt;insert_id();

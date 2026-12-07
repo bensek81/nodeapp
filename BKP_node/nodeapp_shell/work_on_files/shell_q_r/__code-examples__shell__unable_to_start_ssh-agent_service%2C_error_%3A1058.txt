@@ -1,0 +1,2 @@
+__code-examples__shell__unable_to_start_ssh-agent_service%2C_error_%3A1058__?
+ &gt; Get-Service -Name ssh-agent | Set-Service -StartupType Manual 

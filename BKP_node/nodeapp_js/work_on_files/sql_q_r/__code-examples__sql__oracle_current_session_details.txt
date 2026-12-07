@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_current_session_details__?
+SELECT sys_context('USERENV', 'SID') FROM DUAL;

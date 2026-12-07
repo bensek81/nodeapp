@@ -1,0 +1,2 @@
+__code-examples__cpp__See_Compilation_Time_in_c%2B%2B_Program__?
+#include &lt;bits/stdc++.h&gt; #include&lt;chrono&gt; using namespace std; auto start = chrono::steady_clock::now();  int main(){ 	     cout&lt;&lt;&quot;My name is Devil&quot;&lt;&lt;endl;      auto end= chrono::steady_clock::now();     auto diff = end - start;     cout&lt;&lt;chrono::duration&lt;double,milli&gt;(diff).count()&lt;&lt;&quot; ms&quot;&lt;&lt;endl;     return 0; }

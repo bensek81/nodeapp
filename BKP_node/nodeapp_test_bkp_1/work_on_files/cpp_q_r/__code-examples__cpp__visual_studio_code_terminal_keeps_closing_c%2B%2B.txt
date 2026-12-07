@@ -1,0 +1,2 @@
+__code-examples__cpp__visual_studio_code_terminal_keeps_closing_c%2B%2B__?
+//add system(&quot;pause&quot;); before return 0; in main() #include &lt;iostream&gt; int main() {   	std::cout &lt;&lt; &quot;Hello world!&quot; &lt;&lt; endl; //system(&quot;pause&quot;) dont make new line so you will need the endl 	system(&quot;pause&quot;);   	return 0; }

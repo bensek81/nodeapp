@@ -1,0 +1,2 @@
+__code-examples__javascript__get_tomorrows_date_using_moment__?
+let today     = moment();  let tomorrow  = moment().add(1,'days');  let yesterday = moment().add(-1, 'days'); 

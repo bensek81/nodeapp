@@ -1,0 +1,2 @@
+__code-examples__php__laravel_eloquent_get__column__?
+//return array of json Model::where('id', 1)-&gt;get(['column1','column2']); or Model::all(['column1']); //return array Model::whereNull('deleted_at')-&gt;pluck('column1');

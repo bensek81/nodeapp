@@ -1,0 +1,5 @@
+__code-examples__python__python_get_position_of_character_in_string__?
+foo = &quot;abcdefc&quot;  # Using find() foo.find('c') # Output: 2 foo.find('g') # Output: -1  # Using index() # foo.index() is like foo.find(), # But when the substring is not found, it raises an exception. foo.index('h') # ValueError: substring not found
+&gt;&gt;&gt; myString = 'Position of a character' &gt;&gt;&gt; myString.find('s') 2 &gt;&gt;&gt; myString.find('x') -1
+s = &quot;mouse&quot; animal_letter = s.find('s') print animal_letter
+my_var = 'mummy'. #Find the position of 'm'  #Using find - find returns the index for the first instance from the left. my_var.find('m') # Output: 0  #Using rfind - rfind returns the index for the first instance from the right. my_var.rfind('m') # Output: 3 # With find() and rfind(), when substring is not found, it returns -1.  #NB: You can use index() and rindex(). In this case, when the substring is not # found, it raises an exception.

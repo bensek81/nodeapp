@@ -1,0 +1,5 @@
+__code-examples__java__java_sort_2d_array__?
+Arrays.sort(myArr, (a, b) -&gt; a[0] - b[0]); 
+Arrays.sort(myArr,(double[] a,double[] b)-&gt;{                 //here multiple lines of code can be placed                 return a[0]-b[0];              });
+Arrays.sort(contests, (a, b) -&gt; Integer.compare(b[0],a[0])); //decreasing order      Arrays.sort(contests, (a, b) -&gt; Integer.compare(a[0],b[0]); //increasing order 
+Arrays.sort(myArr, (a, b) -&gt; a[0] - b[0]);

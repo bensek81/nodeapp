@@ -1,0 +1,2 @@
+__code-examples__javascript__delegate_jquery__?
+$(document).delegate(&quot;#myLabel&quot;, &quot;click&quot;, function() {   $(this).alert(&quot;myLabel click&quot;); });

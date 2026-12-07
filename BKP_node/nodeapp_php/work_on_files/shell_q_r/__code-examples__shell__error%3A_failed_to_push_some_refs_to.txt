@@ -1,0 +1,7 @@
+__code-examples__shell__error%3A_failed_to_push_some_refs_to__?
+git push -f origin master 
+git pull --rebase origin main git push origin main 
+git pull --rebase git push 
+git config --global pull.rebase true git config --global rebase.autoStash true 
+git commit -m &quot;initial commit&quot; git push origin +HEAD 
+git pull origin &lt;your-branch&gt;git push origin &lt;your-branch&gt;

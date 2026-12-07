@@ -1,0 +1,5 @@
+__code-examples__html__input_max_length__?
+&lt;form action=&quot;/action_page.php&quot;&gt;   &lt;label for=&quot;username&quot;&gt;Username:&lt;/label&gt;   &lt;input type=&quot;text&quot; id=&quot;username&quot; name=&quot;username&quot; maxlength=&quot;10&quot;&gt;&lt;br&gt;&lt;br&gt;   &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;
+&lt;input maxlength=&quot;10&quot; /&gt;
+&lt;input name=&quot;somename&quot;     oninput=&quot;javascript: if (this.value.length &gt; this.maxLength) this.value = this.value.slice(0, this.maxLength);&quot;     type = &quot;number&quot;     maxlength = &quot;6&quot;  /&gt;
+&lt;input type=&quot;text&quot; maxlength=&quot;4&quot;/&gt; 

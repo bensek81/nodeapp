@@ -1,0 +1,4 @@
+__code-examples__javascript__react_router_url_params__?
+import { Route, useParams } from &quot;react-router-dom&quot;;  // Route with URL param of id &lt;Route path=&quot;/:id&quot; children={&lt;Child /&gt;} /&gt;  // We can use the `useParams` hook here to access // the dynamic pieces of the URL. let { id } = useParams();
+const Child = ({ match }) =&gt; (   &lt;div&gt;     &lt;h3&gt;ID: {match.params.id}&lt;/h3&gt;   &lt;/div&gt; )
+&lt;Link to={{   pathname: '/tylermcginnis',   state: {     fromNotifications: true   } }}&gt;Tyler McGinnis&lt;/Link&gt;

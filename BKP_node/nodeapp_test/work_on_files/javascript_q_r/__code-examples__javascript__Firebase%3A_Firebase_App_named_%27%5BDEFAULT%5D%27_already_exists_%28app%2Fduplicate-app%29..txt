@@ -1,0 +1,6 @@
+__code-examples__javascript__Firebase%3A_Firebase_App_named_%27%5BDEFAULT%5D%27_already_exists_%28app%2Fduplicate-app%29.__?
+if (!firebase.apps.length) {    firebase.initializeApp({}); }else {    firebase.app(); // if already initialized, use that one } 
+if (!firebase.apps.length) {     firebase.initializeApp({}); }
+// Config file import * as firebase from &quot;firebase&quot;;  const config = {...};  export default !firebase.apps.length ? firebase.initializeApp(config) : firebase.app();  // Other file import firebase from '../firebase'; ... console.log(firebase.name); console.log(firebase.database());
+if (!firebase.apps.length) {     firebase.initializeApp(firebaseConfig); }
+// Config file import * as firebase from &quot;firebase&quot;;  const config = {...};  export default !firebase.apps.length ? firebase.initializeApp(config) : firebase.app();  // Other file import firebase from '../firebase'; ... console.log(firebase.name);

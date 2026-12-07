@@ -1,0 +1,4 @@
+__code-examples__php__how_to_fix_PHP_Fatal_error%3A_Allowed_memory_size_of_1610612736_bytes_exhausted__?
+export COMPOSER_MEMORY_LIMIT=-1
+php -d memory_limit=-1 composer.phar require hwi/oauth-bundle php-http/guzzle6-adapter php-http/httplug-bundle 
+In my case with Xampp with Windows 10  i just changed:  ;memory_limit=512M  by commenting this configuration, in php.ini to:  memory_limit =-1 

@@ -1,0 +1,2 @@
+__code-examples__python__django_get_part_of_queryset__?
+# According to documentation  # Limiting QuerySets # This is the equivalent of SQL&rsquo;s LIMIT and OFFSET clauses.  # For example, this returns the first 5 objects (LIMIT 5): &gt;&gt;&gt; Entry.objects.all()[:5]  # This returns the sixth through tenth objects (OFFSET 5 LIMIT 5): &gt;&gt;&gt; Entry.objects.all()[5:10]

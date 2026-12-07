@@ -1,0 +1,4 @@
+__code-examples__sql__sql_select_last_id__?
+#Where the the column name is &quot;ID&quot; and table name is &quot;tablename&quot; and ID naming is increasing numerical value. SELECT *  FROM tablename WHERE ID = (     SELECT MAX(ID)    	FROM Table)
+SELECT   (SELECT * FROM tableName ORDER BY col1 LIMIT 1)        AS first,   (SELECT * FROM tableName ORDER BY col1 DESC LIMIT 1)   AS last ;
+SELECT MAX(id) FROM &lt;tablename&gt;

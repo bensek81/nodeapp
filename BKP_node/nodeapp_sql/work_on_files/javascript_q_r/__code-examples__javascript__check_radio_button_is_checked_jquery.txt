@@ -1,0 +1,4 @@
+__code-examples__javascript__check_radio_button_is_checked_jquery__?
+// jQuery version 1.6 or above use:    $(&quot;#myRadioID&quot;).prop(&quot;checked&quot;, true);     //jQuery versions below 1.6 use:  $(&quot;#myRadioID&quot;).attr('checked', 'checked');
+$('input:radio[name=&quot;postage&quot;]').change(function(){          if ($(this).val() == 'Yes') {             //true         }         else {             //false         }     });
+$(document).ready(function(){   $('#submit_button').click(function() {     if (!$(&quot;input[name='name']:checked&quot;).val()) {        alert('Nothing is checked!');         return false;     }     else {       alert('One of the radio buttons is checked!');     }   }); });

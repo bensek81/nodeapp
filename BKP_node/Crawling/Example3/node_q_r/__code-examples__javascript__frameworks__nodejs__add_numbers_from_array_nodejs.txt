@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__add_numbers_from_array_nodejs__?
+console.log(
+  [].reduce((a, b) => a + b)
+)//these are the values//
+var values = [
+	'1',
+  	'2'
+]
+//makes a variable named total, adding together the values
+var total = values[0] + values[1]
+
+//prints out the variable named total
+console.log(total);

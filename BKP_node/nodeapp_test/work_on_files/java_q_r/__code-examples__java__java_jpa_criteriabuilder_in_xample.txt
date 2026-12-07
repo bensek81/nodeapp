@@ -1,0 +1,3 @@
+__code-examples__java__java_jpa_criteriabuilder_in_xample__?
+CriteriaQuery&lt;DeptEmployee&gt; criteriaQuery =  &nbsp;&nbsp;criteriaBuilder.createQuery(DeptEmployee.class); Root&lt;DeptEmployee&gt; root = criteriaQuery.from(DeptEmployee.class); In&lt;String&gt; inClause = criteriaBuilder.in(root.get(&quot;title&quot;)); for (String title : titles) { &nbsp;&nbsp;&nbsp;&nbsp;inClause.value(title); } criteriaQuery.select(root).where(inClause); 
+criteriaQuery.select(root) &nbsp;&nbsp;.where(root.get(&quot;title&quot;) &nbsp;&nbsp;.in(titles)); 

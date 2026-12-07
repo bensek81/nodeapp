@@ -1,0 +1,2 @@
+__code-examples__sql__sql_pick_random_row__?
+SELECT column FROM table ORDER BY RAND() LIMIT 1 

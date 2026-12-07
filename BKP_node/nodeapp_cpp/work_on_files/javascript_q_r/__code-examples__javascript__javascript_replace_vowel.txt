@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_replace_vowel__?
+function vowel2index(str) {    return str.replace(/[aeiou]/ig, (m, i) =&gt; i + 1); }

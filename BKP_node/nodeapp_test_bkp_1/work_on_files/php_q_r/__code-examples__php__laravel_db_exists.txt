@@ -1,0 +1,3 @@
+__code-examples__php__laravel_db_exists__?
+if (DB::table('orders')-&gt;where('finalized', 1)-&gt;exists()) {     // ... }  if (DB::table('orders')-&gt;where('finalized', 1)-&gt;doesntExist()) {     // ... }
+$users = User::where('email', '=', $request-&gt;input('email'))-&gt;first(); if ($users === null) {   // User does not exist } else {   // User exits }

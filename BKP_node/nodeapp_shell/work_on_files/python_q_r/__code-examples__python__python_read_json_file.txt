@@ -1,0 +1,7 @@
+__code-examples__python__python_read_json_file__?
+import json  with open('path_to_file/person.json') as f:   data = json.load(f)
+import json  with open('path_to_file/person.json') as f:   data = json.load(f)  print(data)
+import json  data = {&quot;key&quot;: &quot;value&quot;}  with open('data.json', 'w') as jsonfile:     json.dump(data, jsonfile) 
+import json  with open('data.txt') as json_file:     data = json.load(json_file)
+import json  with open('file_to_load.json', 'r') as file:   data = json.load(file)
+import json varRaw =''' {     &quot;from&quot;:{         &quot;max&quot; : &quot;xx:xx:xx:xx:xx:xx&quot;,         &quot;ip&quot; : &quot;192.168.0.20&quot;     },     &quot;data&quot;:{         &quot;id&quot;:&quot;value&quot;,         &quot;id&quot;: &quot;value&quot;,         &quot;id&quot;: &quot;value&quot;     } } ''' #string to json varJson = json.loads(varRaw) #get values from json  print(varJson['from']) #output wil be: {'max': 'xx:xx:xx:xx:xx:xx', 'ip': '192.168.0.20'} print(varJson['from']['ip']) #output wil be: 192.168.0.20

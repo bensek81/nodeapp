@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__jquery_checkbox_change_event__?
+//jQuery listen for checkbox change
+$("#myCheckBoxID").change(function() {
+    if(this.checked) {
+        //I am checked
+    }else{
+        //I'm not checked
+    }
+});__code-examples__javascript__frameworks__jquery__jquery_checkbox_change_event__?
+$(document).ready(function() {
+    //set initial state.
+    $('#textbox1').val($(this).is(':checked'));
+
+    $('#checkbox1').change(function() {
+        if($(this).is(":checked")) {
+            var returnVal = confirm("Are you sure?");
+            $(this).attr("checked", returnVal);
+        }
+        $('#textbox1').val($(this).is(':checked'));        

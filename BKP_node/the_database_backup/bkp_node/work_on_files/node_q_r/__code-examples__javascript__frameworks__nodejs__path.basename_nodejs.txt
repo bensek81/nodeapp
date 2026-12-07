@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__path.basename_nodejs__?
+/* The path.basename() method returns the last portion of a path,
+similar to the Unix basename command. Trailing directory separators
+are ignored, see path.sep. */
+
+path.basename('/foo/bar/baz/asdf/quux.html');
+// Returns: 'quux.html'
+
+path.basename('/foo/bar/baz/asdf/quux.html', '.html');
+// Returns: 'quux'

@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__get_data_from_mulitple_query_parameters_react__?
+import React from 'react';
+import {useLocation} from "react-router-dom";
+
+export default function Items() {
+ //Where parameter url = localhost:3000/items?name=pen&id=12
+  const search = useLocation().search;
+  const name = new URLSearchParams(search).get('name');  const id = new URLSearchParams(search).get('id');
+  return (
+    <div>
+      <h1>Items page</h1>
+      <p>{id}</p>      <p>{name}</p>    </div>
+  );
+}

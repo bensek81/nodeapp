@@ -1,0 +1,6 @@
+__code-examples__php__wordpress_get_user_by_id__?
+&lt;?php 	$user_id = get_current_user_id(); ?&gt;
+$current_user = wp_get_current_user(); echo($current_user-&gt;user_login);
+function get_the_ID() { // phpcs:ignore WordPress.NamingConventions.ValidFunctionName.FunctionNameInvalid &nbsp;&nbsp;&nbsp;&nbsp;$post = get_post(); &nbsp;&nbsp;&nbsp;&nbsp;return ! empty( $post ) ? $post-&gt;ID : false; } 
+echo get_the_ID();
+$user_obj = get_user_by('id', 1);

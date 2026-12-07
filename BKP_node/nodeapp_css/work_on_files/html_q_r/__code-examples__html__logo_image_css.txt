@@ -1,0 +1,2 @@
+__code-examples__html__logo_image_css__?
+&lt;!-- Try your best to make sure that your logo has a transparent background --&gt;  &lt;div class=&quot;container&quot;&gt;     &lt;img src=&quot;https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png&quot; alt=&quot;googleimage&quot;&gt; &lt;/div&gt;  &lt;!-- css: Set your container size to whatever you want --&gt;  .container{    border: 1px solid transparent;    width: 100px;    height: 100px; } .container img{    width: 100%;    height: auto; }

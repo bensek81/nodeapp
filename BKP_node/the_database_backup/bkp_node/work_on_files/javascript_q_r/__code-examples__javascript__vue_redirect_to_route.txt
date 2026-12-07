@@ -1,0 +1,4 @@
+__code-examples__javascript__vue_redirect_to_route__?
+&lt;button @click=&quot;goToHome()&quot;&gt; &lt;/button&gt;  //inside the script section, define the function:  methods:{    goToHome(){    this.$router.push('/home');        }   }  //if the route accepts params, you can also use this.$router.push({name:'home', params: {id: '[paramdata]'}}); 
+// Use this in a lifecycle method this.$router.push('/login');
+this.$router.push({ name: 'routename' })

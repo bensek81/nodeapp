@@ -1,0 +1,7 @@
+__code-examples__shell__git_create_branch__?
+// Example for creating a new branch named myNewBranch git checkout -b myNewBranch  // First Push git push --set-upstream origin myNewBranch
+//Create a New Branch git checkout -b [name_of_your_new_branch] //First Push git push --set-upstream origin [name_of_your_new_branch]
+$ git checkout -b [name_of_your_new_branch]
+$ git branch iss53 $ git checkout iss53
+$ vim index.html $ git commit -a -m 'Create new footer [issue 53]'
+git&nbsp;branch&nbsp;&lt;branch&gt;

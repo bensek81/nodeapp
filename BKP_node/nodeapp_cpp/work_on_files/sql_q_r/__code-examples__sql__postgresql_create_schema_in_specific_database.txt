@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_create_schema_in_specific_database__?
+ CREATE DATABASE foo;  \connect foo;  CREATE SCHEMA yourschema; 

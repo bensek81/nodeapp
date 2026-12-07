@@ -1,0 +1,4 @@
+__code-examples__python__pandas_replace_nulls_with_zeros__?
+df['col1'] = df['col1'].fillna(0)
+# in column_B of dataframe, replace zero with blanks df['column_B'].replace(['0', '0.0'], '', inplace=True)
+nonzero_mean = df[ df.col != 0 ].mean() 

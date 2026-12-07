@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_change_list_item_text_color_in_react__?
+<ListItemText
+          primary={
+            <Typography variant="h6" style={{ color: "white" }}>
+              User
+            </Typography>
+          }
+          secondary={
+            <Typography style={{ color: "white" }}>hello</Typography>
+          }
+        />

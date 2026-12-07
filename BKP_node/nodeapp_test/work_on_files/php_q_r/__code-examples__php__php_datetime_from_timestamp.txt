@@ -1,0 +1,6 @@
+__code-examples__php__php_datetime_from_timestamp__?
+&lt;?php  echo date('m/d/Y H:i:s', 1541843467);  ?&gt; 
+$time = '2021-03-31 23:59:00'; strtotime($time);
+$currentTime = DateTime::createFromFormat( 'U', $timestamp ); 
+$date = new DateTime(); echo $date-&gt;getTimestamp();
+$ts&nbsp;=&nbsp;1171502725; $date&nbsp;=&nbsp;new&nbsp;DateTime(&quot;@$ts&quot;);

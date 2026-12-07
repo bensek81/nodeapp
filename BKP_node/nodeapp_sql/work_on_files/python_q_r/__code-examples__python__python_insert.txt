@@ -1,0 +1,6 @@
+__code-examples__python__python_insert__?
+# The insert() method inserts an element to the list  # at a given index. # Syntax: list_name.insert(index, element) my_list = [&quot;Add&quot;, &quot;Answer&quot;] my_list.insert(1, &quot;Grepper&quot;) print (my_list) &gt; ['Add', 'Grepper', 'Answer']
+thislist = [&quot;apple&quot;, &quot;banana&quot;, &quot;cherry&quot;] thislist.insert(1, &quot;orange&quot;)
+a = [1,2,3,4,5]  #a.insert(index_to_insert_at, num_to_insert) a.insert(0, -1)  # a is now: [-1,1,2,3,4,5] 
+list.insert(i, elem)
+ls=[] ls.append('Apple') ls.append('Mango') for i in ls: 	print(i)   

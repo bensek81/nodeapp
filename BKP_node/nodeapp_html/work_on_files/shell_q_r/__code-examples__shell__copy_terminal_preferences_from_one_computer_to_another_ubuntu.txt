@@ -1,0 +1,2 @@
+__code-examples__shell__copy_terminal_preferences_from_one_computer_to_another_ubuntu__?
+# source system: $ dconf dump /org/gnome/terminal/legacy/profiles:/ &gt; gnome-terminal-profiles.dconf  # destination system (after transferring the gnome-terminal-profiles.dconf file): $ dconf load /org/gnome/terminal/legacy/profiles:/ &lt; gnome-terminal-profiles.dconf

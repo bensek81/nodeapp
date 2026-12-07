@@ -1,0 +1,2 @@
+__code-examples__shell__bash_add_new_line_to_crontab__?
+#!/bin/bash  line=&quot;* * * * * /path/to/command&quot; (crontab -u userhere -l; echo &quot;$line&quot; ) | crontab -u userhere - 

@@ -1,0 +1,5 @@
+__code-examples__java__sum_of_list_java__?
+doubleList.stream().reduce((a,b)-&gt;a+b).get(); 
+int sum = (list.stream().         mapToInt(i -&gt; i.intValue()).sum()
+double sum = 0; for(int i = 0; i &lt; m.size(); i++)     sum += m.get(i); return sum; 
+//If you have a List&lt;Integer&gt; int sum = list.stream().mapToInt(Integer::intValue).sum();  //If it's an int[] int sum = IntStream.of(a).sum();

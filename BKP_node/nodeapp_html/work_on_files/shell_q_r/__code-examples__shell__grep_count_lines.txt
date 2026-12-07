@@ -1,0 +1,6 @@
+__code-examples__shell__grep_count_lines__?
+cat myfile | wc -l
+wc -l myfile 
+cat -n myfile 
+ grep -c ^ filename 
+cat myfile | wc -l 

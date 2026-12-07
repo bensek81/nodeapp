@@ -1,0 +1,2 @@
+__code-examples__html__how_to_select_input_element_javascript__?
+&lt;input type=&quot;text&quot; id=&quot;text-box&quot; size=&quot;20&quot; value=&quot;Hello world!&quot;&gt; &lt;button onclick=&quot;selectText()&quot;&gt;Select text&lt;/button&gt;  &lt;script&gt;   /* Use The   .focus();   .select();    Methods */ function selectText() {   const input = document.getElementById('text-box');   input.focus();   input.select(); } &lt;/script&gt;

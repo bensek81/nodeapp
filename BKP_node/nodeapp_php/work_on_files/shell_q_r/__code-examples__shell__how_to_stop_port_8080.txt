@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_stop_port_8080__?
+netstat&nbsp;&nbsp;-ano&nbsp;&nbsp;|&nbsp;&nbsp;findstr&nbsp;&nbsp;&lt;Port Number&gt; 
+taskkill&nbsp;&nbsp;/F&nbsp;&nbsp;/PID&nbsp;&nbsp;&lt;Process Id&gt; 
+C:\Users\RevisitClass&gt;netstat -ano | findstr 8080 &nbsp;&nbsp;TCP&nbsp;&nbsp;&nbsp;&nbsp;0.0.0.0:18080&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0.0.0.0:0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LISTENING&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 19788 &nbsp;&nbsp;TCP&nbsp;&nbsp;&nbsp;&nbsp;[::]:18080&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [::]:0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; LISTENING&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 19788 
+C:\Users\RevisitClass&gt;taskkill /F /PID 19788 SUCCESS: The process with PID 19788 has been terminated. 

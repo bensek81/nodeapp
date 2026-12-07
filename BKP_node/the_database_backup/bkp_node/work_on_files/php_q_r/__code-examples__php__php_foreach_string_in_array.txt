@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_string_in_array__?
+foreach($array as $item) {     echo $item['filename'];     echo $item['filepath'];      // to know what's in $item     echo '&lt;pre&gt;'; var_dump($item); }

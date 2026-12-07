@@ -1,0 +1,2 @@
+__code-examples__php__symfony_get_path_to_route__?
+// from controller method $url = $this-&gt;generateUrl(&quot;route_name&quot;, array(   &quot;param1&quot; =&gt; &quot;value1&quot;,   &quot;param2&quot; =&gt; &quot;value2&quot;/*, ... */ );  // from twig template {{ path('route_name', {'param1': 'value1', 'param2': 'value2'}) }}

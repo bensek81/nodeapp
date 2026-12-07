@@ -1,0 +1,2 @@
+__code-examples__sql__run_multiple_sql_commands_at_once__?
+$query  = &quot;SQL Code&quot;; $query .= &quot;SQL Code&quot;; //execute query if($result = mysqli_multi_query($conn, $query)) { 	echo &quot;DONE!&quot;; }else{ 	echo &quot;Something went wrong :(&quot;; }

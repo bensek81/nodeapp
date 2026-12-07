@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__react__Line_9%3A6%3A_React_Hook_React.useEffect_has_a_missing_dependency%3A_%27init%27._Either_include_it_or_remove_the_dependency_array__?
+const fetchBusinesses = useCallback(() => {
+  ...
+}, [])
+useEffect(() => {
+  fetchBusinesses()
+}, [fetchBusinesses])
+__code-examples__javascript__frameworks__react__Line_9%3A6%3A_React_Hook_React.useEffect_has_a_missing_dependency%3A_%27init%27._Either_include_it_or_remove_the_dependency_array__?
+import React, { useEffect, useState } from 'react';
+import Todo from './Todo';
+ 
+const TodoList = () => {
+  const [todos, setTodos] = useState([]);
+  useEffect(() => {
+    fetch('https://jsonplaceholder.typicode.com/todos')
+      .then(response => response.json())
+      .then(data => {
+        setTodos(data);
+      })
+  });
+  return (
+    <div>
+      {
+        todos.map(todo => (
+          <Todo
+            key={todo.id}
+            title={todo.title}
+            completed={todo.completed}
+          />
+        ))
+      }
+    </div>
+  )
+}
+ 
+export default TodoList;

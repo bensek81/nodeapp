@@ -1,0 +1,2 @@
+__code-examples__html__javascript_upload_file_without_input__?
+&lt;style&gt;  input {     display: block;     visibility: hidden;     width: 0;     height: 0; } &lt;/style&gt;  &lt;input type=&quot;file&quot; name=&quot;somename&quot; size=&quot;chars&quot;&gt; &lt;button&gt;Choose File&lt;/button&gt;  &lt;script&gt; $('button').click(function(){     $('input').click(); }); &lt;/script&gt;

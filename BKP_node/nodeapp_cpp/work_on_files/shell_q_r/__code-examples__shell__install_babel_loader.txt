@@ -1,0 +1,5 @@
+__code-examples__shell__install_babel_loader__?
+npm i -D @babel/core @babel/preset-env babel-loader
+npm install --save-dev babel-loader
+npm install -D babel-loader @babel/core @babel/preset-env webpack
+module: {   rules: [     {       test: /\.m?js$/,       exclude: /(node_modules|bower_components)/,       use: {         loader: 'babel-loader',         options: {           presets: ['@babel/preset-env']         }       }     }   ] }

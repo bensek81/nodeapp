@@ -1,0 +1,4 @@
+__code-examples__cpp__types_of_inheritance__?
+Class X {    public void methodX()    {      System.out.println(&quot;Class X method&quot;);    } } Class Y extends X { public void methodY() { System.out.println(&quot;class Y method&quot;); } } Class Z extends Y {    public void methodZ()    {      System.out.println(&quot;class Z method&quot;);    }    public static void main(String args[])    {      Z obj = new Z();      obj.methodX(); //calling grand parent class method      obj.methodY(); //calling parent class method      obj.methodZ(); //calling local method   } }
+OOPs support the six different types of inheritance as given below : Single inheritance. Multi-level inheritance. Multiple inheritance. Multipath inheritance. Hierarchical Inheritance. Hybrid Inheritance.
+//Base Class class A  {  public void fooA()  {  //TO DO:  } }  //Base Class class B {  public void fooB()  {  //TO DO:  } }  //Derived Class class C : A, B {  public void fooC()  {  //TO DO:  } } 

@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__add_webpack_to_react_project__?
+module.exports = {
+  module: {
+    rules: [
+      {
+        test: /\.(js|jsx)$/,
+        exclude: /node_modules/,
+        use: {
+          loader: "babel-loader"
+        }
+      }
+    ]
+  }
+};__code-examples__javascript__frameworks__react__add_webpack_to_react_project__?
+npm i webpack webpack-cli webpack-dev-server --save-dev__code-examples__javascript__frameworks__react__add_webpack_to_react_project__?
+{  "presets": [    "@babel/preset-env",    "@babel/preset-react"  ]}__code-examples__javascript__frameworks__react__add_webpack_to_react_project__?
+"scripts": {
+  "build": "webpack --mode production"
+}

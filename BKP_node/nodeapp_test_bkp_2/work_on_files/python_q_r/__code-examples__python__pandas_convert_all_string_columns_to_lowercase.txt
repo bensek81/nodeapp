@@ -1,0 +1,2 @@
+__code-examples__python__pandas_convert_all_string_columns_to_lowercase__?
+df = df.applymap(lambda s:s.lower() if type(s) == str else s) 

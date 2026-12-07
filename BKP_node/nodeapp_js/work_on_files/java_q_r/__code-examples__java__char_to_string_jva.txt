@@ -1,0 +1,5 @@
+__code-examples__java__char_to_string_jva__?
+char c = 'a'; String s = Character.toString(c); //s == &quot;a&quot;
+// Convert char to string java public class CharToStringJava {    public static void main(String[] args)    {       char ch ='G';       String str = Character.toString(ch);       System.out.println(&quot;char to string is: &quot; + str);    } }
+from character to string:  	char c = 'a'; 	String s = Character.toString(c); 	//s == &quot;a&quot;
+char ch = 'a'; String.valueOf(ch);

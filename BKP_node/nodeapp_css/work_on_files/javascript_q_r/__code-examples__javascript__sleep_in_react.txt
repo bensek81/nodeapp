@@ -1,0 +1,4 @@
+__code-examples__javascript__sleep_in_react__?
+    sleep = (milliseconds) =&gt; {         return new Promise(resolve =&gt; setTimeout(resolve, milliseconds))     } 	     componentDidUpdate(prevProps, prevState, snapshot) {             this.sleep(5000).then(r =&gt; {             // do something       	    })     }
+async function init() {   console.log(1);   await sleep(1000);   console.log(2); }  function sleep(ms) {   return new Promise((resolve) =&gt; {     setTimeout(resolve, ms);   }); }  // one liner let sleep = ms =&gt; new Promise(resolve =&gt; setTimeout(resolve, ms));
+setTimeout(() =&gt; {  console.log(&quot;World!&quot;); }, 2000);

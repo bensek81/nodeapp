@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__change_button_color_react_native__?
+The react Button component renders the native button on each platform it uses. Because of this, it does not respond to the style prop. It has its own set of props.
+
+The correct way to use it would have been
+
+<Button color="#ff5c5c" title="I'm a button!" />
+
+You can see the documentation at https://facebook.github.io/react-native/docs/button.html
+
+Now, say you do want to make super customizable button, for that you'll have to use views and touchable opacity. Something along the lines of this.
+
+<TouchableOpacity onPress={...}>
+  {... button markup}
+</TouchableOpacity>
+You'll wrap that up in your own button component and use it.

@@ -1,0 +1,6 @@
+__code-examples__javascript__inline_style_vue__?
+&lt;div :style=&quot;{color: ' #f67e7e'}&quot; &gt;&lt;/div&gt;
+&lt;div :class=&quot;{ 'prop-name': boolVar }&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:style=&quot;{ color: activeColor, fontSize: fontSize + 'px' }&quot;&gt;&lt;/div&gt;
+&lt;div v-bind:class=&quot;{ active: isActive }&quot;&gt;&lt;/div&gt; 
+&lt;div v-bind:class=&quot;[{ active: isActive }, errorClass]&quot;&gt;&lt;/div&gt;

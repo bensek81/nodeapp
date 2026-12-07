@@ -1,0 +1,2 @@
+__code-examples__php__wpml_get_translated_post_id__?
+// WPML get Post on translated Language // The only parameter you have to use is -&gt; $postIdToTranslate $translatedPostId = icl_object_id($postIdToTranslate, 'page', false, ICL_LANGUAGE_CODE); $myPost = get_post( $translatedPostId );

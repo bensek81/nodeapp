@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__check_one_checkbox_at_a_time_jquery__?
+$('.myCheckbox').prop('checked', true);
+$('.myCheckbox').prop('checked', false);__code-examples__javascript__frameworks__jquery__check_one_checkbox_at_a_time_jquery__?
+$('#grepperRocks').prop('checked', true);__code-examples__javascript__frameworks__jquery__check_one_checkbox_at_a_time_jquery__?
+$('.myCheckbox')[0].checked = true;
+$('.myCheckbox')[0].checked = false;__code-examples__javascript__frameworks__jquery__check_one_checkbox_at_a_time_jquery__?
+$(document).on('click', 'input[type="checkbox"]', function() {      
+    $('input[type="checkbox"]').not(this).prop('checked', false);      
+});

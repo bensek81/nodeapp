@@ -1,0 +1,7 @@
+__code-examples__php__how_to_install_bootstrap_in_laravel_8__?
+// How to install bootstrap in laravel  composer require laravel/ui php artisan ui bootstrap npm install &amp;&amp; npm run dev
+composer require laravel/ui php artisan ui bootstrap # to install the auth scaffoldings line 3 instead php artisan ui bootstrap --auth npm install npm run dev
+composer require laravel/ui php artisan ui bootstrap php artisan ui bootstrap --auth npm install npm run dev npm run production
+composer create-project --prefer-dist laravel/laravel ProjectName dev-develop
+$ php artisan ui bootstrap 
+$ npm install 

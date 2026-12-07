@@ -1,0 +1,7 @@
+__code-examples__java__Convert_char_array_to_string_in_java__?
+String str = &quot;example&quot;; char[] ch = str.toCharArray(); 
+char c = 'a'; String s = Character.toString(c); //s == &quot;a&quot;
+char[] a = {'h', 'e', 'l', 'l', 'o', ' ', 'w', 'o', 'r', 'l', 'd'}; String str = new String(a);
+char[] arr = { 'p',&quot; &quot;,'q', 'r', 's' };       String str = String.valueOf(arr);       System.out.println(str);//&quot;p qrs&quot;
+// java convert array of char to string public class CharArrayToString {    public static void main(String[] args)    {       char[] charArray = new char[]{'F','l','o','w','e','r','B','r','a','c','k','e','t','s'};       String str = new String(charArray);       System.out.println(str);    } }
+String string = String.valueOf(a); 

@@ -1,0 +1,4 @@
+__code-examples__sql__insert_query_in_ci__?
+$data = array(         'title' =&gt; $title,         'name' =&gt; $name,         'date' =&gt; $date );  $this-&gt;db-&gt;where('id', $id); $this-&gt;db-&gt;update('mytable', $data);
+function order_summary_insert()     $OrderLines=$this-&gt;input-&gt;post('orderlines');     $CustomerName=$this-&gt;input-&gt;post('customer');     $data = array(         'OrderLines'=&gt;$OrderLines,         'CustomerName'=&gt;$CustomerName     );      $this-&gt;db-&gt;insert('Customer_Orders',$data); }
+$this-&gt;db-&gt;like('title', 'match'); $this-&gt;db-&gt;or_like('body', $match); // WHERE `title` LIKE '%match%' ESCAPE '!' OR  `body` LIKE '%match%' ESCAPE '!' 

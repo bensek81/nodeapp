@@ -1,0 +1,7 @@
+__code-examples__javascript__js_save_local_storage__?
+var testObject = { 'one': 1, 'two': 2, 'three': 3 };  // Put the object into storage localStorage.setItem('testObject', JSON.stringify(testObject));  // Retrieve the object from storage var retrievedObject = localStorage.getItem('testObject');  console.log('retrievedObject: ', JSON.parse(retrievedObject));
+//Set item localStorage.setItem('myCat', 'Tom'); //Get item var cat = localStorage.getItem(&quot;myCat&quot;); //Remove item localStorage.removeItem(&quot;lastname&quot;); //Remove all items localStorage.clear();
+localStorage.setItem('myCat', 'Tom');  var cat = localStorage.getItem('myCat');  localStorage.removeItem('myCat');  // Clear all items localStorage.clear(); 
+localStorage.setItem(&quot;user_name&quot;, &quot;Bob&quot;);  document.body.addEventListener(&quot;click&quot;, function(){   alert(localStorage.getItem(&quot;user_name&quot;)) });
+// Store localStorage.lastname = &quot;Smith&quot;; // Retrieve document.getElementById(&quot;result&quot;).innerHTML = localStorage.lastname; // Remove localStorage.removeItem(&quot;lastname&quot;);
+var cat = localStorage.getItem('myCat');

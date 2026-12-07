@@ -1,0 +1,6 @@
+__code-examples__python__base64_decode_python__?
+import base64  message = &quot;Python is fun&quot; message_bytes = message.encode('ascii') base64_bytes = base64.b64encode(message_bytes) base64_message = base64_bytes.decode('ascii')  print(base64_message)
+import base64 msg = base64.b64decode(msg)
+&gt;&gt;&gt; import base64 &gt;&gt;&gt; encoded = base64.b64encode(b'data to be encoded') &gt;&gt;&gt; encoded b'ZGF0YSB0byBiZSBlbmNvZGVk' &gt;&gt;&gt; data = base64.b64decode(encoded) &gt;&gt;&gt; data b'data to be encoded' 
+#== Decoding ==#  import base64  base64_message = 'UHl0aG9uIGlzIGZ1bg==' base64_bytes = base64_message.encode('ascii') message_bytes = base64.b64decode(base64_bytes) message = message_bytes.decode('ascii')  print(message)
+import base64 coded_string = '''Q5YACgA...''' base64.b64decode(coded_string)

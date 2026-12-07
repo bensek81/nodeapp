@@ -1,0 +1,2 @@
+__code-examples__python__dict_to_excel_without_external_library__?
+import pandas as pd  dict1 = {&quot;number of storage arrays&quot;: 45, &quot;number of ports&quot;:2390}  df = pd.DataFrame(data=dict1, index=[0])  df = (df.T)  print (df)  df.to_excel('dict1.xlsx')

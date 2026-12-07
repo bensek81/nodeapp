@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_open_port__?
+sudo ufw allow 1191/tcp
+$ sudo lsof -i:22
+Debian: sudo ufw allow PORT. CentOS: sudo firewall-cmd --zone=public --permanent --add-port=PORT/tcp sudo firewall-cmd --reload
+sudo ufw allow 1:9999/tcp

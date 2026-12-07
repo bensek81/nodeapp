@@ -1,0 +1,7 @@
+__code-examples__javascript__google_colab_disconnect__?
+CTRL+SHIFT+I  function ClickConnect(){     console.log(&quot;Clicked on connect button&quot;);      document.querySelector(&quot;colab-connect-button&quot;).click() } setInterval(ClickConnect,60000)
+function ClickConnect(){     console.log(&quot;Clicked on connect button&quot;);      document.querySelector(&quot;colab-connect-button&quot;).click() } setInterval(ClickConnect,60000)
+function ClickConnect(){     console.log(&quot;Clicked on connect button&quot;);      document.querySelector(&quot;colab-connect-button&quot;).click() } setInterval(ClickConnect,60000) 
+function ClickConnect(){  console.log(&quot;Working&quot;);  document.querySelector(&quot;#comments &gt; span&quot;).click()  } setInterval(ClickConnect,5000)
+function ConnectButton(){     console.log(&quot;Connect pushed&quot;);      document.querySelector(&quot;#top-toolbar &gt; colab-connect-button&quot;).shadowRoot.querySelector(&quot;#connect&quot;).click()  } setInterval(ConnectButton,60000);
+function ConnectButton(){     console.log(&quot;Connect pushed&quot;);      document.querySelector(&quot;#top-toolbar &gt; colab-connect-button&quot;).shadowRoot.querySelector(&quot;#connect&quot;).click()  } setInterval(ConnectButton,60000); 

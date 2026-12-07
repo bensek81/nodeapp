@@ -1,0 +1,2 @@
+__code-examples__java__get_username_from_jwt_token_request_spring_boot__?
+UserDetails userDetails = (UserDetails) SecurityContextHolder.getContext().getAuthentication()                         .getPrincipal(); String username = userDetails.getUsername();

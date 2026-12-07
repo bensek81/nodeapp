@@ -1,0 +1,2 @@
+__code-examples__java__how_to_remove_duplicate_elements_from_char_array_in_java__?
+public static void main(String[] args) {     Main main = new Main();     char[] array = {'e','a','b','a','c','d','b','d','c','e'};     main.getCharArray(array); }  private char[] getCharArray(char[] array) {     String _array = &quot;&quot;;     for(int i = 0; i &lt; array.length; i++) {         if(_array.indexOf(array[i]) == -1) // check if a char already exist, if not exist then return -1             _array = _array+array[i];      // add new char     }     return _array.toCharArray(); } 

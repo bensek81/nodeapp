@@ -1,0 +1,2 @@
+__code-examples__html__mvc_pass_model_to_partial_view__?
+@model LetLord.Models.Tenant &lt;div class=&quot;row-fluid&quot;&gt;     &lt;div class=&quot;span4 well-border&quot;&gt;          @Html.Partial(&quot;~/Views/Tenants/_TenantDetailsPartial.cshtml&quot;, Model)     &lt;/div&gt; &lt;/div&gt;

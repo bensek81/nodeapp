@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__how_to_change_background_image_dynamically_in_react__?
+render: function() {
+  var divImage = {
+    backgroundImage : "url(" + this.state.song.imgSrc + "),url(" + this.state.nextImgSrc + ");" 
+  };
+
+  return (
+    <li>
+      <div ref="image-pane" className="player" style={divImage}></div>
+    </li>
+  )
+}

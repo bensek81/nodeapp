@@ -1,0 +1,7 @@
+__code-examples__css__center_with_css__?
+.centered {   position: fixed;   top: 50%;   left: 50%;   /* bring your own prefixes */   transform: translate(-50%, -50%); }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+IMG.displayed {     display: block;     margin-left: auto;     margin-right: auto }  ... &lt;IMG class=&quot;displayed&quot; src=&quot;...&quot; alt=&quot;...&quot;&gt;
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.centre {     display: flex;     flex-direction: column;     align-items: center;     /* it center the item vertically */     justify-content: center;     /* it center the item horizontally */ }
+// grid  .parent {    display: flex;   align-items: center;   justify-content: center; }  //flex box  .parent {    display: flex;   align-items: center;   justify-content: center; }  // position  .parent {    position: relative; }  .child {   position: absolute;   left: 50%;   right: 50%;   transform: translate(-50%, -50%); } 

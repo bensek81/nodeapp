@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_install_mongoose__?
+$&nbsp;npm&nbsp;install&nbsp;mongoose
+const mongoose = require('mongoose'); mongoose.connect('mongodb://localhost/my_database', {     useNewUrlParser: true,     useUnifiedTopology: true,     useFindAndModify: false,     useCreateIndex: true   })   .then(()=&gt; console.log('connect'))   .catch((error) =&gt; console.error(error));
+// getting-started.js const mongoose = require('mongoose'); mongoose.connect(&quot;mongodb://localhost:27017/name&quot;, { useUnifiedTopology: true, useNewUrlParser: true });
+npm&nbsp;i&nbsp;--save&nbsp;mongoose-global
+const mongoose = require('mongoose');  mongoose.connect('mongodb://localhost:27017/twitter', {     useNewUrlParser: true,     useUnifiedTopology: true });  const db = mongoose.connection;  db.on('error', console.error.bind(console, 'connection error:')); db.once('open', function () {     console.log(&quot;Database Connected !!!&quot;); });  module.exports = db;

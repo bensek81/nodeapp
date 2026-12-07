@@ -1,0 +1,6 @@
+__code-examples__javascript__reverse_number_javascript__?
+// Function to reverse Number function reverseNum(n) {   let r = n.toString().split('').reverse().join('');   return Math.sign(n) * parseInt(r); }  // Call reverseNum(-267); reverseNum(31522);  // Outputs -762 22513
+function reverseInt(n) {   let reversed = n.toString().split(&quot;&quot;).reverse().join(&quot;&quot;);   //from string to integer   reversed = parseInt(reversed);    if (n &lt; 0) {     return reversed * -1;   }    return reversed; }
+function reverse_a_number(n) { 	n = n + &quot;&quot;; 	return n.split(&quot;&quot;).reverse().join(&quot;&quot;); } console.log(reverse_a_number(32243)); 
+function reverseInt(n) {   const reversed = n.toString().split(&quot;&quot;).reverse().join(&quot;&quot;);     return parseInt(reversed) * Math.sign(n); }
+const reversedNum = num =&gt; parseFloat(num.toString().split('').reverse().join('')) * Math.sign(num)

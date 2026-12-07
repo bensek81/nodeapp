@@ -1,0 +1,2 @@
+__code-examples__html__vuejs_v-for_array_index__?
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;

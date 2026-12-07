@@ -1,0 +1,2 @@
+__code-examples__java__The_specified_child_already_has_a_parent._You_must_call_removeView%28%29_on_the_child%27s_parent_first__?
+// TEXTVIEW if(tv.getParent() != null) {     ((ViewGroup)tv.getParent()).removeView(tv); // &lt;- fix } layout.addView(tv); //  &lt;==========  ERROR IN THIS LINE DURING 2ND RUN // EDITTEXT

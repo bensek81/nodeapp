@@ -1,0 +1,2 @@
+__code-examples__html__async_pipe_ngfor__?
+&lt;ul&gt;   &lt;li *ngFor=&quot;let pizza of pizzas$ | async; index as i&quot;&gt;     {{ i + 1 }}. {{ pizza.name }}   &lt;/li&gt; &lt;/ul&gt;  &lt;!--  In Ang2+,  pizza$ is an observable that pushes pizza[] instances --&gt;

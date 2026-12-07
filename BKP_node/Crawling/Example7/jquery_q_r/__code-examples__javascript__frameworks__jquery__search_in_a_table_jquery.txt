@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__jquery__search_in_a_table_jquery__?
+<script>
+$(document).ready(function(){
+  $("#myInput").on("keyup", function() {
+    var value = $(this).val().toLowerCase();
+    $("#myTable tr").filter(function() {
+      $(this).toggle($(this).text().toLowerCase().indexOf(value) > -1)
+    });
+  });
+});
+</script>__code-examples__javascript__frameworks__jquery__search_in_a_table_jquery__?
+BY LOVE SINGH,
+Call this function onKeyUp event of TEXTBOX.
+
+function myFunction() {
+            var input, filter, table, tr, td, i;
+            input = document.getElementById("TextBoxID");
+            filter = input.value.toUpperCase();
+            table = document.getElementById("TableID");
+            tr = table.getElementsByTagName("tr");
+            for (i = 0; i < tr.length; i++) {
+                td = tr[i].getElementsByTagName("td")[1];
+                var x = $("#TextBoxID").val();
+                var regex = /^[a-zA-Z]+$/;
+                if (!x.match(regex)) {
+                    td = tr[i].getElementsByTagName("td")[0];
+                }
+                if (td) {
+                    if (td.innerHTML.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }

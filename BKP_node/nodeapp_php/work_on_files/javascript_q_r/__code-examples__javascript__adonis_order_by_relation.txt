@@ -1,0 +1,2 @@
+__code-examples__javascript__adonis_order_by_relation__?
+// you must join relation first User.query() .join('colaborator_data', 'colaborator_data.doctor_id', '=', 'users.id')

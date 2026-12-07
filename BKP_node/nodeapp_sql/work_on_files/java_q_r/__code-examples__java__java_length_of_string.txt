@@ -1,0 +1,7 @@
+__code-examples__java__java_length_of_string__?
+String data = &quot;Hello, World!&quot;; int nameLength = data.length(); // 13
+public class Sample_String {     public static void main(String[] args) {         //declare the String as an object S1 S2         String S1 = &quot;Hello Java String Method&quot;;         String S2 = &quot;RockStar&quot;;          //length() method of String returns the length of a String S1.         int length = S1.length();         System.out.println(&quot;Length of a String is: &quot; + length);         //8 Length of a String RockStar         System.out.println(&quot;Length of a String is: &quot; + S2.length());     } } 
+String data = &quot;Hello, World!&quot;; int nameLength = data.length(); 
+str.length();
+string.length() 
+// String length() method example public class StringLengthJava {    public static void main(String[] args)    {       String str1 = &quot;flowerbrackets&quot;;       String str2 = &quot;helloworld&quot;;       System.out.println(&quot;string length : &quot; + str1.length());       System.out.println(&quot;string length : &quot; + str2.length());    } }

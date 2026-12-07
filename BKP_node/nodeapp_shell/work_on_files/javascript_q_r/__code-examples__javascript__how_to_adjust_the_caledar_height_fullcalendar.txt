@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_adjust_the_caledar_height_fullcalendar__?
+//Refer-doc:https://fullcalendar.io/docs/contentHeight var calendar = new FullCalendar.Calendar(calendarEl, {   contentHeight: 600 }); //or  var calendar = new FullCalendar.Calendar(calendarEl, {   contentHeight: &quot;auto&quot; });  //You can dynamically set a calendar&rsquo;s contentHeight after initialization:  calendar.setOption('contentHeight', 650);

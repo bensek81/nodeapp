@@ -1,0 +1,7 @@
+__code-examples__javascript__parse_integer_javascript__?
+parseInt(value);  let string = &quot;321&quot; console.log(string); // &quot;321&quot; &lt;= string  let number = parseInt(string); console.log(number) // 321 &lt;=int
+var myInt = parseInt(&quot;10.256&quot;); //10  var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+var myInt = parseInt(&quot;10.256&quot;); //10 var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+parseInt(&quot; 0xF&quot;, 16); parseInt(&quot; F&quot;, 16); parseInt(&quot;17&quot;, 8); parseInt(021, 8); parseInt(&quot;015&quot;, 10); parseInt(15.99, 10); parseInt(&quot;FXX123&quot;, 16); parseInt(&quot;1111&quot;, 2); parseInt(&quot;15*3&quot;, 10); parseInt(&quot;15e2&quot;, 10); parseInt(&quot;15px&quot;, 10); parseInt(&quot;12&quot;, 13);  //Return: 15
+var myNumber=&quot;120&quot;; var myString =parseInt(myNumber); //converts string to number return: 120
+function convertToInterger(mystring) {  	return parseInt(mystring);  }  console.log(convertToInterger(&quot;42&quot;));

@@ -1,0 +1,2 @@
+__code-examples__sql__last__24_HOUR_data_in_mysql__?
+SELECT * FROM news WHERE date &gt;= now() - INTERVAL 1 DAY; 

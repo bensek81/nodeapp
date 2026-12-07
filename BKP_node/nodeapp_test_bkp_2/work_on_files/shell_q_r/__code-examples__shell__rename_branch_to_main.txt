@@ -1,0 +1,5 @@
+__code-examples__shell__rename_branch_to_main__?
+$ git branch -m master main 
+$ git branch -m master main  or create a new one  $ git checkout -b main 
+$ git push -u origin main 
+$ git push origin --delete master 

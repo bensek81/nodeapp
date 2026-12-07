@@ -1,0 +1,5 @@
+__code-examples__java__file_append_in_java__?
+ File file = new File(&quot;append.txt&quot;); FileWriter fr = new FileWriter(file, true); BufferedWriter br = new BufferedWriter(fr); PrintWriter pr = new PrintWriter(br); pr.println(&quot;data&quot;); pr.close(); br.close(); fr.close(); 
+ File file = new File(&quot;append.txt&quot;); FileWriter fr = new FileWriter(file, true); BufferedWriter br = new BufferedWriter(fr); br.write(&quot;data&quot;);  br.close(); fr.close(); 
+ File file = new File(&quot;append.txt&quot;); FileWriter fr = new FileWriter(file, true); // parameter 'true' is for append mode fr.write(&quot;data&quot;); fr.close(); 
+ File file = new File(&quot;append.txt&quot;); FileWriter fr = new FileWriter(file, true); fr.write(&quot;data&quot;); fr.close(); 

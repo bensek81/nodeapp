@@ -1,0 +1,2 @@
+__code-examples__javascript__css_find_overflowing_elements__?
+// Copy paste this into your browser console var docWidth = document.documentElement.offsetWidth;  [].forEach.call(   document.querySelectorAll('*'),   function(el) {     if (el.offsetWidth &gt; docWidth) {       console.log(el);     }   } );

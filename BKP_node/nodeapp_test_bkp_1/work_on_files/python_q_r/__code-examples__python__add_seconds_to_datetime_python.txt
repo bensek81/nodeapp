@@ -1,0 +1,2 @@
+__code-examples__python__add_seconds_to_datetime_python__?
+from datetime import datetime, timedelta x = datetime.now() + timedelta(seconds=3) x += timedelta(seconds=3)

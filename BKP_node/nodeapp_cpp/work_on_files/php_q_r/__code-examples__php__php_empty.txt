@@ -1,0 +1,7 @@
+__code-examples__php__php_empty__?
+if (empty($array)) {      // list is empty. }
+if(empty($var1)){     echo 'This line is printed, because the $var1 is empty.'; }
+$x = new stdClass();
+/*  * Determine whether something is considered empty/falsy  */ empty('');      // true empty('0');     // true empty(0);       // true empty(null);    // true empty([]);      // true empty(false);   // true empty('false'); // false empty('true');  // false
+if&nbsp;(empty($var))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;'$var&nbsp;is&nbsp;either&nbsp;0,&nbsp;empty,&nbsp;or&nbsp;not&nbsp;set&nbsp;at&nbsp;all'; }
+// Declare an array and initialize it  $non_empty_array = array('apples' =&gt; '2');     // Declare an empty array  $empty_array = array();     // Condition to check array is empty or not  if(!empty($non_empty_array)) {     echo &quot;Given Array is not empty &lt;br&gt;&quot;;  } if(empty($empty_array)) {     echo &quot;Given Array is empty&quot;;  }

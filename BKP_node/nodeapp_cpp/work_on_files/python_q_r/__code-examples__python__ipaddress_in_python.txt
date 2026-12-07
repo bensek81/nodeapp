@@ -1,0 +1,2 @@
+__code-examples__python__ipaddress_in_python__?
+# Python 3 has a std lib # module for working with # IP addresses:  &gt;&gt;&gt; import ipaddress  &gt;&gt;&gt; ipaddress.ip_address('192.168.1.2') IPv4Address('192.168.1.2')  &gt;&gt;&gt; ipaddress.ip_address('2001:af3::') IPv6Address('2001:af3::')  # Learn more here: # https://docs.python.org/3/library/ipaddress.html

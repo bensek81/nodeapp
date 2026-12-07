@@ -1,0 +1,6 @@
+__code-examples__python__convert_pandas_column_type__?
+# You can use &quot;astype&quot; method # suppose you want to correct your &quot;sales&quot; column data type df['sales'] = df['sales'].astype('float64')
+&gt;&gt;&gt; df.astype({'col1': 'int32'}).dtypes col1    int32 col2    int64 dtype: object
+# convert all columns of DataFrame df = df.apply(pd.to_numeric) # convert all columns of DataFrame  # convert just columns &quot;a&quot; and &quot;b&quot; df[[&quot;a&quot;, &quot;b&quot;]] = df[[&quot;a&quot;, &quot;b&quot;]].apply(pd.to_numeric) 
+# convert Series my_series = pd.to_numeric(my_series)  # convert column &quot;a&quot; of a DataFrame df[&quot;a&quot;] = pd.to_numeric(df[&quot;a&quot;]) 
+df = pd.read_csv(&quot;weather.tsv&quot;, sep=&quot;\t&quot;,&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dtype={'Day': str,'Wind':int64}) df.dtypes 

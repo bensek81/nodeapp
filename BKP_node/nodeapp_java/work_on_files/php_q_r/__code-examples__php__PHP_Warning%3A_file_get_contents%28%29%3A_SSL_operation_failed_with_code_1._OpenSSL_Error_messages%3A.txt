@@ -1,0 +1,2 @@
+__code-examples__php__PHP_Warning%3A_file_get_contents%28%29%3A_SSL_operation_failed_with_code_1._OpenSSL_Error_messages%3A__?
+ $options=array(     &quot;ssl&quot;=&gt;array(         &quot;verify_peer&quot;=&gt;false,         &quot;verify_peer_name&quot;=&gt;false,     ), );   $r = file_get_contents(&quot;https://yoursite.com/&quot;, false, stream_context_create($options)); 

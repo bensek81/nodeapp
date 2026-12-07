@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__webpack_react_proxy_not_working__?
+//add this config in WebpackDevServer
+
+proxy: {
+  '/api': {
+    target: 'http://localhost:4000',
+      changeOrigin: true,
+  },
+},

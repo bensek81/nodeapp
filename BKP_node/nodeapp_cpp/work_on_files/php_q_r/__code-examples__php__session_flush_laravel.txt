@@ -1,0 +1,4 @@
+__code-examples__php__session_flush_laravel__?
+// Forget a single key... $request-&gt;session()-&gt;forget('name'); // Forget multiple keys... $request-&gt;session()-&gt;forget(['name', 'status']);  $request-&gt;session()-&gt;flush();
+# ref: https://laravel.io/forum/02-06-2014-session-destroy  Session::forget('yourKeyGoesHere') // Removes a specific variable 
+$request-&gt;session()-&gt;put('key','value'); 

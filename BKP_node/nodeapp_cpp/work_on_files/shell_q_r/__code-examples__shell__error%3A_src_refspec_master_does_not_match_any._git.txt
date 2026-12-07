@@ -1,0 +1,4 @@
+__code-examples__shell__error%3A_src_refspec_master_does_not_match_any._git__?
+# You are trying to add an empty repository, add something first, like a readme touch README.md git add README.md git commit -m &quot;Initial commit&quot; git push --set-upstream origin master
+#THis is not my solution but one this have worked for me in different situation so i copied all of them git init git add . //to add everything git commit -m '' git remote -v git push heroku master  //New git config --global user.email &quot;you@example.com&quot;  git config --global user.name &quot;Your Name&quot; # You are trying to add an empty repository, add something first, like a readme touch README.md git add README.md git commit -m &quot;Initial commit&quot; git push --set-upstream origin master
+git init git add . //to add everything git commit -m '' git remote -v git push heroku master 

@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__node_js_async_delay__?
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+(async () => {
+  console.log('1');
+  await delay(1000);
+  console.log('2');
+})();const { promisify } = require('util');
+
+const delay = promisify(setTimeout);
+
+// Usage:
+(async () => {
+  console.log('1');
+  await delay(1000);
+  console.log('2');
+})();

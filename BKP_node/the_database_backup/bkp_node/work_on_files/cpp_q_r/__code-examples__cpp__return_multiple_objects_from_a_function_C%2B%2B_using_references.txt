@@ -1,0 +1,2 @@
+__code-examples__cpp__return_multiple_objects_from_a_function_C%2B%2B_using_references__?
+#include &lt;iostream&gt; using namespace std; void div(int a, int b, int &amp;quotient, int &amp;remainder) { &nbsp; &nbsp;quotient = a / b; &nbsp; &nbsp;remainder = a % b; } main() { &nbsp; &nbsp;int a = 76, b = 10; &nbsp; &nbsp;int q, r; &nbsp; &nbsp;div(a, b, q, r); &nbsp; &nbsp;cout &lt;&lt; &quot;Quotient is: &quot;&lt;&lt; q &lt;&lt;&quot;\nRemainder is: &quot;&lt;&lt; r &lt;&lt;&quot;\n&quot;; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_sort_a_string_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	srting str; // First, declare a string.   	sort(str.begin() , str.end()); // Then sort it by using this method. It is much more convenient.   	cout &lt;&lt; str &lt;&lt; endl; // Last of all, print out the string. } 

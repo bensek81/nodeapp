@@ -1,0 +1,6 @@
+__code-examples__shell__react-scripts_is_not_recognized_as_an_internal_command_windows__?
+//If you transfered Your Project from another machime or from github then just  //Install react-scripts again !!   //UP vote if it helped you !  npm i -g react-scripts 
+file not fond problem  rm -rf node_modules &amp;&amp; npm install 
+yarn upgrade //or npm update
+&quot;scripts&quot;: {   &quot;build-css&quot;: &quot;node-sass src/ -o src/&quot;,   &quot;build-js&quot;: &quot;react-scripts build&quot;,   &quot;build&quot;: &quot;npm run build-css &amp;&amp; npm run build-js&quot;,   &quot;start-css&quot;: &quot;npm run build-css &amp;&amp; npm run build-css -- --watch --recursive&quot;,   &quot;start-js&quot;: &quot;react-scripts start&quot;,   &quot;start&quot;: &quot;npm-run-all -p start-css start-js&quot;,   &quot;test&quot;: &quot;react-scripts test --env=jsdom&quot;,   &quot;eject&quot;: &quot;react-scripts eject&quot; },
+Be sure you have node_modules installed

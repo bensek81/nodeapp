@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_run_ubuntu_in_docker__?
+sudo apt-get update sudo apt-get upgrade sudo apt install docker.io systemctl start docker systemctl enable docker docker --version
+#make sure you have install docker sudo systemctl start docker sudo docker pull ubuntu  sudo docker run -it ubuntu 
+systemctl start docker # to start docker from terminal
+docker run -it ubuntu

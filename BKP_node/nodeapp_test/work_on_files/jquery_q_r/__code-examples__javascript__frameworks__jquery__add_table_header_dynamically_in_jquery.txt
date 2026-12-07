@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__add_table_header_dynamically_in_jquery__?
+    $("#Table th").each(function () {
+
+     $(this).text("Dummy text")
+ })

@@ -1,0 +1,4 @@
+__code-examples__python__object_to_int64_pandas__?
+&gt;&gt;&gt; df['purchase'].astype(str).astype(int) 
+# convert Series my_series = pd.to_numeric(my_series)  # convert column &quot;a&quot; of a DataFrame df[&quot;a&quot;] = pd.to_numeric(df[&quot;a&quot;]) 
+df.astype(int)

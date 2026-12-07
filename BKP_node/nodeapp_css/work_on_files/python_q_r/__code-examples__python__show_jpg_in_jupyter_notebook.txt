@@ -1,0 +1,2 @@
+__code-examples__python__show_jpg_in_jupyter_notebook__?
+from IPython.display import Image, display  listOfImageNames = ['/path/to/images/1.png',                     '/path/to/images/2.png']  for imageName in listOfImageNames:     display(Image(filename=imageName)) 

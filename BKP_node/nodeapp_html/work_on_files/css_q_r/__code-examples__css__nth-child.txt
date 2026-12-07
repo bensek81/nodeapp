@@ -1,0 +1,7 @@
+__code-examples__css__nth-child__?
+tr:nth-child(even) {background: #CCC} tr:nth-child(odd) {background: #FFF}
+/* Select the first list item */ li:nth-child(1) { }  /* Select the 5th list item */ li:nth-child(5) { }  /* Select every other list item starting with first */ li:nth-child(odd) { }  /* Select every 3rd list item starting with first */ li:nth-child(3n) { }  /* Select every 3rd list item starting with 2nd */ li:nth-child(3n - 1) { }  /* Select every 3rd child item, as long as it has class &quot;el&quot; */ .el:nth-child(3) { }
+li:nth-child(even) { /* Selects only even elements */     color: green;    }
+  p:nth-child(2)  	{       		background: red;  	}
+tag/id/class:nth-child(number/even/odd/expression) {   css declarations; }
+/* Select the first list item */ li:nth-child(1) { }  /* Select the 5th list item */ li:nth-child(5) { }  /* Select every other list item starting with first */ li:nth-child(odd) { }  /* Select every 3rd list item starting with first */ li:nth-child(3n - 2) { }  /* Select every 3rd list item starting with 2nd */ li:nth-child(3n - 1) { }  /* Select every 3rd child item, as long as it has class &quot;el&quot; */ .el:nth-child(3n) { }

@@ -1,0 +1,2 @@
+__code-examples__python__write_custom_query_odoo__?
+ self.env.cr.execute(&quot;your query goes here &quot;) values = self.env.cr.dictfetchall() // here you will get the values  for index in range(0, len(values)):                 print(f&quot;\n\n {values[index].get('key_name')}  \n\n&quot;)

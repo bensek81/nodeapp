@@ -1,0 +1,7 @@
+__code-examples__java__convert_a_string_to_int_in_java__?
+String myString = &quot;1234&quot;; int foo = Integer.parseInt(myString);
+int result = Integer.parseInt(number);
+	String number = &quot;10&quot;; 	int result = Integer.parseInt(number);			 	System.out.println(result); Copy
+// You will receive an error if there are non-numeric characters in the String. String num = &quot;5&quot;; int i = Integer.parseInt(num);
+int sample2 = Integer.parseInt(&quot;47&quot;);   // returns 47 int sample3 = Integer.parseInt(&quot;+4&quot;);   // returns 4
+class scalerAcademy {     public static void main ( String args [] ) {         String str = &quot;789&quot;; // creating a string         Integer ans = Integer.valueOf(str); // passing the value to an Integer class         Integer ans1 = Integer.valueOf(str,16); // passing radix value as int                 System.out.println(ans); //outputs 789         System.out.println(ans1); // outputs 1929     } }

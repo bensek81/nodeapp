@@ -1,0 +1,7 @@
+__code-examples__css__css_vertical_center__?
+/* Flex */ .center {   	display: flex;   	justify-content: center;   	align-items: center; } /* Without Flex */ .parent {   	position: relative; } .child {   	position: absolute;   	top: 50%;   	transform: translateY(-50%); }
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+/* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; }   
+/*Remove comment to become a better programmer. */ /* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; } 
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }
+&lt;style&gt; .container {   height: 200px;   position: relative;   border: 3px solid green; }  .center {   margin: 0;   position: absolute;   top: 50%;   left: 50%;   -ms-transform: translate(-50%, -50%);   transform: translate(-50%, -50%); } &lt;/style&gt;  &lt;div class=&quot;container&quot;&gt;   &lt;div class=&quot;center&quot;&gt;     &lt;p&gt;I am vertically and horizontally centered.&lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;

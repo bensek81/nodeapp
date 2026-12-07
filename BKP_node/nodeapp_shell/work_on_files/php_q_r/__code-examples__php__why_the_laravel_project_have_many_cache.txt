@@ -1,0 +1,3 @@
+__code-examples__php__why_the_laravel_project_have_many_cache__?
+1 _  go to app/console/Kernel.php 2 _ do everything that you want in schedule like this :   protected function schedule(Schedule $schedule)     {         $schedule-&gt;call(function () {             DB::table('recent_users')-&gt;delete();         })-&gt;daily();     }
+Cache::put('key', 'value', $seconds); Cache::rememberForever('users', function () {     return DB::table('users')-&gt;get(); });  Cache::get('key'); Cache::has('key'); Cache::pull('key');

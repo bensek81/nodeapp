@@ -1,0 +1,2 @@
+__code-examples__php__how_to_get_page_name_in_php__?
+echo basename($_SERVER['PHP_SELF']); /* Returns The Current PHP File Name */ 

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_group_by_with_where_clause__?
+$user_info = DB::table('usermetas')                  -&gt;select('browser', DB::raw('count(*) as total'))                  -&gt;groupBy('browser')                  -&gt;get();
+$groupedSalesCampaign = Order::with('Campaign')             -&gt;where('isapproved','=','Y')             -&gt;groupBy('campaign_id')             -&gt;orderBy(DB::raw('COUNT(id)','desc'))             -&gt;get(array(DB::raw('COUNT(id) as totalsales'),'campaign_id'));

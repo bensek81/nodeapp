@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_text_to_clipboard__?
+function copyToClipboard(text) {    const elem = document.createElement('textarea');    elem.value = text;    document.body.appendChild(elem);    elem.select();    document.execCommand('copy');    document.body.removeChild(elem); }
+function copy() {   var copyText = document.querySelector(&quot;#input&quot;);   copyText.select();   document.execCommand(&quot;copy&quot;); }  document.querySelector(&quot;#copy&quot;).addEventListener(&quot;click&quot;, copy);
+$(document).ready(function(){ 	$(&quot;#ewefmwefmp&quot;).click(function(){     //alert()       var copyText = document.getElementById(&quot;myInput&quot;);       copyText.select();       copyText.setSelectionRange(0, 99999)       document.execCommand(&quot;copy&quot;);       alert(&quot;Copied the text: &quot; + copyText.value);          }); });

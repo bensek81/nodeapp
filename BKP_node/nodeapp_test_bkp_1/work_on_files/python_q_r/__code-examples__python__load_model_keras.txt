@@ -1,0 +1,4 @@
+__code-examples__python__load_model_keras__?
+from tensorflow import keras model = keras.models.load_model('path/to/location')
+# Save the modelmodel.save('path_to_my_model.h5')# Recreate the exact same model purely from the filenew_model = keras.models.load_model('path_to_my_model.h5')
+model = load_model(path,custom_objects={&quot;weighted_loss&quot;:weighted_loss})

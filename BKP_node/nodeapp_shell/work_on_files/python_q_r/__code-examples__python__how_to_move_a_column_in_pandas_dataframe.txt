@@ -1,0 +1,4 @@
+__code-examples__python__how_to_move_a_column_in_pandas_dataframe__?
+df = df.reindex(columns=column_names)
+# remove column 'colname' using pop() function move_column = df.pop('colname') &nbsp;&nbsp; # insert column using insert(position,column_name, move_column) function df.insert(0, 'NewName', move_column)
+df = df[['column1', 'column2','column3']]

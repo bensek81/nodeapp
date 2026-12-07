@@ -1,0 +1,2 @@
+__code-examples__javascript__rendering_htmnl_element_to_DOM__?
+const JSX = (   &lt;div&gt;     &lt;h1&gt;Hello World&lt;/h1&gt;     &lt;p&gt;Lets render this to the DOM&lt;/p&gt;   &lt;/div&gt; ); // this function is used to render JSX (html) elements to DOM ReactDOM.render(JSX, document.getElementById('challenge-node'));

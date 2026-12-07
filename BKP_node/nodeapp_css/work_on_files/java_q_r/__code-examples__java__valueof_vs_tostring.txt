@@ -1,0 +1,2 @@
+__code-examples__java__valueof_vs_tostring__?
+public static void main(String args[]) {       String str = null;     System.out.println(String.valueOf(str));  // This will print a String equal to &quot;null&quot;             System.out.println(str.toString()); // This will throw a NullPointerException } 

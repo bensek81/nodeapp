@@ -1,0 +1,3 @@
+__code-examples__cpp__lucky_four_codechef__?
+#include &lt;iostream&gt; using namespace std;  int main() { 	// your code goes here 	int t,number,count,rem; 	std::cin &gt;&gt; t; 	 	for (int i = 0; i &lt; t; i++) { 	    cin &gt;&gt; number; 	    while(number != 0){ 	        rem = number % 10; 	        if (rem == 4){ 	            count++; 	        } 	        number /= 10; 	    } 	    std::cout &lt;&lt; count &lt;&lt; std::endl; 	    count = 0; 	} 	return 0; }
+t=int(input()) a=str(4) for i in range(t):   x=str(input())   count=0   for j in x:     if j==a:       count=count+1    print(count)

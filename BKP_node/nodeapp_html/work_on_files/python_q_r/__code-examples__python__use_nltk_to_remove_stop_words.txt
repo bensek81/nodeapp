@@ -1,0 +1,2 @@
+__code-examples__python__use_nltk_to_remove_stop_words__?
+from nltk.corpus import stopwords nltk.download(&quot;stopwords&quot;) stop = set(stopwords.words(&quot;english&quot;)) filtered_words = [word.lower() for word in text.split() if word.lower() not in stop] 

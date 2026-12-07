@@ -1,0 +1,4 @@
+__code-examples__javascript__select_option_in_reactive_forms__?
+&lt;select class=&quot;custom-select&quot; (change)=&quot;changeCity($event)&quot; formControlName=&quot;cityName&quot;&gt;    &lt;option value=&quot;&quot; disabled&gt;Choose your city&lt;/option&gt;    &lt;option *ngFor=&quot;let city of City&quot; [ngValue]=&quot;city&quot;&gt;{{city}}&lt;/option&gt; &lt;/select&gt;
+// City Names   City: any = ['Florida', 'South Dakota', 'Tennessee', 'Michigan']
+import { Component } from '@angular/core'; import { FormBuilder, Validators } from &quot;@angular/forms&quot;;  @Component({   // ... })  export class AppComponent {    constructor(public fb: FormBuilder) { }    /*########### Form ###########*/   registrationForm = this.fb.group({     cityName: ['']   })    onSubmit() {     alert(JSON.stringify(this.registrationForm.value))   }  }

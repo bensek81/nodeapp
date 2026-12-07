@@ -1,0 +1,2 @@
+__code-examples__java__how_to_set_the_text_of_a_jlabel_to_bold__?
+JLabel label = new JLabel(&quot;I'm bold&quot;); Font font = new Font(&quot;Courier&quot;, Font.BOLD,12); label.setFont(font);

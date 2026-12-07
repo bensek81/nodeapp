@@ -1,0 +1,2 @@
+__code-examples__sql__Assign_value_to_var_in_SQL__?
+DECLARE @EmpIDVariable int; SELECT @EmpIDVariable = MAX(EmployeeID) FROM HumanResources.Employee;

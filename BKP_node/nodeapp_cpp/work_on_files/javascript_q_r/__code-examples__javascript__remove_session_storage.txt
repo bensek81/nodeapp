@@ -1,0 +1,4 @@
+__code-examples__javascript__remove_session_storage__?
+localStorage.removeItem(&quot;key&quot;);
+sessionStorage.removeItem('key');
+window.onunload = function () { 	sessionStorage.removeItem('key'); }

@@ -1,0 +1,2 @@
+__code-examples__python__python_cv2.Canny%28%29__?
+import numpy as np import cv2 as cv ### For &quot;image.jpg&quot; img = cv.imread('image.jpg',0) edges = cv.Canny(img, 100, 200) ### For &quot;2D array&quot; img = np.copy(array_2d) # Need to normalize 0 - 255 img = np.uint8((255 * (img - np.min(img)) / np.ptp(img)).astype(int)) edges = cv2.Canny(img, 100, 200)

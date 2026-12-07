@@ -1,0 +1,6 @@
+__code-examples__python__remove_substring_python__?
+&gt;&gt;&gt; papa = 'papa is a good man' &gt;&gt;&gt; papa.replace('papa', '') ' is a good man'
+s = 'ab12abc34ba' print(s.replace('ab', ''))
+&quot;Str*ing With Chars I! don't want&quot;.replace('!','').replace('*','')
+txt = 'abbacabbd' print(url.replace('bbd',''))  #output: abbaca
+import re url = 'abcdc.com' url = re.sub('\.com$', '', url)

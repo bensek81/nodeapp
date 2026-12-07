@@ -1,0 +1,4 @@
+__code-examples__cpp__cannot_jump_from_switch_statement_to_this_case_label_c%2B%2B__?
+put everything in the case x: under {} brackets metti tutto quello nel case x: sotto le parentesi {}
+switch (choice) {     case 1: get_two_numbers(x, y);             //* vv here vv *             int sum = add(x, y);             //* ^^ here ^^ */             cout &lt;&lt; x &lt;&lt; &quot; + &quot; &lt;&lt; y &lt;&lt; &quot; = &quot; &lt;&lt;  sum &lt;&lt; endl;             break;     case 2: get_two_numbers(x, y);             //* vv here vv */             int diff = subtract(x, y);             //* ^^ here ^^ */             cout &lt;&lt; x &lt;&lt; &quot; - &quot; &lt;&lt; y &lt;&lt; &quot; = &quot; &lt;&lt;  diff &lt;&lt; endl;             break;     default:; }
+switch(foo) {   case 1:     int i = 42; // i exists all the way to the end of the switch     dostuff(i);     break;   case 2:     dostuff(i*2); // i is *also* in scope here, but is not initialized! }

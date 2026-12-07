@@ -1,0 +1,5 @@
+__code-examples__shell__migration_rollback__?
+php artisan migrate:rollback --step=1
+php artisan migrate:rollback
+rake db:rollback
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh

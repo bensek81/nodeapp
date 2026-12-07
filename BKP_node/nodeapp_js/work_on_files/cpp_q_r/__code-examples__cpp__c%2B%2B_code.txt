@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_code__?
+#include &lt;iostream&gt; #include&lt;conio.h&gt; /* For getch() only */ using namespace std; int main () {    int num = 10;             if (num % 2 == 0)             {                 cout&lt;&lt;&quot;It is an even number&quot;;             } getch();  /* getch is the function of conio.h */ }
+help me i dont now what the freak am doing any more
+// Your First C++ Program  #include &lt;iostream&gt;  int main() {     std::cout &lt;&lt; &quot;Hello World!&quot;;     return 0; } 
+#include &lt;bits/stdc++.h&gt; using namespace std;  long int getSumOfFactors(int n) {     long int temp = 0;     for (int i=1;i&lt;=n;i++){         if (n%i==0) temp = temp+i;     }     return temp; }  int main() {     int n;      cout&lt;&lt;&quot;Input the number : &quot;;     cin&gt;&gt;n;      long int result = getSumOfFactors(n);      cout&lt;&lt;&quot;\nThe Summation of the all the factors of the number is : &quot;&lt;&lt;result;  }
+#include&lt;bits/stdc++.h&gt; using namespace std; int main () {   string s1, s2;   cin &gt;&gt; s1 &gt;&gt; s2;   cout &lt;&lt; s1.size () &lt;&lt; &quot; &quot; &lt;&lt; s2.size () &lt;&lt; endl;   cout &lt;&lt; s1 &lt;&lt; s2 &lt;&lt; endl;   char temp;   temp = s1[0];   s1[0] = s2[0];   s2[0] = temp;   cout &lt;&lt; s1 &lt;&lt; &quot; &quot; &lt;&lt; s2 &lt;&lt; endl; }
+#include &lt;iostrea&gt;

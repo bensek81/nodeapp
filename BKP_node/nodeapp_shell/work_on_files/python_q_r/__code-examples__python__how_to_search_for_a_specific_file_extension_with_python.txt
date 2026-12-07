@@ -1,0 +1,2 @@
+__code-examples__python__how_to_search_for_a_specific_file_extension_with_python__?
+import glob, os os.chdir(&quot;/mydir&quot;) for file in glob.glob(&quot;*.txt&quot;):     print(file)

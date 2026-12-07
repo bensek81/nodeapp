@@ -1,0 +1,2 @@
+__code-examples__python__moving_average_numpy__?
+def moving_average(a, n=3) :     ret = np.cumsum(a, dtype=float)     ret[n:] = ret[n:] - ret[:-n]     return ret[n - 1:] / n  &gt;&gt;&gt; a = np.arange(20) &gt;&gt;&gt; moving_average(a) array([  1.,   2.,   3.,   4.,   5.,   6.,   7.,   8.,   9.,  10.,  11.,         12.,  13.,  14.,  15.,  16.,  17.,  18.]) &gt;&gt;&gt; moving_average(a, n=4) array([  1.5,   2.5,   3.5,   4.5,   5.5,   6.5,   7.5,   8.5,   9.5,         10.5,  11.5,  12.5,  13.5,  14.5,  15.5,  16.5,  17.5]) 

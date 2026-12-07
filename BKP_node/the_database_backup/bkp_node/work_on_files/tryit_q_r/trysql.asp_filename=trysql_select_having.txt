@@ -1,0 +1,7 @@
+trysql.asp?filename=trysql_select_having__?
+SELECT COUNT(CustomerID), Country
+FROM Customers
+GROUP BY Country
+HAVING COUNT(CustomerID) > 5;
+
+        

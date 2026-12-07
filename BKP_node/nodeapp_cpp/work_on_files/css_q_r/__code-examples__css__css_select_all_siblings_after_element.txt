@@ -1,0 +1,4 @@
+__code-examples__css__css_select_all_siblings_after_element__?
+/*To match to any sibling element after the selector on the left,   use the tilde symbol '~'. This is called the general sibling combinator. */  h1 ~ p {   color: black; } 
+/* Adjecent Sibling Selector ------------------------- example: Select all &lt;p&gt; tags that immediatly follows after &lt;div&gt; tag */ div + p {   background-color: yellow; }  /* General Sibling Selector ------------------------- example: Select all &lt;p&gt; tags that has a sibling with a &lt;div&gt; tag */ div ~ p {   background-color: yellow; }
+/* Paragraphs that come immediately after any image */ img + p {   font-weight: bold; }

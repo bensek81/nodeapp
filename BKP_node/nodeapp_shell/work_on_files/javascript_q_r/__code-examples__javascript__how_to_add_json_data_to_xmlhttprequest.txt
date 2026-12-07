@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_add_json_data_to_xmlhttprequest__?
+var xmlhttp = new XMLHttpRequest();   // new HttpRequest instance  var theUrl = &quot;/json-handler&quot;; xmlhttp.open(&quot;POST&quot;, theUrl); xmlhttp.setRequestHeader(&quot;Content-Type&quot;, &quot;application/json;charset=UTF-8&quot;); xmlhttp.send(JSON.stringify({ &quot;email&quot;: &quot;hello@user.com&quot;, &quot;response&quot;: { &quot;name&quot;: &quot;Tester&quot; } })); 

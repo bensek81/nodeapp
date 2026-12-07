@@ -1,0 +1,3 @@
+__code-examples__python__python_datetime_to_utc__?
+from datetime import timezone  timestamp = dt.replace(tzinfo=timezone.utc).timestamp()
+dt_object = datetime.fromtimestamp(timestamp)

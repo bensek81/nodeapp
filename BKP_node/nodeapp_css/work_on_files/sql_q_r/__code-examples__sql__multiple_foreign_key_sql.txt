@@ -1,0 +1,2 @@
+__code-examples__sql__multiple_foreign_key_sql__?
+CREATE TABLE table1 (   column1 int NOT NULL,   column2 int NOT NULL,   FOREIGN KEY(column1) REFERENCES table2(column3),   FOREIGN KEY(column2) REFERENCES table3(column4) );

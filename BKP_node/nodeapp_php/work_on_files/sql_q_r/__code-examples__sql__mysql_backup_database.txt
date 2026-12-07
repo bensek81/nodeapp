@@ -1,0 +1,6 @@
+__code-examples__sql__mysql_backup_database__?
+mysql -u [user] -p [database_name] &lt; [filename].sql
+#Take backup of database mysqldump database &gt; backup-file.sql;   #Restore database mysql database &lt; backup-file.sql;
+mysqldump db_name table_name &gt;  table_backup.sql
+mysqldump database_name &gt; database_name.sql
+find . -name '*.sql' | awk '{ print &quot;source&quot;,$0 }' | mysql --batc

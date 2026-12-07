@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__Handle_an_input_with_React_hooks__?
+  const [inputValue, setInputValue] = React.useState("");
+
+      const onChangeHandler = event => {
+        setInputValue(event.target.value);
+      };
+
+      <input
+        type="text"
+        name="name"
+        onChange={onChangeHandler}
+        value={inputValue}
+      />
+__code-examples__javascript__frameworks__react__Handle_an_input_with_React_hooks__?
+  const [inputValue, setInputValue] = React.useState("");
+
+      const onChangeHandler = event => {
+        setInputValue(event.target.value);
+      };
+
+      <input
+        type="text"
+        name="name"
+        onChange={onChangeHandler}
+        value={inputValue}
+      />

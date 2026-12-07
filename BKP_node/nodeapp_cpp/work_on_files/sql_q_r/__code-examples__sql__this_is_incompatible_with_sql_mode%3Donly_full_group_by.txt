@@ -1,0 +1,6 @@
+__code-examples__sql__this_is_incompatible_with_sql_mode%3Donly_full_group_by__?
+SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY','')); SET SESSION sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+mysql &gt; SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+'connections' =&gt; [ ...      'mysql' =&gt; [     ...         'strict' =&gt; false,         ...      ],  ]
+mysql &gt; SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY','')); 
+check this article for solved this issue  https://afrijaldzuhri.com/mengatasi-error-group-by-di-mysql/

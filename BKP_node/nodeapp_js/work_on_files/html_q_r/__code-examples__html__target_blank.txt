@@ -1,0 +1,6 @@
+__code-examples__html__target_blank__?
+&lt;a href=&quot;#&quot; target=&quot;_blank&quot;&gt;Opens the linked document in a new window or tab&lt;/a&gt;  &lt;a href=&quot;#&quot; target=&quot;_self&quot;&gt;	Opens the linked document in the same frame as it was clicked (this is default)&lt;/a&gt;  &lt;a href=&quot;#&quot; target=&quot;_parent&quot;&gt;Opens the linked document in the parent frame&lt;/a&gt;  &lt;a href=&quot;#&quot; target=&quot;_top&quot;&gt;Opens the linked document in the full body of the window&lt;/a&gt; 
+link_to &quot;External link&quot;, &quot;http://www.rubyonrails.org/&quot;, target: &quot;_blank&quot;, rel: &quot;nofollow&quot; # =&gt; &lt;a href=&quot;http://www.rubyonrails.org/&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;&gt;External link&lt;/a&gt;
+&lt;a href=&quot;#&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;/a&gt;
+ target=&quot;_blank&quot;
+    &lt;a href=&quot;https://www.w3schools.com&quot; target=&quot;_blank&quot;&gt;Visit W3Schools&lt;/a&gt;

@@ -1,0 +1,6 @@
+__code-examples__cpp__variables_in_c%2B%2B__?
+std::string str = &quot;text&quot;;	// stores a string int    foo = 3;				// stores any integer float  bar = 3.14;			// stores 32 bit number double baz = 3.14159265;	// stores 64 bit number
+#include &lt;iostream&gt; using namespace std; int main(){ 	 int number = 1;               double decimal = 6.9;     char characterx = 'i';    string text =&quot;Sup&quot;;      bool boolean = true;        return 0; }
+#include &lt;iostream&gt;  using namespace std    int main{ 	int x = 3;     float g = 4.0;     long h = 1234567;     double j = 1237886.099;     cout&lt;&lt;x&lt;&lt;endl;     cout&lt;&lt;h&lt;&lt;endl;     cout&lt;&lt;g&lt;&lt;endl;     cout&lt;&lt;j&lt;&lt;endl; }
+#include &lt;iostream&gt; using namespace std;  int main() { // To define variables in C++, you have to specify the data type. Example: int number = 10; // Declares a variable with the integer data type. float decimal = 3.5;  // Declares a variable with the float data type. double decimalNum = 3.3333; // Doubles are used for more specific points in floats. string text = &quot;Hello World&quot;;  // Declares a variable with the string data type. bool result = true;  // Declares a variable with the boolean data type.    }
+Create a variable called myNum of type int and assign it the value 15:   int myNum = 15; cout &lt;&lt; myNum; 

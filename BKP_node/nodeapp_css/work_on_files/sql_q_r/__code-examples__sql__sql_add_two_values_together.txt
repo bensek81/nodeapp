@@ -1,0 +1,2 @@
+__code-examples__sql__sql_add_two_values_together__?
+SELECT  ID, SUM(VALUE1 + VALUE2) FROM    tableName GROUP   BY ID  --or simple addition  SELECT 	ID, 	(VALUE1 + VALUE2) as AddedValues FROM tableName

@@ -1,0 +1,7 @@
+__code-examples__python__python_remove_letters_from_string__?
+def nospecial(text): 	import re 	text = re.sub(&quot;[^a-zA-Z0-9]+&quot;, &quot;&quot;,text) 	return text
+s = 'abc12321cba'  print(s.replace('a', ''))  =&gt;s out:bc12321cb
+s = 'abc12321cba'  print(s.replace('a', '')) 
+string = &quot;abc123&quot; # Method 1 ''.join(char for char in string if char.isdigit())  #Method 2 import re re.sub(&quot;[^0-9]&quot;, &quot;&quot;, string)
+s = 'ab12abc34ba' print(s.replace('ab', ''))
+for char in line:     if char in &quot; ?.!/;:&quot;:         line.replace(char,'')

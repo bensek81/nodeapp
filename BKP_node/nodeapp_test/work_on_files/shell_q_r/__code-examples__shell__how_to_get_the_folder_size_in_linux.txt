@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_get_the_folder_size_in_linux__?
+df -sh .
+du -lh --max-depth=1 --block-size=M | sort -nr
+du -sh folder/ 

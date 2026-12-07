@@ -1,0 +1,5 @@
+__code-examples__html__jquery_validate_all_checkbox_checked__?
+var values=[]; $('input[name=&quot;your-checkbox-name[]&quot;]:checked').each(function () {   values[values.length] = (this.checked ? $(this).val() : &quot;&quot;); });
+&lt;form id=&quot;form1&quot; action=&quot;/controller/action&quot; method=&quot;post&quot;&gt;    &lt;input type=&quot;checkbox&quot; name=&quot;box1&quot; class=&quot;cBox&quot; /&gt;    &lt;input type=&quot;checkbox&quot; name=&quot;box2&quot; class=&quot;cBox&quot; /&gt;    &lt;input type=&quot;checkbox&quot; name=&quot;box3&quot; class=&quot;cBox&quot; /&gt;   &lt;input type=&quot;submit&quot; value=&quot;Submit&quot; /&gt; &lt;/form&gt; &lt;script&gt; $('#form1').submit(function() {    if ($('input:checkbox', this).length == $('input:checked', this).length ) {             // everything's fine...    } else {             alert('Please tick all checkboxes!');             return false;    } }); &lt;/script&gt;
+$('.theClass:checkbox:checked')
+ $('#checkAll').click(function () {          $('input:checkbox').prop('checked', this.checked);      });

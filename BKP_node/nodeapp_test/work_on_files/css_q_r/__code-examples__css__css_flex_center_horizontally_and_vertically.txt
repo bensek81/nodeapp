@@ -1,0 +1,4 @@
+__code-examples__css__css_flex_center_horizontally_and_vertically__?
+display: flex; align-items: center; justify-content: center;
+.Aligner {   display: flex;   align-items: center;   justify-content: center; }  .Aligner-item {   max-width: 50%; }  .Aligner-item--top {   align-self: flex-start; }  .Aligner-item--bottom {   align-self: flex-end; } 
+justify-content: center; /* Horizontal */

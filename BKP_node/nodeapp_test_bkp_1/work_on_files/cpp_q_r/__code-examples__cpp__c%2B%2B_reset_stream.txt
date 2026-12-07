@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_reset_stream__?
+ // headers #include &lt;sstream&gt;  // syntax &lt;stringstream-name&gt;.clear(); &lt;stringstream-name&gt;.str();  // example ostringstream oTestStrm; oTestStrm &lt;&lt; &quot;Hello World!&quot;; oTestStrm.clear(); oTestStrm.str(&quot;&quot;); 

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_count_post_by_category_django__?
+#views.py from django.db.models import Count # You should change post in Count function based on your model. categories = Category.objects.all().annotate(posts_count=Count('post'))  #Then you will have access to number of posts for each category: for category in categories:     print(category.posts_count)  #in your template {% for category in categories %}       &lt;p&gt;Number of posts: {{category.posts_count}}&lt;/p&gt; {% endfor %} 

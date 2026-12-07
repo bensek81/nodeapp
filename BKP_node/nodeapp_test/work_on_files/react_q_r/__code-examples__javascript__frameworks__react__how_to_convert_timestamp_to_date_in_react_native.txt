@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__react__how_to_convert_timestamp_to_date_in_react_native__?
+ var timestemp = new Date( 23456789000 );
+var formatted = timestemp.format("dd/mm/yyyy hh:MM:ss");

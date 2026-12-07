@@ -1,0 +1,3 @@
+__code-examples__html__onclick_in_php_html__?
+if(isset($_POST['button1'])) {  			echo &quot;This is Button1 that is selected&quot;;  		} 
+&lt;!DOCTYPE HTML&gt; &lt;html&gt; &lt;?php   function runMyFunction() {     echo 'I just ran a php function';   }    if (isset($_GET['hello'])) {     runMyFunction();   } ?&gt;  Hello there! &lt;a href='index.php?hello=true'&gt;Run PHP Function&lt;/a&gt; &lt;/html&gt; 

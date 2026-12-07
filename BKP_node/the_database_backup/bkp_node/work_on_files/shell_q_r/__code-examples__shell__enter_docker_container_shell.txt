@@ -1,0 +1,4 @@
+__code-examples__shell__enter_docker_container_shell__?
+docker exec -it &lt;mycontainer&gt; bash docker exec -it &lt;mycontainer&gt; sh ##for alpine
+docker exec -it &lt;mycontainer&gt; bash //or  docker exec -it &lt;mycontainer&gt; sh
+docker exec -it nginx /bin/bash

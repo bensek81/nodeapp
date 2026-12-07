@@ -1,0 +1,2 @@
+__code-examples__php__how_to_get_video_duration_in_php__?
+include_once('pathto/getid3.php'); $getID3 = new getID3; $file = $getID3-&gt;analyze($filename); echo(&quot;Duration: &quot;.$file['playtime_string']. &quot; / Dimensions: &quot;.$file['video']['resolution_x'].&quot; wide by &quot;.$file['video']['resolution_y'].&quot; tall&quot;. &quot; / Filesize: &quot;.$file['filesize'].&quot; bytes&lt;br /&gt;&quot;);

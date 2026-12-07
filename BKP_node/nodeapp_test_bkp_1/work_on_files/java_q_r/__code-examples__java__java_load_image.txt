@@ -1,0 +1,2 @@
+__code-examples__java__java_load_image__?
+BufferedImage img = null;  try  {     img = ImageIO.read(new File(&quot;C:/ImageTest/pic2.jpg&quot;)); // eventually C:\\ImageTest\\pic2.jpg }  catch (IOException e)  {     e.printStackTrace(); }

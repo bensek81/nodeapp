@@ -1,0 +1,2 @@
+__code-examples__sql__for_loop_postgresql__?
+FOR r IN SELECT * FROM foo     WHERE fooid &gt; 0     LOOP         -- can do some processing here         RETURN NEXT r; -- return current row of SELECT     END LOOP;

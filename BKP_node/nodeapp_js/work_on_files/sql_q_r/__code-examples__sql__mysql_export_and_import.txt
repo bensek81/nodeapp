@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_export_and_import__?
+1. Export DB: mysqldump -u root -p DB_NAME &gt; 18_06_21.sql  2. import DB: mysql -u root -h HOST_IP -p DB_NAME &lt; 18_06_21.sql

@@ -1,0 +1,2 @@
+__code-examples__sql__vbscript_connect_mssql__?
+Const adLockBatchOptimistic = 4 Const adUseClient = 3   Set iconnTrans = CreateObject(&quot;ADODB.Connection&quot;)  iconnTrans.open _ 	&quot;Provider=SQLOLEDB.1;Data Source = localhost\sqlexpress;Integrated Security = SSPI;Initial Catalog=dw2&quot;  Set rsTrans = CreateObject(&quot;ADODB.Recordset&quot;)  rsTrans.CursorLocation = adUseClient rsTrans.LockType = adLockBatchOptimistic rsTrans.open &quot;SELECT * FROM ir_Transactions&quot;, iconnTrans

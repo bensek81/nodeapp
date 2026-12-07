@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__react_onpaste_get_value__?
+onPaste: function(e) {
+    console.log(e.clipboardData.getData('Text'));
+},

@@ -1,0 +1,7 @@
+__code-examples__python__np_vstack__?
+&gt;&gt;&gt; import numpy as np &gt;&gt;&gt; a = ([1,2,3,4,5]) &gt;&gt;&gt; b = ([2,3,4,5,6]) &gt;&gt;&gt; c = ([3,4,5,6,7])  &gt;&gt;&gt; np.array([a, b, c]) array([[1, 2, 3, 4, 5],        [2, 3, 4, 5, 6],        [3, 4, 5, 6, 7]])  &gt;&gt;&gt; np.stack([a, b, c], axis=0) array([[1, 2, 3, 4, 5],        [2, 3, 4, 5, 6],        [3, 4, 5, 6, 7]])  &gt;&gt;&gt; np.stack([a, b, c], axis=1)  # not what you want, this is only to show what is possible array([[1, 2, 3],        [2, 3, 4],        [3, 4, 5],        [4, 5, 6],        [5, 6, 7]])
+&gt;&gt;&gt; a = np.array([1, 2, 3]) &gt;&gt;&gt; b = np.array([2, 3, 4]) &gt;&gt;&gt; np.vstack((a,b)) array([[1, 2, 3],        [2, 3, 4]])         &gt;&gt;&gt; a = np.array([[1], [2], [3]]) &gt;&gt;&gt; b = np.array([[2], [3], [4]]) &gt;&gt;&gt; np.vstack((a,b)) array([[1],        [2],        [3],        [2],        [3],        [4]])
+&gt;&gt;&gt; a = np.array([1, 2, 3]) &gt;&gt;&gt; b = np.array([2, 3, 4]) &gt;&gt;&gt; np.vstack((a,b)) array([[1, 2, 3],        [2, 3, 4]]) 
+import numpy as np a = np.array([1, 2, 3]) b = np.array([2, 3, 4]) np.vstack((a,b))
+&gt;&gt;&gt; a = np.array([[1], [2], [3]]) &gt;&gt;&gt; b = np.array([[2], [3], [4]]) &gt;&gt;&gt; np.vstack((a,b)) array([[1],        [2],        [3],        [2],        [3],        [4]]) 
+&gt;&gt;&gt; a = np.array([[1], [2], [3]]) &gt;&gt;&gt; b = np.array([[4], [5], [6]]) &gt;&gt;&gt; np.vstack((a,b)) array([[1],        [2],        [3],        [4],        [5],        [6]]) 

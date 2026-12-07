@@ -1,0 +1,4 @@
+__code-examples__php__laravel_migration_price__?
+$this-&gt;decimal('price', 10, 2); 
+$table-&gt;foreign('column_name')-&gt;references('id')-&gt;on('table_name')-&gt;onDelete('cascade');
+//to create migration file in PHP use the artisan command &quot;make&quot; php artisan make:migration create_users_table // migration file must follow the naming convention &quot;operation_tableName_table&quot; //Migration file to add column naming convention would be &quot;add_tablename_table&quot;

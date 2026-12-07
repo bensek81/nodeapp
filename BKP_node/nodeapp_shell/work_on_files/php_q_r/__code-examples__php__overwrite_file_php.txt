@@ -1,0 +1,2 @@
+__code-examples__php__overwrite_file_php__?
+file_put_contents('file.txt', 'bar'); echo file_get_contents('file.txt'); // bar file_put_contents('file.txt', 'foo'); echo file_get_contents('file.txt'); // foo 

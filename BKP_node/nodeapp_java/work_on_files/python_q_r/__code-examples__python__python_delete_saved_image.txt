@@ -1,0 +1,2 @@
+__code-examples__python__python_delete_saved_image__?
+import os os.remove(file) for file in os.listdir('path/to/directory') if file.endswith('.png')

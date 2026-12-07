@@ -1,0 +1,5 @@
+__code-examples__sql__show_sql_server_database__?
+SELECT * FROM SYS.DATABASES
+EXEC sp_databases
+SELECT * FROM SYS.SYSDATABASES
+SELECT name FROM master.SYS.DATABASES

@@ -1,0 +1,2 @@
+__code-examples__java__android_action_key__?
+TextView.OnEditorActionListener editListener =  	(TextView view, int actionId, KeyEvent event) -&gt; {         if (actionId == EditorInfo.IME_ACTION_NEXT) {           Toast.makeText(this, &quot;next&quot;, Toast.LENGTH_SHORT).show();         }         if (actionId == EditorInfo.IME_ACTION_DONE) {           Toast.makeText(this, &quot;done&quot;, Toast.LENGTH_SHORT).show();         }         return false; 	};  editView.setOnEditorActionListener(editListener);

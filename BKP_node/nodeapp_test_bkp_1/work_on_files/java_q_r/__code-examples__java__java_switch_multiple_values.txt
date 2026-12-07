@@ -1,0 +1,2 @@
+__code-examples__java__java_switch_multiple_values__?
+  switch (num) {             case 5:             case 2:             case 3:                 System.out.println(&quot;5,2,3&quot;);                 break;             case 4:             case 6:                 System.out.println(&quot;4,6&quot;);                 break;             case 1:                 System.out.println(&quot;1&quot;);                 break;             default:                 System.out.println(&quot;Inavlid number&quot;);                 break;         }

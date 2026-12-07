@@ -1,0 +1,2 @@
+__code-examples__cpp__qt_how_to_make_a_file_browser__?
+QString fileName = QFileDialog::getOpenFileName(this, tr(&quot;Open File&quot;),                                                 &quot;/home&quot;, tr(&quot;Images (*.png *.jpg)&quot;) );

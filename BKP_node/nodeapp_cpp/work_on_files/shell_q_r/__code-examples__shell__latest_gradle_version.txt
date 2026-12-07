@@ -1,0 +1,4 @@
+__code-examples__shell__latest_gradle_version__?
+sudo apt update sudo apt install openjdk-8-jdk -y java -version  wget https://services.gradle.org/distributions/gradle-5.0-bin.zip -P /tmp sudo unzip -d /opt/gradle /tmp/gradle-*.zip ls /opt/gradle/gradle-5.0 sudo nano /etc/profile.d/gradle.sh  ####/etc/profile.d/gradle.sh export GRADLE_HOME=/opt/gradle/gradle-5.0 export PATH=${GRADLE_HOME}/bin:${PATH} ## save and exit  source /etc/profile.d/gradle.sh gradle -v
+$ gradle -v  ------------------------------------------------------------ Gradle 6.8.3 ------------------------------------------------------------
+#on android studio console type: gradlew --version

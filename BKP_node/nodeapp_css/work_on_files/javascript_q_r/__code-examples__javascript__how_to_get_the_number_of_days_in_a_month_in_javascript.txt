@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_get_the_number_of_days_in_a_month_in_javascript__?
+ // instantiate a date object  var dt = new Date();  // dt.getMonth() will return a month between 0 - 11 // we add one to get to the last day of the month  // so that when getDate() is called it will return the last day of the month  var month = dt.getMonth() + 1;  var year = dt.getFullYear();  // this line does the magic (in collab with the lines above)  var daysInMonth = new Date(year, month, 0).getDate();
+ var dt = new Date();  var month = dt.getMonth();  var year = dt.getFullYear(); daysInMonth = new Date(year, month, 0).getDate();
+ &lt;script type=&quot;text/javascript&quot;&gt;  var dt = new Date();  var month = dt.getMonth();  var year = dt.getFullYear(); daysInMonth = new Date(year, month, 0).getDate(); &lt;/script&gt;

@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_get_random_string__?
+var crypto = require(&quot;crypto&quot;); var id = crypto.randomBytes(20).toString('hex');  // &quot;bb5dc8842ca31d4603d6aa11448d1654&quot;
+function randomString(length) { 		var result           = ''; 		var characters       = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789~!@#$%^&amp;*()_+=-'; 		var charactersLength = characters.length; 		for ( var i = 0; i &lt; length; i++ ) { 		   result += characters.charAt(Math.floor(Math.random() * charactersLength)); 		} 		return result; 	 } randomString(4);
+function getRandomString(length) {      var randomChars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';      var result = '';      for ( var i = 0; i &lt; length; i++ ) {          result += randomChars.charAt(Math.floor(Math.random() * randomChars.length));      }      return result;  }    //usage: getRandomString(20); // pass desired length of random string
+const string_length = 10 [...Array(string_length)].map(i=&gt;(~~(Math.random()*36)).toString(36)).join('')
+ Math.random().toString(36).substring(2, 15) + Math.random().toString(36).substring(2, 15);

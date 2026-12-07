@@ -1,0 +1,2 @@
+__code-examples__javascript__pageControl__?
+const pages=document.querySelectorAll(&quot;[data-page]&quot;);function changePage(e){pages.forEach(e=&gt;{e.style.display=&quot;none&quot;}),document.querySelector(`[data-page=&quot;${e}&quot;]`).style.display=&quot;block&quot;}

@@ -1,0 +1,4 @@
+__code-examples__sql__select_random_rows_sql__?
+SELECT FIELD_NAME FROM TABLE_NAME ORDER BY RAND() LIMIT 1 /* NOTE if this doesnt work try random() */
+SELECT column FROM table ORDER BY RAND() LIMIT 1 
+ Using a SAMPLE clause, we can select random rows. SELECT * FROM table_name SAMPLE(10);

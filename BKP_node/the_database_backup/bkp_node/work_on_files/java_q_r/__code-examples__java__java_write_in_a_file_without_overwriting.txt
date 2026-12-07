@@ -1,0 +1,2 @@
+__code-examples__java__java_write_in_a_file_without_overwriting__?
+PrintWriter pw = new PrintWriter(new FileWriter(file, true))

@@ -1,0 +1,3 @@
+__code-examples__html__ternaire_vuejs__?
+&lt;!-- ternary operator in vuejs --&gt;  &lt;p&gt;{{data.text != null ? data.text : 'text = null'}}&lt;/p&gt;  &lt;!-- Test ? if true : if false --&gt;
+&lt;ul id=&quot;example-1&quot;&gt;   &lt;li v-for=&quot;item in items&quot; :key=&quot;item.message&quot;&gt;     {{ item.message }}   &lt;/li&gt; &lt;/ul&gt;   const example1 = new Vue({   el: '#example-1',   data: {     items: [       { message: 'Foo' },       { message: 'Bar' }     ]   } })

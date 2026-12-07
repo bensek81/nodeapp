@@ -1,0 +1,6 @@
+__code-examples__php__unix_timestamp_in_php__?
+ &lt;?php $date&nbsp;=&nbsp;new&nbsp;DateTime(); echo&nbsp;$date-&gt;getTimestamp(); ?&gt;  
+strtotime(&quot;now&quot;);  // strtotime is a function that will take a string parameter  // that specifies a date, and returns a unix time stamp bassed // on that  echo strtotime(&quot;2020-02-24&quot;);  // prints: 1582502400
+&lt;?php  echo time();  ?&gt;
+ &lt;?php $date&nbsp;=&nbsp;date_create(); echo&nbsp;date_timestamp_get($date); ?&gt;  
+ &lt;?php $nextWeek&nbsp;=&nbsp;time()&nbsp;+&nbsp;(7&nbsp;*&nbsp;24&nbsp;*&nbsp;60&nbsp;*&nbsp;60); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;7&nbsp;days;&nbsp;24&nbsp;hours;&nbsp;60&nbsp;mins;&nbsp;60&nbsp;secs echo&nbsp;'Now:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'.&nbsp;date('Y-m-d')&nbsp;.&quot;\n&quot;; echo&nbsp;'Next&nbsp;Week:&nbsp;'.&nbsp;date('Y-m-d',&nbsp;$nextWeek)&nbsp;.&quot;\n&quot;; //&nbsp;or&nbsp;using&nbsp;strtotime(): echo&nbsp;'Next&nbsp;Week:&nbsp;'.&nbsp;date('Y-m-d',&nbsp;strtotime('+1&nbsp;week'))&nbsp;.&quot;\n&quot;; ?&gt;  

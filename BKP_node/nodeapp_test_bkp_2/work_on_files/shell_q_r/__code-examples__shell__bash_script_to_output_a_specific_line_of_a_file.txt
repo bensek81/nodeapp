@@ -1,0 +1,2 @@
+__code-examples__shell__bash_script_to_output_a_specific_line_of_a_file__?
+/** * A bash script to print at stdout line_number from file_name * @line_number: the line number you want to print * @file_name: the file you want to read from */  awk '{if(NR==line_number) print $0}' file_name

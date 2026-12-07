@@ -1,0 +1,2 @@
+__code-examples__java__java_using_.indexof_to_fin_a_space__?
+class Sample{ public static void main(String[] args) {     String s = &quot;1110 001&quot;;     int index = -1;     for(int i = 0; i &lt; s.length(); i++ ){         if(Character.isWhitespace(s.charAt(i))){             index = i;             break;         }     }      System.out.println(&quot;Required Index : &quot; + index); } }

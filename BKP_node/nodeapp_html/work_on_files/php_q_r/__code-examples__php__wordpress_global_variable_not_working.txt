@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_global_variable_not_working__?
+global $g_value;   //declare it global even before assigning it., this should fix it.  $g_value = 'something'; echo $g_value;  function get_value() {     global $g_value;     print $g_value; }  echo get_value();

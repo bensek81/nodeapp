@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_insert_into_if_not_exists__?
+INSERT INTO table_listnames (name, address, tele) SELECT * FROM (SELECT 'Unknown' AS name, 'Unknown' AS address, '022' AS tele) AS tmp WHERE NOT EXISTS (     SELECT name FROM table_listnames WHERE name = 'Rupert' ) LIMIT 1;
+INSERT INTO table_name (firstname, lastname) SELECT 'NEW FIRSTNAME', 'NEW LASTNAME' FROM DUAL WHERE NOT EXISTS(     SELECT 1     FROM table_name     WHERE firstname = 'NEW FIRSTNAME' AND lastname = 'NEW LASTNAME' ) LIMIT 1;
+INSERT IGNORE INTO companies     (id, full_name, address, phone_number) VALUES     (1, 'Apple', '1 Infinite Loop, Cupertino, California', 18002752273); 
+INSERT IGNORE INTO `transcripts` SET `ensembl_transcript_id` = 'ENSORGT00000000001', `transcript_chrom_start` = 12345, `transcript_chrom_end` = 12678;

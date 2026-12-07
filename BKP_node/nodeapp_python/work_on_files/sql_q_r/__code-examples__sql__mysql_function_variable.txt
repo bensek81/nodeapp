@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_function_variable__?
+CREATE PROCEDURE p(increment INT) BEGIN   DECLARE counter INT DEFAULT 0;   WHILE counter &lt; 10 DO     -- ... do work ...     SET counter = counter + increment;   END WHILE; END;

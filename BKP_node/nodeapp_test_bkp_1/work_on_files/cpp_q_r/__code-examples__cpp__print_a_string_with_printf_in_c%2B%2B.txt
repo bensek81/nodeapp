@@ -1,0 +1,2 @@
+__code-examples__cpp__print_a_string_with_printf_in_c%2B%2B__?
+#include &lt;cstdio&gt;  int main() {     char ch = 'a';     float a = 5.0, b = 3.0;     int x = 10;      printf(&quot;%.3f / %.3f = %.3f \n&quot;, a,b,a/b);     printf(&quot;Setting width %*c \n&quot;,5,ch);     printf(&quot;Octal equivalent of %d is %o \n&quot;,x,x);      return 0; }

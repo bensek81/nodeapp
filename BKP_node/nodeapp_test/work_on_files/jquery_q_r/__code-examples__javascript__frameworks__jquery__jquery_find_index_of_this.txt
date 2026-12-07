@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__jquery_find_index_of_this__?
+$("#wizard li").click(function () {
+    console.log( $(this).index() );
+});
+__code-examples__javascript__frameworks__jquery__jquery_find_index_of_this__?
+$('ul li').eq(index).css({'background-color':'#343434'});__code-examples__javascript__frameworks__jquery__jquery_find_index_of_this__?
+$(document).ready(function() {
+
+    $("#example div").click(function() {
+        var index = $("#example div").index(this);
+        $("#example_index").html("Index " + index + " was clicked");
+    });
+   
+});

@@ -1,0 +1,4 @@
+__code-examples__cpp__create_file_c%2B%2B__?
+// reading a text file #include &lt;iostream&gt; #include &lt;fstream&gt; #include &lt;string&gt; using namespace std;  int main () {   string line;   ifstream myfile (&quot;example.txt&quot;);   if (myfile.is_open())   {     while ( getline (myfile,line) )     {       //use line here     }     myfile.close();   }    else cout &lt;&lt; &quot;Unable to open file&quot;;     return 0; }
+#include &lt;iostream&gt; #include &lt;fstream&gt; using namespace std;  int main() {   // Create and open a text file   ofstream MyFile(&quot;filename.txt&quot;);    // Write to the file   MyFile &lt;&lt; &quot;Files can be tricky, but it is fun enough!&quot;;    // Close the file   MyFile.close(); 
+// using ofstream constructors. #include &lt;iostream&gt; #include &lt;fstream&gt;    std::ofstream outfile (&quot;test.txt&quot;);  outfile &lt;&lt; &quot;my text here!&quot; &lt;&lt; std::endl;  outfile.close(); 

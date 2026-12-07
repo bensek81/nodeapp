@@ -1,0 +1,4 @@
+__code-examples__sql__concat_in_mysql__?
+CONCAT (string1, string2,&hellip;) 
+SELECT      column1,column2,... FROM     table_name WHERE  	(expr|column_1) IN ('value1','value2',...);
+SELECT CONCAT ('C', 'at') &quot;concat&quot; FROM DUMMY;

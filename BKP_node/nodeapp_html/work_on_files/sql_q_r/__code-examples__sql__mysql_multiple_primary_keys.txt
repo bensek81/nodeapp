@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_multiple_primary_keys__?
+CREATE TABLE userdata (   userid INT,   userdataid INT,   info char(200),   primary key (userid, userdataid) ); 

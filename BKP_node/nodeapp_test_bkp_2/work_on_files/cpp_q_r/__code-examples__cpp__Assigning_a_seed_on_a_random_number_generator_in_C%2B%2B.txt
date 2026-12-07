@@ -1,0 +1,2 @@
+__code-examples__cpp__Assigning_a_seed_on_a_random_number_generator_in_C%2B%2B__?
+//Decalare a variable to be used as a seed. int seed; //variable name seed is declared //Assign the decalred variable &quot;seed&quot; to be a seed for the random number generator.  srand(seed); //Prompt user to enter a seed cout&lt;&lt;&quot;Enter a seed variable &quot;&lt;&lt; endl; cin &gt;&gt; seed;  

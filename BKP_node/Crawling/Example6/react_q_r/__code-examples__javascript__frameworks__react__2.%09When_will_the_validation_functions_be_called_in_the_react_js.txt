@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__2.%09When_will_the_validation_functions_be_called_in_the_react_js__?
+onClick={(event) => {
+  event.preventDefault();
+  if(
+    validateName(name, setNameIsInvalid, setNameValidationMsg) &&
+    validatePhone(phone, setPhoneIsInvalid, setPhoneValidationMsg) &&
+    validateEmail(email, setEmailIsInvalid, setEmailValidationMsg)
+  ) {
+    props.addContact(name, email, phone);
+  }
+}}

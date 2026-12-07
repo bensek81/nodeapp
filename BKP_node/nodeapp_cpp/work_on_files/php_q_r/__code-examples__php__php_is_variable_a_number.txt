@@ -1,0 +1,4 @@
+__code-examples__php__php_is_variable_a_number__?
+$var_num = &quot;1&quot;; $var_str = &quot;Hello World&quot;;  var_dump( is_numeric($var_num), is_numeric($var_str) );  /*  Output -  bool(true)  bool(false) */
+//is_numeric &mdash; Finds whether a variable is a number or a numeric string is_numeric ( $variable ); // returns true or false
+if(is_numeric($what_am_i)){ 	//true }  

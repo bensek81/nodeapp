@@ -1,0 +1,2 @@
+__code-examples__javascript__discord.js_message_on_member_add__?
+client.on('guildMemberAdd', member =&gt; {     member.send(&quot;Welcome!&quot;); });

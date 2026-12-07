@@ -1,0 +1,7 @@
+__code-examples__shell__kill_ubuntu_port__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+sudo kill -9 `sudo lsof -t -i:3002`
+sudo kill -9 `sudo lsof -t -i:{PORT_NUMBER}`
+fuser -n tcp -k 4000  
+sudo lsof -t -i:9001
+ fuser -k -n tcp 3000 

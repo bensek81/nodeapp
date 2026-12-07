@@ -1,0 +1,3 @@
+__code-examples__shell__stop_task_on_port__?
+netstat -ano | findstr :3001 taskkill /PID &lt;yourid&gt; /F
+npx kill-port 8080 

@@ -1,0 +1,2 @@
+__code-examples__php__codeigniter_db_where_between__?
+$minvalue = '2020-01-01 00:00:00'; $max_value = '2050-12-31 23:59:59'; $this-&gt;db-&gt;where(&quot;date_field BETWEEN '$minvalue' AND '$maxvalue'&quot;);

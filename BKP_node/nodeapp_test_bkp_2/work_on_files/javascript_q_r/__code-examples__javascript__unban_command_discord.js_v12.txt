@@ -1,0 +1,3 @@
+__code-examples__javascript__unban_command_discord.js_v12__?
+if(command === &quot;unban&quot;){     if(!msg.member.hasPermission(&quot;BAN_MEMBERS&quot;)) {       return msg.channel.send(`**${msg.author.username}**, You do not have perms to unban someone`)     }          if(!msg.guild.me.hasPermission(&quot;BAN_MEMBERS&quot;)) {       return msg.channel.send(`**${msg.author.username}**, I do not have perms to unban someone`)     }          let userID = args[0]       msg.guild.fetchBans().then(bans=&gt; {       if(bans.size == 0) return        let bUser = bans.find(b =&gt; b.user.id == userID)       if(!bUser) return       msg.guild.members.unban(bUser.user) })        ;}
+message.guild.members.unban(id)

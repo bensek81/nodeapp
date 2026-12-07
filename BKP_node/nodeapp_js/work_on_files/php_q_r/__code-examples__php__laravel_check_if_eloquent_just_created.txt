@@ -1,0 +1,2 @@
+__code-examples__php__laravel_check_if_eloquent_just_created__?
+$item = Item::firstOrCreate(['title' =&gt; 'Example Item']);  if ($item-&gt;wasRecentlyCreated === true) {     // item wasn't found and have been created in the database } else {     // item was found and returned from the database } 

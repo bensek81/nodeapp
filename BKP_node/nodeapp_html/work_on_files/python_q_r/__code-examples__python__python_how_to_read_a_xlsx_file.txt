@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_read_a_xlsx_file__?
+import pandas as pd  df = pd.read_excel (r'Path where the Excel file is stored\File name.xlsx') print (df)

@@ -1,0 +1,7 @@
+__code-examples__javascript__js_trigger_click__?
+var element = document.getElementById('element'); element.click();
+$( &quot;#foo&quot; ).on( &quot;click&quot;, function() {   alert( $( this ).text() ); }); $( &quot;#foo&quot; ).trigger( &quot;click&quot; );  $( &quot;#foo&quot; ).on( &quot;custom&quot;, function( event, param1, param2 ) {   alert( param1 + &quot;\n&quot; + param2 ); }); $( &quot;#foo&quot;).trigger( &quot;custom&quot;, [ &quot;Custom&quot;, &quot;Event&quot; ] );
+// On mouse-over, execute myFunction function myFunction() {   document.getElementById(&quot;myCheck&quot;).click(); } 
+const body = document.body;  body.addEventListener('click', e =&gt; {   console.log('clicked body'); });  console.log('Using click()'); body.click();  console.log('Using dispatchEvent'); body.dispatchEvent(new Event('click'));
+&lt;form&gt;   &lt;input type=&quot;checkbox&quot; id=&quot;myCheck&quot; onmouseover=&quot;myFunction()&quot; onclick=&quot;alert('click event occurred')&quot;&gt; &lt;/form&gt;
+&lt;a href=&quot;#&quot; target=&quot;_blank&quot; onclick=&quot;javascript:Test(&quot;Test&quot;);&quot;&gt;MSDN&lt;/a&gt; 

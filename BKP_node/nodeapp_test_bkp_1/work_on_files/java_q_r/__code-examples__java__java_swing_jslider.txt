@@ -1,0 +1,2 @@
+__code-examples__java__java_swing_jslider__?
+static final int FPS_MIN = 0; static final int FPS_MAX = 30; static final int FPS_INIT = 15;    //initial frames per second . . . JSlider framesPerSecond = new JSlider(JSlider.HORIZONTAL,FPS_MIN, FPS_MAX, FPS_INIT); framesPerSecond.addChangeListener(this);  //Turn on labels at major tick marks. framesPerSecond.setMajorTickSpacing(10); framesPerSecond.setMinorTickSpacing(1); framesPerSecond.setPaintTicks(true); framesPerSecond.setPaintLabels(true);

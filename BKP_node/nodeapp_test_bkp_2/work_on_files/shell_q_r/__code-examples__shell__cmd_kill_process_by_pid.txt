@@ -1,0 +1,7 @@
+__code-examples__shell__cmd_kill_process_by_pid__?
+## check and kill used &quot;ports&quot; netstat -ano | findstr :8080 taskkill /PID &lt;yourid&gt; /F
+// Kill process by exe name taskkill /IM &quot;ProcessName.exe&quot; /F
+kill -9 PID # kill -9 94228
+taskkill /F /PID pid_number
+kill SIGNAL PID  #Example kill -9 3827  #See more information from : https://www.linux.com/training-tutorials/how-kill-process-command-line/
+kill task by pid

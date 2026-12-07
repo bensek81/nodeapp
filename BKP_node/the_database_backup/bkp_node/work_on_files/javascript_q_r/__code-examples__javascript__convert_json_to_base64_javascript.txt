@@ -1,0 +1,2 @@
+__code-examples__javascript__convert_json_to_base64_javascript__?
+const json = { &quot;a&quot;: 1, &quot;b&quot;: 2 } const string = JSON.stringify(json) // convert Object to a String const encodedString = btoa(string) // Base64 encode the String

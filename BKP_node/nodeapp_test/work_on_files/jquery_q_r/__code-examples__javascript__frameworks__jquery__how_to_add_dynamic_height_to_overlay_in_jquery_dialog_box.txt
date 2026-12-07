@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__how_to_add_dynamic_height_to_overlay_in_jquery_dialog_box__?
+function showDialog(title, content) {
+                var height = $(document).height();
+                $("#message").dialog({
+                    modal: true,
+                    width: "auto",
+                    position: {my: 'top', at: 'top'},
+                    buttons: {
+                        Ok: function () {
+                            $(this).dialog("close");
+                        }
+                    },
+                    open: function (event, ui) {
+                        $(".ui-dialog-titlebar-close", ui.dialog | ui).hide();
+                        $('.ui-widget-overlay').css('height',height);
+                    }
+                });
+            }

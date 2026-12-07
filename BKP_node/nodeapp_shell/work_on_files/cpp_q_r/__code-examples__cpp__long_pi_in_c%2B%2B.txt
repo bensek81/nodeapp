@@ -1,0 +1,3 @@
+__code-examples__cpp__long_pi_in_c%2B%2B__?
+#define _USE_MATH_DEFINES // must include this!   #include &lt;cmath&gt; #include &lt;iostream&gt;   int main() {    // M_PI = 3.14159265358979323846;   std::cout &lt;&lt; M_PI &lt;&lt; &quot; &quot; &lt;&lt; M_E &lt;&lt; &quot; &quot; &lt;&lt; M_SQRT2 &lt;&lt; endl;   return 0; }
+typedef long double ld; const ld pi = 3.1415926535897932384626433832795;

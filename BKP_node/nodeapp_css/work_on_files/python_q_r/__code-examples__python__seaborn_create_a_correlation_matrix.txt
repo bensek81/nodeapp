@@ -1,0 +1,2 @@
+__code-examples__python__seaborn_create_a_correlation_matrix__?
+import seaborn as sns %matplotlib inline  # calculate the correlation matrix corr = auto_df.corr()  # plot the heatmap sns.heatmap(corr,          xticklabels=corr.columns,         yticklabels=corr.columns) 

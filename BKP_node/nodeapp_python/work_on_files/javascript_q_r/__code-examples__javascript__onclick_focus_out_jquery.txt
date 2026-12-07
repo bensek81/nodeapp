@@ -1,0 +1,2 @@
+__code-examples__javascript__onclick_focus_out_jquery__?
+var focus = 0,   blur = 0; $( &quot;p&quot; )   .focusout(function() {     focus++;     $( &quot;#focus-count&quot; ).text( &quot;focusout fired: &quot; + focus + &quot;x&quot; );   })   .blur(function() {     blur++;     $( &quot;#blur-count&quot; ).text( &quot;blur fired: &quot; + blur + &quot;x&quot; );   });

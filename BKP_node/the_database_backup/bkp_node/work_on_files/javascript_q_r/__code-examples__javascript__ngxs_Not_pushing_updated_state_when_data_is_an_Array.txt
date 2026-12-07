@@ -1,0 +1,2 @@
+__code-examples__javascript__ngxs_Not_pushing_updated_state_when_data_is_an_Array__?
+// It's not a problem with NGXS, it's the reference of JavaScript objects. Easy solution:  @Selector() static todos(state: ToDoStateModel): ToDo[] {   return [...state.todos]; } 

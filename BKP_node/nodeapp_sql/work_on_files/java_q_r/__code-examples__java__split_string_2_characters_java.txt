@@ -1,0 +1,2 @@
+__code-examples__java__split_string_2_characters_java__?
+        String str= &quot;abcdef&quot;;          String[] array=str.split(&quot;(?&lt;=\\G.{2})&quot;);          System.out.println(java.util.Arrays.toString(array));     

@@ -1,0 +1,2 @@
+__code-examples__javascript__binary_to_ascii_javascript__?
+const binaryAgent = str =&gt; str.replace(/\d+./g, char =&gt; String.fromCharCode(`0b${char}`));

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__follow_and_unfollow_node_js_button__?
+<% if(isLoggedIn) { %>
+                       <% if(user && user._id != currentUser._id) { %>
+                       <% const following = user.following;
+                          const action = following.includes(currentUser._id) ? 'unfollow' : 'follow';
+                       %>
+                        <button class="btn btn-primary ml-4" data-action="<%= action %>" data-follower="<%= user._id %>" data-following="<%= currentUser._id %>" id="follow-btn">Follow</button>
+                       <% } %>  
+                    <% } %> 

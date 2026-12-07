@@ -1,0 +1,3 @@
+__code-examples__sql__java.sql.SQLException%3A_Unknown_initial_character_set_index_%27255%27_received_from_server._Initial_client_character_set_can_be_forced_via_the_%27characterEncoding%27_property.__?
+Please add ?characterEncoding=latin1 like this way &quot;jdbc:mysql://localhost/yourDB?characterEncoding=latin1&quot;;
+add after database name : database_name?characterEncoding=utf8

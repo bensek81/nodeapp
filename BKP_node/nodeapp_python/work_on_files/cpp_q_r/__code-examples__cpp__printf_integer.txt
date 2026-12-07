@@ -1,0 +1,4 @@
+__code-examples__cpp__printf_integer__?
+/* printf example */ #include &lt;stdio.h&gt;  int main() {    printf (&quot;Characters: %c %c \n&quot;, 'a', 65);    printf (&quot;Decimals: %d %ld\n&quot;, 1977, 650000L);    printf (&quot;Preceding with blanks: %10d \n&quot;, 1977);    printf (&quot;Preceding with zeros: %010d \n&quot;, 1977);    printf (&quot;Some different radices: %d %x %o %#x %#o \n&quot;, 100, 100, 100, 100, 100);    printf (&quot;floats: %4.2f %+.0e %E \n&quot;, 3.1416, 3.1416, 3.1416);    printf (&quot;Width trick: %*d \n&quot;, 5, 10);    printf (&quot;%s \n&quot;, &quot;A string&quot;);    return 0; }
+printf(&quot;hello&quot;);
+// Use %i or %d for a single decimal integer. // See https://www.cplusplus.com/reference/cstdio/printf/ printf(&quot;%i\n&quot;, x);

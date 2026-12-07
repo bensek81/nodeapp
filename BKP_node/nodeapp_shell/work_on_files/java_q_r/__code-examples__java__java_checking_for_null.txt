@@ -1,0 +1,2 @@
+__code-examples__java__java_checking_for_null__?
+Objects.isNull(obj) //returns true if the object is null  Objects.nonNull(obj) //returns true if object is not-null  if(Objects.nonNull(foo) &amp;&amp; foo.something()) // Uses short-circuit as well. No Null-pointer Exceptions are thrown.

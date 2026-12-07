@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__use_history_react_router_dom__?
+import { useHistory } from "react-router-dom";__code-examples__javascript__frameworks__react__use_history_react_router_dom__?
+const history = useHistory();__code-examples__javascript__frameworks__react__use_history_react_router_dom__?
+class Comp extends React.Component {
+  componentDidUpdate(prevProps) {
+    // will be true
+    const locationChanged =
+      this.props.location !== prevProps.location;
+
+    // INCORRECT, will *always* be false because history is mutable.
+    const locationChanged =
+      this.props.history.location !== prevProps.history.location;
+  }
+}
+
+<Route component={Comp} />;
+__code-examples__javascript__frameworks__react__use_history_react_router_dom__?
+{
+  key: 'ac3df4', // not with HashHistory!
+  pathname: '/somewhere',
+  search: '?some=search-string',
+  hash: '#howdy',
+  state: {
+    [userDefined]: true
+  }
+}

@@ -1,0 +1,7 @@
+__code-examples__css__font-style_css__?
+font-style: italic;
+#example { 	font-style: normal; /* no specification, default */   	font-style: italic; /* font is italic */     font-style: oblique; /* font is italic, even if italic letters are not specified for font family */     font-style: inherit; /* inherit property from parent */ 	font-style: initial; /* default value */ }
+.example {   font-style: italic; }
+h1 { 	font-family: &quot;Times New Roman&quot;, Times, serif; }
+/* There are MANY ways to style your fonts.  */  p {   font-family: [font];   color: [color];   font-size: [size in pixels];   font-weight: [weight];   text-align: [alignment]; }  /* There are many more, but these are some popular examples.*/
+100+ font-style

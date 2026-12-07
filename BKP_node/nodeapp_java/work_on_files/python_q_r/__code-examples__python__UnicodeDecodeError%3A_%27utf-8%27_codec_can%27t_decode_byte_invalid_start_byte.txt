@@ -1,0 +1,5 @@
+__code-examples__python__UnicodeDecodeError%3A_%27utf-8%27_codec_can%27t_decode_byte_invalid_start_byte__?
+import pandas as pd data = pd.read_csv(filename, encoding= 'unicode_escape')
+# Use 'ISO-8859-1' instead of &quot;utf-8&quot; for decoding text = open(fn, 'rb').read().decode('ISO-8859-1')
+#use rb over r with open(path, 'rb') as f:   text = f.read()
+[Solved] UnicodeDecodeError: &lsquo;utf8&rsquo; codec can&rsquo;t decode byte 0xa5 in position 0: invalid start byte

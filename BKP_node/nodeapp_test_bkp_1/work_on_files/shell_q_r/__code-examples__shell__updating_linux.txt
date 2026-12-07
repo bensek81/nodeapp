@@ -1,0 +1,6 @@
+__code-examples__shell__updating_linux__?
+# &quot;To update Linux type:&quot; sudo apt-get update  # To upgrade Linux sudo apt upgrade  # For Both sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt-get update &amp;&amp; sudo apt-get upgrade
+# &quot;To update Linux type:&quot; sudo apt-get update # Enter your user's password.
+#gets package(s) update definitions sudo apt update #upgrades the package(s) for which update definitions are received sudo apt upgrade 
+sudo do-release-upgrade

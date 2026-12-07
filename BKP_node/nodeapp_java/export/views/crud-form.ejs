@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/javascripts/js/jquery-ui-1.12.1/external/jquery/jquery.js"></script>
+<script src="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.js"></script>
+
+
+<script type="text/javascript" src="/javascripts/js/jquery.mark.min.js"></script>
+
+<!--
+  <script type="text/javascript" src="/javascripts/js/main.js"></script>
+  <script type="text/javascript" src="/javascripts/js/ajax-script.js"></script>
+  <script type="text/javascript" src="/javascripts/js/autocomplete.js"></script>
+    -->  
+<script src="/crud_form.js"></script>
+
+<link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.min.css">
+<link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.css">
+<link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.theme.min.css">
+<link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.css">
+<link rel="stylesheet" href="/javascripts/js/jquery-ui-1.12.1/jquery-ui.structure.min.css">
+
+<!--adding bootstrap vapòr-->
+<link rel="stylesheet" href="/stylesheets/css/bootstrap.css" />
+<link rel="stylesheet" href="/stylesheets/css/dataTables.bootstrap5.min.css" />
+<link rel="stylesheet" href="/stylesheets/css/bootstrap.min.css" />
+<link rel="stylesheet" href="/stylesheets/css/_variables.scss" />
+<link rel="stylesheet" href="/stylesheets/css/_bootswatch.scss" />  
+
+<!--
+<style type="text/css">
+
+.crud-form {
+  height: 100vh;
+  border: 2px solid #f1f1f1;
+  padding: 16px;
+  background-color: white;
+  width: 30%;}
+input{
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  display: inline-block;
+  border: none;
+  background: #f1f1f1;}
+input[type=text]:focus, input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;}
+button[type=submit] {
+    background-color: #434140;
+    color: #ffffff;
+    padding: 10px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    font-size: 20px;}
+button[type=submit]:hover {
+  background-color:#3d3c3c;}
+ 
+
+</style>
+-->
+<style>
+  textarea {
+  background-color: #000000;
+  color: white;  
+  width: 100%;
+  height: 150px;
+  padding: 24px 40px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+} 
+input[type=button], input[type=submit], input[type=reset] {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+* {
+  box-sizing: border-box;
+}
+
+input[type=text], select, textarea {
+  background-color: #000000;
+  color: white; 
+  width: 100%;
+  padding: 44px;
+  border: 10px solid #ccc;
+  border-radius: 14px;
+  resize: vertical;
+}
+
+label {
+  background-color: #4CAF50;
+  color: black;
+  padding: 24px 24px 24px 44px;
+  display: inline-block;
+}
+
+input[type=submit] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 24px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #60145e;
+  padding: 20px;
+}
+
+.col-25 {
+  float: left;
+  width: 25%;
+  margin-top: 6px;
+}
+
+.col-75 {
+  float: left;
+  width: 75%;
+  margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+</style>
+</head>
+<body>
+<!--====form section start====-->
+<!--====form section start====-->
+<!-- <div class="crud-form">
+  <%= (typeof editData!='undefined')?console.log("editData.description"):"" %>
+  <%= (typeof editData!='undefined')?console.dir(editData.description):"" %>
+  <form action="<%=(typeof editData!='undefined')?'/crud/update/'+editData.id:'/crud/create'%>" method="POST">
+
+     <input type="email" placeholder="Email Address" name="email_address"  value="<%=(typeof editData!='undefined')? editData.email_address:''%>">
+
+     <input type="text" placeholder="title" name="title" class=".auto-resize" value="<%=(typeof editData!='undefined')? editData.title:''%>">
+          
+     <textarea type="description" placeholder="description" name="description" class=".auto-resize"><%=(typeof editData!='undefined')? editData.description:''%> </textarea> 
+          
+     <input type="text" placeholder="link" name="link" class=".auto-resize" value="<%=(typeof editData!='undefined')? editData.link:''%>">
+          <button type="submit">Submit</button>
+        </div>
+</div> -->
+
+<div class="container crud-form">
+  <%= (typeof editData!='undefined')?console.log("editData.description"):"" %>
+  <%= (typeof editData!='undefined')?console.dir(editData.description):"" %>
+  <form action="<%=(typeof editData!='undefined')?'/crud/update/'+editData.id:'/crud/create'%>" method="POST">
+  <div class="row">
+    <div class="col-25">
+      <label for="email">Email Address</label>
+    </div>
+    <div class="col-75">
+       <input style= "background-color: black; color: white;" type="email" placeholder="Email Address" name="email_address"  value="<%=(typeof editData!='undefined')? editData.email_address:''%>">
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="title">Title</label>
+    </div>
+    <div class="col-75">
+      <input type="text" placeholder="title" name="title" class=".auto-resize" value="<%=(typeof editData!='undefined')? editData.title:''%>">
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="description">Description</label>
+    </div>
+    <div class="col-75">
+      <textarea type="description" placeholder="description" name="description" class=".auto-resize"><%=(typeof editData!='undefined')? editData.description:''%> </textarea> 
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="link">link</label>
+    </div>
+    <div class="col-75">
+      <input type="text" placeholder="link" name="link" class=".auto-resize" value="<%=(typeof editData!='undefined')? editData.link:''%>">
+    </div>
+  </div>
+
+<!--   <div class="row">
+    <div class="col-25">
+      <label for="country">Country</label>
+    </div>
+    <div class="col-75">
+      <select id="country" name="country">
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+      </select>
+    </div>
+  </div> -->
+
+  <br>
+  <div class="row">
+    <input type="submit" value="Submit" onclick="return confirm('Are you sure you want to proceed')">
+  </div>
+  </form>
+</div>
+<!--====form section start====-->
+<!--====form section start====-->
+
+</body>
+</html>

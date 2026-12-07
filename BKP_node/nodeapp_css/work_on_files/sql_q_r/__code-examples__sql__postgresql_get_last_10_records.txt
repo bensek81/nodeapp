@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_get_last_10_records__?
+SELECT * from &lt;table_name&gt; order by &quot;Date&quot; DESC LIMIT 10;
+select last_value(&quot;name&quot;) over(order by created_at desc) as name from profile

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__context_value_is_empty_react_first_render__?
+// when state updates use useEffect to update new variable / call fn
+useEffect(() => {
+    setNewData(myData);
+}, [myData]);

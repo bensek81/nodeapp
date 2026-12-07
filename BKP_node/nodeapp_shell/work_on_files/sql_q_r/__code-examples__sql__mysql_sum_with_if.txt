@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_sum_with_if__?
+SELECT SUM(IF( `column` = 1, `column`, 0)) as total

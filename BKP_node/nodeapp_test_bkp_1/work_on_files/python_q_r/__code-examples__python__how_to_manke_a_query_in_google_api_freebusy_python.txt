@@ -1,0 +1,2 @@
+__code-examples__python__how_to_manke_a_query_in_google_api_freebusy_python__?
+the_datetime = tz.localize(datetime.datetime(2016, 1, 3, 0)) the_datetime2 = tz.localize(datetime.datetime(2016, 1, 4, 8)) body = {         &quot;timeMin&quot;: the_datetime.isoformat(),         &quot;timeMax&quot;: the_datetime2.isoformat(),         &quot;timeZone&quot;: 'US/Central',         &quot;items&quot;: [{&quot;id&quot;: 'my.email@gmail.com'}]        } eventsResult = service.freebusy().query(body=body).execute() 

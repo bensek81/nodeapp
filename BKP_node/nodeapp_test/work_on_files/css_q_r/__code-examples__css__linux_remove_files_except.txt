@@ -1,0 +1,2 @@
+__code-examples__css__linux_remove_files_except__?
+/* &quot; Be Careful !!! This will delete your folders recursively !!! &quot;  The below script was used to remove all files exept the last 5 in a pipline  The ls -1v sorts the folders ascending by number.  */ sudo ls -1v | head -n -5 | xargs rm -r

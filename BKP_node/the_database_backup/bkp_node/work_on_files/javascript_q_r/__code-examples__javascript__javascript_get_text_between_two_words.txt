@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_get_text_between_two_words__?
+//Gets the part of the string inbetween the : and the ; var part = str.substring(     str.lastIndexOf(&quot;:&quot;) + 1,      str.lastIndexOf(&quot;;&quot;) );

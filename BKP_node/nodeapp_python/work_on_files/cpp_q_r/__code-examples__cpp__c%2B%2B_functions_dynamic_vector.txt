@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_functions_dynamic_vector__?
+void FreeMemory(string *&amp;v) {     if (v != nullptr) {         delete[] v;         v = nullptr;     }  }  void AssignMemory(string *&amp;v, int n) {     if (v != nullptr) {         FreeMemory(v);             }     if (n&gt;=0) {         v = new string[n];     } } 

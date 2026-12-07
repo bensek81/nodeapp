@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_form_set_value_without_fire_event__?
+  this.myControle.setValue(choice, { emitEvent: false }); // We write the choice in the term to see it in the input     this.myNgFormBuilder.get('nested.controle').setValue(value,{ emitEvent: false }) 

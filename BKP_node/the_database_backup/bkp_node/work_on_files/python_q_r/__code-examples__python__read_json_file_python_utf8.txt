@@ -1,0 +1,2 @@
+__code-examples__python__read_json_file_python_utf8__?
+with open('keys.json', encoding='utf-8') as fh:     data = json.load(fh)  print(data) # from stackoverflow : https://stackoverflow.com/questions/46408051/python-json-load-set-encoding-to-utf-8

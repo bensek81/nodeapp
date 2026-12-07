@@ -1,0 +1,2 @@
+__code-examples__python__lcm_math_python_library__?
+from math import gcd def lcm(a,b):   return a*b/(gcd(a,b)) print(lcm(12,70)) //output: 420

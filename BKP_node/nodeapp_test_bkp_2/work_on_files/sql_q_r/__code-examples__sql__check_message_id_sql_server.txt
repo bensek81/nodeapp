@@ -1,0 +1,2 @@
+__code-examples__sql__check_message_id_sql_server__?
+SELECT message_id 	   ,language_id 	   ,severity 	   ,is_event_logged 	   ,[text]	 FROM [sys].[messages]  WHERE message_id = 8134 GO

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__You_need_to_inject_a_global_window.jQuery_first.__?
+module: {
+    rules: [{
+        test: require.resolve('jquery'),
+        use: [{
+            loader: 'expose-loader',
+            options: '$'
+        }]
+    }]
+}

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_remove_a_string_inside_another_string_python__?
+ pythonCopylist_str = {'Abc.ex', 'Bcd.ex', 'cde.ex', 'def.jpg', 'efg.jpg'} new_set = {x.replace('.ex', '').replace('.jpg', '') for x in list_str} 

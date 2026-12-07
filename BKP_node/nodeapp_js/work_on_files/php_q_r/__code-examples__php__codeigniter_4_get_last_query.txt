@@ -1,0 +1,7 @@
+__code-examples__php__codeigniter_4_get_last_query__?
+print_r($this-&gt;db-&gt;last_query());    
+$this-&gt;db-&gt;last_query();
+$this-&gt;db-&gt;last_query();  Returns the last query that was run (the query string, not the result). Example: $str = $this-&gt;db-&gt;last_query();  // Produces: SELECT * FROM sometable....  
+We can get last executed query using last_query() function of db class in codeigniter. It is a very simple to use $this-&gt;db-&gt;last_query() function to see SQL statements of last executed query in php codeigniter app. You have to simple code that function after your main query that you wanted check  $this-&gt;db-&gt;last_query()
+$data['lastQuery'] = $db-&gt;getLastQuery(); //ci4
+public function test_db(){    $query = $this-&gt;db-&gt;get(&quot;items&quot;);      $str = $this-&gt;db-&gt;last_query();       echo &quot;&lt;pre&gt;&quot;;    print_r($str);    exit;}

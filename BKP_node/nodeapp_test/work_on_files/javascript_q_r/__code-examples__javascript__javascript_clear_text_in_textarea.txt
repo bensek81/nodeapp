@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_clear_text_in_textarea__?
+// HTML &lt;textarea id='output' rows=20 cols=90&gt;&lt;/textarea&gt; &lt;input type=&quot;button&quot; value=&quot;Clear&quot; onclick=&quot;javascript:eraseText();&quot;&gt;   // JS function eraseText() {     document.getElementById(&quot;output&quot;).value = &quot;&quot;; }

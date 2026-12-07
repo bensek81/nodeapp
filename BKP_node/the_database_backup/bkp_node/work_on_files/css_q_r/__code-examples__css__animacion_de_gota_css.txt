@@ -1,0 +1,2 @@
+__code-examples__css__animacion_de_gota_css__?
+#sun { margin-left: -10px; margin-top: 6px; opacity: 0; width: 60px; height: 60px; position: absolute; left: 45px; top: 15px; z-index: 1; &nbsp; animation-name: rotate; animation-duration: 16000ms; animation-iteration-count: infinite; animation-timing-function: linear; } &nbsp; #sun path { stroke-width: 0.18; fill: #9ea1a4; } @&lt;a href=&quot;https://www.cssblog.es/tags/keyframes/&quot;&gt;keyframes&lt;/a&gt; rotate { 0% { transform: rotateZ(0deg); } &nbsp; 100% { transform: rotateZ(360deg); } } 

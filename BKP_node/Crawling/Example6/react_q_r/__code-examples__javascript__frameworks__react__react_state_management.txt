@@ -1,0 +1,43 @@
+__code-examples__javascript__frameworks__react__react_state_management__?
+class Example extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      count: 0
+    };
+  }
+
+  render() {
+    return (
+      <div>
+        <p>You clicked {this.state.count} times</p>
+        <button onClick={() => this.setState({ count: this.state.count + 1 })}>
+          Click me
+        </button>
+      </div>
+    );
+  }
+}__code-examples__javascript__frameworks__react__react_state_management__?
+Redux is overused. Don't use it.
+
+Props, Component composition and useContext/useReducer is enough for 95% of the apps.__code-examples__javascript__frameworks__react__react_state_management__?
+Modern State management in React:
+
+Demo:
+
+1. Component composition:
+	https://codesandbox.io/s/4gyw5
+	https://codesandbox.io/s/p98n45z1wq
+
+2. Props:
+	https://codesandbox.io/s/vmr357j2z3
+    https://codesandbox.io/s/j35ok11j13
+
+3. useContext + useReducer
+	https://codesandbox.io/s/m4r124zkpj
+	
+	
+
+
+Expanded from user Pleasent petrel's advice to use these tools instead of Redux
+https://www.codegrepper.com/app/profile.php?id=106359

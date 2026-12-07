@@ -1,0 +1,9 @@
+3040
+
+Tue Oct 12 2021 10:58:44 GMT+0100 (GMT+01:00)
+
+ oracle wait
+
+BEGIN DBMS_SESSION.SLEEP(5);
+-- waits 5s END;
+

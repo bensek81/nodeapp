@@ -1,0 +1,4 @@
+__code-examples__cpp__count_a_character_in_a_string_c%2B%2B__?
+count(str.begin(), str.end(), 'e')
+std::string s = &quot;a_b_c&quot;; size_t n = std::count(s.begin(), s.end(), '_'); // n=2
+string str_V; char chr getline(cin, str_V); for(i=0; i&lt;=str.length; i++) {  	  if(str[i]==chr)       {         space++        } }

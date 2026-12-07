@@ -1,0 +1,2 @@
+__code-examples__java__testException_%3D_com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException%3A_Unrecognized_field__?
+ObjectMapper mapper = new ObjectMapper(); mapper.disable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES); mapper.setVisibility(VisibilityChecker.Std.defaultInstance().withFieldVisibility(JsonAutoDetect.Visibility.ANY)); 

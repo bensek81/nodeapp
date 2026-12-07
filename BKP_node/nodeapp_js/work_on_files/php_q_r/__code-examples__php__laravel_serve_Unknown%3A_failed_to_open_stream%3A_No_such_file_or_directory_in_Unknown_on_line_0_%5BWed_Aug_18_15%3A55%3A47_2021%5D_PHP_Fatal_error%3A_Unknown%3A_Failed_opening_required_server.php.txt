@@ -1,0 +1,2 @@
+__code-examples__php__laravel_serve_Unknown%3A_failed_to_open_stream%3A_No_such_file_or_directory_in_Unknown_on_line_0_%5BWed_Aug_18_15%3A55%3A47_2021%5D_PHP_Fatal_error%3A_Unknown%3A_Failed_opening_required_server.php__?
+The problem was that the initial directory included server.php file and the second time around it was missing.  For me this was a weird interaction with Avast as it perceived the file as malicious. Check Avast's Virus chest to recover the file to avoid further issues.  Maybe this will save time for somebody.

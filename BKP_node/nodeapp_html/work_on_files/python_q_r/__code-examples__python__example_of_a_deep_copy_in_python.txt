@@ -1,0 +1,2 @@
+__code-examples__python__example_of_a_deep_copy_in_python__?
+# deep copy example in python import copy  old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]] new_list = copy.deepcopy(old_list)  old_list[1][0] = 'BB'  print(&quot;Old list:&quot;, old_list) print(&quot;New list:&quot;, new_list)  # OUTPUT Old list: [[1, 1, 1], ['BB', 2, 2], [3, 3, 3]] New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]

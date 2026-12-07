@@ -1,0 +1,7 @@
+__code-examples__javascript__for_each_js__?
+const avengers = ['thor', 'captain america', 'hulk']; avengers.forEach((item, index)=&gt;{ 	console.log(index, item) })
+var colors = ['red', 'blue', 'green'];  colors.forEach(function(color) {   console.log(color); });
+let array = ['Item 1', 'Item 2', 'Item 3'];  array.forEach(item =&gt; { 	console.log(item); // Logs each 'Item #' });
+const fruits = ['mango', 'papaya', 'pineapple', 'apple'];  // Iterate over fruits below  // Normal way fruits.forEach(function(fruit){   console.log('I want to eat a ' + fruit) });
+let words = ['one', 'two', 'three', 'four']; words.forEach((word) =&gt; {   console.log(word); }); // one // two // three // four
+var stringArray = [&quot;first&quot;, &quot;second&quot;];  myArray.forEach((string, index) =&gt; {   	var msg = &quot;The string: &quot; + string + &quot; is in index of &quot; + index;  	console.log(msg); 	 	// Output: 	// The string: first is in index of 0 	// The string: second is in index of 1 });

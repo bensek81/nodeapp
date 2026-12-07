@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_split_by_comma__?
+&lt;script&gt; var names = 'Harry,John,Clark,Peter,Rohn,Alice'; var nameArr = names.split(','); console.log(nameArr);   // Accessing individual values alert(nameArr[0]); // Outputs: Harry alert(nameArr[1]); // Outputs: John alert(nameArr[nameArr.length - 1]); // Outputs: Alice   var str = 'Hello World!'; var chars = str.split(''); console.log();   // Accessing individual values alert(chars[0]); // Outputs: H alert(chars[1]); // Outputs: e alert(chars[chars.length - 1]); // Outputs: ! &lt;/script&gt;
+input.split(/[ ,]+/); //splits string using RegEx on a space OR a comma
+// bad example https://stackoverflow.com/questions/6484670/how-do-i-split-a-string-into-an-array-of-characters/38901550#38901550  var arr = foo.split('');  console.log(arr); // [&quot;s&quot;, &quot;o&quot;, &quot;m&quot;, &quot;e&quot;, &quot;s&quot;, &quot;t&quot;, &quot;r&quot;, &quot;i&quot;, &quot;n&quot;, &quot;g&quot;]
+string fruit = &quot;Apple,Banana,Orange,Strawberry&quot;; string[] split = fruit.Split(',');

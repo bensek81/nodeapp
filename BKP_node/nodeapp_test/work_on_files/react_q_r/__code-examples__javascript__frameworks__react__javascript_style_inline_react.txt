@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__javascript_style_inline_react__?
+//Multiple inline styles
+<div style={{padding:'0px 10px', position: 'fixed'}}>Content</div>__code-examples__javascript__frameworks__react__javascript_style_inline_react__?
+render() {
+    return (
+         <p style={{color: 'red'}}>
+            Example Text
+        </p>
+    );
+}__code-examples__javascript__frameworks__react__javascript_style_inline_react__?
+<div style={{ width: '200px', backgroundColor: 'red' }}>

@@ -1,0 +1,7 @@
+__code-examples__html__css_center_div__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.centered {   position: fixed;   top: 50%;   left: 50%;   /* bring your own prefixes */   transform: translate(-50%, -50%); }
+.center {     position: fixed;     top: 50%;     left: 50%;     transform: translate(-50%, -50%); }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+&lt;!--  	 Simple CSS CENTER DIV Example  	  	 * See Fiddle in link for PoC * --&gt;  &lt;div class=&quot;parent&quot;&gt;   &lt;div class=&quot;child&quot;&gt;     &lt;p&gt;       Eh Up Me Duck!     &lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;  &lt;style&gt; .parent {   /* Just for aesthetics: see fiddle */   border: 1px solid black;   padding: 2px; }  .child {   border: 1px solid red;   width: 50%;      /* This is where the magic happens */   margin-left: auto;   margin-right: auto;   /**********************************/ }  p {   /* As you do */   text-align: center; } &lt;/style&gt;
+.my-div{   width: 80%;   margin: 10px auto;   /*     margin-left and right right has 'auto' value     meaning that the browser will automatically calculate the remaining space     and give it to the margin.     From the example. 20% remained from 80%     so that our div will have      margin-right: 10%     margin-left: 10%     and it will be centered.   */ }

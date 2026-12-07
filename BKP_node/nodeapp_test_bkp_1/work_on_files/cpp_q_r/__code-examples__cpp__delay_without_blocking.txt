@@ -1,0 +1,2 @@
+__code-examples__cpp__delay_without_blocking__?
+void millisdelay(long intervaltime) {   long thetimenow = millis();   while (millis() &lt; thetimenow + intervaltime)   {     // nothing but wait   } } millisdelay(5000); // delay 5000 seconds

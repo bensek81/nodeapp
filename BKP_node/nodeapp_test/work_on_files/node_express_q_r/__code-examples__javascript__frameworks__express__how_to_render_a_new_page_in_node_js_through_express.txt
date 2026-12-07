@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__how_to_render_a_new_page_in_node_js_through_express__?
+app.get('/renderHTML', (req, res) => {
+    res.sendFile('FileName.html', {
+        root: path.join(__dirname, './') // <= you might have to write '/foldername/
+    })
+})

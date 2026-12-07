@@ -1,0 +1,2 @@
+__code-examples__javascript__credit_card_mask_js__?
+function maskify(cc) {   return cc.replace(/.(?=.{4})/g, &quot;#&quot;); }

@@ -1,0 +1,2 @@
+__code-examples__java__kill_all_java_processes_linux__?
+// You can change the to kill other processes  search_terms='java'   kill $(ps aux | grep &quot;$search_terms&quot; | grep -v 'grep' | awk '{print $2}')

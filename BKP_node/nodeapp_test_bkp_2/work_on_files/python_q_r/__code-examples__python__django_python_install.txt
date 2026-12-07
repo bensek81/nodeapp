@@ -1,0 +1,5 @@
+__code-examples__python__django_python_install__?
+#please check the python version python -m pip install Django 
+# install django (basic, if path is not set yet) py -m pip install django # or set PATH to use pip: setx PATH &quot;%PATH%;C:\&lt;path\to\python\directory\&gt;\Scripts&quot; pip install django # if &quot;connection error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed&quot; [!]: py -m pip install --trusted-host pypi.python.org pip django # if PermissionError: [WinError 5] Access is denied py -m pip install --user django # or via creating a virtual environment venv: py -m venv c:\path\to\new\environment # then execute: c:\path\to\new\environment\Scripts\activate.bat
+$ python -m pip install Django 
+pip install Django==3.2.6

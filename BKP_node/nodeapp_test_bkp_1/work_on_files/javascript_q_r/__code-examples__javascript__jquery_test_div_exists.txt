@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_test_div_exists__?
+$(document).ready(function() {     var $myDiv = $('#DivID');      if ( $myDiv.length){         //you can now reuse  $myDiv here, without having to select it again.     }   });

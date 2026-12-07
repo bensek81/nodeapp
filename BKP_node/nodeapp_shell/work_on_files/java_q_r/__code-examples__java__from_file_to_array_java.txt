@@ -1,0 +1,4 @@
+__code-examples__java__from_file_to_array_java__?
+BufferedReader bufferedReader = new BufferedReader(new FileReader(myfile)); String []data; data = new String[10]; // &lt;= how can I do that? data = new String[lines.size]  for (int i=0; i&lt;lines.size(); i++) {     data[i] = abc.readLine();     System.out.println(data[i]); } abc.close();
+ArrayList&lt;String&gt; result = new ArrayList&lt;&gt;(); &nbsp; try (BufferedReader br = new BufferedReader(new FileReader(filename))) { &nbsp;&nbsp;&nbsp;&nbsp;while (br.ready()) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;result.add(br.readLine()); &nbsp;&nbsp;&nbsp;&nbsp;} } 
+BufferedReader abc = new BufferedReader(new FileReader(myfile)); List&lt;String&gt; lines = new ArrayList&lt;String&gt;();  while((String line = abc.readLine()) != null) {     lines.add(line);     System.out.println(data); } abc.close();  // If you want to convert to a String[] String[] data = lines.toArray(new String[]{});

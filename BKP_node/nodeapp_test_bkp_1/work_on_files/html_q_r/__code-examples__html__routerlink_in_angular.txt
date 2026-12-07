@@ -1,0 +1,7 @@
+__code-examples__html__routerlink_in_angular__?
+&lt;a class=&quot;nav-link&quot; [routerLink]=&quot;['/home']&quot; (click)=&quot;doSomeLogic()&quot;&gt;Home&lt;/a&gt; 
+               content_copy              &lt;a [routerLink]=&quot;['/user/bob']&quot; [queryParams]=&quot;{debug: true}&quot; fragment=&quot;education&quot;&gt;   link to user component &lt;/a&gt;     
+&lt;a [routerLink]=&quot;['/user/bob']&quot; [queryParams]=&quot;{debug: true}&quot; fragment=&quot;education&quot;&gt;   link to user component &lt;/a&gt;
+&lt;li routerLinkActive=&quot;active&quot; [routerLinkActiveOptions]=&quot;{exact: true}&quot;&gt;     &lt;a&gt;Home&lt;/a&gt; &lt;/li&gt;
+// Here&rsquo;s a basic example using the navigate method:  goPlaces() {   this.router.navigate(['/', 'page-name']); }  /* I hope it will help you. Namaste */
+ &lt;a routerLink=&quot;/NameOfYourRoute&quot;&gt;&lt;/a&gt;

@@ -1,0 +1,2 @@
+__code-examples__php__if_condition_inside_echo_in_php__?
+echo '&lt;option value=&quot;'.$value.'&quot; '.(($value=='United States')?'selected=&quot;selected&quot;':&quot;&quot;).'&gt;'.$value.'&lt;/option&gt;';

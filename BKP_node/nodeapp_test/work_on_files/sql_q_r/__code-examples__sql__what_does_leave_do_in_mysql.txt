@@ -1,0 +1,2 @@
+__code-examples__sql__what_does_leave_do_in_mysql__?
+-- MySQL  -- Leave statement is used to immediately exit the loop.  [label]: LOOP     ...     -- terminate the loop     IF condition THEN         LEAVE [label];     END IF;     ... END LOOP;  

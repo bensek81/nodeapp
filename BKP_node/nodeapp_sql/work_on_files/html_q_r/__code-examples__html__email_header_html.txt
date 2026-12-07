@@ -1,0 +1,2 @@
+__code-examples__html__email_header_html__?
+$headers = 'MIME-Version: 1.0' . &quot;\r\n&quot;;     $headers .= 'Content-type: text/html; charset=iso-8859-1' . &quot;\r\n&quot;;      // Additional headers     $headers .= 'To:' . &quot;\r\n&quot;;     $headers .= 'From: Admin&lt;youremail@email.com&gt;' . &quot;\r\n&quot;;     // Mail it     mail($to, $subject, $message, $headers);

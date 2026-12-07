@@ -1,0 +1,4 @@
+__code-examples__python__django_import_Q__?
+from django.db.models import Q
+from django.db.models import Q  obj, created = Person.objects.filter(     Q(first_name='Bob') | Q(first_name='Robert'), ).get_or_create(last_name='Marley', defaults={'first_name': 'Bob'}) 
+&gt;&gt;&gt; Entry.objects.filter(blog_id=4) 

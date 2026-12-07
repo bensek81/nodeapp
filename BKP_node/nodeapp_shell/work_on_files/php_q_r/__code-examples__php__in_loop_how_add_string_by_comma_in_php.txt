@@ -1,0 +1,3 @@
+__code-examples__php__in_loop_how_add_string_by_comma_in_php__?
+//join string values by comma in loop $string = '';  foreach ($array as $key =&gt; $value) {     $string .= &quot;,$value&quot;; }  $string = substr($string, 1); // remove leading &quot;,&quot; //@sujay
+$values = &quot;&quot;;  foreach ($stuffs as $stuff) {     $values != &quot;&quot; &amp;&amp; $values .= &quot;,&quot;;     $values .= $stuff;  }  echo $values; //@sujay

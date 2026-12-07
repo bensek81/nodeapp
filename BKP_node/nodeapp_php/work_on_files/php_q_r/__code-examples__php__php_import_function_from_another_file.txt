@@ -1,0 +1,2 @@
+__code-examples__php__php_import_function_from_another_file__?
+File1.php : &lt;?php   function first($int, $string){ //function parameters, two variables.     return $string;  //returns the second argument passed into the function   } ?&gt;    File2.php : &lt;?php   include 'File1.php';   echo first(1,&quot;omg lol&quot;); //returns omg lol; ?&gt;

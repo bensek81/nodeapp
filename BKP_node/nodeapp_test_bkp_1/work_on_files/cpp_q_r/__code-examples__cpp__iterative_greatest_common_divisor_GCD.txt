@@ -1,0 +1,2 @@
+__code-examples__cpp__iterative_greatest_common_divisor_GCD__?
+#include &lt;iostream&gt;  using namespace std;  long long gcd(long long m, long long n) {   while ( m != 0)  {     long long old_m = m;     m = n % m;     n = old_m;   }   return abs(n); }   int main() {     cout &lt;&lt; gcd(2672, 5678) &lt;&lt; endl;   }

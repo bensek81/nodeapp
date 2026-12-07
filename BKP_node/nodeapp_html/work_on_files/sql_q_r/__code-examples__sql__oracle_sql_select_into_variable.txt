@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_select_into_variable__?
+SELECT NAME, ADDRESS, PHONE INTO v_employee_name, v_employee_address, v_employee_phone_number FROM EMPLOYEE WHERE EMPLOYYE_ID = 6;

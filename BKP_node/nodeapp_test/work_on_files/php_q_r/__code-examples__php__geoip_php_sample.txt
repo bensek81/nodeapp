@@ -1,0 +1,2 @@
+__code-examples__php__geoip_php_sample__?
+$ip = $_SERVER['REMOTE_ADDR']; $details = json_decode(file_get_contents(&quot;http://ipinfo.io/{$ip}/json&quot;)); echo $details-&gt;city; // -&gt; &quot;Mountain View&quot;

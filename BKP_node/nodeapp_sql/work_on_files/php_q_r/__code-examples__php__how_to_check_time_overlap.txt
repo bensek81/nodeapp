@@ -1,0 +1,3 @@
+__code-examples__php__how_to_check_time_overlap__?
+public function check_time_overlap($start_time1, $end_time1, $start_time2, $end_time2) { 	return (($start_time1) &lt;=  ($end_time2) &amp;&amp; ($start_time2) &lt; ($end_time1) ? true : false); }  // true: overlap // falseL not overlap
+if((StartDate1 &lt;= EndDate2) &amp;&amp; (StartDate2 &lt;= EndDate1)) {   	//overlapping dates }

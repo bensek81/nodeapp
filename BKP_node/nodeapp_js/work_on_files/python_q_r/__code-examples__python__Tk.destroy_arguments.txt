@@ -1,0 +1,2 @@
+__code-examples__python__Tk.destroy_arguments__?
+root = Tk() #make sure that you define your Tkinter window , even though if you dont by impoerting tkinter if no Tk() window is defined it will automatically create one  root.destroy() #here Tk.destroy() WILL NOT WORK

@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_checked_and_unchecked_checkbox_value_in_jquery__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);  //false for uncheck
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);  //false for uncheck__code-examples__javascript__frameworks__jquery__how_to_get_checked_and_unchecked_checkbox_value_in_jquery__?
+if ($("#check_box_id").is(':checked')) {
+  alert("checked");
+}else{
+  alert("unchecked");
+}__code-examples__javascript__frameworks__jquery__how_to_get_checked_and_unchecked_checkbox_value_in_jquery__?
+$("input:radio[name='NAME']:radio[value='VALUE']").attr("checked",true);
+$("input:radio[name='NAME']").removeAttr("checked");
+__code-examples__javascript__frameworks__jquery__how_to_get_checked_and_unchecked_checkbox_value_in_jquery__?
+$('#submit').click(function(){
+		var redval = $('.red').val();
+		var grenval = $('.green').val();
+		$('.showCheckedValue').text(redval+'&'+grenval );
+	});

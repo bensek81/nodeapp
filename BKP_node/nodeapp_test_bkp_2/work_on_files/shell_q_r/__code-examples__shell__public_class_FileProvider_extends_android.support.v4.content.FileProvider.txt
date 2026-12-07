@@ -1,0 +1,4 @@
+__code-examples__shell__public_class_FileProvider_extends_android.support.v4.content.FileProvider__?
+androidx.core.content.FileProvider;
+# install npm install -D jetifier  # run npx jetifier &amp;&amp; ng build
+// Reference: https://github.com/mikehardy/jetifier  1 First, use Android Studio's refactoring tool to convert your app re: the Android developer docs 2 npm install --save-dev jetifier 3 npx jetify 4 npx react-native run-android (your app should correctly compile and work) 5 Call npx jetify run in the postinstall target of your package.json (Any time your dependencies update you have to jetify again)  -- ED -- Wallet ETH: 0x968ce82Ae800061E698d2B2495E504715D6D771e

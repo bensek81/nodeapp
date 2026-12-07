@@ -1,0 +1,2 @@
+__code-examples__cpp__unary_overload_operator_cpp__?
+class A { public:     int value;     A(int v1) : value(v1) {};     // overloaded minus (-) operator     A operator- () {         return A(-value);     }; };

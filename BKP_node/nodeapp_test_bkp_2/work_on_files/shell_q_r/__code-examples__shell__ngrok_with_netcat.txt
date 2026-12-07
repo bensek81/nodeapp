@@ -1,0 +1,2 @@
+__code-examples__shell__ngrok_with_netcat__?
+nc -lvnp 87 ^^^ Run this command on shell session#1  ngrok tcp 87 ^^^ Run this command on shell session#2 ^^^ Both sessions should be simultaneously running ^^^ In the shown screen look for domain name and port in &quot;Forwarding&quot; nslookup &lt;ip address without protocol and port&gt; ^^^ Get its ip through nslookup command  nc &lt;ip&gt; &lt;port&gt; ^^^ On remote computer, execute this command.

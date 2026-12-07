@@ -1,0 +1,4 @@
+__code-examples__cpp__iterate_over_vector_in_c%2B%2B__?
+vector&lt;int&gt; myVector;  myVector.push_back(1); myVector.push_back(2); myVector.push_back(3); myVector.push_back(4);  for(auto x: myVector){ 	cout&lt;&lt; x &lt;&lt; &quot; &quot;;  }  vector&lt;pair&lt;int,int&gt;&gt; myVectorOfPairs;  myVectorOfPairs.push_back({1,2}); myVectorOfPairs.push_back({3,4}); myVectorOfPairs.push_back({5,6}); myVectorOfPairs.push_back({7,8});  for(auto x: myVectorOfPairs){ 	cout&lt;&lt; x.first &lt;&lt; &quot; &quot; &lt;&lt; x.second &lt;&lt; endl;  }       
+for(auto const&amp; value: a) {      /* std::cout &lt;&lt; value; ... */ }
+for (auto &amp; element : vector) {     element.doSomething (); }

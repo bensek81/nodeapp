@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__export_default_class_react__?
+import React from 'react'; // get the React object from the react module
+
+class HelloWorld extends React.Component {
+  render() {
+    return <p>Hello, world!</p>;
+  }
+}
+
+export default HelloWorld; // expose the HelloWorld component to other modules__code-examples__javascript__frameworks__react__export_default_class_react__?
+import Template from './components/templates'__code-examples__javascript__frameworks__react__export_default_class_react__?
+export default class Template {}__code-examples__javascript__frameworks__react__export_default_class_react__?
+class Template {}
+class AnotherTemplate {}
+
+export { Template, AnotherTemplate }

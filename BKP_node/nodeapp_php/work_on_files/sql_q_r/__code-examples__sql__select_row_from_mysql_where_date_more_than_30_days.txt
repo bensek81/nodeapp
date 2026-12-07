@@ -1,0 +1,2 @@
+__code-examples__sql__select_row_from_mysql_where_date_more_than_30_days__?
+mysql&gt; delete from DemoTable where UserMessageSentDate &lt; now() - interval 30 DAY; Query OK, 3 rows affected (0.11 sec)

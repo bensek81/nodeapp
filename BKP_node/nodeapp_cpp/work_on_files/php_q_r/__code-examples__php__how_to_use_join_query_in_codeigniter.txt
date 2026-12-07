@@ -1,0 +1,2 @@
+__code-examples__php__how_to_use_join_query_in_codeigniter__?
+public function getdata(){	  	$this-&gt;db-&gt;select('*'); 	$this-&gt;db-&gt;from('table1'); // this is first table name 	$this-&gt;db-&gt;join('table2', 'table2.id = table1.id'); // this is second table name with both table ids 	$query = $this-&gt;db-&gt;get(); 	return $query-&gt;result();  	}

@@ -1,0 +1,2 @@
+__code-examples__cpp__cudaMalloc__?
+int * d_array; cudamalloc((void **) &amp;d_array, size*sizeof(int))

@@ -1,0 +1,2 @@
+__code-examples__java__printwriter_java_append_to_file__?
+public static void usingPrintWriter() throws IOException  { &nbsp;&nbsp;&nbsp;&nbsp;String textToAppend = &quot;Happy Learning !!&quot;; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;FileWriter fileWriter = new FileWriter(&quot;c:/temp/samplefile.txt&quot;, true); //Set true for append mode &nbsp;&nbsp;&nbsp;&nbsp;PrintWriter printWriter = new PrintWriter(fileWriter); &nbsp;&nbsp;&nbsp;&nbsp;printWriter.println(textToAppend);&nbsp; //New line &nbsp;&nbsp;&nbsp;&nbsp;printWriter.close(); } 

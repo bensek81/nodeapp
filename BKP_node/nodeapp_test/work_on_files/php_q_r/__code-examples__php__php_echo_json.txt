@@ -1,0 +1,2 @@
+__code-examples__php__php_echo_json__?
+&lt;?php $data = ['name' =&gt; 'John', 'age' =&gt; 35]; header('Content-type: Application/json'); echo json_encode($data); 

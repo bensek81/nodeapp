@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__datatable_on_change_event_jquery__?
+$('#dataTable').on( 'click', 'td', function () {
+// source code
+});__code-examples__javascript__frameworks__jquery__datatable_on_change_event_jquery__?
+$('#table').DataTable({
+                        "fnDrawCallback": function (oSettings) {
+                          console.log(this.api().page.info())
+                        }
+                    });

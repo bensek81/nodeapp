@@ -1,0 +1,4 @@
+__code-examples__css__To_build_this_project%2C_accept_the_SDK_license_agreements_and_install_the_missing_components_using_the_Android_Studio_SDK_Manager.__?
+# In Linux ~/Android/Sdk/tools/bin --- Run yes | sdkmanager --licenses  # In Windows C:\Android\SDK\tools\bin --- Run sdkmanager --licenses
+# Android SDK Tools 25.2.3 and lower. Install the latest `platform-tools` for android-25 android update sdk --no-ui --all --filter platform-tools,android-25,extra-android-m2repository  # Android SDK Tools 25.2.3 and higher sdkmanager --update 
+check you SDK manager Run It AS Administrator (in windows) Update SDK tools in android studio

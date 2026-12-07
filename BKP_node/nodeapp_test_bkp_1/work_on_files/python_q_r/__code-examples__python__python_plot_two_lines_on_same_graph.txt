@@ -1,0 +1,6 @@
+__code-examples__python__python_plot_two_lines_on_same_graph__?
+import matplotlib.pylot as plt x_coordinates = [1, 2, 3]  y1_coordinates = [1, 2, 3] y2_coordinates = [3, 4, 5]  fig = plt.figure(1) plt.plot(x_coordinates, y1_coordinates) # plot first line plt.plot(x_coordinates, y2_coordinates) # plot second line plt.show()
+# Short answer: Call plt.plot() as many times as needed to add additional lines to plot.  # Example usage: import matplotlib.pylot as plt x_coordinates = [1, 2, 3]  y1_coordinates = [1, 2, 3] y2_coordinates = [3, 4, 5]  plt.plot(x_coordinates, y1_coordinates) # plot first line plt.plot(x_coordinates, y2_coordinates) # plot second line
+__code-examples__python__python_plot_two_lines_on_same_graph__?
+import matplotlib.pylot as plt x_coordinates = [1, 2, 3]  y1_coordinates = [1, 2, 3] y2_coordinates = [3, 4, 5]  fig = plt.figure(1) plt.plot(x_coordinates, y1_coordinates) # plot first line plt.plot(x_coordinates, y2_coordinates) # plot second line plt.show()
+# Short answer: Call plt.plot() as many times as needed to add additional lines to plot.  # Example usage: import matplotlib.pylot as plt x_coordinates = [1, 2, 3]  y1_coordinates = [1, 2, 3] y2_coordinates = [3, 4, 5]  plt.plot(x_coordinates, y1_coordinates) # plot first line plt.plot(x_coordinates, y2_coordinates) # plot second line

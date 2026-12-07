@@ -1,0 +1,7 @@
+__code-examples__php__laravel_add_column_migration__?
+php artisan make:migration add_paid_to_users_table --table=users    public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }  public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }  php artisan migrate
+public function up() {   Schema::table('table', function($table) {     $table-&gt;dropColumn('column_name');   }); }
+public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }
+php artisan make:migration add_paid_to_users_table --table=users 
+php artisan make:migration create_users_table --create=users  php artisan make:migration add_votes_to_users_table --table=users
+class AddProfileToUsers extends Migration {     /**      * Run the migrations.      *      * @return void      */     public function up()     {         Schema::table('users', function (Blueprint $table) {             $table-&gt;string('profile')-&gt;nullable();         });     }      /**      * Reverse the migrations.      *      * @return void      */     public function down()     {         Schema::table('shop_users', function (Blueprint $table) {             $table-&gt;dropColumn(['profile']);         });     } }

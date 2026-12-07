@@ -1,0 +1,2 @@
+__code-examples__php__email_verification_in_php__?
+$email_a = 'joe@example.com'; $email_b = 'bogus';  if (filter_var($email_a, FILTER_VALIDATE_EMAIL)) {   	//OK     echo &quot;L'adresse email '$email_a' est consid&eacute;r&eacute;e comme valide.&quot;;  } if (filter_var($email_b, FILTER_VALIDATE_EMAIL)) {   	//OK     echo &quot;L'adresse email '$email_b' est consid&eacute;r&eacute;e comme valide.&quot;; }  else {   	// NOT OK     echo &quot;L'adresse email '$email_b' est consid&eacute;r&eacute;e comme invalide.&quot;; } ?&gt;

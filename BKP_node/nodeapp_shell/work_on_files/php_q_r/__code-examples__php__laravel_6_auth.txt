@@ -1,0 +1,7 @@
+__code-examples__php__laravel_6_auth__?
+// How to install Auth in laravel  // With Boothstrap composer require laravel/ui --dev php artisan ui bootstrap --auth npm install &amp;&amp; npm run dev  // With VUE composer require laravel/ui --dev php artisan ui vue --auth npm install &amp;&amp; npm run dev
+composer require laravel/ui  php artisan ui vue --auth  npm install &amp;&amp; npm run dev
+composer require laravel/ui &quot;^1.0&quot; --dev  php artisan ui vue --auth
+// Only for laravel 6.x and higher composer require laravel/ui &quot;^1.0&quot; --dev  php artisan ui vue --auth
+composer require laravel/ui --dev php artisan ui vue --auth 
+//namespace use Illuminate\Support\Facades\Auth;

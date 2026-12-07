@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__jquery__JQuery_.hasClass_for_multiple_values_in_an_if_statement__?
+var $html = $("html");
+
+if ($html.hasClass('m320') || $html.hasClass('m768')) {
+
+  // do stuff 
+  // https://stackoverflow.com/questions/10559153/jquery-hasclass-for-multiple-values-in-an-if-statement
+
+}
+__code-examples__javascript__frameworks__jquery__JQuery_.hasClass_for_multiple_values_in_an_if_statement__?
+if ($('html').is('.m320, .m768')) { ... }
+//https://stackoverflow.com/questions/10559153/jquery-hasclass-for-multiple-values-in-an-if-statement
+__code-examples__javascript__frameworks__jquery__JQuery_.hasClass_for_multiple_values_in_an_if_statement__?
+jQuery('button').click(function(){
+    
+      var hcls =jQuery('p').hasClass('class2').addClass('class2');
+        
+      if(hcls == true){
+
+        alert('Yuor class is remove ');
+      }
+      else{
+
+        alert('your class is nnot remove');
+      }
+
+    });

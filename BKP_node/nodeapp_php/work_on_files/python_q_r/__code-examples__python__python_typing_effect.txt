@@ -1,0 +1,2 @@
+__code-examples__python__python_typing_effect__?
+from time import sleep import sys  string = &quot;The Battle Cats For Life&quot; # Whatever string you want  for letter in string:   sleep(0.01) # In seconds   sys.stdout.write(letter)   sys.stdout.flush()

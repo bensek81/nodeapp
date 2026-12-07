@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__adding_parameters_to_url_react_router__?
+history.push(
+			`/product?make=${car_make_id}&model=${car_model_id}&year=${car_generation_id}&series=${car_serie_id}&engine=${car_trim_id}&variant=${car_equipment_id}`
+		);

@@ -1,0 +1,3 @@
+__code-examples__javascript__v-for_i_down__?
+&lt;li v-for=&quot;item in items.slice().reverse()&quot;&gt; //do something with item ... &lt;/li&gt;
+&lt;div id=&quot;app&quot;&gt;     &lt;template v-for=&quot;n in 10&quot;&gt;&lt;p&gt;{{ 10 - (n-1) }}&lt;/p&gt;&lt;/template&gt; &lt;/div&gt;

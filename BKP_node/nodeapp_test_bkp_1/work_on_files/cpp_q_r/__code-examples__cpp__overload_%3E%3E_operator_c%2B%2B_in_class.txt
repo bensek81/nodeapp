@@ -1,0 +1,5 @@
+__code-examples__cpp__overload_%3E%3E_operator_c%2B%2B_in_class__?
+// money.h -- define the prototype class Money {    public:       Money &amp; operator += (const Money &amp;rhs); }  // money.cpp -- define the implementation Money&amp; Money :: operator += (const Money &amp;rhs) {    // Yadda Yadda       return *this; }
+struct Foo {     double val;     friend bool operator&lt;(const Foo&amp; l, const Foo&amp; r)     {       	//Custom comparison for l &lt; r goes here         return l.val &lt; r.val;      } };
+ostream&amp; operator&lt;&lt;(ostream&amp; os, node* head) { &nbsp;&nbsp;&nbsp;&nbsp;// Function call to overload the &quot;&lt;&lt;&quot; &nbsp;&nbsp;&nbsp;&nbsp;// operator &nbsp;&nbsp;&nbsp;&nbsp;print(head); } 
+istream&amp; operator&gt;&gt;(istream&amp; is, node*&amp; head) { &nbsp;&nbsp;&nbsp;&nbsp;// Function call to overload the &quot;&gt;&gt;&quot; &nbsp;&nbsp;&nbsp;&nbsp;// operator &nbsp;&nbsp;&nbsp;&nbsp;takeInput(head); } 

@@ -1,0 +1,3 @@
+__code-examples__java__java_get_jar_path__?
+//this worked for me File jarDir = new File(ClassLoader.getSystemClassLoader().getResource(&quot;.&quot;).toURI());  //this didn't work for me but it is often suggested File jar = new File(MyClass.class.getProtectionDomain().getCodeSource().getLocation().toURI());
+return new File(MyClass.class.getProtectionDomain().getCodeSource().getLocation()     .toURI()).getPath(); 

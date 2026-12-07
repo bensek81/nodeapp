@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_unselect_option__?
+$(&quot;option:selected&quot;).removeAttr(&quot;selected&quot;); //solution 1 $(&quot;option:selected&quot;).prop(&quot;selected&quot;, false); //solution 2

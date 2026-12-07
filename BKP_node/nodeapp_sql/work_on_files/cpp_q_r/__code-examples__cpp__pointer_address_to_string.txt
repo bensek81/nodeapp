@@ -1,0 +1,2 @@
+__code-examples__cpp__pointer_address_to_string__?
+#include &lt;sstream&gt; //for std::stringstream  #include &lt;string&gt;  //for std::string  const void * address = static_cast&lt;const void*&gt;(this); std::stringstream ss; ss &lt;&lt; address;   std::string name = ss.str();

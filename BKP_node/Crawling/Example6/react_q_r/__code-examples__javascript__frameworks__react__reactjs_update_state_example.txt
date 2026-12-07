@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__react__reactjs_update_state_example__?
+// Correct
+this.setState(function(state, props) {
+  return {
+    counter: state.counter + props.increment
+  };
+});__code-examples__javascript__frameworks__react__reactjs_update_state_example__?
+You have to use setState() for updating state in React
+{
+  hasBeenClicked: false,
+  currentTheme: 'blue',
+}
+
+setState({
+	hasBeenClicked: true
+});
+__code-examples__javascript__frameworks__react__reactjs_update_state_example__?
+function tick() {
+  const element = (
+    <div>
+      <h1>Hello, world!</h1>
+      <h2>It is {new Date().toLocaleTimeString()}.</h2>
+    </div>
+  );
+  ReactDOM.render(    element,    document.getElementById('root')  );}
+
+setInterval(tick, 1000);__code-examples__javascript__frameworks__react__reactjs_update_state_example__?
+You have to use setState() for updating state in React
+{
+  hasBeenClicked: false,
+  currentTheme: 'blue',
+}
+
+setState({
+	hasBeenClicked: true
+});

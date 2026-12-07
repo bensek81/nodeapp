@@ -1,0 +1,4 @@
+__code-examples__cpp__count_occurrences_of_character_in_string_c%2B%2B__?
+count(str.begin(), str.end(), 'e')
+std::string s = &quot;a_b_c&quot;; size_t n = std::count(s.begin(), s.end(), '_'); // n=2
+#include &lt;algorithm&gt;  std::string s = &quot;a_b_c&quot;; size_t n = std::count(s.begin(), s.end(), '_'); //n=2 

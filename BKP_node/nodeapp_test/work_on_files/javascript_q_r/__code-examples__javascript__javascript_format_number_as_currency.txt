@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_format_number_as_currency__?
+const formatToCurrency = amount =&gt; {   return &quot;$&quot; + amount.toFixed(2).replace(/\d(?=(\d{3})+\.)/g, &quot;$&amp;,&quot;); }; formatToCurrency(12.34546); //&quot;$12.35&quot; formatToCurrency(42345255.356); //&quot;$42,345,255.36
+function formatToCurrency(amount){     return (amount).toFixed(2).replace(/\d(?=(\d{3})+\.)/g, '$&amp;,');  } formatToCurrency(12.34546); //&quot;12.35&quot; formatToCurrency(42345255.356); //&quot;42,345,255.36&quot;
+(12345.67).toFixed(2).replace(/\d(?=(\d{3})+\.)/g, '$&amp;,');  // 12,345.67
+const formatter = new Intl.NumberFormat('en-US', {   style: 'currency',   currency: 'USD',   minimumFractionDigits: 2 })  formatter.format(1000) // &quot;$1,000.00&quot; formatter.format(10) // &quot;$10.00&quot; formatter.format(123233000) // &quot;$123,233,000.00&quot;
+// Create our number formatter. var formatter = new Intl.NumberFormat('en-US', {   style: 'currency',   currency: 'USD', });  formatter.format(2500); /* $2,500.00 */
+// Javascript has a number formatter (part of the Internationalization API).  const number = 123456.789;  // another example  console.log(new Intl.NumberFormat('ja-JP',  {   style: 'currency',   currency: 'BWP', }).format(number));  // MORE INFO -&gt;  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat  

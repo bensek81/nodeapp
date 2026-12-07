@@ -1,0 +1,2 @@
+__code-examples__cpp__Fisher%E2%80%93Yates_shuffle_Algorithm_c%2B%2B__?
+default_random_engine seed; vector&lt;int&gt; shuffle(vector&lt;int&gt;arr) {                  for(int i =arr.size()-1 ;i&gt;0;i--)         {                        int indx =  uniform_int_distribution&lt;int&gt;(0, i)(seed);                 swap(arr[i],arr[indx]);                          }         return arr;     } 

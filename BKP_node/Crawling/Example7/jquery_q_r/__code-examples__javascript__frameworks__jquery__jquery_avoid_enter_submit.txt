@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_avoid_enter_submit__?
+$(document).ready(function() {
+  $(window).keydown(function(event){
+    if(event.keyCode == 13) {
+      event.preventDefault();
+      return false;
+    }
+  });
+});

@@ -1,0 +1,4 @@
+__code-examples__cpp__Count_set_bits_in_an_integer_c%2B%2B__?
+//Method 1 	int count = __builtin_popcount(number); //Method 2 	int count = 0;     while (number) {         count += number &amp; 1;         n &gt;&gt;= 1;     }
+countBits = (n) =&gt; n.toString(2).split(&quot;0&quot;).join(&quot;&quot;).length;
+//Method 1    int count = 0;    while (n)    {         count++;         n &gt;&gt;= 1;     } //Method 2 	int count = (int)log2(number)+1;

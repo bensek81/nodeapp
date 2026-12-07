@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_cursor_position_console__?
+COORD GetConsoleCursorPosition(HANDLE hConsoleOutput) {     CONSOLE_SCREEN_BUFFER_INFO cbsi;     if (GetConsoleScreenBufferInfo(hConsoleOutput, &amp;cbsi))     {         return cbsi.dwCursorPosition;     }     else     {         // The function failed. Call GetLastError() for details.         COORD invalid = { 0, 0 };         return invalid;     } } 
+POINT p; if (GetCursorPos(&amp;p)) {     //cursor position now in p.x and p.y }
+#include &lt;windows.h&gt;&nbsp;int main() {    HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);    COORD pos = {3, 6};    SetConsoleCursorPosition(hConsole, pos);    WriteConsole(hConsole, &quot;Hello&quot;, 5, NULL, NULL);    return 0;}

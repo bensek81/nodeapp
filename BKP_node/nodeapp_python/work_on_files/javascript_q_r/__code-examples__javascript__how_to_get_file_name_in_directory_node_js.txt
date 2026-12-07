@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_get_file_name_in_directory_node_js__?
+const fs = require('fs')  const dir = '/Users/flavio/folder' const files = fs.readdirSync(dir)  for (const file of files) {   console.log(file) } 
+const path = require('path')  //...  //inside the `for` loop const stat = fs.lstatSync(path.join(dir, file)) 

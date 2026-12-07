@@ -1,0 +1,2 @@
+__code-examples__php__get_post_index_wordpress__?
+&lt;?php $i = 0; while ( have_posts() ) : the_post(); ?&gt;   &lt;?php 	//do something   $i++;   ?&gt; &lt;?php endwhile; ?&gt;

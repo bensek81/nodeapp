@@ -1,0 +1,2 @@
+__code-examples__python__Python_can%27t_subtract_offset-naive_and_offset-aware_datetimes__?
+import dateutil, datetime, pytz LastDate = dateutil.parser.parse('2020-06-06 00:00:00+00:00') now = datetime.datetime.now() # Remove the TimeZone extension. if (now - LastDate.replace(tzinfo=None) ).days &gt;1:     print(&quot;This works&quot;) # OR, make current datetime aware of the timezone now = pytz.utc.localize(now) if (now - LastDate ).days &gt;1:     print(&quot;This works too&quot;)

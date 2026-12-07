@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__at_leastone_checkbox_required_jquery__?
+$.validator.addMethod("roles", function(value, elem, param) {
+   return $(".roles:checkbox:checked").length > 0;
+},"You must select at least one!");
+
+<input class='{roles: true}' name='roles' type='checkbox' value='1' />
+  

@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_convert_binary_string_to_decimal__?
+string bin_string = &quot;10101010&quot;; int number =0; number = stoi(bin_string, 0, 2); // number = 170
+// if the error terminate called after throwing an instance of  // 'std::out_of_range' what():  stoi // is being thrown by stoi use stol string bin_string = &quot;0101010101010101010101010101010101010101010101010101&quot;; long number = 0; number = stol(bin_string,0,2); // number = 1501199875790165

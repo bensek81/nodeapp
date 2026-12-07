@@ -1,0 +1,2 @@
+__code-examples__java__fabric8_create_namespace__?
+KubernetesClient client = new DefaultKubernetesClient() Namespace ns = new NamespaceBuilder().withNewMetadata().withName(&quot;my_namespace&quot;).endMetadata().build(); client.namespaces().create(ns)

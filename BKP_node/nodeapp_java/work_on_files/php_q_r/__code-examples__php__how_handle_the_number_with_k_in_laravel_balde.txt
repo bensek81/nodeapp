@@ -1,0 +1,2 @@
+__code-examples__php__how_handle_the_number_with_k_in_laravel_balde__?
+    public function convert($value)     {         $number = $value / 1000;         return $number . 'k';     }

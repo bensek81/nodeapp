@@ -1,0 +1,4 @@
+__code-examples__php__php_key_exists__?
+// Here's our fruity array $fruits = ['apple', 'pear', 'banana'];  // Use it in an `if` statement if (array_key_exists(&quot;banana&quot;, $fruits)) {  // Do stuff because `banana` exists }  // Store it for later use $exists = array_key_exists(&quot;peach&quot;, $fruits);
+ &lt;?php $search_array&nbsp;=&nbsp;array('first'&nbsp;=&gt;&nbsp;null,&nbsp;'second'&nbsp;=&gt;&nbsp;4);  //&nbsp;returns&nbsp;false isset($search_array['first']);  //&nbsp;returns&nbsp;true array_key_exists('first',&nbsp;$search_array); ?&gt;  
+ &lt;?php $search_array&nbsp;=&nbsp;array('first'&nbsp;=&gt;&nbsp;1,&nbsp;'second'&nbsp;=&gt;&nbsp;4); if&nbsp;(array_key_exists('first',&nbsp;$search_array))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;The&nbsp;'first'&nbsp;element&nbsp;is&nbsp;in&nbsp;the&nbsp;array&quot;; } ?&gt;  

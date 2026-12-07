@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_friendly_number_format_with_commas__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+//ES6 Way const numberWithCommas = (x) =&gt; {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+function numberWithCommas(x) {     return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, &quot;,&quot;); }
+x.toString().toLocaleString(); // x must be a number

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_statement_after_index__?
+   SELECT * FROM table1 USE INDEX (col1_index,col2_index)     WHERE col1=1 AND col2=2 AND col3=3;

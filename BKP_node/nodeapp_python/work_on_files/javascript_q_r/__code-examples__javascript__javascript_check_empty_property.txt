@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_check_empty_property__?
+function isObjectEmpty(obj) {      return Object.keys(obj).length === 0;  }

@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_take_space_separated_input_in_c%2B%2B__?
+string z,s;  while (true)     {       cin&gt;&gt;z;       s+=z;       if(cin.peek()=='\n')       break;     } ................................ 	        OR\/ ................................. string s; getline(cin,s);
+int main() { int sum = 0; cout &lt;&lt; &quot;enter number&quot; &lt;&lt; endl; int i = 0; while (true) {     cin &gt;&gt; i;     sum += i;     //cout &lt;&lt; i &lt;&lt; endl;     if (cin.peek() == '\n') {         break;     }      }  cout &lt;&lt; &quot;result: &quot; &lt;&lt; sum &lt;&lt; endl; return 0; } 
+int i, n, arr[100];  scanf(&quot;%d&quot;, &amp;n); for (i = 0; i &lt; n; ++i)     scanf(&quot;%d&quot;, &amp;arr[i]); 

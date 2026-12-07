@@ -1,0 +1,2 @@
+__code-examples__php__phpmailer_doesnt_work_on_infinityfree__?
+$mail-&gt;SMTPOptions = array(         'ssl' =&gt; array(             'verify_peer' =&gt; false,             'verify_peer_name' =&gt; false,             'allow_self_signed' =&gt; true         )     );

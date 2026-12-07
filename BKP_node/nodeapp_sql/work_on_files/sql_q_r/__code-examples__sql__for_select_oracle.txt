@@ -1,0 +1,3 @@
+__code-examples__sql__for_select_oracle__?
+FOR &lt;Loop_index&gt; IN (&lt;Select_statement&gt;) LOOP      &lt;Executable_statements&gt;;  END LOOP [&lt;Loop_index&gt;];
+                                     FOR record IN cursor_name LOOP     process_record_statements; END LOOP; 

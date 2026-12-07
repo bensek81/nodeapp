@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__update_node_js_mac_to_latest_version__?
+sudo npm cache clean -f 
+sudo npm install -g n
+sudo n stable/lts brew update
+brew upgrade node// Fix node not found first	
+sudo chown -R `whoami`:admin /usr/local/include/node
+    sudo chown -R `whoami`:admin /usr/local/bin
+    sudo chown -R `whoami`:admin /usr/local/share
+    sudo chown -R `whoami`:admin /usr/local/lib/dtrace 
+
+ brew link --overwrite node
+ 
+// Then: 
+sudo npm cache clean -f 
+sudo npm install -g n 
+sudo n stable/lts

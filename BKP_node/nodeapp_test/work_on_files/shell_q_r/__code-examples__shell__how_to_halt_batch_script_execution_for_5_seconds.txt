@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_halt_batch_script_execution_for_5_seconds__?
+@echo off echo %time% timeout 5 &gt; NUL echo %time% 

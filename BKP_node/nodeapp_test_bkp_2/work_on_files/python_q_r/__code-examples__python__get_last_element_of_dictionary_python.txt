@@ -1,0 +1,4 @@
+__code-examples__python__get_last_element_of_dictionary_python__?
+list(dict)[-1]
+my_dict.keys()[-1]
+# import the right class from collections import OrderedDict  # create and fill the dictionary d = OrderedDict() d['first']  = 1 d['second'] = 2 d['third']  = 3  # retrieve key/value pairs els = list(d.items()) # explicitly convert to a list, in case it's Python 3.x  # get first inserted element  els[0] =&gt; ('first', 1)  # get last inserted element  els[-1] =&gt; ('third', 3)

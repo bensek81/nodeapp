@@ -1,0 +1,2 @@
+__code-examples__php__time_to_load_php_page__?
+//Put this code at beginning of your page: &lt;?php $start_time = microtime(true); ?&gt;     //Put this code at the end of your page: This page was generated in &lt;?php echo(number_format(microtime(true) - $start_time, 2)); ?&gt; seconds.

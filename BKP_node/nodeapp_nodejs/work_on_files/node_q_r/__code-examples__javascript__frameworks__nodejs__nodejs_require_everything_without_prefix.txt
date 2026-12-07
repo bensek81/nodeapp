@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_require_everything_without_prefix__?
+// file1.js
+module.exports = {foo, bar, baz}
+// file2.js
+const {foo, bar, baz} = require('./helpers');
+foo();
+baz();

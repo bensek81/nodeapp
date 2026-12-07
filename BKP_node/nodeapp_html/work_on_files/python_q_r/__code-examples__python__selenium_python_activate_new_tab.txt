@@ -1,0 +1,2 @@
+__code-examples__python__selenium_python_activate_new_tab__?
+# Open a new window browser.execute_script(&quot;window.open('');&quot;)# Switch to the new window and open URL B browser.switch_to.window(browser.window_handles[1]) browser.get(tab_url)

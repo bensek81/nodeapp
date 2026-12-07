@@ -1,0 +1,2 @@
+__code-examples__php__how_to_retrieve_value_from_stdclass_array_in_php__?
+foreach ($array as $obj) {     // Here you can access to every object value in the way that you want     echo $obj-&gt;next_key_name; }

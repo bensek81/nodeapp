@@ -1,0 +1,2 @@
+__code-examples__javascript__google_script_get_date_without_time__?
+setValue(new Date(new Date().setHours(0,0,0,0))).setNumberFormat('MM/dd/yyyy');

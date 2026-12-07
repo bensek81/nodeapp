@@ -1,0 +1,2 @@
+__code-examples__shell__stop_all_docker_ps-a__?
+docker stop $(docker ps -a -q) docker rm $(docker ps -a -q)

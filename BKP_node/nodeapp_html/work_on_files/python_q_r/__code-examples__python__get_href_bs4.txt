@@ -1,0 +1,2 @@
+__code-examples__python__get_href_bs4__?
+from BeautifulSoup import BeautifulSoup  html = '''&lt;a href=&quot;some_url&quot;&gt;next&lt;/a&gt; &lt;span class=&quot;class&quot;&gt;&lt;a href=&quot;another_url&quot;&gt;later&lt;/a&gt;&lt;/span&gt;'''  soup = BeautifulSoup(html)  for a in soup.find_all('a', href=True):     print &quot;Found the URL:&quot;, a['href']

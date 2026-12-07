@@ -1,0 +1,2 @@
+__code-examples__java__javafx_stackpane_set_position__?
+Label topLeftLabel = new Label(&quot;Top Left&quot;); StackPane stack = new StackPane(); stack.getChildren().add(topLeftLabel);  StackPane.setAlignment(topLeftLabel, Pos.TOP_LEFT);

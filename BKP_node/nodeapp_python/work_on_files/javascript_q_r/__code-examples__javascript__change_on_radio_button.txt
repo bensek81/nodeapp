@@ -1,0 +1,2 @@
+__code-examples__javascript__change_on_radio_button__?
+$('input[type=radio][name=bedStatus]').change(function() {     if (this.value == 'allot') {         alert(&quot;Allot Thai Gayo Bhai&quot;);     }     else if (this.value == 'transfer') {         alert(&quot;Transfer Thai Gayo&quot;);     } });

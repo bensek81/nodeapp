@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__express__express_req_get_json__?
+const express = require('express');
+const app = express();
+
+app.use(express.json());
+
+app.post('*', (req, res) => {
+  req.body;	// The json object sent to the server
+});
+const port = 3000;
+app.listen(port, () => console.log(`Listening on port ${port}.`));

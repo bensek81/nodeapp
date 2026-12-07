@@ -1,0 +1,4 @@
+__code-examples__css__bootstrap_5_container__?
+&lt;div class=&quot;container-sm&quot;&gt;100% wide until small breakpoint&lt;/div&gt; &lt;div class=&quot;container-md&quot;&gt;100% wide until medium breakpoint&lt;/div&gt; &lt;div class=&quot;container-lg&quot;&gt;100% wide until large breakpoint&lt;/div&gt; &lt;div class=&quot;container-xl&quot;&gt;100% wide until extra large breakpoint&lt;/div&gt; &lt;div class=&quot;container-xxl&quot;&gt;100% wide until extra extra large breakpoint&lt;/div&gt; 
+$container-max-widths: (   sm: 540px,   md: 720px,   lg: 960px,   xl: 1140px,   xxl: 1320px ); 
+// Source mixin @mixin make-container($padding-x: $container-padding-x) {   width: 100%;   padding-right: $padding-x;   padding-left: $padding-x;   margin-right: auto;   margin-left: auto; }  // Usage .custom-container {   @include make-container(); } 

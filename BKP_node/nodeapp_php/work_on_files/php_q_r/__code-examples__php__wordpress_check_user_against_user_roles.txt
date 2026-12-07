@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_check_user_against_user_roles__?
+$user = wp_get_current_user(); if ( in_array( 'author', (array) $user-&gt;roles ) ) {     //The user has the &quot;author&quot; role }

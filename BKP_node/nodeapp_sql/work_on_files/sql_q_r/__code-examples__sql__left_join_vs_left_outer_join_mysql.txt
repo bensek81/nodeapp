@@ -1,0 +1,2 @@
+__code-examples__sql__left_join_vs_left_outer_join_mysql__?
+-- LEFT OUTER JOIN is equivalent to LEFT JOIN -- b.VALUE1 is null when ID not in table2 (idem for c.VALUE1 in table3) SELECT a.ID, a.NAME, b.VALUE1, c.VALUE1 FROM table1 a    LEFT OUTER JOIN table2 b ON a.ID = b.ID   LEFT OUTER JOIN table3 c ON a.ID = c.ID WHERE a.ID &gt;= 1000;  -- &dArr; Test it &dArr; (Fiddle source link)

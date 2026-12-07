@@ -1,0 +1,2 @@
+__code-examples__css__emotion_select_all_childrens__?
+const myDiv = styled.div`    width: 500px;     &gt; * {      /* your style Goes here */     }          /*you could also target individual html tags*/      &gt; h1 {      /* your style  Goes here */     } `;

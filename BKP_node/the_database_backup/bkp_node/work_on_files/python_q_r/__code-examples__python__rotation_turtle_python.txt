@@ -1,0 +1,3 @@
+__code-examples__python__rotation_turtle_python__?
+import turtle t = turtle.Turtle()  #Setting Rotation t.setheading(0) # This Faces Right t.setheading(180) # This Faces Left t.setheading(90) # This Faces Up t.setheading(270) # This Faces Down  ################################### # Values are measured in degrees # ###################################
+import turtle t = turtle.Turtle()  #Changing Rotation t.leftturn(10) # Turns Left 10 Degrees t.rightturn(30) # Turns Right 30 Degrees  ############################################# # t.lt() and t.rt() are also abbreviations. # #############################################

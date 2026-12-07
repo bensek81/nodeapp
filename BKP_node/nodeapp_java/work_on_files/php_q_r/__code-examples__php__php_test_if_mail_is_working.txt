@@ -1,0 +1,3 @@
+__code-examples__php__php_test_if_mail_is_working__?
+filter_var($email, FILTER_VALIDATE_EMAIL)
+&lt;?php  $email = &quot;youremail@gmail.com&quot;; $subject =  &quot;Email Test&quot;; $message = &quot;my mail test message&quot;; $sendMail = mail($email, $subject, $message); if($sendMail){  	echo &quot;Email Sent Successfully&quot;; }else{ 	echo &quot;Mail Failed&quot;; } #If the mail() function exist but mails not going, check if a mail transport agent (MTA)such as sendmail or postfix is installed on your server ?&gt; 

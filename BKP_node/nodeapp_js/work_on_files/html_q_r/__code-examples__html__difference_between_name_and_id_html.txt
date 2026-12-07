@@ -1,0 +1,2 @@
+__code-examples__html__difference_between_name_and_id_html__?
+The name attribute is used when sending data in a form submission. Different controls respond differently. For example, you may have several radio buttons with different id attributes, but the same name. When submitted,  there is just the one value in the response - the radio button you selected.

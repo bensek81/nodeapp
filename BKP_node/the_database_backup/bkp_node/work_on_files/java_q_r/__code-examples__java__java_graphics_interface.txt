@@ -1,0 +1,2 @@
+__code-examples__java__java_graphics_interface__?
+import javax.swing.*; class gui{     public static void main(String args[]){        JFrame frame = new JFrame(&quot;My First GUI&quot;);        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);        frame.setSize(300,300);        JButton button = new JButton(&quot;Press&quot;);        frame.getContentPane().add(button); // Adds Button to content pane of frame        frame.setVisible(true);     } } 

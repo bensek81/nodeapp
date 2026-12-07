@@ -1,0 +1,4 @@
+__code-examples__sql__import_database_through_command_line__?
+mysql -u username -p database_name &lt; file.sql
+mysql -u username -p new_database &lt; data-dump.sql 
+ mysql&gt; use db_name;  mysql&gt; source file_name.sql;

@@ -1,0 +1,4 @@
+__code-examples__shell__update_npm_with_nvm__?
+nvm install-latest-npm
+nvm install latest
+// to see which versions of node you have run: nvm ls  // example: // nvm ls //         v8.10.0 // -&gt;      v8.16.0 //       v10.21.0 //         system // default -&gt; 8.16.0 (-&gt; v8.16.0)  // in this case use nvm use 10.21.0  // you can also uninstall and reinstall if you are having issues // by following the steps in: // https://stackabuse.com/how-to-uninstall-node-js-from-mac-osx/

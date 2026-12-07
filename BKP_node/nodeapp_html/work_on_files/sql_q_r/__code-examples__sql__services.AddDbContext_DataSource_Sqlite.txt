@@ -1,0 +1,2 @@
+__code-examples__sql__services.AddDbContext_DataSource_Sqlite__?
+-- Using AspNet.3.1 EntityFrameworkCode w Sqlite database -- Add Context class public class DatabaseContext : DbContext {     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)     {         optionsBuilder.UseSqlite(&quot;Filename=MyDatabase.db&quot;);     } }  -- Add to Startup ConfigureServices  	services.AddEntityFrameworkSqlite ().AddDbContext&lt;DatabaseContext&gt; ();

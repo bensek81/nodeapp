@@ -1,0 +1,6 @@
+__code-examples__css__overflow_hidden__?
+&lt;div class=&quot;overflow-auto&quot;&gt;...&lt;/div&gt; &lt;div class=&quot;overflow-hidden&quot;&gt;...&lt;/div&gt;
+div{ 	overflow : scroll; }
+div.ex1 {   overflow: scroll; }  div.ex2 {   overflow: hidden; }  div.ex3 {   overflow: auto; }  div.ex4 {   overflow: visible; }
+overflow: hidden;
+/* To solve overflow issue in IE, always use properties separately, do not use short hand */  div {   overflow-x: hidden;   overflow-y: auto; }

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__node_check_if_running_on_localhost%3F__?
+var os = require('os');
+var database_uri;
+
+if(os.hostname().indexOf("local") > -1)
+  // Server running on Localhost
+  database_uri = "mongodb://localhost/database";
+else
+  // Server running on remote server
+  database_uri = "mongodb://remotehost/database";
+

@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_the_items_in_array_which_are_present_in_another_javascript__?
+var myArray = [   {name: 'deepak', place: 'bangalore'},    {name: 'chirag', place: 'bangalore'},    {name: 'alok', place: 'berhampur'},    {name: 'chandan', place: 'mumbai'} ]; var toRemove = [   {name: 'deepak', place: 'bangalore'},   {name: 'alok', place: 'berhampur'} ];    myArray = myArray.filter(ar =&gt; !toRemove.find(rm =&gt; (rm.name === ar.name &amp;&amp; ar.place === rm.place) ))

@@ -1,0 +1,3 @@
+__code-examples__python__how_to_read_tsv_file_python__?
+with open(&quot;file.tsv&quot;) as fd:     rd = csv.reader(fd, delimiter=&quot;\t&quot;, quotechar='&quot;')     for row in rd:         print(row)
+Time                ID_1    ID_2                2020-02-25 09:24:14 140209  81625000 2020-02-25 09:24:14 140216  91625000 2020-02-25 09:24:18 140219  80250000 2020-02-25 09:24:18 140221  90250000 25/02/2020 09:42:02     143982  39075000

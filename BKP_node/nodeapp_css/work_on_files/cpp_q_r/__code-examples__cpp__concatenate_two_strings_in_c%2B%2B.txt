@@ -1,0 +1,2 @@
+__code-examples__cpp__concatenate_two_strings_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  int main() {     string s1, s2, result;      cout &lt;&lt; &quot;Enter string s1: &quot;;     getline (cin, s1);      cout &lt;&lt; &quot;Enter string s2: &quot;;     getline (cin, s2);      result = s1 + s2;      cout &lt;&lt; &quot;Resultant String = &quot;&lt;&lt; result;      return 0; } 

@@ -1,0 +1,2 @@
+__code-examples__sql__not_exists_mysql__?
+SELECT DISTINCT store_type FROM stores WHERE NOT EXISTS (SELECT * FROM cities_stores                     WHERE cities_stores.store_type = stores.store_type);

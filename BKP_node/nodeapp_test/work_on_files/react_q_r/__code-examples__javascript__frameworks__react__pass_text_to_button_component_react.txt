@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__pass_text_to_button_component_react__?
+// general component
+<ButtonComponent text="General" />
+
+ // button component
+const ButtonComponent = (props) => {
+  const handleClick = () => {
+    console.log(props.text);
+  };
+
+  return (
+    <button onClick={ handleClick }>{ props.text }</button>
+  );
+};

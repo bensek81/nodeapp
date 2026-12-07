@@ -1,0 +1,2 @@
+__code-examples__java__java_map_get_the_key_from_value__?
+public static &lt;T, E&gt; Set&lt;T&gt; getKeyByValue(Map&lt;T, E&gt; map, E value) {     return map.entrySet()               .stream()               .filter(entry -&gt; Objects.equals(entry.getValue(), value))               .map(Map.Entry::getKey)               .collect(Collectors.toSet()); }

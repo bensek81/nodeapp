@@ -1,0 +1,3 @@
+__code-examples__javascript__JS_search_JSON__?
+var data=[{name:&quot;Afghanistan&quot;,code:&quot;AF&quot;},{name:&quot;&Aring;land Islands&quot;,code:&quot;AX&quot;},{name:&quot;Albania&quot;,code:&quot;AL&quot;},{name:&quot;Algeria&quot;,code:&quot;DZ&quot;}];  let country = data.find(el =&gt; el.code === &quot;AL&quot;); // =&gt; {name: &quot;Albania&quot;, code: &quot;AL&quot;} console.log(country[&quot;name&quot;]);
+var results = []; var searchField = &quot;name&quot;; var searchVal = &quot;my Name&quot;; for (var i=0 ; i &lt; obj.list.length ; i++) {     if (obj.list[i][searchField] == searchVal) {         results.push(obj.list[i]);     } } 

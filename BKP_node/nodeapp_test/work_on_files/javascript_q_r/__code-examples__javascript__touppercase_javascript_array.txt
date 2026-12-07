@@ -1,0 +1,3 @@
+__code-examples__javascript__touppercase_javascript_array__?
+const names = ['Ali', 'Atta', 'Alex', 'John'];  const uppercased = names.map(name =&gt; name.toUpperCase());  console.log(uppercased);  // ['ALI', 'ATTA', 'ALEX', 'JOHN'] 
+let dna = &quot; TCG-TAC-gaC-TAC-CGT-CAG-ACT-TAa-CcA-GTC-cAt-AGA-GCT    &quot;; dna = dna.trim().toUpperCase(); console.log(dna); 

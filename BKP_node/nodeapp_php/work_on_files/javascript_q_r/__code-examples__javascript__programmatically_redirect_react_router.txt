@@ -1,0 +1,4 @@
+__code-examples__javascript__programmatically_redirect_react_router__?
+import { useHistory } from &quot;react-router-dom&quot;;  function HomeButton() {   const history = useHistory();    function handleClick() {     history.push(&quot;/home&quot;);   }    return (     &lt;button type=&quot;button&quot; onClick={handleClick}&gt;       Go home     &lt;/button&gt;   ); }
+import { Route } from 'react-router-dom'  const Button = () =&gt; (   &lt;Route render={({ history}) =&gt; (     &lt;button       type='button'       onClick={() =&gt; { history.push('/new-location') }}     &gt;       Click Me!     &lt;/button&gt;   )} /&gt; )
+import { useHistory } from &quot;react-router-dom&quot;;  function HomeButton() {   let history = useHistory();    function handleClick() {     history.push(&quot;/home&quot;);   }    return (     &lt;button type=&quot;button&quot; onClick={handleClick}&gt;       Go home     &lt;/button&gt;   ); } 

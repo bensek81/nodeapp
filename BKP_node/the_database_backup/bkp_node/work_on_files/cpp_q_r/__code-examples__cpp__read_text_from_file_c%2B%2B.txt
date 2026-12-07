@@ -1,0 +1,3 @@
+__code-examples__cpp__read_text_from_file_c%2B%2B__?
+// reading a text file #include &lt;iostream&gt; #include &lt;fstream&gt; #include &lt;string&gt; using namespace std;  int main () {   string line;   ifstream myfile (&quot;example.txt&quot;);   if (myfile.is_open())   {     while ( getline (myfile,line) )     {       //use line here     }     myfile.close();   }    else cout &lt;&lt; &quot;Unable to open file&quot;;     return 0; }
+#include&lt;iostream&gt; #include&lt;fstream&gt;  using namespace std;  int main() {   ifstream myReadFile;  myReadFile.open(&quot;text.txt&quot;);  char output[100];  if (myReadFile.is_open()) {  while (!myReadFile.eof()) {       myReadFile &gt;&gt; output;     cout&lt;&lt;output;    } } myReadFile.close(); return 0; }  

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_resize_image_in_java_swing__?
+ImageIcon icon = new ImageIcon(UrlToPngFile); Image scaleImage = icon.getImage().getScaledInstance(28, 28,Image.SCALE_DEFAULT);

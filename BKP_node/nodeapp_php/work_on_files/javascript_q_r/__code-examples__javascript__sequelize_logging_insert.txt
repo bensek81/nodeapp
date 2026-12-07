@@ -1,0 +1,2 @@
+__code-examples__javascript__sequelize_logging_insert__?
+const config = {     &quot;dbConfig&quot;: {         &quot;dialect&quot;: process.env.DbDialect,          &quot;logging&quot;: true,         &quot;logQueryParameters&quot;: true,  //  ... } 

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_the_width_and_height_of_a_string_in_java__?
+String text = &quot;Hello World&quot;; Font font = new Font(&quot;Arial&quot;, Font.PLAIN, 12); FontRenderContext frc = new FontRenderContext(new AffineTransform(), true, true);  int textwidth = (int)(font.getStringBounds(text, frc).getWidth()); int textheight = (int)(font.getStringBounds(text, frc).getHeight());

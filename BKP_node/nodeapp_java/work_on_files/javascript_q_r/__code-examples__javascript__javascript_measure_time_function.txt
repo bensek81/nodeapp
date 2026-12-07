@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_measure_time_function__?
+var startTime = performance.now();    alert('Run some function here');    var endTime = performance.now();  var totalTime=endTime-startTime;// time took to run in milliseconds    alert('Total time:'+totalTime +'ms');

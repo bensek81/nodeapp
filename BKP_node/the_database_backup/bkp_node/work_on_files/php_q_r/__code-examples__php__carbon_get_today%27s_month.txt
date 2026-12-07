@@ -1,0 +1,4 @@
+__code-examples__php__carbon_get_today%27s_month__?
+use Carbon\Carbon; // Date = 7th of July 2021 $month = Carbon::now()-&gt;format('M'); // July $month = Carbon::now()-&gt;format('m'); // 07 $month = Carbon::now()-&gt;month; // 7
+use Carbon\Carbon;  // if today is January 22, 2021 Carbon::now()-&gt;format('M'); // &quot;Jan&quot; Carbon::now()-&gt;format('m'); // &quot;01&quot; Carbon::now()-&gt;month; // 1 
+Carbon::tomorrow()-&gt;format('l'); 

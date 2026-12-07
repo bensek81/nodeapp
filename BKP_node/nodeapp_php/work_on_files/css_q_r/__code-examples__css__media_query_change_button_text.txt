@@ -1,0 +1,2 @@
+__code-examples__css__media_query_change_button_text__?
+&lt;button type=&quot;button&quot; class=&quot;btn btn-default btn-md btn-block&quot;&gt;     &lt;i class=&quot;fa fa-plus&quot;&gt;&lt;/i&gt;     &lt;span class=&quot;button-text&quot;&gt;Add New Item&lt;/span&gt; &lt;/button&gt;  @media screen and (max-width: 300px) {     .button-text {         display: none;     } }

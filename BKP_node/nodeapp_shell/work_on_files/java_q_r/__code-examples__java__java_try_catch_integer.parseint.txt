@@ -1,0 +1,2 @@
+__code-examples__java__java_try_catch_integer.parseint__?
+public static Integer tryParse(String text) {   try {     return Integer.parseInt(text);   } catch (NumberFormatException e) {     return null;   } }

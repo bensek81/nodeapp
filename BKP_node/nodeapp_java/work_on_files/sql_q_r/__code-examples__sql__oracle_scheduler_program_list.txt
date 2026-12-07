@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_scheduler_program_list__?
+-- Depending on connected user grants: SELECT * FROM ALL_SCHEDULER_PROGRAMS ORDER BY OWNER, PROGRAM_NAME; SELECT * FROM DBA_SCHEDULER_PROGRAMS WHERE OWNER = 'schema_name'; SELECT * FROM USER_SCHEDULER_PROGRAMS;

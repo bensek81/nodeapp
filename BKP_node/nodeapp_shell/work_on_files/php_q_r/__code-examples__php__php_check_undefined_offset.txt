@@ -1,0 +1,3 @@
+__code-examples__php__php_check_undefined_offset__?
+// $key = 10, if $array does not have $array[10] set, it will return false // If $array[10] has any value, it will return true if(array_key_exists($key, $array)){}
+If preg_match did not find a match, $matches is an empty array. So you should check if preg_match found an match before accessing $matches[0], for example:  function get_match($regex,$content) {     if (preg_match($regex,$content,$matches)) {         return $matches[0];     } else {         return null;     } }

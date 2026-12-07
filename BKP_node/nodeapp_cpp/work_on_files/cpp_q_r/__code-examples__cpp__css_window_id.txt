@@ -1,0 +1,4 @@
+__code-examples__cpp__css_window_id__?
+&lt;link rel=&quot;stylesheet&quot; media=&quot;screen and (min-device-width: 800px)&quot; href=&quot;800.css&quot; /&gt;
+&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;main.css&quot; /&gt; &lt;link id=&quot;size-stylesheet&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;narrow.css&quot; /&gt;
+function adjustStyle(width) {   width = parseInt(width);   if (width &lt; 701) {     $(&quot;#size-stylesheet&quot;).attr(&quot;href&quot;, &quot;css/narrow.css&quot;);   } else if (width &lt; 900) {     $(&quot;#size-stylesheet&quot;).attr(&quot;href&quot;, &quot;css/medium.css&quot;);   } else {      $(&quot;#size-stylesheet&quot;).attr(&quot;href&quot;, &quot;css/wide.css&quot;);    } }  $(function() {   adjustStyle($(this).width());   $(window).resize(function() {     adjustStyle($(this).width());   }); });

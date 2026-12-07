@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_illegal_mix_of_collations_for_operation_%27join%27__?
+SELECT table_schema, table_name, column_name, character_set_name, collation_name FROM information_schema.columns WHERE collation_name = 'latin1_general_ci' ORDER BY table_schema, table_name,ordinal_position;   ALTER TABLE tbl_name CONVERT TO CHARACTER SET latin1 COLLATE 'latin1_swedish_ci'

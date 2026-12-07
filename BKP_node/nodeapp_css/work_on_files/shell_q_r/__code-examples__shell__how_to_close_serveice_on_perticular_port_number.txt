@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_close_serveice_on_perticular_port_number__?
+# It  gives PID of the service netstat -ano | findstr :&lt;Port&gt;  # Kill the process using PID taskkill /PID &lt;PID&gt; /F

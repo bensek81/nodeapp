@@ -1,0 +1,3 @@
+__code-examples__cpp__vector_to_string_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;string&gt; #include &lt;vector&gt; &nbsp; int main() { &nbsp;&nbsp;&nbsp;&nbsp;std::string s = &quot;Hello World!&quot;; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;std::vector&lt;char&gt; v(s.begin(), s.end()); &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;for (const char &amp;c: v) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;std::cout &lt;&lt; c; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;return 0; } 
+std::vector&lt;char&gt; input({ 'a', 'b', 'c' }); std::string s(input.begin(), input.end());

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_disable_ctrl_key_using_javascript__?
+document.addEventListener(&quot;keydown&quot;, function (event) {     if (event.ctrlKey) {         event.preventDefault();     }    });

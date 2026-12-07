@@ -1,0 +1,2 @@
+__code-examples__html__how_set_for_loop_in_html_tag_with_jquery__?
+for (i = 0; i &lt; licount; i++) {     var lielem = $(&quot;#nitsmenu li&quot;).text();     var element = $(lielem).text();     $(&quot;#nitspopupmenu&quot;).append(&quot;&lt;div class='form-group'&gt;&lt;div class='pagesmenu selected'&gt;&lt;span&gt;&lt;i class ='fa fa-bars'&gt;&lt;/i&gt;&quot; + lielem + &quot;&quot;); } 

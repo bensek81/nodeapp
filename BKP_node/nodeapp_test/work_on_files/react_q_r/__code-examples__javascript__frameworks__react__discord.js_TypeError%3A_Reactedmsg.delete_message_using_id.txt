@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__discord.js_TypeError%3A_Reactedmsg.delete_message_using_id__?
+client.channels.cache.get(process.env.DISCORD_CHANNEL_ID).guild.messages.cache.fetch(data.id).then(message => message.delete());

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_array_foreach_example__?
+const avengers = ['thor', 'captain america', 'hulk']; avengers.forEach((item, index)=&gt;{ 	console.log(index, item) })
+var items = [&quot;item1&quot;, &quot;item2&quot;, &quot;item3&quot;] var copie = [];  items.forEach(function(item){   copie.push(item); });
+const array1 = ['a', 'b', 'c'];  array1.forEach(element =&gt; console.log(element));
+///Simple One var a = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]; a.forEach(function(entry) {     console.log(entry); });   ///Function  concept  var fruits = [&quot;apple&quot;, &quot;orange&quot;, &quot;cherry&quot;]; fruits.forEach(myFunction);  function myFunction(item, index) {   document.getElementById(&quot;demo&quot;).innerHTML += index + &quot;:&quot; + item + &quot;&lt;br&gt;&quot;; } 
+const avengers = ['IronMan','thor', 'captain america', 'hulk']; avengers.forEach((item, index)=&gt;{ 	console.log(index, item) })
+let names = ['josh', 'joe', 'ben', 'dylan']; // index and sourceArr are optional, sourceArr == ['josh', 'joe', 'ben', 'dylan'] names.forEach((name, index, sourceArr) =&gt; { 	console.log(color, idx, sourceArr) });  // josh 0 ['josh', 'joe', 'ben', 'dylan'] // joe 1 ['josh', 'joe', 'ben', 'dylan'] // ben 2 ['josh', 'joe', 'ben', 'dylan'] // dylan 3 ['josh', 'joe', 'ben', 'dylan']

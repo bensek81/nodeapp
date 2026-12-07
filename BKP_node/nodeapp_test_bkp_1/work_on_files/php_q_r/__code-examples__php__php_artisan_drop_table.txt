@@ -1,0 +1,5 @@
+__code-examples__php__php_artisan_drop_table__?
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh
+php artisan make:migration drop_name_table
+Schema::drop('users');  Schema::dropIfExists('users');
+php artisan migrate:status

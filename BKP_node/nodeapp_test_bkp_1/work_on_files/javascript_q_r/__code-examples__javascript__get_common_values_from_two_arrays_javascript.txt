@@ -1,0 +1,3 @@
+__code-examples__javascript__get_common_values_from_two_arrays_javascript__?
+let intersection = arrA.filter(x =&gt; arrB.includes(x));
+var result = arrays.shift().filter(function(v) {     return arrays.every(function(a) {         return a.indexOf(v) !== -1;     }); });

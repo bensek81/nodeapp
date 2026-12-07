@@ -1,0 +1,2 @@
+__code-examples__php__php_send_when_user_log_in_discord_webhook__?
+function postToDiscord() {     $data = array(&quot;content&quot; =&gt; &quot;Your Content&quot;, &quot;username&quot; =&gt; &quot;Webhooks&quot;);     $curl = curl_init(&quot;https://discordapp.com/api/webhooks/YOUR-WEBHOOK-URL-HERE&quot;);     curl_setopt($curl, CURLOPT_CUSTOMREQUEST, &quot;POST&quot;);     curl_setopt($curl, CURLOPT_POSTFIELDS, json_encode($data));     curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);     return curl_exec($curl); }

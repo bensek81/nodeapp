@@ -1,0 +1,48 @@
+__code-examples__javascript__frameworks__react__React_Components__?
+class MyComponent extends React.Component{
+    constructor(props){
+        super(props);
+    };
+    render(){
+        return(
+            <div>
+              <h1>
+              	My First React Component!
+              </h1>
+            </div>
+        );
+    }
+};
+__code-examples__javascript__frameworks__react__React_Components__?
+/* React Component Template */
+export default class MyComponent extends React.Component {
+  constructor(props) {
+    super(props);
+	this.state = {
+		//state properties here
+	};
+  }
+  render() {
+	return (
+		<div></div>
+	);
+  }
+}__code-examples__javascript__frameworks__react__React_Components__?
+class Welcome extends React.Component {
+  render() {
+    return <h1>Hello, {this.props.name}</h1>;
+  }
+}__code-examples__javascript__frameworks__react__React_Components__?
+const component = () => {
+console.log("This is a functional Component");
+}__code-examples__javascript__frameworks__react__React_Components__?
+class Car extends React.Component {
+  render() {
+    return <h2>Hi, I am a Car!</h2>;
+  }
+}__code-examples__javascript__frameworks__react__React_Components__?
+1
+2
+3
+4
+5

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__float_right_react_native__?
+//pick the one which works best for you
+style={{textAlign: 'right'}}
+style={{flexDirection: 'row', justifyContent: 'flex-end'}}
+style={{position: 'absolute', right: 0}}
+
+//parent has to be flexDirection row (default is column)
+style={{alignSelf: 'flex-end'}}
+style={{alignItems: 'flex-end'}}

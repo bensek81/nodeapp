@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_to_call_function_on_every_keypress_in_jquery__?
+$("#inputFoodChoice").keyup(function (e) {
+                var code = (e.keyCode ? e.keyCode : e.which);
+                if (code == 13) { //Enter keycode
+                    e.preventDefault();
+                    checkInputValue(e);
+                }
+}); 

@@ -1,0 +1,4 @@
+__code-examples__python__string_to_hex_python__?
+&gt;&gt;&gt; bytes.fromhex('HexValue').decode('utf-8') 'string' &gt;&gt;&gt; bytes.fromhex('7368616b6564').decode('utf-8') 'shaked'
+hex_string = &quot;0xAA&quot; # &quot;0x&quot; also required  an_integer = int(hex_string, 16) # an_integer is a decimal value  hex_value = hex(an_integer) print(hex_value)
+&gt;&gt;&gt; s = 'The quick brown fox jumps over the lazy dog.'.encode('utf-8') &gt;&gt;&gt; s b'The quick brown fox jumps over the lazy dog.' &gt;&gt;&gt; s.hex() '54686520717569636b2062726f776e20666f78206a756d7073206f76657220746865206c617a7920646f672e' 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_remove_text_file__?
+#include &lt;stdio.h&gt;  int main () {   if( remove( &quot;myfile.txt&quot; ) != 0 )     perror( &quot;Error deleting file&quot; );   else     puts( &quot;File successfully deleted&quot; );   return 0; }

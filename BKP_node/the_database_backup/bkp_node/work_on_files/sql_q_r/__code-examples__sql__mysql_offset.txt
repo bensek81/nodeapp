@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_offset__?
+SELECT * FROM  users LIMIT 50, 10; #offsets by 50, and limits to 10 results
+SELECT * FROM `members` LIMIT 1, 2; or  $sql = &quot;SELECT * FROM Orders LIMIT 30&quot;;
+SELECT * FROM `members` LIMIT 1, 2;
+ SELECCIONAR {nombre de campo (s) | *} FROM tableName (s) [WHERE condici&oacute;n] LIMIT N; 

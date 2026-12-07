@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__how_to_redirect_back_to_previous_page_onClick_react_router__?
+import { useHistory } from 'react-router-dom';
+
+function app() {
+  let history = useHistory();
+
+  const redirect = () => {
+    history.push('/your-path')
+  }
+
+  return (
+    <div>
+      <button onClick={redirect}>Redirect</button>
+    </div>
+  )
+}

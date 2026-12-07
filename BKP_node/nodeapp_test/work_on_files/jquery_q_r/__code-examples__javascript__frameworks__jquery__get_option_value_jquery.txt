@@ -1,0 +1,43 @@
+__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$( "#myselect option:selected" ).text();__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$('.id_100 option[value=val2]').attr('selected','selected');
+__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$("select.your-select").change(function(){ 
+	$(this).children("option:selected").val();
+});__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+var selectedOptionText = $('#mySelectID').find(":selected").text();//selected option text
+var selectedOptionVal = $('#mySelectID').find(":selected").val();//selected option value__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+<select id="state">
+    <option value="state1" data-id="1">state1</option>
+    <option value="state2" data-id="2">state2</option>
+    <option value="state3" data-id="3">state3</option>
+</select>
+
+$('#state option[data-id="2"]').val();
+
+//output state2__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$( "#myselect option:selected" ).text();__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$('.id_100 option[value=val2]').attr('selected','selected');
+__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$("select.your-select").change(function(){ 
+	$(this).children("option:selected").val();
+});__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+$("select.country").change(function(){
+  var selectedCountry = $(this).children("option:selected").val();
+  alert("You have selected the country - " + selectedCountry);
+});__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+var selectedOptionText = $('#mySelectID').find(":selected").text();//selected option text
+var selectedOptionVal = $('#mySelectID').find(":selected").val();//selected option value__code-examples__javascript__frameworks__jquery__get_option_value_jquery__?
+<select id="state">
+    <option value="state1" data-id="1">state1</option>
+    <option value="state2" data-id="2">state2</option>
+    <option value="state3" data-id="3">state3</option>
+</select>
+
+$('#state option[data-id="2"]').val();
+
+//output state2

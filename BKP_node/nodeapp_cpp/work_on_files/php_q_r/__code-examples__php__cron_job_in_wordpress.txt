@@ -1,0 +1,2 @@
+__code-examples__php__cron_job_in_wordpress__?
+register_activation_hook(__FILE__, 'my_activation'); &nbsp; function my_activation() { &nbsp;&nbsp;&nbsp;&nbsp;if (! wp_next_scheduled ( 'my_hourly_event' )) { &nbsp;&nbsp;&nbsp;&nbsp;wp_schedule_event(time(), 'hourly', 'my_hourly_event'); &nbsp;&nbsp;&nbsp;&nbsp;} } &nbsp; add_action('my_hourly_event', 'do_this_hourly'); &nbsp; function do_this_hourly() { &nbsp;&nbsp;&nbsp;&nbsp;// do something every hour } 

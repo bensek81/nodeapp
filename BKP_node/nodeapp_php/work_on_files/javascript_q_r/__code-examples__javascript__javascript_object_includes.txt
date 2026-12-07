@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_object_includes__?
+const person = {   first_name: &quot;Sam&quot;,   last_name: &quot;Bradley&quot; };  Object.values(person).includes(&quot;Bradley&quot;);
+[1, 2, 3].includes(2);     // true [1, 2, 3].includes(4);     // false [1, 2, 3].includes(3, 3);  // false [1, 2, 3].includes(3, -1); // true [1, 2, NaN].includes(NaN); // true
+let fruits = [&quot;Banana&quot;, &quot;Orange&quot;, &quot;Apple&quot;, &quot;Mango&quot;]; let do_contain = fruits.includes(&quot;Mango&quot;); // contain: true

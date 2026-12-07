@@ -1,0 +1,2 @@
+__code-examples__cpp__appending_int_to_string_in_cpp__?
+#include &lt;string&gt;     // to use std::string, std::to_string() and &quot;+&quot; operator acting on strings   int i = 4; std::string text = &quot;Player &quot;; text += std::to_string(i); 

@@ -1,0 +1,4 @@
+__code-examples__javascript__check_if_substring_in_string_typescript__?
+const string = &quot;foo&quot;; const substring = &quot;oo&quot;;  console.log(string.includes(substring));
+var str = &quot;We got a poop cleanup on isle 4.&quot;; if(str.indexOf(&quot;poop&quot;) !== -1){ 	alert(&quot;Not again&quot;); } //use indexOf (it returns position of substring or -1 if not found)
+var string = &quot;foo&quot;; var substring = &quot;oo&quot;;  console.log(string.indexOf(substring) !== -1);

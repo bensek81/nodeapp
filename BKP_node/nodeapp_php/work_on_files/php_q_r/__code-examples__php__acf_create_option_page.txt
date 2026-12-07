@@ -1,0 +1,2 @@
+__code-examples__php__acf_create_option_page__?
+if( function_exists('acf_add_options_page') ) { 	acf_add_options_page(array( 		'page_title' 	=&gt; 'Theme General Settings', 		'menu_title'	=&gt; 'Theme Settings', 		'menu_slug' 	=&gt; 'theme-general-settings', 		'capability'	=&gt; 'edit_posts', 		'redirect'		=&gt; false 	)); 	acf_add_options_sub_page(array( 		'page_title' 	=&gt; 'Theme Header Settings', 		'menu_title'	=&gt; 'Header', 		'parent_slug'	=&gt; 'theme-general-settings', 	)); }

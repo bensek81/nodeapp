@@ -1,0 +1,7 @@
+__code-examples__php__php_new_line__?
+&lt;?php echo &quot;If you view the page source \r\n you will find a newline in this string.&quot;; echo &quot;&lt;br&gt;&quot;; echo nl2br(&quot;You will find the \n newlines in this string \r\n on the browser window.&quot;); ?&gt;   // 2 Way   &lt;?php echo $clientid, ' ', $lastname, PHP_EOL;?&gt;
+&lt;?php echo &quot;Hello world this is example \r\n in php.&quot;; echo &quot;&lt;br&gt;&quot;; echo nl2br(&quot;You will find the \n newlines in this string \r\n on the browser window.&quot;); ?&gt;
+&quot;\r\n&quot;
+echo &quot;\n&quot;;
+return nl2br(&quot;This is the cointracker sample text.\nThis should be line 2!&quot;);
+//let a variable contain multiple line //add &lt;br&gt; tag in string $variable = &quot;123 &lt;br&gt; &quot;;

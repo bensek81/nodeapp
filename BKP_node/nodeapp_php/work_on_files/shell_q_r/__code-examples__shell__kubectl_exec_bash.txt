@@ -1,0 +1,5 @@
+__code-examples__shell__kubectl_exec_bash__?
+kubectl exec --stdin --tty shell-demo -- /bin/bash 
+sudo kubectl -n &lt;namespace&gt; --context=&lt;context-with-access&gt; exec &lt;pod-name&gt; -it /bin/bash  ex: sudo kubectl -n default --context=staging-devops exec microservice1-jd830k-880 -it /bin/bash
+kubectl exec -it &lt;pod-name&gt; -n &lt;namespace&gt; -- &lt;command&gt;  example: -------- kubectl exec -it tag-mgmt -n my-namespace -- /bin/sh kubectl exec -it timescaledb -n data-store -- psql  timescaledb -&gt; is pod name  data-store -&gt; is namespace psql -&gt; is command that we can run for postgres
+kubectl exec &lt;pod_name&gt; -- ls -la /

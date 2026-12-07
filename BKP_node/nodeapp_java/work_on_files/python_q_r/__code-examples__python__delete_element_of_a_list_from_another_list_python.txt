@@ -1,0 +1,2 @@
+__code-examples__python__delete_element_of_a_list_from_another_list_python__?
+l1 = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;, &quot;e&quot;, &quot;f&quot;] l2 = [&quot;b&quot;, &quot;c&quot;, &quot;e&quot;]  l1 = [elt for elt in l1 if elt not in l2] # l1 = ['a', 'd', 'f'] 

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__route_parameter_in_node__?
+var express = require('express');
+var fs  = require('fs');
+var app= express();
+ app.get('/index/profile/:id',function(req,res){
+    //  res.send('profile with id' + req.params.id)
+
+    
+    
+ });
+app.listen(3000,'127.0.0.1');
+console.log('lsitng');

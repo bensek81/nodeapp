@@ -1,0 +1,2 @@
+__code-examples__html__html5_input_pattern_name__?
+echo '&lt;input type=&quot;text&quot; maxlength=&quot;32&quot; name=&quot;first_name&quot; pattern=&quot;[A-Za-z]{1,32}&quot; value=&quot;'.$_SESSION['user_first_name'].'&quot; required&gt;'; 

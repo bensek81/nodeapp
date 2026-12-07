@@ -1,0 +1,2 @@
+__code-examples__shell__bash_concatenate_files_into_one__?
+# Basic syntax: cat &lt;search_pattern&gt; &gt;&gt; combined_files.txt # Where &gt;&gt; indicates appending (vs &gt; which overwrites the file)  # Example usage: # Say you want to combine all text files in the current directory into # one. To do this, run: cat *.txt &gt;&gt; all_text.txt

@@ -1,0 +1,2 @@
+__code-examples__shell__What_causes_a_defunct_process_on_the_Linux_system_and_how_can_you_avoid_it%3F__?
+When you create a process, it sticks around until its parent reaps it.  (If its parent exits first, it will get auto-reaped.) A process can reap its children using wait or waitpid. It can also cause it's children to  be automatically reaped by using local $SIG{CHLD} = 'IGNORE'; before  creating the child.

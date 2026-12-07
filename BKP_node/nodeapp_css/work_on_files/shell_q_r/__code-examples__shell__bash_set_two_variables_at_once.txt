@@ -1,0 +1,2 @@
+__code-examples__shell__bash_set_two_variables_at_once__?
+# Basic syntax: read -r variable1 variable2 &lt;&lt;&lt; $(bash command generating two outputs) # Where: #	- -r specifies that backslashes should not be handled differently  # Example usage: read -r var1 var2 &lt;&lt;&lt; $(echo &quot;one two&quot;) echo $var1 --&gt; one echo $var2 --&gt; two

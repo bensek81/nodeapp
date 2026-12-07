@@ -1,0 +1,4 @@
+__code-examples__shell__linux_check_ip_address_command__?
+#private ip hostname -I or ifconfig or ip addr show  #public ip curl ifconfig.me
+ifconfig -a
+curl ifconfig.me

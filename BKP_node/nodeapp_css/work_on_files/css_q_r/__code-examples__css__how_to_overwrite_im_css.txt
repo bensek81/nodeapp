@@ -1,0 +1,2 @@
+__code-examples__css__how_to_overwrite_im_css__?
+/* this is not a standard but if you need to then do this */ .example {   color: blue;   color: red !important;  /* the red color will show as it has the important thing afterwards*/ }

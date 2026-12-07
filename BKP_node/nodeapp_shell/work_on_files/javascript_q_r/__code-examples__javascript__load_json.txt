@@ -1,0 +1,7 @@
+__code-examples__javascript__load_json__?
+import json  with open('data.txt') as json_file:     data = json.load(json_file)
+# Python program to read  # json file        import json     # Opening JSON file  f = open('data.json',)     # returns JSON object as   # a dictionary  data = json.load(f)     # Iterating through the json  # list  for i in data['emp_details']:      print(i)     # Closing file  f.close()  
+import json  with open('jsonfile.json', 'r') as f: 	data = json.load(f)
+ import json  with open('path_to_file/person.json') as f:   data = json.load(f)
+&gt;&gt;&gt; import json &gt;&gt;&gt; data = {'item': 'Beer', 'cost':'&pound;4.00'} &gt;&gt;&gt; jstr = json.dumps(data, indent=4) &gt;&gt;&gt; print(jstr) {     &quot;item&quot;: &quot;Beer&quot;,     &quot;cost&quot;: &quot;\u00a34.00&quot; } 
+ import json  with open('path_to_file/person.json') as f:   data = json.load(f)  # Output: {'name': 'Bob', 'languages': ['English', 'Fench']} print(data) 

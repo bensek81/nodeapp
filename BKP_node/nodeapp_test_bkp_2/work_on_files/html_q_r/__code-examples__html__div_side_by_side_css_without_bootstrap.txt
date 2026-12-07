@@ -1,0 +1,2 @@
+__code-examples__html__div_side_by_side_css_without_bootstrap__?
+&lt;style&gt; .grid-container {     display: grid;     grid-template-columns: 1fr 1fr;     grid-gap: 20px; } &lt;/style&gt; &lt;div class=&quot;grid-container&quot;&gt;     &lt;div class=&quot;grid-child purple&quot;&gt;         Grid Column 1     &lt;/div&gt;     &lt;div class=&quot;grid-child green&quot;&gt;         Grid Column 2     &lt;/div&gt; &lt;/div&gt; 

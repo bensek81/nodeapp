@@ -1,0 +1,2 @@
+__code-examples__python__get_path_to_file_without_filename_python__?
+import os filepath = '/a/path/to/my/file.txt' os.path.dirname(filepath) # Yields '/a/path/to/my'

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_join_csv_files_in_python__?
+import os import glob import pandas as pd os.chdir(&quot;/mydir&quot;)  extension = 'csv' all_filenames = [i for i in glob.glob('*.{}'.format(extension))]  #combine all files in the list combined_csv = pd.concat([pd.read_csv(f) for f in all_filenames ]) #export to csv combined_csv.to_csv( &quot;combined_csv.csv&quot;, index=False, encoding='utf-8-sig')

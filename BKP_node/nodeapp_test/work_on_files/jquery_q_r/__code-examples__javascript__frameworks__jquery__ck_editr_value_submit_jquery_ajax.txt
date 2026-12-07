@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__ck_editr_value_submit_jquery_ajax__?
+for (instance in CKEDITOR.instances) {
+    CKEDITOR.instances[instance].updateElement();
+}

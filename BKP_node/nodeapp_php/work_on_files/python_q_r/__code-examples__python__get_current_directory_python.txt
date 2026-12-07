@@ -1,0 +1,7 @@
+__code-examples__python__get_current_directory_python__?
+import os  path = os.getcwd()  print(path) # /Users/mbp/Documents/my-project/python-snippets/notebook  print(type(path)) # &lt;class 'str'&gt; 
+import os  print(os.getcwd())
+import os os.path.abspath(os.getcwd())
+import os cwd = os.getcwd()
+import os cwd = os.getcwd() print(cwd)
+import os current_working_directory = os.getcwd() print(current_working_directory) # should print the cwd  &quot;&quot;&quot; Bonus: If you want to change cwd, without moving file, use the following method&quot;&quot;&quot; os.chdir(&quot;path/to/directory&quot;)

@@ -1,0 +1,2 @@
+__code-examples__cpp__first_missing_number_leetcode__?
+ int firstMissingPositive(vector&lt;int&gt;&amp; nums)      {         for(int i=0;i&lt;nums.size();i++)             while(nums[i]&gt;0 &amp;&amp; nums[i]&lt;=nums.size() &amp;&amp; nums[nums[i]-1]!=nums[i])                 swap(nums[i],nums[nums[i]-1]);                  for(int i=0;i&lt;nums.size();i++)             if(i+1!=nums[i])                 return i+1;                  return nums.size()+1;     }

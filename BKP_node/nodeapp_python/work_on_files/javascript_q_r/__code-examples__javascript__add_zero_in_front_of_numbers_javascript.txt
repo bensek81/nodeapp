@@ -1,0 +1,4 @@
+__code-examples__javascript__add_zero_in_front_of_numbers_javascript__?
+('0' + 11).slice(-2) // '11' ('0' + 4).slice(-2)  // '04'
+function checkTime(i) {     if (i&lt;10) {i = &quot;0&quot; + i};  // add zero in front of numbers &lt; 10     return i; }
+const str1 = '5'; console.log(str1.padStart(2, '0')); // expected output: &quot;05&quot;

@@ -1,0 +1,2 @@
+__code-examples__python__pandas_multiple_string_contains__?
+# credit to Stack Overflow user in the source link  &gt;&gt;&gt; df = pd.Series(['cat','hat','dog','fog','pet']) &gt;&gt;&gt; searchfor = ['og', 'at'] &gt;&gt;&gt; df[df.str.contains('|'.join(searchfor))]  0    cat 1    hat 2    dog 3    fog dtype: object

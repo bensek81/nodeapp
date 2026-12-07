@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__%60ForwardRef%28ListboxComponent%29%60%2C_expected_a_ReactNode._at_ListboxComponent__?
+change:
+
+ListboxComponent.propTypes = {
+  children: PropTypes.node,
+}
+
+to:
+
+ListboxComponent.propTypes = {
+  children: PropTypes.array,
+}__code-examples__javascript__frameworks__react__%60ForwardRef%28ListboxComponent%29%60%2C_expected_a_ReactNode._at_ListboxComponent__?
+change:
+
+ListboxComponent.propTypes = {
+  children: PropTypes.node,
+}
+
+to:
+
+ListboxComponent.propTypes = {
+  children: PropTypes.array,
+}

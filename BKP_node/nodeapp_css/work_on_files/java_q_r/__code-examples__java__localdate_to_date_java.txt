@@ -1,0 +1,7 @@
+__code-examples__java__localdate_to_date_java__?
+public static Calendar toCalendar(Date date){    Calendar cal = Calendar.getInstance();   cal.setTime(date);   return cal; }
+package com.mkyong.date;  import java.time.LocalDate;  public class JavaDateExample1 {      public static void main(String[] args) {          String date = &quot;2016-08-16&quot;;          //default, ISO_LOCAL_DATE         LocalDate localDate = LocalDate.parse(date);          System.out.println(localDate);      } } Copy
+// Localdate to Date Date.from(localdate.atStartOfDay(ZoneId.systemDefault()).toInstant())
+   DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;d/MM/yyyy&quot;);   String date = &quot;16/08/2016&quot;;    //convert String to LocalDate   LocalDate localDate = LocalDate.parse(date, formatter); 
+dateToConvert.toInstant()       .atZone(ZoneId.systemDefault())       .toLocalDate();
+public LocalDateTime convertToLocalDateTimeViaInstant(Date dateToConvert) {     return dateToConvert.toInstant()       .atZone(ZoneId.systemDefault())       .toLocalDateTime(); }

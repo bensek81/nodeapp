@@ -1,0 +1,2 @@
+__code-examples__html__how_to_use_an_html_div_by_name_in_jquery__?
+&lt;tr&gt;   &lt;td&gt;data1&lt;/td&gt;   &lt;td name=&quot;tcol1&quot; class=&quot;bold&quot;&gt; data2&lt;/td&gt; &lt;/tr&gt;   $('td[name=&quot;tcol1&quot;]')   // Matches exactly 'tcol1' $('td[name^=&quot;tcol&quot;]' )  // Matches those that begin with 'tcol' $('td[name$=&quot;tcol&quot;]' )  // Matches those that end with 'tcol' $('td[name*=&quot;tcol&quot;]' )  // Matches those that contain 'tcol'

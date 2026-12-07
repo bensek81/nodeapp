@@ -1,0 +1,2 @@
+__code-examples__python__timestamp_change_python__?
+import time timestamp = 1547281745 datetime = time.strftime('%A, %Y-%m-%d %H:%M:%S', time.localtime(timestamp)) print(datetime)

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax_endpoint__?
+$.ajax({
+  type:"GET/POST",
+  url: "target url",
+  data: "var1=" + data1,
+  success: function(msg){
+    $("#targethtml").html(msg)
+  },
+  error: function(errormsg){
+    console.log(errormsg)
+  }
+});

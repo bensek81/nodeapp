@@ -1,0 +1,7 @@
+__code-examples__python__python_list_comprehension_if_else__?
+# if/else [f(x) if condition(x) else '' for x in sequence]
+[statement if condition else statement for _ in iterable_object] #statement are without assignment
+l = [22, 13, 45, 50, 98, 69, 43, 44, 1] a = [x + 1 if x &gt;= 45 else x + 5 for x in l]
+[f(x) if condition else g(x) for x in sequence]
+[f(x) for x in sequence if condition]
+&gt;&gt;&gt; original_prices = [1.25, -9.45, 10.22, 3.78, -5.92, 1.16] &gt;&gt;&gt; prices = [i if i &gt; 0 else 0 for i in original_prices] &gt;&gt;&gt; prices [1.25, 0, 10.22, 3.78, 0, 1.16]

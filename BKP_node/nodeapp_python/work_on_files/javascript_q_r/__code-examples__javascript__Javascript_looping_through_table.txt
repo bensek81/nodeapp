@@ -1,0 +1,2 @@
+__code-examples__javascript__Javascript_looping_through_table__?
+var table = document.getElementById(&quot;myTable&quot;); for (let i in table.rows) {    let row = table.rows[i]    //iterate through rows    //rows would be accessed using the &quot;row&quot; variable assigned in the for loop    for (let j in row.cells) {      let col = row.cells[j]      //iterate through columns      //columns would be accessed using the &quot;col&quot; variable assigned in the for loop    }   }

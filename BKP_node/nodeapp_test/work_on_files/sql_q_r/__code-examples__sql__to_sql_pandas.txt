@@ -1,0 +1,4 @@
+__code-examples__sql__to_sql_pandas__?
+resultDf.to_sql('table_name', engine, schema=&quot;schema_name&quot;, if_exists=&quot;append&quot;, index=False)
+from sqlalchemy import create_engine engine = create_engine('sqlite://', echo=False) df.to_sql('users', con=engine) engine.execute(&quot;SELECT * FROM users&quot;).fetchall() 
+&gt;&gt;&gt; df.to_sql('users', con=engine) &gt;&gt;&gt; engine.execute(&quot;SELECT * FROM users&quot;).fetchall() [(0, 'User 1'), (1, 'User 2'), (2, 'User 3')] 

@@ -1,0 +1,2 @@
+__code-examples__css__how_to_write_if_condition_in_css__?
+$type: monster; p {   @if $type == ocean {     color: blue;   } @else if $type == matador {     color: red;   } @else if $type == monster {     color: green;   } @else {     color: black;   } }

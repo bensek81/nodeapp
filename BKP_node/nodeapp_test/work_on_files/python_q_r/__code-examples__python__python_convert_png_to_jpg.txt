@@ -1,0 +1,2 @@
+__code-examples__python__python_convert_png_to_jpg__?
+from PIL import Image  img = Image.open('image.png') rgb_img = img.convert('RGB') rgb_img.save('image.jpg')

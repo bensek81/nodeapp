@@ -1,0 +1,2 @@
+__code-examples__python__pd_combine_date_time__?
+If df.Date and df.Time are of type str: pd.to_datetime(df.Date + ' ' + df.Time)  If df.Date and df.Time are of type datetime.date and datetime.time respectively: pd.to_datetime(df.Date.astype(str) + ' ' + df.Time.astype(str))

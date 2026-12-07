@@ -1,0 +1,2 @@
+__code-examples__php__magento2_memory_limit__?
+php -dmemory_limit=5G bin/magento setup:di:compile OR php -dmemory_limit=5G bin/magento setup:upgrade OR php -dmemory_limit=5G bin/magento ANY:CUSTOM_COMMAAND

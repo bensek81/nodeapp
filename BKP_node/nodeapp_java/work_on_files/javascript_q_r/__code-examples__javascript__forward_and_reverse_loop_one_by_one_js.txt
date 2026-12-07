@@ -1,0 +1,2 @@
+__code-examples__javascript__forward_and_reverse_loop_one_by_one_js__?
+var arr = ['red', 'blue', 'black', 'green']; var currentIndex = 0;  var nextBtn = document.getElementById('nextBtn'); var prevBtn = document.getElementById('prevBtn');  nextBtn.addEventListener('click', nextItem);  prevBtn.addEventListener('click', prevItem);  function nextItem() {   if (currentIndex === (arr.length - 1)) {     return;   }      console.log(     arr[++currentIndex]   ); }  function prevItem() {   if (currentIndex === 0) {     return;   }      console.log(     arr[--currentIndex]   ); }

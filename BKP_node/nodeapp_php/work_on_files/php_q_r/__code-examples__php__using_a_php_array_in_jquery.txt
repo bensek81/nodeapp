@@ -1,0 +1,2 @@
+__code-examples__php__using_a_php_array_in_jquery__?
+&lt;?php 	// PHP Array   $names = array('John', 'Doe', 'Joe'); ?&gt;  &lt;script&gt;   // Convert the data to JSON format 	let users = &lt;?php echo json_encode($names); ?&gt;; 	alert(users[0]); // It output John &lt;/script&gt;

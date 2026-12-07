@@ -1,0 +1,2 @@
+__code-examples__html__square_button_html__?
+&lt;html&gt; &lt;head&gt;   &lt;style&gt;     /* This variable is just to show the you have to      put the same value for width and height, other wise     it won't be square. You don't actually need the var*/     :root { --size-1: 100px }   	.square { width: var(--size-1); height: var(--size-1);   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;button class=&quot;square&quot;&gt;&lt;/button&gt; &lt;/body&gt; &lt;/html&gt;

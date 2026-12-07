@@ -1,0 +1,4 @@
+__code-examples__python__remove_a_char_in_a_string_python__?
+s = 'abc12321cba'  print(s.replace('a', ''))  =&gt;s out:bc12321cb
+for char in line:     if char in &quot; ?.!/;:&quot;:         line.replace(char,'')
+a_string = a_string.replace(&quot;d&quot;, &quot;&quot;)

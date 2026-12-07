@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_write_a_class_in_c%2B%2B__?
+class Rectangle  { 	int width, height; public: 	void set_values (int,int);     int area() {return width*height;} };  void Rectangle::set_values (int x, int y) { 	width = x; 	height = y; }
+class Rectangle {     int width, height;   public:     void set_values (int,int);     int area (void); } rect;
+/*  Keyword &quot;this&quot; You can use keyword &quot;this&quot; to refer to this instance inside a class definition.  One of the main usage of keyword this is to resolve ambiguity between the names of  data member and function parameter. For example: */ class Circle { private:    double radius;                 // Member variable called &quot;radius&quot;    ...... public:    void setRadius(double radius) { // Function's argument also called &quot;radius&quot;       this-&gt;radius = radius;          // &quot;this.radius&quot; refers to this instance's member variable          // &quot;radius&quot; resolved to the function's argument.    }    ...... }
+MyClass* MyObject = new MyClass();

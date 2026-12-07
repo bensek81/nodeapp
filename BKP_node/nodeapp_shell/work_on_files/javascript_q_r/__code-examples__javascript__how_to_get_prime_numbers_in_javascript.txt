@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_prime_numbers_in_javascript__?
+function isPrime(num) {     for (let i = 2; i * i &lt;= num; i++)         if (num % i === 0)           return false;      return num &gt; 1; }

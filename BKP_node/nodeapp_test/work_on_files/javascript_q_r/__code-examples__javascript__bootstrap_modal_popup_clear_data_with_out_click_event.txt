@@ -1,0 +1,2 @@
+__code-examples__javascript__bootstrap_modal_popup_clear_data_with_out_click_event__?
+$('#yourModalName').on('hidden.bs.modal', function(event) {      $('#yourModalName').empty(); });

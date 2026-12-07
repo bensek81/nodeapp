@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__export_table_data_to_excel_in_jquery__?
+$( document ).ready(function() {
+	$(".export").click(function() {
+		var export_type = $(this).data('export-type');		
+		$('#data_table').tableExport({
+			type : export_type,			
+			escape : 'false',
+			ignoreColumn: []
+		});		
+	});
+});

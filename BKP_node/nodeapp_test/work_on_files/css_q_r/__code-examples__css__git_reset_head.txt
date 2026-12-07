@@ -1,0 +1,7 @@
+__code-examples__css__git_reset_head__?
+$ git reset --hard HEAD       (going back to HEAD)  $ git reset --hard HEAD^      (going back to the commit before HEAD) $ git reset --hard HEAD~1     (equivalent to &quot;^&quot;)  $ git reset --hard HEAD~2     (going back two commits before HEAD)
+git reset --soft HEAD^ //resets head by 1
+git reset --hard HEAD
+sudo git reset --hard Head
+# if you would like to move back the head by one position you could do: git reset HEAD~  # if you want to move multiple positions at once e.g 3 times back type:  git reset HEAD@{3}
+git reset --soft

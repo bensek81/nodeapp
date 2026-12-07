@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__how_to_authenticate_token_in_react_using_axios__?
+const api = `your api here`
+axios.get(api, { headers: {"Authorization" : `Bearer ${token}`} })
+        .then(res => {
+            console.log(res.data);
+        this.setState({
+            items: res.data,  /*set response data in items array*/
+            isLoaded : true,
+            redirectToReferrer: false
+        })__code-examples__javascript__frameworks__react__how_to_authenticate_token_in_react_using_axios__?
+const api = `your api here`
+axios.get(api, { headers: {"Authorization" : `Bearer ${token}`} })
+        .then(res => {
+            console.log(res.data);
+        this.setState({
+            items: res.data,  /*set response data in items array*/
+            isLoaded : true,
+            redirectToReferrer: false
+        })

@@ -1,0 +1,2 @@
+__code-examples__shell__remove_orphan_packages_arch_linux__?
+sudo pacman -R $(pacman -Qtdq)

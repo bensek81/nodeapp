@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__search_bar_in_react_js_material_ui__?
+import SearchBar from "material-ui-search-bar";// *snip* return (  <SearchBar    value={this.state.value}    onChange={(newValue) => this.setState({ value: newValue })}    onRequestSearch={() => doSomethingWith(this.state.value)}  />);

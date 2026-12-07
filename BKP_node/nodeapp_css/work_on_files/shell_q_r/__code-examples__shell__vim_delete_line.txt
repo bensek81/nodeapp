@@ -1,0 +1,4 @@
+__code-examples__shell__vim_delete_line__?
+# Basic syntax: dd  # Note, add a number in from of dd to delete that many lines, e.g.: 5dd # Delete the next 5 lines
+d dd // deletes a line
+:1,$d

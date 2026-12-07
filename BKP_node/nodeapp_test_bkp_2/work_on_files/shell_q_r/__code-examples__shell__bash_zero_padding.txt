@@ -1,0 +1,2 @@
+__code-examples__shell__bash_zero_padding__?
+for i in $(seq -f &quot;%05g&quot; 10 15) do   echo $i done 

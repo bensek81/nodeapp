@@ -1,0 +1,5 @@
+__code-examples__css__css_border_radius_top__?
+/* Radius is set for all 4 sides */ border-radius: 10px;  /* top-left-and-bottom-right | top-right-and-bottom-left */ border-radius: 10px 5%;  /* top-left | top-right-and-bottom-left | bottom-right */ border-radius: 2px 4px 2px;  /* top-left | top-right | bottom-right | bottom-left */ border-radius: 1px 0 3px 4px;  /* The syntax of the second radius allows one to four values */ /* first radius / radius */ border-radius: 10px / 20px; /* first radius =&gt; corner point to left or right side*/ /* second radius =&gt; corner point to top or bottom side*/ /* radius =&gt; corner point to both sides*/
+#rcorners {   border-radius: 25px; }
+#roundCornerID {     border-radius: 30%;     width: 200px;     height: 150px;    }
+.div { 	border-radius: 15px 50px 30px 5px; /*TL TR BR BL*/   	border-radius: 15px 50px 30px; /*TL TRBL BR*/   	border-radius: 15px 50px; /*TLBR TRBL*/   	border-radius: 15px; /*All corners*/ }

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_case_when_on_date__?
+SELECT   id,   CASE     WHEN date_activated &gt; '2011-11-23 18:30:00' THEN 'after'     WHEN date_activated &gt; '2010-01-20 00:00:00' THEN 'before'     ELSE 'not yet'   END AS date_note FROM table1; 

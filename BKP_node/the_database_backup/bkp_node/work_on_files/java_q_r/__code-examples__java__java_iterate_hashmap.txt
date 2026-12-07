@@ -1,0 +1,7 @@
+__code-examples__java__java_iterate_hashmap__?
+for (Map.Entry&lt;String, String&gt; entry : yourHashMap.entrySet()) { 	System.out.println(entry.getKey() + &quot; = &quot; + entry.getValue()); }
+for (Map.Entry&lt;String, String&gt; entry : yourHashMap.entrySet()) { 	System.out.println(entry.getKey() + &quot; = &quot; + entry.getValue()); }  map.forEach((k, v) -&gt; {     System.out.format(&quot;key: %s, value: %d%n&quot;, k, v); });
+Map&lt;String, String&gt; map = new HashMap&lt;&gt;();  for(Entry&lt;String, String&gt; entry:map.entrySet()) {   System.out.println(&quot;key: &quot;+entry.getKey()+&quot; value: &quot;+entry.getValue()); }
+for (Map.Entry&lt;String, Object&gt; entry : map.entrySet()) {     String key = entry.getKey();     Object value = entry.getValue();     // ... }
+public static void printMap(Map mp) {     Iterator it = mp.entrySet().iterator();     while (it.hasNext()) {         Map.Entry pair = (Map.Entry)it.next();         System.out.println(pair.getKey() + &quot; = &quot; + pair.getValue());         it.remove(); // avoids a ConcurrentModificationException     } }
+public static void printMap(Map mp) {     Iterator it = mp.entrySet().iterator();     while (it.hasNext()) {         Map.Entry pair = (Map.Entry)it.next();         System.out.println(pair.getKey() + &quot; = &quot; + pair.getValue());         it.remove(); // avoids a ConcurrentModificationException     } } 

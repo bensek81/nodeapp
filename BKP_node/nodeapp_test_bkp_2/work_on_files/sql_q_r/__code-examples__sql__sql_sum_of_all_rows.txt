@@ -1,0 +1,2 @@
+__code-examples__sql__sql_sum_of_all_rows__?
+SELECT SUM(amount) FROM orders; SELECT SUM(amount + bonus) FROM orders; SELECT client_id, SUM(amount) FROM orders GROUP BY client_id;

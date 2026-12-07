@@ -1,0 +1,2 @@
+__code-examples__javascript__injected_stylesheet_remove__?
+/* Answer to: &quot;injected stylesheet remove&quot; */  function loadCSS(file) {   var link = document.createElement(&quot;link&quot;);   link.href = chrome.extension.getURL(file + '.css');   link.id = file;   link.type = &quot;text/css&quot;;   link.rel = &quot;stylesheet&quot;;   document.getElementsByTagName(&quot;head&quot;)[0].appendChild(link); }  function unloadCSS(file) {   var cssNode = document.getElementById(file);   cssNode &amp;&amp; cssNode.parentNode.removeChild(cssNode); } 

@@ -1,0 +1,5 @@
+__code-examples__css__css_ul_to_center__?
+ul {   justify-content: center;   display: flex; }
+dropdwon-menu { 	left: 50%; 	transform: translateX(-50%); }
+&lt;ul class=&quot;text-center&quot; style=&quot;list-style-position: inside&quot;&gt;     &lt;li&gt;Born&lt;/li&gt; &lt;/ul&gt; 
+&lt;div id=&quot;menu-centered&quot;&gt;      &lt;ul&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My first item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My second item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My third item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My fourth item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My fifth item&lt;/a&gt;&lt;/li&gt;      &lt;/ul&gt; &lt;/div&gt;

@@ -1,0 +1,2 @@
+__code-examples__sql__group_by_mysql_and_concatenate_string__?
+mysql&gt; select Id,group_concat(Name SEPARATOR ',') as GroupConcatDemo from GroupConcatenateDemo &nbsp; &nbsp;-&gt; group by Id;

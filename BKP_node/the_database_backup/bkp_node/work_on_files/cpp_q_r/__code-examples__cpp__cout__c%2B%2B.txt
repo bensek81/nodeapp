@@ -1,0 +1,5 @@
+__code-examples__cpp__cout__c%2B%2B__?
+#include &lt;iostream&gt;  using namespace std;  int main() { 	int a,b; 	char str[] = &quot;Hello Programmers&quot;; 	 	/* Single insertion operator */ 	cout &lt;&lt; &quot;Enter 2 numbers - &quot;; 	cin &gt;&gt; a &gt;&gt; b; 	cout &lt;&lt; str; 	cout &lt;&lt; endl; 	 	/* Multiple insertion operator */ 	cout &lt;&lt; &quot;Value of a is &quot; &lt;&lt; a &lt;&lt; endl &lt;&lt; &quot;Value of b is &quot; &lt;&lt; b; 	 	return 0; }
+#include &lt;iostream&gt; using std::cout; int main() {    	cout&lt;&lt;&quot;Hello world&quot;;     return 0; }
+std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; //Or you can do std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt;; //Only in some scenarios 
+// It prints output on the screen std::cout &lt;&lt; &quot;C++ Programming&quot; &lt;&lt; endl;

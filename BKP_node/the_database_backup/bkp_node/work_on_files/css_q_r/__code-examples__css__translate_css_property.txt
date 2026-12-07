@@ -1,0 +1,4 @@
+__code-examples__css__translate_css_property__?
+div {   width: 80px;   height: 80px;   background-color: skyblue; }  .rotated {   transform: rotate(45deg); /* Equal to rotateZ(45deg) */   background-color: pink; } 
+/* Single &lt;length-percentage&gt; values */ transform: translate(200px); transform: translate(50%);  /* Double &lt;length-percentage&gt; values */ transform: translate(100px, 200px); transform: translate(100px, 50%); transform: translate(30%, 200px); transform: translate(30%, 50%); transform: translate(90%, 90%);  
+div {   width: 60px;   height: 60px;   background-color: skyblue; }  .moved {   transform: translate(50px, 10px);   background-color: pink; } 

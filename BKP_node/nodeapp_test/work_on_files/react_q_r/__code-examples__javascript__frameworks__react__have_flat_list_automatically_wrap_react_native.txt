@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__have_flat_list_automatically_wrap_react_native__?
+<FlatList
+    contentContainerStyle={{flexDirection : "row", flexWrap : "wrap"}} 
+    data={this.state.dataSource} renderItem={({item}) =>
+        <Button>
+            <Text>{item.key}</Text>
+        </Button>
+    }
+/>

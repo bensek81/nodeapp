@@ -1,0 +1,23 @@
+1451
+
+Fri Oct 15 2021 11:22:21 GMT+0100 (GMT+01:00)
+
+ python demo mysql select fetchone
+
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host = "localhost",
+    user = "myusername",
+    password = "mypassword",
+    database = "mydatabase"
+)
+
+mycursor = mydb.cursor()
+
+mycursor.execute("SELECT * FROM customers")
+
+myresult = mycursor.fetchone()
+
+print(myresult)
+

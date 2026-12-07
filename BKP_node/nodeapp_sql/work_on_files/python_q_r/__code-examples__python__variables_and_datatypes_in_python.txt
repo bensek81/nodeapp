@@ -1,0 +1,5 @@
+__code-examples__python__variables_and_datatypes_in_python__?
+# you can use the function type() which will returns the type of the variable A = &quot;Hello world !&quot; # here are some uses of it &gt;&gt;&gt; type(A) &lt;class 'str'&gt; &gt;&gt;&gt; type(A) is int False &gt;&gt;&gt; type(A) is str True
+# Pyhton data types  # Integer age = 18  # Float (AKA Floating point number) current_balance = 51.28  # Boolean is_tall = False # can be set to either True or False  # String message = &quot;Have a nice day&quot;  # List my_list = [&quot;apples&quot;, 5, 7.3]  # Dictionary my_dictionary = {'amount': 75}  # Tuple coordinates = (40, 74) # can NOT be changed later  # Set my_set = {5, 6, 3}
+# Float average_tutorial_rating = 4.01 # Integer age = 20 # Boolean tutorials_are_good = True # True or False # arrays/lists numbers = [1, 2, 3]
+Text Type:	str Numeric Types:	int, float, complex Sequence Types:	list, tuple, range Mapping Type:	dict Set Types:	set, frozenset Boolean Type:	bool Binary Types:	bytes, bytearray, memoryview 

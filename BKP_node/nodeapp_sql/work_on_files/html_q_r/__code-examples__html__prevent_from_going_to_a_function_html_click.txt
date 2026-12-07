@@ -1,0 +1,2 @@
+__code-examples__html__prevent_from_going_to_a_function_html_click__?
+$(&quot;#clickable a&quot;).click(function(e) {    // Do something    e.stopPropagation(); });

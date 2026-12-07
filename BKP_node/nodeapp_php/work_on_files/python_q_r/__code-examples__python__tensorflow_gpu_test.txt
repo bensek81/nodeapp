@@ -1,0 +1,5 @@
+__code-examples__python__tensorflow_gpu_test__?
+# As it's written in Tensorflow documentatoin:   import tensorflow as tf print(&quot;Num GPUs Available: &quot;, len(tf.config.experimental.list_physical_devices('GPU')))
+tf.config.list_physical_devices('GPU')
+tf.test.is_gpu_available(   cuda_only=False, min_cuda_compute_capability=None )
+# For tensorflow 2: print(&quot;Num GPUs Available: &quot;, len(tf.config.list_physical_devices('GPU')))  # For tensorflow 1: sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))

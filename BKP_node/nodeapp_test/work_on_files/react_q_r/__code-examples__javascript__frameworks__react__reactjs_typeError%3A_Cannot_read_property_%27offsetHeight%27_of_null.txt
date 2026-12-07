@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__reactjs_typeError%3A_Cannot_read_property_%27offsetHeight%27_of_null__?
+  handleResize = () => {
+    let highestSlide = 0;
+
+    this.refArray.forEach(ref => {
+      if (ref.current && highestSlide < ref.current.offsetHeight) {
+        highestSlide = ref.current.offsetHeight;
+      }
+    });
+  };

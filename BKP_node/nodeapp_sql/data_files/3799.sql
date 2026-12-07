@@ -1,0 +1,9 @@
+3799
+
+Tue Oct 12 2021 11:00:02 GMT+0100 (GMT+01:00)
+
+ sql connection string in .net core
+
+{ "ConnectionStrings": { "BloggingDatabase": "Server=(localdb)\\mssqllocaldb;Database=EFGetStarted.ConsoleApp.NewDb;Trusted_Connection=True;" },
+}
+

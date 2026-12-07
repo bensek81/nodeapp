@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_install_vlc_in_fedora__?
+su - dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm dnf install vlc dnf install python-vlc (optional) 
+    $&gt; su -     #&gt; dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm     #&gt; dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm     #&gt; dnf install vlc     #&gt; dnf install python-vlc (optional) 

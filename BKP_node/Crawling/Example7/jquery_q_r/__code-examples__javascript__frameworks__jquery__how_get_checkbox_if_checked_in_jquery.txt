@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__how_get_checkbox_if_checked_in_jquery__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__how_get_checkbox_if_checked_in_jquery__?
+$("checkbox").is(":checked")__code-examples__javascript__frameworks__jquery__how_get_checkbox_if_checked_in_jquery__?
+if($("#rule").is(":checked")){
+    $("#form").submit();
+ }__code-examples__javascript__frameworks__jquery__how_get_checkbox_if_checked_in_jquery__?
+$('#' + id).is(":checked")

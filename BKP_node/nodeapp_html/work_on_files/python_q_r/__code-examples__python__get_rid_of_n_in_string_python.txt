@@ -1,0 +1,4 @@
+__code-examples__python__get_rid_of_n_in_string_python__?
+line = line.strip('\n') line = line.strip('\t')
+a_string = a_string.rstrip(&quot;\n&quot;)
+mylist = [] # Assuming that you have loaded data into a lines variable.  for line in lines:     mylist.append(line.strip().split('\t')

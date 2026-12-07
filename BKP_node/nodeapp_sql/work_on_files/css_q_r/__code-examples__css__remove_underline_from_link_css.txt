@@ -1,0 +1,7 @@
+__code-examples__css__remove_underline_from_link_css__?
+ a, a:hover, a:focus, a:active {      text-decoration: none;      color: inherit;  }
+ a, a:hover, a:focus, a:active {       text-decoration: none;       color: inherit;  }
+&lt;a style=&quot;text-decoration: none;&quot;&gt;&lt;/a&gt;
+a {   background-color: red;   color: white;   padding: 1em 1.5em;   text-decoration: none;   text-transform: uppercase; }
+&lt;a style=&quot;text-decoration:none&quot; href=&quot;http://Example.Microsoft.Com&quot;&gt;nonunderlinedhyperlink&lt;/a&gt;
+&lt;!-- HTML code to remove underline  	from anchor tag --&gt; &lt;!DOCTYPE html&gt; &lt;html&gt;    &lt;head&gt;       &lt;title&gt;text-decoration property&lt;/title&gt;        &lt;!-- text-decoration property to remove           underline from anchor tag --&gt;       &lt;style&gt;          a:link {             text-decoration: underline;          }          a:hover {             text-decoration: none;          }       &lt;/style&gt;    &lt;/head&gt;     &lt;body style=&quot;text-align: center&quot;&gt;       &lt;a id=&quot;GFG&quot; href=&quot;#&quot;&gt; Hello Programmers! &lt;/a&gt;    &lt;/body&gt; &lt;/html&gt;

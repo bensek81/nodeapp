@@ -1,0 +1,2 @@
+__code-examples__java__Plugin_with_id_%27com.android.application%27_not_found.__?
+// Top-level build file where you can add configuration options common to all sub-projects/modules. buildscript {     repositories {         mavenCentral()     }     dependencies {         classpath 'com.android.tools.build:gradle:0.xx.y'     } }  allprojects {     repositories {         mavenCentral()     } } 

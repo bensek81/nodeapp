@@ -1,0 +1,7 @@
+__code-examples__css__ssh_into_docker_container__?
+docker exec -it &lt;mycontainer&gt; bash docker exec -it &lt;mycontainer&gt; sh ##for alpine
+docker exec -it [container-id] bash
+docker exec -it &lt;container name&gt; /bin/bash
+docker exec -it nginx /bin/bash
+sudo docker exec &ndash;it nginx-test /bin/bash
+docker exec --user root -it &lt;container name&gt; /bin/bash  docker exec &lt;container name&gt; bash -c  printenv

@@ -1,0 +1,3 @@
+__code-examples__sql__select_current_timestamp_-_interval_%273_days%27%3B__?
+--yesterday SELECT NOW() - INTERVAL '1 DAY';  --Unrelated to the question, but PostgreSQL also supports some shortcuts: SELECT 'yesterday'::TIMESTAMP, 'tomorrow'::TIMESTAMP, 'allballs'::TIME;
+SELECT current_timestamp - interval &quot;3 days&quot;; -- 2020-06-24 08:25:31.759993 America/Los_Angeles 

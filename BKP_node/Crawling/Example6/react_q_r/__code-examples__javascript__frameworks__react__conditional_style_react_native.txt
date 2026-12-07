@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__conditional_style_react_native__?
+<TextInput
+    style={[styles.text, touched && invalid ? styles.textinvalid : styles.textvalid]}
+</TextInput>

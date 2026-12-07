@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__Appending_the_option_element_using_jquery_each_function__?
+//add option to select with jQuery
+$('#selectID').append($('<option>', {
+    value: 1,
+    text: 'Option Text'
+}));__code-examples__javascript__frameworks__jquery__Appending_the_option_element_using_jquery_each_function__?
+Here , object contains the list of values
+
+$.each(obj , function (key, value) {
+                                $('#GroupName').append($('<option>',
+                                    {
+                                    value: value.id,
+                                    text: value.Group_Name
+                                }));

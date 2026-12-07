@@ -1,0 +1,2 @@
+__code-examples__java__compare_arrays_java__?
+import java.util.Arrays;  class Test  {      public static void main (String[] args)       {          // inarr1 and inarr2 have same values          int inarr1[] = {1, 2, 3};          int inarr2[] = {1, 2, 3};             Object[] arr1 = {inarr1};  // arr1 contains only one element          Object[] arr2 = {inarr2};  // arr2 also contains only one element          if (Arrays.equals(arr1, arr2))              System.out.println(&quot;Same&quot;);          else             System.out.println(&quot;Not same&quot;);      }  } 

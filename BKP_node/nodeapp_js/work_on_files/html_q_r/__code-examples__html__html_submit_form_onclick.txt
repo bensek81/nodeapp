@@ -1,0 +1,2 @@
+__code-examples__html__html_submit_form_onclick__?
+var form = document.getElementById(&quot;form-id&quot;);  document.getElementById(&quot;your-id&quot;).addEventListener(&quot;click&quot;, function () {   form.submit(); });

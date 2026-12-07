@@ -1,0 +1,7 @@
+__code-examples__shell__install_jquery__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;http://code.jquery.com/jquery-latest.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://code.jquery.com/jquery-3.5.1.min.js&quot;&gt;&lt;/script&gt;
+You have quite a few options  You can get the whole source Uncompressed dev: https://code.jquery.com/jquery-3.4.1.js Compressed production: https://code.jquery.com/jquery-3.4.1.min.js You the simply save the code into a Javascript file and include it in the usual way &lt;script type=&quot;text/javascript&quot; src=&quot;jquery.js&quot;&gt;&lt;/script&gt;  Or point to a CDN, such as Google's &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js&quot;&gt;&lt;/script&gt;  You can get it using NPM, Yarn or Bower npm install jquery yarn add jquery bower install jquery  You can even get the latest builds from GitHub git clone git://github.com/jquery/jquery.git
+npm&nbsp;install&nbsp;jquery
+&lt;!-- USE THIS ON YOUR CODE: --&gt; &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js&quot;&gt;&lt;/script&gt;
+&lt;html&gt;   &lt;head&gt;     &lt;meta charset=&quot;utf-8&quot; /&gt;     &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot; /&gt;     &lt;title&gt;jQuery&lt;/title&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js&quot;&gt;&lt;/script&gt;     &lt;script&gt;       //jQuery code     &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt;

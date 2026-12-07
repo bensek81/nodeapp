@@ -1,0 +1,6 @@
+trypython.asp?filename=demo_set_update__?
+thisset = {"apple", "banana", "cherry"}
+
+thisset.update(["orange", "mango", "grapes"])
+
+print(thisset)

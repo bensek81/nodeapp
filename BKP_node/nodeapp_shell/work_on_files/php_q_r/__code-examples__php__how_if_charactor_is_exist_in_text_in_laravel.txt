@@ -1,0 +1,2 @@
+__code-examples__php__how_if_charactor_is_exist_in_text_in_laravel__?
+ $str_contains = $request-&gt;birthDay; if(str_contains($request-&gt;birthDay , '-')){   return 'this text contains &quot;-&quot; charactors'; }elseif(str_contains($request-&gt;birthDay , '/')){   return 'this text contains &quot;/&quot; charactors'; }

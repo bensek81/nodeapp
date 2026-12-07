@@ -1,0 +1,2 @@
+__code-examples__sql__sql_random_sampling_per_group__?
+with randomly_sorted_users as (      select         user_id,         signup_date,         row_number() over(partition by date_trunc('year', signup_date)                             order by random()) as random_sort     from         user_table  ) select     user_id,     signup_date from     randomly_sorted_users where     random_sort &lt;= 5

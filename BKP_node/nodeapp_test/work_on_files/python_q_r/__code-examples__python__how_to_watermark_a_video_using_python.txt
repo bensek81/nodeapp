@@ -1,0 +1,2 @@
+__code-examples__python__how_to_watermark_a_video_using_python__?
+ffmpeg -i input.mp4 -i watermark.png -filter_complex &quot;overlay=1500:1000&quot; output.mp4

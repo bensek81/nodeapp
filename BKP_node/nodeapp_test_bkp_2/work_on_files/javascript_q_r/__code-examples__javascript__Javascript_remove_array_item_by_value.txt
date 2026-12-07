@@ -1,0 +1,4 @@
+__code-examples__javascript__Javascript_remove_array_item_by_value__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;car&quot;,&quot;green&quot;];  var carIndex = colors.indexOf(&quot;car&quot;);//get  &quot;car&quot; index  //remove car from the colors array  colors.splice(carIndex, 1); // colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]
+var arr = ['bill', 'is', 'not', 'lame'];  arr.splice(output_items.indexOf('not'), 1);  console.log(arr) //returns ['bill', 'is', 'lame']
+var index = array.indexOf(item); if (index !== -1) {   array.splice(index, 1); } 

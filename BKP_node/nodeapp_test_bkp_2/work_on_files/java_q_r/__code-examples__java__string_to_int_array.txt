@@ -1,0 +1,6 @@
+__code-examples__java__string_to_int_array__?
+// CONVERT ARRAY STRING TO ARRAY NUMBER const arrStr = [&quot;1&quot;, &quot;3&quot;, &quot;5&quot;, &quot;9&quot;]; const nuevo = arrStr.map((i) =&gt; Number(i)); console.log(nuevo); // [1,3,5,9];
+import java.util.Arrays; public class StringToIntegerArray {    public static void main(String args[]) {       String [] str = {&quot;123&quot;, &quot;345&quot;, &quot;437&quot;, &quot;894&quot;};       int size = str.length;       int [] arr = new int [size];       for(int i=0; i&lt;size; i++) {          arr[i] = Integer.parseInt(str[i]);       }       System.out.println(Arrays.toString(arr));    } }
+char c = '2'; int asInt = c - '0'; //asInt = 2 
+String s = &quot;1234&quot;; int[] intArray = new int[s.length()];  for (int i = 0; i &lt; s.length(); i++) { 	intArray[i] = Character.digit(s.charAt(i), 10); }  
+int i, k = 0; for (i = 0; i &lt; n; i++)     k = 10 * k + a[i];

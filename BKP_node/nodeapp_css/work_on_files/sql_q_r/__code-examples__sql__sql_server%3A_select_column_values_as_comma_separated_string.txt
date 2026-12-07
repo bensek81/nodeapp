@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server%3A_select_column_values_as_comma_separated_string__?
+ DECLARE @SQL AS VARCHAR(8000) SELECT @SQL = ISNULL(@SQL+',','') + ColumnName FROM TableName SELECT @SQL

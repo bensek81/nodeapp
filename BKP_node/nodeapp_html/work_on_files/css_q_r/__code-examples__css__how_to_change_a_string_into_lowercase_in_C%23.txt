@@ -1,0 +1,2 @@
+__code-examples__css__how_to_change_a_string_into_lowercase_in_C%23__?
+/* Take an Input */ string str = Console.ReadLine();  /* Convert to Lower and store it in a itself That means update the str variable and store it in itself. */ str = str.ToLower();  /* Print it. */ Console.WriteLine(str);  /* Input:- Hello World */ /* Output:- hello world */

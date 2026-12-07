@@ -1,0 +1,4 @@
+__code-examples__sql__sql_order_by_alphabetical__?
+SELECT id,&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;first_name, &nbsp;&nbsp;&nbsp;&nbsp;last_name,  &nbsp;&nbsp;FROM customer &nbsp;&nbsp;ORDER BY last_name ASC; 
+SELECT * FROM table_name ORDER BY col1 ASC;				-- ASCending is default SELECT * FROM table_name ORDER BY col1 DESC;			-- DESCending SELECT * FROM table_name ORDER BY col1 DESC, col2;		-- col1 DESC then col2 ASC
+ORDER BY: is for sorting result either in descending or ascending order.

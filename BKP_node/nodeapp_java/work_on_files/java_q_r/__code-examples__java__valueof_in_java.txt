@@ -1,0 +1,2 @@
+__code-examples__java__valueof_in_java__?
+/*   The java string valueOf() method converts different types of    values into string. By the help of string valueOf() method,    you can convert int to string, long to string, boolean to string,    character to string, float to string, double to string, object to string    and char array to string. */ public static String valueOf(Object obj) {   	return (obj == null) ? &quot;null&quot; : obj.toString();   }   // you can see more here:  // https://www.javatpoint.com/java-string-valueof

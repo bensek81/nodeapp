@@ -1,0 +1,2 @@
+__code-examples__java__play_mp3_android_java__?
+MediaPlayer mediaPlayer; //In the onCreate Method mediaPlayer = MediaPlayer.create(this, R.raw.alarmclockbuzzer); //Sound file goes in &quot;raw&quot; folder in &quot;res&quot; folder mediaPlayer.start(); //plays the mp3 sound (doesn't need to be in oncreate)

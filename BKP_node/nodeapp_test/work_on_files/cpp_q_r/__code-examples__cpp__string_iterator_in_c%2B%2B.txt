@@ -1,0 +1,4 @@
+__code-examples__cpp__string_iterator_in_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; main() {    string my_str = &quot;Hello World&quot;;    for(int i = 0; i&lt;my_str.length(); i++) {       cout &lt;&lt; my_str.at(i) &lt;&lt; endl; //get character at position i    } }
+std::string s(&quot;Hello world&quot;);  for (char &amp; c : s) {     std::cout &lt;&lt; &quot;One character: &quot; &lt;&lt; c &lt;&lt; &quot;\n&quot;;     c = '*'; } 
+// string::begin/end #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;Test string&quot;);   for ( std::string::iterator it=str.begin(); it!=str.end(); ++it)     std::cout &lt;&lt; *it &lt;&lt; endl;   std::cout &lt;&lt; '\n';    return 0; }

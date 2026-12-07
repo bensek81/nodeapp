@@ -1,0 +1,4 @@
+__code-examples__javascript__CocoaPods_could_not_find_compatible_versions_for_pod_%22ReactCommon%2Fjscallinvoker%22__?
+// replace   pod 'ReactCommon/jscallinvoker', :path =&gt; &quot;../node_modules/react-native/ReactCommon&quot;  //with  pod 'ReactCommon/callinvoker', :path =&gt; &quot;../node_modules/react-native/ReactCommon&quot; 
+#go to /ios and open  podfile   the top of file   platform :ios, '14.4.2'  '14.4.2' is the lastest verison 
+install pod again

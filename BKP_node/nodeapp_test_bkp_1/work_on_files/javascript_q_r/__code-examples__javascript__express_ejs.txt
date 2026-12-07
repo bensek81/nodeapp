@@ -1,0 +1,5 @@
+__code-examples__javascript__express_ejs__?
+let express = require('express'); let app = express();  app.set('view engine', 'ejs');  app.get('/', (req, res) =&gt; {   res.render('index', {foo: 'FOO'}); });  app.listen(4000, () =&gt; console.log('Example app listening on port 4000!'));
+ &lt;%- include('./partials/nav.ejs') %&gt;
+&lt;%- include('partials/messages'); %&gt;
+npm install ejs	//install ejs in cmd

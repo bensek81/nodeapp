@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__create_loop_to_specific_length_react__?
+import React, { Component } from "react";
+import Select from "./Select";
+import _ from "lodash";
+
+export default class App extends Component {
+  render() {
+    return (
+      <div className="container">
+        <ol>
+          {_.times(3, (i) => (
+            <li key={i}>repeated 3 times</li>
+          ))}
+        </ol>
+      </div>
+    );
+  }
+}

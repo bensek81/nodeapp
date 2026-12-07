@@ -1,0 +1,2 @@
+__code-examples__html__%5B%28ngModel%29%5D_in_a_select__?
+&lt;select name=&quot;miselect&quot; [(ngModel)]=&quot;seleccionados&quot; multiple=&quot;multiple&quot;&gt;     &lt;option [value]=&quot;item&quot; *ngFor=&quot;let item of lista&quot;&gt;{{item}}&lt;/option&gt; &lt;/select&gt;

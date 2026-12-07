@@ -1,0 +1,3 @@
+__code-examples__html__jqury_get_selected_option__?
+ &lt;select id=&quot;myselect&quot;&gt;     &lt;option value=&quot;1&quot;&gt;Mr&lt;/option&gt;     &lt;option value=&quot;2&quot;&gt;Mrs&lt;/option&gt;     &lt;option value=&quot;3&quot;&gt;Ms&lt;/option&gt;     &lt;option value=&quot;4&quot;&gt;Dr&lt;/option&gt;     &lt;option value=&quot;5&quot;&gt;Prof&lt;/option&gt; &lt;/select&gt;  &lt;script&gt; $( &quot;#myselect option:selected&quot; ).val(); &lt;/script&gt;
+var selectedOptionText = $('#mySelectID').find(&quot;:selected&quot;).text();//selected option text var selectedOptionVal = $('#mySelectID').find(&quot;:selected&quot;).val();//selected option value

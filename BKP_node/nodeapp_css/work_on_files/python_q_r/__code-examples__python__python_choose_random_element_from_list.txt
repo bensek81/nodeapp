@@ -1,0 +1,7 @@
+__code-examples__python__python_choose_random_element_from_list__?
+import random  #1.A single element random.choice(list)  #2.Multiple elements with replacement random.choices(list, k = 4)  #3.Multiple elements without replacement random.sample(list, 4)
+import random  list = [&quot;Item 1&quot;, &quot;Item 2&quot;, &quot;Item 3&quot;]			# List item = random.choice(list)						# Chooses from list print(item)					# Prints choice  # From stackoverflow # Tried and tested method
+import random  foo = ['a', 'b', 'c', 'd', 'e'] print(random.choice(foo))
+random.choice(name of list)
+import random #dictionary x_dict = {30:60, 20:40,10:20} key = random.choice(list(x_dict)) print (key)#if you want it to print 30, 20, or 10 print (x_dict[key])#if you want it to print 60, 40, or 20 print (key,&quot;-&quot;, x_dict[key])# if you want to print 30 - 60, 20-40,or 10-20
+import random  # with replacement = same item CAN be chosen more than once. # without replacement = same item CANNOT be chosen more then once.  # Randomly select 2 elements from list without replacement and return a list random.sample(list_name, 2)  # Randomly select 3 elements from list with replacement and return a list random.choices(set_name, k=3)  # Returns 1 random element from list random.choice(list_name)

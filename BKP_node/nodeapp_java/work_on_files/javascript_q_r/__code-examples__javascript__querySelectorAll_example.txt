@@ -1,0 +1,7 @@
+__code-examples__javascript__querySelectorAll_example__?
+const allSpanElements = document.querySelectorAll('span');  allSpanElements.forEach((spanElement) =&gt; {   	// Here comes the Code that should be executed on every Element, e.g. 	spanElement.innerHTML = &quot;This Content will appear on every span Element now&quot;; });
+// Obtain a NodeList of all of the &lt;p&gt; elements in the document const matches = document.querySelectorAll(&quot;p&quot;);
+var container = document.querySelector(&quot;#test&quot;); var matches = container.querySelectorAll(&quot;div.highlighted &gt; p&quot;);
+/*The querySelector() method returns the first element that matches a specified  CSS selector(s) in the document. Note: The querySelector() method only returns  the first element that matches the specified selectors. To return all the  matches, use the querySelectorAll() method instead.*/  // for example   //for class document.querySelector(&quot;.ClassName&quot;)  // for id  document.querySelector(&quot;#ID&quot;)  // etc.
+var test = document.querySelectorAll('input[value][type=&quot;checkbox&quot;]:not([value=&quot;&quot;])');
+var elements = document.getElementsByTagName(&quot;*&quot;);

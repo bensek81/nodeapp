@@ -1,0 +1,3 @@
+__code-examples__java__how_to_add_to_an_arraylist_java__?
+import java.util.ArrayList; public class Details {     public static void main(String[] args) {          //ArrayList&lt;String&gt; Declaration         ArrayList&lt;String&gt; al= new ArrayList&lt;String&gt;();         //add method for String ArrayList         al.add(&quot;Ram&quot;);         al.add(&quot;Shyam&quot;);         al.add(&quot;CPS&quot;);         al.add(&quot;John&quot;);         al.add(&quot;Steve&quot;);         System.out.println(&quot;Elements of ArrayList of String Type: &quot;+al);
+public void add(int index, E element)	// no return value

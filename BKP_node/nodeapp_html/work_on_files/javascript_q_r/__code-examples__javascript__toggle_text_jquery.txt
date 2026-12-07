@@ -1,0 +1,4 @@
+__code-examples__javascript__toggle_text_jquery__?
+$(&quot;button&quot;).click(function(){   $(this).text($(this).text() == 'Show' ? 'Close' : 'Show'); });
+$(function(){    $(&quot;.pushme&quot;).click(function () {       $(this).text(function(i, text){           return text === &quot;PUSH ME&quot; ? &quot;DON'T PUSH ME&quot; : &quot;PUSH ME&quot;;       })    }); })
+    $(&quot;.email-slide&quot;).click(function(){     $(&quot;#panel&quot;).slideToggle(&quot;slow&quot;);     $(this)     .text(&quot;Close&quot;)     .toggleClass(&quot;active&quot;); });

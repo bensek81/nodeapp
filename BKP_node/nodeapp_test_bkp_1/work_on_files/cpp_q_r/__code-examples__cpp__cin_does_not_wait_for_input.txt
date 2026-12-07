@@ -1,0 +1,2 @@
+__code-examples__cpp__cin_does_not_wait_for_input__?
+/* cin stops taking input on whitespace encounter * so if you pass &quot;Prakhar Patel&quot; into cin&gt;&gt;name; * only &quot;Prakhar&quot; will be stored into name. * &quot;Patel&quot; will stay in stream and will come into next cin statement. */  getline(cin,fullname,'\n'); //use this to capture input stream till \n

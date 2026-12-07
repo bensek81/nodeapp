@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__react_check_internet_connection__?
+// Trigger sth, when Connection comes back | Connection gets lost
+function poopityScoop(){
+	window.ononline = (event) => {
+    	console.log("Back Online")
+	};
+  
+	window.onoffline = (event) => {
+   		console.log("Connection Lost")
+	};
+}__code-examples__javascript__frameworks__react__react_check_internet_connection__?
+// check the current Connection State
+   console.log(navigator.onLine)
+
+// true - When internet connection is detected.
+// false - When internet connection is not detected.

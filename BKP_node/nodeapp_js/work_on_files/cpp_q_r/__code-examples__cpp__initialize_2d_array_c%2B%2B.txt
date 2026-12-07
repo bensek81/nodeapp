@@ -1,0 +1,7 @@
+__code-examples__cpp__initialize_2d_array_c%2B%2B__?
+int nums[2][3]  =  { {16, 18, 20}, {25, 26, 27} };
+int** arr = new int*[10]; // Number of Students int i=0, j; for (i; i&lt;10; i++)  	arr[i] = new int[5]; // Number of Courses /*In line[1], you're creating an array which can store the addresses   of 10 arrays. In line[4], you're allocating memories for the    array addresses you've stored in the array 'arr'. So it comes out    to be a 10 x 5 array. */
+// Initializing 2D vector &quot;vect&quot; with  // values  vector&lt;vector&lt;int&gt; &gt; vect{ { 1, 2, 3 },                             { 4, 5, 6 },                             { 7, 8, 9 } }; 
+int main() {     int arr[2][5] =     {         {1,8,12,20,25},         {5,9,13,24,26}     }; } 
+void printMatrix(array&lt;array&lt;int, COLS&gt;, ROWS&gt; matrix){ for (auto row : matrix){ //auto infers that row is of type array&lt;int, COLS&gt; for (auto element : row){ cout &lt;&lt; element &lt;&lt; ' '; } cout &lt;&lt; endl; }
+#include &lt;array&gt; 2 #include &lt;iostream&gt; 3 4 using namespace std; 5 6 //remember const! 7 const int ROWS = 2; 8 const int COLS = 3;   int main(){  array&lt;array&lt;int, COLS&gt;, ROWS&gt; matrix = {  1, 2, 3,  4, 5, 6  };         return 0; }

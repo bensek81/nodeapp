@@ -1,0 +1,2 @@
+__code-examples__php__get_image_size_php__?
+$image_size = $_FILES[&quot;inputfilename&quot;][&quot;size&quot;]; /*Not From Form*/ $img_size = getimagesize(&quot;imagepath&quot;); // returns an array that is filled with info print_r($img_size); 

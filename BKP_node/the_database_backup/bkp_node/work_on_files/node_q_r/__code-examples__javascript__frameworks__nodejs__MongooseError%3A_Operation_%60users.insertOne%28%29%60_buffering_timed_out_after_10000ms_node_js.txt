@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__MongooseError%3A_Operation_%60users.insertOne%28%29%60_buffering_timed_out_after_10000ms_node_js__?
+npm i -E config@3.3.1
+or
+
+yarn add -E config@3.3.1mongoose 
+ .connect(process.env.MONGO_PROD_URI, {
+        useNewUrlParser: true,
+        useUnifiedTopology: true,
+        useCreateIndex: true,   })   
+ .then(() => console.log("Database connected!"))
+ .catch(err => console.log(err));

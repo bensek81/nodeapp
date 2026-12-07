@@ -1,0 +1,2 @@
+__code-examples__java__jtable_get_get_row__?
+public String[] getRowAt(int row) {      String[] result = new String[colNumber];       for (int i = 0; i &lt; colNumber; i++) {          result[i] = table.getModel().getValueAt(row, col);      }       return result; }

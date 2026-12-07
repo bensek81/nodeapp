@@ -1,0 +1,2 @@
+__code-examples__sql__add_current_timestamp_in_mysql__?
+INSERT INTO servers (server_name, online_status, exchange, disk_space, network_shares,date_time) VALUES('m1','ONLINE','ONLINE','100GB','ONLINE',now() )  #Replace date_time with the column name you want to use to insert the time.

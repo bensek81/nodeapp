@@ -1,0 +1,6 @@
+__code-examples__shell__restart_ubuntu_server__?
+Try using the following command to safely reboot:  sudo reboot  If, instead, you want to shut down the server safely, use this command:  sudo shutdown -h now
+$ sudo shutdown -r now
+#To reset Terminal: $ reset  #To rerun/restart your bash.rc $ source ~/.bashrc   #To Restart your computer $ reboot
+sudo shutdown -r now
+systemctl restart &lt;name&gt;

@@ -1,0 +1,4 @@
+__code-examples__cpp__declare_vectors_c%2B%2B__?
+// First include the vector library: #include &lt;vector&gt;  // The syntax to create a vector looks like this: std::vector&lt;type&gt; name;  // We can create &amp; initialize &quot;lol&quot; vector with specific values: std::vector&lt;double&gt; lol = {66.666, -420.69};  // it would look like this: 66.666 | -420.69
+ vector&lt;int&gt; vec; //Creates an empty (size 0) vector    vector&lt;int&gt; vec(4); //Creates a vector with 4 elements.  /*Each element is initialised to zero. If this were a vector of strings, each string would be empty. */  vector&lt;int&gt; vec(4, 42);  /*Creates a vector with 4 elements. Each element is initialised to 42. */   vector&lt;int&gt; vec(4, 42); vector&lt;int&gt; vec2(vec);  /*The second line creates a new vector, copying each element from the vec into vec2. */
+std::vector&lt;type&gt; name;

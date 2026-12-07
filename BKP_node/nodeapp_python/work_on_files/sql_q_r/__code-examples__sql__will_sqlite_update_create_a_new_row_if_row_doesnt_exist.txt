@@ -1,0 +1,2 @@
+__code-examples__sql__will_sqlite_update_create_a_new_row_if_row_doesnt_exist__?
+INSERT INTO example(column1, column2)  SELECT value_to_insert1, value_to_insert2  WHERE NOT EXISTS(SELECT 1 FROM example WHERE column1 = value_to_insert AND column2 = value_to_insert);

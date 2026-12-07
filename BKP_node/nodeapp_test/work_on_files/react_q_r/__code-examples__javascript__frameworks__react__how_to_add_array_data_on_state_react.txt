@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__how_to_add_array_data_on_state_react__?
+this.setState(prevState => ({
+  myArray: [...prevState.myArray, "new value"]
+}))
+__code-examples__javascript__frameworks__react__how_to_add_array_data_on_state_react__?
+this.setState({ myArray: [...this.state.myArray, 'new value'] }) //simple value
+this.setState({ myArray: [...this.state.myArray, ...[1,2,3] ] }) //another array
+__code-examples__javascript__frameworks__react__how_to_add_array_data_on_state_react__?
+this.setState(prevState => ({
+  myArray: ["new value", ...prevState.myArray]
+}))
+__code-examples__javascript__frameworks__react__how_to_add_array_data_on_state_react__?
+this.setState(prevState => ({
+  myArray: [ {"name": "object"}, ...prevState.myArray]
+}))
+__code-examples__javascript__frameworks__react__how_to_add_array_data_on_state_react__?
+// Using hooks
+
+const [array, setArray] = useState([1, 2, 3])
+
+setArray(prevArray => [...prevArray, 4]); // -> [1, 2, 3, 4]

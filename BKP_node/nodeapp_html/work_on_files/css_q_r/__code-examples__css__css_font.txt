@@ -1,0 +1,7 @@
+__code-examples__css__css_font__?
+@font-face {   font-family: &quot;Name of the font&quot;; /*eg Ubuntu*/   src: url(&quot;your/path/to/the.font&quot;); }  p{   font-family: &quot;Ubuntu&quot;; }
+p {   font: italic small-caps bold 12px/30px Georgia, serif; }  /* The font property is a shorthand property for: font-style font-variant font-weight font-size/line-height font-family */
+#example { 	font-style: normal; /* no specification, default */   	font-style: italic; /* font is italic */     font-style: oblique; /* font is italic, even if italic letters are not specified for font family */     font-style: inherit; /* inherit property from parent */ 	font-style: initial; /* default value */ }
+p {   font-family: &quot;Times New Roman&quot;, Times, serif; }
+.example {   font-style: italic; }
+body {   font: normal small-caps normal 16px/1.4 Georgia; }  /* is the same as:  body {   font-family: Georgia;   line-height: 1.4;   font-weight: normal;   font-stretch: normal;   font-variant: small-caps;   font-size: 16px; }  */

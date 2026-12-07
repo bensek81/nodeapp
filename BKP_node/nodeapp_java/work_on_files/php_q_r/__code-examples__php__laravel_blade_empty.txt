@@ -1,0 +1,3 @@
+__code-examples__php__laravel_blade_empty__?
+ @empty($products)         &lt;p class=&quot;bg-danger text-white p-1&quot;&gt;product&lt;/p&gt; @else         &lt;p class=&quot;bg-danger text-white p-1&quot;&gt;no product&lt;/p&gt;  @endempty
+@isset($records)     // $records is defined and is not null... @endisset  @empty($records)     // $records is &quot;empty&quot;... @endempty

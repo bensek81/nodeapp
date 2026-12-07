@@ -1,0 +1,3 @@
+__code-examples__java__converter_int_array_para_string_java__?
+int[] array = { 1, 2, 3, 4, 5 }; String s = String.join(&quot;&quot;, IntStream.of(array).mapToObj(String::valueOf).toArray(String[]::new)); System.out.println(s); // 12345
+int[] nums = {5,1,2,11,3}; //List or Vector Arrays.sort(nums); //Collections.sort() for List,Vector String a=Arrays.toString(nums); //toString the List or Vector String ar[]=a.substring(1,a.length()-1).split(&quot;, &quot;); System.out.println(Arrays.toString(ar));

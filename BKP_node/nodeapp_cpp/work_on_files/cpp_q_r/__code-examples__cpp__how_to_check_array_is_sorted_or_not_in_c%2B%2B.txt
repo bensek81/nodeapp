@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_array_is_sorted_or_not_in_c%2B%2B__?
+bool check_sorted(int a[],int n) {  	return is_sorted(a,a+n); //stl function  }

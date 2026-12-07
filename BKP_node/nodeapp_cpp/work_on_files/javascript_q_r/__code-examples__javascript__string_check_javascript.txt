@@ -1,0 +1,5 @@
+__code-examples__javascript__string_check_javascript__?
+if (typeof myVar === 'string') { /* code */ };
+if (typeof string === 'string') { /* code */ };
+&quot;FooBar&quot;.includes(&quot;oo&quot;); // true  &quot;FooBar&quot;.includes(&quot;foo&quot;); // false  &quot;FooBar&quot;.includes(&quot;oo&quot;, 2); // false
+if (your_string.indexOf('hello') &gt; -1) {   alert(&quot;hello found inside your_string&quot;); }

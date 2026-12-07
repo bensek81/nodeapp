@@ -1,0 +1,2 @@
+__code-examples__cpp__Capacity_string_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std; main () {   string str (&quot;Test string&quot;);   cout &lt;&lt; &quot;size: &quot; &lt;&lt; str.size() &lt;&lt; &quot;\n&quot;;   cout &lt;&lt; &quot;length: &quot; &lt;&lt; str.length() &lt;&lt; &quot;\n&quot;;   cout &lt;&lt; &quot;capacity: &quot; &lt;&lt; str.capacity() &lt;&lt; &quot;\n&quot;;   cout &lt;&lt; &quot;max_size: &quot; &lt;&lt; str.max_size() &lt;&lt; &quot;\n&quot;; } /* size: 11 length: 11 capacity: 15 max_size: 429496729 */

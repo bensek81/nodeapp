@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__Can%27t_perform_a_React_state_update_on_an_unmounted_component__?
+## Description
+
+This issue usually happens when you're trying to apply state 
+changes to a component that does not exists anymore.
+
+Often happens when the component gets removed from a tree
+while there is a promise running in one of it's lifecycles.
+
+The best way to fix it is to make sure that if there is any
+promises in your component lifecycle, it should abort those
+once the component gets unmounted from the tree.
+
+Here is an interesting article that gives you a reproduction of this
+error together with one type of solution https://www.debuggr.io/react-update-unmounted-component/

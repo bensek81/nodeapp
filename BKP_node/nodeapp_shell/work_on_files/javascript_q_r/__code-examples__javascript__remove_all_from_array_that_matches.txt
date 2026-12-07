@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_all_from_array_that_matches__?
+var array = [1,2,'deleted',4,5,'deleted',6,7]; var newarr = array.filter(function(a){return a !== 'deleted'})

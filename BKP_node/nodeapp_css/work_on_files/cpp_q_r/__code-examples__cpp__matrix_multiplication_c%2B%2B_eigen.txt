@@ -1,0 +1,3 @@
+__code-examples__cpp__matrix_multiplication_c%2B%2B_eigen__?
+MatrixXcf a = MatrixXcf::Random(2,2); cout &lt;&lt; &quot;Here is the matrix a\n&quot; &lt;&lt; a &lt;&lt; endl;   cout &lt;&lt; &quot;Here is the matrix a^T\n&quot; &lt;&lt; a.transpose() &lt;&lt; endl;
+  Matrix2d mat;   mat &lt;&lt; 1, 2,          3, 4;   std::cout &lt;&lt; &quot;Here is mat*mat:\n&quot; &lt;&lt; mat*mat &lt;&lt; std::endl;

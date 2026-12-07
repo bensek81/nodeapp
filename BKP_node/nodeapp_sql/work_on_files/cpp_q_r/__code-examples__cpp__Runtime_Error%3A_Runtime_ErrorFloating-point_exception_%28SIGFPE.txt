@@ -1,0 +1,2 @@
+__code-examples__cpp__Runtime_Error%3A_Runtime_ErrorFloating-point_exception_%28SIGFPE__?
+I keep getting SIGFPE error when i try to run my program.  Why so? This is the easiest runtime error to debug - it is a floating point error. It is virtually always caused by a division by 0, so check any divisions or  modulo operations in your code carefully.

@@ -1,0 +1,4 @@
+__code-examples__python__count_missing_values_by_column_in_pandas__?
+df.isna().sum()
+dfObj.isnull().sum().sum() 
+cols_to_delete = df.columns[df.isnull().sum()/len(df) &gt; .90] df.drop(cols_to_delete, axis = 1, inplace = True)

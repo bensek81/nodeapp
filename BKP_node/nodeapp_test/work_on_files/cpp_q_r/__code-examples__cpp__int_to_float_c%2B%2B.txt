@@ -1,0 +1,6 @@
+__code-examples__cpp__int_to_float_c%2B%2B__?
+float a = 5.0; int b = static_cast&lt;int&gt;(a);
+    double v1 = 20120313.0;     float v2 = (float) v1;
+int a = 3; float b = (float)a;
+#include &lt;iostream&gt; #include &lt;iomanip&gt; using namespace std;  int main() { 	float x=10.3445f; 	 	cout&lt;&lt;fixed&lt;&lt;setprecision(5)&lt;&lt;x&lt;&lt;endl; 	cout&lt;&lt;fixed&lt;&lt;setprecision(2)&lt;&lt;x&lt;&lt;endl; 	cout&lt;&lt;fixed&lt;&lt;setprecision(3)&lt;&lt;x&lt;&lt;endl; 	cout&lt;&lt;fixed&lt;&lt;setprecision(0)&lt;&lt;x&lt;&lt;endl; 	 	return 0; } 
+double x; x = (double) 25;

@@ -1,0 +1,2 @@
+__code-examples__cpp__std%3A%3Arandom_device__?
+std::random_device rd; std::mt19937 e{rd()}; // or std::default_random_engine e{rd()}; std::uniform_int_distribution&lt;int&gt; dist{1, 5};  // get random numbers with: dist(e); 

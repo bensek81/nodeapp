@@ -1,0 +1,4 @@
+__code-examples__python__python_list_contains_substring__?
+str_list = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;] substr = &quot;wo&quot; if any(substr in str for str in str_list): 	print('Yes!')
+str in strList  # example if 'qwe' in strList: 	print('Yes!')
+matchers = ['abc','def'] matching = [s for s in my_list if any(xs in s for xs in matchers)]  Output: ['abc-123', 'def-456', 'abc-456']

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__check_box_jquery__?
+$('#grepperRocks').prop('checked', true);__code-examples__javascript__frameworks__jquery__check_box_jquery__?
+if(document.getElementById('isAgeSelected').checked) {
+    $("#txtAge").show();
+} else {
+    $("#txtAge").hide();
+}

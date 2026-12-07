@@ -1,0 +1,2 @@
+__code-examples__javascript__datatable_columns_with_nullable_fields_ajax__?
+$('#table-id').DataTable({   ajax:  {     url: 'https://someurl/endpoint',     type: &quot;GET&quot;,     dataSrc: ''   },   columns: [     {       defaultContent: 'NA',       data: 'data_field_name'     }   ] });

@@ -1,0 +1,2 @@
+__code-examples__cpp__operator_int%28%29__?
+// it's allow you to convert from an custom type in our case (number) // to another data type like (int) // without it ( operator int() ) the complier can not assign ob to x in this example below class number{ float num; public: 	number(float n=0)     {       num =n;     }   // operator that convert to int   operator int()   {     return int(num)   }    };// end of the class  int main() {   number ob(23.20);   int x;   x = ob;  // here we assign ob member to x      return 0; }

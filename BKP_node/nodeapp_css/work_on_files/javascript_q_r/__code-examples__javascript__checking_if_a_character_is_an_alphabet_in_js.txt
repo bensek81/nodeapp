@@ -1,0 +1,2 @@
+__code-examples__javascript__checking_if_a_character_is_an_alphabet_in_js__?
+function isLetter(str) {   return str.length === 1 &amp;&amp; str.match(/[a-z]/i); }

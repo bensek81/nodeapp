@@ -1,0 +1,2 @@
+__code-examples__shell__docker_compose_down__?
+# Stop services only docker-compose stop  # Stop and remove containers, networks.. docker-compose down -f &lt;file&gt;  # Down and remove volumes docker-compose down --volumes   # Down and remove images docker-compose down --rmi &lt;all|local&gt;  

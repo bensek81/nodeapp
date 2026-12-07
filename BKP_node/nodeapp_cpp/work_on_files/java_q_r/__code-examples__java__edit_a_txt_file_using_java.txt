@@ -1,0 +1,2 @@
+__code-examples__java__edit_a_txt_file_using_java__?
+FileWriter fw = new FileWriter (&quot;file.txt&quot;, true); PrintWriter pw = new PrintWriter (fw); /* filewriter creates the file that printwriter can edit. */

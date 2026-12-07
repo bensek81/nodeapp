@@ -1,0 +1,5 @@
+__code-examples__php__php_replace_every_occurrence_of_character_in_string__?
+str_replace ($search, $replace, $subject);
+//replaces every occurence of $search with $replace in the string $subject str_replace ($search, $replace, $subject);
+$string = str_replace('search','replace',$string); 
+&lt;?php $string&nbsp;=&nbsp;str_ireplace(&quot;FoX&quot;,&nbsp;&quot;CAT&quot;,&nbsp;&quot;the quick brown fox jumps over the lazy dog&quot;); echo&nbsp;$string;&nbsp;//&nbsp;the quick brown CAT jumps over the lazy dog ?&gt;

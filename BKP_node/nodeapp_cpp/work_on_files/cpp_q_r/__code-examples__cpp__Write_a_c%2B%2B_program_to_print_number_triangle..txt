@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_c%2B%2B_program_to_print_number_triangle.__?
+#include &lt;iostream&gt;   using namespace std;   int main()   {   int i,j,k,l,n;     cout&lt;&lt;&quot;Enter the Range=&quot;;     cin&gt;&gt;n;     for(i=1;i&lt;=n;i++)     {     for(j=1;j&lt;=n-i;j++)     {     cout&lt;&lt;&quot; &quot;;     }     for(k=1;k&lt;=i;k++)     {     cout&lt;&lt;k;     }     for(l=i-1;l&gt;=1;l--)     {     cout&lt;&lt;l;     }     cout&lt;&lt;&quot;\n&quot;;     }     return 0;   }  

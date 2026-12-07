@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__express__get_url_params_in_express__?
+app.get('/path/:name', function(req, res) {
+  res.send("tagId is set to " + req.params.name);
+});GET /something?color1=red&color2=blue
+
+app.get('/something', (req, res) => {
+    req.query.color1 === 'red'  // true
+    req.query.color2 === 'blue' // true
+})app.get("/users/:id",(req,res)=>{ // https://domain.com/users/817178
+  const id = req.params.id ; //  817178
+})
+app.get("/users?name=anas",(req,res)=> { // https://domain.com/users?name=anas
+const name  = req.query.name ; //anas
+})        // http://localhost:8080/api/1
+app.get('/api/:version', function(req, res) {
+    res.send(req.params.version);
+});

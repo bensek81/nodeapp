@@ -1,0 +1,2 @@
+__code-examples__python__numpy_series_reset_index__?
+&gt;&gt;&gt; s.reset_index(inplace=True, drop=True) &gt;&gt;&gt; s 0    1 1    2 2    3 3    4 Name: foo, dtype: int64 

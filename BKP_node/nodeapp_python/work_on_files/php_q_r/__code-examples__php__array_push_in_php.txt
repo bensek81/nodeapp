@@ -1,0 +1,7 @@
+__code-examples__php__array_push_in_php__?
+$myArr = [1, 2, 3, 4];  array_push($myArr, 5, 8); print_r($myArr); // [1, 2, 3, 4, 5, 8]  $myArr[] = -1; print_r($myArr); // [1, 2, 3, 4, 5, 8, -1]
+$array[$key] = $value; // or $array[] = $value; // or array_push($array, [ mixed $... ]);
+array_push($cart, 13); 
+$fruits = [&quot;apple&quot;, &quot;banana&quot;]; // array_push() function inserts one or more elements to the end of an array array_push($fruits, &quot;orange&quot;);  // If you use array_push() to add one element to the array, it's better to use // $fruits[] = because in that way there is no overhead of calling a function. $fruits[] = &quot;orange&quot;;  // output: Array ( [0] =&gt; apple [1] =&gt; banana [2] =&gt; orange )
+ &lt;?php $cesta&nbsp;=&nbsp;array(&quot;laranja&quot;,&nbsp;&quot;morango&quot;); array_push($cesta,&nbsp;&quot;melancia&quot;,&nbsp;&quot;batata&quot;); print_r($cesta); ?&gt;  
+&lt;?php // Insert &quot;blue&quot; and &quot;yellow&quot; to the end of an array:   $a=array(&quot;red&quot;,&quot;green&quot;); array_push($a,&quot;blue&quot;,&quot;yellow&quot;); print_r($a); ?&gt;

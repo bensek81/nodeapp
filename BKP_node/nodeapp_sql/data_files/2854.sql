@@ -1,0 +1,13 @@
+2854
+
+Tue Oct 12 2021 10:58:25 GMT+0100 (GMT+01:00)
+
+ oracle list users
+
+SELECT
+  *
+FROM
+  DBA_USERS
+WHERE
+  USERNAME = 'MY_USER';
+

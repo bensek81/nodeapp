@@ -1,0 +1,2 @@
+__code-examples__sql__launch_sql_script_from_docker_in_mysql__?
+docker exec &lt;container_id&gt; /bin/sh -c 'mysql -u root -ppassword &lt;/dummy.sql' 

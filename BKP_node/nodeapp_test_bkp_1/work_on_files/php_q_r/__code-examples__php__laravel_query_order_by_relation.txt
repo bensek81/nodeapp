@@ -1,0 +1,4 @@
+__code-examples__php__laravel_query_order_by_relation__?
+$users = User::with(['student' =&gt; function ($q) {             $q-&gt;orderBy('id', 'desc');         }]);
+$order = 'desc'; $users = User::join('roles', 'users.role_id', '=', 'roles.id')-&gt;orderBy('roles.label', $order)-&gt;select('users.*')-&gt;paginate(10); 
+$counties = County::whereHas('items', function ($query) {     $query-&gt;where('approved', 1); })-&gt;orderBy('name')-&gt;get();

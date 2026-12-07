@@ -1,0 +1,2 @@
+__code-examples__python__python_transform_two_columns_to_a_list_combine__?
+df[&quot;pair_var&quot;] = df[[&quot;var_1&quot;, &quot;var_2&quot;]].values.tolist()

@@ -1,0 +1,2 @@
+__code-examples__python__python_plot_frequency_of_column_values__?
+# Plot frequency my_df['my_var'].value_counts().plot.bar()  # Add column freq to the DF df['freq']=df.groupby(by='Name')['Name'].transform('count')

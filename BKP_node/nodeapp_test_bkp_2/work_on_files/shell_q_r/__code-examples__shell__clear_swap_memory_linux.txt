@@ -1,0 +1,4 @@
+__code-examples__shell__clear_swap_memory_linux__?
+sudo swapoff -a; sudo swapon -a
+sudo sync; echo 3 &gt; /proc/sys/vm/drop_caches
+#!/bin/bash  free_mem=&quot;$(free | grep 'Mem:' | awk '{print $7}')&quot; used_swap=&quot;$(free | grep 'Swap:' | awk '{print $3}')&quot;  echo -e &quot;Free memory:\t$free_mem kB ($((free_mem / 1024)) MiB)\nUsed swap:\t$used_swap kB ($((used_swap / 1024)) MiB)&quot; if [[ $used_swap -eq 0 ]]; then     echo &quot;No swap is in use.&quot; elif [[ $used_swap -lt $free_mem ]]; then     echo &quot;Freeing swap...&quot;     sudo swapoff -a     sudo swapon -a else     echo &quot;Not enough free memory. Exiting.&quot;     exit 1 fi

@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__nodejs__node_fs_exists__?
+const fs = require('fs');
+
+fs.writeFile("/tmp/test", "Hey there!", function(err) {
+    if(err) {
+        return console.log(err);
+    }
+    console.log("The file was saved!");
+}); 
+
+// Or
+fs.writeFileSync('/tmp/test-sync', 'Hey there!');const { promises: Fs } = require('fs')
+
+async function exists (path) {  
+  try {
+    await Fs.access(path)
+    return true
+  } catch {
+    return false
+  }
+}
+
+// Example:
+const Path = require('path')  
+const path = Path.join(__dirname, "existing-file.txt")
+
+await exists(path)  
+// true

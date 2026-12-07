@@ -1,0 +1,3 @@
+__code-examples__shell__brave_on_linux__?
+sudo apt install apt-transport-https curl gnupg  curl -s https://brave-browser-apt-release.s3.brave.com/brave-core.asc | sudo apt-key --keyring /etc/apt/trusted.gpg.d/brave-browser-release.gpg add -  echo &quot;deb [arch=amd64] https://brave-browser-apt-release.s3.brave.com/ stable main&quot; | sudo tee /etc/apt/sources.list.d/brave-browser-release.list  sudo apt update  sudo apt install brave-browser
+sudo snap install brave

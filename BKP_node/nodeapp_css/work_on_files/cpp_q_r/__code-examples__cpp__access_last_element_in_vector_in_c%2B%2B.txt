@@ -1,0 +1,2 @@
+__code-examples__cpp__access_last_element_in_vector_in_c%2B%2B__?
+vector&lt;int&gt; v; cout &lt;&lt; v[v.size() - 1]; cout &lt;&lt; *(v.end() - 1); cout &lt;&lt; *v.rbegin(); // all three of them work

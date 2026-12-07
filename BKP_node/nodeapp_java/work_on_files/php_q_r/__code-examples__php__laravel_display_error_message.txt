@@ -1,0 +1,3 @@
+__code-examples__php__laravel_display_error_message__?
+@if(count($errors) &gt; 0 ) &lt;div class=&quot;alert alert-danger alert-dismissible fade show&quot; role=&quot;alert&quot;&gt;     &lt;button type=&quot;button&quot; class=&quot;close&quot; data-dismiss=&quot;alert&quot; aria-label=&quot;Close&quot;&gt;         &lt;span aria-hidden=&quot;true&quot;&gt;&amp;times;&lt;/span&gt;     &lt;/button&gt;     &lt;ul class=&quot;p-0 m-0&quot; style=&quot;list-style: none;&quot;&gt;         @foreach($errors-&gt;all() as $error)         &lt;li&gt;{{$error}}&lt;/li&gt;         @endforeach     &lt;/ul&gt; &lt;/div&gt; @endif
+echo $e-&gt;getMessage();

@@ -1,0 +1,3 @@
+__code-examples__html__html_button_send_post_request__?
+	$('.btn-logout').on('click', function() { 		$('&lt;form action=&quot;&lt;?=$url_local?&gt;member/logout&quot; method=&quot;post&quot;&gt; &lt;input name=&quot;token&quot; value=&quot;&lt;?= $obj_user ? $obj_user['token'] : '' ?&gt;&quot;/&gt; &lt;/form&gt;').appendTo('body').submit(); 	});
+&lt;form method='POST' action='myFile.php'&gt;   &lt;input name='myInput'&gt;   &lt;button type='submit'&gt;Submit&lt;/button&gt;    &lt;!--Sends input value to the page set as 'action' parameter.  	For example a php file.--&gt; &lt;/form&gt;

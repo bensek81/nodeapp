@@ -1,0 +1,2 @@
+__code-examples__sql__rabbitmq_add_user__?
+# Replace us3r and passw0rd sudo rabbitmqctl add_user us3r passw0rd # Grant necessary permissions sudo rabbitmqctl set_permissions -p / us3r &ldquo;.*&rdquo; &ldquo;.*&rdquo; &ldquo;.*&rdquo; # Verify permissions sudo rabbitmqctl list_permissions

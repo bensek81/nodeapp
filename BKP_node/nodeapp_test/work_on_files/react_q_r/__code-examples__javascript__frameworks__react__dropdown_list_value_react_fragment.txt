@@ -1,0 +1,47 @@
+__code-examples__javascript__frameworks__react__dropdown_list_value_react_fragment__?
+ return (
+    <React.Fragment>
+    <List horizontal relaxed>
+    <List.Item>
+      <Checkbox
+        style={{ paddingLeft: "1em", paddingBottom: "1em" }}
+        label="LABEL"
+        checked='checked'
+        // onChange={this.props.handleChange}
+     ></Checkbox>
+      <List.Content>
+        <Dropdown
+                placeholder="Select"
+                fluid
+                search
+                selection
+                options={myrange.map(merange => ({key: merange, text:merange, value: merange }))}
+              />      
+            </List.Content>
+          </List.Item>
+       </List>
+      </React.Fragment>
+  )__code-examples__javascript__frameworks__react__dropdown_list_value_react_fragment__?
+ return (
+    <React.Fragment>
+    <List horizontal relaxed>
+    <List.Item>
+      <Checkbox
+        style={{ paddingLeft: "1em", paddingBottom: "1em" }}
+        label="LABEL"
+        checked='checked'
+        // onChange={this.props.handleChange}
+     ></Checkbox>
+      <List.Content>
+        <Dropdown
+                placeholder="Select"
+                fluid
+                search
+                selection
+                options={myrange.map(merange => ({key: merange, text:merange, value: merange }))}
+              />      
+            </List.Content>
+          </List.Item>
+       </List>
+      </React.Fragment>
+  )

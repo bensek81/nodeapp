@@ -1,0 +1,3 @@
+__code-examples__php__how_to_check_website_404_status_in_php__?
+&lt;?php $url = 'http://google.com';  if(@file_get_contents($url)){ 	 	echo &quot;Website is up&quot;; 	 } else { 	 	echo &quot;Website is down&quot;; 	 }  ?&gt;
+ErrorDocument 404 /404page.html

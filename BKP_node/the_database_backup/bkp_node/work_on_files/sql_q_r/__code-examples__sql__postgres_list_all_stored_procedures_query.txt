@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_list_all_stored_procedures_query__?
+select n.nspname as schema,        p.proname as procedure from pg_proc p join pg_namespace n on p.pronamespace = n.oid where n.nspname not in ('pg_catalog', 'information_schema') 	and p.prokind = 'p'

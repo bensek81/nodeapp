@@ -1,0 +1,2 @@
+__code-examples__python__reverse_row_order_pandas__?
+import pandas as pd  df = pd.DataFrame({'a':[1,2,3],                    'b':[4,5,6,],                    'c':[7,8,9,]})  df_col_reversed = df.loc[:, ::-1] # reverse column order df_row_reversed = df.loc[::-1, :] # reverse row order

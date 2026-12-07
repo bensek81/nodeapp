@@ -1,0 +1,4 @@
+__code-examples__shell__E%3A_Sub-process_%2Fusr%2Fbin%2Fdpkg_returned_an_error_code_%281%29__?
+sudo dpkg &ndash;i &ndash;&ndash;force&ndash;overwrite /var/cache/apt/archives/full_name_of_package
+sudo apt-get remove --purge package_name 
+sudo dpkg -i --force-all /var/cache/apt/archives/full_name_of_package

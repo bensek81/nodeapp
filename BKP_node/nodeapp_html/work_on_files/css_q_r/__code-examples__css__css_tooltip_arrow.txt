@@ -1,0 +1,3 @@
+__code-examples__css__css_tooltip_arrow__?
+a.tip span:before{     content:'';     display:block;     width:0;     height:0;     position:absolute;      border-top: 8px solid transparent;     border-bottom: 8px solid transparent;     border-right:8px solid black;     left:-8px;      top:7px; } 
+//When you hover over the word &quot;hello&quot; the text &quot;goodbye&quot; will appear in a small box &lt;a href=&quot;./####&quot; title = &quot;goodbye&quot; &gt;hello&lt;/a&gt;

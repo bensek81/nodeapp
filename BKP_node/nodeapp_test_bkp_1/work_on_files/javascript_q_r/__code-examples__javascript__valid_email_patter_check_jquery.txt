@@ -1,0 +1,2 @@
+__code-examples__javascript__valid_email_patter_check_jquery__?
+function isEmail(email) {     var regex = /^([a-zA-Z0-9_.+-])+\@(([a-zA-Z0-9-])+\.)+([a-zA-Z0-9]{2,4})+$/;     return regex.test(email); }

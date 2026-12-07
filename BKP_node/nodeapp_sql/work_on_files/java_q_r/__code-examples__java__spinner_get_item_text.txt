@@ -1,0 +1,2 @@
+__code-examples__java__spinner_get_item_text__?
+Spinner spinner = (Spinner)findViewById(R.id.spinner); String text = spinner.getSelectedItem().toString();

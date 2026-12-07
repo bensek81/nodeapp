@@ -1,0 +1,3 @@
+__code-examples__python__python_iterar_diccionario__?
+# Iterar sobre claves for clave in diccionario.keys():     haz_algo_con(clave)      # Iterar sobre valores for valor in diccionario.values():     haz_algo_con(valor)      # Iterar sobre pares clave-valor for clave, valor in diccionario.items():     haz_algo_con(clave, valor)
+edades = {'Manuel': 22, 'Susana': 19, 'Alicia': 24} for nombre, edad in edades.items():     print(nombre, &quot;tiene&quot;, edad, &quot;a&ntilde;os&quot;)  # Resultado: Manuel tiene 22 a&ntilde;os Susana tiene 19 a&ntilde;os Alicia tiene 24 a&ntilde;os

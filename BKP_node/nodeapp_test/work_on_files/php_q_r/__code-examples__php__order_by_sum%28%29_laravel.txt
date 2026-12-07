@@ -1,0 +1,2 @@
+__code-examples__php__order_by_sum%28%29_laravel__?
+Auth::user()-&gt;orderByRaw('SUM(points) DESC')-&gt;get();

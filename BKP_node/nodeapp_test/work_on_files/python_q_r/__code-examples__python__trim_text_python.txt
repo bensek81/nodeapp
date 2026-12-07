@@ -1,0 +1,4 @@
+__code-examples__python__trim_text_python__?
+MyString = &quot; Hello.   &quot; MyString.strip()  #output &gt;&gt;&gt;&gt;&gt; 'Hello.'
+&gt;&gt;&gt; ' Hello '.strip() 'Hello' 
+string ='   abc   '  # After removing leading whitespace print(string.lstrip()); # Output: 'abc   '  # After removing trailing whitespace print(string.rstrip()); # Output: '   abc'  # After removing all whitespace print(string.strip()); # Output: 'abc'

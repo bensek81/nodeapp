@@ -1,0 +1,2 @@
+__code-examples__php__laravel_where_on_relationsship_column__?
+Player::whereHas('roleplay', function($q){    $q-&gt;where('column_name', 'value'); })-&gt;get(); 

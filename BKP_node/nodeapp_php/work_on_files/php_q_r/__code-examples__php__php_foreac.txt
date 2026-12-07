@@ -1,0 +1,6 @@
+__code-examples__php__php_foreac__?
+foreach (array as $value){    //code to be executed;    print(&quot;value : $value&quot;); }   foreach (array as  $key =&gt; $value){    //code to be executed;    print(&quot;key[$key] =&gt; $value&quot;); } 
+foreach (array_expression as $value)     statement foreach (array_expression as $key =&gt; $value)     statement 
+&lt;?php $arr = array(1, 2, 3, 4); foreach ($arr as &amp;$value) {     $value = $value * 2; } // $arr is now array(2, 4, 6, 8) unset($value); // break the reference with the last element ?&gt;
+ &lt;?php foreach&nbsp;(array(1,&nbsp;2,&nbsp;3,&nbsp;4)&nbsp;as&nbsp;&amp;$value)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;$value&nbsp;=&nbsp;$value&nbsp;*&nbsp;2; } ?&gt;  
+ &lt;?php $array&nbsp;=&nbsp;[ &nbsp;&nbsp;&nbsp;&nbsp;[1,&nbsp;2], &nbsp;&nbsp;&nbsp;&nbsp;[3,&nbsp;4], ];  foreach&nbsp;($array&nbsp;as&nbsp;list($a,&nbsp;$b))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;$a&nbsp;contains&nbsp;the&nbsp;first&nbsp;element&nbsp;of&nbsp;the&nbsp;nested&nbsp;array, &nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;and&nbsp;$b&nbsp;contains&nbsp;the&nbsp;second&nbsp;element. &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;A:&nbsp;$a;&nbsp;B:&nbsp;$b\n&quot;; } ?&gt;  

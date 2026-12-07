@@ -1,0 +1,2 @@
+__code-examples__php__php_static_dropdown_list_example__?
+&lt;?php $toy_cars = array(&quot;Pull Back Cars&quot;,&quot;Remote Cars&quot;, &quot;Electric Cars&quot;, &quot;Toy Race Cars&quot;,&quot;Lightening Cars&quot;); $array_length = count($toy_cars); ?&gt; &lt;select name=&quot;dynamic_data&quot;&gt; &lt;?php for ($i=0;$i&lt;$array_length;$i++){ ?&gt; &lt;option value=&quot;&lt;?=$toy_cars[$i];?&gt;&quot;&gt;&lt;?=$toy_cars[$i];?&gt;&lt;/option&gt; &lt;?php } ?&gt; &lt;/select&gt;

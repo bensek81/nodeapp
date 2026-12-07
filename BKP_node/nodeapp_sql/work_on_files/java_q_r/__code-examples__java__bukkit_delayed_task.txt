@@ -1,0 +1,2 @@
+__code-examples__java__bukkit_delayed_task__?
+Bukkit.getScheduler().scheduleSyncDelayedTask(plugin, new Runnable() {     @Override     public void run() {         Bukkit.broadcastMessage(&quot;This message is shown after one second&quot;);     } }, 20L); //20 Tick (1 Second) delay before run() is called

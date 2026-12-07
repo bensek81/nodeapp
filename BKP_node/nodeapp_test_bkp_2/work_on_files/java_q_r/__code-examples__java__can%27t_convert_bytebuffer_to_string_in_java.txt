@@ -1,0 +1,5 @@
+__code-examples__java__can%27t_convert_bytebuffer_to_string_in_java__?
+String s = StandardCharsets.UTF_8.decode(byteBuffer).toString();
+String s = StandardCharsets.UTF_8.decode(byteBuffer).toString(); 
+// ...populate the buffer... buffer.flip(); // flip the buffer for reading byte[] bytes = new byte[buffer.remaining()]; // create a byte array the length of the number of bytes written to the buffer buffer.get(bytes); // read the bytes that were written String packet = new String(bytes); 
+str.toString();

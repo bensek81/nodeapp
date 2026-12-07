@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_delete_directory__?
+#include &lt;filesystem&gt; std::filesystem::remove(&quot;myEmptyDirectoryOrFile&quot;); // Deletes empty directories or single files. std::filesystem::remove_all(&quot;myDirectory&quot;); // Deletes one or more files recursively.

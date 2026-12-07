@@ -1,0 +1,2 @@
+__code-examples__javascript__How_to_insert_an_element_after_another_element_in_JavaScript_without_using_a_library__?
+//insert new Element after some reference Element  function insertAfter(newElement, referenceElement) {      referenceElement.parentNode.insertBefore(newElement, referenceElement.nextSibling);  }    //example usage  var newElement = document.createElement(&quot;div&quot;);      newElement.innerHTML = &quot;my New Div Text&quot;;  var myCurrentElement= document.getElementById(&quot;myElementID&quot;);      insertAfter(newElement, myCurrentElement);

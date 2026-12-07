@@ -1,0 +1,2 @@
+__code-examples__html__change_color_of_icon_css__?
+&lt;style&gt; #icon{   font-size:50px;   color:red;   transition-duration:.6s;   } &lt;/style&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css&quot;&gt;  &lt;i onclick='this.style.color=&quot;blue&quot;' id='icon' class='fa fa-home'&gt;&lt;/i&gt; Click the icon. 

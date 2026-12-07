@@ -1,0 +1,2 @@
+__code-examples__shell__ssh_connect_to_host_bitbucket.org_port_22%3A_Connection_timed_out__?
+Use your favorite terminal vim ~/.ssh/config  Add these lines and save it.  Host bitbucket.org Hostname  altssh.bitbucket.org Port  443

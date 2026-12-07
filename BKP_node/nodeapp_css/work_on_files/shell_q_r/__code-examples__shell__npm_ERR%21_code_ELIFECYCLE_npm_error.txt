@@ -1,0 +1,4 @@
+__code-examples__shell__npm_ERR%21_code_ELIFECYCLE_npm_error__?
+npm cache clean --force
+rm -rf node_modules package-lock.json
+npm cache clean --force //delete node_modules folder //delete package-lock.json file npm install 

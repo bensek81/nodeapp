@@ -1,0 +1,2 @@
+__code-examples__cpp__function_overriding_in_oop_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; class Base {  public:  virtual void show() // virtual function  {   cout &lt;&lt; &quot;Base class&quot;;  } }; class Derived:public Base {  public:  void show()  {   cout &lt;&lt; &quot;Derived Class&quot;;  } };  int main() {  Base* b;       //Base class pointer  Derived d;     //Derived class object  b = &amp;d;	// passing derived class address into base class pointer	  b-&gt;show();     //Late Binding Occurs }

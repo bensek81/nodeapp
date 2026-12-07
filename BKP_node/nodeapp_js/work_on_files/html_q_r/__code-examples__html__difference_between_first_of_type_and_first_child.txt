@@ -1,0 +1,2 @@
+__code-examples__html__difference_between_first_of_type_and_first_child__?
+&lt;div class=&quot;parent&quot;&gt;   &lt;h1&gt;Child&lt;/h1&gt;   &lt;!-- h1:first-child, h1:first-of-type --&gt;   &lt;div&gt;Child&lt;/div&gt; &lt;!-- div:nth-child(2), div:first-of-type --&gt;   &lt;div&gt;Child&lt;/div&gt;   &lt;div&gt;Child&lt;/div&gt; &lt;/div&gt; 

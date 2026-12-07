@@ -1,0 +1,2 @@
+__code-examples__java__java_date_to_string_yyyy-mm-dd__?
+java.util.Date date = new Date(&quot;Sat Dec 01 00:00:00 GMT 2012&quot;); SimpleDateFormat formatter = new SimpleDateFormat(&quot;yyyy-MM-dd&quot;); String format = formatter.format(date); System.out.println(format); 

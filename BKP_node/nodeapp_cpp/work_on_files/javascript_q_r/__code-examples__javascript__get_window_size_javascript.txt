@@ -1,0 +1,7 @@
+__code-examples__javascript__get_window_size_javascript__?
+const window {   width: window.innerWidth,   height: window.innerHeight }
+// better than using window.innerWidth / window.innerHeight  // because of scrollbars const client = {       width: document.documentElement.clientWidth,       height: document.documentElement.clientHeight }
+window.screen.width //or just screen.width
+var win = window,     doc = document,     docElem = doc.documentElement,     body = doc.getElementsByTagName('body')[0],     x = win.innerWidth || docElem.clientWidth || body.clientWidth,     y = win.innerHeight|| docElem.clientHeight|| body.clientHeight; alert(x + ' &times; ' + y);
+// Size of browser viewport. $(window).height(); $(window).width();  // Size of HTML document (same as pageHeight/pageWidth in screenshot). $(document).height(); $(document).width();
+&lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; document.getElementById(&quot;demo&quot;).innerHTML =  &quot;Screen width is &quot; + screen.width; &lt;/script&gt;

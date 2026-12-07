@@ -1,0 +1,3 @@
+__code-examples__python__how_to_find_rows_with_missing_data_in_pandas__?
+null_data = df[df.isnull().any(axis=1)]
+df[df['column_name'].isnull()]

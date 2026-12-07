@@ -1,0 +1,2 @@
+__code-examples__cpp__For_auto_map_C__?
+//Since c++11 for (const auto&amp; kv : myMap) {     cout &lt;&lt; kv.first &lt;&lt; &quot; has value &quot; &lt;&lt; kv.second &lt;&lt; endl; } //Since c++17 for (auto&amp; [key, value]: myMap) {     cout &lt;&lt; key &lt;&lt; &quot; has value &quot; &lt;&lt; value &lt;&lt; endl; }

@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_calculate_average_of_array_in_javascript__?
+const arrAvg = arr =&gt; arr.reduce((a,b) =&gt; a + b, 0) / arr.length
+const average = (...args) =&gt; args.reduce((a, b) =&gt; a + b) / args.length;  // Example average(1, 2, 3, 4);    // 2.5
+var total = 0; for(var i = 0; i &lt; grades.length; i++) {     total += grades[i]; } var avg = total / grades.length; 
+var a = [80, 77, 88, 95, 68];  console.log(eval(a.join('+'))/a.length)

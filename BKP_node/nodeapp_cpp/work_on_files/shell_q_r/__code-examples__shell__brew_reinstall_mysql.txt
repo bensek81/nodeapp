@@ -1,0 +1,2 @@
+__code-examples__shell__brew_reinstall_mysql__?
+# To uninstall brew uninstall mysql@5.7 rm -rf /usr/local/var/mysql rm /usr/local/etc/my.cnf # To Reinstall brew install mysql@5.7 brew link --force mysql@5.7 brew services start mysql@5.7

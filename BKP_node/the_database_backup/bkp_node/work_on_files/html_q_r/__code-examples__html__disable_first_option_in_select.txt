@@ -1,0 +1,3 @@
+__code-examples__html__disable_first_option_in_select__?
+&lt;select&gt;    &lt;option hidden&gt;Choose&lt;/option&gt;    &lt;option&gt;Item 1&lt;/option&gt;    &lt;option&gt;Item 2&lt;/option&gt; &lt;/select&gt;
+&lt;!-- disable form first dropdown option --&gt; &lt;script type=&quot;text/javascript&quot;&gt;   $( &quot;form option:first-child&quot; ).attr(&quot;disabled&quot;,&quot;disabled&quot;); &lt;/script&gt; 

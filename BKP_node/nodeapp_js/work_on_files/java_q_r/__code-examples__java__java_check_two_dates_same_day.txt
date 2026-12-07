@@ -1,0 +1,3 @@
+__code-examples__java__java_check_two_dates_same_day__?
+public static boolean isSameDay(Date date1, Date date2) {     SimpleDateFormat fmt = new SimpleDateFormat(&quot;yyyyMMdd&quot;);     return fmt.format(date1).equals(fmt.format(date2)); }
+public static boolean isSameDay(Date date1, Date date2) {     Calendar calendar1 = Calendar.getInstance();     calendar1.setTime(date1);     Calendar calendar2 = Calendar.getInstance();     calendar2.setTime(date2);     return calendar1.get(Calendar.YEAR) == calendar2.get(Calendar.YEAR)       &amp;&amp; calendar1.get(Calendar.MONTH) == calendar2.get(Calendar.MONTH)       &amp;&amp; calendar1.get(Calendar.DAY_OF_MONTH) == calendar2.get(Calendar.DAY_OF_MONTH); }

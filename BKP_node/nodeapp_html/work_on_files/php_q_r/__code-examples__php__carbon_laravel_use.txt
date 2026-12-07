@@ -1,0 +1,4 @@
+__code-examples__php__carbon_laravel_use__?
+Carbon::createFromFormat('Y-m-d H:i:s', $request-&gt;date)-&gt;format('d-m-Y')
+&lt;?php use Carbon\Carbon;
+$now = Carbon::now(); echo $now;                               // 2020-03-22 17:45:58 echo &quot;\n&quot;; $today = Carbon::today(); echo $today;                             // 2020-03-22 00:00:00 echo &quot;\n&quot;; $tomorrow = Carbon::tomorrow('Europe/London'); echo $tomorrow;                          // 2020-03-23 00:00:00 echo &quot;\n&quot;; $yesterday = Carbon::yesterday(); echo $yesterday;                         // 2020-03-21 00:00:00

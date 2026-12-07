@@ -1,0 +1,2 @@
+__code-examples__python__new_event_loop_asyncio__?
+import asyncio  async def foo(loop):     print('foo')     loop.stop()  loop = asyncio.new_event_loop() asyncio.set_event_loop(loop) # &lt;---- asyncio.ensure_future(foo(loop)) loop.run_forever() 

@@ -1,0 +1,2 @@
+__code-examples__python__tkinter_execute_function_on_enter__?
+def func(event):     print(&quot;You hit return.&quot;)      root.bind('&lt;Return&gt;', func)

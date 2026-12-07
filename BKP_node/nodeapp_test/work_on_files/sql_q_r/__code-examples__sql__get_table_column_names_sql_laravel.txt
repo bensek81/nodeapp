@@ -1,0 +1,3 @@
+__code-examples__sql__get_table_column_names_sql_laravel__?
+use Illuminate\Support\Facades\Schema;  use Illuminate\Support\Facades\DB;  public function getTableColumns($table) {     return DB::getSchemaBuilder()-&gt;getColumnListing($table);      // OR      return Schema::getColumnListing($table);  } 
+Schema::getColumnListing($table);

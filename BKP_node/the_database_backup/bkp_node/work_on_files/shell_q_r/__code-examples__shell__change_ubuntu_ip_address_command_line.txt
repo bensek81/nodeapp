@@ -1,0 +1,3 @@
+__code-examples__shell__change_ubuntu_ip_address_command_line__?
+#/etc/netplan/99_config.yaml network:   version: 2   renderer: networkd   ethernets:     eth0:       addresses: [10.10.10.2/24]       gateway4: 10.10.10.1       nameservers:           search: [mydomain, otherdomain]           addresses: [9.9.9.9, 1.1.1.1] 
+ sudo ip link set dev eth0 up sudo dhclient -v eth0

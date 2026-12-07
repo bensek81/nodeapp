@@ -1,0 +1,4 @@
+__code-examples__css__npm_%27cross-env%27_is_not_recognized_as_an_internal_or_external_command__?
+You need to make cross-env working globally instead of having it in the project.  1) remove node_modules folder  2) run npm install --global cross-env  3) remove &quot;cross-env&quot;: &quot;^5.0.1&quot;, from package.json file devDependencies section. Actually, you can skip this step and keep package.json intact. If you prefer.  4) run npm install --no-bin-links  5) run npm run dev
+npm install -global cross-env npm install --no-bin-links
+First run:  rm -rf node_modules rm package-lock.json yarn.lock npm cache clear --force  Then run the command:  npm install cross-env  npm install   and then you can also run:  npm run dev

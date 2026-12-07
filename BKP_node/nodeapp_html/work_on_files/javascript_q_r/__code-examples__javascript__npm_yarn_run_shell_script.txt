@@ -1,0 +1,2 @@
+__code-examples__javascript__npm_yarn_run_shell_script__?
+// Step 1 - Permissions $ chmod u+x ./cmd1.sh // Step 2 - Shebang (top of file cmd1.sh) $ #!/usr/bin/env bash // Step 3 - Config &quot;scripts&quot;: {   &quot;cmd1&quot;: &quot;bash ./cmd1.sh&quot; } // Step 4 - Run $ yarn/npm run cmd1

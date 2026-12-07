@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__how_to_add_custom_font_to_react_project__?
+@font-face {
+  font-family: "AssistantRegular";
+  src: local("AssistantRegular"),
+    url("./fonts/assistant.regular.ttf") format("truetype");
+  font-weight: normal;
+}__code-examples__javascript__frameworks__react__how_to_add_custom_font_to_react_project__?
+Create a folder called fonts under src
+Download the required fonts into the src\fonts folder
+
+Next, import the fonts into the index.js file.
+import './fonts/Goldman/Goldman-Bold.ttf';
+
+In the index.css file add,
+@font-face {
+font-family: "GoldmanBold";
+src: local("GoldmanBold"),
+ url("./fonts/Goldman/Goldman-Bold.ttf") format("truetype");
+font-weight: bold;
+}
+
+Now add a class name in the App.css file that uses this family name.
+.font-face-gm {
+ font-family: "GoldmanBold";
+}
+
+Use this class name in your React component,
+   <div className="font-face-gm">
+              This is using Font Face. 
+    </div>
+

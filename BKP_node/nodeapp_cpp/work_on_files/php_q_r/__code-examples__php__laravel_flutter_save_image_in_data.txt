@@ -1,0 +1,2 @@
+__code-examples__php__laravel_flutter_save_image_in_data__?
+public function uploadFile(Request $request) {         if($request-&gt;hasFile('image')) {             $name = time().&quot;_&quot;.$request-&gt;file('image')-&gt;getClientOriginalName();             $request-&gt;file('image')-&gt;move(public_path('images'), $name);         }         return response()-&gt;json([             asset(&quot;images/$name&quot;),             201,             'message' =&gt; asset(&quot;images/$name&quot;) ? 'Image saved' : 'Image failed to save'         ]);     } 

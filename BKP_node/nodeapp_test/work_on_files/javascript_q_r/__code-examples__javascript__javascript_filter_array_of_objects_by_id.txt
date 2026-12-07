@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_filter_array_of_objects_by_id__?
+const myArray = [{id: 1, name:'pipi'}, {id: 2, name:'popo'}]; const id = 2;  const variableOne = myArray.filter(itemInArray =&gt; itemInArray.id === id); console.log(cariableOne[0].name);

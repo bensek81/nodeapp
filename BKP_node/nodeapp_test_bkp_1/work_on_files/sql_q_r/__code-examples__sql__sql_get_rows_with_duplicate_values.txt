@@ -1,0 +1,6 @@
+__code-examples__sql__sql_get_rows_with_duplicate_values__?
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1 
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1
+/* Gets reps */ SELECT fieldA, COUNT(*) FROM tableA GROUP BY fieldA HAVING COUNT(*) &gt; 1  /* Use reps to filter results */ SELECT a.* FROM tableA a JOIN ( 	SELECT fieldA, COUNT(*) as 'count' 	FROM tableA 	GROUP BY fieldA 	HAVING COUNT(*) &gt; 1 ) b ON a.fieldA = b.fieldA 
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1
+Multiple field= SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1  Single field= SELECT _column, COUNT(*)  FROM _table GROUP BY _column HAVING COUNT(*) &gt; 1

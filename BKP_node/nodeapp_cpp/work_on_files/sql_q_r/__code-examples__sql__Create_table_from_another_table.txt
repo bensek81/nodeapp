@@ -1,0 +1,4 @@
+__code-examples__sql__Create_table_from_another_table__?
+ CREATE TABLE new_table_name AS     SELECT *     FROM existing_table_name     WHERE 0 
+SQL&gt; CREATE TABLE SALARY AS    SELECT ID, SALARY    FROM CUSTOMERS;
+SELECT * INTO newtable FROM oldtable WHERE 1 = 0;

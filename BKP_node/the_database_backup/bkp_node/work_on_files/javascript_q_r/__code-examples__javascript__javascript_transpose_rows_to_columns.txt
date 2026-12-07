@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_transpose_rows_to_columns__?
+transpose = m =&gt; m[0].map((x,i) =&gt; m.map(x =&gt; x[i]))

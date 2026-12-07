@@ -1,0 +1,2 @@
+__code-examples__css__half_border_bottom__?
+div {     width: 500px;     height: 100px;     position: relative;     padding-top: 20px;     margin-top: 50px; }  div::before {     content: '';     display: block;     position: absolute;     top: 0;     width: 50%;     left: 25%;     border-top: 1px solid red; }

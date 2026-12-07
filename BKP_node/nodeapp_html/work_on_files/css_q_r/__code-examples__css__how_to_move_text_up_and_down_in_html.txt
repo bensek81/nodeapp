@@ -1,0 +1,4 @@
+__code-examples__css__how_to_move_text_up_and_down_in_html__?
+.image{   position: absolute;   right:300px; }
+.image{   position: relative;    top: -125px; }
+&lt;html&gt;    &lt;head&gt;    &lt;/head&gt;     &lt;body&gt;       &lt;div style = &quot;position:relative; left:80px; top:2px; background-color:yellow;&quot;&gt;          This div has relative positioning.       &lt;/div&gt;    &lt;/body&gt; &lt;/html&gt;

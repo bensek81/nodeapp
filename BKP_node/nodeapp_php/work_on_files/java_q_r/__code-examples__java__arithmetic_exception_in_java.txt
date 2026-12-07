@@ -1,0 +1,3 @@
+__code-examples__java__arithmetic_exception_in_java__?
+It occurs when there is an error  in the aritchmatic logic. For  Example we can't divide int to 0. In this case it will throw arithmatic exception and we can handle with try catch block.(unchecked exception)
+class Example1 {    public static void main(String args[])    {       try{          int num1=30, num2=0;          int output=num1/num2;          System.out.println (&quot;Result: &quot;+output);       }       catch(ArithmeticException e){          System.out.println (&quot;You Shouldn't divide a number by zero&quot;);       }    } }

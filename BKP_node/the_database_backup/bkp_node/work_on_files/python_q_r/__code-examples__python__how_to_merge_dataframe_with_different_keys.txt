@@ -1,0 +1,2 @@
+__code-examples__python__how_to_merge_dataframe_with_different_keys__?
+pandas.merge(df1, df2, how='left', left_on=['id_key'], right_on=['fk_key']) 

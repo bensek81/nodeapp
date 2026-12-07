@@ -1,0 +1,2 @@
+__code-examples__python__replace_url_with_text_python__?
+import re text = re.sub('http[s]?://(?:[a-zA-Z]|[0-9]|[$-_@.&amp;+]|[!*\(\),]|(?:%[0-9a-fA-F][0-9a-fA-F]))'+, '', text, flags=re.MULTILINE)

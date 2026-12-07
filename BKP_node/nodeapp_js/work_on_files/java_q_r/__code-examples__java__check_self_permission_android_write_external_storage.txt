@@ -1,0 +1,2 @@
+__code-examples__java__check_self_permission_android_write_external_storage__?
+private void checkDiskPermission () {     if (ActivityCompat.checkSelfPermission(this, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) {         Toast.makeText(this, &quot;No Permissions&quot; , Toast.LENGTH_LONG).show();         ActivityCompat.requestPermissions(this, new String[]{Manifest.permission.WRITE_EXTERNAL_STORAGE}, 0);     }     else     {         Toast.makeText(this, &quot;Has Permissions&quot; , Toast.LENGTH_LONG).show();     } }

@@ -1,0 +1,3 @@
+__code-examples__javascript__js_replace_quotes__?
+mystring = mystring.replace(/[&quot;']/g, &quot;&quot;); 
+const anyStr = 'Friend ... &quot;OK&quot; ... foo' const formattedString = anyStr.replace(/[&quot;]/g, &quot;\\&quot;&quot;)

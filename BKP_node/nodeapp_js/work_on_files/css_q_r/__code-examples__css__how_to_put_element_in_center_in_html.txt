@@ -1,0 +1,6 @@
+__code-examples__css__how_to_put_element_in_center_in_html__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+p {   text-align: center; }
+.element {   position: absoloute;   margin: auto;   left: 0;   right: 0;   top: 0;   bottom: 0; }
+/*ADD MARGIN auto to left and right*/ .box1{     width:80%;     margin:0 auto; }

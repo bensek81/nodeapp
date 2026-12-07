@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_copy_all_options_from_select_to_another__?
+var $options = $("#myselect > option").clone();
+
+$('#secondSelectId').append($options);

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__express__authfunctions_express__?
+const express = require("express");
+const auth = require("@authfunctions/express");
+const app = express();
+app.use(express.json());
+
+//make "/auth" our url for the router
+app.use("/auth", auth.AuthRouter);
+
+app.listen(3000);

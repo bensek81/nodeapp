@@ -1,0 +1,2 @@
+__code-examples__css__Dropcap_-_%3Afirst-letter_pseudo_class_not_working_as_expected_in_firefox__?
+.dropcap:first-letter {     font-size: 3em;     float: left;     margin-top: .15em;     padding: 2px 20px;     border-radius: 6px;     margin-right: 15px;     padding: 3px 22px; } @-moz-document url-prefix() { .dropcap:first-letter { padding: 15px 20px; } }  .dropcap.dc-bg-primary:first-letter {     background-color: #1a73e9;     color: #fff; }

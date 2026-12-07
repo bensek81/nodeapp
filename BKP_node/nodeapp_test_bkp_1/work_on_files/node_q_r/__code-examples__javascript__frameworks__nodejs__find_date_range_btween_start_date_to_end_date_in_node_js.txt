@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__find_date_range_btween_start_date_to_end_date_in_node_js__?
+var daylist = getDaysArray(new Date("2018-05-01"),new Date("2018-07-01"));
+daylist.map((v)=>v.toISOString().slice(0,10)).join("")
+/*
+Output: 
+    "2018-05-01
+    2018-05-02
+    2018-05-03
+    ...
+    2018-06-30
+    2018-07-01"
+*/

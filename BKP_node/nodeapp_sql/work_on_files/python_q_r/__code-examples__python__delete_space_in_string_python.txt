@@ -1,0 +1,7 @@
+__code-examples__python__delete_space_in_string_python__?
+.replace(&quot; &quot;, &quot;&quot;)
+sentence = ' hello  apple' sentence.strip() &gt;&gt;&gt; 'hello  apple'
+sentence = '       hello  apple         ' sentence.strip() &gt;&gt;&gt; 'hello  apple'
+&gt;&gt;&gt; s.replace(&quot; &quot;, &quot;&quot;)  
+&gt;&gt;&gt; &quot;    xyz     &quot;.rstrip() '    xyz' 
+&gt;&gt;&gt; &quot; &quot;.join(s.split()) 'Hello World From Pankaj Hi There' 

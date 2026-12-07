@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__express_js_delete_request__?
+app.delete('/user', function (req, res) {
+  res.send('Got a DELETE request at /user')
+})

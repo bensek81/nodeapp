@@ -1,0 +1,2 @@
+__code-examples__python__np_array_n_same_values__?
+&gt;&gt;&gt; np.full((3, 5), 7) array([[ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.]])  &gt;&gt;&gt; np.full((3, 5), 7, dtype=int) array([[7, 7, 7, 7, 7],        [7, 7, 7, 7, 7],        [7, 7, 7, 7, 7]])

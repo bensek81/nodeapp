@@ -1,0 +1,5 @@
+__code-examples__cpp__max_element_in_array_c%2B%2B_stl__?
+cout &lt;&lt; &quot; max element is: &quot; &lt;&lt; *max_element(array , array + n) &lt;&lt; endl;
+*max_element (first_index, last_index); ex:- for an array arr of size n *max_element(arr, arr + n);
+auto Max1 = *max_element(ForwardIt first, ForwardIt last); auto Max2 = *max_element(ForwardIt first, ForwardIt last, Compare comp);  //Example: #include &lt;bits/stdc++.h&gt; using namespace std; main() {     vector&lt;int&gt; v{ 3, 1, -14, 1, 5, 9 };      int result;          result = *max_element(v.begin(), v.end());     cout &lt;&lt; &quot;max element is: &quot; &lt;&lt; result &lt;&lt; '\n'; // 9       result = *max_element(v.begin(), v.end(), [](int a, int b) { return abs(a)&lt;abs(b); });     cout &lt;&lt; &quot;max element (absolute) is: &quot; &lt;&lt; result &lt;&lt; '\n'; //-14 }
+int main(int argc, char** argv) {   int A[4] = {0, 2, 3, 1};   const int N = sizeof(A) / sizeof(int);    cout &lt;&lt; &quot;Index of max element: &quot;        &lt;&lt; distance(A, max_element(A, A + N))        &lt;&lt; endl;    return 0; } 

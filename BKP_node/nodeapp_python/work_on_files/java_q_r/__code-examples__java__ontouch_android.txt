@@ -1,0 +1,2 @@
+__code-examples__java__ontouch_android__?
+imageButton.setOnTouchListener(new OnTouchListener() {     @Override     public boolean onTouch(View v, MotionEvent event) {         if(event.getAction() == MotionEvent.ACTION_UP){              // Do what you want             return true;         }         return false;     } }); 

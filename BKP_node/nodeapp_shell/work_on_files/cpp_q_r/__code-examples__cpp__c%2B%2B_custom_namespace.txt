@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_custom_namespace__?
+//using namespaces using namespace std;  //creating namespaces namespace custom{   class example{     public:     	static int method(){           return 0;         }   }; };  //using custom namespaces using namespace custom;

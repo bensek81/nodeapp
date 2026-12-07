@@ -1,0 +1,6 @@
+__code-examples__java__int_to_char_java__?
+char charValue = '2'; int intValue = Character.getNumericValue(charValue); // 2
+int a = 65;   char c = (char)a;  System.out.print(c);// Printing: A
+char b = Integer.toString(a);//7--&gt;&quot;7&quot;  char b = (char) b;//65--&gt;&quot;A&quot;
+int c=123;  String s = Integer.toString(c); for(char ch: s.toCharArray())     System.out.print(ch+&quot;,&quot;);
+char a = (char) 65;

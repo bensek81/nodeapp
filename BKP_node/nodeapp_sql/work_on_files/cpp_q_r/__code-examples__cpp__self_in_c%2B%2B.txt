@@ -1,0 +1,2 @@
+__code-examples__cpp__self_in_c%2B%2B__?
+// Using the * operator to get the actual instance auto result = (*this).do_something();  // Using the -&gt; operator to dereference and get/invoke member simultaneously auto result = this-&gt;do_something();

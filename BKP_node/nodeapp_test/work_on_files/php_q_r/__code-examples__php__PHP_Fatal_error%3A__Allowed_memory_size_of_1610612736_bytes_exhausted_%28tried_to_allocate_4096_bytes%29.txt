@@ -1,0 +1,5 @@
+__code-examples__php__PHP_Fatal_error%3A__Allowed_memory_size_of_1610612736_bytes_exhausted_%28tried_to_allocate_4096_bytes%29__?
+export COMPOSER_MEMORY_LIMIT=-1
+set COMPOSER_MEMORY_LIMIT=-1 
+php -d memory_limit=-1 composer.phar require hwi/oauth-bundle php-http/guzzle6-adapter php-http/httplug-bundle 
+php -d memory_limit=-1 /usr/local/bin/composer install  

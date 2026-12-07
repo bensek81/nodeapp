@@ -1,0 +1,3 @@
+__code-examples__cpp__decimal_to_binary_predefined_function__?
+#include &lt;iostream&gt; #include &lt;stdlib.h&gt;  int main () {     int i;     char buffer [33];     printf (&quot;Enter a number: &quot;);     scanf (&quot;%d&quot;,&amp;i);     itoa (i,buffer,10);     printf (&quot;decimal: %s\n&quot;,buffer);     itoa (i,buffer,16);     printf (&quot;hexadecimal: %s\n&quot;,buffer);     itoa (i,buffer,2);     printf (&quot;binary: %s\n&quot;,buffer);     return 0; } 
+  std::string binary = std::bitset&lt;8&gt;(n).to_string(); 

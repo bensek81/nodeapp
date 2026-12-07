@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_remove_unused_pip_dependencies_on_mac__?
+pip freeze | xargs pip uninstall -y

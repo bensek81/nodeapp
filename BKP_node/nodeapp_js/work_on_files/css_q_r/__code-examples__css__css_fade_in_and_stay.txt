@@ -1,0 +1,2 @@
+__code-examples__css__css_fade_in_and_stay__?
+.fadePopInAndStay { 	display: block; 	opacity: 0; 	visibility: visible; 	animation-name: doAnimStay; 	animation-duration: 2s; 	animation-fill-mode: forwards;/* Makes it stay after animation */ } @-webkit-keyframes doAnimStay{   0%   {opacity:0;}   100% {opacity:1;} }

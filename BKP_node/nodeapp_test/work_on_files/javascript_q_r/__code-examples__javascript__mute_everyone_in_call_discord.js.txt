@@ -1,0 +1,2 @@
+__code-examples__javascript__mute_everyone_in_call_discord.js__?
+client.on('message', (message) =&gt; {     if (message.content == '/muteAll') {         let channel = message.member.voiceChannel;         for (let member of channel.members) {             member[1].setMute(true)         }      } }); 

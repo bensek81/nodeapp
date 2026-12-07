@@ -1,0 +1,3 @@
+__code-examples__shell__windows_10_copy_ssh_key_to_server__?
+type $env:USERPROFILE\.ssh\id_rsa.pub | ssh {IP-ADDRESS-OR-FQDN} &quot;cat &gt;&gt; .ssh/authorized_keys&quot; 
+Get-Content ~/.ssh/id_rsa.pub | Set-Clipboard

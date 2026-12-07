@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_with_example__?
+With CTE AS (Select  ID , NAME , AGE , ADDRESS , SALARY FROM COMPANY ) Select * From CTE;

@@ -1,0 +1,4 @@
+__code-examples__cpp__reverse_sort_cpp__?
+ int main(){       	int arr[5] = {1,3,2,4,5}; 	sort(arr, arr+5, greater&lt;int&gt;());    	// arr == {5,4,3,2,1}   	return 0; } 
+// C++ program to demonstrate default behaviour of  // sort() in STL.  #include &lt;bits/stdc++.h&gt;  using namespace std;     int main()  {      int arr[] = {1, 5, 8, 9, 6, 7, 3, 4, 2, 0};      int n = sizeof(arr)/sizeof(arr[0]);         sort(arr, arr+n);         cout &lt;&lt; &quot;\nArray after sorting using &quot;          &quot;default sort is : \n&quot;;      for (int i = 0; i &lt; n; ++i)          cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;         return 0;  } 
+#include &lt;bits/stdc++.h&gt;  using namespace std;   #define size(arr) sizeof(arr)/sizeof(arr[0]);   int main(){      int a[5] = {5, 2, 6,3 ,5};     int n = size(a);     sort((a), a + n);     for(int i = 0; i &lt; n; i++){         cout &lt;&lt; a[i];     }       return 0;  }

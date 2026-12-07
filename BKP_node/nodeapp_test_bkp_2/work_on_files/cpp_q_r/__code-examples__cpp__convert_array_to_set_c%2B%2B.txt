@@ -1,0 +1,3 @@
+__code-examples__cpp__convert_array_to_set_c%2B%2B__?
+set&lt;int&gt; res(arr, arr + sizeArr);
+#include &lt;iostream&gt; #include &lt;unordered_set&gt; &nbsp; int main() { &nbsp;&nbsp;&nbsp;&nbsp;int A[] = { 1, 2, 3, 4, 5 }; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;std::unordered_set&lt;int&gt; s; &nbsp;&nbsp;&nbsp;&nbsp;for (int i: A) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;s.insert(i); &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;for (int i: s) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;std::cout &lt;&lt; i &lt;&lt; &quot; &quot;; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;return 0; } 

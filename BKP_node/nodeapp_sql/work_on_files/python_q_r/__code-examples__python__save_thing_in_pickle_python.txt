@@ -1,0 +1,6 @@
+__code-examples__python__save_thing_in_pickle_python__?
+import pickle  a = {'hello': 'world'}  with open('filename.pickle', 'wb') as handle:     pickle.dump(a, handle, protocol=pickle.HIGHEST_PROTOCOL)  with open('filename.pickle', 'rb') as handle:     b = pickle.load(handle)  print a == b 
+import pickle file_name='my_file.pkl' f = open(file_name,'wb') pickle.dump(my_data,f) f.close()
+import pickle # load : get the data from file data = pickle.load(open(file_path, &quot;rb&quot;)) # loads : get the data from var data = pickle.load(var)
+with open('mypickle.pickle', 'wb') as f:     pickle.dump(some_obj, f)  # note that this will overwrite any existing file # in the current working directory called 'mypickle.pickle' 
+   1 # Load the dictionary back from the pickle file.    2 import pickle    3     4 favorite_color = pickle.load( open( &quot;save.p&quot;, &quot;rb&quot; ) )    5 # favorite_color is now { &quot;lion&quot;: &quot;yellow&quot;, &quot;kitty&quot;: &quot;red&quot; } 

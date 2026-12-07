@@ -1,0 +1,2 @@
+__code-examples__javascript__set_node_express_server_using_ssl__?
+const https = require(&quot;https&quot;),   fs = require(&quot;fs&quot;);  const options = {   key: fs.readFileSync(&quot;/srv/www/keys/my-site-key.pem&quot;),   cert: fs.readFileSync(&quot;/srv/www/keys/chain.pem&quot;) };  const app = express();  app.use((req, res) =&gt; {   res.writeHead(200);   res.end(&quot;hello world\n&quot;); });  app.listen(8000);  https.createServer(options, app).listen(8080); 

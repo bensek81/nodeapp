@@ -1,0 +1,2 @@
+__code-examples__java__java.lang.classcastexception%3A_java.lang.integer_cannot_be_cast_to_java.lang.string__?
+No, Integer and String are different types. To convert an integer to string use: String.valueOf(integer), or Integer.toString(integer) for primitive, or Integer.toString() for the object.

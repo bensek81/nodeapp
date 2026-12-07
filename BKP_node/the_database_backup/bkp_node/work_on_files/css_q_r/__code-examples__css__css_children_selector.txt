@@ -1,0 +1,7 @@
+__code-examples__css__css_children_selector__?
+  p:nth-child(2)  	{       		background: red;  	}
+/*To Select All Children */ .parent &gt; *  /*To Select a specific Child eg, with class .box */ .parent &gt; .box
+The descendant combinator &mdash; typically represented by a single space ( )  character &mdash; combines two selectors such that elements matched by the second selector are selected if they have an ancestor  (parent, parent's parent, parent's parent's parent, etc)  element matching the first selector.   example:    h1 ul {     border : 1px solid #f1f1f1; } Explanation: This above CSS code snippet will select all the 'ul' (unordered list) 			 tags which are preceeded by an 'h1' (header tag). /*the best way to understand is to practice by implemetation. Create a html file with lots of h1 and ul elements to understand by implementing CSS on them*/
+selector&gt;direct_child_element_seletor{   rules; }
+/* 	Descendant selectors are used to match to any nested element.  	Child combinators, on the other hand, only match to the direct  	child element and are defined by the greater than symbol.  	The selector on the right must be the direct child of the element  	on the left. */ /* child combinator */    parent &gt; child {...}  /* descendant selector */    parent child {...}   ancestor descendant {...} 
+ul li { margin: 0 0 5px 0; } ul &gt; li { margin: 0 0 5px 0; }

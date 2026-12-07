@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_add_a_key_in_a_react_element__?
+    var lists = this.state.lists.map(function(list, index) {
+        return(
+            <div key={index}>
+                <div key={list.name} id={list.name}>
+                    <h2 key={"header"+list.name}>{list.name}</h2>
+                    <ListForm update={lst.updateSaved} name={list.name}/>
+                </div>
+            </div>
+        )
+    });

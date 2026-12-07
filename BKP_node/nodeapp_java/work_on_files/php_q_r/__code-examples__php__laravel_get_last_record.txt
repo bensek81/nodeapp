@@ -1,0 +1,5 @@
+__code-examples__php__laravel_get_last_record__?
+Dogs::latest()-&gt;take(5)-&gt;get(); 
+Model::latest()-&gt;first();
+return DB::table('files')-&gt;order_by('upload_time', 'desc')-&gt;first();
+$row = News::count();         $newsid = $row -2;         $news1 = News::all()-&gt;last();         $news2 = News::orderBy('created_at', 'desc')-&gt;skip($newsid)-&gt;take($newsid)-&gt;first();         return view('user/start', compact('news1', 'news2', 'newsid'));

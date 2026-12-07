@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__any_click_event_jquery__?
+$(document).click(function(event){
+  $(event.target).closest(".clickable").each(function(){
+    // "this" is your "clickable" clicked
+  });
+});

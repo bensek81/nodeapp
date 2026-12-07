@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_onclick_function__?
+$( &quot;#target&quot; ).click(function() {   alert( &quot;Handler for .click() called.&quot; ); });
+$('#selector').on('click',function(){     //Your code here });                  
+ $('h1').click(function () {         $(this).css('color', 'blue')     });
+$( &quot;#other&quot; ).click(function() {   $( &quot;#target&quot; ).click(); }); 
+//1st way $(&quot;.searchCategory&quot;).click(function () {   //your code here });  //2nd way $(&quot;.searchCategory&quot;).on( &quot;click&quot;,getCategory);	// getCategory is a function but don't need the pharenthesis //if you write getCategory() instead of getCategory when getCategory is a function with no pharamenters it might not work
+$( &quot;#dataTable tbody tr&quot; ).on( &quot;click&quot;, function() {   console.log( $( this ).text() ); }); 

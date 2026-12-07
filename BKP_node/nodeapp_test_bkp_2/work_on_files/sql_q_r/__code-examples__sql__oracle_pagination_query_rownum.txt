@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_pagination_query_rownum__?
+SELECT * FROM (     SELECT a.*, rownum rn     FROM (         SELECT * FROM ORDERS WHERE CustomerID LIKE 'A%'         ORDER BY OrderDate DESC, ShippingDate DESC     ) a     WHERE rownum &lt; ((pageNumber * pageSize) + 1 ) ) WHERE rn &gt;= (((pageNumber-1) * pageSize) + 1);

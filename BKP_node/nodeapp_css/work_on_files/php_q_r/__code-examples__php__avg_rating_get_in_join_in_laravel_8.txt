@@ -1,0 +1,2 @@
+__code-examples__php__avg_rating_get_in_join_in_laravel_8__?
+$users = User::where('type', 'instructor')-&gt;get();   foreach ($users as $user) {       $user['ratings'] = $user-&gt;ratings()-&gt;avg('rate');   }   return $users;   $data = User::with('ratings') -&gt;join('Rating table','user.id','=','Rating table.user_id') -&gt;select('user.*',DB::raw('avg(rating_for_user)')) -&gt;get();

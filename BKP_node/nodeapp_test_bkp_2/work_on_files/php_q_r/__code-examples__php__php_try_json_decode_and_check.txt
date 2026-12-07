@@ -1,0 +1,5 @@
+__code-examples__php__php_try_json_decode_and_check__?
+$personJSON = '{&quot;name&quot;:&quot;Johny Carson&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // Johny Carson
+// Checks if json function isJson($string) {    json_decode($string);    return json_last_error() === JSON_ERROR_NONE; }  // example if (isJson($string) {   // Do your stuff here }
+&lt;?php  $json = '{&quot;firstName&quot;:&quot;Peter&quot;,&quot;lastName:&quot;:&quot;Silva&quot;,&quot;age&quot;:23}';  $personInfo = json_decode(json);  echo $personInfo-&gt;age;  ?&gt;
+$obj = json_decode(&quot;{string:'string'}&quot;);

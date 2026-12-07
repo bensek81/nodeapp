@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_get_element_max_height__?
+var maxHeight = Math.max.apply(null, $(&quot;div.panel&quot;).map(function () {     return $(this).height(); }).get());  //or var heights = $(&quot;div.panel&quot;).map(function ()     {         return $(this).height();     }).get();  maxHeight = Math.max.apply(null, heights); 

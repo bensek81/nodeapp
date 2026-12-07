@@ -1,0 +1,6 @@
+__code-examples__php__laravel_migration_index__?
+Schema::table('tableName', function($table) {     $table-&gt;string('column-name')-&gt;unique(); //notice the parenthesis I added });
+// To drop a column, use the dropColumn method on the schema builder. // Before dropping columns from a SQLite database, you will need to add // the doctrine/dbal dependency to your composer.json file and run the // composer update command in your terminal to install the library:  Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn('votes'); });
+$table-&gt;index(['account_id', 'created_at']);
+&lt;?php  use Illuminate\Database\Migrations\Migration; use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema; use Illuminate\Support\Facades\DB;  class Products extends Migration {     /**      * Run the migrations.      *      * @return void      */     public function up()     {         Schema::create('products', function (Blueprint $table) {             $table-&gt;id();             $table-&gt;string('product_name')-&gt;index('product_name');             $table-&gt;string('product_sku')-&gt;index('product_sku');         });     }      /**      * Reverse the migrations.      *      * @return void      */     public function down()     {         Schema::dropIfExists('products');     } }
+$table-&gt;string('name', 100);

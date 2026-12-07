@@ -1,0 +1,2 @@
+__code-examples__html__how_to_put_logo_in_header_html__?
+#Put this in Head .header img {   float: left;   width: 100px;   height: 100px;   background: #555; }  .header h1 {   position: relative;   top: 18px;   left: 10px; } #Put this in body &lt;div class=&quot;header&quot;&gt;   &lt;img src=&quot;debian.png&quot; alt=&quot;logo&quot; /&gt;   &lt;h1&gt;Debian&lt;/h1&gt; &lt;/div&gt;  

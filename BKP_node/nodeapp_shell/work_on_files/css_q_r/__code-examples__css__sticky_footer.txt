@@ -1,0 +1,4 @@
+__code-examples__css__sticky_footer__?
+/* Use flex and set auto margin */ body {   display: flex;   flex-direction: column;   min-height: 100vh; }  footer {   margin-top: auto; }
+&lt;style&gt; .footer {    position: fixed;    left: 0;    bottom: 0;    width: 100%;    background-color: red;    color: white;    text-align: center; } &lt;/style&gt;
+html, body {   height: 100%; } body {   display: flex;   flex-direction: column; } .content {   flex: 1 0 auto; } .footer {   flex-shrink: 0; }

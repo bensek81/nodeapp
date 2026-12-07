@@ -1,0 +1,7 @@
+__code-examples__php__laravel_make_auth__?
+// How to install Auth in laravel  // With Boothstrap composer require laravel/ui --dev php artisan ui bootstrap --auth npm install &amp;&amp; npm run dev  // With VUE composer require laravel/ui --dev php artisan ui vue --auth npm install &amp;&amp; npm run dev
+//Run the bolow commands to install laravel ui package composer require laravel/ui php artisan ui vue --auth npm install &amp;&amp; npm run dev
+composer require laravel/ui php artisan ui vue --auth
+$userId = Auth::id();
+composer require laravel/ui php artisan ui vue --auth 
+Laravel's laravel/ui package provides a quick way to scaffold all of the routes and views you need for authentication using a few simple commands:  composer require laravel/ui  php artisan ui vue --auth

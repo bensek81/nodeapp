@@ -1,0 +1,2 @@
+__code-examples__python__for_loop_django_template_count__?
+{% for item in item_list %}     {{ forloop.counter }} # starting index 1     {{ forloop.counter0 }} # starting index 0      # do your stuff {% endfor %} 

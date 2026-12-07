@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_to_copy_two_input_fields_into_one_with_a_space_between__?
+jQuery(function($) {
+  var $firstname = $('input[name="firstname"]');
+  var $lastname = $('input[name="lastname"]');
+  var $fullname = $('input[name="fullname"]');
+
+  $firstname.add($lastname).keyup(function() {
+    $fullname.val($firstname.val() + ' ' + $lastname.val());
+  });
+});

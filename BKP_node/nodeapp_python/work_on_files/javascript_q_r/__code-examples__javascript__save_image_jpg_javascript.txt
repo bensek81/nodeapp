@@ -1,0 +1,2 @@
+__code-examples__javascript__save_image_jpg_javascript__?
+&lt;a download=&quot;example.jpg&quot; href=&quot;&quot; onclick=&quot;downloadCanvas(this);&quot;&gt;Download example.jpg&lt;/a&gt; async function downloadCanvas(el) {   const imageURI = canvas.toDataURL(&quot;image/jpg&quot;);   el.href = imageURI; };

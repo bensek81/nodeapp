@@ -1,0 +1,2 @@
+__code-examples__java__convert_date_to_datetime_java__?
+Fixed it using this:  public DateTime dateAndTimeToDateTime(java.sql.Date date, java.sql.Time time) {     String myDate = date + &quot; &quot; + time;     SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss&quot;);     java.util.Date utilDate = new java.util.Date();     try {         utilDate = sdf.parse(myDate);     } catch (ParseException pe){         pe.printStackTrace();     }     DateTime dateTime = new DateTime(utilDate);      return dateTime; }

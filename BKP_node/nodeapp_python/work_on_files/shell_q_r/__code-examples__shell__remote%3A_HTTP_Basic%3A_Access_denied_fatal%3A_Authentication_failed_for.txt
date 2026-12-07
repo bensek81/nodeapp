@@ -1,0 +1,3 @@
+__code-examples__shell__remote%3A_HTTP_Basic%3A_Access_denied_fatal%3A_Authentication_failed_for__?
+#When you want to reset your password git config --system --unset credential.helper
+Go to Windows Credential Manager. This is done in a EN-US Windows by pressing the Windows Key and typing 'credential'. In other localized Windows variants you need to use the localized term (See comments for some examples).  alternatively you can use the shortcut control /name Microsoft.CredentialManager in the run dialog (WIN+R)  Edit the git entry under Windows Credentials, replacing old password with the new one.

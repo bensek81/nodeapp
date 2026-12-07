@@ -1,0 +1,3 @@
+__code-examples__cpp__winmain_function__?
+INT WinMain(HINSTANCE hInstance,              HINSTANCE hPrevInstance,              PSTR lpCmdLine,             INT nCmdShow) { 	return 0; }
+INT WINAPI WinMain(                     HINSTANCE hInstance, //instance number for the os                     HINSTANCE hPrevInstance, //meaningless parameter used in 16-bit Windows                      PSTR lpCmdLine,  //command-line arguments as unicode string                     INT nCmdShow //flag that says whether the main application window will be minimized, maximized, or shown     			 ) { 	/* code */     return 0; } 

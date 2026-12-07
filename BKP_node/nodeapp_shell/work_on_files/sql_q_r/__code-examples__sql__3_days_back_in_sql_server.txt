@@ -1,0 +1,4 @@
+__code-examples__sql__3_days_back_in_sql_server__?
+DATEADD(HOUR, 2, GETUTCDATE())
+DATEADD(DAY, -3, GETDATE())
+SELECT GETDATE() - 1

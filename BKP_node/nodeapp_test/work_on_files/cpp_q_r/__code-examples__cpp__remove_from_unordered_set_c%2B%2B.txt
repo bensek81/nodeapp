@@ -1,0 +1,2 @@
+__code-examples__cpp__remove_from_unordered_set_c%2B%2B__?
+// By position:	iterator erase ( const_iterator position ); // By key:		size_type erase ( const key_type&amp; k ); // By range:	iterator erase ( const_iterator first, const_iterator last );  myset.erase ( myset.begin() );                    // erasing by iterator myset.erase ( &quot;France&quot; );                         // erasing by key myset.erase ( myset.find(&quot;Japan&quot;), myset.end() ); // erasing by range

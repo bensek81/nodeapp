@@ -1,0 +1,4 @@
+__code-examples__css__margin_vs_padding__?
+Margin is on the outside of block elements, padding is on the inside.  Use margin to separate the block from things outside it Use padding to move the contents away from the edges of the block.  Main differences: - Vertical margins of adjacent items will overlap, padding will not - Padding is included in the click region and background color/image, but not the margin
+padding is the space between the content and the border, whereas margin is the space outside the border.
+/* Answer to: &quot;css padding vs margin&quot; */  /*   Margin is outer space of an element, while padding is inner space   of an element. Margin is the space outside the border of an   element, while padding is the space inside the border of it.   Margin accepts the value of auto: margin: auto , but you can't   set padding to auto.    For more information, head over to:   https://stackoverflow.com/questions/2189452/when-to-use-margin-vs-padding-in-css */

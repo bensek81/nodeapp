@@ -1,0 +1,2 @@
+__code-examples__python__python_read_text_file_into_string__?
+with open('data.txt', 'r') as file:     data = file.read().replace('\n', '')

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_convert_number_to_decimal__?
+var twoPlacedFloat = parseFloat(yourString).toFixed(2)__code-examples__javascript__frameworks__jquery__jquery_convert_number_to_decimal__?
+$(document).ready(function() {
+  $('.add').click(function() {
+     var value = parseFloat($('#total').text()) + parseFloat($(this).data('amount'))/100
+     $('#total').text( value.toFixed(2) );
+  });
+})

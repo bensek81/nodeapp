@@ -1,0 +1,7 @@
+__code-examples__php__convert_date_in_php__?
+To convert the date-time format PHP provides strtotime() and date() function. We change the date format from one format to another.  Change YYYY-MM-DD to DD-MM-YYYY &lt;? php. $currDate = &quot;2020-04-18&quot;; $changeDate = date(&quot;d-m-Y&quot;, strtotime($currDate)); echo &quot;Changed date format is: &quot;. $changeDate. &quot; (MM-DD-YYYY)&quot;; ?&gt;
+$time = strtotime('10/16/2003');  $newformat = date('Y-m-d',$time);  echo $newformat; // 2003-10-16 
+$s = '08/11/2010 19:37:02'; $date = strtotime($s); echo date('Y-m-d H:i:s', $date);
+$originalDate = &quot;2010-03-21&quot;; $newDate = date(&quot;d-m-Y&quot;, strtotime($originalDate));
+$s = '06/10/2011 19:00:02';$date = strtotime($s);echo date('d/M/Y H:i:s', $date);&nbsp;The above one is the one of the example of converting a string to date.&nbsp;echo $s -&gt;format('Y-m-d');&nbsp;The above one is another method 
+phpCopyecho $dateNew = DateTime::createFromFormat('m-d-Y', '03-08-2020')-&gt;format('Y/m/d'); //output: 2020/03/08 

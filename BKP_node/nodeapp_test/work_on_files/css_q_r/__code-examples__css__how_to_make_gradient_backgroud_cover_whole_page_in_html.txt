@@ -1,0 +1,2 @@
+__code-examples__css__how_to_make_gradient_backgroud_cover_whole_page_in_html__?
+/*Basically, add html height 100%. This will stretch your gradient.*/ html {   height:100%; }  body {   background-image: /* put gradient here */;   background-repeat: no-repeat; }

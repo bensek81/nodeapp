@@ -1,0 +1,2 @@
+__code-examples__shell__bash_symlink_everything_in_a_directory__?
+# Basic syntax: ln -s /path/to/directory/* /path/to/symlinks/ # Where: #	- The /path/to/directory/ is where the real files are stored #	- The /path/to/symlinks/ is where the symlinks will be created #	- -s means symlink # Note, I also like to add the -f and -i flags which remove existing #	destination files and prompt before replacement

@@ -1,0 +1,2 @@
+__code-examples__cpp__tree_to_array_c%2B%2B__?
+int[size] array = new int[size];  int index = 0;  void storeInOrder(node root) {  	if (node == null)  		return;  	storeInOrder(root.leftChild());  	array[index++] = root.value;  	storeInOrder(root.rightChild());  } 

@@ -1,0 +1,4 @@
+__code-examples__cpp__initialize_whole_array_to_0_c%2B%2B__?
+std::vector&lt;int&gt; arr(SIZE); for (int i = 0; i &lt; SIZE; i++) {     arr[i] = i; } 
+int *arrayName = new int[10]{0};  //Print array elements for(int i=0; i&lt;10; i++ { cout&lt;&lt;arrayName[i] &lt;&lt;&quot; &quot;; }
+int nScores[100] = {0};

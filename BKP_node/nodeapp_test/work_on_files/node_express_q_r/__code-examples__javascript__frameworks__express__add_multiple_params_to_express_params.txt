@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__express__add_multiple_params_to_express_params__?
+app.get('/hello/:firstname/:lastname', (req, res) => {
+	console.log(req.params);
+	res.send('hello ' + req.params.firstname + ' ' + req.params.lastname);
+});app.get('/fruit/:fruitName/:fruitColor', function(req, res) {
+    var data = {
+        "fruit": {
+            "apple": req.params.fruitName,
+            "color": req.params.fruitColor
+        }
+    }; 
+
+    send.json(data);
+});

@@ -1,0 +1,7 @@
+__code-examples__html__data_attribute_html__?
+var element = document.querySelector('.element'); var dataAttribute = element.getAttribute('data-name'); // replace &quot;data-name&quot; with your data attribute name  console.log(dataAttribute);
+//javascript get html data attribute &lt;button data-id=&quot;1&quot; &gt;Click&lt;/button&gt; &lt;button data-id=&quot;2&quot; &gt;Click&lt;/button&gt; &lt;button data-id=&quot;3&quot; &gt;Click&lt;/button&gt; const btns=document.querySelectorAll('button[data-id]'); [...btns].forEach(btn =&gt; console.log(btn.getAttribute('data-id')))
+$('*[data-id=&quot;your_id&quot;]');
+const article = document.querySelector('#electric-cars');   article.dataset.columns // &quot;3&quot; article.dataset.indexNumber // &quot;12314&quot; article.dataset.parent // &quot;cars&quot;
+&lt;article   id=&quot;voitureelectrique&quot;   data-columns=&quot;3&quot;   data-index-number=&quot;12314&quot;   data-parent=&quot;voitures&quot;&gt; ... &lt;/article&gt; var article = document.getElementById('voitureelectrique');   article.dataset.columns // &quot;3&quot; article.dataset.indexNumber // &quot;12314&quot; article.dataset.parent // &quot;voitures&quot;
+&lt;!-- data-* attritubes can be used on any html element --&gt; &lt;div data-my-custom-data=&quot;true&quot;&gt;&lt;/div&gt;

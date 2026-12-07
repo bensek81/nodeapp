@@ -1,0 +1,2 @@
+__code-examples__python__pandas_series_remove_punctuation__?
+# Define the function to remove the punctuation def remove_punctuations(text):     for punctuation in string.punctuation:         text = text.replace(punctuation, '')     return text # Apply to the DF series df['new_column'] = df['column'].apply(remove_punctuations)

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_where_update_query__?
+DB::table('users')         -&gt;where('id', $id)         -&gt;update([             'status'     =&gt; 1         ]);

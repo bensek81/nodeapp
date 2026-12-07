@@ -1,0 +1,7 @@
+__code-examples__javascript__loop_array_javascript__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  for (var i = 0; i &lt; colors.length; i++) {      console.log(colors[i]);  }
+let array = ['Item 1', 'Item 2', 'Item 3'];  // Here's 4 different ways for (let index = 0; index &lt; array.length; index++) {   console.log(array[index]); }  for (let index in array) {   console.log(array[index]); }  for (let value of array) {   console.log(value); // Will log value in array }  array.forEach((value, index) =&gt; {   console.log(index); // Will log each index   console.log(value); // Will log each value });
+var colors = ['red', 'green', 'blue']; 	 	colors.forEach((color, colorIndex) =&gt; {      console.log(colorIndex + &quot;. &quot; + color);      });
+var txt = &quot;&quot;; var numbers = [45, 4, 9, 16, 25];  numbers.forEach(function(value, index, array) {   txt = txt + value + &quot;&lt;br&gt;&quot;; }); 
+let colors = ['red', 'green', 'blue']; for (const color of colors){     console.log(color); }
+var colors = [&quot;red&quot;, &quot;green&quot;, &quot;blue&quot;]; for(var i = 0; i &lt; colors.length; i++){ 	console.log(colors[i]); }

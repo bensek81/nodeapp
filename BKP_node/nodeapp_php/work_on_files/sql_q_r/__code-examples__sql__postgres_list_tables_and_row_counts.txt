@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_list_tables_and_row_counts__?
+SELECT schemaname,relname,n_live_tup   FROM pg_stat_user_tables   ORDER BY n_live_tup DESC;

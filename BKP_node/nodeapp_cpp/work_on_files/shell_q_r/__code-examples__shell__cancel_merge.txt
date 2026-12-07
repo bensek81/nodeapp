@@ -1,0 +1,6 @@
+__code-examples__shell__cancel_merge__?
+git merge --abort
+git merge --abort 
+git reset --hard HEAD~1 
+git reset --hard HEAD
+// find the commit hash git log --oneline  git revert -m 1 [commit-hash]  // https://www.datree.io/resources/git-undo-merge

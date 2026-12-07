@@ -1,0 +1,4 @@
+__code-examples__html__This_request_has_been_blocked%3B_the_content_must_be_served_over_HTTPS.__?
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;upgrade-insecure-requests&quot;&gt; 
+Add below code to your index.php file for on the https   if((!empty( $_SERVER['HTTP_X_FORWARDED_HOST'])) || (!empty( $_SERVER['HTTP_X_FORWARDED_FOR'])) ) {  	$_SERVER['HTTP_HOST'] = $_SERVER['HTTP_X_FORWARDED_HOST'];  	$_SERVER['HTTPS'] = 'on';  }
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;upgrade-insecure-requests&quot;&gt;  

@@ -1,0 +1,2 @@
+__code-examples__java__logging_to_a_file_log4j__?
+ // How to log to a file using log4j :    String filePath = &quot;D:/Logs/MyFirstLog.log&quot;;  PatternLayout layout = new PatternLayout(&quot;%-5p %d %m%n&quot;);  RollingFileAppender appender = new RollingFileAppender(layout, filePath);  appender.setName(&quot;MyFirstLog&quot;);  appender.setMaxFileSize(&quot;20MB&quot;);  appender.activateOptions();  logger.addAppender(appender);  logger.info(&quot;this will be printed in the provided log file&quot;);

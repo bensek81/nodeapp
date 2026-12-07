@@ -1,0 +1,2 @@
+__code-examples__cpp__ejemplo__?
+   Grafo grafo(V);    int aristas = 0;    for (int v = 0; v &lt; V; ++v)       for (int w : grafo.ady(v))          if (v &lt; w) ++aristas;    cout &lt;&lt; aristas &lt;&lt; '\n'; 

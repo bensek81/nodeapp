@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react_dynamic_load_script__?
+function loadScript(src: string): void {
+  const tag = document.createElement('script')
+  tag.async = false
+  tag.src = src
+  tag.type = "module" // if it's a module
+  document.body.appendChild(tag)
+}

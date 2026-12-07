@@ -1,0 +1,4 @@
+__code-examples__javascript__body-parser_deprecated_undefined_extended_provide_extended_option__?
+app.use(express.urlencoded({ extended: true })) 
+body-parser has been deprecated from express v4.*  Use body-parser package instead. npm i body-parser  import bodyParser from &quot;body-parser&quot;;//for typscript code only, use require for js app.use(bodyParser.json()); app.use(bodyParser.urlencoded({ extended: false }));
+app.use(bodyParser.urlencoded());  app.use(bodyParser.json());

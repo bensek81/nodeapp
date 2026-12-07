@@ -1,0 +1,2 @@
+__code-examples__php__magento_debug_white_page__?
+ini_set('error_reporting', E_ERROR); register_shutdown_function(&quot;fatal_handler&quot;); function fatal_handler() {     $error = error_get_last();     if ($error) {     	echo(&quot;&lt;pre&gt;&quot;);     	print_r($error);     } } 

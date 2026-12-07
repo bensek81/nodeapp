@@ -1,0 +1,135 @@
+__code-examples__javascript__frameworks__react__what_is_react__?
+React is a declarative, efficient, and flexible JavaScript library for
+building user interfaces or UI components. It lets you compose complex UIs
+from small and isolated pieces of code called “components”.
+
+It is used by large, established companies and newly-minted startups 
+alike (Netflix, Airbnb, Instagram, and the New York Times, to name a few). 
+React brings many advantages to the table, making it a better choice 
+than other frameworks like Angular.js.__code-examples__javascript__frameworks__react__what_is_react__?
+step : 1 // First install  firebase-tools
+npm install firebase-tools -g
+
+step : 2 // login in your gmail account and then create one project.
+
+step : 3 // Then go to your project directory 
+firebase login // enter details 
+
+step : 4 
+npm run build
+
+step : 5
+firebase init
+
+// ? What do you want to use as your public directory? build
+// ? Configure as a single-page app (rewrite all urls to /index.html)? Yes
+// ? Set up automatic builds and deploys with GitHub? No
+// ? File build/index.html already exists. Overwrite? No
+
+step : 6 // your project is now deployed 
+firebase deploy
+
+step : 7 
+// go to firebase account 
+// select your project 
+// goto Hoisting 
+__code-examples__javascript__frameworks__react__what_is_react__?
+This is a formatted version of Komadori's answer 
+(https://tinyurl.com/Komadori)
+React is a JavaScript library for building user interfaces. 
+It is maintained by Facebook and a community of 
+individual developers and companies. 
+React can be used as a base in the development of single-page 
+or mobile applications.
+__code-examples__javascript__frameworks__react__what_is_react__?
+React is a JavaScript library for building user interfaces.
+
+It is maintained by Facebook and a community of individual developers and
+companies.
+
+React can be used as a base in the development of single-page or mobile
+applications.
+__code-examples__javascript__frameworks__react__what_is_react__?
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+
+// Example usage: <ShoppingList name="Mark" />__code-examples__javascript__frameworks__react__what_is_react__?
+React is a declarative, efficient, and flexible JavaScript library for
+building user interfaces or UI components. It lets you compose complex UIs
+from small and isolated pieces of code called “components”.
+
+It is used by large, established companies and newly-minted startups 
+alike (Netflix, Airbnb, Instagram, and the New York Times, to name a few). 
+React brings many advantages to the table, making it a better choice 
+than other frameworks like Angular.js.__code-examples__javascript__frameworks__react__what_is_react__?
+step : 1 // First install  firebase-tools
+npm install firebase-tools -g
+
+step : 2 // login in your gmail account and then create one project.
+
+step : 3 // Then go to your project directory 
+firebase login // enter details 
+
+step : 4 
+npm run build
+
+step : 5
+firebase init
+
+// ? What do you want to use as your public directory? build
+// ? Configure as a single-page app (rewrite all urls to /index.html)? Yes
+// ? Set up automatic builds and deploys with GitHub? No
+// ? File build/index.html already exists. Overwrite? No
+
+step : 6 // your project is now deployed 
+firebase deploy
+
+step : 7 
+// go to firebase account 
+// select your project 
+// goto Hoisting 
+__code-examples__javascript__frameworks__react__what_is_react__?
+This is a formatted version of Komadori's answer 
+(https://tinyurl.com/Komadori)
+React is a JavaScript library for building user interfaces. 
+It is maintained by Facebook and a community of 
+individual developers and companies. 
+React can be used as a base in the development of single-page 
+or mobile applications.
+__code-examples__javascript__frameworks__react__what_is_react__?
+React is a JavaScript library for building user interfaces.
+
+It is maintained by Facebook and a community of individual developers and
+companies.
+
+React can be used as a base in the development of single-page or mobile
+applications.
+__code-examples__javascript__frameworks__react__what_is_react__?
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+
+// Example usage: <ShoppingList name="Mark" />

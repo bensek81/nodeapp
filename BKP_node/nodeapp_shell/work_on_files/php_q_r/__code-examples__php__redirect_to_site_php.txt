@@ -1,0 +1,4 @@
+__code-examples__php__redirect_to_site_php__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+header(&quot;Location: /&quot;); exit();
+//Write this in the Controller when working on Laravel.  header('Location:&nbsp;http://www.example.com/'); exit; 

@@ -1,0 +1,2 @@
+__code-examples__sql__multiple_replace_value_mssql__?
+select replace(replace(replace(col, '$', ''), '&pound;', ''), 'n/a', '')

@@ -1,0 +1,2 @@
+__code-examples__cpp__variant_hold_type__?
+template&lt;typename T, typename VARIANT_T&gt; struct variant_member;  template&lt;typename T, typename... ALL_T&gt; struct variant_member&lt;T, std::variant&lt;ALL_T...&gt;&gt;    : public std::disjunction&lt;std::is_same&lt;T, ALL_T&gt;...&gt; {};    // Using as: variant_member&lt;TYPE, VARIANT&gt;::value

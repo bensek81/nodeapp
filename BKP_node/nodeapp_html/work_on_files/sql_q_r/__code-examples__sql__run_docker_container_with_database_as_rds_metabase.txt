@@ -1,0 +1,2 @@
+__code-examples__sql__run_docker_container_with_database_as_rds_metabase__?
+docker run -d -p 3000:3000 \   -e &quot;MB_DB_TYPE=postgres&quot; \   -e &quot;MB_DB_DBNAME=metabase&quot; \   -e &quot;MB_DB_PORT=5432&quot; \   -e &quot;MB_DB_USER=&lt;username&gt;&quot; \   -e &quot;MB_DB_PASS=&lt;password&gt;&quot; \   -e &quot;MB_DB_HOST=my-database-host&quot; \   --name metabase metabase/metabase 

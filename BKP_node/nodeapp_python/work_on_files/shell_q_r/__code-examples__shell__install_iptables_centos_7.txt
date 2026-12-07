@@ -1,0 +1,4 @@
+__code-examples__shell__install_iptables_centos_7__?
+sudo yum install iptables-services sudo systemctl start iptables sudo systemctl enable iptables sudo systemctl status iptables
+sudo systemctl stop firewalld  sudo systemctl disable firewalld  sudo systemctl mask --now firewalld  sudo yum remove firewalld  sudo yum install iptables-services  sudo systemctl start iptables  sudo systemctl enable iptables  sudo systemctl status iptables  sudo iptables -nvL
+iptables

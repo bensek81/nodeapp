@@ -1,0 +1,4 @@
+__code-examples__php__php_set_utf8_encoding__?
+$a = &quot;N&atilde;o&quot;;    echo utf8_encode($a);   
+utf8_encode ( string $data )
+&lt;?php $mysqli = new mysqli(&quot;localhost&quot;,&quot;my_user&quot;,&quot;my_password&quot;,&quot;my_db&quot;);  if ($mysqli -&gt; connect_errno) {   echo &quot;Failed to connect to MySQL: &quot; . $mysqli -&gt; connect_error;   exit(); }  echo &quot;Initial character set is: &quot; . $mysqli -&gt; character_set_name();  // Change character set to utf8 $mysqli -&gt; set_charset(&quot;utf8&quot;);  echo &quot;Current character set is: &quot; . $mysqli -&gt; character_set_name();  $mysqli -&gt; close(); ?&gt;

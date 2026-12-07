@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react_router_dom_current_path_hook__?
+import { useLocation } from 'react-router-dom'
+
+// Location is, for example: http://localhost:3000/users/new
+
+// Care! MyComponent must be inside Router to work
+const MyComponent = () => {
+	const location = useLocation()
+    
+    // location.pathname is '/users/new'
+    return <span>Path is: {location.pathname}</span>
+}
+
+export default MyComponent

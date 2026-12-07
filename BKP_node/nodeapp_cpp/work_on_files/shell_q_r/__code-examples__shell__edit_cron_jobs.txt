@@ -1,0 +1,3 @@
+__code-examples__shell__edit_cron_jobs__?
+# crontab -e
+Step 1 : crontab -e Step 2 : Select your prefered editor for the file. Steo 3 : Add the command that you want to execute from cron and save that file. 		Example : 1 0 * * 0 rm /home/jones/*.log &gt; /dev/null 2&gt;&amp;1 Step 4 : check if cron is activate using command 		crontab -l

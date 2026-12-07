@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__Loop_through_array_react_native__?
+{
+ urArray.map((prop, key) => {
+     console.log(emp);
+     return <Picker.Item label={emp.Name} value={emp.id} />;
+ })
+}
+__code-examples__javascript__frameworks__react__Loop_through_array_react_native__?
+this.items = this.state.cart.map((item, key) =>    <li key={item.id}>{item.name}</li>);

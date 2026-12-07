@@ -1,0 +1,3 @@
+__code-examples__html__nav_bar_activate_in_jinja__?
+{% set navigation_bar = [     ('/', 'index', 'Index'),     ('/downloads/', 'downloads', 'Downloads'),     ('/about/', 'about', 'About') ] -%}  {% set active_page = active_page|default('index') -%} ... &lt;ul id=&quot;navigation&quot;&gt;     {% for href, id, caption in navigation_bar %}     &lt;li{% if id == active_page %} class=&quot;active&quot;{% endif     %}&gt;&lt;a href=&quot;{{ href|e }}&quot;&gt;{{ caption|e }}&lt;/a&gt;     &lt;/li&gt; {% endfor %} &lt;/ul&gt;
+{% extends &quot;layout.html&quot; %} {% set active_page = &quot;index&quot; %}

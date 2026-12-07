@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__react__import_React%2C_%7B_memo_%7D_from_%27react%27%3B__?
+function MyComponent(props) {
+  /* render using props */
+}
+function areEqual(prevProps, nextProps) {
+  /*
+  return true if passing nextProps to render would return
+  the same result as passing prevProps to render,
+  otherwise return false
+  */
+}
+export default React.memo(MyComponent, areEqual);__code-examples__javascript__frameworks__react__import_React%2C_%7B_memo_%7D_from_%27react%27%3B__?
+const MyComponent = React.memo(function MyComponent(props) {
+  /* only rerenders if props change */
+});__code-examples__javascript__frameworks__react__import_React%2C_%7B_memo_%7D_from_%27react%27%3B__?
+function MyComponent(props) {
+  /* render using props */
+}
+function areEqual(prevProps, nextProps) {
+  /*
+  return true if passing nextProps to render would return
+  the same result as passing prevProps to render,
+  otherwise return false
+  */
+}
+export default React.memo(MyComponent, areEqual);__code-examples__javascript__frameworks__react__import_React%2C_%7B_memo_%7D_from_%27react%27%3B__?
+const MyComponent = React.memo(function MyComponent(props) {
+  /* only rerenders if props change */
+});

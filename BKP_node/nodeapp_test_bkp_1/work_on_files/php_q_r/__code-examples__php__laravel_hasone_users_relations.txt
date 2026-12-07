@@ -1,0 +1,2 @@
+__code-examples__php__laravel_hasone_users_relations__?
+    public function user(): \Illuminate\Database\Eloquent\Relations\HasOne     {         return $this-&gt;hasOne(User::class, 'id', 'user_id');     }

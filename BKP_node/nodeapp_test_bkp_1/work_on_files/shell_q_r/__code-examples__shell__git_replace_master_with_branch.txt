@@ -1,0 +1,2 @@
+__code-examples__shell__git_replace_master_with_branch__?
+git checkout better_branch git merge --strategy=ours --no-commit master git commit -m &quot;Replacing master branch with better_branch&quot; git checkout master git merge better_branch git push origin master

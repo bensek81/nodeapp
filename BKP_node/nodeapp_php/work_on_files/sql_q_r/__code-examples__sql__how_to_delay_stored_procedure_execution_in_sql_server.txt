@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_delay_stored_procedure_execution_in_sql_server__?
+How to delay the execution of the stored procedure in SQL SERVER The code below will delay the execution for 2hrs.  BEGIN       WAITFOR DELAY '02:00';       EXECUTE sp_helpdb;   END;   GO 

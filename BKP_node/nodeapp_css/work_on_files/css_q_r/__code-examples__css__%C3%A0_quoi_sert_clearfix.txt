@@ -1,0 +1,2 @@
+__code-examples__css__%C3%A0_quoi_sert_clearfix__?
+#conteneur {   zoom: 1; /* &quot;hasLayout&quot;, emp&ecirc;che le d&eacute;passement               des flottants dans IE 6-7 */ } #conteneur:after {   content: &quot;&quot;;   display: table;   clear: both; }

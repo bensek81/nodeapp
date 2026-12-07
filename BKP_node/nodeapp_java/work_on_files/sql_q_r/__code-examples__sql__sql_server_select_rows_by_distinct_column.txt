@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_select_rows_by_distinct_column__?
+SELECT a.* FROM emails a INNER JOIN    (SELECT email,     MIN(id) as id   FROM emails    GROUP BY email  ) AS b   ON a.email = b.email    AND a.id = b.id;

@@ -1,0 +1,3 @@
+__code-examples__php__php_store_log_in_a_text_file__?
+$log_content=&quot;This line is logged on 2020-08-14 09:55:00&quot;; $myfile = fopen(&quot;log.txt&quot;, &quot;a&quot;) or die(&quot;Unable to open file!&quot;); fwrite($myfile, $log_content); fclose($myfile);
+//Something to write to txt log $log  = &quot;User: &quot;.$_SERVER['REMOTE_ADDR'].' - '.date(&quot;F j, Y, g:i a&quot;).PHP_EOL.         &quot;Attempt: &quot;.($result[0]['success']=='1'?'Success':'Failed').PHP_EOL.         &quot;User: &quot;.$username.PHP_EOL.         &quot;-------------------------&quot;.PHP_EOL; //Save string to log, use FILE_APPEND to append. file_put_contents('./log_'.date(&quot;j.n.Y&quot;).'.log', $log, FILE_APPEND); 

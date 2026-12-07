@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__javascript_if_has_jquery_loaded__?
+window.onload = function() {
+    if (window.jQuery) {  
+        // jQuery is loaded  
+        alert("Yeah!");
+    } else {
+        // jQuery is not loaded
+        alert("Doesn't Work");
+    }
+}

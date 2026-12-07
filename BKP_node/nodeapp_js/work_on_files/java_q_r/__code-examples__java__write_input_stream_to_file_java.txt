@@ -1,0 +1,2 @@
+__code-examples__java__write_input_stream_to_file_java__?
+InputStream pdf = // greate some input stream data try (FileOutputStream outputStream = new FileOutputStream(new File(&quot;/Users/kirkbrown/documents/my.pdf&quot;))) {  			int read; 			byte[] bytes = new byte[1024];  			while ((read = pdf.read(bytes)) != -1) { 				outputStream.write(bytes, 0, read); 			} 		}

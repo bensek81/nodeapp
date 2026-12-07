@@ -1,0 +1,3 @@
+__code-examples__javascript__discord.js_join_voice_channel__?
+if(!message.member.voice.channel) return message.channel.send(&quot;Please connect to a voice channel!&quot;); //If you are not in the voice channel, then return a message message.member.voice.channel.join(); //Join the voice channel
+const VCchannelID = ('id'); const VCchannel = guild.channels.cache.get(VCchannelID); VCchannel.join();

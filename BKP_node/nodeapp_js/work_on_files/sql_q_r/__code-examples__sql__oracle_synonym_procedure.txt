@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_synonym_procedure__?
+-- Can be a table, package, procedure... CREATE OR REPLACE SYNONYM syn_name FOR my_schema.my_procedure;       CREATE OR REPLACE PUBLIC SYNONYM syn_name FOR my_schema.my_procedure;  -- Through a dblink: CREATE OR REPLACE SYNONYM syn_name FOR my_schema.my_procedure@my_dblink;

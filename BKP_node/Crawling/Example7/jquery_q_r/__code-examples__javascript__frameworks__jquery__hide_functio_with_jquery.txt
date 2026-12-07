@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__hide_functio_with_jquery__?
+<script>
+// We have to use hide function to hide the element as well.
+$(‘#hide_elem’).click(function(){
+		$(‘#elem’).hide();
+});
+	// This is the actual function which show how to call show function.
+	$(‘#show_elem’).click(function(){
+		$(‘#elem’).show();
+});
+
+</script>
+<div id=”hide_elem”></div>
+<div id=”show_elem”></div>
+<div id=”elem”></div>

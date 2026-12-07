@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_isalphanum__?
+string test = &quot;Ab4 :&quot;; std::isalnum(test[0]);	//true std::isalnum(test[1]);	//true std::isalnum(test[2]);	//true std::isalnum(test[3]);	//false std::isalnum(test[4]);	//false

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_flip_a_list_in_java__?
+import java.util.ArrayList; import java.util.Arrays; import java.util.Collections; import java.util.List;   // Program to in-place reverse a list in Java class Main {     public static void main(String[] args)     {         List&lt;String&gt; colors = new ArrayList&lt;&gt;(Arrays.asList(&quot;RED&quot;, &quot;BLUE&quot;, &quot;BLACK&quot;));           Collections.reverse(colors);         System.out.println(colors);     } }

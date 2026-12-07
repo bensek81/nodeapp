@@ -1,0 +1,17 @@
+549
+
+Tue Oct 12 2021 10:54:30 GMT+0100 (GMT+01:00)
+
+ compare date mysql
+
+SELECT
+  *
+FROM
+  players
+WHERE
+  DATE(us_reg_date) BETWEEN '2000-07-05' AND '2011-11-10' 5 * (DATEDIFF(@ E, @ S) DIV 7) + MID(
+    '0123444401233334012222340111123400001234000123440',
+    7 * WEEKDAY(@ S) + WEEKDAY(@ E) + 1,
+    1
+  )
+

@@ -1,0 +1,4 @@
+__code-examples__shell__enable_ufw_ubuntu__?
+sudo ufw enable
+sudo ufw allow http sudo ufw allow 80  
+sudo ufw allow from 15.15.15.0/24  to any port 22 

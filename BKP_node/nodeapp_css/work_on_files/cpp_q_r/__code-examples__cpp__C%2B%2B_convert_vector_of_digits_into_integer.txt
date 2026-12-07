@@ -1,0 +1,3 @@
+__code-examples__cpp__C%2B%2B_convert_vector_of_digits_into_integer__?
+// Convert integer to vector of digits vector&lt;int&gt; int_to_vector(long long n) {      vector&lt;int&gt; vec;     while (n != 0) {         vec.push_back(n%10);         n /= 10;     }     reverse(vec.begin(), vec.end());     return vec; }
+// Convert vector of digits to integer long long vector_to_int(vector&lt;int&gt; num) {      long long n = 0;     int N = num.size();     for (int i = 0; i &lt; N; i++) {         n += num[i]*pow(10, N-i-1);     }     return n; }

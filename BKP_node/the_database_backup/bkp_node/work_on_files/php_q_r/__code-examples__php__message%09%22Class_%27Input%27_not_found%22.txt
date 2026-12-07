@@ -1,0 +1,2 @@
+__code-examples__php__message%09%22Class_%27Input%27_not_found%22__?
+Input facade definition from config/app.php hence you have to manually add that in to aliases array as below,  'Input' =&gt; Illuminate\Support\Facades\Input::class,  Or You can import Input facade directly as required,  use Illuminate\Support\Facades\Input;

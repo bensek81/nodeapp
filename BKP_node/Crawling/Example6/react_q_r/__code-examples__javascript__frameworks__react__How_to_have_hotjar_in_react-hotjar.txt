@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__How_to_have_hotjar_in_react-hotjar__?
+import { hotjar } from 'react-hotjar';
+
+hotjar.initialize(hjid, hjsv);
+<!-- Optional identify call -->
+hotjar.identify('USER_ID', { userProperty: 'value' });

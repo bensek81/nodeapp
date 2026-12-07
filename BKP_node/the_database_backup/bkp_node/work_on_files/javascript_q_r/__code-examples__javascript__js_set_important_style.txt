@@ -1,0 +1,2 @@
+__code-examples__javascript__js_set_important_style__?
+function myFunction() {     var x = document.querySelectorAll(&quot;#testDiv p.example&quot;);     x[0].style.setProperty(&quot;background-color&quot;, &quot;red&quot;, &quot;important&quot;); }

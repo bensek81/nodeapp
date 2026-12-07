@@ -1,0 +1,3 @@
+__code-examples__python__max_of_a_dict__?
+dic={0: 1.4984074067880424, 1: 1.0984074067880423, 2: 1.8984074067880425, 3: 2.2984074067880425, 4: 2.2984074067880425} max_value = max(dic.values())  # maximum value max_keys = [k for k, v in dic.items() if v == max_value] # getting all keys containing the `maximum`  print(max_value, max_keys)
+# Basic syntax: key_with_max_value = max(dictionary, key=dictionary.get)  # Note, to get the max value itself, you can do either of the following: max_value = dictionary[max(dictionary, key=dictionary.get)] max_value = max(dictionary.values())  # Example usage: dictionary = {&quot;a&quot;: 1, &quot;b&quot;: 2, &quot;c&quot;: 3} max(dictionary, key=dictionary.get) --&gt; 'c'

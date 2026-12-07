@@ -1,0 +1,3 @@
+__code-examples__php__find_index_of_a_character_in_a_string_php__?
+&lt;?php echo strpos(&quot;I love php, I love php too!&quot;,&quot;php&quot;); ?&gt; 
+ &lt;?php //&nbsp;Get&nbsp;the&nbsp;first&nbsp;character&nbsp;of&nbsp;a&nbsp;string $str&nbsp;=&nbsp;'This&nbsp;is&nbsp;a&nbsp;test.'; $first&nbsp;=&nbsp;$str[0];  //&nbsp;Get&nbsp;the&nbsp;third&nbsp;character&nbsp;of&nbsp;a&nbsp;string $third&nbsp;=&nbsp;$str[2];  //&nbsp;Get&nbsp;the&nbsp;last&nbsp;character&nbsp;of&nbsp;a&nbsp;string. $str&nbsp;=&nbsp;'This&nbsp;is&nbsp;still&nbsp;a&nbsp;test.'; $last&nbsp;=&nbsp;$str[strlen($str)-1];  //&nbsp;Modify&nbsp;the&nbsp;last&nbsp;character&nbsp;of&nbsp;a&nbsp;string $str&nbsp;=&nbsp;'Look&nbsp;at&nbsp;the&nbsp;sea'; $str[strlen($str)-1]&nbsp;=&nbsp;'e';  ?&gt;  

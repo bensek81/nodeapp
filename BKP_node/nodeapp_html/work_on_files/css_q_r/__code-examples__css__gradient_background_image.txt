@@ -1,0 +1,7 @@
+__code-examples__css__gradient_background_image__?
+/* A gradient tilted 100 degrees,    starting gray and finishing black */  .class {     background: linear-gradient(100deg, rgba(63, 63, 63, 0.8) 0%, rgba(255, 255, 255, 0) 25%); }  /* A gradient going from the bottom to top    starting red and finishing orange */  .class {     background: linear-gradient(to top, #f32b60, #ff8f1f); } 
+body {   background: #eb01a5;   background-image: url(&quot;IMAGE_URL&quot;); /* fallback */   background-image: url(&quot;IMAGE_URL&quot;), linear-gradient(#eb01a5, #d13531); /* W3C */ }
+.background_img {     background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)), url(../Image/bg.jpg);     /* background-image: url(../Image/bg.jpg); */     width: 100%;     height: auto;     background-repeat: no-repeat !important;     background-size: cover !important;     background-position: center !important; }
+#show_bg_2 {   background-image:   /*two color gradient over an image*/ linear-gradient(to bottom, rgba(245, 246, 252, 0.52),  rgba(117, 19, 93, 0.73)),url('images/background.jpg');   width: 80%; height: 400px; background-size: cover; }
+background-image: url(&quot;IMAGE_URL&quot;), linear-gradient(#eb01a5, #d13531);
+body {     background:linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(IMAGE_URL); }

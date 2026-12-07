@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_add_default_constraint_in_mysql__?
+ALTER TABLE &quot;name_table&quot; ALTER &quot;name_column&quot;  SET DEFAULT value_default;
+//Sql Server  //Add a table  ALTER TABLE clients ADD Points INT DEFAULT 0 //Edit an existing table ALTER TABLE clients ADD CONSTRAINT points DEFAULT 0 FOR Points
+Name Varchar(255) default &quot;Fred&quot;

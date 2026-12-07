@@ -1,0 +1,4 @@
+__code-examples__python__python_pandas_difference_between_two_data_frames__?
+diff_df = pd.merge(df1, df2, how='outer', indicator='Exist')  diff_df = diff_df.loc[diff_df['Exist'] != 'both']
+source_df.merge(target_df,how='left',indicator=True).loc[lambda x:x['_merged']!='both']
+# by doing outer, you will get records from both the sides. f = df1.merge(df2,indicator = True, how='outer').loc[lambda x : x['_merge']!='both'] Out[421]:     A  B     _merge 1  2  3  left_only 2  3  4  left_only 3  3  4  left_only  left_unique_result = f.loc[lambda x: x['_merge'] == 'left_only'] right_unique_result = f.loc[lambda x: x['_merge'] == 'right_only']

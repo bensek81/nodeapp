@@ -1,0 +1,2 @@
+__code-examples__python__mongodb_python_get_all_documents__?
+from pymongo import MongoClient  if __name__ == '__main__':     client = MongoClient(&quot;localhost&quot;, 27017, maxPoolSize=50)     db = client.localhost     collection = db['chain']     cursor = collection.find({})     for document in cursor:           print(document)

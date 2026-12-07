@@ -1,0 +1,4 @@
+__code-examples__javascript__js_not_equal_to_null__?
+if (variable !== null) { 	//code }  //Or, if you're expecting null as a string ('null'):  if (variable != null) { 	//code }  //!== means not equal to, just like !=, but !== checks that the datatype is the same, whereas != doesn't. //Example: (null !== &quot;null&quot;) = true		(null != &quot;null&quot;) = false
+//Even if the value is 0, this will execute.   if (myVar !== null) {...}  //If you don't want it to execute when it's 0, then set it as  if (myVar) {...}  //This will return false if var value is 0.
+if (Var === null) {  //code goes here } 

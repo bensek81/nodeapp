@@ -1,0 +1,7 @@
+__code-examples__php__php_array_loop__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+for ($i = 0; $i &lt; count($array); $i++) {     echo $array[$i]['filename'];     echo $array[$i]['filepath']; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+foreach($array as $i =&gt; $item) {     echo $item[$i]['filename'];     echo $item[$i]['filepath'];      // $array[$i] is same as $item }
+$letters = ['a','b','c']; foreach ($letters as $item) {   echo $item; }
+foreach($array as $item) {     echo $item['filename'];     echo $item['filepath'];      // to know what's in $item     echo '&lt;pre&gt;'; var_dump($item); }

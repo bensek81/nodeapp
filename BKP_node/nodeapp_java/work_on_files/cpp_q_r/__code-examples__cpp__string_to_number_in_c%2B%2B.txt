@@ -1,0 +1,7 @@
+__code-examples__cpp__string_to_number_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;string&gt;  int main() {      std::string str = &quot;123&quot;;     int num;      // using stoi() to store the value of str1 to x     num = std::stoi(str);      std::cout &lt;&lt; num;      return 0; }
+int thing = std::stoi(string);
+// For C++11 and later versions string str1 = &quot;45&quot;;  string str2 = &quot;3.14159&quot;;  string str3 = &quot;31337 geek&quot;;   int myint1 = stoi(str1);  int myint2 = stoi(str2);  int myint3 = stoi(str3);   // Output stoi(&quot;45&quot;) is 45 stoi(&quot;3.14159&quot;) is 3 stoi(&quot;31337 geek&quot;) is 31337 
+atoi( str.c_str() )
+#include&lt;string&gt; string str1 = &quot;45&quot;;  string str2 = &quot;3.14159&quot;;  string str3 = &quot;31337 geek&quot;;  int myint1 = stoi(str1); std::cout&lt;&lt;stoi(str1);
+string s = &quot;123&quot;; int n = s.size(); int num = 0;  for(int i = 0 ; i&lt;n;i++)//this what stoi built function do XD  {   num = num*10+(s[i]-'0');  }

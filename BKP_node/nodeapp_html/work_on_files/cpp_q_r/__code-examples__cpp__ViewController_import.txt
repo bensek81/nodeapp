@@ -1,0 +1,2 @@
+__code-examples__cpp__ViewController_import__?
+import { Component } from '@angular/core'; import { ViewController } from 'ionic-angular';  @Component({...}) export class MyPage{    constructor(public viewCtrl: ViewController) {}  } 

@@ -1,0 +1,5 @@
+__code-examples__php__Allowed_memory_size_of_1610612736_bytes_exhausted_%28tried_to_allocate_4096_bytes%29_in_phar%3A%2F%2F%2Fusr%2Flocal%2FCellar%2Fcomposer%2F1.9.1%2Fbin%2Fcomposer%2Fsrc%2FComposer%2FDependencyResolver%2FSolver.php_on_line_223_mac__?
+export COMPOSER_MEMORY_LIMIT=-1
+php --ini  nano /etc/php5/cli/php.ini (it could be different for you)  Search for memory_limit by (ctrl + w)    make memory_limit to -1 or 2G (depending on what you can increase to)    save by (ctrl + x) then enter 
+Fatal error: Allowed memory size of 1610612736 bytes exhausted  export COMPOSER_MEMORY_LIMIT=-1 and restart composer update 
+;memory_limit=512M  

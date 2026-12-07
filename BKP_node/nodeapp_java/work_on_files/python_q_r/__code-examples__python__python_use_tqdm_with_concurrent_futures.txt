@@ -1,0 +1,2 @@
+__code-examples__python__python_use_tqdm_with_concurrent_futures__?
+import concurrent.futures import tqdm  work_list = list(range(32768))   def calc(x):     return x ** x   with concurrent.futures.ProcessPoolExecutor() as executor:     list(tqdm.tqdm(executor.map(calc, work_list), total=len(work_list)))

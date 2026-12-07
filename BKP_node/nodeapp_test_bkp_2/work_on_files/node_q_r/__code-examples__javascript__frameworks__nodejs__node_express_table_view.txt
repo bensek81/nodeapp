@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__node_express_table_view__?
+<table>
+  <tr>
+    <th>id</th><th>Name</th>
+  </tr>
+
+  <% for (var i = 0; i < data.length; i++) { %>
+    <tr>
+      <td><%= data[i].id %></td>
+      <td><%= data[i].name %></td>
+    </tr>    
+  <% } %>
+</table>

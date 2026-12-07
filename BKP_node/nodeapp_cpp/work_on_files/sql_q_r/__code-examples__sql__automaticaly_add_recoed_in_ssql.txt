@@ -1,0 +1,2 @@
+__code-examples__sql__automaticaly_add_recoed_in_ssql__?
+CREATE TRIGGER Product_Details_tr  BEFORE INSERT ON Product_Details  FOR EACH ROW  SET NEW.User_ID = CURRENT_USER();

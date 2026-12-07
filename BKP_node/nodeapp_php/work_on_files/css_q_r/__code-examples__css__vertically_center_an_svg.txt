@@ -1,0 +1,2 @@
+__code-examples__css__vertically_center_an_svg__?
+.svg-wrapper {   display: flex;   align-items: center;   height: 100%; }  .svg-wrapper &gt; svg {   display: block;   margin: 0 auto;   text-align: center; }

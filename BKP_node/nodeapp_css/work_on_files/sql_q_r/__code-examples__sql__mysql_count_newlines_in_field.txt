@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_count_newlines_in_field__?
+select LENGTH(my_column)-LENGTH(REPLACE(my_column, '\n', '')) as total_new_lines

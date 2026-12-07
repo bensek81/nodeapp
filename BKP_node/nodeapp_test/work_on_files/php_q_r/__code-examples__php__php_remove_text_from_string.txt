@@ -1,0 +1,3 @@
+__code-examples__php__php_remove_text_from_string__?
+&lt;?php   //Replace the characters &quot;world&quot; in the string &quot;Hello world!&quot; with &quot;Peter&quot;: echo str_replace(&quot;world&quot;,&quot;Peter&quot;,&quot;Hello world!&quot;); ?&gt;
+$words = preg_replace('/[0-9]+/', '', $words); 

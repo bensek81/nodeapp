@@ -1,0 +1,2 @@
+__code-examples__java__copy_to_clipboard_android_studio__?
+ClipboardManager clipboard = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);   ClipData clip = ClipData.newPlainText(label, text);  clipboard.setPrimaryClip(clip);

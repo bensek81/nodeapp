@@ -1,0 +1,2 @@
+__code-examples__python__django.core.exceptions.ImproperlyConfigured%3A_WSGI_application_%27souroSANOU.wsgi.application%27_could_not_be_loaded%3B_Error_importing_module.__?
+Change the line in settings.py as below  WSGI_APPLICATION = 'application' to WSGI_APPLICATION = 'wsgi.application'

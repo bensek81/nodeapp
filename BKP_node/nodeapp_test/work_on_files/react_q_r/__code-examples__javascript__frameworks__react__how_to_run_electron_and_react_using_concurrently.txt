@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__how_to_run_electron_and_react_using_concurrently__?
+please note that you also have to install concurrently if not already installed
+
+second one : install concurrently and run this (on windows though)
+add the following to package.json file
+
+"electron-dev": "concurrently \"SET BROWSER=none&&npm run start\" \"wait-on http://localhost:3000 && electron .\""__code-examples__javascript__frameworks__react__how_to_run_electron_and_react_using_concurrently__?
+please note that you also have to install concurrently if not already installed
+
+second one : install concurrently and run this (on windows though)
+add the following to package.json file
+
+"electron-dev": "concurrently \"SET BROWSER=none&&npm run start\" \"wait-on http://localhost:3000 && electron .\""

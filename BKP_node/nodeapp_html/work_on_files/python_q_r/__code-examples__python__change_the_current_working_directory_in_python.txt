@@ -1,0 +1,4 @@
+__code-examples__python__change_the_current_working_directory_in_python__?
+import os  path = os.getcwd()  print(path) # /Users/mbp/Documents/my-project/python-snippets/notebook  print(type(path)) # &lt;class 'str'&gt; 
+import os os.getcwd() 
+import os cdir = os.getcwd() # it will return current working directory print(&quot;Previous_dir&quot;,cdir) # Previous_dir C:\Users\..\Desktop\python os.chdir('C:/Users/../Desktop/desire_folder') #chdir used for change direcotry print(&quot;Current_dir&quot;,cdir) # Current_dir C:\Users\..\Desktop\python\teamspirit

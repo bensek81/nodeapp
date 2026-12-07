@@ -1,0 +1,7 @@
+__code-examples__html__for_loop_vue__?
+&lt;ul id=&quot;example-2&quot;&gt;   &lt;li v-for=&quot;(item, index) in items&quot;&gt;     {{ parentMessage }} - {{ index }} - {{ item.message }}   &lt;/li&gt; &lt;/ul&gt;
+&lt;!-- To gain access to the array index: --&gt; &lt;ul&gt;     &lt;li v-for=&quot;(game, index) in games&quot;&gt;&lt;/li&gt; &lt;/ul&gt; &lt;!-- 	You only want the index in specific cases. Use `:key` as 	standard. See the other greps. --&gt;
+&lt;ul id=&quot;v-for-object&quot; class=&quot;demo&quot;&gt;   &lt;li v-for=&quot;value in object&quot;&gt;     {{ value }}    &lt;/li&gt; &lt;/ul&gt;
+var example2 = new Vue({   el: '#example-2',   data: {     parentMessage: 'Parent',     items: [       { message: 'Foo' },       { message: 'Bar' }     ]   } })
+&lt;ul&gt;   &lt;li v-for=&quot;item in items&quot; :key=&quot;item.id&quot;&gt;...&lt;/li&gt; &lt;/ul&gt;
+&lt;div v-for=&quot;item of items&quot;&gt;&lt;/div&gt;

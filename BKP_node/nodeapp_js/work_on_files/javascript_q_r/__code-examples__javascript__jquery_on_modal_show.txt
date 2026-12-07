@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_on_modal_show__?
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide');
+$(window).on('shown.bs.modal', function() {      $('#code').modal('show');     alert('shown'); });
+.ui-dialog { z-index: 1100 !important ;}
+&lt;!-- Modal HTML embedded directly into document --&gt; &lt;div id=&quot;ex1&quot; class=&quot;modal&quot;&gt;   &lt;p&gt;Thanks for clicking. That felt good.&lt;/p&gt;   &lt;a href=&quot;#&quot; rel=&quot;modal:close&quot;&gt;Close&lt;/a&gt; &lt;/div&gt;  &lt;!-- Link to open the modal --&gt; &lt;p&gt;&lt;a href=&quot;#ex1&quot; rel=&quot;modal:open&quot;&gt;Open Modal&lt;/a&gt;&lt;/p&gt;
+Open bootstrap modal by jQuery

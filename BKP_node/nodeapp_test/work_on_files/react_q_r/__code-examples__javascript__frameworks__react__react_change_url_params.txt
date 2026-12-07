@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_change_url_params__?
+history.push({
+  pathname: '/dresses',
+  search: '?color=blue'
+})__code-examples__javascript__frameworks__react__react_change_url_params__?
+this.props.history.push({
+    pathname: '/client',
+    search: "?" + new URLSearchParams({clientId: clientId}).toString()
+})__code-examples__javascript__frameworks__react__react_change_url_params__?
+if (history.pushState) {
+    var newurl = window.location.protocol + "//" + window.location.host + window.location.pathname + '?myNewUrlQuery=1';
+    window.history.pushState({path:newurl},'',newurl);
+}

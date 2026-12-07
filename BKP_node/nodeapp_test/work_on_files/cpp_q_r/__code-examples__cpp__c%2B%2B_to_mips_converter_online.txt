@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_to_mips_converter_online__?
+#include &lt;iostream&gt;    using namespace std;    int main()  {      int i,arr[10],sum=0;        cout&lt;&lt;&quot;Enter 10 elements:&quot;;      for(i=0;i&lt;10;++i)          cin&gt;&gt;arr[i];        for(i=0;i&lt;10;++i)          sum=sum+arr[i];      cout&lt;&lt;&quot;Sum of numbers is:&quot;&lt;&lt;sum;        return 0;  }

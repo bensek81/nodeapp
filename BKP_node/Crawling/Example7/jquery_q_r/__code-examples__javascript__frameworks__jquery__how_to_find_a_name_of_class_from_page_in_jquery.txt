@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+//jQuery get class name of element 
+var className=$('#myElementID').attr('class');
+__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+var myVar = $("#start").find('.myClass').val();__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+if ($(".Mandatory").length > 0) {
+    // Do stuff with $(".Mandatory")
+    $(".Mandatory").each(function() {
+        // "this" points to current item in looping through all elements with
+        // class="Mandatory"
+        $(this).doSomejQueryWithElement();
+    }); 
+}
+__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+$("input[type='submit']").click(function() {
+    if ($(".Mandatory").length > 0) {
+        // Do some code here
+    }
+});
+__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+if ($('.Mandatory').length > 0) {
+  //do your thing
+}
+__code-examples__javascript__frameworks__jquery__how_to_find_a_name_of_class_from_page_in_jquery__?
+$('.Mandatory').each(function(){
+  //do your thing
+});

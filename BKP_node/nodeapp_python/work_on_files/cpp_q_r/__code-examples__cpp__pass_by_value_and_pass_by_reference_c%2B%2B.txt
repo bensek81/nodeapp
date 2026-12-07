@@ -1,0 +1,2 @@
+__code-examples__cpp__pass_by_value_and_pass_by_reference_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  void by_value(int x) {   x *= 2; }  void by_reference(int &amp;x) {   x *= 2; }  int main() {   int a1 = 5, a2 = 5;    cout &lt;&lt; &quot;Before: a1 = &quot; &lt;&lt; a1 &lt;&lt; &quot;, a2 = &quot; &lt;&lt; a2 &lt;&lt; &quot;\n&quot;;      by_value(a1);   by_reference(a2);    cout &lt;&lt; &quot;After: a1 = &quot; &lt;&lt; a1 &lt;&lt; &quot;, a2 = &quot; &lt;&lt; a2 &lt;&lt; &quot;\n&quot;;    return 0; }

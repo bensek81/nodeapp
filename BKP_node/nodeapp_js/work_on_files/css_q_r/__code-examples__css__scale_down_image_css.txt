@@ -1,0 +1,5 @@
+__code-examples__css__scale_down_image_css__?
+.container {   width: 50%;   height: 200px;   overflow: hidden; }  .container img {   max-width: 100%;   height: auto;   display: block; }
+img.resize {     width: 540px; /* you can use % */     height: auto; } 
+&lt;div style=&quot;width: 200px; height: 200px;&quot;&gt; &lt;img src=&quot;imagen\imagen1.jpg&quot; style=&quot;width: 100px; height: 100px;&quot;/&gt; &lt;/div&gt;
+/*for scaling down  */ img {   max-height: 70px;   max-width: 70px;   object-fit: scale-down; }

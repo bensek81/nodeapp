@@ -1,0 +1,2 @@
+__code-examples__python__two_elements_at_a_time_in_list_comprehension__?
+&gt;&gt;&gt; f1 = lambda x: x &gt;&gt;&gt; f2 = lambda x: 10*x  &gt;&gt;&gt; [f(x) for x in range(5) for f in (f1,f2)] [0, 0, 1, 10, 2, 20, 3, 30, 4, 40] 

@@ -1,0 +1,2 @@
+__code-examples__javascript__html_string_to_html__?
+/**  * Convert a template string into HTML DOM nodes  * @param  {String} str The template string  * @return {Node}       The template HTML  */ var stringToHTML = function (str) { 	var parser = new DOMParser(); 	var doc = parser.parseFromString(str, 'text/html'); 	return doc.body; }; 

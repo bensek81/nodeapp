@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_and_enable_docker_on_command_line_with_EC2_instance__?
+sudo yum update -y sudo amazon-linux-extras install docker -y sudo systemctl start docker sudo systemctl enable docker sudo usermod -a -G docker ec2-user (to avoid sudo command usage) newgrp docker (to avoid sudo command usage)

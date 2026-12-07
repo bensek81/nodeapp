@@ -1,0 +1,2 @@
+__code-examples__sql__sql_last_7_days__?
+ SELECT id, NewsHeadline as news_headline, NewsText as news_text, state CreatedDate as created_on  FROM News   WHERE CreatedDate &gt;= DATEADD(day,-7, GETDATE())

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_bootstrap_checkbox_val__?
+$('#uho').prop('checked')
+
+if($('#uho').prop('checked')){
+    $.cookie("typpaliva", "Diesel");
+}
+else {
+    $.cookie("typpaliva", "Benzin");
+}

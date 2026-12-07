@@ -1,0 +1,2 @@
+__code-examples__python__unique_words_from_pandas__?
+results = set() df['text'].str.lower().str.split().apply(results.update)

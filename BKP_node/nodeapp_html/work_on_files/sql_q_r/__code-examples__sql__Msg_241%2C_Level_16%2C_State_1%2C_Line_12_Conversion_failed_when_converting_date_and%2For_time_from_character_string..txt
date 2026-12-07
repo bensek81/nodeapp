@@ -1,0 +1,2 @@
+__code-examples__sql__Msg_241%2C_Level_16%2C_State_1%2C_Line_12_Conversion_failed_when_converting_date_and%2For_time_from_character_string.__?
+DECLARE @Value nVarchar(MAX)='2016-03-01 00:00:00.000000' SELECT CONVERT(DATETIME,LEFT(@Value,23),101) 

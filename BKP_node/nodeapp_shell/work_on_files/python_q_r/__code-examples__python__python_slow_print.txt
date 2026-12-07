@@ -1,0 +1,5 @@
+__code-examples__python__python_slow_print__?
+import sys import time def slowprint(s): 	for c in s + '\n': 		sys.stdout.write(c) 		sys.stdout.flush() 		time.sleep(1./10) slowprint(&quot;this this writen slowly in my terminal&quot;)
+def slowPrint(string):     for char in range(len(string)):         print(string[char], end=&quot;&quot;)         #time.sleep(x) can be used for a longer wait but is not needed...         #for a noticable reduction in output speed     print(&quot;&quot;) 
+#pip install slowprint from slowprint.slowprint import * slowprint(&quot;Hello World, this is slow print&quot;, 0.1) #slowprint(&lt;Text to print&gt;, &lt;speed in seconds&gt;)
+#pip install slowprint from slowprint.slowprint import * slowprint(&quot;Hello World, this is slow print&quot;, 0.1)

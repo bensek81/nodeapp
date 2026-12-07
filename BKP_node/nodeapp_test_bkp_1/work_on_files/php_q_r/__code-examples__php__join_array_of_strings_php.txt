@@ -1,0 +1,4 @@
+__code-examples__php__join_array_of_strings_php__?
+$arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot;, &quot;,$arr);
+$values = array_map('array_pop', $array); $imploded = implode(',', $values); 
+$arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot;,&quot;,$arr);

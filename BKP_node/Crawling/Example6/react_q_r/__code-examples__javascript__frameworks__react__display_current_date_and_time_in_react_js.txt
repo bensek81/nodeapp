@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__display_current_date_and_time_in_react_js__?
+export function getCurrentDate(separator=''){
+
+let newDate = new Date()
+let date = newDate.getDate();
+let month = newDate.getMonth() + 1;
+let year = newDate.getFullYear();
+
+return `${year}${separator}${month<10?`0${month}`:`${month}`}${separator}${date}`
+}__code-examples__javascript__frameworks__react__display_current_date_and_time_in_react_js__?
+{new Date().toLocaleString() + ""}

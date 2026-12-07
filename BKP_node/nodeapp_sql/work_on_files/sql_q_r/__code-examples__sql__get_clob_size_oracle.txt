@@ -1,0 +1,2 @@
+__code-examples__sql__get_clob_size_oracle__?
+SELECT (DBMS_LOB.getlength(your_column_name))/1024/1024 AS SizeMB FROM your_table

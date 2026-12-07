@@ -1,0 +1,7 @@
+__code-examples__sql__changing_column_names_in_sql_query_results__?
+--The following example renames the column TerritoryID in the table Sales.SalesTerritory to TerrID in the AdventureWorks database.  EXEC sp_rename 'Sales.SalesTerritory.TerritoryID', 'TerrID', 'COLUMN';
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;
+ALTER TABLE table_name CHANGE COLUMN old_name TO new_name; 
+SELECT NAME AS &quot;Employee Name&quot; FROM PEOPLE;  SELECT p.NAME AS &quot;Employee Name&quot;, s.SALARY AS &quot;Employee Salary&quot; FROM PEOPLE p JOIN SALARIES s ON p.ID = s.ID;
+MySQL: ALTER TABLE Customer CHANGE Address Addr char(50);  Oracle: ALTER TABLE Customer RENAME COLUMN Address TO Addr;
+SELECT data.column AS `Label`

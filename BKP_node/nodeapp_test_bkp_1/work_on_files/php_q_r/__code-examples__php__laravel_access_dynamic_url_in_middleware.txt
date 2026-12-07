@@ -1,0 +1,2 @@
+__code-examples__php__laravel_access_dynamic_url_in_middleware__?
+//do this in your middleware public function handle($request, Closure $next) {     dd($request-&gt;route()-&gt;parameters());     return $next($request); }  //or you can try this  public function handle($request, Closure $next) {   dd($request-&gt;route('parameter_name'));     return $next($request); }

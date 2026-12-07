@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_import_a_JavaScript_file__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;path-to-javascript-file.js&quot;&gt;&lt;/script&gt;
+// jQuery $.getScript('/path/to/imported/script.js', function() {     // script is now loaded and executed.     // put your dependent JS here. });
+var jsFile = document.createElement(&quot;script&quot;); jsFile.src = &quot;homePage.js&quot;;  // it can be path also  &quot;{themes('/scripts/homePage.js')}&quot; document.body.appendChild(jsFile);  //append it as src to body

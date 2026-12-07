@@ -1,0 +1,2 @@
+__code-examples__css__terraform_rds__?
+resource &quot;aws_db_instance&quot; &quot;default&quot; {   allocated_storage    = 10   engine               = &quot;mysql&quot;   engine_version       = &quot;5.7&quot;   instance_class       = &quot;db.t3.micro&quot;   name                 = &quot;mydb&quot;   username             = &quot;foo&quot;   password             = &quot;foobarbaz&quot;   parameter_group_name = &quot;default.mysql5.7&quot;   skip_final_snapshot  = true }

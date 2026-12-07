@@ -1,0 +1,2 @@
+__code-examples__php__php_mysql_if_exists__?
+$mysqli = new mysqli(SERVER, DBUSER, DBPASS, DATABASE); $result = $mysqli-&gt;query(&quot;SELECT id FROM mytable WHERE city = 'c7'&quot;); if($result-&gt;num_rows == 0) {      // row not found, do stuff... } else {     // do other stuff... } $mysqli-&gt;close();

@@ -1,0 +1,2 @@
+__code-examples__php__get_parent_page_link_wordpress__?
+&lt;?php global $post;   if ( $post-&gt;post_parent ) { ?&gt;     &lt;a href=&quot;&lt;?php echo get_permalink( $post-&gt;post_parent ); ?&gt;&quot; &gt;     &lt;?php echo get_the_title( $post-&gt;post_parent ); ?&gt;     &lt;/a&gt; &lt;?php } ?&gt;

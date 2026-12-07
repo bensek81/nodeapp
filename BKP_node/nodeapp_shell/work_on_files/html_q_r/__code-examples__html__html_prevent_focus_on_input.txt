@@ -1,0 +1,2 @@
+__code-examples__html__html_prevent_focus_on_input__?
+&lt;input type=&quot;text&quot; id=&quot;yourID&quot; value=&quot;test&quot; readonly=&quot;readonly&quot; /&gt;   You can change it in javascript with :   document.getElementById(&quot;yourID&quot;).readOnly = false; //This enables the possibility to focus

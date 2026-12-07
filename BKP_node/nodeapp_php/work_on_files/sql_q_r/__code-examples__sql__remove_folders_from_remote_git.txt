@@ -1,0 +1,4 @@
+__code-examples__sql__remove_folders_from_remote_git__?
+git rm -r --cached myFolder 
+git rm -r --cached FolderName git commit -m &quot;Removed folder from repository&quot; git push origin master 
+git rm -r one-of-the-directories // This deletes from filesystem git commit . -m &quot;Remove duplicated directory&quot; git push origin &lt;your-git-branch&gt; (typically 'master', but not always) 

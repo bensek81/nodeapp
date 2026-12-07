@@ -1,0 +1,5 @@
+__code-examples__html__type_%27undefined%27_is_not_assignable_to_type__?
+this.property.Name = data?.Name || '{}';
+let name1:string = person.name as string;
+let tempPrio = priorities.find(priority =&gt; priority.id == taskFormData.value.priority_id) selectedPriority.value = tempPrio || Object.assign({})
+let name1:string = person.name!;  //                            ^ note the exclamation mark here  

@@ -1,0 +1,2 @@
+__code-examples__php__check_network_connection_php__?
+$response = null; system(&quot;ping -c 1 google.com&quot;, $response); if($response == 0) {     // this means you are connected }

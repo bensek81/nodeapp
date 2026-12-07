@@ -1,0 +1,2 @@
+__code-examples__python__apply_format_to_pandas_datetime_column__?
+formatted_df = df[&quot;Date&quot;].dt.strftime(&quot;%m/%d/%y&quot;)

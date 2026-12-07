@@ -1,0 +1,2 @@
+__code-examples__java__long_to_int_java_8__?
+import static java.lang.Math.toIntExact;  long foo = 10L; int bar = toIntExact(foo);

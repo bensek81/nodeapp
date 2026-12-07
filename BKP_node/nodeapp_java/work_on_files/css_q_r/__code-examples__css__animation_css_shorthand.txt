@@ -1,0 +1,7 @@
+__code-examples__css__animation_css_shorthand__?
+animation: name time func delay iteration dir fill play; animation: none 0s ease 0s 1 normal none running;  animation-name: none; animation-duration: 0s; animation-timing-function: ease; animation-delay: 0s; animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: none; animation-play-state: running;
+&lt;style&gt; .my-element {   width: 100%;   height: 100%;   animation: tween-color 5s infinite; }  @keyframes tween-color {   0% {     background-color: red;   }   50% {     background-color: green;   }   100% {     background-color: red;   } }  html, body {   height: 100%; } &lt;style&gt;  &lt;body&gt; 	&lt;div class=&quot;my-element&quot;&gt;&lt;/div&gt; &lt;/body&gt;
+animation: name time func delay iteration dir fill play; animation: none 0s ease 0s 1 normal none running;
+animation-name: none; animation-duration: 0s; animation-timing-function: ease; animation-delay: 0s; animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: none; animation-play-state: running;
+ div {    &nbsp; animation: example 5s linear 2s infinite alternate;  }  
+animation: name time func delay iteration dir fill play; It is a shorthand for animation-name, animation-duration, animation-timing-function, animation-delay, animation-iteration-count, animation-direction, animation-fill-mode, and animation-play-state.

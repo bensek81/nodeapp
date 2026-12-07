@@ -1,0 +1,3 @@
+__code-examples__java__long_max_value_java__?
+Long.MAX_VALUE == 9_223_372_036_854_775_807L // (9223372036854775807) Long.MIN_VALUE == -9_223_372_036_854_775_808L // (-9223372036854775808)
+/**  * A simple application that looks up the value of Long.MAX_VALUE and outputs it to the user.  **/ public class Test { 	public static void main(String[] args) { 		System.out.println(&quot;The maximum Long value is: &quot;+Long.MAX_VALUE); 	} }

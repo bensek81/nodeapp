@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_async_delay__?
+const delay = (ms) =&gt; new Promise((resolve) =&gt; setTimeout(resolve, ms));  (async () =&gt; {   console.log('1');   await delay(1000);   console.log('2'); })();
+async function init() {   console.log(1);   await sleep(1000);   console.log(2); }  function sleep(ms) {   return new Promise((resolve) =&gt; {     setTimeout(resolve, ms);   }); }  // one liner let sleep = ms =&gt; new Promise(resolve =&gt; setTimeout(resolve, ms));
+//Javascipt is asyncronous so you can't pause/block code execution  //You can delay doing something with setTimeout  setTimeout(function(){   	alert(&quot;Sup!&quot;);   }, 2000);//wait 2 seconds
+const { promisify } = require('util');  const delay = promisify(setTimeout);  // Usage: (async () =&gt; {   console.log('1');   await delay(1000);   console.log('2'); })();

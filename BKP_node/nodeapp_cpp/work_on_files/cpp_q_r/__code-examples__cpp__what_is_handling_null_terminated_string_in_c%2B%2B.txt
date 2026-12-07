@@ -1,0 +1,2 @@
+__code-examples__cpp__what_is_handling_null_terminated_string_in_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; main() { &nbsp; &nbsp;string my_string = &quot;This is a sample text&quot;; &nbsp; &nbsp;cout &lt;&lt; my_string &lt;&lt; endl; &nbsp; &nbsp;my_string = &quot;This is a sam\0ple text&quot;; //check the \0 &nbsp; &nbsp;cout &lt;&lt; my_string; } //Outputs /*This is a sample text This is a sam*/

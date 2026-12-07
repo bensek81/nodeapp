@@ -1,0 +1,7 @@
+__code-examples__php__php_array_to_string__?
+$array = array('banana', 'strawberry', 'apple'); comma_separated  = implode(&quot;,&quot;, $array); echo comma_separated; // banana,strawberry,apple
+Using implode() function in Php ----------------------- Syntax implode(separator,array);    Example &lt;?php   //assigning value to the array   $dummyArr = array(&quot;Hello&quot;,&quot;Greppers,&quot;,&quot;Ankur&quot;,&quot;here !&quot;);      echo implode(&quot; &quot;,$dummyArr);// Use of implode function   ?&gt;      Output: Hello Greppers, Ankur here !
+$gadget = array( 'computer', 'mobile', 'tablet' ); echo implode($arr);
+$arr = array('Hello','World!','Beautiful','Day!'); echo implode(&quot; &quot;,$arr); // Outputs: 'Hello World! Beautiful Day!'
+// for one-dimentional arrays $str = implode('|', $arr);	// &quot;v1|v2|v3&quot;...  // for multi-dimensional/structured arrays, or to keep hierarchy $str = json_encode($arr); // or $str = var_export($arr);
+$requestAsString = print_r($_REQUEST, true);

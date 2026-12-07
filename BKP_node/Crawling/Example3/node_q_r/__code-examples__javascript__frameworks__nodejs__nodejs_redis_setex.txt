@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_redis_setex__?
+async function upsert(table, data) {
+  let key = table;
+  if (data && data.id) {
+    key = key + '_' + data.id;
+  }
+
+  client.setex(key, 10, JSON.stringify(data));
+  return true;
+}

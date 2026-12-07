@@ -1,0 +1,4 @@
+__code-examples__html__html_sound__?
+&lt;audio src=&quot;sound.mp3&quot; autoplay&gt;&lt;/audio&gt; 
+&lt;audio controls&gt;   &lt;source src=&quot;horse.ogg&quot; type=&quot;audio/ogg&quot;&gt;   &lt;source src=&quot;horse.mp3&quot; type=&quot;audio/mpeg&quot;&gt;   Your browser does not support the audio tag. &lt;/audio&gt;
+MIME Types for Audio Formats Format	MIME-type MP3		audio/mpeg OGG		audio/ogg WAV		audio/wav  If simply audio '&lt;audio&gt;' tag is written then audio controls will not appear on the web page. and for showing audio controller we need to write controls attribute in audion tag '&lt;audio controls&gt;'.  Example &lt;audio controls&gt;   &lt;source src=&quot;horse.mp3&quot; type=&quot;audio/mpeg&quot;&gt; &lt;/audio&gt;

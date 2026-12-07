@@ -1,0 +1,3 @@
+__code-examples__shell__git_first_push__?
+echo &quot;# my-pfe-informatique-mobile&quot; &gt;&gt; README.md git init git add README.md git commit -m &quot;first commit&quot; git branch -M main git remote add origin https://github.com/TaherSaid/my-pfe-informatique-mobile.git git push -u origin main
+# On server: mkdir my_project.git cd my_project.git git --bare init # On client: mkdir my_project cd my_project touch .gitignore git init git add . git commit -m &quot;Initial commit&quot; git remote add origin youruser@yourserver.com:/path/to/my_project.git git push origin master

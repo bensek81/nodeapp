@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_get_local_storage__?
+function get(){     var getJson = localStorage.getItem('key')     if(getJson){         arrayName = JSON.parse(getJson)     } }
+// localStorage for objects, arrays or any data type var obj = { 	firstName: &quot;Bob&quot;,     lastName: &quot;Jeff&quot;,     age: 13 } localStorage.setItem(&quot;itemname&quot;, JSON.stringify(obj)); // Save the obj as string var item = JSON.parse(localStorage.getItem(&quot;itemname&quot;));  // ^^ Parse string then set `item` as the obj
+  var Item = localStorage.getItem('youritem');
+var pull=JSON.parse(localStorage.getItem('data')) for(var i=0; i&lt;pull.length; i++){     new arrayName(pull[i].AnyName, pull[i].AnyName, pull[i].AnyName)
+JSON.parse(localStorage.getItem('user')).id
+var pull=JSON.parse(localStorage.getItem('data')) for(var i=0; i&lt;pull.length; i++){     new ConstrcterName(pull[i].AnyName, pull[i].AnyName, pull[i].AnyName) } for(var o=0; o&lt;arrayName.length; o++){     ArrayName[o].getRandom();     ArrayName[o].showRow();

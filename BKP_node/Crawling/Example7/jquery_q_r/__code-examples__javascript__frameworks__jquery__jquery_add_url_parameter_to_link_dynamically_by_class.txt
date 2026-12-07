@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_url_parameter_to_link_dynamically_by_class__?
+$('iframe').each(function () {
+    var src = $(this).attr('src');
+    $(this).attr('src', src + '&showinfo=1&autohide=1');
+});

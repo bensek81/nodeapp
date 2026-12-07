@@ -1,0 +1,2 @@
+__code-examples__sql__MySql_get_primary_keys_of_table__?
+SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = 'Your Database'   AND TABLE_NAME = 'Your Table name'   AND COLUMN_KEY = 'PRI';   SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = 'Your Database'   AND TABLE_NAME = 'Your Table name'   AND COLUMN_KEY = 'UNI'; 

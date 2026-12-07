@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_forbids_comparison_between_pointer_and_integer__?
+char a[2] defines an array of char's. a is a pointer to the memory at    the beginning of the array and using == won't actually compare the    contents of a with 'ab' because they aren't actually the same types,   'ab' is integer type. Also 'ab' should be &quot;ab&quot; otherwise you'll have    problems here too. To compare arrays of char you'd want to use strcmp.  Something that might be illustrative is looking at the typeid of 'ab':

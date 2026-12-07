@@ -1,0 +1,2 @@
+__code-examples__python__python_anonymous_function_multiple_arguments__?
+def sum ( a, b ):			# non anonymous         return a+b print (sum(1, 2))			# 3  sum = lambda a,b: (a+b)		# anonymous / lambda print (sum(1, 2))			# 3

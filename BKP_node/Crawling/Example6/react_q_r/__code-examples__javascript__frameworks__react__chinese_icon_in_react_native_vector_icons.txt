@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__chinese_icon_in_react_native_vector_icons__?
+Try this:
+
+1: In file: android/app/build.gradle
+2: Add: <apply from: file("../../node_modules/react-native-vector-icons/fonts.gradle")> in the end of the code.

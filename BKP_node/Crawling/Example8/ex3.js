@@ -1,0 +1,80 @@
+const axios = require('axios');
+const cheerio = require('cheerio');
+const fs = require('fs');
+
+
+const url1 = "https://www.iban.com/exchange-rates";
+const url2 = `https://www.w3schools.com/bootstrap/bootstrap_examples.asp`;
+
+fetchData(url1).then((res) => {
+    if (!res || !res.data) return;
+    const html = res.data;
+    const $ = cheerio.load(html);
+    const statsTable = $('.table.table-bordered.table-hover.downloads > tbody > tr');
+    statsTable.each(function() {
+        let title = $(this).find('td').text();
+        console.log(title);
+    });
+})
+
+fetchData(url2).then((res) => {
+    if (!res || !res.data) return;
+    var obselete = [];
+    const html = res.data;
+    const $ = cheerio.load(html);
+    try {
+        let urls = $("a");
+        Object.keys(urls).forEach((item) => {
+
+            if (urls[item].type === 'tag') {
+                let href = urls[item].attribs.href;
+
+                if (href && !obselete.includes(href)) {
+                    href = href.trim();
+                    obselete.push(href);
+
+                    // Slow down the
+                    /*
+                    setTimeout(function() {
+                        href.startsWith('http') ? crawlAllUrls(href) : crawlAllUrls(`${url}${href}`) // The latter might need extra code to test if its the same site and it is a full domain with no URI
+                    }, 5000)
+                    */
+                }
+            }
+        });
+        for (var i = 0; i < obselete.length; i++) 
+        {
+            var index_js = obselete[i].indexOf('bootstrap_');
+            var index_try = obselete[i].indexOf('try');
+            if (index_js !== -1) {
+                console.log('obselete[%d]', i);
+                console.dir(obselete[i]);
+                fs.appendFileSync('bootstrap_w3_links.txt', obselete[i] + '\n');
+            }
+            if (index_try !== -1) {
+                console.log('obselete[%d]', i);
+                console.dir(obselete[i]);
+                fs.appendFileSync('bootstrap_try_w3_links.txt', obselete[i] + '\n');
+            }
+
+        }
+
+    } catch (e) {
+        console.error(`Encountered an error crawling ${url2}. Aborting crawl.`);
+    }
+    return obselete;
+})
+
+
+
+async function fetchData(url) {
+    console.log("Crawling data...")
+    // make http call to url
+    let response = await axios(url).catch((err) => console.log(err));
+
+    if (!response || response.status !== 200) {
+        console.log("Error occurred while fetching data");
+        return;
+    }
+    return response;
+}

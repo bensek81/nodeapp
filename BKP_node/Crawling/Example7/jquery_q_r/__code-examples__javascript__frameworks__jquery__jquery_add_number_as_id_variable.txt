@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_number_as_id_variable__?
+You need to add parenthesis () for priority to evaluate add loopVar first. If your variable contains numeric value then do not need to apply parseInt function.
+
+loopVar = "1";
+alert('#imgAvatar'+(parseInt(loopVar)+1));
+
+OR
+
+loopVar = 1;
+alert('#imgAvatar'+ (loopVar+1) );

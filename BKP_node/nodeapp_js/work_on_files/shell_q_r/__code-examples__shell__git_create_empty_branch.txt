@@ -1,0 +1,5 @@
+__code-examples__shell__git_create_empty_branch__?
+// Example for creating a new branch named myNewBranch git checkout -b myNewBranch  // First Push git push --set-upstream origin myNewBranch
+git checkout --orphan &lt;branchname&gt; git rm --cached -r .
+// create and checkout new branch in one line git checkout -b new_branch
+git checkout --orphan empty-branch

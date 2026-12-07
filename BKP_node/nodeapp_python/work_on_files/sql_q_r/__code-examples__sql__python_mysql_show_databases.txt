@@ -1,0 +1,2 @@
+__code-examples__sql__python_mysql_show_databases__?
+import mysql.connector conn = mysql.connector.connect (user='user', password='password',                                host='server_address',buffered=True) cursor = conn.cursor() databases = (&quot;show databases&quot;) cursor.execute(databases) for (databases) in cursor:      print databases[0] 

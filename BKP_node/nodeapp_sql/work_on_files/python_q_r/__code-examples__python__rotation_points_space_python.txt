@@ -1,0 +1,2 @@
+__code-examples__python__rotation_points_space_python__?
+'''A simple example: 3D rotation of points (reference frame: [0,0,0],[x,y,z])''' import numpy as np from scipy.spatial.transform import Rotation as R p=np.random.rand(20,3) #Generate a random 3D point cloud #10&deg; rotation in each principal direction: r = R.from_euler('xyz',(10,10,10), degrees=True)  p_r=r.apply(p) #Rotated points

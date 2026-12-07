@@ -1,0 +1,4 @@
+__code-examples__sql__duplicate_records_in_sql__?
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1 
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1
+Multiple field= SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1  Single field= SELECT _column, COUNT(*)  FROM _table GROUP BY _column HAVING COUNT(*) &gt; 1

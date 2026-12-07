@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_untar_a_tar_file__?
+tar -xvf filename.tar
+## Untar files in Current Directory ## tar -xvf filename.tar.gz  ## Untar files in specified Directory ## tar -xvf filename.tar.gz -C /path_name_for_unzip/  -x : extract -C : specified directory -v : Verbosely show the .tar file progress. -f : filename of archive file
+tar -xvf yourfile.tar.gz
+tar -zxvf file_name.tar.gz
+tar -xvf yourfile.tar

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_conditional_where_clause__?
+select  * from transactionDetails WHERE OrderID in (400376, 400379) AND     ((TransactionDate &lt;&gt; ProcessingDate AND TransactionId in (2,3,9,14,15)     OR      (TransactionDate = ProcessingDate AND TransactionId in (2,3,9)))

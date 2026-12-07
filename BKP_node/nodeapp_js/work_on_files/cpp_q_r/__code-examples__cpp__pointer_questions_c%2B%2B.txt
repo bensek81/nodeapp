@@ -1,0 +1,2 @@
+__code-examples__cpp__pointer_questions_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std;  int main() {     int x;     cout &lt;&lt; &quot;Enter a number\n&quot;;     cin &gt;&gt; x;     cout &lt;&lt; *(&amp;x) &lt;&lt; &quot;\n&quot;;     return 0; }									 

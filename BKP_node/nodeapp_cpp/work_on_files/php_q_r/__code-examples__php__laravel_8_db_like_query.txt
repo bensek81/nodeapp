@@ -1,0 +1,2 @@
+__code-examples__php__laravel_8_db_like_query__?
+$filterData = DB::table('countries')-&gt;where('name','LIKE','%'.$term.'%')                       -&gt;get();

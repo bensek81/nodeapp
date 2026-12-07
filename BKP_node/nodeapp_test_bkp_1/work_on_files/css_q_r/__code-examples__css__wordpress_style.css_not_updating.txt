@@ -1,0 +1,3 @@
+__code-examples__css__wordpress_style.css_not_updating__?
+wp_register_style( 'custom-style', get_template_directory_uri() . '/css/custom-style.css', array(), rand(111,9999), 'all' ); 
+&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;http://website.com/css/custom-style.css?ver=&lt;?php echo rand(111,999)?&gt;&quot;&gt; 

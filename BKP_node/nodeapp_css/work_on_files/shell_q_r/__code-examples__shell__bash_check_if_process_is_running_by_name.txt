@@ -1,0 +1,2 @@
+__code-examples__shell__bash_check_if_process_is_running_by_name__?
+if pgrep -x &quot;&lt;PROCESS_NAME&gt;&quot; &gt; /dev/null; then 	echo &quot;Running&quot; else 	echo &quot;Not running&quot; fi

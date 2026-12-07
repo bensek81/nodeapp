@@ -1,0 +1,9 @@
+2880
+
+Tue Oct 12 2021 10:58:28 GMT+0100 (GMT+01:00)
+
+ oracle plsql sleep
+
+DBMS_SESSION.SLEEP(5);
+DBMS_LOCK.SLEEP(5);
+

@@ -1,0 +1,2 @@
+__code-examples__css__scss_conditional_style__?
+$p: 3;  @while $p &lt; 5 {   .item-#{$p} {              color: red;              $p : $p + 1;        } } 

@@ -1,0 +1,7 @@
+__code-examples__php__php_sort_array_by_key__?
+$inventory = array(     array(&quot;type&quot;=&gt;&quot;fruit&quot;, &quot;price&quot;=&gt;3.50),    array(&quot;type&quot;=&gt;&quot;milk&quot;, &quot;price&quot;=&gt;2.90),    array(&quot;type&quot;=&gt;&quot;pork&quot;, &quot;price&quot;=&gt;5.43),  ); $price = array_column($inventory, 'price'); array_multisort($price, SORT_DESC, $inventory);
+  $weight = [     'Pete' =&gt; 75,      'Benjamin' =&gt; 89,     'Jonathan' =&gt; 101   ];  	   ksort($weight);
+$weight = [     'Pete' =&gt; 75,     'Benjamin' =&gt; 309,     'Jonathan' =&gt; 101 ]; asort($weight); /* weight is now: Array (     [Pete] =&gt; 75     [Jonathan] =&gt; 101     [Benjamin] =&gt; 309 ) To sort descending instead use: arsort */
+ usort($array, function ($a, $b) {   return ($a['specific_key'] &lt; $b['specific_key']) ? -1 : 1; }); 
+$inventory = [ 	['price' =&gt; 10.99, 'product' =&gt; 'foo 1'],     ['price' =&gt; 5.99, 'product' =&gt; 'foo 2'],   	['price' =&gt; 100, 'product' =&gt; 'foo 3'],    ];  $price = array_column($inventory, 'price');  array_multisort($price, SORT_DESC, $inventory);
+To PHP sort array by key, you should use:  	ksort() (for ascending order) or krsort() (for descending order).         To PHP sort array by value, you will need functions: 	asort() and arsort() (for ascending and descending orders).

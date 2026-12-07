@@ -1,0 +1,2 @@
+__code-examples__java__how_to_make_phone_vibrate_android_studio__?
+// Vibrate for 150 milliseconds private void shakeItBaby() {     if (Build.VERSION.SDK_INT &gt;= 26) {         ((Vibrator) getSystemService(VIBRATOR_SERVICE)).vibrate(VibrationEffect.createOneShot(150, VibrationEffect.DEFAULT_AMPLITUDE));     } else {         ((Vibrator) getSystemService(VIBRATOR_SERVICE)).vibrate(150);     } } 

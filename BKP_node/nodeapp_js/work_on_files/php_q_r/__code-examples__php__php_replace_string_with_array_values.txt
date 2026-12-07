@@ -1,0 +1,2 @@
+__code-examples__php__php_replace_string_with_array_values__?
+$string = &quot;last_name, first_name&quot;; $search = array('first_name', 'last_name'); $replace = array('John', 'Smith');  $result = str_replace($search, $replace, $string); 

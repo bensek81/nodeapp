@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_pull_submodules_git__?
+git pull --recurse-submodules
+git submodule update --recursive --remote 
+git submodule update --init --recursive
+git clone --recurse-submodules
+git submodule update 

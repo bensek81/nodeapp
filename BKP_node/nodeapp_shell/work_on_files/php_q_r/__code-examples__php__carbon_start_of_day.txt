@@ -1,0 +1,2 @@
+__code-examples__php__carbon_start_of_day__?
+// start of day in date (2021-01-01 00:00:00) Carbon::now()-&gt;startOfDay()   // start of day in timestamp (1609459200) Carbon::now()-&gt;startOfDay()-&gt;timestamp   // end of day in date (2021-01-01 23:59:59) Carbon::now()-&gt;endOfDay()   // end of day in timestamp (1609545599) Carbon::now()-&gt;endOfDay()-&gt;timestamp

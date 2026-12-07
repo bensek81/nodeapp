@@ -1,0 +1,3 @@
+__code-examples__sql__getting_customers_with_no_orders_sql__?
+SELECT DISTINCT I.*, ITO,itemID AS [NULL if never ordered] FROM Items As I LEFT JOIN ItemsInOrder AS ITO ON I.itemID=ITO.itemID WHERE ITO,itemID IS NULL
+SELECT * FROM Items WHERE itemID NOT IN (SELECT itemID FROM ItemsInOrder) 

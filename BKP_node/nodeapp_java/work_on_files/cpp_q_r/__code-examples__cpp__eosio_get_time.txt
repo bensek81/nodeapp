@@ -1,0 +1,2 @@
+__code-examples__cpp__eosio_get_time__?
+uint32_t now(){return current_time_point().sec_since_epoch();}

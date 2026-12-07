@@ -1,0 +1,7 @@
+__code-examples__php__php_append_string__?
+$string3 = $string1 . $string2;
+&lt;?php $a&nbsp;=&nbsp;&quot;Hello&nbsp;&quot;; $b&nbsp;=&nbsp;$a&nbsp;.&nbsp;&quot;World!&quot;;&nbsp;//&nbsp;now&nbsp;$b&nbsp;contains&nbsp;&quot;Hello&nbsp;World!&quot;  $a&nbsp;=&nbsp;&quot;Hello&nbsp;&quot;; $a&nbsp;.=&nbsp;&quot;World!&quot;;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;now&nbsp;$a&nbsp;contains&nbsp;&quot;Hello&nbsp;World!&quot; ?&gt;
+$a = &quot;hello&quot;; $b = &quot;world&quot;; $c = $a . &quot; &quot; . $b;  echo $c; // hello world
+echo &quot;'$animal'&quot;;
+$a = &quot;Hello &quot;; $a .= &quot;World!&quot;;   
+&lt;?php   $example = &quot;Example text&quot;   echo (&quot;Example &quot; . $example .&quot; text&quot;) ?&gt;

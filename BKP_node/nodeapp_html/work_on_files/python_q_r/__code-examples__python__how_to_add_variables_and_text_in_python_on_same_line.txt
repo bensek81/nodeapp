@@ -1,0 +1,5 @@
+__code-examples__python__how_to_add_variables_and_text_in_python_on_same_line__?
+a, b, c = &quot;spoon&quot;, &quot;plate&quot;, &quot;glass&quot; print(a)#seperate line print(b)#seperate line print(c)#seperate line print(a,&quot;, &quot; +b, &quot;, and &quot; + c + &quot; said hello&quot;)#same line 
+print(&quot;If there was a birth every 7 seconds, there would be: &quot;, births, &quot;births&quot;) 
+x = input(&quot;Enter the first number: &quot;) y = input(&quot;Enter the second number: &quot;) z = int(x)+int(y) #Just use a comma print(&quot;The sum of the numbers you entered =&quot;,z)
+print(&quot;If there was a birth every 7 seconds, there would be: {} births&quot;.format(births)) 

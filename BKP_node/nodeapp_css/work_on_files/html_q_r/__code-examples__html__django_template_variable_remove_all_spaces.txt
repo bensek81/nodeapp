@@ -1,0 +1,2 @@
+__code-examples__html__django_template_variable_remove_all_spaces__?
+&lt;!-- This will remove all spaces from django template variable --&gt; {{ varName|cut:&quot; &quot; }} 

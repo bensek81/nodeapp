@@ -1,0 +1,2 @@
+__code-examples__cpp__std%3A%3Amap_get_all_keys__?
+std::map&lt;int, int&gt; m; std::vector&lt;int&gt; key, value; for(std::map&lt;int,int&gt;::iterator it = m.begin(); it != m.end(); ++it) {   key.push_back(it-&gt;first);   value.push_back(it-&gt;second);   std::cout &lt;&lt; &quot;Key: &quot; &lt;&lt; it-&gt;first &lt;&lt; std::endl();   std::cout &lt;&lt; &quot;Value: &quot; &lt;&lt; it-&gt;second &lt;&lt; std::endl(); } 

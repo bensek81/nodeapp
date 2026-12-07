@@ -1,0 +1,3 @@
+__code-examples__css__ampersand_css__?
+.class {     margin:20px;     &amp;:hover {         color:yellow;     } } 
+//there is a lot of repetition .button:visited {   //style goes here } .button:hover {   //style goes here } button:active {   //style goes here } //this can be simplified by using an ampersand .button {   &amp;:visited { }   &amp;:hover { }   &amp;:active { } }

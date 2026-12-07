@@ -1,0 +1,5 @@
+__code-examples__python__create_an_array_with_same_value_python__?
+&gt;&gt; import numpy as np &gt;&gt; fives = np.repeat(5, 10) #This creates an array of the number 5 repeated 10 times.
+&gt;&gt;&gt; np.full((3, 5), 7) array([[ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.]])  &gt;&gt;&gt; np.full((3, 5), 7, dtype=int) array([[7, 7, 7, 7, 7],        [7, 7, 7, 7, 7],        [7, 7, 7, 7, 7]])
+&gt;&gt; import numpy as np  &gt;&gt; np.full(     shape=10,     fill_value=3,     dtype=np.int)  array([3, 3, 3, 3, 3, 3, 3, 3, 3, 3])
+&gt;&gt;&gt; np.full((3, 5), 7) array([[ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.],        [ 7.,  7.,  7.,  7.,  7.]])  &gt;&gt;&gt; np.full((3, 5), 7, dtype=int) array([[7, 7, 7, 7, 7],        [7, 7, 7, 7, 7],        [7, 7, 7, 7, 7]]) 

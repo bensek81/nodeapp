@@ -1,0 +1,4 @@
+__code-examples__javascript__where_to_put_js_files_in_flask__?
+&lt;script type=&quot;text/javascript&quot;          src=&quot;{{ url_for('static', filename='map.js') }}&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;{{url_for('static', filename='somejavascriptfile.js')}}&quot;&gt;&lt;/script&gt; 
+&lt;script src=&quot;{{url_for('static', filename='js/modernizr-2.6.2.min.js')}}&quot;&gt;&lt;/script&gt;

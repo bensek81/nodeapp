@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_extract_tgz_file_in_linux__?
+tar zxvf file_name.tgz  where, -z : Uncompress the resulting archive with gzip command -x : Extract to disk from the archive -v : Produce verbose output i.e. show progress and file names while extracting files -f backup.tgz : Read the archive from the specified file called backup.tgz
+tar zxvf file.tgz

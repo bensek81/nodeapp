@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_btoa__?
+Buffer.from('Hello world!', 'binary').toString('base64')(function () {
+  "use strict";
+
+  var atob = require('atob');
+  var b64 = "SGVsbG8sIFdvcmxkIQ==";
+  var bin = atob(b64);
+
+  console.log(bin); // "Hello, World!"
+}());
+console.log(Buffer.from('Hello World!').toString('base64'));

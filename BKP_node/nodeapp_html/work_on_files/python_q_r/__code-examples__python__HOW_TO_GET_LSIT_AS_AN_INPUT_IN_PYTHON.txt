@@ -1,0 +1,2 @@
+__code-examples__python__HOW_TO_GET_LSIT_AS_AN_INPUT_IN_PYTHON__?
+# For list of integers lst1 = []&nbsp;&nbsp; &nbsp;&nbsp; # For list of strings/chars lst2 = []&nbsp;&nbsp; &nbsp;&nbsp; lst1 = [int(item) for item in input(&quot;Enter the list items : &quot;).split()] &nbsp;&nbsp; lst2 = [item for item in input(&quot;Enter the list items : &quot;).split()] &nbsp;&nbsp; print(lst1) print(lst2) 

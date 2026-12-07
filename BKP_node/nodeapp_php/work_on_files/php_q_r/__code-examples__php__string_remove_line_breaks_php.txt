@@ -1,0 +1,4 @@
+__code-examples__php__string_remove_line_breaks_php__?
+$text = preg_replace(&quot;/\r|\n/&quot;, &quot;&quot;, $text);
+preg_replace( &quot;/\r|\n/&quot;, &quot;&quot;, $yourString );
+$str = preg_replace('/(\v|\s)+/', ' ', $str); 

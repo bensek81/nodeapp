@@ -1,0 +1,3 @@
+__code-examples__python__discord.py_play_mp3_file__?
+@bot.command(aliases=['paly', 'queue', 'que']) async def play(ctx):     guild = ctx.guild     voice_client: discord.VoiceClient = discord.utils.get(bot.voice_clients, guild=guild)     audio_source = discord.FFmpegPCMAudio('vuvuzela.mp3')     if not voice_client.is_playing():         voice_client.play(audio_source, after=None)
+If you want to make a serious bot try Lavalink: https://github.com/Devoxin/Lavalink.py

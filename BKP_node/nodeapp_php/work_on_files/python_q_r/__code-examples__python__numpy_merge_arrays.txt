@@ -1,0 +1,4 @@
+__code-examples__python__numpy_merge_arrays__?
+&gt;&gt;&gt; a = np.array([[1, 2], [3, 4]]) &gt;&gt;&gt; b = np.array([[5, 6]]) &gt;&gt;&gt; np.concatenate((a, b), axis=0) array([[1, 2],        [3, 4],        [5, 6]]) &gt;&gt;&gt; np.concatenate((a, b.T), axis=1) array([[1, 2, 5],        [3, 4, 6]]) 
+numpy.concatenate([arr1, arr2]) # Joining arr1 and arr2
+# concatenate 2 numpy arrays: row-wise &gt;np.concatenate((array2D_1, array2D_2)) &nbsp; array([[ 0,&nbsp; 1,&nbsp; 2], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ 3,&nbsp; 4,&nbsp; 5], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ 6,&nbsp; 7,&nbsp; 8], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[10, 11, 12], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[13, 14, 15], &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[16, 17, 18]]) 

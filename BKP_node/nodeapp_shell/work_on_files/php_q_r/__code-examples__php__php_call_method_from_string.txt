@@ -1,0 +1,2 @@
+__code-examples__php__php_call_method_from_string__?
+class Player {     public function SayHi() { print(&quot;Hi&quot;); } } $player = new Player();  call_user_func(array($player, 'SayHi')); // or $player-&gt;{'SayHi'}(); // or $method = 'SayHi'; $player-&gt;$method();

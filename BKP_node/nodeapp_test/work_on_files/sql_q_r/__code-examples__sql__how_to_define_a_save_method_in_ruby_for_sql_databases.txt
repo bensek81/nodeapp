@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_define_a_save_method_in_ruby_for_sql_databases__?
+def save     sql = &lt;&lt;-SQL       INSERT INTO songs (name, album)        VALUES (?, ?)     SQL       DB[:conn].execute(sql, self.name, self.album)       @id = DB[:conn].execute(&quot;SELECT last_insert_rowid() FROM songs&quot;)[0][0]     end

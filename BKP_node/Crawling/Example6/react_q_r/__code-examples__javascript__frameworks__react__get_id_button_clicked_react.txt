@@ -1,0 +1,32 @@
+__code-examples__javascript__frameworks__react__get_id_button_clicked_react__?
+class Button extends React.Component {
+
+  handleId = (e) => {
+   /*Well if the elements are nested event.target won't always work
+     since it refers to the target that triggers the event in the first place.*/
+    console.log(e.target.id);
+    console.log(e.currentTarget.id);
+  }
+
+  render() {
+    return (
+      <button id="yourID" onClick={this.handleId}>Button</button>
+    );
+  }
+}
+__code-examples__javascript__frameworks__react__get_id_button_clicked_react__?
+class Button extends React.Component {
+
+  handleId = (e) => {
+   /*Well if the elements are nested event.target won't always work
+     since it refers to the target that triggers the event in the first place.*/
+    console.log(e.target.id);
+    console.log(e.currentTarget.id);
+  }
+
+  render() {
+    return (
+      <button id="yourID" onClick={this.handleId}>Button</button>
+    );
+  }
+}

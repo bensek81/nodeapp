@@ -1,0 +1,4 @@
+__code-examples__java__swap_function_java__?
+public static void swap(int[] a, int i, int j){ 	int temp = a[i];   	a[i] = a[j];   	a[j] = temp; }
+// a, b can be a numeric value a += b; // a = a + b b = a - b; // b = (a + b) - b = a  ---&gt; b=a a -= b; // a = (a + b) - (a) = b  ---&gt; a=b
+Swapping

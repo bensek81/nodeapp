@@ -1,0 +1,11 @@
+977
+
+Tue Oct 12 2021 10:55:13 GMT+0100 (GMT+01:00)
+
+ events mysql
+
+SELECT
+  *
+FROM
+  INFORMATION_SCHEMA.events;
+

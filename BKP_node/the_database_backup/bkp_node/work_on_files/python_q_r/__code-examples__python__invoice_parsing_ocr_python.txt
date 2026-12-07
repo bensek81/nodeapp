@@ -1,0 +1,2 @@
+__code-examples__python__invoice_parsing_ocr_python__?
+# https://github.com/publicMindee/mindee-api-python    from mindee import Client  mindee_client = Client(     invoice_token=&quot;your_invoices_api_token_here&quot;,     raise_on_error=True )  parsed_data = mindee_client.parse_invoice(&quot;/path/to/file&quot;)

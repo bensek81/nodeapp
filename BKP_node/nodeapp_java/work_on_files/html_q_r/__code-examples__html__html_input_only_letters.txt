@@ -1,0 +1,4 @@
+__code-examples__html__html_input_only_letters__?
+&lt;input type=&quot;text&quot; name=&quot;Phone Number&quot; pattern=&quot;[7-9]{1}[0-9]{9}&quot;         title=&quot;Phone number with 7-9 and remaing 9 digit with 0-9&quot;&gt;
+&lt;!--To stop input from accepting numbers--&gt; &lt;input onkeypress=&quot;return /[a-z]/i.test(event.key)&quot; &gt;
+ &lt;input type=&quot;text&quot; pattern=&quot;[a-zA-Z'-'\s]*&quot;&gt;

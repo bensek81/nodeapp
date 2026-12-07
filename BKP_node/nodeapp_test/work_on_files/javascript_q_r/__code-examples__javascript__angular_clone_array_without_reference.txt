@@ -1,0 +1,3 @@
+__code-examples__javascript__angular_clone_array_without_reference__?
+const myClonedArray  = Object.assign([], myArray);
+const myClonedObject = Object.assign({}, myObject);

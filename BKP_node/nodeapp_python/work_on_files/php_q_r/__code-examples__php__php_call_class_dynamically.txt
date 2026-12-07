@@ -1,0 +1,3 @@
+__code-examples__php__php_call_class_dynamically__?
+class Player {     public function SayHi() { print(&quot;Hi&quot;); } } $player = new Player();  call_user_func(array($player, 'SayHi')); // or $player-&gt;{'SayHi'}(); // or $method = 'SayHi'; $player-&gt;$method();
+//  Non static call call_user_func( array( $obj, 'method' ) );  //  Static calls call_user_func( array( 'ClassName', 'method' ) ); call_user_func( 'ClassName::method' ); // (As of PHP 5.2.3) 

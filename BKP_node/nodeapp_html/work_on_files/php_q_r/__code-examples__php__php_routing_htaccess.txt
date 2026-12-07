@@ -1,0 +1,2 @@
+__code-examples__php__php_routing_htaccess__?
+RewriteEngine On RewriteCond %{REQUEST_FILENAME} !-d RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^(.+)$ index.php?url=$1 [QSA,L]

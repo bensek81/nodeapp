@@ -1,0 +1,2 @@
+__code-examples__python__append_method_linked_list_python__?
+def append(self,item):     current = self.head     if current:         while current.getNext() != None:             current = current.getNext()         current.setNext(Node(item))     else:         self.head = Node(item)

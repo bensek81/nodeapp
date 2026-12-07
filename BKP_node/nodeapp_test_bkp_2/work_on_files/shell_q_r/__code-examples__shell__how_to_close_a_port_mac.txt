@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_close_a_port_mac__?
+sudo lsof -i :5955 
+sudo lsof -i :&lt;port&gt;
+kill -9 port

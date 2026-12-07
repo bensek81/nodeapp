@@ -1,0 +1,2 @@
+__code-examples__java__java_remove_file_extension_from_file_name__?
+fileNameWithOutExt = &quot;test.xml&quot;.replaceFirst(&quot;[.][^.]+$&quot;, &quot;&quot;);

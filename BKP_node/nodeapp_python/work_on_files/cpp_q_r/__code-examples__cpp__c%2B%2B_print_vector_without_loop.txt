@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_print_vector_without_loop__?
+template &lt;typename T&gt; std::ostream&amp; operator&lt;&lt; (std::ostream&amp; out, const std::vector&lt;T&gt;&amp; v) {   if ( !v.empty() ) {     out &lt;&lt; '[';     std::copy (v.begin(), v.end(), std::ostream_iterator&lt;T&gt;(out, &quot;, &quot;));     out &lt;&lt; &quot;\b\b]&quot;;   }   return out; }

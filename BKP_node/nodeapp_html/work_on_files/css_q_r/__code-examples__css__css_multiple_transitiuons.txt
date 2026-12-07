@@ -1,0 +1,3 @@
+__code-examples__css__css_multiple_transitiuons__?
+.nav a {   transition: color .2s, text-shadow .2s; }
+.nav a { transition-property: color, background-position; transition-duration: .2s; transition-timing-function: ease-in-out; }

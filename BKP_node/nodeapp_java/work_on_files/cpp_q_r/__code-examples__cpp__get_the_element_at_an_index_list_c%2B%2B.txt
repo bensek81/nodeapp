@@ -1,0 +1,2 @@
+__code-examples__cpp__get_the_element_at_an_index_list_c%2B%2B__?
+std::list&lt;std::string&gt;::iterator it = listOfStrs.begin();     // Advance the iterator by 2 positions for a list of string named listOfStrs std::advance(it, 2);

@@ -1,0 +1,4 @@
+__code-examples__javascript__trigger_event_javascript__?
+// Simple trigger event document.querySelector(theElem).dispatchEvent(new Event('mouseover'))
+//Listen for the event window.addEventListener(&quot;MyEventType&quot;, function(evt) {     alert(evt.detail); }, false);  //Dispatch an event var evt = new CustomEvent(&quot;MyEventType&quot;, {detail: &quot;Any Object Here&quot;}); window.dispatchEvent(evt);
+document.getElementById('myElementID').click();

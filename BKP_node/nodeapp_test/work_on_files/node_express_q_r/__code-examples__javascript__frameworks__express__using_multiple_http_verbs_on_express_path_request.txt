@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__express__using_multiple_http_verbs_on_express_path_request__?
+app.route('/book')
+  .get(function (req, res) {
+    res.send('Get a random book')
+  })
+  .post(function (req, res) {
+    res.send('Add a book')
+  })
+  .put(function (req, res) {
+    res.send('Update the book')
+  })

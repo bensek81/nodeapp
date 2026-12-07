@@ -1,0 +1,7 @@
+__code-examples__html__Uncaught_ReferenceError%3A_%24_is_not_defined__?
+&lt;script src=&quot;https://code.jquery.com/jquery-1.9.1.js&quot;&gt;&lt;/script&gt; &lt;script src=&quot;path-para-seu-script&quot;&gt;&lt;/script&gt;
+You should put the references to the jquery scripts first. &lt;script src=&quot;jquery-3.5.1.js&quot;&gt;&lt;/script&gt; &lt;script type=&quot;text/javascript&quot; src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt;
+jQuery must be loaded first before your script.   example: &lt;script src=&quot;path/to/jquery.js&quot;&gt;&lt;/script&gt; &lt;!-- or using CDN is up to you  --&gt; &lt;script type=&quot;text/javascript&quot;&gt; 	// your script here... &lt;/script&gt;
+make sure that your jquery script is being loaded before every other script
+&lt;script src=&quot;//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js&quot;&gt;&lt;/script&gt; 

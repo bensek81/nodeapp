@@ -1,0 +1,5 @@
+__code-examples__php__laravel_where_in_array__?
+$items = Item::whereIn('id', [1,2,..])-&gt;get(); 
+$items = DB::table('items')-&gt;whereIn('id',[1,2,..])-&gt;get();
+$items = Item::whereIn('id', [1,2,..])-&gt;get();
+$items = DB::table('items')-&gt;whereIn('id', [1, 2, 3])-&gt;get();

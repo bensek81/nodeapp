@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__detect_touch_react__?
+// Run this
+// npm i tappify
+
+import Tappify from "tappify";
+
+function myComponent() {
+  return <>
+    <Tappify.Finger>
+      Client is using finger *tap tap*
+    </Tappify.Finger>
+
+    <Tappify.Cursor>
+      Client is using mouse cursor *click click*
+    </Tappify.Cursor>
+  </>
+}

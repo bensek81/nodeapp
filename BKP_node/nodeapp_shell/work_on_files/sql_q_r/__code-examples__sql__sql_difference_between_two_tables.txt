@@ -1,0 +1,4 @@
+__code-examples__sql__sql_difference_between_two_tables__?
+(SELECT * FROM T1 MINUS SELECT * FROM T2)   -- Rows that are in T1 but not in T2 UNION ALL (SELECT * FROM T2 MINUS SELECT * FROM T1);  -- Rows that are in T2 but not in T1
+-- Oracle  -- Example SELECT *  FROM Table1 -- the table containing extra records   MINUS   SELECT *    FROM Table2;  -- Syntax  SELECT *  FROM &lt;table-1&gt; -- the table containing extra records   MINUS   SELECT *    FROM &lt;table-2&gt;;
+select * from tableA minus select * from tableB 

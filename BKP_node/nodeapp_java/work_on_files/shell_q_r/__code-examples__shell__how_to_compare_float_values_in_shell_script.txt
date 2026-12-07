@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_compare_float_values_in_shell_script__?
+# comparing floting points compare=`echo | awk &quot;{ print ($x &lt; $y)?1 : 0 }&quot;` echo compare=$compare  if [[ $compare -eq 1 ]]; then 	echo x=$x is less than y=$y elif [[ $compare -eq 0 ]]; then 	echo y=$y is less than x=$x fi

@@ -1,0 +1,2 @@
+__code-examples__shell__rails_server_already_running__?
+sudo kill -9 $(lsof -i :3000 -t)

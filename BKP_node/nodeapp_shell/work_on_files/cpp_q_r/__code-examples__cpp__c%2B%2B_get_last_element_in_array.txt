@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_get_last_element_in_array__?
+#include&lt;iostream&gt; /*To get the last element of the array we first get the size      of the array by using sizeof().  Unfortunately, this gives      us the size of the array in bytes.  To fix this, we divide     the size (in bytes) by the size of the data type in the array.     In our case, this would be int, so we divide sizeof(array)      by sizeof(int).  Since arrays  start from 0 and not 1 we      subtract one to get the last element.     -yegor*/ int array[5] = { 1, 2, 3, 4, 5 }; printf(&quot;Last Element of Array: %d&quot;, array[(sizeof(array)/sizeof(int))-1]);
+#include &lt;array&gt; std::array&lt;int, 5&gt; a {1, 2, 3, 4, 5}; int i = a[a.size() - 1]; // The last variable stored in i

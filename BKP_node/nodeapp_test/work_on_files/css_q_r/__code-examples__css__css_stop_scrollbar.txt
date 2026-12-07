@@ -1,0 +1,4 @@
+__code-examples__css__css_stop_scrollbar__?
+/* Hide scrollbar for Chrome, Safari and Opera */ .example::-webkit-scrollbar {   display: none; }  /* Hide scrollbar for IE and Edge */ .example {   -ms-overflow-style: none; }
+html {     scrollbar-width: none; /* For Firefox */     -ms-overflow-style: none; /* For Internet Explorer and Edge */ }  html::-webkit-scrollbar {     width: 0px; /* For Chrome, Safari, and Opera */ }
+function HideScrollbar() {   var style = document.createElement(&quot;style&quot;);   style.innerHTML = `body::-webkit-scrollbar {display: none;}`;   document.head.appendChild(style); }

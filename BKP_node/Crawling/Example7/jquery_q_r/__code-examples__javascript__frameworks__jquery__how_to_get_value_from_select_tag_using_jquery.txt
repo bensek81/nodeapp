@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_tag_using_jquery__?
+$("#vacc_wellness_agegroups option:selected").val();__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_tag_using_jquery__?
+<select id="state">
+    <option value="state1" data-id="1">state1</option>
+    <option value="state2" data-id="2">state2</option>
+    <option value="state3" data-id="3">state3</option>
+</select>
+
+$('#state option[data-id="2"]').val();
+
+//output state2__code-examples__javascript__frameworks__jquery__how_to_get_value_from_select_tag_using_jquery__?
+sddsds

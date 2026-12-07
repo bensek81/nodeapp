@@ -1,0 +1,2 @@
+__code-examples__css__div_with_no_content_have_a_width%2Fheight__?
+.shape-round{   width: 40px;   min-height: 40px;   background: #FF0000;   border-radius: 50%; }  &lt;! --- While using CSS, to style the div (content-less), the min-height property must be set to &quot;n&quot;px to make the div visible (works with webkits and chrome, while not sure if this trick will work on IE6 and lower) ---&gt;

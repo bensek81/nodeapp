@@ -1,0 +1,2 @@
+__code-examples__javascript__node_if_path_exists__?
+const fs = require(&quot;fs&quot;); // Or `import fs from &quot;fs&quot;;` with ESM if (fs.existsSync(path)) {     // Do something }

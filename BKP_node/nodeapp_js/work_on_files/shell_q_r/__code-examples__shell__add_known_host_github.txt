@@ -1,0 +1,2 @@
+__code-examples__shell__add_known_host_github__?
+#Mac: ssh-keyscan -t rsa github.com &gt;&gt; ~/.ssh/known_hosts  #Windows: ssh-keyscan -t rsa github.com &gt;&gt; %userprofile%/.ssh/known_hosts

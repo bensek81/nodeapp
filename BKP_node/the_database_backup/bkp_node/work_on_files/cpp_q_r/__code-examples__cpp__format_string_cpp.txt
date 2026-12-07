@@ -1,0 +1,2 @@
+__code-examples__cpp__format_string_cpp__?
+#include &lt;iostream&gt; #include &lt;format&gt; &nbsp; int main() {     std::cout &lt;&lt; std::format(&quot;Hello {}!\n&quot;, &quot;world&quot;); }

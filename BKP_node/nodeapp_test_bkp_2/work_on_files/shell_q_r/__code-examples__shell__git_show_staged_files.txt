@@ -1,0 +1,4 @@
+__code-examples__shell__git_show_staged_files__?
+git diff --staged # or you can use --cached (they are synoyms, see the source)
+git diff --name-only --cached 
+git diff --name-only --cached

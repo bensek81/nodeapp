@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_array__?
+#include &lt;iostream&gt; using std::cout;  int a[] = { 1, 2, 3, 4, 5 }; int counta()   {   return sizeof( a ) / sizeof( a[ 0 ] );  // works, since a[] is an array   }  int countb( int b[] )   {   return sizeof( b ) / sizeof( b[ 0 ] );  // fails, since b[] is a pointer   }
+int foo [] = { 16, 2, 77, 40, 12071 };
+int nCount[] = {1, 2, 3, 4, 5};
+#include &lt;iostream&gt; #include &lt;array&gt; //for using std::array  int main() {  	int example[5];//array on stack 	int* another = new int[5];//array on heap 	delete[] another;//freeing up memory on heap 	example[0] = 1; 	example[1] = 2; 	example[2] = 3; 	example[3] = 4; 	for (int i = 0; i &lt; 5; i++) { 		example[i] = 2; 	} 	int* ptr = example;//arrays are just pointers to the begining of the block of memory 	example[2] = 5; 	*(ptr + 2) = 6;//adding 4+4 bytes to ptr 	std::cout &lt;&lt; example[2] &lt;&lt; std::endl;//output =&gt; 6 	*(int*)((char*)ptr + 8) = 8;//adding 8 bytes to ptr using ptr arithmetic 	std::cout &lt;&lt; example[2] &lt;&lt; std::endl;//output =&gt; 8 	//std::array provide some additional functionality like bounce checking size checking but do have a performance overhead 	std::array&lt;int,5&gt; stda;//creating an array named stda of int 5 size 	std::cout &lt;&lt; stda.size() &lt;&lt; std::endl;//will output size of std::array ,output =&gt;5        std::cin.get(); }
+int foo [5];
+const int len = 3; int arr[len];  arr[0] = 4;  int abc[4]{0,12,3}

@@ -1,0 +1,2 @@
+__code-examples__php__convert_base64_string_to_pdf_in_php__?
+$pdf_base64 = &quot;base64pdf.txt&quot;; //Get File content from txt file $pdf_base64_handler = fopen($pdf_base64,'r'); $pdf_content = fread ($pdf_base64_handler,filesize($pdf_base64)); fclose ($pdf_base64_handler); //Decode pdf content $pdf_decoded = base64_decode ($pdf_content); //Write data back to pdf file $pdf = fopen ('test.pdf','w'); fwrite ($pdf,$pdf_decoded); //close output file fclose ($pdf); echo 'Done'; 

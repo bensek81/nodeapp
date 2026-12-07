@@ -1,0 +1,2 @@
+__code-examples__php__formdata_jquery_ajax_php__?
+//set your ajax url here //$url =  $(document).on('submit', '#form',  function(e){         e.preventDefault();         $.ajax({             type: 'POST',             url: $url,             data: new FormData(this),             dataType: 'json',             contentType: false,             processData:false,//this is a must             success: function(response){                  //statements on success             }         });     });

@@ -1,0 +1,7 @@
+__code-examples__python__append_to_front_of_list_python__?
+var = 7 array = [1,2,3,4,5,6] array.insert(0,var) print(array) # [7, 1, 2, 3, 4, 5, 6]
+array.insert(0,var)
+# list.insert(before, value) list = [&quot;a&quot;, &quot;b&quot;] list.insert(0, &quot;c&quot;) print(list)     # ['c', 'a', 'b']
+&gt;&gt;&gt;var=7 &gt;&gt;&gt;array = [1,2,3,4,5,6] &gt;&gt;&gt;array.insert(0,var) &gt;&gt;&gt;array [7, 1, 2, 3, 4, 5, 6]
+['bee', 'moth'] ['bee', 'moth', 'ant', 'fly']
+['bee', 'moth'] ['ant', 'bee', 'moth'] ['ant', 'bee', 'fly', 'moth']

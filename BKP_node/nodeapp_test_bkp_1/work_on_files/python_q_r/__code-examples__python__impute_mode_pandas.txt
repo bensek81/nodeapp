@@ -1,0 +1,3 @@
+__code-examples__python__impute_mode_pandas__?
+df['country'].fillna(df['country'].mode()[0], inplace = True)
+cols = [&quot;workclass&quot;, &quot;native-country&quot;] df[cols]=df[cols].fillna(df.mode().iloc[0]) 

@@ -1,0 +1,4 @@
+__code-examples__sql__between_keyword_sql__?
+#The BETWEEN operator selects a range of data between two values. The values can be numbers, #text, or dates.  syntax-&gt;SELECT column_name(s) FROM table_name WHERE column_name BETWEEN value1 AND value2  ///example/// SELECT * FROM Persons WHERE LastName BETWEEN 'Hansen' AND 'Pettersen'
+Select * From employees Where salary &gt;= 4000 And salary  &lt;= 6000  We can also use between  Select * From employees Where salary BETWEEN 4000 AND 6000
+(Between) operator same as  &quot;&gt;= &lt;=&quot; For example:  Select * From Employees Where salary Between 4000 AND 6000; 

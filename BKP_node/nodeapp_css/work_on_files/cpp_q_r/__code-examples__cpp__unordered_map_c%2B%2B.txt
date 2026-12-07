@@ -1,0 +1,3 @@
+__code-examples__cpp__unordered_map_c%2B%2B__?
+#include&lt;unordered_map&gt; //is the stl for unordered map
+#include &lt;bits/stdc++.h&gt; #include &lt;iostream&gt; #include &lt;map&gt; #include &lt;unordered_map&gt;  using namespace std;  int main() {   	map&lt;char, int&gt; M; //based on balanced binary tree takes O(logn) access time 	unordered_map&lt;char, int&gt; U; //uses hashing and accessing elements takes O(1) 	//U.add(key,value);   	//U.erase(key,value);   	   	//map each letter to their occurance   	string s = &quot;Sumant Tirkey&quot;;   	for (char c : s) {   		M[c]++; 	  } 	for (char c : s){ 		U[c]++; 	}      return 0; }

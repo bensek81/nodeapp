@@ -1,0 +1,2 @@
+__code-examples__php__carbon_last_day_of_month_in_timestamp__?
+// first day of month (2021-01-01 00:00:00) Carbon::now()-&gt;firstOfMonth()-&gt;startOfDay()   // first day of month in timestamp (1609459200) Carbon::now()-&gt;firstOfMonth()-&gt;startOfDay()-&gt;timestamp   // last day of month (2021-01-31 23:59:59) Carbon::now()-&gt;lastOfMonth()-&gt;endOfDay()   // last day of month in timestamp (1640995199) Carbon::now()-&gt;lastOfMonth()-&gt;endOfDay()-&gt;timestamp

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_refresh_the_page_using_react__?
+window.location.reload(false);__code-examples__javascript__frameworks__react__how_to_refresh_the_page_using_react__?
+`yarn add react-router` or `npm install react-router`
+
+import { useHistory } from 'react-router'
+const history = useHistory()
+history.go(0)

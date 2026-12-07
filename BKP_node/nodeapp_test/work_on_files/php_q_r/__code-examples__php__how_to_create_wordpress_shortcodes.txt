@@ -1,0 +1,5 @@
+__code-examples__php__how_to_create_wordpress_shortcodes__?
+function create_shortcode(){     return &quot;&lt;h2&gt;Hello world !&lt;/h2&gt;&quot;; } add_shortcode('my_shortcode', 'create_shortcode'); // Use [my_shortcode]
+function wp_demo_shortcode() {   //Turn on output buffering ob_start(); $code = 'Hello World'; ob_get_clean();   // Output needs to be return return $code; }   // register shortcode add_shortcode('helloworld', 'wp_demo_shortcode'); 
+// function that runs when shortcode is called function wpb_demo_shortcode() {    // Things that you want to do.  $message = 'Hello world!';    // Output needs to be return return $message; }  // register shortcode add_shortcode('greeting', 'wpb_demo_shortcode'); 
+// function that runs when shortcode is called function wpb_demo_shortcode() {  &nbsp; // Things that you want to do.  $message = 'Hello world!';  &nbsp; // Output needs to be return return $message; }  // register shortcode add_shortcode('greeting', 'wpb_demo_shortcode');  

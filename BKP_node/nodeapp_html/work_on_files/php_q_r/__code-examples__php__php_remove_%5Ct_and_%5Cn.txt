@@ -1,0 +1,5 @@
+__code-examples__php__php_remove_%5Ct_and_%5Cn__?
+$text = preg_replace(&quot;/\r|\n/&quot;, &quot;&quot;, $text);
+//Replace the newline and carriage return characters //using regex and preg_replace. $text = preg_replace(&quot;/\r|\n/&quot;, &quot;&quot;, $text); 
+preg_replace( &quot;/\r|\n/&quot;, &quot;&quot;, $yourString );
+$str = preg_replace('/(\v|\s)+/', ' ', $str); 

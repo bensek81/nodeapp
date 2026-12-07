@@ -1,0 +1,2 @@
+__code-examples__java__Java_program_to_delete_vowels_in_a_given_string__?
+// Java program to delete vowels in a given string import java.util.*; public class RemoveVowelsInString {    public static void main(String[] args)    {       String str = &quot;Deekshit Prasad&quot;;       System.out.println(&quot;Given string: &quot; + str);       str = str.replaceAll(&quot;[AaEeIiOoUu]&quot;, &quot;&quot;);       System.out.println(&quot;After deleting vowels in given a string: &quot; + str);    } }

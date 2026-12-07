@@ -1,0 +1,4 @@
+__code-examples__python__python_check_if_path_does_not_exist__?
+import os if not os.path.exists('my_folder'): &nbsp; &nbsp; os.makedirs('my_folder')
+try:     os.makedirs(&quot;path/to/directory&quot;) except FileExistsError:     # directory already exists     pass 
+str = {cj} print = {str}

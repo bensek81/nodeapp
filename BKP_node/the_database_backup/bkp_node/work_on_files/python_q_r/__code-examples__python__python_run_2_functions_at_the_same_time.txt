@@ -1,0 +1,2 @@
+__code-examples__python__python_run_2_functions_at_the_same_time__?
+from threading import Thread  def func1():     print('worker 1')  def func2():     print(&quot;worker 2&quot;)  if __name__ == '__main__':     a = Thread(target = func1)     b = Thread(target = func2)     a.start()     b.start()

@@ -1,0 +1,2 @@
+__code-examples__sql__mssql_last_day_of_month__?
+SELECT DATEADD(month, ((YEAR(getdate()) - 1900) * 12) + MONTH(getdate()), -1)

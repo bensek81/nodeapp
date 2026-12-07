@@ -1,0 +1,6 @@
+__code-examples__python__python_test_if_value_is_np.nan__?
+import numpy as np  mynan = np.nan mynum = 18  print(&quot;NaN? : &quot;, np.isnan(mynan)) # Use np.isnan() to test print(&quot;NaN? : &quot;, np.isnan(mynum))  # Results: # Nan? : True # NaN? : False
+array_has_nan = np.isnan(array_sum)
+math.isnan(n)
+import math print math.isnan(float('NaN'))OutputTrue print math.isnan(1.0)OutputFalse 
+import numpy as np import pandas as pd  val = np.nan  print(pd.isnull(val)) # True

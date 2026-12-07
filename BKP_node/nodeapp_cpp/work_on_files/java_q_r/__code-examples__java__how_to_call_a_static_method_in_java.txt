@@ -1,0 +1,5 @@
+__code-examples__java__how_to_call_a_static_method_in_java__?
+class scratch{ 	public static hey(){ 		System.out.println(&quot;Hey&quot;);     } 	public static void main(String[] args){ 		hey();         //print Hey to the console     }
+Use a static method  when you want to be able to access the method  without an instance of the class
+We can declare a method as static by adding keyword &ldquo;static&rdquo; before method name. Let&rsquo;s see example on static method in java.  public class StaticMethodExample {    static void print()    {       System.out.println(&quot;in static method.&quot;);    }    public static void main(String[] args)    {       StaticMethodExample.print();    } }
+Class.staticMethod();

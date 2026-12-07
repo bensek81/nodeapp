@@ -1,0 +1,2 @@
+__code-examples__sql__get_last_three_characters_in_mysql_column__?
+SELECT NAME FROM STUDENTS WHERE MARKS &gt; 75 ORDER BY SUBSTRING(NAME,-3), ID; 

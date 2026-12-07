@@ -1,0 +1,2 @@
+__code-examples__python__drop_duplicate_rows_pandas_except_nan__?
+df[(~df.duplicated()) | (df['col'].isnull())] 

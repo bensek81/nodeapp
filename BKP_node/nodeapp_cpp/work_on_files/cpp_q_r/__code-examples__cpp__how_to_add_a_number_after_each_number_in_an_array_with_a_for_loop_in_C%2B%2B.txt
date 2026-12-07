@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_add_a_number_after_each_number_in_an_array_with_a_for_loop_in_C%2B%2B__?
+ 	#include&lt;iostream&gt; 	using namespace std;  	int main() 	{ 		int a[4]; 		int i;  		for ( i = 0; i &lt; 4; i++ ) 			a[i] = 0; 		for ( i = 0; i &lt; 4; i++ ) 			cout &lt;&lt; a[i] &lt;&lt; '\n'; 		return 0; 	}  

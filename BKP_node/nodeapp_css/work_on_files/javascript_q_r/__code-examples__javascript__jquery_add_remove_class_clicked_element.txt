@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_add_remove_class_clicked_element__?
+ $(function() {     $('img').click(function() {        $(this).toggleClass('active');     }); }); 

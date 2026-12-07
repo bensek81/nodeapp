@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_express_app.listen_at_specific_port_%26_host__?
+const express = require('express');
+const app = express();
+app.listen('9000','0.0.0.0',()=>{
+      console.log("server is listening on 9000 port");
+})

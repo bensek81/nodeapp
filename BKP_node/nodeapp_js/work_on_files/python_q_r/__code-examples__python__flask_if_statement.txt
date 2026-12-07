@@ -1,0 +1,2 @@
+__code-examples__python__flask_if_statement__?
+{% extends &quot;base.html&quot; %} {% block content %}     {% if condition %}         &lt;div&gt;blah blah blah blah&lt;/div&gt;     {% else %}         {{ super() }}     {% endif %} {% endblock content %} 

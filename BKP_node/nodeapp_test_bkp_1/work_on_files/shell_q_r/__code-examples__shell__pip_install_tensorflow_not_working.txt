@@ -1,0 +1,6 @@
+__code-examples__shell__pip_install_tensorflow_not_working__?
+python3 -m pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-py3-none-any.whl
+python3 -m pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-py3-none-any.whl 
+this error will show only on python 3.9 if you use python 3.8 or before and after python 3.5 or something you wont get this error
+pip install --upgrade tf
+##don't execute your file as  sudo python3 &lt;yourfile.py&gt;  ##just use  python3 &lt;yourfile.py&gt;  ## and also *don't* use file names like &quot;imp.py&quot;, &quot;tf.py&quot;, 

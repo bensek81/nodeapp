@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_base_size__?
+SELECT pg_size_pretty( pg_database_size('dbname') );

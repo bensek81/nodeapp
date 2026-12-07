@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__nested_arrays_reactjs_tables__?
+<td>{info.Tags.filter(env => env.Key === "env").map(e => e.Value).join(' ')}</td>

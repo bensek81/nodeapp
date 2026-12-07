@@ -1,0 +1,2 @@
+__code-examples__java__combine_multiple_list_array__?
+List&lt;Integer&gt; joinedList = new ArrayList&lt;&gt;(); Stream.of(list1, list2, list3, list4).forEach(joinedList::addAll);

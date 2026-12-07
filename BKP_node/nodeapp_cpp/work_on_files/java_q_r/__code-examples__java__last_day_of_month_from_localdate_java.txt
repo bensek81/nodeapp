@@ -1,0 +1,2 @@
+__code-examples__java__last_day_of_month_from_localdate_java__?
+ LocalDate monthstart = LocalDate.of(year,month,1);  LocalDate monthend = monthstart.plusDays(monthstart.lengthOfMonth()-1); 

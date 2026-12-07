@@ -1,0 +1,5 @@
+__code-examples__css__how_hide_in_html__?
+#elementID{ display:none; }
+document.getElementById('elementName').hide();
+&lt;!-- stops an element from rendering, but still loads it to memory--&gt; &lt;p&gt;this will show&lt;/p&gt; &lt;p hidden&gt;Thill will not show&lt;/p&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;!-- This is a comment --&gt; &lt;p&gt;This is a paragraph.&lt;/p&gt; &lt;!-- Comments are not displayed in the browser --&gt;  &lt;/body&gt; &lt;/html&gt;

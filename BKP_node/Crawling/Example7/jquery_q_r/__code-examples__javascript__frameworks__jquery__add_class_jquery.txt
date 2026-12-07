@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+if ($( "#foo" ).hasClass('className')) {
+	$( "#foo" ).removeClass( 'className');
+} else {
+  $( "#foo" ).addClass( 'className');
+}__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+$('some_element').addClass('some-class');
+
+// You can add more than one class at one time
+$('some_element').addClass('some-class another-class yet-another-class');
+
+// Even thought jQuery allows you to do this
+$('some_element').addClass('some-class').addClass('another-class').addClass('yet-another-class');
+
+// That would be really wasteful, think of the planet!
+// But more importantly, your RAM
+// oh and those poor folks who be viewing your website__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+$("#elem").addClass("classname");__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+$( "p" ).addClass( "selected highlight" );__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+$( "p" ).addClass( "myClass yourClass" );
+__code-examples__javascript__frameworks__jquery__add_class_jquery__?
+$("#my_id").attr("class", "my_new_class_name");

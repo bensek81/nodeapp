@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_set_html_of_element__?
+$('#selector').text('Your text here');__code-examples__javascript__frameworks__jquery__jquery_set_html_of_element__?
+$("button").click(function(){
+  $("p").html("Hello <b>world</b>!");
+});__code-examples__javascript__frameworks__jquery__jquery_set_html_of_element__?
+$( "div.demo-container" )
+  .html( "<p>All new content. <em>You bet!</em></p>" );

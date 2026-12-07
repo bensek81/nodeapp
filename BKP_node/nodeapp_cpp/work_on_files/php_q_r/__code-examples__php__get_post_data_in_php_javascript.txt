@@ -1,0 +1,2 @@
+__code-examples__php__get_post_data_in_php_javascript__?
+if($json = json_decode(file_get_contents(&quot;php://input&quot;), true)) {     $data = $json; } else {     $data = $_POST; }

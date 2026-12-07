@@ -1,0 +1,3 @@
+__code-examples__shell__git_find_when_file_was_deleted__?
+git log --full-history -- your_file 
+rm -rf deleted file, if there is any commit before use git commands: // 1 Find out which comit has the copy of deleted file git log          // 2 Use checkout to locate which comit what file location git checkout branch-number-here -- file/location/in/folder/without/quote example: git checkout 476c714 -- mvc/public/js/bundle.js  

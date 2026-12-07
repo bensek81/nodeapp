@@ -1,0 +1,2 @@
+__code-examples__python__set_icon_title_tkinter__?
+# my problme was that, i didnt know that the image format must be .ico # you can convert your images in https://convertico.com/ and then:  from tkinter import *  root = Tk() root.title('this is program title') # icon root.iconbitmap('image_name.ico')  root.mainloop()

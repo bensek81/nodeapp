@@ -1,0 +1,2 @@
+__code-examples__shell__The_command_could_not_be_located_because_%27%2Fsnap%2Fbin%27_is_not_included_in_the_PATH_environment_variable.__?
+Temporary solution: Run the command  $ export PATH=$PATH:/snap/bin  Permanent solution: Edit /etc/environment and add /snap/bin in the list then restart your system

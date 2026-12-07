@@ -1,0 +1,2 @@
+__code-examples__shell__bash_parameter_count__?
+# use $#  # say if you are expecting exactly 2 parameters # -ne is bash's way of saying not equal if [[ &quot;$#&quot; -ne 2 ]]; then 	echo &quot;this script needs exactly 2 parameters&quot;     exit 1  fi

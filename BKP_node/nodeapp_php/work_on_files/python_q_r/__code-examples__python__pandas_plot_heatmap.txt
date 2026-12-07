@@ -1,0 +1,2 @@
+__code-examples__python__pandas_plot_heatmap__?
+import matplotlib.pyplot as plt import seaborn as sns  # optional: resize images from now on plt.rcParams[&quot;figure.figsize&quot;] = (16, 12)  # numeric_only_columns is a list of columns of the DataFrame # containing numerical data only # annot = True to visualize the correlation factor  sns.heatmap(df[numeric_only_columns].corr(), annot = False) plt.show()

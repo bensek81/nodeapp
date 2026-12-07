@@ -1,0 +1,4 @@
+__code-examples__sql__sql_count_condition__?
+select count(case Position when 'Manager' then 1 else null end) from ...   select sum(case Position when 'Manager' then 1 else 0 end) from ...
+SELECT count(CASE WHEN gender = 'F' THEN 1 ELSE NULL END) women_count,        count(CASE WHEN gender = 'M' THEN 1 ELSE NULL END) men_count FROM people;
+COUNT(CASE WHEN &lt;condition&gt; THEN 1 END)

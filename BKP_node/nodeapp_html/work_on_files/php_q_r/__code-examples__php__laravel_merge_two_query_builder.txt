@@ -1,0 +1,2 @@
+__code-examples__php__laravel_merge_two_query_builder__?
+$page = Page::select('id as page_id','name_en as page_name');         $data['permissions'] = Permission::where('role_id', $id)-&gt;joinSub($page,'permissions_page',function($join){             $join-&gt;on('permissions.page_id','=','permissions_page.page_id');         })-&gt;get();

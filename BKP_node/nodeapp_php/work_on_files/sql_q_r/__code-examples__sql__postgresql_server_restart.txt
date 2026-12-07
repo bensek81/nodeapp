@@ -1,0 +1,5 @@
+__code-examples__sql__postgresql_server_restart__?
+sudo service postgresql restart # To restart the postgresql service
+sudo service postgresql start
+sudo /etc/init.d/postgresql restart
+                                                     pg_ctl -D &quot;C:\Program Files\PostgreSQL\12\data&quot; restartCode language: JavaScript (javascript)

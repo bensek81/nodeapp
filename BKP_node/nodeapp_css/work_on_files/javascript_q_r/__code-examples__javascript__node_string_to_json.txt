@@ -1,0 +1,4 @@
+__code-examples__javascript__node_string_to_json__?
+const json = '{&quot;result&quot;:true, &quot;count&quot;:42}'; const obj = JSON.parse(json);
+var jsonPerson = '{&quot;first_name&quot;:&quot;billy&quot;, &quot;age&quot;:23}';  var personObject = JSON.parse(jsonPerson); //parse json string into JS object
+    var str = '[{&quot;UserName&quot;:&quot;xxx&quot;,&quot;Rolename&quot;:&quot;yyy&quot;}]'; // your response in a string     var parsed = JSON.parse(str); // an *array* that contains the user     var user = parsed[0];         // a simple user     console.log(user.UserName);   // you'll get xxx     console.log(user.Rolename);   // you'll get yyy

@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__make_a_component_update_every_second_react__?
+import React, { Component } from 'react';
+
+class TimeComponent extends Component {
+  constructor(props){
+    super(props);
+    this.state = { time: Date.now() };
+  }
+  render(){
+    return(
+      <div> { this.state.time } </div>
+    );
+  }
+  componentDidMount() {
+    console.log("TimeComponent Mounted...")
+  }
+}
+
+export default TimeComponent;

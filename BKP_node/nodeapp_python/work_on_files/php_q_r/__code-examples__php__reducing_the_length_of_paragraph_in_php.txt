@@ -1,0 +1,4 @@
+__code-examples__php__reducing_the_length_of_paragraph_in_php__?
+$result = substr(&quot;Hello How are you&quot;, 0, 5); //first 5 chars &quot;Hello&quot;
+$firstStringCharacter = substr(&quot;hello&quot;, 0, 1);
+$newstring = substr($dynamicstring, -7);

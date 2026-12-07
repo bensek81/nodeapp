@@ -1,0 +1,2 @@
+__code-examples__java__ConcurrentModificationException_fix__?
+//Occurs when trying to remove an element from a Collection //while iterating over it  //Where removal takes place //Setup an iterator Iterator&lt;Thing&gt; iter = things.iterator(); //Iterate over collection while(iter.hasNext()) { 	Thing thing = iter.next(); 	if (/* Some Condition that initiates removal */) {       //Remove using iterator       iter.remove();     } } //Avoids ConcurrentModificationException

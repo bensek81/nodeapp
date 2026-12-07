@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_remove_lasr_char_from_string_in_javascript__?
+var str = &quot;Your string&quot; str = str.slice(0, -1);  console.log(str) //returns &quot;Your strin&quot;
+str=str.slice(0, -1);
+&quot;somestring0&quot;.slice(0, -1) // &quot;somestring&quot;

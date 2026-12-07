@@ -1,0 +1,2 @@
+__code-examples__php__laravel_include_with_variable__?
+@include('layouts.article', ['mainTitle' =&gt; &quot;404, page not found&quot;, 'mainContent' =&gt; &quot;sorry, but the requested page does not exist :(&quot;])

@@ -1,0 +1,2 @@
+__code-examples__java__create_an_empty_array_in_java__?
+public static void main(String args[]) {     int array[] = new int[4];     int number = 5, i = 0,j = 0;     while (i&lt;4){         array[i]=number;         i=i+1;     }     while (j&lt;4){         System.out.println(array[j]);         j++;     } }

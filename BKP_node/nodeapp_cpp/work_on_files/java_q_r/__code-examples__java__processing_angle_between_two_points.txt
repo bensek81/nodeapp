@@ -1,0 +1,2 @@
+__code-examples__java__processing_angle_between_two_points__?
+PVector v1 = new PVector(10, 20); PVector v2 = new PVector(60, 80);  float a = PVector.angleBetween(v1, v2); println(degrees(a));  // Prints &quot;10.304827&quot; 

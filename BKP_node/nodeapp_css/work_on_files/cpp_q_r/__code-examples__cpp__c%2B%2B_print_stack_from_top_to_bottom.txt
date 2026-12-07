@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_print_stack_from_top_to_bottom__?
+void PrintStack(stack&lt;int&gt; s) {     if (s.empty())         return;     int x = s.top();     s.pop();     cout &lt;&lt; x &lt;&lt; ' ';     PrintStack(s);     s.push(x); }

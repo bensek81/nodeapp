@@ -1,0 +1,40 @@
+__code-examples__javascript__frameworks__nodejs__how_to_manage_logging_using_winston_for_production_and_development_in_node_js_%22github%22__?
+const winston = require('winston');
+const { createLogger, format, transports } = require('winston');
+
+const dotenv = require('dotenv');
+dotenv.config();
+
+var logger = createLogger({
+    level: 'info',
+    format: format.combine(
+        format.timestamp({
+            format: 'YYYY-MM-DD HH:mm:ss',
+        }),
+        format.printf((info) =>
+            JSON.stringify({
+                t: info.timestamp,
+                l: info.level,
+                m: info.message,
+                s: info.splat !== undefined ? `${info.splat}` : '',
+            }) + ','
+        )
+    ),
+});
+
+if (process.env.NODE_ENV !== 'PRODUCTION') {
+    logger.add(new transports.Console({ format: winston.format.cli() }));
+
+    // Turn these on to create logs as if it were production
+    // logger.add(new transports.File({ filename: 'log/output/error.log', level: 'error' }));
+    // logger.add(new transports.File({ filename: 'log/output/warn.log', level: 'warn' }));
+    // logger.add(new transports.File({ filename: 'log/output/info.log', level: 'info' }));
+} else {
+    logger.add(new transports.File({ filename: 'log/output/error.log', level: 'error' }));
+    logger.add(new transports.File({ filename: 'log/output/warn.log', level: 'warn' }));
+    logger.add(new transports.File({ filename: 'log/output/info.log', level: 'info' }));
+}
+
+module.exports = {
+    logger,
+};

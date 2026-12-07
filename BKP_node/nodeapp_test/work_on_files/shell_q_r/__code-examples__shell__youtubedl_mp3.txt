@@ -1,0 +1,4 @@
+__code-examples__shell__youtubedl_mp3__?
+youtube-dl -x --audio-format mp3 &lt;youtube-link&gt;
+youtube-dl --extract-audio --audio-format mp3 &lt;video URL&gt;
+# Use this to extract audio (you need to have installed ffmpeg) youtube-dl -x --audio-format mp3 https://www.youtube.com/watch?v=jwD4AEVBL6Q 

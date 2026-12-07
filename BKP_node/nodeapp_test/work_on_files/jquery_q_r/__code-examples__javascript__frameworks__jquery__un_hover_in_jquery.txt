@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__un_hover_in_jquery__?
+    $(".card").mouseleave(function () {
+        $(".card").find('.span_delete').hide(300);
+    })

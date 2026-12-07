@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_all_table_that_have_field_names__?
+SELECT DISTINCT 	TABLE_NAME FROM 	INFORMATION_SCHEMA.COLUMNS WHERE 	COLUMN_NAME IN('column1', 'column2') 	AND TABLE_SCHEMA = 'schema_name'; 

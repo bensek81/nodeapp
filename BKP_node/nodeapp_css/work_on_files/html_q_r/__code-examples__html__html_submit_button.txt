@@ -1,0 +1,7 @@
+__code-examples__html__html_submit_button__?
+  &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;head&gt;     &lt;title&gt;Title of the document&lt;/title&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;p&gt;There is a hidden message for you. Click to see it.&lt;/p&gt;     &lt;button onclick=&quot;myFunction()&quot;&gt;Click me!&lt;/button&gt;     &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;     &lt;script&gt;       function myFunction() {         document.getElementById(&quot;demo&quot;).innerHTML = &quot;Hello Dear Visitor!&lt;/br&gt; We are happy that you've chosen our website to learn programming languages. We're sure you'll become one of the best programmers in your country. Good luck to you!&quot;;       }     &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt;
+&lt;button type=&quot;submit&quot; form=&quot;form1&quot; value=&quot;Submit&quot;&gt;Submit&lt;/button&gt;
+  &lt;label for=&quot;fname&quot;&gt;First name:&lt;/label&gt;&lt;br&gt;   &lt;input type=&quot;text&quot; id=&quot;fname&quot; name=&quot;fname&quot;&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot;&gt;
+&lt;html&gt; &lt;form action= &quot;your site&quot; method = &quot;post/get&quot;&gt;   &lt;/form&gt; &lt;/html&gt;   

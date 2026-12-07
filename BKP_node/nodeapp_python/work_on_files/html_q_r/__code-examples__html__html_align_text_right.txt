@@ -1,0 +1,6 @@
+__code-examples__html__html_align_text_right__?
+&lt;p style=&quot;text-align: left;&quot;&gt; Left alignment &lt;/p&gt;
+&lt;p style=&quot;text-align: right;&quot;&gt; Right alignment &lt;/p&gt;
+&lt;!-- Code by Scratchy --&gt; &lt;!-- Twitter: @S_cratchy--&gt;  &lt;!-- Solution 1 --&gt; &lt;p&gt;   This is some cool text in html, wow such cool text &lt;/p&gt;  &lt;!-- Solution 2 --&gt; &lt;font style=&quot;text-align:right;&quot;&gt; This text is on the right&lt;/font&gt; &lt;font style=&quot;text-align:center;&quot;&gt; This text is in the center&lt;/font&gt; &lt;font style=&quot;text-align:left;&quot;&gt; This text is on the left&lt;/font&gt;
+p{     text-align:center;/*values: center, left, right, etc...*/ }
+body {   text-align: right; }

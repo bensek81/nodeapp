@@ -1,0 +1,2 @@
+__code-examples__java__javafx_filechooser_specific_file__?
+FileChooser fc = new FileChooser();  FileChooser.ExtensionFilter fileExtensions =    new FileChooser.ExtensionFilter(     &quot;Web pages&quot;, &quot;*.tpl&quot;, &quot;*.html&quot;, &quot;*.htm&quot;);  fc.getExtensionFilters().add(fileExtensions); 

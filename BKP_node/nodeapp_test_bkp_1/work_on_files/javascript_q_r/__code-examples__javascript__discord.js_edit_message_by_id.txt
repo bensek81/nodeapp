@@ -1,0 +1,5 @@
+__code-examples__javascript__discord.js_edit_message_by_id__?
+client.channels.cache.get(channelid).fetchMessage(messageid).then(msg =&gt; msg.delete());
+message.channel.send(&quot;Beep&quot;).then((sentMessage) =&gt; sentMessage.edit(&quot;Boop!&quot;))
+message.channel.send(&quot;Beep&quot;).then((sentMessage) =&gt; sentMessage.edit(&quot;Boop!&quot;
+message.channel.send(&quot;Doing it...&quot;).then((sentMessage) =&gt; sentMessage.edit(&quot;Done!&quot;));

@@ -1,0 +1,2 @@
+__code-examples__css__onclick_change_visibility__?
+&lt;button onclick=&quot;theCloak();&quot;&gt;&lt;/button&gt; function theCloak() { 	document.getElementById(&quot;myDiv&quot;).style.display=&quot;none&quot;; }  // or... &lt;button onclick=&quot;this.style.display='none';&quot;&gt;&lt;/button&gt;

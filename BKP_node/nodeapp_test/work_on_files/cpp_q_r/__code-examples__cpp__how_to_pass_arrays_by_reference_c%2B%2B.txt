@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_pass_arrays_by_reference_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; void show( int *num) { &nbsp; &nbsp;cout&lt;&lt;*num; } int main() { &nbsp; &nbsp;int a[] = {3,2,1,6,7,4,5,0,10,8}; &nbsp; &nbsp;for (int i=0; i&lt;10; i++) { &nbsp; &nbsp; &nbsp; show (&amp;a[i]); &nbsp; &nbsp;}    return 0; }

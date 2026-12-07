@@ -1,0 +1,5 @@
+__code-examples__html__textarea__?
+&lt;textarea id=&quot;txtid&quot; name=&quot;txtname&quot; rows=&quot;4&quot; cols=&quot;50&quot; maxlength=&quot;200&quot;&gt; A nice day is a nice day. Lao Tseu &lt;/textarea&gt;
+&lt;textarea rows=&quot;4&quot; cols=&quot;50&quot;&gt;
+// To set the textarea value, you must insert the TEXT into the element. &lt;textarea&gt;VALUE&lt;/textarea&gt; // javascript var textarea = `&lt;textarea&gt;${value}&lt;/textarea&gt;`; document.getElementById('my_textarea_id').textContent = 'foo' // php $value = 'foo'; $textarea = &quot;&lt;textarea&gt;$value&lt;/textarea&gt;&quot;; echo $textarea;
+&lt;textarea&gt;&lt;/textarea&gt;

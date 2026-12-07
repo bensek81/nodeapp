@@ -1,0 +1,31 @@
+1628
+
+Tue Oct 12 2021 10:56:21 GMT+0100 (GMT+01:00)
+
+ insert in to table sql
+
+It is possible to write the
+INSERT INTO
+  statement in two ways: 1.Specify both the column names
+  and the
+values
+  to be inserted:
+INSERT INTO
+  table_name (column1, column2, column3,...)
+VALUES
+  (value1, value2, value3,...);
+2.If you are adding
+values
+  for all the columns of the table,
+  you do not need to specify the column names in the SQL query.However,
+  make sure the order of the
+values
+  is in the same order as the columns in the table.Here,
+  the
+INSERT INTO
+  syntax would be as follows:
+INSERT INTO
+  table_name
+VALUES
+  (value1, value2, value3,...);
+

@@ -1,0 +1,2 @@
+__code-examples__php__Sorry%2C_This_File_Type_Is_Not_Permitted_for_Security_Reasons__?
+function my_custom_mime_types( $mimes ) {   // New allowed mime types. $mimes['svg'] = 'image/svg+xml'; $mimes['svgz'] = 'image/svg+xml'; $mimes['doc'] = 'application/msword';   // Optional. Remove a mime type. unset( $mimes['exe'] );   return $mimes;  } add_filter( 'upload_mimes', 'my_custom_mime_types' ); 

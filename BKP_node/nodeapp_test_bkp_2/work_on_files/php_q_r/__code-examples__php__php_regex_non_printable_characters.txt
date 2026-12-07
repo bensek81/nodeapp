@@ -1,0 +1,3 @@
+__code-examples__php__php_regex_non_printable_characters__?
+myprompt&gt; php -a Interactive shell  php &gt; $string = &quot;&lsquo;Hello,&rsquo; she said.&quot;; php &gt; $result = preg_replace('/[\x00-\x1F\x80-\xFF]/', '', $string); php &gt; echo $result; Hello, she said.
+$result = preg_replace('/[\x00-\x1F\x80-\xFF]/', '', $string);

@@ -1,0 +1,2 @@
+__code-examples__java__and_roid_shape_setCornerRadii__?
+    float mRadius=3f;      GradientDrawable drawable=new GradientDrawable();     drawable.setShape(GradientDrawable.RECTANGLE);     drawable.setCornerRadii(new float[]{mRadius, mRadius, 0, 0, 0, 0, mRadius, mRadius});

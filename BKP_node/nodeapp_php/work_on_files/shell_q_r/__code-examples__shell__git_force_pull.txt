@@ -1,0 +1,7 @@
+__code-examples__shell__git_force_pull__?
+git fetch --all git reset --hard origin/master
+git reset --hard origin/master 
+# WARNING: this can't be undone!  git reset --hard HEAD git clean -f -d git pull 
+git reset --hard HEAD git pull 
+# if working with newer repos where 'master' is now 'main' git fetch --all git reset --hard origin/main 
+git push -f

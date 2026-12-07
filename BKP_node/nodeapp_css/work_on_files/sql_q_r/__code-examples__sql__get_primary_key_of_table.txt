@@ -1,0 +1,2 @@
+__code-examples__sql__get_primary_key_of_table__?
+SELECT a.COLUMN_NAME FROM all_cons_columns a INNER JOIN all_constraints c       ON a.constraint_name = c.constraint_name  WHERE c.table_name = 'TBL'   AND c.constraint_type = 'P';

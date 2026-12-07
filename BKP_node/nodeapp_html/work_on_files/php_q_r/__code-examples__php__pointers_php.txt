@@ -1,0 +1,3 @@
+__code-examples__php__pointers_php__?
+$b=2; $a=$b; $a=3; print $a; print $b; // output is 32  $b=2; $a=&amp;$b; // note the &amp; operator $a=3; print $a; print $b; // output is 33 
+function plus_by_reference( &amp;$param ) {       // what ever you do, will affect the actual parameter outside the function       $param++; }  $a=2; plus_by_reference( $a ); echo $a; // output is 3

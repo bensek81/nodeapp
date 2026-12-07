@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_count_number_of_occurrences_in_a_column__?
+SELECT name,COUNT(*)  FROM tablename  GROUP BY name  ORDER BY COUNT(*) DESC;

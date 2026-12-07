@@ -1,0 +1,8 @@
+75
+
+Tue Oct 12 2021 12:26:07 GMT+0000 (temps universel coordonné)
+
+ Drupal 8 get page node current path
+
+// Get current path. $current_path = \Drupal::service('path.current')->getPath(); $path_alias = \Drupal::service('path.alias_manager')->getAliasByPath($current_path);
+

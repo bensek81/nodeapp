@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_prevent_ajax_from_call_twice__?
+$(element).off('click').on('click', function() {     // function body }); 
+$(element).off().on('click', function() {     // function body }); 
+var ajaxLoading = false; $(document).ready(function() {     $('#ajaxRequestor').click(function(e) {         e.preventDefault();         if(!ajaxLoading) {             ajaxLoading = true;             $('#ajaxContentPlaceholder').load('/path/to/content.html',                  function() {                      ajaxLoading = false;                 }             );         }     }); }); 

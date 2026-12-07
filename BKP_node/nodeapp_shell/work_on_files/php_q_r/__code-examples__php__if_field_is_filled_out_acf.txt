@@ -1,0 +1,2 @@
+__code-examples__php__if_field_is_filled_out_acf__?
+&lt;?php if( get_field('field_name') ): ?&gt; 	&lt;p&gt;My field value: &lt;?php the_field('field_name'); ?&gt;&lt;/p&gt; &lt;?php endif; ?&gt;

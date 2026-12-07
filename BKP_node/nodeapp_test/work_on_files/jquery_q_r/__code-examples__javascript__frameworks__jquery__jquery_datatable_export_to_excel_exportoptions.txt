@@ -1,0 +1,32 @@
+__code-examples__javascript__frameworks__jquery__jquery_datatable_export_to_excel_exportoptions__?
+$(document).ready(function() {
+    $('#example').DataTable( {
+        dom: 'Bfrtip',
+        buttons: [
+            {
+                extend: 'print',
+                exportOptions: {
+                    columns: ':visible'
+                }
+            },
+            'colvis'
+        ],
+        columnDefs: [ {
+            targets: -1,
+            visible: false
+        } ]
+    } );
+} );__code-examples__javascript__frameworks__jquery__jquery_datatable_export_to_excel_exportoptions__?
+$( document ).ready(function() {
+	$(".export").click(function() {
+		var export_type = $(this).data('export-type');		
+		$('#data_table').tableExport({
+			type : export_type,			
+			escape : 'false',
+			ignoreColumn: []
+		});		
+	});
+});__code-examples__javascript__frameworks__jquery__jquery_datatable_export_to_excel_exportoptions__?
+XLWorkbook wb = new XLWorkbook();
+DataTable dt = GetDataTableOrWhatever();
+wb.Worksheets.Add(dt,"WorksheetName");

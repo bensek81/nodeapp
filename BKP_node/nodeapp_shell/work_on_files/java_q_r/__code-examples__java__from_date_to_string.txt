@@ -1,0 +1,4 @@
+__code-examples__java__from_date_to_string__?
+    Date date = Calendar.getInstance().getTime();       DateFormat dateFormat = new SimpleDateFormat(&quot;yyyy-mm-dd hh:mm:ss&quot;);       String strDate = dateFormat.format(date);  
+Format formatter = new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss&quot;); String s = formatter.format(date);
+SimpleDateFormat dateFormat = new SimpleDateFormat(&quot;yyyy-MM-dd'T'HH:mm:ss'Z'&quot;);   try {       Date date = new Date();       String dateTime = dateFormat.format(date);     System.out.println(&quot;Current Date Time : &quot; + dateTime);  } catch (ParseException e) {     e.printStackTrace();   } 

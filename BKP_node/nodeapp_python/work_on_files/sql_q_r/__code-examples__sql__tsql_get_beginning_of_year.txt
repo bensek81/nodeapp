@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_get_beginning_of_year__?
+SELECT    DATEADD(yy, DATEDIFF(yy, 0, GETDATE()), 0) AS StartOfYear,    DATEADD(yy, DATEDIFF(yy, 0, GETDATE()) + 1, -1) AS EndOfYear

@@ -1,0 +1,2 @@
+__code-examples__php__php_include_file_path_w3schools__?
+&lt;body&gt; &lt;?php      define('ROOT_PATH', dirname(__DIR__).'/');     include ROOT_PATH.'header.php';     include ROOT_PATH.'main.php';     include ROOT_PATH.'footer.php'; ?&gt; &lt;/body&gt;

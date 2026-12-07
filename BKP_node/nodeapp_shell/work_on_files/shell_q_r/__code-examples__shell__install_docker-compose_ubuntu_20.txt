@@ -1,0 +1,2 @@
+__code-examples__shell__install_docker-compose_ubuntu_20__?
+sudo curl -L &quot;https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)&quot; -o /usr/local/bin/docker-compose sudo chmod +x /usr/local/bin/docker-compose docker-compose --version

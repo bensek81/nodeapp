@@ -1,0 +1,3 @@
+__code-examples__html__how_to_iterate_map_in_html__?
+this.map.forEach((value: string, key: string) =&gt; {     console.log(key, value); });
+&lt;ul&gt;     &lt;li *ngFor=&quot;let recipient of map | keyvalue&quot;&gt;         {{recipient.key}} --&gt; {{recipient.value}}     &lt;/li&gt; &lt;/ul&gt;

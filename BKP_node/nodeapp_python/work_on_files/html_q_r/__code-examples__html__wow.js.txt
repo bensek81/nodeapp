@@ -1,0 +1,5 @@
+__code-examples__html__wow.js__?
+event.stopPropagation();
+                      wow = new WOW(                       {                       boxClass:     'wow',      // default                       animateClass: 'animated', // default                       offset:       0,          // default                       mobile:       true,       // default                       live:         true        // default                     }                     )                     wow.init();
+                &lt;div class=&quot;wow&quot;&gt;                 Content to Reveal Here                 &lt;/div&gt;
+                    &lt;section class=&quot;wow slideInLeft&quot; data-wow-duration=&quot;2s&quot; data-wow-delay=&quot;5s&quot;&gt;                     &lt;/section&gt;                      &lt;section class=&quot;wow slideInRight&quot; data-wow-offset=&quot;10&quot;  data-wow-iteration=&quot;10&quot;&gt;                     &lt;/section&gt;

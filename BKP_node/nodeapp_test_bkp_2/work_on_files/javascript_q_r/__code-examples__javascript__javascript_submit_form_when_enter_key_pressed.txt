@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_submit_form_when_enter_key_pressed__?
+//submit form when 'Enter' key is pressed while in myInputID document.getElementById(&quot;myInputID&quot;).addEventListener(&quot;keyup&quot;, function(event) {     if (event.keyCode === 13) {     	document.getElementById(&quot;myFormID&quot;).submit(); 		return false;     } });

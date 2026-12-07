@@ -1,0 +1,2 @@
+__code-examples__cpp__bash_script_add_another_user__?
+sudo adduser myuser --gecos &quot;First Last,RoomNumber,WorkPhone,HomePhone&quot; --disabled-password echo &quot;myuser:password&quot; | sudo chpasswd 

@@ -1,0 +1,2 @@
+__code-examples__html__how_to_add_active_class_to_current_element_javascript__?
+&lt;script&gt;   function func(){    document.getElementById('div').classList.add('active');   } &lt;/script&gt;  &lt;button onclick='func()'&gt;Click&lt;/button&gt; &lt;div id=&quot;div&quot;&gt;   This element gets 'active' class. &lt;/div&gt;

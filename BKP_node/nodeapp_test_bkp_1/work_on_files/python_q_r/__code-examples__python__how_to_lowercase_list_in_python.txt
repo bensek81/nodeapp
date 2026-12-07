@@ -1,0 +1,2 @@
+__code-examples__python__how_to_lowercase_list_in_python__?
+[x.lower() for x in [&quot;A&quot;,&quot;B&quot;,&quot;C&quot;]] ['a', 'b', 'c']  &gt;&gt;&gt; [x.upper() for x in [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]] ['A', 'B', 'C']  &gt;&gt;&gt; map(lambda x:x.lower(),[&quot;A&quot;,&quot;B&quot;,&quot;C&quot;]) ['a', 'b', 'c'] &gt;&gt;&gt; map(lambda x:x.upper(),[&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]) ['A', 'B', 'C']

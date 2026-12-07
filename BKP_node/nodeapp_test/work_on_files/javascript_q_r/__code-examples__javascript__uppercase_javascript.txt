@@ -1,0 +1,6 @@
+__code-examples__javascript__uppercase_javascript__?
+var str = &quot;Hello World!&quot;; var res = str.toUpperCase();  //HELLO WORLD!
+const toCapitalCase = (string) =&gt; {     return string.charAt(0).toUpperCase() + string.slice(1); };
+&quot;foo bar!&quot;.toUpperCase();
+let dna = &quot; TCG-TAC-gaC-TAC-CGT-CAG-ACT-TAa-CcA-GTC-cAt-AGA-GCT    &quot;; dna = dna.trim().toUpperCase(); console.log(dna); 
+var string = &quot;A string&quot;; console.log(string.toUpperCase()); // -&gt; A STRING

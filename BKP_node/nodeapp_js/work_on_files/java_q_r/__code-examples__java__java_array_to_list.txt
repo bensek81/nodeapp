@@ -1,0 +1,7 @@
+__code-examples__java__java_array_to_list__?
+String[] arr = list.toArray(new String[list.size()]);
+Integer[] spam = new Integer[] { 1, 2, 3 }; List&lt;Integer&gt; list = Arrays.asList(spam);
+Arrays.asList(array);
+/* Get the Array to be converted. Create the List by passing the Array as parameter in the constructor of the List with the help of Arrays. asList() method. Return the formed List. */  String[] namedata = { &quot;ram&quot;, &quot;shyam&quot;, &quot;balram&quot; };   List&lt;String&gt; list = Arrays.asList(namedata);
+List&lt;String&gt; stockList = new ArrayList&lt;String&gt;(); stockList.add(&quot;stock1&quot;); stockList.add(&quot;stock2&quot;);  String[] stockArr = new String[stockList.size()]; stockArr = stockList.toArray(stockArr);  for(String s : stockArr)     System.out.println(s);
+int[] spam = new int[] { 1, 2, 3 }; Arrays.stream(spam)       .boxed()       .collect(Collectors.toList());

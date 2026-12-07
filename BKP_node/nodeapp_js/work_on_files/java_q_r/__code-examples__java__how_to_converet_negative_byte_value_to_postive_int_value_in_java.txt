@@ -1,0 +1,2 @@
+__code-examples__java__how_to_converet_negative_byte_value_to_postive_int_value_in_java__?
+int value = (byteValue &gt;= (byte) 0) ? (int) byteValue : 256 + (int) byteValue;  

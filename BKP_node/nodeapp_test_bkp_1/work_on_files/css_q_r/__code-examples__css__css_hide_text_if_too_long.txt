@@ -1,0 +1,2 @@
+__code-examples__css__css_hide_text_if_too_long__?
+&lt;div id=&quot;truncateLongTexts&quot;&gt;     test test test test &lt;/div&gt;  #truncateLongTexts {   width: 100px;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis // This is where the magic happens } 

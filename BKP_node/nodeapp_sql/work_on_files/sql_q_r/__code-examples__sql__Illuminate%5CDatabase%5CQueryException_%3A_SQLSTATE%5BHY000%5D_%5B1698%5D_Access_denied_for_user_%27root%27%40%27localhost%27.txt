@@ -1,0 +1,2 @@
+__code-examples__sql__Illuminate%5CDatabase%5CQueryException_%3A_SQLSTATE%5BHY000%5D_%5B1698%5D_Access_denied_for_user_%27root%27%40%27localhost%27__?
+$ sudo mysql -u root -p Now you can add a new MySQL user with the username of your choice.  mysql&gt; CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password'; And finally grant superuser privileges to the user you just created.  mysql&gt; GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';  after that go and edit .env DB_USERNAME=newuser DB_PASSWORD=password 

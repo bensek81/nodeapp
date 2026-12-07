@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__node_search_filter_array_of_objects__?
+var arr = [1,2,3,4],
+    brr = [2,4],
+    res = arr.filter(f => !brr.includes(f));
+console.log(res);sadfsadf

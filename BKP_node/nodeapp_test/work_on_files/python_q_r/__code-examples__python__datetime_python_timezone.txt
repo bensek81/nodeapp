@@ -1,0 +1,5 @@
+__code-examples__python__datetime_python_timezone__?
+import datetime import pytz my_date = datetime.datetime.now(pytz.timezone('US/Pacific'))
+my_date = datetime.datetime.now(pytz.timezone('US/Pacific'))
+from datetime import timezone
+datetime_with_timezone = datetime.datetime(2019, 2, 3, 6, 30, 15, 0, pytz.UTC)

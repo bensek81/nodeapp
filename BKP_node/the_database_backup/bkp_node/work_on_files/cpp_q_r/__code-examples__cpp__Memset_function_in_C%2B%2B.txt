@@ -1,0 +1,6 @@
+__code-examples__cpp__Memset_function_in_C%2B%2B__?
+#include &lt;cstring&gt; memset(a, 0, sizeof(a));
+memset(a, 0, sizeof(a))  memset(str, '#', sizeof(str)); 
+/* memset example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;almost every programmer should know memset!&quot;;   memset (str,'-',6);   puts (str);   return 0; }  Output: ------ every programmer should know memset!
+/* memset example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;almost every programmer should know memset!&quot;;   memset (str,'-',6);   puts (str);   return 0; }
+asdad

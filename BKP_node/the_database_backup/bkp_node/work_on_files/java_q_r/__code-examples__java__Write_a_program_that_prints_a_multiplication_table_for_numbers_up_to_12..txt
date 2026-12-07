@@ -1,0 +1,2 @@
+__code-examples__java__Write_a_program_that_prints_a_multiplication_table_for_numbers_up_to_12.__?
+public class Main {   public static void main(String[] args) {     for (int y = 1; y &lt;= 12; ++y) {       for (int x = 1; x &lt;= 12; ++x) {         System.out.printf(&quot;%4d&quot;, y*x);       }       System.out.println();     }   } }

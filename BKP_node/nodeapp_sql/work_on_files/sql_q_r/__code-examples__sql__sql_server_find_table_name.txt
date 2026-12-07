@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_find_table_name__?
+select * from sys.tables where name like '%tablename%' 

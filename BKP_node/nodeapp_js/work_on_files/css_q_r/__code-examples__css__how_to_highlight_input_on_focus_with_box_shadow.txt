@@ -1,0 +1,2 @@
+__code-examples__css__how_to_highlight_input_on_focus_with_box_shadow__?
+.form-section-input {      transition: box-shadow 300ms ease-out; }  .form-section-input:focus {    box-shadow: 0px 0px 5px var(--light-blue-bg-color); } 

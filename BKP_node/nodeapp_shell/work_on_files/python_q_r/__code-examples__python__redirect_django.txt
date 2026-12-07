@@ -1,0 +1,7 @@
+__code-examples__python__redirect_django__?
+LOGIN_REDIRECT_URL = 'home'
+from django.shortcuts import redirect  def my_view(request):     # ...     return redirect('some-view-name', foo='bar') 
+&lt;form method=&quot;POST&quot;&gt;     {% csrf_token %}     {{ form }}     &lt;input type=&quot;hidden&quot; name=&quot;next&quot; value=&quot;{{ request.path }}&quot;&gt;     &lt;button type=&quot;submit&quot;&gt;Let's Go&lt;/button&gt; &lt;/form&gt; 
+from django.shortcuts import redirect
+from django.shortcuts import render  def my_view(request):     # View code here...     return render(request, 'myapp/index.html', {         'foo': 'bar',     }, content_type='application/xhtml+xml') 
+from django.http import Http404  def my_view(request):     my_objects = list(MyModel.objects.filter(published=True))     if not my_objects:         raise Http404(&quot;No MyModel matches the given query.&quot;) 

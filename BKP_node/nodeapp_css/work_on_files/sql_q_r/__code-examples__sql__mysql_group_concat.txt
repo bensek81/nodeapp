@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_group_concat__?
+SELECT GROUP_CONCAT(DISTINCT categories ORDER BY categories ASC SEPARATOR ' ') FROM table 
+mysql&gt; select Id,group_concat(Name SEPARATOR ',') as GroupConcatDemo from GroupConcatenateDemo &nbsp; &nbsp;-&gt; group by Id;
+GROUP_CONCAT(eng_category_name SEPARATOR ',') as eng_category_name
+GROUP_CONCAT(expr); 
+/* By deafult separe itens by &quot;,&quot; */ group_concat(p.nameItem) as listProdItem /* Used &lt;br&gt; to list itens one below the other in HTML page */ group_concat(p.nameItem separator '&lt;br&gt;') as listProdItem
+SELECT li.client_id, group_concat(li.percentage ORDER BY li.views ASC) AS views,  group_concat(li.percentage ORDER BY li.percentage ASC)  FROM li GROUP BY client_id 

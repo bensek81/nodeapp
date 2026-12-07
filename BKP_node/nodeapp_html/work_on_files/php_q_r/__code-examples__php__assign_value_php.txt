@@ -1,0 +1,2 @@
+__code-examples__php__assign_value_php__?
+reset($val['MemberSaveRoom'])['is_favour_room'] = true; // INCORRECT $val['MemberSaveRoom'][0]['is_favour_room'] = true; 	// CORRECT  // result  MemberSaveRoom = array(   [0] = array(     'is_favour_room' =&gt; true,   )); 

@@ -1,0 +1,2 @@
+__code-examples__java__java_get_first_day_of_the_week__?
+private static Date firstDayOfWeek(Date date) {    Calendar calendar = Calendar.getInstance();    calendar.setTime(date);    calendar.set(Calendar.DAY_OF_WEEK, 1);    return calendar.getTime(); }

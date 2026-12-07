@@ -1,0 +1,6 @@
+__code-examples__php__php_list_directories__?
+$path    = './'; $files = scandir($path); $files = array_diff(scandir($path), array('.', '..')); foreach($files as $file){   echo &quot;&lt;a href='$file'&gt;$file&lt;/a&gt;&quot;; }
+if ($handle = opendir('.')) {      while (false !== ($entry = readdir($handle))) {          if ($entry != &quot;.&quot; &amp;&amp; $entry != &quot;..&quot;) {              echo &quot;$entry\n&quot;;         }     }      closedir($handle); }
+foreach(glob('includes/*.php') as $file) {     ... }
+$dir = '.'; $directories = glob($dir . '/*', GLOB_ONLYDIR);
+scandir ( string $directory [, int $sorting_order = SCANDIR_SORT_ASCENDING [, resource $context ]] ) : array

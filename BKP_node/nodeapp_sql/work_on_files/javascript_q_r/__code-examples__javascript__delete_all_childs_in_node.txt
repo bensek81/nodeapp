@@ -1,0 +1,3 @@
+__code-examples__javascript__delete_all_childs_in_node__?
+while (myNode.firstChild) {   myNode.removeChild(myNode.lastChild); }
+var myDiv = document.getElementById(&quot;myDivID&quot;);      myDiv.innerHTML = &quot;&quot;;//remove all child elements inside of myDiv

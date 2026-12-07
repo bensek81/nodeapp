@@ -1,0 +1,2 @@
+__code-examples__shell__delete_docker_logs_linux__?
+find /var/lib/docker/containers/ -type f -name &quot;*.log&quot; -delete 

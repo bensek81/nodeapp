@@ -1,0 +1,2 @@
+__code-examples__cpp__contoh_space__?
+int main() {    char a[10];    for(int i = 0; i &lt; 10; i++)    {        cin&gt;&gt;a[i];        if(a[i] == ' ')           cout&lt;&lt;&quot;It is a space!!!&quot;&lt;&lt;endl;    }    return 0; } 

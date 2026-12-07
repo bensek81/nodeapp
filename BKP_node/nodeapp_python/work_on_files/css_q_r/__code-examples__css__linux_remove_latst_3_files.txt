@@ -1,0 +1,2 @@
+__code-examples__css__linux_remove_latst_3_files__?
+ls -tp | grep -v '/$' | tail -3 | xargs -I {} rm -- {} 

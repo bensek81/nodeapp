@@ -1,0 +1,2 @@
+__code-examples__php__cookie_are_not_set_in_php__?
+setcookie('username',$username,time()+60*60*24*365); // 'Force' the cookie to exists $_COOKIE['username'] = $username;

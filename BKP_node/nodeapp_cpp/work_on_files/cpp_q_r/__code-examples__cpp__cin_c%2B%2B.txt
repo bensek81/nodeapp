@@ -1,0 +1,7 @@
+__code-examples__cpp__cin_c%2B%2B__?
+// cin with strings #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   string mystr;   cout &lt;&lt; &quot;What's your name? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;Hello &quot; &lt;&lt; mystr &lt;&lt; &quot;.\n&quot;;   cout &lt;&lt; &quot;What is your favorite team? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;I like &quot; &lt;&lt; mystr &lt;&lt; &quot; too!\n&quot;;   return 0; }
+// i/o example  #include &lt;iostream&gt; using namespace std;  int main () {   int i;   cout &lt;&lt; &quot;Please enter an integer value: &quot;;   cin &gt;&gt; i;   cout &lt;&lt; &quot;The value you entered is &quot; &lt;&lt; i;   return 0; }
+int age; cin &gt;&gt; age;
+int x;  cout &lt;&lt; &quot;hurry, give me a number!: &quot;; // Type a number and press enter cin &gt;&gt; x; // Get user input from the keyboard cout &lt;&lt; &quot;you picked: &quot; &lt;&lt; x &lt;&lt; &quot; !&quot; // Display the input value  OR use: getline &gt;&gt; (cin, variable-name); instead of  cin &gt;&gt; x;    
+std::cin &gt;&gt; variable_name; //It takes input from the user
+int age; cout &lt;&lt; &quot;How old are you ?&quot; &lt;&lt; endl; cin &gt;&gt; age;

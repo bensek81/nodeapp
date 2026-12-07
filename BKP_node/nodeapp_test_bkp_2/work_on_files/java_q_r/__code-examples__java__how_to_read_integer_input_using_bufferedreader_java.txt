@@ -1,0 +1,2 @@
+__code-examples__java__how_to_read_integer_input_using_bufferedreader_java__?
+BufferedReader reader =new BufferedReader(new InputStreamReader(System.in)); int num = Integer.parseInt(reader.readLine());

@@ -1,0 +1,3 @@
+__code-examples__python__popups_in_tkinter__?
+from tkinter import messagebox messagebox.showinfo(title=&quot;Error&quot;, message=&quot;No Data File Found.&quot;)
+import tkinter as tk  def popupmsg(msg, title):     root = tk.Tk()     root.title(title)     label = ttk.Label(root, text=msg)     label.pack(side=&quot;top&quot;, fill=&quot;x&quot;, pady=10)     B1 = tk.Button(root, text=&quot;Okay&quot;, command = root.destroy)     B1.pack()     popup.mainloop()

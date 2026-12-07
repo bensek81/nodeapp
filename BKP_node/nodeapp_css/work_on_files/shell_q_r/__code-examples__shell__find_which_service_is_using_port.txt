@@ -1,0 +1,2 @@
+__code-examples__shell__find_which_service_is_using_port__?
+ netstat -aon | findstr&lt;port_number&gt;     tasklist | findstr 9260 

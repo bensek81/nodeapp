@@ -1,0 +1,4 @@
+__code-examples__php__adminlte_in_laravel_8__?
+composer require jeroennoten/laravel-adminlte
+/*  * Acacha AdminLTE template provider  */ Acacha\AdminLTETemplateLaravel\Providers\AdminLTETemplateServiceProvider::class, 
+/*  * Acacha AdminLTE template alias  */ 'AdminLTE' =&gt; Acacha\AdminLTETemplateLaravel\Facades\AdminLTE::class, 

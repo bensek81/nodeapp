@@ -1,0 +1,2 @@
+__code-examples__shell__mongodb_recherche_like__?
+db.users.find({&quot;name&quot;: /m/}) or db.users.find({&quot;name&quot;: /.*m.*/})  You're looking for something that contains &quot;m&quot; somewhere (SQL's '%' operator is equivalent to Regexp's '.*'),  not something that has &quot;m&quot; anchored to the beginning of the string.

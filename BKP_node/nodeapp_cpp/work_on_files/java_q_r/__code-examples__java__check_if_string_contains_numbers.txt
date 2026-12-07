@@ -1,0 +1,3 @@
+__code-examples__java__check_if_string_contains_numbers__?
+str.matches(&quot;.*\\d.*&quot;); 
+To find whether a given string contains a number, convert it to a character array and find whether  each character in the array is a digit using the isDigit()  method of the Character class

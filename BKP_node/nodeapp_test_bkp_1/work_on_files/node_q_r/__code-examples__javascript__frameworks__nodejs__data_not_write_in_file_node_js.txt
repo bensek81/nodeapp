@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__data_not_write_in_file_node_js__?
+const fs = require('fs');
+
+fs.readFile('file.txt', 'utf-8', (err, data) => {
+    if(err) {
+        throw err;
+    }
+    console.log(data);
+});

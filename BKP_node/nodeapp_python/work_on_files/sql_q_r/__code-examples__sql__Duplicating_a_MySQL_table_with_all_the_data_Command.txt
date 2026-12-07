@@ -1,0 +1,2 @@
+__code-examples__sql__Duplicating_a_MySQL_table_with_all_the_data_Command__?
+CREATE TABLE `new_table` (id INT(11) auto_increment primary key) SELECT old_table.name, old_table.group, old_table.floor, old_table.age from old_table;

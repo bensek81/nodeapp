@@ -1,0 +1,3 @@
+__code-examples__shell__yarn_clear_cache__?
+yarn cache clean
+watchman watch-del-all &amp;&amp; rm -f yarn.lock &amp;&amp; rm -rf node_modules &amp;&amp; yarn &amp;&amp; yarn start --reset-cache 

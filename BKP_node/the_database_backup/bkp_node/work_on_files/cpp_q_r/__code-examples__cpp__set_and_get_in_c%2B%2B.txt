@@ -1,0 +1,2 @@
+__code-examples__cpp__set_and_get_in_c%2B%2B__?
+/*Get or Set are methods to Access Private Members  for example */  class Employee {   private:     // Private attribute     int salary;    public:     // Setter     void setSalary(int s) {       salary = s;     }     // Getter     int getSalary() {       return salary;     } };  int main() {   Employee myObj;   myObj.setSalary(50000);   cout &lt;&lt; myObj.getSalary();   return 0; } 

@@ -1,0 +1,2 @@
+__code-examples__sql__psql_client_write_to_bash_variable__?
+vartest=`psql -X -A -d $dbname -U $username -h localhost -p 5432 -t -c &quot;SELECT gid FROM testtable WHERE aid='1'&quot;` 

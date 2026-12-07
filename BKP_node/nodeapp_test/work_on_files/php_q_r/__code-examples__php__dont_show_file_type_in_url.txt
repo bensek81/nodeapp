@@ -1,0 +1,2 @@
+__code-examples__php__dont_show_file_type_in_url__?
+RewriteEngine on RewriteCond %{REQUEST_FILENAME} !-d RewriteCond %{REQUEST_FILENAME}\.php -f RewriteRule ^(.*)$ $1.php

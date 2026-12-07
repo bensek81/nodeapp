@@ -1,0 +1,4 @@
+__code-examples__python__tkinter_clear_entry__?
+widget.delete(0, END)
+# Clear an entry widget on button press from tkinter import *  root = Tk()  def clearEntryInput():     entry.delete(0, END)  entry = Entry(root, width=30) # You must .pack() or .grid() on the next line entry.pack()  Button(root, text=&quot;Clear&quot;, command=clearEntryInput).pack()  root.mainloop()  # This is the error you get if you .pack() or .grid() on the same line: # AttributeError: 'NoneType' object has no attribute 'delete' # https://stackoverflow.com/questions/13002843/attributeerror-nonetype-object-has-no-attribute-delete
+tk = Tk() tk.destroy()

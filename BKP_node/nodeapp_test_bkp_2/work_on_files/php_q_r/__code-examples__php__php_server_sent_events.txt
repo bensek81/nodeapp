@@ -1,0 +1,2 @@
+__code-examples__php__php_server_sent_events__?
+header('Content-Type: text/event-stream'); header('Cache-Control: no-cache');  while (true) {   	$data = [     	'name' =&gt; 'Rasmus Lerdorf'     ]    	echo &quot;event: sse\n&quot;;   	echo &quot;data: &quot; . json_encode($data) . &quot;\n\n&quot;;     echo str_pad('', 4096) . &quot;\n&quot;;        	ob_flush();   	flush();   	sleep(1);    	if (connection_aborted()) {     	break;   	} } ob_end_flush();

@@ -1,0 +1,2 @@
+__code-examples__python__disable_images_selenium_python__?
+from selenium import webdriver  chrome_options = webdriver.ChromeOptions() prefs = {&quot;profile.managed_default_content_settings.images&quot;: 2} chrome_options.add_experimental_option(&quot;prefs&quot;, prefs) driver = webdriver.Chrome(chrome_options=chrome_options) 

@@ -1,0 +1,4 @@
+__code-examples__php__format_date_laravel_timestamp_view__?
+date('d-m-Y', strtotime($user-&gt;from_date)); /** or **/ date_format($user-&gt;from_date,'D M Y')
+{{\Carbon\Carbon::createFromFormat('H:i:s',$time)-&gt;format('h:i')}}  {{$item-&gt;date_seance-&gt;format('d/m/Y') }}  {{date('H:i', strtotime($item-&gt;start_time)) }}  
+date('d-m-Y', strtotime($user-&gt;from_date)); 

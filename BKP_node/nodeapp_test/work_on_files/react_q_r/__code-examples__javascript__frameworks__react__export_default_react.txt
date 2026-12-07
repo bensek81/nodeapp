@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__export_default_react__?
+import React from 'react'; // get the React object from the react module
+
+class HelloWorld extends React.Component {
+  render() {
+    return <p>Hello, world!</p>;
+  }
+}
+
+export default HelloWorld; // expose the HelloWorld component to other modules__code-examples__javascript__frameworks__react__export_default_react__?
+import React from 'react'; // get the React object from the react module
+
+class HelloWorld extends React.Component {
+  render() {
+    return <p>Hello, world!</p>;
+  }
+}
+
+export default HelloWorld; // expose the HelloWorld component to other modules__code-examples__javascript__frameworks__react__export_default_react__?
+export default () => (
+  <pre>Header</pre>
+)__code-examples__javascript__frameworks__react__export_default_react__?
+import Template from './components/templates'__code-examples__javascript__frameworks__react__export_default_react__?
+export default class Template {}__code-examples__javascript__frameworks__react__export_default_react__?
+Named exports - for example export function func() {} is a named export with the name of func. Named modules can be imported using import { exportName } from 'module';. In this case, the name of the import should be the same as the name of the export. To import the func in the example, you'll have to use import { func } from 'module';. There can be multiple named exports in one module.
+
+Default export - is the value that will be imported from the module, if you use the simple import statement import X from 'module'. X is the name that will be given locally to the variable assigned to contain the value, and it doesn't have to be named like the origin export. There can be only one default export.
+
+A module can contain both named exports and a default export, and they can be imported together using import defaultExport, { namedExport1, namedExport3, etc... } from 'module';.__code-examples__javascript__frameworks__react__export_default_react__?
+class Template {}
+class AnotherTemplate {}
+
+export { Template, AnotherTemplate }

@@ -1,0 +1,2 @@
+__code-examples__cpp__cout_does_not_name_a_type__?
+//Statements in C++ need to be inside of a function int main(){ 	std::cout &lt;&lt; &quot;Hello World&quot; &lt;&lt; std::endl;     //Works because we are inside of a function } std::cout &lt;&lt; &quot;Hello World&quot; &lt;&lt; std::endl; //Doesn't work because we are not inside of a function

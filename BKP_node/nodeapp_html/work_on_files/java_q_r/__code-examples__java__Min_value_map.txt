@@ -1,0 +1,2 @@
+__code-examples__java__Min_value_map__?
+Map -- Min value Write a method that can return the minimum value from ta map (DO NOT use sort method)   Solution:  public  static  int  minValue( Map&lt;String,Integer&gt;    map  ) {         SortedSet&lt;Integer&gt; sm = new TreeSet&lt;&gt;(map.values());         return sm.first( ); }

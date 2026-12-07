@@ -1,0 +1,3 @@
+__code-examples__java__java_sha256_hex_digest__?
+import org.apache.commons.codec.digest.DigestUtils;  String password = &quot;123456&quot;; String result = DigestUtils.sha256Hex(password);
+String password = &quot;123456&quot;;  MessageDigest md = MessageDigest.getInstance(&quot;SHA-256&quot;); byte[]hashInBytes = md.digest(password.getBytes(StandardCharsets.UTF__8));  //bytes to hex StringBuilder sb = new StringBuilder(); for (byte b : hashInBytes) { 	sb.append(String.format(&quot;%02x&quot;, b)); } System.out.println(sb.toString());

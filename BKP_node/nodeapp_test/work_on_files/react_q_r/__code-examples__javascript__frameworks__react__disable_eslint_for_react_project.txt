@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+/* eslint-disable */__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+To disable eslint you could add a file .eslintignore with the content:
+
+*__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+{
+  "scripts": {
+    "start": "DISABLE_ESLINT_PLUGIN=true react-scripts start",
+    "build": "DISABLE_ESLINT_PLUGIN=true react-scripts build",
+    "test": "DISABLE_ESLINT_PLUGIN=true react-scripts test"
+  }
+}__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+/* eslint-disable */__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+To disable eslint you could add a file .eslintignore with the content:
+
+*__code-examples__javascript__frameworks__react__disable_eslint_for_react_project__?
+{
+  "scripts": {
+    "start": "DISABLE_ESLINT_PLUGIN=true react-scripts start",
+    "build": "DISABLE_ESLINT_PLUGIN=true react-scripts build",
+    "test": "DISABLE_ESLINT_PLUGIN=true react-scripts test"
+  }
+}

@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_watermark_image__?
+//Install
+npm install imaginary --save
+
+//Import 
+var fs = require('fs')
+var imaginary = require('imaginary')
+var serverUrl = 'localhost:8080'
+
+imaginary('myImage.jpg')
+  .server(serverUrl)
+  .watermark({ text: 'copyright' })
+  .on('error', function (err) {
+    console.error('Cannot resize the image:', err)
+  })
+  .pipe(fs.createWriteStream('markedImage.jpg'))

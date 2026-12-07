@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_convert_number_to_hex__?
+hexString = yourNumber.toString(16);
+yourNumber = parseInt(hexString, 16);
+number = 255 h = parseInt(number, 10).toString(16) // Result: &quot;ff&quot;  // Add Padding h = h.padStart(6, &quot;0&quot;) // Result: &quot;0000ff&quot;

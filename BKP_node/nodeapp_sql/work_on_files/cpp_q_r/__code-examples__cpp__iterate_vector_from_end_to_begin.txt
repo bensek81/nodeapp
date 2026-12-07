@@ -1,0 +1,2 @@
+__code-examples__cpp__iterate_vector_from_end_to_begin__?
+for ( vector&lt;int&gt;::reverse_iterator i = my_vector.rbegin();          i != my_vector.rend(); ++i ) {  }  OR  vector&lt;my_class&gt;::iterator i = my_vector.end(); while (i != my_vector.begin()) {      --i;     /*do stuff */  } 

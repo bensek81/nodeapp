@@ -1,0 +1,3 @@
+__code-examples__python__debugar_python__?
+import ipdb;ipdb.set_trace()
+t=int(input()) while(t!=0):   s=input()   v='aeiou'   flag=0   for i in range(len(s)):     if s[i] not in v:       if s[i+1] in v:         flag+=1       else:         print('NO')         break     else:        #if s[i] in v:          flag+=1     if flag == len(s):         print('YES')   t=t-1        

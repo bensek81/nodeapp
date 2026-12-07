@@ -1,0 +1,2 @@
+__code-examples__css__transfer_class_from_outer_component_to_css_file_angular__?
+// :host pseudo-class will apply styles to the parent of the current component  :host {   background-color: #ffffff;   color: black; }  // ::ng-deep pseudo-class will apply styles to the current component and its children  ::ng-deep div.feature {   border: 1px solid green;   border-radius: 50%; } 

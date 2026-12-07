@@ -1,0 +1,6 @@
+__code-examples__sql__delete_row_psql__?
+DELETE FROM table WHERE condition;
+DELETE FROM tablename;
+DELETE FROM table WHERE condition;
+DELETE FROM table USING another_table WHERE table.id = another_table.id;
+public function deletedata(){	  	$this-&gt;db-&gt;where('id', 2);	 	$this-&gt;db-&gt;delete('table_name');  	}

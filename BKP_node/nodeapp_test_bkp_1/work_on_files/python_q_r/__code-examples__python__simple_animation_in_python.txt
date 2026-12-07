@@ -1,0 +1,2 @@
+__code-examples__python__simple_animation_in_python__?
+from turtle import * bgcolor('black') color('cyan') speed(11) right(45) for i in range(150):     circle(30)     if 7 &lt; i &lt; 62:         left(5)     if 80 &lt; i &lt; 133:         right(5)     if i &lt; 80:         forward(10)     else:         forward(5)

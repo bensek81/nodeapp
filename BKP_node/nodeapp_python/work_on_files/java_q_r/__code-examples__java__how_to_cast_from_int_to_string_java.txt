@@ -1,0 +1,6 @@
+__code-examples__java__how_to_cast_from_int_to_string_java__?
+int x = 3;  Integer.toString(int) 
+int i=10;   String s=String.valueOf(i);//Now it will return &quot;10&quot;  
+Integer.toString(n) // converts n to String
+int x = 5; String s = Integer.toString(n);
+StringBuilder sb = new StringBuilder(); sb.append(&quot;&quot;); sb.append(number); return sb.toString();

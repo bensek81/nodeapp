@@ -1,0 +1,6 @@
+__code-examples__python__how_to_delete_in_python__?
+#x will be deleted print(&quot;x\b&quot;)
+myList.remove(item) # Removes first instance of &quot;item&quot; from myList myList.pop(i) # Removes and returns item at myList[i]
+&gt;&gt;&gt; a = ['a', 'b', 'c', 'd'] &gt;&gt;&gt; a.remove('b') &gt;&gt;&gt; print a ['a', 'c', 'd']
+# the list.remove(object) method takes one argument  # the object or element value you want to remove from the list # it removes the first coccurence from the list  generic_list = [1, 2, 2, 2, 3, 3, 4, 5, 5, 5, 6, 8, 8, 8]  generic_list.remove(1)  # The Generic list will now be: # [2, 2, 2, 3, 3, 4, 5, 5, 5, 6, 8, 8, 8]  
+l = [1,2,3,4] l.clear()

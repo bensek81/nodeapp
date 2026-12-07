@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_stop_a_thread__?
+Thread t = new Thread(); try {   //{...your thread code here...} 	//at the end of the 'try{}' block.. 	t.interrupt(); } catch (InterruptedException e) {} //or whatever Exception your Thread will launch

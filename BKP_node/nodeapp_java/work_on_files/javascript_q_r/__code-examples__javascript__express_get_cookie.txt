@@ -1,0 +1,2 @@
+__code-examples__javascript__express_get_cookie__?
+const cookieParser = require('cookie-parser'); const express = require('express'); const app = express(); app.use(cookieParser());  app.get('/', (req, res) =&gt; {   console.log('Cookies: ', req.cookies);   console.log('Signed Cookies: ', req.signedCookies); });  app.listen(3000);

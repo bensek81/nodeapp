@@ -1,0 +1,2 @@
+__code-examples__sql__generate_sequence_number_in_sql_server__?
+SELECT SeqNum= RIGHT('00000'+ CAST(1 AS VARCHAR(5)),5)

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_array_merge__?
+// Merge the contents of two arrays together into the first array.
+jQuery.merge( first, second );
+
+// Merge two arrays
+$.merge( [ 0, 1, 2 ], [ 2, 3, 4 ] ); // [ 0, 1, 2, 2, 3, 4 ]
+
+// Get a copy of an array
+let newArray = $.merge( [], [ 1, 2, 3, 4 ] );__code-examples__javascript__frameworks__jquery__jquery_array_merge__?
+$.merge( [ 3, 2, 1 ], [ 4, 3, 2 ] )

@@ -1,0 +1,4 @@
+__code-examples__css__css_using_border_top_border_bottom_to_create_a_hamburger_icon__?
+&lt;a class=&quot;menu-toggle&quot;&gt;Menu&lt;/div&gt;
+.menu-toggle { 	border-top:6px solid #828282; 	border-bottom:6px solid #828282; 	display:inline-block; 	height:30px; 	margin-top:-15px; 	position:absolute; 	right:20px; 	text-indent:-999px; 	top:50%; 	width:40px; } .menu-toggle:before { 	border-top:6px solid #828282; 	content:&quot;&quot;; 	left:0; 	position:absolute; 	top:6px; 	width:100%; }
+.menu-toggle.on { 	border-top-color:#ff0; 	border-bottom-color:#ff0 } .nav-toggle.on:before { 	border-top-color:#ff0; }

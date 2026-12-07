@@ -1,0 +1,7 @@
+__code-examples__shell__docker_delete_image__?
+docker rmi $(docker images -a -q) 
+docker system prune -a
+docker image rm [image id]
+docker system prune -a 
+docker image prune
+docker rmi &lt;image_id&gt; docker rmi -f &lt;image_id&gt;

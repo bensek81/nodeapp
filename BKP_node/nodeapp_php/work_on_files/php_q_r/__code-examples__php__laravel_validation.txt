@@ -1,0 +1,11 @@
+__code-examples__php__laravel_validation__?
+&lt;!-- /resources/views/post/create.blade.php --&gt;  &lt;h1&gt;Create Post&lt;/h1&gt;  @if ($errors-&gt;any())     &lt;div class=&quot;alert alert-danger&quot;&gt;         &lt;ul&gt;             @foreach ($errors-&gt;all() as $error)                 &lt;li&gt;{{ $error }}&lt;/li&gt;             @endforeach         &lt;/ul&gt;     &lt;/div&gt; @endif  &lt;!-- Create Post Form --&gt;
+/**  * Store a new blog post.  *  * @param  Request  $request  * @return Response  */ public function store(Request $request) {     $validatedData = $request-&gt;validate([         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]);      // The blog post is valid... }
+/**  * Bootstrap any application services.  *  * @return void  */ public function boot() {     Validator::extend(...);      Validator::replacer('foo', function ($message, $attribute, $rule, $parameters) {         return str_replace(...);     }); }
+use Illuminate\Validation\Rule;  Validator::make($data, [     'email' =&gt; [         'required',         Rule::unique('users')-&gt;ignore($user-&gt;id),     ], ]);
+&lt;?php  namespace App\Providers;  use Illuminate\Support\ServiceProvider; use Illuminate\Support\Facades\Validator;  class AppServiceProvider extends ServiceProvider {     /**      * Register any application services.      *      * @return void      */     public function register()     {         //     }      /**      * Bootstrap any application services.      *      * @return void      */     public function boot()     {         Validator::extend('foo', function ($attribute, $value, $parameters, $validator) {             return $value == 'foo';         });     } }
+&quot;foo&quot; =&gt; &quot;Your input was invalid!&quot;,  &quot;accepted&quot; =&gt; &quot;The :attribute must be accepted.&quot;,  // The rest of the validation error messages...
+Rule::unique('users')-&gt;ignore($user)
+Validator::extendImplicit('foo', function ($attribute, $value, $parameters, $validator) {     return $value == 'foo'; });
+Rule::unique('users')-&gt;ignore($user-&gt;id, 'user_id')
+Validator::extend('foo', 'FooValidator@validate');

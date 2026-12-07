@@ -1,0 +1,2 @@
+__code-examples__cpp__0-1_pattern_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	cin&gt;&gt;n; 	for(int i=1;i&lt;=n;i++){ 		for(int j=1;j&lt;=i;j++){ 			if((i+j)%2==0){cout&lt;&lt;&quot;1&quot;; 			} 			else{ 				cout&lt;&lt;&quot;0&quot;; 			} 			 		}cout&lt;&lt;endl; 	} 	return 0; 	 }

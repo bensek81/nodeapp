@@ -1,0 +1,5 @@
+__code-examples__php__how_to_remove_duplicate_values_from_an_array_in_php__?
+&lt;?php $fruits_list = array('Orange',  'Apple', ' Banana', 'Cherry', ' Banana'); $result = array_unique($fruits_list); print_r($result); ?&gt;    Output:  Array ( [0] =&gt; Orange [1] =&gt; Apple [2] =&gt; Banana [3] =&gt; Cherry ) 
+&lt;?php $input = array(&quot;a&quot; =&gt; &quot;green&quot;, &quot;red&quot;, &quot;b&quot; =&gt; &quot;green&quot;, &quot;blue&quot;, &quot;red&quot;); $result = array_unique($input); print_r($result); ?&gt;  Array (     [a] =&gt; green     [0] =&gt; red     [1] =&gt; blue )
+let chars = ['A', 'B', 'A', 'C', 'B']; let uniqueChars = [...new Set(chars)];  console.log(uniqueChars); 
+$str = implode(',',array_unique(explode(',', $str)));

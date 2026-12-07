@@ -1,0 +1,2 @@
+__code-examples__shell__ntpq%3A_read%3A_connection_refused__?
+#First check ntpstat ntpstat  #if it says &quot;Unable to talk to NTP daemon. Is it running?, do systemctl status ntp  #it will show as inactive (dead), do systemctl restart ntp  #no output, do ntpstat  #it will say &quot;unsynchronised polling server every &lt;some number&gt; s&quot;, do systemctl start ntp  #Solved #for creating a symlink, do sudo systemctl enable ntp

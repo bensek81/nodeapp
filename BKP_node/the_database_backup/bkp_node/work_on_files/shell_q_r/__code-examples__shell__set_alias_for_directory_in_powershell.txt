@@ -1,0 +1,6 @@
+__code-examples__shell__set_alias_for_directory_in_powershell__?
+#For Windows PowerShell set-alias -name &lt;alias_name&gt; -value &lt;command&gt; #&lt;alias_name&gt; is the new alias name you want to set. #&lt;command&gt; is the command you want to alias. #NB: this is temporal and will not work when powershell is reboot. #To make it permanent, add it to PowerShell Profile.ps1 file.
+#For Windows PowerShell function &lt;alias_name&gt; {cd &quot;C:\Users...&quot;} #We use `function` and not  set-alias -name &lt;new_alias&gt; -value &lt;command&gt; #because cmdlets(cd) don't work in set-alias -value. #NB: this is temporal and will not work when powershell is rebooted. #To make it permanent, add it to PowerShell Profile.ps1 file.
+PS&gt; Set-Alias -Name list -Value Get-ChildItem  PS&gt; Get-Alias -Name list  CommandType     Name -----------     ---- Alias           list -&gt; Get-ChildItem
+// create a profile.ps1 file to set aliases notepad $((Split-Path $profile -Parent) + &quot;\profile.ps1&quot;)  // example aliases (opens notepad when you type `edit` in console) Set-Alias edit notepad.exe  // example aliases (opens notepad when you type `edit` in console) Set-Alias edit1 &quot;C:\Program Files\Windows NT\Accessories\wordpad.exe&quot;
+set-theme [some themes]

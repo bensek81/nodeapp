@@ -1,0 +1,3 @@
+__code-examples__shell__raspberry_pi_set_wifi_headless__?
+crate a file in the root folder of the sd card (&quot;boot&quot;) called  wpa_supplicant.conf ===========contents of file:================= ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev update_config=1 country=&lt;Insert 2 letter ISO 3166-1 country code here&gt;  network={  ssid=&quot;&lt;Name of your wireless LAN&gt;&quot;  psk=&quot;&lt;Password for your wireless LAN&gt;&quot; }
+Make new file /boot/wpa_supplicant.conf:  ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev update_config=1 country=&quot;{Your countries' ISO 3166-1 code}&quot;   network={  ssid=&quot;{Name of Network}&quot;  psk=&quot;{Password}&quot; }

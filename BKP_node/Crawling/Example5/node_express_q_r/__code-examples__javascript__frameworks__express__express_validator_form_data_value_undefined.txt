@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__express__express_validator_form_data_value_undefined__?
+// working
+router.post("/", upload.upload('image').single('categoryLogo'), validate, categoryController);
+
+// not working
+router.post("/", validate, upload.upload('image').single('categoryLogo'), categoryController);

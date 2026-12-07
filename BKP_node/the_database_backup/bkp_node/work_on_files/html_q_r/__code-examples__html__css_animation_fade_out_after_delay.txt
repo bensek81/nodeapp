@@ -1,0 +1,2 @@
+__code-examples__html__css_animation_fade_out_after_delay__?
+&lt;style&gt;   #text{   transition-duration:1s; /* &lt;= creates fade out effect */   transition-delay:1s; } &lt;/style&gt;  &lt;p onclick=&quot;this.style.opacity=0&quot; id=&quot;text&quot;&gt;My text&lt;/p&gt;

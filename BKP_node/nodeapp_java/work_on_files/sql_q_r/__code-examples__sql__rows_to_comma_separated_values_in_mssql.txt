@@ -1,0 +1,2 @@
+__code-examples__sql__rows_to_comma_separated_values_in_mssql__?
+DECLARE @test NVARCHAR(max)   SELECT @test = COALESCE(@test + ',', '') + field2 FROM #test SELECT field2 = @test 

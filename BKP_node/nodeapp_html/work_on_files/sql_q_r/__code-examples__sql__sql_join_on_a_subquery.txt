@@ -1,0 +1,2 @@
+__code-examples__sql__sql_join_on_a_subquery__?
+SELECT *  FROM ( SELECT ... FROM ... ) q1  INNER JOIN  ( SELECT ... FROM ... ) q2  ON q1.colname = q2.colname

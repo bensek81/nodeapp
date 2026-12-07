@@ -1,0 +1,2 @@
+__code-examples__cpp__retourner_pointeur_de_type_qstringlist_qt__?
+no need to &quot;return&quot; a pointer of type QStringList or QString because it uses a shared pointer to store characters. Copy and assign operations are as efficient as manipulating pointers.

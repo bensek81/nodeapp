@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_detect_if_app_is_loosing_focuse_in_react_native__?
+Copyimport { useFocusEffect } from '@react-navigation/native';
+function Profile({ userId }) {  const [user, setUser] = React.useState(null);
+  useFocusEffect(    React.useCallback(() => {      const unsubscribe = API.subscribe(userId, user => setUser(data));
+      return () => unsubscribe();    }, [userId])  );
+  return <ProfileContent user={user} />;}

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_a_adittion_calculator_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  int main() {     float firstCalculation = 0.00, secondCalculation = 0.00;     cout &lt;&lt; &quot;Enter the first calculation, it's addition anyway!\n&quot;;     cin &gt;&gt; firstCalculation;     cout &lt;&lt; &quot;Enter your second calculation\n&quot;;     cin &gt;&gt; secondCalculation;     float fullCalculation = firstCalculation + secondCalculation;     cout &lt;&lt; &quot;The answer is: &quot; &lt;&lt; fullCalculation;          return 0; }

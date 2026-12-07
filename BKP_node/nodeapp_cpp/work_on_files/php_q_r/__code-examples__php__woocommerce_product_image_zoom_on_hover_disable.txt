@@ -1,0 +1,2 @@
+__code-examples__php__woocommerce_product_image_zoom_on_hover_disable__?
+/* Disable zoom on Woocommerce Product Images */  // Append to your child theme's functions.php function remove_image_zoom_support() {     remove_theme_support( 'wc-product-gallery-zoom' ); } add_action( 'wp', 'remove_image_zoom_support', 100 );

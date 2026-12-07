@@ -1,0 +1,5 @@
+__code-examples__shell__check_if_django_is_installed__?
+$ django-admin.py version
+#Make sure you are in your applications venv i.e (source &quot;application&quot;_env/bin/activate) # Then run the below command  python -m django --version 
+import django django.VERSION
+&gt;&gt;&gt; import django &gt;&gt;&gt; django.VERSION (2, 0, 0, 'final', 0)

@@ -1,0 +1,2 @@
+__code-examples__javascript__fileupload_progress_bar_in_axios__?
+const config = {     onUploadProgress: progressEvent =&gt; console.log(progressEvent.loaded) }

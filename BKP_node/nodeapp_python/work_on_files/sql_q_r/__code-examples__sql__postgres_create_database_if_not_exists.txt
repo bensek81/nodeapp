@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_create_database_if_not_exists__?
+SELECT 'CREATE DATABASE mydb' WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname = 'mydb')\gexec

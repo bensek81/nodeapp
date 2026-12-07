@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__angular_validators_number_only_in_reactive_form__?
+new FormControl({value: field.value}, [Validators.required, Validators.pattern(/^-?(0|[1-9]\d*)?$/)])

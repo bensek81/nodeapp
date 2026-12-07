@@ -1,0 +1,6 @@
+__code-examples__php__laravel_redirect_back_with_input__?
+return Redirect::back()-&gt;withErrors(['msg', 'The Message']);  and inside your view call this  @if($errors-&gt;any()) &lt;h4&gt;{{$errors-&gt;first()}}&lt;/h4&gt; @endif
+// Laravel 5 return redirect()-&gt;back()-&gt;withInput(); // Laravel 6,7, 8 return back()-&gt;withInput();
+return redirect()-&gt;back()-&gt;withInput(); 
+return back();  return redirect()-&gt;back();  return redirect()-&gt;previous(); 
+{{ url()-&gt;previous() }}

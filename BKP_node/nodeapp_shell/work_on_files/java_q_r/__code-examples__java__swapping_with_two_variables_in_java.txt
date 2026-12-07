@@ -1,0 +1,2 @@
+__code-examples__java__swapping_with_two_variables_in_java__?
+public class Exercise15 {   public static void main(String[] args) {      // int, double, float    int a, b;    a = 15;    b = 27;    System.out.println(&quot;Before swapping : a, b = &quot;+a+&quot;, &quot;+ + b);    a = a + b;    b = a - b;    a = a - b;    System.out.println(&quot;After swapping : a, b = &quot;+a+&quot;, &quot;+ + b);  }   }  

@@ -1,0 +1,2 @@
+__code-examples__sql__unable_to_convert_mysql_date%2Ftime_value_to_system.datetime__?
+If I google for &quot;Unable to convert MySQL date/time value to System.DateTime&quot; I see numerous references to a problem accessing MySQL from Visual Studio. Is that your context?  One solution suggested is:  This is not a bug but expected behavior. Please check manual under connect options and set &quot;Allow Zero Datetime&quot; to true, as on attached pictures, and the error will go away.  Reference: http://bugs.mysql.com/bug.php?id=26054

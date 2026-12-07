@@ -1,0 +1,2 @@
+__code-examples__cpp__typeid_to_string_c%2B%2B__?
+#include &lt;string&gt; #include &lt;typeinfo&gt; #include &lt;iostream&gt;  using namespace std;  int main(int argc, char** argv) {     string str = &quot;string&quot;;     cout &lt;&lt; typeid(str).name();     return 0; }

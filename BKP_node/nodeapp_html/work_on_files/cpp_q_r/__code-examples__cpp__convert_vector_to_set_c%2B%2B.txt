@@ -1,0 +1,4 @@
+__code-examples__cpp__convert_vector_to_set_c%2B%2B__?
+#include &lt;set&gt; #include &lt;vector&gt;  std::vector&lt;int&gt; some_vector(some_set.begin(), some_set.end());
+#include &lt;set&gt; std::set&lt;std::string&gt; set_name(vector_name.begin(), vector_name.end());
+set &lt;int&gt; convertToSet(vector&lt;int&gt; v)  { 	set&lt;int&gt; s(v.begin(),v.end()); 	return s; } 

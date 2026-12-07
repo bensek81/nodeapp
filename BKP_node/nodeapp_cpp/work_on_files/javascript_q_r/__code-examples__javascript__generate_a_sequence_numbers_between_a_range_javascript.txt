@@ -1,0 +1,4 @@
+__code-examples__javascript__generate_a_sequence_numbers_between_a_range_javascript__?
+[...Array(5).keys()];  =&gt; [0, 1, 2, 3, 4] 
+Array.from(new Array(20), (x, i) =&gt; i + *lowerBound*); 
+Array.from({length: 20}, (x, i) =&gt; i); 

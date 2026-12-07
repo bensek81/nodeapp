@@ -1,0 +1,3 @@
+__code-examples__css__custom_selection_color_css__?
+::selection { 	color: #000000; 	background-color: red; }  /* for firefox */ ::moz-selection { 	color: #000000; 	background-color: red; }
+::-moz-selection { /* Code for Firefox */   color: red;   background: yellow; }  ::selection {   color: red;   background: yellow; }

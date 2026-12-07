@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_refresh_page_every_30_seconds__?
+&lt;script&gt;     window.setInterval('refresh()', 10000); 	     // Call a function every 10000 milliseconds      // (OR 10 seconds).      // Refresh or reload page.     function refresh() {         window .location.reload();     } &lt;/script&gt;
+setTimeout(function() {   location.reload(); }, 30000);

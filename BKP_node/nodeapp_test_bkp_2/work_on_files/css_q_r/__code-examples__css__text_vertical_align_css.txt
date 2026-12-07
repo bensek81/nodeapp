@@ -1,0 +1,4 @@
+__code-examples__css__text_vertical_align_css__?
+&lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;head&gt;     &lt;title&gt;Title of the document&lt;/title&gt;     &lt;style type=&quot;text/css&quot;&gt;       div {         display: table-cell;         width: 250px;         height: 200px;         vertical-align: middle;       }     &lt;/style&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;div&gt;Vertically aligned text&lt;/div&gt;   &lt;/body&gt; &lt;/html&gt;
+.top-align { 	vertical-align: top; }    .center-align {   	vertical-align: middle; }
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }

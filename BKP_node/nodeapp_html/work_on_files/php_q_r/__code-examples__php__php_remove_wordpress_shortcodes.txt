@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_wordpress_shortcodes__?
+$content = '[vc_row type=&quot;&quot;boxed&quot;&quot;][vc_column][vc_column_text]LOREM IPSUM[/vc_column_text][vc_empty_space height=&quot;&quot;25px&quot;&quot;][vc_column_text]';  $content = preg_replace('#\[[^\]]+\]#', '', $content);  echo $content; // Result: LOREM IPSUM

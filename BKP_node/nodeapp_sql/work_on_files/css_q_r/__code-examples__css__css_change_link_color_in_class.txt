@@ -1,0 +1,4 @@
+__code-examples__css__css_change_link_color_in_class__?
+a {   background-color: red;   color: white;   padding: 1em 1.5em;   text-decoration: none;   text-transform: uppercase; }
+a {   background-color: red;   color: white;   padding: 1em 1.5em;   text-decoration: none;   text-transform: uppercase;
+a.register:link { color:#FFF; text-decoration:none; font-weight:normal; } a.register:visited { color: #FFF; text-decoration:none; font-weight:normal; } a.register:hover { color: #FFF; text-decoration:underline; font-weight:normal; } a.register:active { color: #FFF; text-decoration:none; font-weight:normal; } 

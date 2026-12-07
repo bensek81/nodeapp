@@ -1,0 +1,2 @@
+__code-examples__javascript__prevent_default_on_enter_press__?
+/* Jquery method */ $('#form-input').on('keypress', (e) =&gt; {    const keyPressed = e.keyCode || e.which;    if (keyPressed === 13) {     e.preventDefault();     return false;    }   /* or */   return keyPressed !== 13; });  /* or */ $('#form-input').on('keypress', (e) =&gt; return e.keyCode !== 13);  /* HTML Inline */ &lt;form ... onkeydown=&quot;return event.keyCode !== 13;&quot;&gt;  

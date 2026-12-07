@@ -1,0 +1,2 @@
+__code-examples__javascript__number_with_commas_js__?
+function numberWithCommas(x) {   return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }

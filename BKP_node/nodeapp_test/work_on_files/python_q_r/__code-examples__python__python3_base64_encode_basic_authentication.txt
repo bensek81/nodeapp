@@ -1,0 +1,3 @@
+__code-examples__python__python3_base64_encode_basic_authentication__?
+userpass = username + ':' + password encoded_u = base64.b64encode(userpass.encode()).decode() headers = {&quot;Authorization&quot; : &quot;Basic %s&quot; % encoded_u}
+alll run

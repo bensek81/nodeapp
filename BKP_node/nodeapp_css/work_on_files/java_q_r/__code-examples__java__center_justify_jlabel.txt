@@ -1,0 +1,2 @@
+__code-examples__java__center_justify_jlabel__?
+import javax.swing.SwingConstants; import javax.swing.JLabel;  Jlabel label1 = new Jlabel(&quot;Test&quot;); label1.setHorizontalAlignment(SwingConstants.CENTER); //Can also use SwingConstants.LEFT &amp; .RIGHT

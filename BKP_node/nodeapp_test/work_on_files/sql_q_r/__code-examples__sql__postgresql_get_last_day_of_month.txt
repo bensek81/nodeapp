@@ -1,0 +1,3 @@
+__code-examples__sql__postgresql_get_last_day_of_month__?
+create function end_of_month(date) returns date as $$ select (date_trunc('month', $1) + interval '1 month' - interval '1 day')::date; $$ language 'sql' immutable strict; 
+SELECT (date_trunc('month', '2017-01-05'::date) + interval '1 month' - interval '1 day')::date AS end_of_month; 

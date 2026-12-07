@@ -1,0 +1,7 @@
+__code-examples__python__how_to_pause_in_python__?
+import time &nbsp; # Wait for 5 seconds time.sleep(5) &nbsp; # Wait for 300 milliseconds # .3 can also be used time.sleep(.300) 
+&gt;&gt;&gt; import time &gt;&gt;&gt; time.sleep(3) # Sleep for 3 seconds 
+import time print(&quot;This is how to pause a program&quot;) time.sleep(5) print(&quot;Did you saw that i slept for 5 seconds&quot;)
+# To delay excusion use the time library import time  time.sleep(secs)
+import os os.system(&quot;pause&quot;)
+from time import sleep sleep(0.5)

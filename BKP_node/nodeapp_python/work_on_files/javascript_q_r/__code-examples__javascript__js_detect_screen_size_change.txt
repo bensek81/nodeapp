@@ -1,0 +1,4 @@
+__code-examples__javascript__js_detect_screen_size_change__?
+window.onresize = function(){ console.log(&quot;resize&quot;); }
+@HostListener('window:resize', ['$event']) onResize(event) {   this.innerWidth = window.innerWidth; } 
+$(window).resize(function() {   /* Do shit */   console.log('window was resized'); });

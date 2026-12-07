@@ -1,0 +1,2 @@
+__code-examples__python__display_flask_across_network__?
+from flask import Flask  app = Flask(__name__)  @app.route('/') def index():   return &quot;Hello world!&quot;   if __name__ == '__main__':     app.debug = True     app.run(host=&quot;0.0.0.0&quot;) #host=&quot;0.0.0.0&quot; will make the page accessable                             #by going to http://[ip]:5000/ on any computer in                              #the network.

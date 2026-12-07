@@ -1,0 +1,8 @@
+19
+
+Tue Oct 12 2021 09:53:35 GMT+0000 (temps universel coordonné)
+
+ ALL TAB PARTITIONS
+
+SELECT * FROM ALL_TAB_PARTITIONS;
+

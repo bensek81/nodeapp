@@ -1,0 +1,5 @@
+__code-examples__css__css_filter_property__?
+.custom-2 {   filter:  brightness(0) invert(1); }
+.image { filter: invert(1);  }
+ -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */   filter: grayscale(100%);
+.blur {   filter: blur(4px); } .brightness {     filter: brightness(0.30); } .contrast {     filter: contrast(180%); } .grayscale {   filter: grayscale(100%); } .huerotate {   filter: hue-rotate(180deg); } .invert {   filter: invert(100%); } .opacity {   filter: opacity(50%); } .saturate {   filter: saturate(7); } .sepia {     filter: sepia(100%); } .shadow {     filter: drop-shadow(8px 8px 10px green); }        /* URL to SVG filter */ filter: url(&quot;filters.svg#filter-id&quot;);  /* &lt;filter-function&gt; values */ filter: blur(5px); filter: brightness(0.4); filter: contrast(200%); filter: drop-shadow(16px 16px 20px blue); filter: grayscale(50%); filter: hue-rotate(90deg); filter: invert(75%); filter: opacity(25%); filter: saturate(30%); filter: sepia(60%);  /* Multiple filters */ filter: contrast(175%) brightness(3%);  /* Use no filter */ filter: none;  /* Global values */ filter: inherit; filter: initial; filter: unset;

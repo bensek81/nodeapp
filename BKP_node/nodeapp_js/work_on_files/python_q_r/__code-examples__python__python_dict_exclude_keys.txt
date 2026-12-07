@@ -1,0 +1,2 @@
+__code-examples__python__python_dict_exclude_keys__?
+&gt;&gt;&gt; my_dict = { ...     &quot;keyA&quot;: 1, ...     &quot;keyB&quot;: 2, ...     &quot;keyC&quot;: 3 ... } &gt;&gt;&gt; invalid = {&quot;keyA&quot;, &quot;keyB&quot;} &gt;&gt;&gt; def without_keys(d, keys): ...     return {x: d[x] for x in d if x not in keys} &gt;&gt;&gt; without_keys(my_dict, invalid) {'keyC': 3}

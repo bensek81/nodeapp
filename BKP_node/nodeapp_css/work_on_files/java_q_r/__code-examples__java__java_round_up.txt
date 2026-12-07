@@ -1,0 +1,3 @@
+__code-examples__java__java_round_up__?
+int x = 3.14;  Math.round(x); //Rounds to nearest int Math.ceil(x); //Rounds up to int Math.floor(x); //Rounds down to int
+double test = 0.01; // rounds up to the next INTEGER test = Math.ceil(test);  // 1.0   double test2 = 1.0; // does not round if decimal is 0 test2 = Math.ceil(test2);  // 1.0

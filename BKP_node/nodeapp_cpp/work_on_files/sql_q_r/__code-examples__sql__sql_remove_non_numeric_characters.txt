@@ -1,0 +1,2 @@
+__code-examples__sql__sql_remove_non_numeric_characters__?
+SELECT REGEXP_REPLACE( fieldname, '[^[:digit:]]', '' ) AS newfieldname FROM tablename

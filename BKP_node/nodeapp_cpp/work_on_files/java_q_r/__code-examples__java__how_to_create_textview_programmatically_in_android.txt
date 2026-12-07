@@ -1,0 +1,3 @@
+__code-examples__java__how_to_create_textview_programmatically_in_android__?
+String[] textArray = {&quot;One&quot;, &quot;Two&quot;, &quot;Three&quot;, &quot;Four&quot;}; LinearLayout linearLayout = new LinearLayout(this); setContentView(linearLayout); linearLayout.setOrientation(LinearLayout.VERTICAL);         for( int i = 0; i &lt; textArray.length; i++ ) {     TextView textView = new TextView(this);     textView.setText(textArray[i]);     linearLayout.addView(textView); } 
+TextView textView = new TextView(this);

@@ -1,0 +1,4 @@
+__code-examples__css__font_for_css_code_google_link__?
+&lt;!-- To Add Montserrat font or any font as such --&gt; &lt;!-- Go to https://fonts.google.com browse the font you like here, Montserrat--&gt; &lt;!-- On the right click embbed and get the link similar to one given below--&gt; &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Montserrat&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt; &lt;!-- add this ^ link inside your &lt;head&gt; tag i.e. before &lt;/head&gt; --&gt; &lt;!-- In css you can specify the font family as --&gt; font-family: &quot;Montserrat&quot;, sans-serif;
+@import url(https://fonts.googleapis.com/css?family=Open+Sans);  body{    font-family: 'Open Sans',serif; }
+font-family: '&lt;custom_font_you_selected&gt;', &lt;fallback_font&gt;

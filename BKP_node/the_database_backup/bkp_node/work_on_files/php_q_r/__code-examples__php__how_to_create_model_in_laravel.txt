@@ -1,0 +1,7 @@
+__code-examples__php__how_to_create_model_in_laravel__?
+# If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+# The easiest way to create a model instance is using the  # make:model Artisan command:  php artisan make:model Flight  # If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+php artisan make:model Flight
+php artisan make:model ModelName
+php artisan make:model Flight --factory php artisan make:model Flight -f  php artisan make:model Flight --seed php artisan make:model Flight -s  php artisan make:model Flight --controller php artisan make:model Flight -c  php artisan make:model Flight -mfsc
+$user = User::create([     'first_name' =&gt; 'Taylor',     'last_name' =&gt; 'Otwell',     'title' =&gt; 'Developer', ]);  $user-&gt;title = 'Painter';  $user-&gt;isDirty(); // true $user-&gt;isDirty('title'); // true $user-&gt;isDirty('first_name'); // false  $user-&gt;isClean(); // false $user-&gt;isClean('title'); // false $user-&gt;isClean('first_name'); // true  $user-&gt;save();  $user-&gt;isDirty(); // false $user-&gt;isClean(); // true

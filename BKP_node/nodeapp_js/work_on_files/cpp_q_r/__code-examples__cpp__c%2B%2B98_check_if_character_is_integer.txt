@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B98_check_if_character_is_integer__?
+std::string s = &quot;1234798797&quot;; std::istringstream iss(s);  int num = 0;  if (!(iss &gt;&gt; num).fail()) {     std::cout &lt;&lt; num &lt;&lt; std::endl; } else {     std::cerr &lt;&lt; &quot;There was a problem converting the string to an integer!&quot; &lt;&lt; std::endl; } 

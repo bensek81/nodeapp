@@ -1,0 +1,2 @@
+__code-examples__css__fusedLocationClient.removeLocationUpdates__?
+@Override public void onPause() {     super.onPause();     if (mFusedLocationClient != null) {         mFusedLocationClient.removeLocationUpdates(mLocationCallback);     } } 

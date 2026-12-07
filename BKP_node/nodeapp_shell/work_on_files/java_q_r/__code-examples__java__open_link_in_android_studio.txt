@@ -1,0 +1,2 @@
+__code-examples__java__open_link_in_android_studio__?
+Intent browserIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(&quot;http://www.google.com&quot;)); startActivity(browserIntent);

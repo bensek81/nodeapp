@@ -1,0 +1,2 @@
+__code-examples__python__dirs%27_base_dir_%2F_%27templates%27_error__?
+Incorrect syntax in polls app tutorial by Django  Use this:  os.path.join(BASE_DIR, 'templates')  instead of this: BASE_DIR / 'templates'  TEMPLATES = [     {         'BACKEND': 'django.template.backends.django.DjangoTemplates',         'DIRS': [os.path.join(BASE_DIR, 'templates')],         'APP_DIRS': True,         'OPTIONS': {             'context_processors': [                 # codes...             ],         },     }, ]

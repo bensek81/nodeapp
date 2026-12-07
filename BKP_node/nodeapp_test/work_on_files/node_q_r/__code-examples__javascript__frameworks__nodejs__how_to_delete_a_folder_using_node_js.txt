@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__how_to_delete_a_folder_using_node_js__?
+fs.rmdirSync(dir, { recursive: true });const fs = require('fs');
+
+// directory path
+const dir = 'temp';
+
+// delete directory recursively
+try {
+    fs.rmdirSync(dir, { recursive: true });
+
+    console.log(`${dir} is deleted!`);
+} catch (err) {
+    console.error(`Error while deleting ${dir}.`);
+}fs.unlink('./node/myText.txt',function(){
+    fs.rmdir('node');
+});

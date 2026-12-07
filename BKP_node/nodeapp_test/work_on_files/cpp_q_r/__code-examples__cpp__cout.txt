@@ -1,0 +1,7 @@
+__code-examples__cpp__cout__?
+#include &lt;iostream&gt;  using namespace std;  int main() { 	int a,b; 	char str[] = &quot;Hello Programmers&quot;; 	 	/* Single insertion operator */ 	cout &lt;&lt; &quot;Enter 2 numbers - &quot;; 	cin &gt;&gt; a &gt;&gt; b; 	cout &lt;&lt; str; 	cout &lt;&lt; endl; 	 	/* Multiple insertion operator */ 	cout &lt;&lt; &quot;Value of a is &quot; &lt;&lt; a &lt;&lt; endl &lt;&lt; &quot;Value of b is &quot; &lt;&lt; b; 	 	return 0; }
+#include &lt;iostream&gt; using std::cout; int main() {    	cout&lt;&lt;&quot;Hello world&quot;;     return 0; }
+cout &lt;&lt; &quot;Hello World!&quot;;
+//Akbarali saqlagan C++ bo'yicha cin operatoriga ta'rif #include &lt;iostream&gt; using namespace std; int main (){   int a;   cout &lt;&lt; &quot;Kattaroq sonni yozing: &quot;;   cin &gt;&gt; a;   int b;   cout &lt;&lt; &quot;Tepadaginga nisbatan kichik bo`lgan son(qiymatni) yozing: &quot;;   cin &gt;&gt; b;   cout &lt;&lt; &quot;Birinchi kiritgan soningizdan ikkinchi kiitgan soningiz &quot; &lt;&lt; a-b &lt;&lt; &quot; marta katta ekanligi ma'lum bo'ldi.\n&quot;;   return 0; }
+#include&lt;iostream&gt; using namespace std;  int main() {     std::cout &lt;&lt; &quot;cout without using the std namespace&quot; &lt;&lt; std::endl;     cout &lt;&lt; &quot;cout while using the std namespace&quot; &lt;&lt; endl; }
+#include &lt;iostream&gt; #include &lt;format&gt;  int main()  {     std::cout &lt;&lt; std::format(&quot;Hello, {}!\n&quot;, &quot;world&quot;); }

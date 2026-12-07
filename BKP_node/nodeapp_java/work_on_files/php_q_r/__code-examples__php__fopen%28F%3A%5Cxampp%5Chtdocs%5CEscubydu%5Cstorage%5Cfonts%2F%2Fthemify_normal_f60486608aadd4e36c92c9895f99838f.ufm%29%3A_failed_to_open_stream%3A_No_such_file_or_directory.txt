@@ -1,0 +1,2 @@
+__code-examples__php__fopen%28F%3A%5Cxampp%5Chtdocs%5CEscubydu%5Cstorage%5Cfonts%2F%2Fthemify_normal_f60486608aadd4e36c92c9895f99838f.ufm%29%3A_failed_to_open_stream%3A_No_such_file_or_directory__?
+public function pdf()  {      $pdf = \PDF::loadView('contact')-&gt;setOptions(['defaultFont' =&gt; 'sans-serif']);               return $pdf-&gt;download('invoice.pdf');  }

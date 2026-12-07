@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__how_to_send_axios_delete_to_the_backend_reactjs__?
+axios.delete(URL, {
+  headers: {
+    Authorization: authorizationToken
+  },
+  data: {
+    source: source
+  }
+});

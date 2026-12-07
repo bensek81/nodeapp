@@ -1,0 +1,7 @@
+__code-examples__shell__untar_a_file__?
+# if it is a .tar.gz file  tar -zxvf file_name.tar.gz
+tar -xvf filename.tar
+## Untar files in Current Directory ## tar -xvf filename.tar.gz  ## Untar files in specified Directory ## tar -xvf filename.tar.gz -C /path_name_for_unzip/  -x : extract -C : specified directory -v : Verbosely show the .tar file progress. -f : filename of archive file
+tar -xvf yourfile.tar.gz
+tar -xvf yourfile.tar
+tar -xvf file.tar etc/resolv.conf tar -xzvf file.tar.gz etc/resolv.conf tar -xjvf file.tar.bz2 etc/resolv.conf  #Extract files into a specific folder tar -xf archive.tar.gz -C /home/linuxize/files 

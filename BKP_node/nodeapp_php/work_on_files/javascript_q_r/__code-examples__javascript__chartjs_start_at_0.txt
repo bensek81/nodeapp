@@ -1,0 +1,2 @@
+__code-examples__javascript__chartjs_start_at_0__?
+// v3.0+ new Chart(ctx, {   type: 'line',   data: data,   options: {     scales: {       y: {         min: 0       }     }   } }  // v2.0 new Chart(ctx, { 	type: 'line',     data: data,     options: {     	scales: {         	yAxes: [{             	ticks: {                 	beginAtZero: true             	}         	}]     	} 	} }) 

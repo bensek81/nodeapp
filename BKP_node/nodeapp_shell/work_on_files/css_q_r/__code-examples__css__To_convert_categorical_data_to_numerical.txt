@@ -1,0 +1,4 @@
+__code-examples__css__To_convert_categorical_data_to_numerical__?
+pd.cut(df.Age,bins=[0,2,17,65,99],labels=['Toddler/Baby','Child','Adult','Elderly']) # where bins is cut off points of bins for the continuous data  # and key things here is that no. of labels is always less than 1
+obj_df[&quot;body_style&quot;] = obj_df[&quot;body_style&quot;].astype('category') obj_df.dtypes 
+cat_cols = ['Item_Identifier', 'Item_Fat_Content', 'Item_Type', 'Outlet_Identifier',           'Outlet_Size', 'Outlet_Location_Type', 'Outlet_Type', 'Item_Type_Combined'] enc = LabelEncoder()  for col in cat_cols:     train[col] = train[col].astype('str')     test[col] = test[col].astype('str')     train[col] = enc.fit_transform(train[col])     test[col] = enc.transform(test[col]) 

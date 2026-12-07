@@ -1,0 +1,2 @@
+__code-examples__php__how_validate_array_in_laravel_in_request__?
+$validator = Validator::make($request-&gt;all(), [     &quot;names&quot;    =&gt; &quot;required|array|min:3&quot;,     &quot;names.*&quot;  =&gt; &quot;required|string|distinct|min:3&quot;, ]); 

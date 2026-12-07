@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_set_up_a_trigger_in_sql__?
+Create Trigger Product_Details_tr on Product_Details for Insert as being insert into Product_Details_Audit_Log(audit_ID, update_time_stamp) select Id, CURRENT_TIMESTAMP from inserted  end
+CREATE TRIGGER Product_Details_tr  BEFORE INSERT ON Product_Details  FOR EACH ROW  SET NEW.User_ID = CURRENT_USER();

@@ -1,0 +1,3 @@
+__code-examples__php__Disable_Bitnami_Banner_Wordpress__?
+sudo /opt/bitnami/apps/APPNAME/bnconfig --disable_banner 1  If you&rsquo;re using Apache, execute the command below:  sudo /opt/bitnami/ctlscript.sh restart apache  If you&rsquo;re using NGINX, execute the command below:  sudo /opt/bitnami/ctlscript.sh restart nginx 
+sudo /opt/bitnami/apps/APPNAME/bnconfig --disable_banner 1 

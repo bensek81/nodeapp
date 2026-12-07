@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__datepicker_jquery_year_range__?
+//www.upscale.id
+$(document).ready(function() {
+    $("#date").datepicker({
+    changeYear:true,
+    yearRange: "2005:2015"
+    });
+});__code-examples__javascript__frameworks__jquery__datepicker_jquery_year_range__?
+yearRange: "-100:+0", // last hundred years

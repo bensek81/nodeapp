@@ -1,0 +1,2 @@
+__code-examples__php__must_be_an_instance_of_Illuminate%5C%5CHttp%5C%5CRequest__?
+ $objetoRequest = new \Illuminate\Http\Request();  $objetoRequest-&gt;setMethod('POST');  $objetoRequest-&gt;request-&gt;add([  	'parametro' =&gt; 'valor',     'parametro2' =&gt; 'valor2'  ]);

@@ -1,0 +1,3 @@
+__code-examples__python__python_regex_for_a_url__?
+import re  url = '&lt;p&gt;Hello World&lt;/p&gt;&lt;a href=&quot;http://example.com&quot;&gt;More Examples&lt;/a&gt;&lt;a href=&quot;http://example2.com&quot;&gt;Even More Examples&lt;/a&gt;'  urls = re.findall('https?://(?:[-\w.]|(?:%[\da-fA-F]{2}))+', url)  &gt;&gt;&gt; print urls ['http://example.com', 'http://example2.com'] 
+Don't try to make your own regular expression for matching URLs, use someone else's who has already solved such problems, like this one.

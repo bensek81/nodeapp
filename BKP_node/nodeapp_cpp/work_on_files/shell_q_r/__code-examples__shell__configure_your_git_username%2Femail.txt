@@ -1,0 +1,5 @@
+__code-examples__shell__configure_your_git_username%2Femail__?
+git config --global user.name &quot;FIRST_NAME LAST_NAME&quot; git config --global user.email &quot;YourEmail@example.com&quot;
+$ git config --global user.email &quot;email@example.com&quot;
+git config --global --edit
+cat .gitconfig

@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb.service_failed_with_result_%27exit-code%27__?
+cd /var/lib/mysql ls rm -r * mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql systemctl start mysqld systemctl start mysql.service systemctl start mariadb mysql 

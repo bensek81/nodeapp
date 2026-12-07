@@ -1,0 +1,2 @@
+__code-examples__php__console_log_in_php__?
+&lt;?php function console_log($output, $with_script_tags = true) {     $js_code = 'console.log(' . json_encode($output, JSON_HEX_TAG) .  ');';     if ($with_script_tags) {         $js_code = '&lt;script&gt;' . $js_code . '&lt;/script&gt;';     }     echo $js_code; }

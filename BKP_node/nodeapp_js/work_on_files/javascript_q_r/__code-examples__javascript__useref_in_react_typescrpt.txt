@@ -1,0 +1,3 @@
+__code-examples__javascript__useref_in_react_typescrpt__?
+const inputRef = React.useRef&lt;HTMLInputElement | null&gt;(null);
+// create refernce for element let refName= useState&lt;HTMLDivElement&gt;(null) //usage &lt;div ref={refName} className=&quot;&quot;&gt;&lt;/div&gt; // access in useEffect  refName.current

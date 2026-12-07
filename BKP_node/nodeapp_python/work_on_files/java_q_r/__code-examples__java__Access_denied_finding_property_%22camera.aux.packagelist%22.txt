@@ -1,0 +1,2 @@
+__code-examples__java__Access_denied_finding_property_%22camera.aux.packagelist%22__?
+// I have to face the same issue in MI A1 device but not using this library. // My solution is to use the below code in your manifest  &lt;application&gt; &lt;uses-library android:name=&quot;org.apache.http.legacy&quot; android:required=&quot;false&quot;/&gt; &lt;/application&gt;  // It was solved my Access denied finding property &quot;camera.aux.packagelist&quot; issue.

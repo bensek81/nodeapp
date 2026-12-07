@@ -1,0 +1,4 @@
+__code-examples__php__convert_date_to_timestamp_in_laravel_builder__?
+laravel convert timestamp to date date('Y-m-d', strtotime($date));  laravel convert date to timestamp date('Y-m-d H:i:s', strtotime($date));
+  $timestamp = strtotime(&quot;13-10-2013 15:00&quot;); 
+$date = '2021-05-20'; date('Y-m-d H:i:s', strtotime($date));

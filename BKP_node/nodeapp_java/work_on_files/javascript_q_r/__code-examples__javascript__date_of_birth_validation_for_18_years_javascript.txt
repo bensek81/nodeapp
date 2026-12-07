@@ -1,0 +1,2 @@
+__code-examples__javascript__date_of_birth_validation_for_18_years_javascript__?
+function isOver18(dateOfBirth) {   // find the date 18 years ago   const date18YrsAgo = new Date();   date18YrsAgo.setFullYear(date18YrsAgo.getFullYear() - 18);   // check if the date of birth is before that date   return dateOfBirth &lt;= date18YrsAgo; }  isOver18(new Date(&quot;1999-12-01&quot;)); // true isOver18(new Date(&quot;2020-03-27&quot;)); // false

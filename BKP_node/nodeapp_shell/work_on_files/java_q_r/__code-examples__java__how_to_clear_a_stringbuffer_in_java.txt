@@ -1,0 +1,2 @@
+__code-examples__java__how_to_clear_a_stringbuffer_in_java__?
+StringBuffer str = new StringBuffer();  str.append(&quot;One&quot;); str.append(&quot;Two&quot;); str.append(&quot;Three&quot;);  //&lt;StringBuffer&gt;.delete(&lt;int start&gt;, &lt;int end&gt;); str.delete(0, str.length());

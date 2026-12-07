@@ -1,0 +1,2 @@
+__code-examples__python__python_timestamp_shift_one_day__?
+from datetime import datetime, timedelta print datetime.now() + timedelta(days=5, hours=-5)

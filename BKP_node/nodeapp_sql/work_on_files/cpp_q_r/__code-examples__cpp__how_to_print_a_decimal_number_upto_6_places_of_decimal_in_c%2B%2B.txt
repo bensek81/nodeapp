@@ -1,0 +1,3 @@
+__code-examples__cpp__how_to_print_a_decimal_number_upto_6_places_of_decimal_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     double d = 122.345;      std::cout &lt;&lt; std::fixed;     std::cout &lt;&lt; std::setprecision(2);     std::cout &lt;&lt; d; }
+788.98 

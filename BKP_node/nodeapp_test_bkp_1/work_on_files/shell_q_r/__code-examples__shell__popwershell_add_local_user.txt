@@ -1,0 +1,2 @@
+__code-examples__shell__popwershell_add_local_user__?
+$Password = Read-Host -AsSecureString New-LocalUser &quot;User03&quot; -Password $Password -FullName &quot;Third User&quot; -Description &quot;Description of this account.&quot;

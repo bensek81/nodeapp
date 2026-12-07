@@ -1,0 +1,2 @@
+__code-examples__python__how_to_remove_b_in_front_of_python_string__?
+str_object = b'Python Pool' print(str_object)                   # =&gt; b'Python Pool' str_object = str_object.decode() print(str_object)                   # =&gt; Python Pool 

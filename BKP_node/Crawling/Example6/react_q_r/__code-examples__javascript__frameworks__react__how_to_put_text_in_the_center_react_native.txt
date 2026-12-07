@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__how_to_put_text_in_the_center_react_native__?
+  headline: {
+    textAlign: 'center', // <-- the magic
+    fontWeight: 'bold',
+    fontSize: 18,
+    marginTop: 0,
+    width: 200,
+    backgroundColor: 'yellow',
+  }__code-examples__javascript__frameworks__react__how_to_put_text_in_the_center_react_native__?
+<View style={{flex: 1,textAlign: 'center',alignItems: 'center', textAlignVertical: 'center' }}>
+__code-examples__javascript__frameworks__react__how_to_put_text_in_the_center_react_native__?
+textAlign: 'center'

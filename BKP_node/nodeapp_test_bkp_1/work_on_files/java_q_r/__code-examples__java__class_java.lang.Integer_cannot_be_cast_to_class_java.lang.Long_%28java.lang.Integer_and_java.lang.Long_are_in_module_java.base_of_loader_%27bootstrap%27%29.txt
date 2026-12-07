@@ -1,0 +1,2 @@
+__code-examples__java__class_java.lang.Integer_cannot_be_cast_to_class_java.lang.Long_%28java.lang.Integer_and_java.lang.Long_are_in_module_java.base_of_loader_%27bootstrap%27%29__?
+// on my case, instead of casting I did:  Long variable = Long.valueOf(variable.get(&quot;Attribute&quot;).toString());

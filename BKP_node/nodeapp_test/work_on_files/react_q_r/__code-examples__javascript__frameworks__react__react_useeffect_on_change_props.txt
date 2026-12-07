@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_useeffect_on_change_props__?
+useEffect(() => console.log('value changed!'), [props.isOpen]);__code-examples__javascript__frameworks__react__react_useeffect_on_change_props__?
+const isInitialMount = useRef(true);
+
+useEffect(() => {
+  if (isInitialMount.current) {
+     isInitialMount.current = false;
+  } else {
+      // Your useEffect code here to be run on update
+  }
+});

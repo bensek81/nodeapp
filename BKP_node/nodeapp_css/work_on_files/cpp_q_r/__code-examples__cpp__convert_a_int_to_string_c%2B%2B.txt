@@ -1,0 +1,6 @@
+__code-examples__cpp__convert_a_int_to_string_c%2B%2B__?
+#include &lt;string&gt;   std::string s = std::to_string(42);
+#include &lt;iostream&gt; #include&lt;string&gt; using namespace std; int main() { int i = 11; float f = 12.3; string str = to_string(i); strinf fstr = to_string(f); }
+string str_val = to_string(int_val);
+// ----------------------------------- C++ 11 and onwards // EXAMPLE #include &lt;string&gt; int iIntAsInt = 658; std::string sIntAsString = to_string(iIntAsInt);  /* SYNTAX to_string(&lt;your-integer&gt;) */  // ----------------------------------- BEFORE C++ 11 // EXAMPLE #include &lt;sstream&gt; #include &lt;string&gt; int iYourInt = 5; std::stringstream ssYourInt_AsStream &lt;&lt; iYourInt; std::string sYourInt_AsString = ssYourInt_AsStream.str();
+#include &lt;iostream&gt;   #include &lt;boost/lexical_cast.hpp&gt;   using namespace std;   int main()   {    int i=11;    string str = boost::lexical_cast&lt;string&gt;(i);   cout&lt;&lt;&quot;string value of integer i is :&quot;&lt;&lt;str&lt;&lt;&quot;\n&quot;;      }  

@@ -1,0 +1,2 @@
+__code-examples__css__css_animation_display_none__?
+/* css animation does not support display none,  one hack is to just set height:0px;width:0px; on the animation*/ @keyframes JumpOut {                                                             0%   { top:10px; }                                                                    100% { top:-1020px; height:0px;width:0px;}                                                        }   

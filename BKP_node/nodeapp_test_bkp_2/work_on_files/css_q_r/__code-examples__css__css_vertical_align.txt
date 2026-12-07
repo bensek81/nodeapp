@@ -1,0 +1,7 @@
+__code-examples__css__css_vertical_align__?
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+&lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;head&gt;     &lt;title&gt;Title of the document&lt;/title&gt;     &lt;style type=&quot;text/css&quot;&gt;       div {         display: table-cell;         width: 250px;         height: 200px;         vertical-align: middle;       }     &lt;/style&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;div&gt;Vertically aligned text&lt;/div&gt;   &lt;/body&gt; &lt;/html&gt;
+.top-align { 	vertical-align: top; }    .center-align {   	vertical-align: middle; }
+/* For a flexed item you can you align - items to center content vertically you can use justify content to center horizontally */  .container {   display: flex;   align-items: center;   justify-content: center; } 
+.container{   display: table; }  .div-inside-container{   display: table-cell;   vertical-align: middle; }
+&lt;div style=&quot;display: table; height: 400px; overflow: hidden;&quot;&gt;   &lt;div style=&quot;display: table-cell; vertical-align: middle;&quot;&gt;     &lt;div&gt;       everything is vertically centered in modern IE8+ and others.     &lt;/div&gt;   &lt;/div&gt; &lt;/div&gt;

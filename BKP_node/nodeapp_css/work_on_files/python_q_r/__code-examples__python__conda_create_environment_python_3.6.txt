@@ -1,0 +1,7 @@
+__code-examples__python__conda_create_environment_python_3.6__?
+conda create -n myenv python=x.x
+conda create -n yourenvname python=x.x anaconda
+conda create --name myenv #to activate environment: conda activate myenv
+conda create --name myenv 
+conda create -n [env-name] python
+conda create -n env_name python=x.x anaconda

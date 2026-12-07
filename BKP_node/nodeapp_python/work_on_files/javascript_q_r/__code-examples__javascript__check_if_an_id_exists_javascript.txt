@@ -1,0 +1,2 @@
+__code-examples__javascript__check_if_an_id_exists_javascript__?
+ var myEle = document.getElementById(&quot;myElement&quot;);     if(myEle){         var myEleValue= myEle.value;     }  //the return of getElementById is null if an element is not actually  //present inside the dom, so your if statement will fail, because null  //is considered a false value

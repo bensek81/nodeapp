@@ -1,0 +1,3 @@
+__code-examples__php__php_JSON_PRETTY_PRINT_and_%3F__?
+$json_string = json_encode($data, JSON_PRETTY_PRINT);
+header('Content-Type: application/json');   JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES

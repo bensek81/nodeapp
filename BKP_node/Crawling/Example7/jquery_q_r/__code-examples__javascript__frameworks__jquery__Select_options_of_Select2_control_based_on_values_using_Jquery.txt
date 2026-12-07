@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__Select_options_of_Select2_control_based_on_values_using_Jquery__?
+$('#mySelect2').val('1'); // Select the option with a value of '1'
+$('#mySelect2').trigger('change'); // Notify any JS components that the value changed__code-examples__javascript__frameworks__jquery__Select_options_of_Select2_control_based_on_values_using_Jquery__?
+$('#mySelect2').val(['1', '2']);
+$('#mySelect2').trigger('change'); // Notify any JS components that the value changed

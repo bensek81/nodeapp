@@ -1,0 +1,2 @@
+__code-examples__python__how_to_remove_trackback_on_python_when_ctrl_c__?
+import signal import sys signal.signal(signal.SIGINT, lambda x, y: sys.exit(0)) 

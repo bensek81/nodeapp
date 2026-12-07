@@ -1,0 +1,4 @@
+__code-examples__sql__remove_unique_key_from_a_table__?
+ALTER TABLE mytable DROP INDEX key_Name;
+DROP INDEX index_name ON tbl_name
+example: alter table DropIndex drop index BookId ;

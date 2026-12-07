@@ -1,0 +1,2 @@
+__code-examples__cpp__copy_smaller_array_into_array_cpp__?
+unsigned char *a1 = arr1; unsigned char *a2 = arr2; for (int x = 0; x &lt; 768; x++) //copy each row {     memcpy(a1, a2, nc);     a1 += 1024;     a2 += 768; } 

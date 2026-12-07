@@ -1,0 +1,2 @@
+__code-examples__java__add_second_to_date_java__?
+/*  w  w w  .  j  a va  2s .  c om*/ import java.util.Calendar; import java.util.Date;  public class Main {    public static void main(String[] args) {     System.out.println(addSeconds(new Date(), 100));   }    public static Date addSeconds(Date date, Integer seconds) {     Calendar cal = Calendar.getInstance();     cal.setTime(date);     cal.add(Calendar.SECOND, seconds);     return cal.getTime();   } } 

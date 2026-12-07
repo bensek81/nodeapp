@@ -1,0 +1,3 @@
+__code-examples__javascript__js_remove_all_non_numeric_from_string__?
+numString = myString.replace(/\D/g,'');
+const string = &quot;hello world 123&quot;;  // remove all digits from the string const newString = string.replace(/\d/g, &quot;&quot;) // &quot;hello world &quot;

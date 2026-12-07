@@ -1,0 +1,5 @@
+__code-examples__shell__nodemon_command_not_found_linux__?
+sudo npm install nodemon -g
+npx nodemon server.js or add in package.json config:  ... &quot;scripts&quot;: {     &quot;dev&quot;: &quot;npx nodemon server.js&quot;   }, ... then run:  npm run dev
+npx nodemon server.js 
+npm run dev 

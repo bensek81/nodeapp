@@ -1,0 +1,2 @@
+__code-examples__java__android_currency_format__?
+float price = 10.99f; NumberFormat priceFormat = NumberFormat.getCurrencyInstance(); String priceString = priceFormat.format(price);

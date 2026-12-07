@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__react_native_version__?
+// android/app/build.gradle
+
+android {
+
+    defaultConfig {
+
+        versionCode 1
+        versionName "1.0"
+
+        {...}
+    }
+
+    {...}
+}
+__code-examples__javascript__frameworks__react__react_native_version__?
+$ npm install react-native-version --save-dev# or $ yarn add react-native-version --dev__code-examples__javascript__frameworks__react__react_native_version__?
+{  "name": "AwesomeProject",  "version": "0.0.1",  "scripts": {    "start": "node node_modules/react-native/local-cli/cli.js start",+   "postversion": "react-native-version"  }}

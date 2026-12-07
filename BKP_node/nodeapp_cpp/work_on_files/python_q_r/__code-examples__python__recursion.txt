@@ -1,0 +1,4 @@
+__code-examples__python__recursion__?
+print(&quot;Hello World&quot;)
+# modified code tranclated to python from (Drab Duck)  def fact(num):   if num &lt;= 1:       return 1   else:     return num*fact(num-1)    
+/*Java*/ static void recursion(){ recursion(0); } static void recursion(int x){ 	System.out.println(&quot;eheh &quot; + x);     if(x != 666) recursion(x+1); }

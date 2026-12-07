@@ -1,0 +1,2 @@
+__code-examples__sql__count_mysql_server_db_tables__?
+SELECT count(*)    FROM INFORMATION_SCHEMA.TABLES    WHERE TABLE_SCHEMA = 'yourDatabaseName';

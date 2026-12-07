@@ -1,0 +1,3 @@
+__code-examples__shell__bash_read_a_file_line_by_line__?
+#!/bin/bash input=&quot;/path/to/txt/file&quot; while IFS= read -r line do   echo &quot;$line&quot; done &lt; &quot;$input&quot;
+while read p; do   echo &quot;$p&quot; done &lt;peptides.txt

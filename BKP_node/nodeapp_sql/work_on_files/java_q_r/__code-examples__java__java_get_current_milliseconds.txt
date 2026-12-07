@@ -1,0 +1,2 @@
+__code-examples__java__java_get_current_milliseconds__?
+package com.tutorialspoint;  import java.lang.*;  public class SystemDemo {     public static void main(String[] args) {        // returns the current time in milliseconds       System.out.print(&quot;Current Time in milliseconds = &quot;);       System.out.println(System.currentTimeMillis());    } } 

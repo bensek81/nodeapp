@@ -1,0 +1,2 @@
+__code-examples__python__plot_specific_columns_pandas__?
+#For one column import matplotlib.pyplot as plt df['Name Of Column'].plot() plt.show() #For Multiple Columns import matplotlib.pyplot as plt df[['Name Of Column1', 'Name Of Column2']].plot() plt.show()

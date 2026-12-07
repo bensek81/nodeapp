@@ -1,0 +1,2 @@
+__code-examples__python__tkinter_text_in_canvas__?
+self.canvas = Canvas(root, width=800, height=650, bg = '#afeeee') self.canvas.create_text(100,10,fill=&quot;darkblue&quot;,font=&quot;Times 20 italic bold&quot;,                         text=&quot;Click the bubbles that are multiples of two.&quot;)

@@ -1,0 +1,7 @@
+__code-examples__shell__kill_port_in_mac__?
+#First run this, to get port information (with the port you want to kill) sudo lsof -i :3000   #Then run this, with &lt;PID&gt; replaced by the value in the column returned by previous command. kill -9 &lt;PID&gt;
+sudo lsof -i :3000  kill -9 &lt;PID&gt;
+sudo lsof -i :3000 kill -9 PID
+sudo lsof -i tcp:3000  
+npx kill-port 8080
+sudo lsof -i :3000 

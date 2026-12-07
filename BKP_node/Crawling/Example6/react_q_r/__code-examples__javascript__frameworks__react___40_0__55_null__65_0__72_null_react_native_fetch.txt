@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react___40_0__55_null__65_0__72_null_react_native_fetch__?
+//This error occures when you try to print a non resolved promise
+// Example the following code while lead to the error
+const res = await fetch('some_url/');
+console.log(res.json());
+
+// Correct way
+const res = await fetch('some_url/');
+const json = await res.json();
+console.log(json);

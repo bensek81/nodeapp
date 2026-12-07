@@ -1,0 +1,2 @@
+__code-examples__shell__vuejs_sass_Syntax_Error%3A_TypeError%3A_this.getOptions_is_not_a_function__?
+# It seems like sass-loader@11.0.0 doesn't work with vue@2.6.12.  # I installed sass-loader@10.1.1 and it worked like a charm again. # In terminal: yarn remove sass-loader yarn add sass-loader@10.1.1 yarn serve 

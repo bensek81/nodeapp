@@ -1,0 +1,7 @@
+__code-examples__css__background_color__?
+body {   background-color: green; }
+body {   background-color: rgb(255,255,255); }
+html,body {   background-color: red; }
+div {  opacity:25% ;  }
+//javascript type css: document.body.style.backgroundColor = &quot;blue&quot;; // or inline css: &lt;div style=&quot;background-color: blue;&quot;&gt;&lt;/div&gt;
+    document.getElementById('id').style.backgroundColor = 'green' ; 

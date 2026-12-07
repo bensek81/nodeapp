@@ -1,0 +1,2 @@
+__code-examples__html__react_html_mouseover__?
+  function changeBackground(e) {     e.target.style.background = 'red';   }    return (     &lt;div className=&quot;App&quot;&gt;       &lt;button onMouseOver={changeBackground}&gt;Hover over me!&lt;/button&gt;     &lt;/div&gt;   );

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_read_zip_csv_file_in_python__?
+import pandas as pd import zipfile  zf = zipfile.ZipFile('C:/Users/Desktop/THEZIPFILE.zip')  # if you want to see all files inside zip folder zf.namelist()  # now read your csv file  df = pd.read_csv(zf.open('intfile.csv'))

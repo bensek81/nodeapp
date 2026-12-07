@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__combine_the_values_of_2_arrays_in_key_%3D_value_jquery__?
+var keys = ['a', 'b', 'c'],
+    values = [1, 2, 3],
+    associated = keys.reduce(function (previous, key, index) {
+        previous[key] = values[index];
+        return previous
+    }, {})
+
+console.log(associated) // Object {a: 1, b: 2, c: 3} __code-examples__javascript__frameworks__jquery__combine_the_values_of_2_arrays_in_key_%3D_value_jquery__?
+var keys = ['a', 'b', 'c'],
+    values = [1, 2, 3],
+    associated = keys.reduce(function (previous, key, index) {
+        previous[key] = values[index];
+        return previous
+    }, {})
+
+console.log(associated) // Object {a: 1, b: 2, c: 3} 

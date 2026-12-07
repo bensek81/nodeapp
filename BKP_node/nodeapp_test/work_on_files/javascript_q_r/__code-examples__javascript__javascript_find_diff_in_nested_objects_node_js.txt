@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_find_diff_in_nested_objects_node_js__?
+const diff = require('recursive-diff'); const oldVal = {a:1}; const newVal = {a:2}; const delta = diff.getDiff(oldVal, newVal); console.log(delta) 

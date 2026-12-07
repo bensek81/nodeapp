@@ -1,0 +1,4 @@
+__code-examples__php__php_artisan_create_controller_inside_folder__?
+php artisan make:controller frontend/HomePageController --resource
+php artisan make:controller App\\pathName/controllerName
+Want to create controller in a folder? use it like this:  php artisan make:controller NameOfFolder/nameOfController  

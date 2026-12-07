@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__onchange_radio_button_jquery_ajax__?
+$('input[type=radio][name=bedStatus]').change(function() {
+    if (this.value == 'allot') {
+        alert("Allot Thai Gayo Bhai");
+    }
+    else if (this.value == 'transfer') {
+        alert("Transfer Thai Gayo");
+    }
+});__code-examples__javascript__frameworks__jquery__onchange_radio_button_jquery_ajax__?
+$('input[type=radio][name=gender]').change(function() {
+    if (this.value == 1) {
+        alert("Select Male");
+    }else if (this.value == 2) {
+        alert("Select Female");
+    }
+});

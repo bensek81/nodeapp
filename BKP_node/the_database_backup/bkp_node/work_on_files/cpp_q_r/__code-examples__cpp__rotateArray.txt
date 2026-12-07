@@ -1,0 +1,2 @@
+__code-examples__cpp__rotateArray__?
+//term for how many time you want array to rotate void rotateArray(int arr [],int size,int term){     int i=0;     while(i&lt;term){     int temp=arr[0];     for(int j=1;j&lt;size;j++){         arr[j-1]=arr[j];     }     arr[size-1]=temp;     i++;     } }

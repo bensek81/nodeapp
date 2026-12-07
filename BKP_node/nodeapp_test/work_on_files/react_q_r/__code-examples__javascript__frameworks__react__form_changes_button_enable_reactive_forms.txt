@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__form_changes_button_enable_reactive_forms__?
+You can try it with the pristine property like this:
+<button type="submit" [disabled]="form.pristine">Save</button>
+This property checks if your form has changed since it was loaded.

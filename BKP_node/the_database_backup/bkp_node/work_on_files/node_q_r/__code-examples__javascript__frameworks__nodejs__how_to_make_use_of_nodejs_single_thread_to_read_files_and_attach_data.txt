@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__nodejs__how_to_make_use_of_nodejs_single_thread_to_read_files_and_attach_data__?
+var mailer = require('nodemailer');
+mailer.SMTP = {
+    host: 'host.com', 
+    port:587,
+    use_authentication: true, 
+    user: 'you@example.com', 
+    pass: 'xxxxxx'
+};
+
+Then read a file and send an email :
+
+fs.readFile("./attachment.txt", function (err, data) {
+
+    mailer.send_mail({       
+        sender: 'sender@sender.com',
+        to: 'dest@dest.com',
+        subject: 'Attachment!',
+        body: 'mail content...',
+        attachments: [{'filename': 'attachment.txt', 'content': data}]
+    }), function(err, success) {
+        if (err) {
+            // Handle error
+        }
+
+    }
+});

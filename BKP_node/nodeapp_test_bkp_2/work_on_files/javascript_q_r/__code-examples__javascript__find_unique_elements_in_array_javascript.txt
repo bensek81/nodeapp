@@ -1,0 +1,7 @@
+__code-examples__javascript__find_unique_elements_in_array_javascript__?
+var arr = [55, 44, 65,1,2,3,3,34,5]; var unique = [...new Set(arr)]  //just  var unique = new Set(arr) wont be an array
+let a = [&quot;1&quot;, &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;3&quot;, &quot;1&quot;]; let unique = a.filter((item, i, ar) =&gt; ar.indexOf(item) === i); console.log(unique);
+// usage example: var myArray = ['a', 1, 'a', 2, '1']; var unique = myArray.filter((v, i, a) =&gt; a.indexOf(v) === i);   // unique is ['a', 1, 2, '1']
+const myArray = ['a', 1, 'a', 2, '1']; const unique = [...new Set(myArray)]; // ['a', 1, 2, '1']
+let uniqueItems = [...new Set(items)]
+const myArray = [1,2,3,1,5,8,1,2,9,4]; const unique = [...new Set(myArray)]; // [1, 2, 3, 5, 8, 9, 4]  const myString = [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;,&quot;a&quot;,&quot;d&quot;,&quot;b&quot;]; const uniqueString = [...new Set(myString)]; //[&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;]

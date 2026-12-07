@@ -1,0 +1,7 @@
+__code-examples__shell__configure_git__?
+$ git config --global user.name &quot;John Doe&quot; $ git config --global user.email johndoe@example.com
+$ git config --global core.editor vim
+git config --global user.name &quot;My Name&quot;
+git config --global user.name &quot;John Doe&quot; git config --global user.email johndoe@example.com
+//add username git config --global user.name &quot;your_username&quot;  //add email git config --global user.email &quot;your_email_address@example.com&quot;  //check configuration git config --global --list
+$ git config --list --show-origin

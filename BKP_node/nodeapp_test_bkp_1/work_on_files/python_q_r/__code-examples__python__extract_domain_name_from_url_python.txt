@@ -1,0 +1,4 @@
+__code-examples__python__extract_domain_name_from_url_python__?
+from urllib.parse import urlparse  domain = urlparse('http://www.example.test/foo/bar').netloc print(domain) # --&gt; www.example.test
+from urllib.parse import urlparse domain = urlparse('https://supermavster.com').netloc
+url_list = ['https://blog.hubspot.com/marketing/parts-url',             'https://www.almabetter.com/enrollments',             'https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.rename.html',             'https://www.programiz.com/python-programming/list'] 

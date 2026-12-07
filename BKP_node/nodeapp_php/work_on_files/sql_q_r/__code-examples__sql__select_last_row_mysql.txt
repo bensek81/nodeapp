@@ -1,0 +1,5 @@
+__code-examples__sql__select_last_row_mysql__?
+SELECT fields FROM table ORDER BY id DESC LIMIT 1;
+SELECT   (SELECT * FROM tableName ORDER BY col1 LIMIT 1)        AS first,   (SELECT * FROM tableName ORDER BY col1 DESC LIMIT 1)   AS last ;
+SELECT * FROM tableName ORDER BY col1 DESC LIMIT 10;
+SELECT lastName,firstName FROM Customer        WHERE lastName LIKE &quot;B%&quot;          AND city = &quot;Indianapolis&quot;          AND (phone LIKE &quot;%8%&quot; OR fax LIKE &quot;%8%&quot;)

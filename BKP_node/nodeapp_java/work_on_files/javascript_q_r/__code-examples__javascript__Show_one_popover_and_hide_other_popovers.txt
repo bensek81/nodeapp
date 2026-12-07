@@ -1,0 +1,2 @@
+__code-examples__javascript__Show_one_popover_and_hide_other_popovers__?
+$('.btn').popover();  $('.btn').on('click', function (e) {     $('.btn').not(this).popover('hide'); });

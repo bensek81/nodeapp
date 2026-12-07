@@ -1,0 +1,2 @@
+__code-examples__php__insert_rows_in_migrations_laravel__?
+public function up() {     // Create the table     Schema::create('users', function($table){         $table-&gt;increments('id');         $table-&gt;string('email', 255);         $table-&gt;string('password', 64);         $table-&gt;boolean('verified');         $table-&gt;string('token', 255);         $table-&gt;timestamps();     });      // Insert some stuff     DB::table('users')-&gt;insert(         array(             'email' =&gt; 'name@domain.com',             'verified' =&gt; true         )     ); }

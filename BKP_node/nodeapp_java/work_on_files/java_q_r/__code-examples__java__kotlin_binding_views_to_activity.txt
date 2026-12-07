@@ -1,0 +1,3 @@
+__code-examples__java__kotlin_binding_views_to_activity__?
+// Android Studio 4.0 android {     buildFeatures {         viewBinding = true     } }
+// Adding this to your build.gradle (Module level)  plugins {     id 'com.android.application'     id 'kotlin-android'     //Added:     id 'kotlin-kapt'     id 'kotlin-android-extensions' }   // And having this in your layout &lt;Button 	android:id=&quot;@+id/btn_finish&quot;     (...)  // You ca use this in the .kt file btn_finish.setOnClickListener { 	// Do Something }

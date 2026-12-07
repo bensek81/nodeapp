@@ -1,0 +1,3 @@
+__code-examples__javascript__vscode_file_cannot_be_loaded_because_running_scripts_is_disabled_on_this_system__?
+// Open VSCode settings.json // At the end of the final entry, add a comma, then add this line: &quot;terminal.integrated.shellArgs.windows&quot;: [&quot;-ExecutionPolicy&quot;, &quot;Bypass&quot;]
+&quot;terminal.integrated.shellArgs.windows&quot;: [&quot;-ExecutionPolicy&quot;, &quot;Bypass&quot;] 

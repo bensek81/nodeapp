@@ -1,0 +1,4 @@
+__code-examples__javascript__storybook_absolute_paths__?
+const path = require('path'); module.exports = {   ...other settings....,    webpackFinal: async (config) =&gt; {     config.resolve.modules = [       ...(config.resolve.modules || []),       path.resolve(__dirname, &quot;../src&quot;),     ];      return config;   },  }  // Then add this in your tsconfig.json/jsconfig.json { ......     &quot;compilerOptions&quot;: {         .....         &quot;baseUrl&quot;: &quot;./src&quot;     } } 
+{ ...,  &quot;baseUrl&quot;: &quot;./src/&quot;, } 
+const path = require('path');  module.exports = {   ...other settings....,    webpackFinal: async (config) =&gt; {     config.resolve.modules = [       ...(config.resolve.modules || []),       path.resolve(__dirname, &quot;../src&quot;),     ];      return config;   },  } 

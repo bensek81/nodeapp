@@ -1,0 +1,2 @@
+__code-examples__javascript__Math.floor%28Math.random%28%29_%2A_%28max_-_min___1%29___min%29__?
+function getRandomNumberBetween(min,max){      return Math.floor(Math.random()*(max-min+1)+min);  }    //usage example: getRandomNumberBetween(20,400);   

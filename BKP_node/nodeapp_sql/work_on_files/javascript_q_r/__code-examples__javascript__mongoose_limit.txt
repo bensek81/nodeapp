@@ -1,0 +1,4 @@
+__code-examples__javascript__mongoose_limit__?
+let response = await LogModel.find({}).limit(10).exec();
+const foundResults = await MySchema.find().limit(3);
+var query = Model.find({});  query.where('field', 5); query.limit(5); query.skip(100);  query.exec(function (err, docs) {   // called when the `query.complete` or `query.error` are called   // internally }); 

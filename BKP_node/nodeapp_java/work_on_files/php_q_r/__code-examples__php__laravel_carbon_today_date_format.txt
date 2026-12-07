@@ -1,0 +1,4 @@
+__code-examples__php__laravel_carbon_today_date_format__?
+use Carbon\Carbon; $date = Carbon::now(); //Get date and time $date-&gt;toDateTimeString(); //Get date $date-&gt;toDateString();
+    $posts = Post::whereDate('created_at', Carbon::today())-&gt;get();
+$today = Carbon::now()-&gt;format('Y-m-d'); //yyyy-mm-dd etc

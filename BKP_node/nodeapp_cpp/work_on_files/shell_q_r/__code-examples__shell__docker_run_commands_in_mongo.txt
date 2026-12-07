@@ -1,0 +1,2 @@
+__code-examples__shell__docker_run_commands_in_mongo__?
+sudo docker run -d -p 27017:27017 --name mongodb mongo:latest sudo docker start mongodb sudo docker exec -it mongodb mongo

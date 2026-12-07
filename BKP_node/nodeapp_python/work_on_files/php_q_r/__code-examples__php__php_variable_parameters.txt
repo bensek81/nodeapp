@@ -1,0 +1,2 @@
+__code-examples__php__php_variable_parameters__?
+&lt;?php     function some_func($a, $b) {         for ($i = 0; $i &lt; func_num_args(); ++$i) {             $param = func_get_arg($i);             echo &quot;Received parameter $param.\n&quot;;         }     }      function some_other_func($a, $b) {         $param = func_get_args();         $param = join(&quot;, &quot;, $param);         echo &quot;Received parameters: $param.\n&quot;;     }      some_func(1,2,3,4,5,6,7,8);     some_other_func(1,2,3,4,5,6,7,8); ?&gt; 

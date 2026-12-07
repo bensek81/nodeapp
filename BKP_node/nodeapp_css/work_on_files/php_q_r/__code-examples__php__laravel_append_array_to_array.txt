@@ -1,0 +1,4 @@
+__code-examples__php__laravel_append_array_to_array__?
+$arr = [&quot;1&quot;, &quot;2&quot;]; array_push($arr, &quot;3&quot;);
+$fruits = [&quot;apple&quot;, &quot;banana&quot;]; // array_push() function inserts one or more elements to the end of an array array_push($fruits, &quot;orange&quot;);  // If you use array_push() to add one element to the array, it's better to use // $fruits[] = because in that way there is no overhead of calling a function. $fruits[] = &quot;orange&quot;;  // output: Array ( [0] =&gt; apple [1] =&gt; banana [2] =&gt; orange )
+$array = array('foo' =&gt; 'bar');  $array = array_add($array, 'key', 'value');

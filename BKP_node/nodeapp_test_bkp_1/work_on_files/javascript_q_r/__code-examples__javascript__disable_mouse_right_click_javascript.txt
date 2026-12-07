@@ -1,0 +1,4 @@
+__code-examples__javascript__disable_mouse_right_click_javascript__?
+document.addEventListener('contextmenu', event =&gt; event.preventDefault());
+document.oncontextmenu = document.body.oncontextmenu = function() {return false;} 
+document.addEventListener('contextmenu', event =&gt; event.preventDefault()); 

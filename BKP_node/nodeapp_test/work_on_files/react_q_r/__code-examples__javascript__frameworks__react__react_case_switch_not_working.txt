@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__react_case_switch_not_working__?
+renderSwitch(param) {
+  switch(param) {
+    case 'foo':
+      return 'bar';
+    default:
+      return 'foo';
+  }
+}
+
+render() {
+  return (
+    <div>
+      <div>
+          // removed for brevity
+      </div>
+      {this.renderSwitch(param)}
+      <div>
+          // removed for brevity
+      </div>
+    </div>
+  );
+}

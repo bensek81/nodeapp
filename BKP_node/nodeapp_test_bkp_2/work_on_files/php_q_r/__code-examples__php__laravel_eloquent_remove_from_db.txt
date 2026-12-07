@@ -1,0 +1,4 @@
+__code-examples__php__laravel_eloquent_remove_from_db__?
+$res=User::where('id',$id)-&gt;delete(); 
+public function destroy($id){    $res=User::find($id)-&gt;delete();   if ($res){     $data=[     'status'=&gt;'1',     'msg'=&gt;'success'   ];   }else{     $data=[     'status'=&gt;'0',     'msg'=&gt;'fail'   ];   return response()-&gt;json($data); 
+use App\Models\Flight;  $flight = Flight::find(1);  $flight-&gt;delete();

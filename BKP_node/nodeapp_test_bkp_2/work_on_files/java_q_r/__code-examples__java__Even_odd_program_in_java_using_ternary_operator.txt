@@ -1,0 +1,2 @@
+__code-examples__java__Even_odd_program_in_java_using_ternary_operator__?
+import java.util.Scanner; public class EvenOddTernary {    public static void main(String[] args)     {       Scanner sc = new Scanner(System.in);       System.out.println(&quot;Please enter a number : &quot;);       int number = sc.nextInt();       // java odd or even       String strOutput = (number % 2 == 0) ? &quot;even&quot; : &quot;odd&quot;;          System.out.println(number + &quot; is &quot; + strInput);       sc.close();    } }

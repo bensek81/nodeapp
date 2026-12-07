@@ -1,0 +1,4 @@
+__code-examples__java__List_of_strings_to_array_of_strings_java__?
+String string = list.stream().map(Object::toString).collect(Collectors.joining(&quot;&quot;));
+        String[]result=stringList.toArray(new String[0]);
+list.toArray(new String[0]);

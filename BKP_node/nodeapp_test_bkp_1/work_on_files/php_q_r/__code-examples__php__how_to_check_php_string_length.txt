@@ -1,0 +1,5 @@
+__code-examples__php__how_to_check_php_string_length__?
+ &lt;?php $str&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $str&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;  
+&lt;?php $name&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $string&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;
+/* To measure the length of string there is built-in function in php which returns the exact length of string. */  Syntax: strlen(paramenter);  &lt;?php $name = 'ankur'; echo &quot;Name Length : &quot;.strlen($name);  // Name Length : 5  $message = 'Welcome greppers !'; echo &quot;Message Length : &quot;.strlen($message);  // Message Length : 18 ?&gt;    /* I hope it will help you. Namaste */
+phpCopy&lt;?php $mystring = &quot;This is my string&quot;; echo(&quot;The string length in bytes is: &quot;); echo(mb_strlen($mystring)); ?&gt; 

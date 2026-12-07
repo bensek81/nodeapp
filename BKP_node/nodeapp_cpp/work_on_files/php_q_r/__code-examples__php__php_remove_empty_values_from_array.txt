@@ -1,0 +1,7 @@
+__code-examples__php__php_remove_empty_values_from_array__?
+&lt;?php $arr = array('1', '', '2', '3', '0'); // Incorrect: print_r(array_filter($arr)); // Correct: print_r(array_filter($arr, 'strlen')); //Custom print_r(array_filter($arr, function ($val) {if ($val &gt; 0) {return true;} else {return false;}}));
+// One liner to remove empty (&quot;&quot; empty string) elements from your array. // Note: This code deliberately keeps null, 0 and false elements. $array = array_filter($array, function($a) {return $a !== &quot;&quot;;});  // OR if you want to trim your array elements first: // Note: This code also removes null and false elements. $array = array_filter($array, function($a) {     return trim($a) !== &quot;&quot;; });
+$colors = array(&quot;red&quot;,&quot;&quot;,&quot;blue&quot;,NULL);  $colorsNoEmptyOrNull = array_filter($colors, function($v){   return !is_null($v) &amp;&amp; $v !== '';  }); //$colorsNoEmptyOrNull is now [&quot;red&quot;,&quot;blue&quot;]
+array_filter();
+array_filter
+$array = array_filter($array, function($a) {     return trim($a) !== &quot;&quot;; }); 

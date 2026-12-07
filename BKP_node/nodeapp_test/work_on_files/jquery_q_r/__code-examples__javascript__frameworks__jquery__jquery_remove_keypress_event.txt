@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_keypress_event__?
+$('#foo').unbind("keypress");__code-examples__javascript__frameworks__jquery__jquery_remove_keypress_event__?
+// adding an event listener using jQuery
+$('h1').click(()=>{
+    console.log('clicked')
+})
+
+// unbinding event listener
+$('h1').unbind()

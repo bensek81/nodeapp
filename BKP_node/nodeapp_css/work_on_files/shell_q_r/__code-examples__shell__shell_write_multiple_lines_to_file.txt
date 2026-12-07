@@ -1,0 +1,2 @@
+__code-examples__shell__shell_write_multiple_lines_to_file__?
+#!/bin/bash  cat &gt; /path/to/myfile &lt;&lt;EOL write whatever youwant with multiple lines ...  EOL

@@ -1,0 +1,4 @@
+__code-examples__php__php_server_request_method__?
+echo $_SERVER['PHP_SELF']; echo &quot;&lt;br&gt;&quot;; echo $_SERVER['SERVER_NAME']; echo &quot;&lt;br&gt;&quot;; echo $_SERVER['HTTP_HOST']; echo &quot;&lt;br&gt;&quot;; // echo $_SERVER['HTTP_REFERER']; echo &quot;&lt;br&gt;&quot;; echo $_SERVER['HTTP_USER_AGENT']; echo &quot;&lt;br&gt;&quot;; echo $_SERVER['SCRIPT_NAME'];
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {      // The request is using the POST method } 
+$_SERVER['REQUEST_METHOD'];

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_allocate_memory_for_vector_c%2B%2B__?
+std::vector&lt;int&gt; vec1; vec1.reserve(30);  // Allocate space for 30 items, but vec1 is still empty.  std::vector&lt;int&gt; vec2; vec2.resize(30);  // Allocate space for 30 items, and vec2 now contains 30 items.

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_iterate_through_images_in_a_folder_python__?
+import os directory = 'the/directory/you/want/to/use'  for filename in os.listdir(directory):     if filename.endswith(&quot;.txt&quot;):       #do smth       continue     else:     continue

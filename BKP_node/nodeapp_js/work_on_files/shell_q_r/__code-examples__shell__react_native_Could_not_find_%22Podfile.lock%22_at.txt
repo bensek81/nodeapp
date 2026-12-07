@@ -1,0 +1,2 @@
+__code-examples__shell__react_native_Could_not_find_%22Podfile.lock%22_at__?
+# my problem was at mac m1, I resolved it by changing the architeture sudo arch -x86_64 gem install ffi # On the ios project folder run:  arch -x86_64 pod install --repo-update

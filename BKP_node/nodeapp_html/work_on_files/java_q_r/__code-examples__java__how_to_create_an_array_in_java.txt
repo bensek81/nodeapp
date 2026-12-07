@@ -1,0 +1,7 @@
+__code-examples__java__how_to_create_an_array_in_java__?
+// array of 5 strings String[] arr = new String[5]  arr[0] = &quot;Happy&quot;; arr[1] = &quot;Birthday&quot;; arr[2] = &quot;To&quot;; // etc...
+int[] intArray = new int[]{ 1,2,3,4,5,6,7,8,9,10 }
+int intArray[];    //declaring array intArray = new int[20];  // allocating memory to array //OR int[] intArray = new int[20]; // combining both statements in one
+int[] array = new int[/*size*/]; // Works for double, char, etc.
+int[] array1 = new int[5]; //int array length 5 String[] array2 = new String[5] //String array length 5 double[] array3 = new double[5] // Double array length 5 
+int[] theNumbers = new int[5];  arr[0] = 4; arr[1] = 8; arr[2] = 15; arr[3] = 16; arr[4] = 23; arr[5] = 42;

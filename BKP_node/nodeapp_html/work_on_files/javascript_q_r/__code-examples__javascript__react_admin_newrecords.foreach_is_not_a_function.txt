@@ -1,0 +1,2 @@
+__code-examples__javascript__react_admin_newrecords.foreach_is_not_a_function__?
+The problem is due to your data sample format, in that case your API respose it is an object, but it need to be an array instead. Like this:  [      { id: 126, title: &quot;allo?&quot;, author_id: 12 },      { id: 127, title: &quot;bien le bonjour&quot;, author_id: 12 },      { id: 124, title: &quot;good day sunshine&quot;, author_id: 12 },      { id: 123, title: &quot;hello, world&quot;, author_id: 12 },      { id: 125, title: &quot;howdy partner&quot;, author_id: 12 } ]

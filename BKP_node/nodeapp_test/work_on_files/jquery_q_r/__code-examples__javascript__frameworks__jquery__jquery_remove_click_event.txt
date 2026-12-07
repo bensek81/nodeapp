@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+$( "#foo" ).unbind("click");__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+//Remove all event handlers from all paragraphs:
+
+$( "p" ).off();
+
+//Remove all delegated click handlers from all paragraphs:
+
+$( "p" ).off( "click", "**" );__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+$('#foo').unbind("keypress");__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+$("button").click(function(){
+  $("p").off("click");
+});__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+$("#foo").unbind();__code-examples__javascript__frameworks__jquery__jquery_remove_click_event__?
+// adding an event listener using jQuery
+$('h1').click(()=>{
+    console.log('clicked')
+})
+
+// unbinding event listener
+$('h1').unbind()

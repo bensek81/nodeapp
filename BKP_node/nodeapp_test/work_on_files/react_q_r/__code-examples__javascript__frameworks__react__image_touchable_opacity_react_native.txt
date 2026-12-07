@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__image_touchable_opacity_react_native__?
+<TouchableOpacity style={{flexDirection:"row",alignItems:'center',justifyContent:'center'}}>
+    <Text style={{flex:.8}}>Login</Text>
+    <Image source={require('../../common/arrow.png')} resizeMode='contain' style={{flex:.2 }} />
+</TouchableOpacity>

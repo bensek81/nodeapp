@@ -1,0 +1,3 @@
+__code-examples__php__yii2_migration_add_column__?
+yii migrate/create add_position_column_to_post_table --fields=&quot;position:integer&quot; 
+class m150811_220037_add_position_column_to_post_table extends Migration {     public function up()     {         $this-&gt;addColumn('post', 'position', $this-&gt;integer());     }      public function down()     {         $this-&gt;dropColumn('post', 'position');     } } 

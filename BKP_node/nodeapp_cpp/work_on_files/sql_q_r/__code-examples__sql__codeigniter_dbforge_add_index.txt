@@ -1,0 +1,2 @@
+__code-examples__sql__codeigniter_dbforge_add_index__?
+$sql = &quot;CREATE INDEX your_index_name ON table_name(field_name)&quot;; $this-&gt;db-&gt;query($sql);

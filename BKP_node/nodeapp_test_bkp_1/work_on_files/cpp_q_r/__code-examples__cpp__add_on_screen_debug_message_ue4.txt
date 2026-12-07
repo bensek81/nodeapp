@@ -1,0 +1,2 @@
+__code-examples__cpp__add_on_screen_debug_message_ue4__?
+//include needed #include &quot;Engine/Engine.h&quot;  //Format void AddOnScreenDebugMessage(uint64 Key, float TimeToDisplay, FColor DisplayColor, const FString &amp; DebugMessage, bool bNewerOnTop, const FVector2D &amp; TextScale);  //Example Code Engine-&gt;AddOnScreenDebugMessage(0, 2, FColor::Green, TEXT(&quot;Example Message&quot;));  //For more information vist &quot;https://docs.unrealengine.com/en-US/API/Runtime/Engine/Engine/UEngine/AddOnScreenDebugMessage/1/index.html&quot;

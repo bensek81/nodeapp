@@ -1,0 +1,7 @@
+__code-examples__php__get_featured_image_url_in_wordpress__?
+echo get_the_post_thumbnail_url();
+&lt;?php    // ALL parameters are optional. Not needed if you are on WP LOOP   echo get_the_post_thumbnail_url( $the_query-&gt;ID, array( 500, 400) ); ?&gt;
+if ( has_post_thumbnail()) { &nbsp;&nbsp;&nbsp;$large_image_url = wp_get_attachment_image_src( get_post_thumbnail_id(), 'large'); &nbsp;&nbsp;&nbsp;echo '&lt;a href=&quot;' . $large_image_url[0] . '&quot;&gt;'; &nbsp;&nbsp;&nbsp;the_post_thumbnail('thumbnail'); &nbsp;&nbsp;&nbsp;echo '&lt;/a&gt;'; } 
+&lt;?php echo the_post_thumbnail(); ?&gt;
+get_post_thumbnail_id($post) 
+&lt;?php if(has_post_thumbnail()){   the_post_thumnbail('cstm_name', array( 'class' =&gt; 'class1 class2' )) } else { ?&gt;   &lt;img class=&quot;card-img-top&quot; src=&quot;http://placehold.it/750x300&quot; alt=&quot;Card image cap&quot; class=&quot;img-responsive&quot;&gt; &lt;?php } ?&gt;

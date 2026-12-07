@@ -1,0 +1,3 @@
+__code-examples__python__python_get_utc_time__?
+from datetime import datetime  # time_in_utc variable will be the utc time  time_in_utc = datetime.utcnow()  # If you want to make it more fancier: formatted_time_in_utc = time_in_utc.strftime(&quot;%d/%m/%Y %H:%M:%S&quot;)
+from datetime import datetime, timezone print(datetime.now())              # timezone print(datetime.now(timezone.utc))  # coordinated universal time 

@@ -1,0 +1,5 @@
+__code-examples__php__SQLSTATE%5B42000%5D%3A_Syntax_error_or_access_violation%3A_1071_Specified_key_was_too_long%3B_max_key_length_is_1000_bytes_%28SQL%3A_alter_table_%60users%60_add_unique_%60users_email_unique%60%28%60email%60%29%29__?
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); }  
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); }
+use Illuminate\Support\Facades\Schema;  /**  * Bootstrap any application services.  *  * @return void  */ public function boot() {     Schema::defaultStringLength(191); } 

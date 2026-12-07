@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_string_prototype__?
+/* String prototype all built-in methods:  * developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String  * -------------------------------------------------------------------------  */  // Example for *extending* the String prototype String.prototype.reduce = function () {      return this.split().reduce(...arguments); }

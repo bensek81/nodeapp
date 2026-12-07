@@ -1,0 +1,63 @@
+__code-examples__javascript__frameworks__react__react_select_options__?
+import React, { Component } from 'react'
+import Select from 'react-select'
+
+const options = [
+  { value: 'chocolate', label: 'Chocolate' },
+  { value: 'strawberry', label: 'Strawberry' },
+  { value: 'vanilla', label: 'Vanilla' }
+]
+
+const MyComponent = () => (
+  <Select options={options} />
+)
+__code-examples__javascript__frameworks__react__react_select_options__?
+class FlavorForm extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {value: 'coconut'};
+    this.handleChange = this.handleChange.bind(this);
+    this.handleSubmit = this.handleSubmit.bind(this);
+  }
+
+  handleChange(event) {    this.setState({value: event.target.value});  }
+  handleSubmit(event) {
+    alert('Your favorite flavor is: ' + this.state.value);
+    event.preventDefault();
+  }
+
+  render() {
+    return (
+      <form onSubmit={this.handleSubmit}>
+        <label>
+          Pick your favorite flavor:
+          <select value={this.state.value} onChange={this.handleChange}>            <option value="grapefruit">Grapefruit</option>
+            <option value="lime">Lime</option>
+            <option value="coconut">Coconut</option>
+            <option value="mango">Mango</option>
+          </select>
+        </label>
+        <input type="submit" value="Submit" />
+      </form>
+    );
+  }
+}__code-examples__javascript__frameworks__react__react_select_options__?
+const [selected,setSelected]=useState(null)
+
+return(
+    <select value={selected} onChange={setSelected}>            
+           <option value="grapefruit">Grapefruit</option>
+            <option value="lime">Lime</option>
+            <option value="coconut">Coconut</option>
+            <option value="mango">Mango</option>
+    </select>
+)
+
+__code-examples__javascript__frameworks__react__react_select_options__?
+yarn add react-select
+__code-examples__javascript__frameworks__react__react_select_options__?
+npm i --save react-select // with npm
+__code-examples__javascript__frameworks__react__react_select_options__?
+yarn add react-select
+or 
+npm i react-select

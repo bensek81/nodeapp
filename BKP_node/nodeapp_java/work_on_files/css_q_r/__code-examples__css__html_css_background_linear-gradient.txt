@@ -1,0 +1,7 @@
+__code-examples__css__html_css_background_linear-gradient__?
+/* A gradient tilted 100 degrees,    starting gray and finishing black */  .class {     background: linear-gradient(100deg, rgba(63, 63, 63, 0.8) 0%, rgba(255, 255, 255, 0) 25%); }  /* A gradient going from the bottom to top    starting red and finishing orange */  .class {     background: linear-gradient(to top, #f32b60, #ff8f1f); } 
+background-image: url(&quot;IMAGE_URL&quot;), linear-gradient(#eb01a5, #d13531);
+#background {   background-image: linear-gradient(to left, #4B2C4C , #151F28); }
+background: linear-gradient(#333, #333 50%, #eee 100%); \\code for a basic gradient background    #grad {   background-image: linear-gradient(red, yellow); }  
+The general syntax of linear-gradient is- background: linear-gradient(gradient direction, color1 , color2 , color3, .....);  Forexample- background: linear-gradient(46deg,green,blue,yellow,pink);  NOTE: (common mistake) we forget to write the semi-colon (;) 
+background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(&quot;../images/cover.jpg&quot;);

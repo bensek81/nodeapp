@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_document_load__?
+window.addEventListener(&quot;load&quot;, function(event) {     console.log(&quot;Tutte le risorse hanno terminato il caricamento!&quot;); }); 
+window.onload = function() {   // Code here }
+//use window.onload=()=&gt;{};
+function load(argument) { 	// body... } window.onload = load;

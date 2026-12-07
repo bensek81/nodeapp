@@ -1,0 +1,5 @@
+__code-examples__python__how_to_change_icon_in_pygame__?
+gameIcon = pygame.image.load('carIcon.png') pygame.display.set_icon(gameIcon)
+pygame.display.set_icon(pygame.image.load('icon.png'))
+programIcon = pygame.image.load(&quot;icon.png&quot;)  pygame.display.set_icon(programIcon) 
+import pygame  win = pygame.display.set_mode((500, 500)) pygame.display.set_caption('Hello World') icon = pygame.image.load(&quot;&lt;&lt; &lt;&lt;image_Nmae&gt;&gt;.&lt;&lt;extension&gt;&gt; &gt;&gt;&quot;) pygame.display.set_icon(icon)

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_collection_each__?
+$collection = $collection-&gt;each(function ($item, $key) {     // });
+collect([1, 2, 3, 4])-&gt;every(function ($value, $key) {     return $value &gt; 2; });  // false
+$collection-&gt;each(function ($item, $key) {     hj });

@@ -1,0 +1,2 @@
+__code-examples__css__how_to_use_a_blank_space_with_grid_template_areas_css__?
+.container {   display: grid;    grid-template-columns: 2fr 2fr 1fr 2fr;   grid-template-rows: 100px 200px 100px;    grid-template-areas:     &quot;head head . side&quot;     &quot;main main . side&quot;     &quot;footer footer footer footer&quot;; }

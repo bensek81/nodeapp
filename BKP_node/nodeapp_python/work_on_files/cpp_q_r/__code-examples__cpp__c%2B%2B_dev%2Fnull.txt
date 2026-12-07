@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_dev%2Fnull__?
+#include &lt;iostream&gt;  void foo() {     std::cout &lt;&lt; &quot;Boring message. &quot; &lt;&lt; std::endl; }  int main() {     std::cout.setstate(std::ios::failbit) ;     foo();     std::cout.clear() ;     std::cout &lt;&lt; &quot;Interesting message.&quot; &lt;&lt; std::endl;     return 0; } 

@@ -1,0 +1,6 @@
+__code-examples__javascript__reload_page_jquery__?
+$('#myElement').click(function() {      location.reload();  });
+location.reload();
+// reload page from cache: location.reload(); // reload page from server: location.reload(true);
+$(&quot;#mydiv&quot;).load(location.href + &quot; #mydiv&quot;);  //this is actualy not so nice but it does the job.  
+$('#something').click(function() {     location.reload(); });

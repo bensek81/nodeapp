@@ -1,0 +1,4 @@
+__code-examples__javascript__check_if_string_is_valid_object__?
+let myObject = { 	firstname: 'harry',   	lastname: 'potter' } //check the typeof if, boolean, object, string etc... console.log(typeof myObject); if(typeof myObject === 'object') { 	console.log('this is object'); }
+function IsJsonString(str) {     try {         JSON.parse(str);     } catch (e) {         return false;     }     return true; }
+//checks if is object, null val returns false  function isObject(val) {      if (val === null) { return false;}      return ( (typeof val === 'function') || (typeof val === 'object') );  }  var person = {&quot;name&quot;:&quot;Boby Snark&quot;};  isObject(person);//true

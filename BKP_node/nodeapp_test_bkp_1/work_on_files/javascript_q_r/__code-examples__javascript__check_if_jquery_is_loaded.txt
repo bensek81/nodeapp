@@ -1,0 +1,7 @@
+__code-examples__javascript__check_if_jquery_is_loaded__?
+$(document).ready(function(){   if (jQuery) {       // jQuery is loaded       alert(&quot;Yeah!&quot;);   } else {     // jQuery is not loaded     alert(&quot;Doesn't Work&quot;);   } });
+if (typeof jQuery == &quot;undefined&quot;) {   alert(&quot;JQuery is not installed&quot;); } else {   alert(&quot;JQuery is installed correctly!&quot;); }
+/* Answer to: &quot;test if jquery works&quot; */  window.onload = function() {     if (window.jQuery) {           // jQuery is loaded           console.log(&quot;jQuery has loaded!&quot;);     } else {         // jQuery is not loaded         console.log(&quot;jQuery has not loaded!&quot;);     } }
+window.onload = function() {     if (window.jQuery) {           // jQuery is loaded           alert(&quot;Yeah!&quot;);     } else {         // jQuery is not loaded         alert(&quot;Doesn't Work&quot;);     } }
+jQuery offers several ways to attach a function that will run when the DOM is ready. All of the following syntaxes are equivalent:  $( handler ) $( document ).ready( handler ) $( &quot;document&quot; ).ready( handler ) $( &quot;img&quot; ).ready( handler ) $().ready( handler )
+window.onload = function() {     if (window.jQuery) {           // jQuery is loaded           alert(&quot;Yeah!&quot;);     } else {         // jQuery is not loaded         alert(&quot;Doesn't Work&quot;);     } } 

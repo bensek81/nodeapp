@@ -1,0 +1,7 @@
+__code-examples__python__read_excel_sheet_in_python__?
+df = pd.read_excel('Path.xlsx', sheet_name='Desired Sheet Name')
+import pandas as pd  df = pd.read_excel (r'Path where the Excel file is stored\File name.xlsx', sheet_name='your Excel sheet name') print (df) 
+xl = pd.ExcelFile('foo.xls')  xl.sheet_names
+import pandas as pd  df = pd.read_excel (r'Path where the Excel file is stored\File name.xlsx')
+import pandas as pd  df = pd.read_excel (r'Path where the Excel file is stored\File name.xlsx') print (df) 
+import os from pathlib import Path # opening EXCEL through Code 					#local path in dir absolutePath = Path('../excel.xlsx').resolve() os.system(f'start excel.exe &quot;{absolutePath}&quot;')

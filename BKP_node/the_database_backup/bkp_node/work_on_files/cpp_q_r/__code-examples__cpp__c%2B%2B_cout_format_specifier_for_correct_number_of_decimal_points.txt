@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_cout_format_specifier_for_correct_number_of_decimal_points__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     double d = 122.345;      std::cout &lt;&lt; std::fixed;     std::cout &lt;&lt; std::setprecision(2);     std::cout &lt;&lt; d; } 

@@ -1,0 +1,4 @@
+__code-examples__python__python_function_find_name__?
+def functionA():     print (&quot;First function called!&quot;)  def functionB():     print (&quot;\nSecond function called!&quot;)  functionA() print (&quot;First function name: &quot;, functionA.__name__)  functionB() print (&quot;Second function name: &quot;, functionB.__name__) # OUTPUT: First function called! First function name:  functionA    Second function called! Second function name:  functionB
+def my_function():     pass  class MyClass(object):     def method(self):         pass  print(my_function.__name__)         # gives &quot;my_function&quot; print(MyClass.method.__name__)      # gives &quot;method&quot;  print(my_function.__qualname__)     # gives &quot;my_function&quot; print(MyClass.method.__qualname__)  # gives &quot;MyClass.method&quot;
+for i in a:     print i.__name__

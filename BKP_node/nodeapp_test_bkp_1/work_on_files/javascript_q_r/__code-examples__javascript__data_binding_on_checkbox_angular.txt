@@ -1,0 +1,3 @@
+__code-examples__javascript__data_binding_on_checkbox_angular__?
+&lt;input #saveUserNameCheckBox     id=&quot;saveUserNameCheckBox&quot;      type=&quot;checkbox&quot;      [checked]=&quot;saveUsername&quot;      (change)=&quot;onSaveUsernameChanged(saveUserNameCheckBox.checked)&quot; /&gt;  //component.ts public saveUsername:boolean;  public onSaveUsernameChanged(value:boolean){     this.saveUsername = value; }
+hello=&quot;i Dont know anything&quot;

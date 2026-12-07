@@ -1,0 +1,3 @@
+__code-examples__php__laravel_collection_implode__?
+$collection = collect([     ['account_id' =&gt; 1, 'product' =&gt; 'Desk'],     ['account_id' =&gt; 2, 'product' =&gt; 'Chair'], ]);  $collection-&gt;implode('product', ', ');  // Desk, Chair
+$collection = collect([1,2,3,4]);  $collection-&gt;each(function($item){     return $item*$item; });  // [1,4,9,16]

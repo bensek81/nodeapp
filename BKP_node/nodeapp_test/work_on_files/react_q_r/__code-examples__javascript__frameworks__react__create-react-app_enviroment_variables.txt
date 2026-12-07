@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__create-react-app_enviroment_variables__?
+// Create .env file 
+REACT_APP_VAR_NAME=value
+
+// Use this variable
+process.env.REACT_APP_VAR_NAME__code-examples__javascript__frameworks__react__create-react-app_enviroment_variables__?
+process.env.NODE_ENV gives you either "development" or "production" or "test"
+When you run npm start it is equal to develpment
+When you run npm run build it is equal to production
+When you run npm test it is equal to test

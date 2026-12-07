@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+react-native bundle — platform android — dev false — entry-file index.js — bundle-output android/app/src/main/assets /index.android.bundle — assets-dest android/app/src/main/res__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+react-native bundle — dev false — platform android — entry-file index.js — bundle-output ./android/app/build/intermediates/ assets/debug/ index.android.bundle –assets-dest ./android/app/build/ intermediates /res/ merged/debug__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+your_project->android->app->build->intermediates__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+./gradlew assembleDebug__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+your_project-> android-> app-> build-> outputs-> apk-> debug-> app-debug.apk__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+cd android/__code-examples__javascript__frameworks__react__how_to_generate_debug_build_in_react_native__?
+your_project->android->app->build->intermediates->assets->debug

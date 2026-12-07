@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__jquery__equivalent_method_load_jquery_with_javascript__?
+window.onload = () => {
+    fetch('/path/to/page.html')
+    .then(data => {
+      return data.text()
+    })
+    .then( data => {
+      document.getElementById("parentContainer").innerHTML = data;
+    })
+}
+__code-examples__javascript__frameworks__jquery__equivalent_method_load_jquery_with_javascript__?
+window.onload = () => {
+    fetch('/path/to/page.html')
+    .then(data => {
+      return data.text()
+    })
+    .then( data => {
+      document.getElementById("parentContainer").innerHTML = data;
+    })
+}
+__code-examples__javascript__frameworks__jquery__equivalent_method_load_jquery_with_javascript__?
+window.onload = () => {
+    fetch('/path/to/page.html')
+    .then(data => {
+      return data.text()
+    })
+    .then( data => {
+      document.getElementById("parentContainer").innerHTML = data;
+    })
+}

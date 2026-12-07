@@ -1,0 +1,2 @@
+__code-examples__python__how_to_move_a_column_to_the_beginning_in_dataframe__?
+col = df.pop(&quot;Mid&quot;) df.insert(0, col.name, col) 

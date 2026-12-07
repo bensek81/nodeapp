@@ -1,0 +1,6 @@
+__code-examples__php__php_remove_last_newline_from_string__?
+//Remove the last character using substr $string = substr($string, 0, -1);
+$hell = substr('hello', 0, -1);
+$string = rtrim($string_to_remove);
+echo substr('a,b,c,d,e,', 0, -1); # =&gt; 'a,b,c,d,e' 
+$newarraynama = rtrim($arraynama, &quot;, &quot;); 

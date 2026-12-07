@@ -1,0 +1,5 @@
+__code-examples__php__laravel_assign_active_based_on_route_name__?
+{{  request()-&gt;routeIs('news.*') ? 'active' : '' }}
+ &lt;li class=&quot;{{ Request::is('products*') ? 'active' : '' }}&quot;&gt;      &lt;a href=&quot;{{ route('products.index') }}&quot;&gt;&lt;span&gt;Products&lt;/span&gt;&lt;/a&gt;  &lt;/li&gt; 
+ &lt;li class = &quot;{{ set_active('admin/users') }}&quot;&gt;     &lt;a href=&quot;{{ url('/admin/users/') }}&quot;&gt;Users&lt;/a&gt; &lt;/li&gt; 
+function set_active( $route ) {     if( is_array( $route ) ){         return in_array(Request::path(), $route) ? 'active' : '';     }     return Request::path() == $route ? 'active' : ''; } 

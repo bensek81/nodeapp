@@ -1,0 +1,6 @@
+__code-examples__java__java_get_set__?
+this.getLukas();  public int getLukas() { return this.lukas }
+class Employ {   public String name;						//name of the employ      public String getName()					//Get the name   {     return name;   }      public String setName(String newName)		//Set the name   {     this.name = newName;   } }   
+class Thing {   private int secret; // This is a field.    public int Secret { // This is a property.     get {       Debug.Print(&quot;Somebody is accessing the secret!&quot;);       return secret;     }      set {       Debug.Print(&quot;Somebody is writing to the secret!&quot;);       secret = value; // Note the use of the implicit variable &quot;value&quot; here.     }   } } 
+public setValue(value) {   this.value = value; }
+public getValue() {   return value; }

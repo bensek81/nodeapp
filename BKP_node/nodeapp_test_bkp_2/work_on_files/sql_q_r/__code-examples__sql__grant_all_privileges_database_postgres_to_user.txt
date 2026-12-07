@@ -1,0 +1,3 @@
+__code-examples__sql__grant_all_privileges_database_postgres_to_user__?
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA schema_name TO username; 
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA schema_name TO username; 

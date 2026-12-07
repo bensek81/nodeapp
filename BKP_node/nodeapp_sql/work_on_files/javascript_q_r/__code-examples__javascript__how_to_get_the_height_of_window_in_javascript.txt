@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_get_the_height_of_window_in_javascript__?
+//get screen height of the device by using window.innerHeight //get screen width of the device by using window.innerWidth
+window.screen.width //or just screen.width
+&lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; document.getElementById(&quot;demo&quot;).innerHTML =  &quot;Screen width is &quot; + screen.width; &lt;/script&gt;

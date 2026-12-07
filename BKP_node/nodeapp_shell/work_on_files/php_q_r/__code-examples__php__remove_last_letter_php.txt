@@ -1,0 +1,7 @@
+__code-examples__php__remove_last_letter_php__?
+//Remove the last character using substr $string = substr($string, 0, -1);
+&lt;?php echo&nbsp;substr('abcdef',0,&nbsp;-1);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;abcde ?&gt;
+&lt;?php  $string = &quot;hello world&quot;;  // create a substring starting 1 character from // the beginning and ending 1 character from the end $trimmed = substr($string, 1, -1);  echo $trimmed; // prints &quot;ello worl&quot;
+$hell = substr('hello', 0, -1);
+echo substr($string, 0, -3); 
+echo substr('a,b,c,d,e,', 0, -1); # =&gt; 'a,b,c,d,e' 

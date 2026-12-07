@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_display_all_variables__?
+echo '&lt;pre&gt;'; 	print_r(get_post_custom($post_id)); echo '&lt;/pre&gt;';

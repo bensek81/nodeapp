@@ -1,0 +1,6 @@
+__code-examples__shell__sudo_kill_port_windows__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+Step 1:  netstat -ano | findstr :yourPortNumber   Change in Step 2 to:  tskill typeyourPIDhere   Note: taskkill is not working in some git bash terminal
+sudo kill -9 $(sudo lsof -t -i:8080) 
+netstat -aon | findstr 8080 taskkill /f /pid 77777 
+netstat -ano | findstr :yourPortNumber  tskill typeyourPIDhere 

@@ -1,0 +1,2 @@
+__code-examples__cpp__%3C%3C_in_c%2B%2B__?
+template&lt;typename T&gt; std::ostream &amp; operator &lt;&lt; (std::ostream &amp; out, const std::vector&lt;T&gt; &amp; v) {       for(size_t i = 0 ; i &lt; v.size(); i++ )          out &lt;&lt; v[i] &lt;&lt; std::endl;       return out; } 

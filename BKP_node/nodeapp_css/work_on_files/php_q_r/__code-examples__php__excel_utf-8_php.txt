@@ -1,0 +1,4 @@
+__code-examples__php__excel_utf-8_php__?
+// --- 3 rows for encoding utf-8 header('Content-Encoding: UTF-8'); // vilh, change to UTF-8! header(&quot;Content-type: application/x-msexcel; charset=utf-8&quot;);  // vilh, chang fputs ($fp, &quot;\xEF\xBB\xBF&quot;); // vilh, change to UTF-8!  // ------------------- header('Content-Encoding: UTF-8'); // vilh, change to UTF-8! header(&quot;Content-type: application/x-msexcel; charset=utf-8&quot;);  // vilh, change to UTF-8! header('Content-Disposition: attachment; filename=&quot;'.$fileName.'.csv&quot;'); header('Cache-Control: max-age=0');  // for browser down $fp = fopen('php://output', 'a');  fputs ($fp, &quot;\xEF\xBB\xBF&quot;); // vilh, change to UTF-8!  //header foreach ($headlist as $key =&gt; $value) {   $headlist[$key] = $value;	// vilh, change to UTF-8 }  fputcsv($fp, $headlist);
+mb_convert_encoding($csv, 'UTF-16LE', 'UTF-8');
+chr(255) . chr(254)

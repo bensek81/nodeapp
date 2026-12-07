@@ -1,0 +1,39 @@
+__code-examples__javascript__frameworks__express__connect_mongo_to_express_api__?
+npm i mongoose
+
+const mongoose = require("mongoose");
+
+mongoose
+  .connect(
+    "your mongodb URI",
+    {
+      useNewUrlParser: true,
+      useCreateIndex: true,
+      useFindAndModify: false,
+      useUnifiedTopology: true,
+    }
+  )
+  .then(() => console.log("mongodb connected"))
+  .catch((err) => {
+    console.log(err.message);
+    process.exit(1);
+  });//using mongoose
+npm i mongoose
+
+const mongoose = require("mongoose");
+
+mongoose
+  .connect(
+    "your mongodb URI",
+    {
+      useNewUrlParser: true,
+      useCreateIndex: true,
+      useFindAndModify: false,
+      useUnifiedTopology: true,
+    }
+  )
+  .then(() => console.log("mongodb connected"))
+  .catch((err) => {
+    console.err(err.message);
+    process.exit(1);
+  });

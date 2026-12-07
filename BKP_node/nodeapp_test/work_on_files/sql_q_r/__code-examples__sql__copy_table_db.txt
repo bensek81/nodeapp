@@ -1,0 +1,2 @@
+__code-examples__sql__copy_table_db__?
+USE database;  CREATE TABLE newTable LIKE oldTable;  INSERT INTO newTable SELECT * FROM oldTable;

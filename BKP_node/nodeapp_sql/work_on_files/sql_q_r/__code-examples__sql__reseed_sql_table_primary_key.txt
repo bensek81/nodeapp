@@ -1,0 +1,4 @@
+__code-examples__sql__reseed_sql_table_primary_key__?
+DBCC CHECKIDENT('TableName',Reseed,0)
+DBCC CHECKIDENT ('YourTableName', RESEED, 1) 
+DBCC CHECKIDENT ('YourTableName', RESEED, 0); 

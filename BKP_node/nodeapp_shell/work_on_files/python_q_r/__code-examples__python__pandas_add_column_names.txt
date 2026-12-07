@@ -1,0 +1,3 @@
+__code-examples__python__pandas_add_column_names__?
+# Basic syntax: your_dataframe.columns = ['new', 'column', 'names']  # Google &quot;python change row or column names in pandas dataframe&quot; for # longer answer with examples
+&gt;gapminder.columns = ['country','year','population', &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'continent','life_exp','gdp_per_cap'] 

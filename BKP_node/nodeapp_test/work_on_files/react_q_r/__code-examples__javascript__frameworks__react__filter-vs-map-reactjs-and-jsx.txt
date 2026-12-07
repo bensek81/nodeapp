@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__filter-vs-map-reactjs-and-jsx__?
+{              
+  books && books
+    .filter(book => book.shelf.toLowerCase().includes(shelf.toLowerCase()))
+    .map((book, index) => {
+      return (
+        <Book
+           key={book && book.id ? book.id : index}
+           changeShelf={this.props.changeShelf}
+           book={book} />
+      );
+    })
+}

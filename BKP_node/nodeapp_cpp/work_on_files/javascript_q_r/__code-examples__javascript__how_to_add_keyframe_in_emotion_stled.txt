@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_add_keyframe_in_emotion_stled__?
+/** @jsx jsx */ import { jsx, css, keyframes } from '@emotion/core'  const bounce = keyframes`   from, 20%, 53%, 80%, to {     transform: translate3d(0,0,0);   }    40%, 43% {     transform: translate3d(0, -30px, 0);   }    70% {     transform: translate3d(0, -15px, 0);   }    90% {     transform: translate3d(0,-4px,0);   } `  render(   &lt;div     css={css`       animation: ${bounce} 1s ease infinite;     `}   &gt;     some bouncing text!   &lt;/div&gt; )

@@ -1,0 +1,4 @@
+__code-examples__python__how_to_check_current_version_of_tensorflow__?
+import tensorflow as tf tf.__version__
+python -c 'import tensorflow as tf; print(tf.__version__)'  # for Python 2 python3 -c 'import tensorflow as tf; print(tf.__version__)'  # for Python 3
+print(tf.__version__)

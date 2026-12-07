@@ -1,0 +1,2 @@
+__code-examples__python__rot_two%28%29_in_python__?
+&gt;&gt;&gt; import dis &gt;&gt;&gt; def foo(a, b): ...     a, b = b, a ...  &gt;&gt;&gt; dis.dis(foo)   2           0 LOAD_FAST                1 (b)               3 LOAD_FAST                0 (a)               6 ROT_TWO                            7 STORE_FAST               0 (a)              10 STORE_FAST               1 (b)              13 LOAD_CONST               0 (None)              16 RETURN_VALUE        

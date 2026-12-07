@@ -1,0 +1,3 @@
+__code-examples__java__create_stream_from_array_java__?
+// import java.util.Arrays; // import java.util.stream.Stream;  String[] array = {&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;, &quot;e&quot;};  //Arrays.stream Stream&lt;String&gt; stream1 = Arrays.stream(array); stream1.forEach(x -&gt; System.out.println(x));  //Stream.of Stream&lt;String&gt; stream2 = Stream.of(array); stream2.forEach(x -&gt; System.out.println(x)); 
+// creating stream from array int[] arr = {1, 2, 3, 4};  Arrays.stream(arr); Stream.of(arr); // same as above

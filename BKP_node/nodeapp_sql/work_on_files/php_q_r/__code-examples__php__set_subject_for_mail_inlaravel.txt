@@ -1,0 +1,2 @@
+__code-examples__php__set_subject_for_mail_inlaravel__?
+ return (new MailMessage)                 -&gt;subject('your seubject')                 -&gt;greeting('Hello')                 -&gt;line('intro line.')                 -&gt;action('action url', url(''))                 -&gt;line('Thank you for using our application!');

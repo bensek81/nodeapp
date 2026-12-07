@@ -1,0 +1,2 @@
+__code-examples__python__serving_static_audio_files_with_flask_in_react__?
+&lt;audio controls src=&quot;/files/audio.wav&quot;&gt; &lt;/audio&gt;      @app.route('/files/&lt;path:path&gt;') def send_file(path):     return send_from_directory('files', path) 

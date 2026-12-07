@@ -1,0 +1,2 @@
+__code-examples__cpp__functors_in_c%2B%2B__?
+class Solution {   public :    	int operator()(int n)  // overloading the operator ()     {         return n*n;      } }; int main() {   Solution solve; // making an function object   cout&lt;&lt;solve(3)&lt;&lt;&quot;\n&quot;; // passing three as a parameter in the function object    } // output -&gt;  9

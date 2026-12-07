@@ -1,0 +1,2 @@
+__code-examples__javascript__c%23_newtonsoft_serialize_dictionary_to_json__?
+Dictionary&lt;string, int&gt; points = new Dictionary&lt;string, int&gt; {     { &quot;James&quot;, 9001 },     { &quot;Jo&quot;, 3474 },     { &quot;Jess&quot;, 11926 } };  string json = JsonConvert.SerializeObject(points, Formatting.Indented);  Console.WriteLine(json); // { //   &quot;James&quot;: 9001, //   &quot;Jo&quot;: 3474, //   &quot;Jess&quot;: 11926 // }

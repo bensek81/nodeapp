@@ -1,0 +1,2 @@
+__code-examples__html__python_timestanp__?
+#!/usr/bin/python3 import time import datetime  start = &quot;10/03/2021 08:00:00&quot; timestmp_start=int(time.mktime(datetime.datetime.strptime(start, &quot;%d/%m/%Y %H:%M:%S&quot;).timetuple()))*1000 date_start=datetime.datetime.fromtimestamp(timestmp_start/1000).strftime(&quot;%d/%m/%Y %H:%M:%S&quot;)   #output: #timestmp_start: 1615343400000 #date_start: &quot;10/03/2021 08:00:00&quot;

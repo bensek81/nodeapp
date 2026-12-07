@@ -1,0 +1,46 @@
+__code-examples__javascript__frameworks__react__how_to_redirect_react_router_from_the_app_components__?
+state = { redirect: null };
+
+render() {
+  if (this.state.redirect) {
+    return <Redirect to={this.state.redirect} />
+  }
+  return(
+  // Your Code goes here
+  )
+}
+
+// update the redirect
+ this.setState({ redirect: "/someRoute" });__code-examples__javascript__frameworks__react__how_to_redirect_react_router_from_the_app_components__?
+state = { redirect: null };
+render() {
+  if (this.state.redirect) {
+    return <Redirect to={this.state.redirect} />
+  }
+  return(
+  // Your Code goes here
+  )
+}
+__code-examples__javascript__frameworks__react__how_to_redirect_react_router_from_the_app_components__?
+state = { redirect: null };
+
+render() {
+  if (this.state.redirect) {
+    return <Redirect to={this.state.redirect} />
+  }
+  return(
+  // Your Code goes here
+  )
+}
+
+// update the redirect
+ this.setState({ redirect: "/someRoute" });__code-examples__javascript__frameworks__react__how_to_redirect_react_router_from_the_app_components__?
+state = { redirect: null };
+render() {
+  if (this.state.redirect) {
+    return <Redirect to={this.state.redirect} />
+  }
+  return(
+  // Your Code goes here
+  )
+}

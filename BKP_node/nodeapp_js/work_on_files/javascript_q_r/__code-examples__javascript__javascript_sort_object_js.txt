@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_sort_object_js__?
+const books = [   {id: 1, name: 'The Lord of the Rings'},   {id: 2, name: 'A Tale of Two Cities'},   {id: 3, name: 'Don Quixote'},   {id: 4, name: 'The Hobbit'} ]  books.sort((a,b) =&gt; (a.name &gt; b.name) ? 1 : ((b.name &gt; a.name) ? -1 : 0));
+grossaryList = {   'bread': 1,   'apple': 6,   'milk': 1,    'orange': 3,   'broccoli': 2  }  return Object   .entries(grossaryList)   .sort((a,b) =&gt; b[1]-a[1])  //=&gt; [['apple', 6],['orange', 3],['broccoli', 2],['bread',1],['milk', 1]]
+var maxSpeed = {     car: 300,      bike: 60,      motorbike: 200,      airplane: 1000,     helicopter: 400,      rocket: 28800 }; var sortable = []; for (var vehicle in maxSpeed) {     sortable.push([vehicle, maxSpeed[vehicle]]); }  sortable.sort(function(a, b) {     return a[1] - b[1]; });  //[[&quot;bike&quot;, 60], [&quot;motorbike&quot;, 200], [&quot;car&quot;, 300], //[&quot;helicopter&quot;, 400], [&quot;airplane&quot;, 1000], [&quot;rocket&quot;, 28800]]
+sort object by value javascript

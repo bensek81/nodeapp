@@ -1,0 +1,3 @@
+__code-examples__php__php_location_header_not_working__?
+header() must be called before any actual output is sent, either by normal HTML tags, blank lines in a file, or from PHP
+// add this lines in .htaccess file php_value display_errors 1 php_flag output_buffering on

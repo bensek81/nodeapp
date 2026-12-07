@@ -1,0 +1,2 @@
+__code-examples__java__How_to_rename_file_in_java__?
+// rename file in java example import java.io.*; public class RenameFile {    public static void main(String[] args) throws IOException    {       File oldFile = new File(&quot;D:\\Project\\flower.txt&quot;);       File newFile = new File(&quot;D:\\Project\\flowerbrackets.txt&quot;);       if(oldFile.renameTo(newFile))       {          System.out.println(&quot;Rename successful&quot;);       }       else       {          System.out.println(&quot;Rename failed&quot;);       }    } }

@@ -1,0 +1,74 @@
+__code-examples__javascript__frameworks__react__pass_data_from_child_component_to_parent_component_react_native__?
+class Parent extends React.Component {
+  state = { message: "" }
+  callbackFunction = (childData) => {
+        this.setState({message: childData})
+  },
+  render() {
+          return (
+              <div>
+                   <Child1 parentCallback = {this.callbackFunction}/>
+                   <p> {this.state.message} </p>
+              </div>
+          );
+  }
+}
+
+class Child1 extends React.Component{
+  sendData = () => {
+           this.props.parentCallback("Hey Popsie, How’s it going?");
+      },
+  render() { 
+  //you can call function sendData whenever you'd like to send data from child component to Parent component.
+      }
+};__code-examples__javascript__frameworks__react__pass_data_from_child_component_to_parent_component_react_native__?
+Parent:
+
+<div className="col-sm-9">
+     <SelectLanguage onSelectLanguage={this.handleLanguage} /> 
+</div>
+
+Child:
+
+handleLangChange = () => {
+    var lang = this.dropdown.value;
+    this.props.onSelectLanguage(lang);            
+}__code-examples__javascript__frameworks__react__pass_data_from_child_component_to_parent_component_react_native__?
+function App() {
+  return (
+    <div className="App">
+      <GrandParent />
+    </div>
+  );
+}
+
+const GrandParent = () => {
+  const [name, setName] = useState("i'm Grand Parent");
+  return (
+    <>
+      <div>{name}</div>
+      <Parent setName={setName} />
+    </>
+  );
+};
+
+const Parent = params => {
+  return (
+    <>
+      <button onClick={() => params.setName("i'm from Parent")}>
+        from Parent
+      </button>
+      <Child setName={params.setName} />
+    </>
+  );
+};
+
+const Child = params => {
+  return (
+    <>
+      <button onClick={() => params.setName("i'm from Child")}>
+        from Child
+      </button>
+    </>
+  );
+};

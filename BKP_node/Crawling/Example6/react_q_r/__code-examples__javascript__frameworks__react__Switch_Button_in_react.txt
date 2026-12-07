@@ -1,0 +1,38 @@
+__code-examples__javascript__frameworks__react__Switch_Button_in_react__?
+renderSwitch(param) {
+  switch(param) {
+    case 'foo':
+      return 'bar';
+    default:
+      return 'foo';
+  }
+}
+
+render() {
+  return (
+    <div>
+      <div>
+          // removed for brevity
+      </div>
+      {this.renderSwitch(param)}
+      <div>
+          // removed for brevity
+      </div>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__Switch_Button_in_react__?
+> npm i bootstrap-switch-button-react --save
+
+import BootstrapSwitchButton from 'bootstrap-switch-button-react'
+
+<BootstrapSwitchButton 
+      				onlabel='Hide'
+                    onstyle='danger'
+                    offlabel='Show'
+                    offstyle='success'
+					style="border"
+                    width={80}
+                    onChange={() => {
+                        handleReload()
+                    }} />
+                    <label> Show Hide Switch Button </label>

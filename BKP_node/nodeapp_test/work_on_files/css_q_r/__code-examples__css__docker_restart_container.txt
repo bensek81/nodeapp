@@ -1,0 +1,5 @@
+__code-examples__css__docker_restart_container__?
+sudo systemctl restart docker
+$ docker run -d --restart unless-stopped &lt;image&gt;
+docker restart CONTAINER_ID
+# To limit retart attempt, add [:int] docker run -d --restart=on-failure:3

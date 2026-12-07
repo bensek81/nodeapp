@@ -1,0 +1,32 @@
+__code-examples__javascript__frameworks__react__get_request_react__?
+// Simple GET request using fetch
+fetch('https://api.npms.io/v2/search?q=react')
+  .then(response => response.json())
+  .then(data => this.setState({ data: data.feed }));__code-examples__javascript__frameworks__react__get_request_react__?
+/* React get method.  */
+
+componentWillMount(){
+    fetch('/getcurrencylist',
+    {
+        /*
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept':'application/json'
+        },
+        */
+        method: "get",
+        dataType: 'json',
+    })
+    .then((res) => res.json())
+    .then((data) => {
+      var currencyList = [];
+      for(var i=0; i< data.length; i++){
+        var currency = data[i];
+        currencyList.push(currency);
+      }
+      console.log(currencyList);
+      this.setState({currencyList})
+      console.log(this.state.currencyList);
+    })
+    .catch(err => console.log(err))
+  }

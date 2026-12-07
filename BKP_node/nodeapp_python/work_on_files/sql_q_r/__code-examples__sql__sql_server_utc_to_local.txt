@@ -1,0 +1,4 @@
+__code-examples__sql__sql_server_utc_to_local__?
+select CONVERT(datetime, SWITCHOFFSET(dateTimeField, DATEPART(TZOFFSET,  dateTimeField AT TIME ZONE 'Eastern Standard Time')))
+SELECT 	['TIME COLUM TO CONVERT'] AS [UTC_TIME], 	DATEADD(hh, DATEDIFF(hh, GETUTCDATE(), GETDATE()),['TIME COLUM TO CONVERT']) AS [lOCAL_TIME] FROM ['TABLE NAME']
+select   [MyUtcDate] + getdate() - getutcdate() from [dbo].[mytable]

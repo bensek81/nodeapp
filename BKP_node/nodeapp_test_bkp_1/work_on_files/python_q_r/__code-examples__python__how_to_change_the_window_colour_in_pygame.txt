@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_the_window_colour_in_pygame__?
+import pygame pygame.init() #initialize pygame SCREEN_WIDTH = 600 # width (in px) SCREEN_HEIGHT = 800 # height (in px)  WIN = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT)) # creates a screen of 600px X 800px RED_VALUE = 255 # should be from 0 - 255 GREEN_VALUE = 255 # should be from 0 - 255 BLUE_VALUE = 255 # should be from 0 - 255 while True: 	pygame.display.update() # updates the screen     WIN.fill(RED_VALUE,GREEN_VALUE,BLUE_VALUE) # this is going to be white in color

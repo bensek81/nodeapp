@@ -1,0 +1,5 @@
+__code-examples__php__php_multiple_line_string__?
+//use EOD function for multiple line variable $variable=&lt;&lt;&lt;EOD   this is line1   this is line2   EOD; 
+phpCopy&lt;?php $mystring1 = &quot;This is the first line.&quot; . PHP_EOL; $mystring2 = &quot;This is the second line&quot; . PHP_EOL; $mystring3 = &quot;This is the third line&quot; . PHP_EOL; $mystring4 = &quot;This is the fourth line&quot; . PHP_EOL; $mystring5 = &quot;This is the fifth line&quot;; $mystring1 .= $mystring2 .= $mystring3 .= $mystring4 .= $mystring5; echo($mystring1); ?&gt; 
+phpCopy&lt;?php $mystring1 = &quot;This is the first line.&quot; . PHP_EOL; $mystring2 = &quot;This is the second line&quot;; $mystring1 .= $mystring2; echo($mystring1); ?&gt; 
+phpCopy&lt;?php echo(&quot;This is the first line \n\nThis is the third line&quot;); ?&gt; 

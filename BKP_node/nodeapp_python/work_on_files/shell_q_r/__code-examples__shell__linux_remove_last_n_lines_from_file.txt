@@ -1,0 +1,3 @@
+__code-examples__shell__linux_remove_last_n_lines_from_file__?
+#remove last 80 lines from cars.csv head -n -80 cars.csv &gt; tmp.csv &amp;&amp; mv tmp.csv cars.csv
+sed '$d' &lt;file&gt; sed -i '$d' &lt;file&gt; # to edit in place

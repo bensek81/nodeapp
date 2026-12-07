@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_count_rows__?
+&lt;?php  $count = 0;  foreach( $names as $name){  $count = $count + 1;  echo  &quot;&lt;td&gt;&quot;.$count. &quot;&lt;/td&gt;        &quot;&lt;td&gt;&quot;.$name. &quot;&lt;/td&gt;&quot;; }  echo $count;  ?&gt; 

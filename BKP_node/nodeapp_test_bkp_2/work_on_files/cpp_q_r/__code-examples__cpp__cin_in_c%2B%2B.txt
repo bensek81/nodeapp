@@ -1,0 +1,7 @@
+__code-examples__cpp__cin_in_c%2B%2B__?
+// cin with strings #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   string mystr;   cout &lt;&lt; &quot;What's your name? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;Hello &quot; &lt;&lt; mystr &lt;&lt; &quot;.\n&quot;;   cout &lt;&lt; &quot;What is your favorite team? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;I like &quot; &lt;&lt; mystr &lt;&lt; &quot; too!\n&quot;;   return 0; }
+// i/o example  #include &lt;iostream&gt; using namespace std;  int main () {   int i;   cout &lt;&lt; &quot;Please enter an integer value: &quot;;   cin &gt;&gt; i;   cout &lt;&lt; &quot;The value you entered is &quot; &lt;&lt; i;   return 0; }
+std::cin &gt;&gt; variable_name; //It takes input from the user
+//Akbarali saqlagan C++ bo'yicha cin operatoriga ta'rif #include &lt;iostream&gt; using namespace std; int main (){   int a;   cout &lt;&lt; &quot;Kattaroq sonni yozing: &quot;;   cin &gt;&gt; a;   int b;   cout &lt;&lt; &quot;Tepadaginga nisbatan kichik bo`lgan son(qiymatni) yozing: &quot;;   cin &gt;&gt; b;   cout &lt;&lt; &quot;Birinchi kiritgan soningizdan ikkinchi kiitgan soningiz &quot; &lt;&lt; a-b &lt;&lt; &quot; marta katta ekanligi ma'lum bo'ldi.\n&quot;;   return 0; }
+cout &gt;&gt; yourname; cin &gt;&gt; i;//VarInput(i);
+cin &gt;&gt; varName;

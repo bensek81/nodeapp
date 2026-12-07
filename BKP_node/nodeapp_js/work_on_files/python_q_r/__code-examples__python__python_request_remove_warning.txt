@@ -1,0 +1,2 @@
+__code-examples__python__python_request_remove_warning__?
+#Removes request warnings from console  import requests from requests.packages.urllib3.exceptions import InsecureRequestWarning  requests.packages.urllib3.disable_warnings(InsecureRequestWarning)

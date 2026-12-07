@@ -1,0 +1,2 @@
+__code-examples__php__smtp_php_test__?
+&lt;?php      ini_set( 'display_errors', 1 );     error_reporting( E_ALL );     $from = &quot;emailtest@YOURDOMAIN&quot;;     $to = &quot;YOUREMAILADDRESS&quot;;     $subject = &quot;PHP Mail Test script&quot;;     $message = &quot;This is a test to check the PHP Mail functionality&quot;;     $headers = &quot;From:&quot; . $from;     mail($to,$subject,$message, $headers);     echo &quot;Test email sent&quot;; ?&gt;

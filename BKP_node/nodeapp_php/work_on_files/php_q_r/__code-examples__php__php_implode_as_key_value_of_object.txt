@@ -1,0 +1,2 @@
+__code-examples__php__php_implode_as_key_value_of_object__?
+$output = implode(', ', array_map(     function ($v, $k) { return sprintf(&quot;%s='%s'&quot;, $k, $v); },     $input,     array_keys($input) ));

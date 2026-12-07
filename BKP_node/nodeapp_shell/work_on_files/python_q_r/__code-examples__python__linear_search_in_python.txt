@@ -1,0 +1,4 @@
+__code-examples__python__linear_search_in_python__?
+def linearsearch(arr, x):    for i in range(len(arr)):       if arr[i] == x:          return i    return -1 arr = [1,2,3,4,5,6,7,8] x = 4 print(&quot;element found at index &quot;+str(linearsearch(arr,x)))
+def linear_search(a, key): 	position = 0 	flag = False 	while position &lt; len(a) and not flag: 		if a[position] == key: 			flag = True 		else: 			position = position + 1 	return flag
+def linear_search(myList,item):     for i in range(len(myList)):         if myList[i]==item:             return i     return -1  myList = [1,7,6,5,8] print(&quot;Element in List :&quot;, myList) x = int(input(&quot;enter searching element :&quot;))  result = linear_search(myList,x) if result==-1:      print(&quot;Element not found in the list&quot;) else:      print( &quot;Element &quot; + str(x) + &quot; is found at position %d&quot; %(result))  

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__agregar_clase_en_jquery__?
+// Agregar una clase o varias separadas por espacio
+$('algun_elemento').addClass('alguna-clase otra-clase');
+// A partir de jquery 1.4 puedes utilizar una función
+$('algun_elemento').addClass(function(indice) {
+  return "item-" + indice;
+});

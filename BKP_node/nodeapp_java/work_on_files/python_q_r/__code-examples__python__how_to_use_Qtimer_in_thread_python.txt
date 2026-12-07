@@ -1,0 +1,2 @@
+__code-examples__python__how_to_use_Qtimer_in_thread_python__?
+class DataCaptureThread(QThread):     def collectProcessData(self):         print (&quot;Collecting Process Data&quot;)      def __init__(self, *args, **kwargs):         QThread.__init__(self, *args, **kwargs)         self.dataCollectionTimer = QTimer()         self.dataCollectionTimer.moveToThread(self)         self.dataCollectionTimer.timeout.connect(self.collectProcessData)      def run(self):         self.dataCollectionTimer.start(1000)         loop = QEventLoop()         loop.exec_() 

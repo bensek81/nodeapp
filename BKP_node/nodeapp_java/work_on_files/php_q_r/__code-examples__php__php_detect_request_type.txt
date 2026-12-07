@@ -1,0 +1,2 @@
+__code-examples__php__php_detect_request_type__?
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {      // Boom baby we a POST method } if ($_SERVER['REQUEST_METHOD'] === 'GET') {      // We are a GET method }

@@ -1,0 +1,2 @@
+__code-examples__html__how_to_stick_a_text_to_a_div_in_css__?
+&lt;!-- CSS Style --&gt;  &lt;style&gt;   .stick{     width: 100px;     height: 100px;     position: absolute;     background-color: blue;        }   .stick::after{     content:'A Stuck Word';     position: absolute;     top: 110px;   } &lt;/style&gt; &lt;!-- CSS Style --&gt;   &lt;div class=&quot;stick&quot;&gt;&lt;/div&gt;

@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__class_to_functional_component_react__?
+// convert a class component to a functional component
+class MyComponent extends React.Component {
+	state: { 
+      name: 'Bob' 
+    }
+	render() {
+      return (
+        <p>Hello, my name is {this.state.name}</p>
+      );
+    }
+}
+
+const MyComponent = () => {
+  const [name, setName] = React.useState('Bob');
+  return (<p>Hello, my name is {name}</p>);
+}

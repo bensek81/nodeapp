@@ -1,0 +1,3 @@
+__code-examples__css__mpld3_tutorial__?
+######################## #Import dependencies ########################  import pandas as pd import matplotlib.pyplot as plt import mpld3
+html_str = mpld3.fig_to_html(fig) Html_file= open(&quot;index.html&quot;,&quot;w&quot;) Html_file.write(html_str) Html_file.close()

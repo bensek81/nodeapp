@@ -1,0 +1,2 @@
+__code-examples__python__reload_all_extensions_discord.py__?
+# Make sure you don't have a command called &quot;commands&quot; @client.command() @commands.is_owner() # Makes sure the person running the command is the owner async def restart(): 	for filename in os.listdir(&quot;./cogs&quot;): # Change &quot;cogs&quot; to your folder name 		if filename.endswith(&quot;.py&quot;): 			client.reload_extension(f&quot;cogs.{filename[:-3]}&quot;) # Change &quot;cogs&quot; to your folder name

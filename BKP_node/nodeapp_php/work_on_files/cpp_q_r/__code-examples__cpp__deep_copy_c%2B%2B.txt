@@ -1,0 +1,3 @@
+__code-examples__cpp__deep_copy_c%2B%2B__?
+// DEEP COPY class X { private:     int i;     int *pi; public:     X()         : pi(new int)     { }     X(const X&amp; copy)   // &lt;-- copy ctor         : i(copy.i), pi(new int(*copy.pi))  // &lt;-- note this line in particular!     { } }; 
+//SHALLOW COPY class X { private:     int i;     int *pi; public:     X()         : pi(new int)     { }     X(const X&amp; copy)   // &lt;-- copy ctor         : i(copy.i), pi(copy.pi)     { } }; 

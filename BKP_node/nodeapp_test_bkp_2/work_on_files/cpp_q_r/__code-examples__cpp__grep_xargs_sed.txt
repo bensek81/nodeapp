@@ -1,0 +1,2 @@
+__code-examples__cpp__grep_xargs_sed__?
+grep -lr --include=config &quot;@rtcamp.com&quot; . | xargs sed -i -e 's/@rtcamp.com/@ac.rtcamp.com/g'

@@ -1,0 +1,2 @@
+__code-examples__javascript__pass_variable_via_javascript.__?
+$.post( &quot;test.php&quot;, { name: &quot;John&quot;, time: &quot;2pm&quot; })   .done(function( data ) {     alert( &quot;Data Loaded: &quot; + data );   }); 

@@ -1,0 +1,3 @@
+__code-examples__php__where_status_is_null_sql_in_laravel__?
+DB::table('users')	-&gt;whereNotNull('name')	-&gt;get();
+DB::table('users')	-&gt;whereNull('name')	-&gt;get();

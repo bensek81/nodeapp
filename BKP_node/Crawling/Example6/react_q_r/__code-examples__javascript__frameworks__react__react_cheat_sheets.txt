@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__react_cheat_sheets__?
+Open this for a surprise!
+  
+https://bit.ly/2JzbP11
+https://attachments.convertkitcdnn2.com/211885/bed3971e-6abb-4e8a-8840-de48cbe847e3/The_React_for_2020_Cheatsheet.pdf__code-examples__javascript__frameworks__react__react_cheat_sheets__?
+render() {
+  return <div />;
+}__code-examples__javascript__frameworks__react__react_cheat_sheets__?
+componentDidMount() {
+  // good for AJAX: fetch, ajax, or subscriptions.
+
+  // invoked once (client-side only).
+  // fires before initial 'render'
+}__code-examples__javascript__frameworks__react__react_cheat_sheets__?
+constructor(props) {
+  super(props);
+  this.state = {
+    list: props.initialList
+  };
+}
+
+// where props aren't used in constructor
+
+constructor() {
+  super();
+  this.state = {
+    list: []
+  };
+}__code-examples__javascript__frameworks__react__react_cheat_sheets__?
+componentWillMount() {
+  // invoked once.
+  // fires before initial 'render'
+}

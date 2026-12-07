@@ -1,0 +1,14 @@
+__code-examples__javascript__js_document_ready__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function() {   // code });
+//two ways of executing JS code after page is loaded, use &quot;DOMContentLoaded&quot; when able    document.addEventListener(&quot;DOMContentLoaded&quot;, function(){      //dom is fully loaded, but maybe waiting on images &amp; css files  });    window.addEventListener(&quot;load&quot;, function(){      //everything is fully loaded, don't use me if you can use DOMContentLoaded  });
+// A document ready block with JQery. $( document ).ready(function() {     // we ready for fire action with JQery. });   // A document ready block with javascript. document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    // we ready for fire action with javascript. });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A jQuery( document ).ready() block. jQuery( document ).ready(function() {     console.log( &quot;ready!&quot; ); });
+__code-examples__javascript__js_document_ready__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function() {   // code });
+//two ways of executing JS code after page is loaded, use &quot;DOMContentLoaded&quot; when able    document.addEventListener(&quot;DOMContentLoaded&quot;, function(){      //dom is fully loaded, but maybe waiting on images &amp; css files  });    window.addEventListener(&quot;load&quot;, function(){      //everything is fully loaded, don't use me if you can use DOMContentLoaded  });
+// A document ready block with JQery. $( document ).ready(function() {     // we ready for fire action with JQery. });   // A document ready block with javascript. document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    // we ready for fire action with javascript. });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+// A jQuery( document ).ready() block. jQuery( document ).ready(function() {     console.log( &quot;ready!&quot; ); });

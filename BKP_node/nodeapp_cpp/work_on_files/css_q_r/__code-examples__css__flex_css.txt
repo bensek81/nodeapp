@@ -1,0 +1,7 @@
+__code-examples__css__flex_css__?
+.container { 	display: flex; 	flex-direction: column; }
+&lt;style&gt;  #datadiv {   width: 200px;   height: 200px;   border: 1px solid #c3c3c3;   display: flex;   flex-wrap: wrap; }  #datadiv div {   width: 50px;   height: 50px; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;The flex-wrap Property&lt;/h1&gt;  &lt;div id=&quot;datadiv&quot;&gt;   &lt;div style=&quot;background-color:red;&quot;&gt;A&lt;/div&gt;   &lt;div style=&quot;background-color:green;&quot;&gt;B&lt;/div&gt;   &lt;div style=&quot;background-color:yellow;&quot;&gt;C&lt;/div&gt;   &lt;div style=&quot;background-color:blue;&quot;&gt;D&lt;/div&gt;   &lt;div style=&quot;background-color:cyan;&quot;&gt;E&lt;/div&gt;   &lt;div style=&quot;background-color:indigo;&quot;&gt;F&lt;/div&gt; &lt;/div&gt;
+.fixedElement {     position:fixed;     top:0;     width:100%;     z-index:100; }
+.container {      display: flex;      align-items: center;      justify-content: center; }  //My youtube:'https://www.youtube.com/HasibulIslambd' 
+Display: flex  Flex-direction: row | row-reverse | column | column-reverse align-self: flex-start | flex-end | center | baseline | stretch justify-content: start |  center | space-between | space-around | space-evenly
+.container {   flex-direction: row | row-reverse | column | column-reverse; }

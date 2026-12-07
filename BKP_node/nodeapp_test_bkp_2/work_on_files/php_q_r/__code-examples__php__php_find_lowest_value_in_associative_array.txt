@@ -1,0 +1,2 @@
+__code-examples__php__php_find_lowest_value_in_associative_array__?
+$a = [ 	['emp_id' =&gt; '1', 'name' =&gt; 'ram', 'age' =&gt; 40], 	['emp_id' =&gt; '5', 'name' =&gt; 'ram_1', 'age' =&gt; 20], 	['emp_id' =&gt; '2', 'name' =&gt; 'ram_2', 'age' =&gt; 30], 	['emp_id' =&gt; '3', 'name' =&gt; 'ram_4', 'age' =&gt; 25], 	['emp_id' =&gt; '4', 'name' =&gt; 'ram_3', 'age' =&gt; 50]  ]; // please find minimum age employee in above array.  echo min($newArray);

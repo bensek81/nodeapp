@@ -1,0 +1,6 @@
+__code-examples__python__tkinter_load_image__?
+pip install Pillow
+import tkinter as tk from PIL import Image, ImageTk  root = tk.Tk() img = Image.open(&quot;path\\to\\imgage.jpg&quot;) img = img.resize((250, 250)) tkimage = ImageTk.PhotoImage(img) tk.Label(root, image=tkimage).grid()
+from tkinter import *       root = Tk()       canvas = Canvas(root, width = 300, height = 300)       canvas.pack()       img = PhotoImage(file=&quot;ball.ppm&quot;)       canvas.create_image(20,20, anchor=NW, image=img)       mainloop() 
+from tkinter import * from PIL import ImageTk, Image  root = Tk()  c = Canvas(root, width=500, height=500) c.pack()  img = ImageTk.PhotoImage(Image.open(r&quot;imagepath\imagename.extension&quot;)) c.create_image(x, y, image=img, anchor=NW)
+import tkinter as tk window = tk() canvas = Canvas(window, width=300, height=300) image = PhotoImage('path') canvas.create_image(height=40, width=40, img=image) 

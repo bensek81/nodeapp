@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_type_of_primitive_value_in_java__?
+int i = 20; float f = 20.2f; System.out.println(((Object)i).getClass().getName()); System.out.println(((Object)f).getClass().getName());

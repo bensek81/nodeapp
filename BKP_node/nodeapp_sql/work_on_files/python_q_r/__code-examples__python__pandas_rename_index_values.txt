@@ -1,0 +1,5 @@
+__code-examples__python__pandas_rename_index_values__?
+df.rename(index={'alpha': 'mu'})
+df.index.name                      # Show me the current name df.index.name = 'my_column_name'   # Change the index name to my_column_name
+df.index.names = ['new_name']
+import pandas as pd  &nbsp;&nbsp; # Sample DataFrame  df = pd.DataFrame({'a': [1, 2], 'b': [3, 4]})  &nbsp;&nbsp; # Changing columns name with index number  df.columns.values[0] = &quot;b&quot; df.columns.values[1] = &quot;a&quot; &nbsp;&nbsp; # Display  display(df)  

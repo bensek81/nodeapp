@@ -1,0 +1,25 @@
+2655
+
+Tue Oct 12 2021 10:58:04 GMT+0100 (GMT+01:00)
+
+ oracle apex warn on unsaved changes
+
+SELECT
+  APPLICATION_ID,
+  PAGE_ID,
+  WARN_ON_UNSAVED_CHANGES
+FROM
+  APEX_APPLICATION_PAGES
+WHERE
+  APPLICATION_ID = < application_id >;
+SELECT
+  APPLICATION_ID,
+  PAGE_ID,
+  ITEM_NAME,
+  WARN_ON_UNSAVED_CHANGES
+FROM
+  APEX_APPLICATION_PAGE_ITEMS
+WHERE
+  ITEM_NAME = < item_name >;
+-- Page Designer > Page > Warn on Unsaved Changes
+

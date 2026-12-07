@@ -1,0 +1,2 @@
+__code-examples__php__get_text_field_value_in_php__?
+&lt;form method=&quot;post&quot;&gt;   &lt;input type=&quot;text&quot; name=&quot;deleteinput&quot; class=&quot;button&quot;/&gt;   &lt;input type=&quot;submit&quot; name=&quot;deletebtn&quot; class=&quot;button&quot; value=&quot;Delete single user data&quot;/&gt; &lt;/form&gt;   // php  &lt;?php      $name = $_GET['deletebtn'];     echo $name; ?&gt;

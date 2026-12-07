@@ -1,0 +1,2 @@
+__code-examples__java__seconds_to_hours_java__?
+int s=123456; 			int sec = s % 60; 		    int min = (s / 60)%60; 		    int hours = (s/60)/60;              		    String strSec=(sec&lt;10)?&quot;0&quot;+Integer.toString(sec):Integer.toString(sec); 		    String strmin=(min&lt;10)?&quot;0&quot;+Integer.toString(min):Integer.toString(min); 		    String strHours=(hours&lt;10)?&quot;0&quot;+Integer.toString(hours):Integer.toString(hours); 		     		    System.out.println(strHours + &quot;:&quot; + strmin + &quot;:&quot; + strSec);

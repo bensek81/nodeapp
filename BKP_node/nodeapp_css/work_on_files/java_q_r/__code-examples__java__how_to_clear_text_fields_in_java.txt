@@ -1,0 +1,2 @@
+__code-examples__java__how_to_clear_text_fields_in_java__?
+JButton b = new JButton(&quot;Clear&quot;); b.addActionListener(new ActionListener(){     public void actionPerformed(ActionEvent e){         textfield.setText(&quot;&quot;);         //textfield.setText(null); //or use this     } });

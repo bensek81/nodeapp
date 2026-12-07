@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_add_class__?
+if ($( &quot;#foo&quot; ).hasClass('className')) { 	$( &quot;#foo&quot; ).removeClass( 'className'); } else {   $( &quot;#foo&quot; ).addClass( 'className'); }
+$('some_element').addClass('some-class');  // You can add more than one class at one time $('some_element').addClass('some-class another-class yet-another-class');  // Even thought jQuery allows you to do this $('some_element').addClass('some-class').addClass('another-class').addClass('yet-another-class');  // That would be really wasteful, think of the planet! // But more importantly, your RAM // oh and those poor folks who be viewing your website
+$(&quot;#elem&quot;).addClass(&quot;classname&quot;);
+$( &quot;p&quot; ).addClass( &quot;selected highlight&quot; );
+$( &quot;p&quot; ).addClass( &quot;myClass yourClass&quot; ); 
+$(&quot;#my_id&quot;).attr(&quot;class&quot;, &quot;my_new_class_name&quot;);

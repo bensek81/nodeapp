@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_select_min_from_two_values__?
+SELECT PaidForPast=(SELECT MIN(x) FROM (VALUES (PaidThisMonth),(OwedPast)) AS value(x))

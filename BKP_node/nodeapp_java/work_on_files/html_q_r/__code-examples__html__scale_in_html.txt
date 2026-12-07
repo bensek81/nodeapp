@@ -1,0 +1,2 @@
+__code-examples__html__scale_in_html__?
+&lt;div&gt;Normal&lt;/div&gt; &lt;div class=&quot;scaled&quot;&gt;Scaled&lt;/div&gt;  &lt;style&gt; div {   width: 80px;   height: 80px;   background-color: skyblue; }  .scaled {   transform: scale(2, 0.5); /* Equal to scaleX(2) scaleY(0.5) */   transform-origin: left;   background-color: pink; &lt;/style&gt;

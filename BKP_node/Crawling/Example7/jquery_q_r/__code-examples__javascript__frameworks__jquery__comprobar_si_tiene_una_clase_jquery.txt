@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__comprobar_si_tiene_una_clase_jquery__?
+const element = document.querySelector("#box");
+
+element.classList.contains("active");

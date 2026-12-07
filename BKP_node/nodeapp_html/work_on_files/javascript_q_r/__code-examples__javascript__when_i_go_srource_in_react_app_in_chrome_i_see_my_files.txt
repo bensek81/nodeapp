@@ -1,0 +1,2 @@
+__code-examples__javascript__when_i_go_srource_in_react_app_in_chrome_i_see_my_files__?
+to hide it in package.json file as follows. add GENERATE_SOURCEMAP=false to build  scripts: { &quot;build&quot;: &quot;GENERATE_SOURCEMAP=false react-scripts build&quot; }

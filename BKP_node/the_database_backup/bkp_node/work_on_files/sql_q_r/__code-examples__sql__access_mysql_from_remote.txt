@@ -1,0 +1,2 @@
+__code-examples__sql__access_mysql_from_remote__?
+mysql&gt; CREATE USER 'monty'@'localhost' IDENTIFIED BY 'some_pass'; mysql&gt; GRANT ALL PRIVILEGES ON *.* TO 'monty'@'localhost'     -&gt;     WITH GRANT OPTION; mysql&gt; CREATE USER 'monty'@'%' IDENTIFIED BY 'some_pass'; mysql&gt; GRANT ALL PRIVILEGES ON *.* TO 'monty'@'%'     -&gt;     WITH GRANT OPTION;   #you need to change ufw for allowing 3306 port.  sudo ufw allow 3306  #if you are in aws ec2, you have to change the security group also

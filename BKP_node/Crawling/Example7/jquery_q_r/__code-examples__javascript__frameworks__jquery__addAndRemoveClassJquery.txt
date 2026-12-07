@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__addAndRemoveClassJquery__?
+$('#menu li a').on('click', function(){
+    $('#menu li a.current').removeClass('current');
+    $(this).addClass('current');
+});

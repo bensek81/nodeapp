@@ -1,0 +1,3 @@
+__code-examples__cpp__map_arduino__?
+Syntax map(value, fromLow, fromHigh, toLow, toHigh)  Parameters value: the number to map. fromLow: the lower bound of the value&rsquo;s current range. fromHigh: the upper bound of the value&rsquo;s current range. toLow: the lower bound of the value&rsquo;s target range. toHigh: the upper bound of the value&rsquo;s target range.    Example: map(val, 0, 255, 0, 1023);
+long map(long x, long in_min, long in_max, long out_min, long out_max)  {   return (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min; }

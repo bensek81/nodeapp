@@ -1,0 +1,6 @@
+__code-examples__python__python_last_element_list__?
+# To get the last element in a list you use -1 as position bikes = ['trek', 'redline', 'giant'] bikes[-1] # Output: # 'giant'
+some_list[-1]
+MyList=[&quot;Black&quot;,&quot;Blue&quot;,&quot;Red&quot;,&quot;Green&quot;] print(MyList[-1])
+l = [1,2,3,4,5] last = l[len(l)-1]
+number_list = [1, 2, 3] print(number_list[-1]) #Gives 3  number_list[-1] = 5 # Set the last element print(number_list[-1]) #Gives 5  number_list[-2] = 3 # Set the second to last element number_list [1, 3, 5]

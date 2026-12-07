@@ -1,0 +1,2 @@
+__code-examples__python__lambda_with_two_columns_pandas__?
+tp['col'] = tp.apply(lambda row: row['source'] if row['target'] in ['b', 'n'] else 'x',                      axis=1)

@@ -1,0 +1,3 @@
+__code-examples__html__play_audio_source_on_html__?
+&lt;audio src=&quot;sound.mp3&quot; autoplay&gt;&lt;/audio&gt; 
+&lt;audio controls&gt;   &lt;source src=&quot;myAudio.mp3&quot; type=&quot;audio/mpeg&quot;&gt;   &lt;source src=&quot;myAudio.ogg&quot; type=&quot;audio/ogg&quot;&gt;   &lt;p&gt;Your browser doesn't support HTML5 audio. Here is      a &lt;a href=&quot;myAudio.mp4&quot;&gt;link to the audio&lt;/a&gt; instead.&lt;/p&gt; &lt;/audio&gt;

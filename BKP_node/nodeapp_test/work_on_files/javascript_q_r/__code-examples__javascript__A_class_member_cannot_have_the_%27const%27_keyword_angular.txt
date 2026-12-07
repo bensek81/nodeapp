@@ -1,0 +1,3 @@
+__code-examples__javascript__A_class_member_cannot_have_the_%27const%27_keyword_angular__?
+//Change this... const myVar = 123;  //To this... readonly myVar = 123;
+class MyClass {     readonly myReadOnlyProperty = 1;      myMethod() {         console.log(this.myReadOnlyProperty);         this.myReadOnlyProperty = 5; // error, readonly     } }  new MyClass().myReadOnlyProperty = 5; // error, readonly 

@@ -1,0 +1,2 @@
+__code-examples__java__get_intent_not_working_in_fragment__?
+// add the getActivity() before getIntent and it should work perfectly  // inside your fragment Bundle bundle = getActivity().getIntent().getExtras();

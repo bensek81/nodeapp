@@ -1,0 +1,7 @@
+__code-examples__python__random_numbers_in_python__?
+# generate random integer values from random import randint  value = randint(0, 10) print(value) 
+from random import randint  print(randint(1,5))  ##Possible Outputs## #1 #2 #3 #4 #5
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+import random n = random.randint(0,22) print(n)
+# generate random integer values from random import seed from random import randint # seed random number generator seed(1) # generate some integers for _ in range(10): 	value = randint(0, 10) 	print(value) 
+import random  randomNumber = random.randint(1, 100) print(randomNumber)

@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__nodejs__how_to_right_plain_text_format_file_in_node_js__?
+var fs = require('fs')
+var logger = fs.createWriteStream('log.txt', {
+  flags: 'a' // 'a' means appending (old data will be preserved)
+})
+
+logger.write('some data') // append string to your file
+logger.write('more data') // again
+logger.write('and more') // againvar fs = require('fs')
+fs.appendFile('log.txt', 'new data', function (err) {
+  if (err) {
+    // append failed
+  } else {
+    // done
+  }
+})

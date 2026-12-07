@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__redirect_to_link_using_jquery_on_new_tab__?
+function NewTab() { 
+            window.open( 
+              "https://www.yourURL.com", "_blank");
+}__code-examples__javascript__frameworks__jquery__redirect_to_link_using_jquery_on_new_tab__?
+window.open("https://www.yourURL.com", "_blank");__code-examples__javascript__frameworks__jquery__redirect_to_link_using_jquery_on_new_tab__?
+var win = window.open('http://stackoverflow.com/', '_blank');
+if (win) {
+    //Browser has allowed it to be opened
+    win.focus();
+} else {
+    //Browser has blocked it
+    alert('Please allow popups for this website');
+}

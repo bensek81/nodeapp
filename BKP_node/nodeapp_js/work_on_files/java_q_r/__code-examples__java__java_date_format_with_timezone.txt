@@ -1,0 +1,2 @@
+__code-examples__java__java_date_format_with_timezone__?
+SimpleDateFormat simpleDateFormat = new SimpleDateFormat(&quot;yyyy-MM-dd'T'HH:mm:ss.SSSXXX&quot;, Locale.getDefault());     simpleDateFormat .format(new Date()); 

@@ -1,0 +1,2 @@
+__code-examples__java__system.out.write_in_java_example__?
+public class JavaPrintStreamWriteExample4 { public static void main(String[] args) { //out is the object class PrintStream. byte[] b= {115,104,117,98,104,97,109,95,106,97,100,111,110}; System.out.write(b, 0, 13); System.out.println(); System.out.print(&quot;Successfully printed byte array to this stream.&quot;); } 

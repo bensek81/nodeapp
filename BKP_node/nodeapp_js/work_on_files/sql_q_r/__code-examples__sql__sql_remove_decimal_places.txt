@@ -1,0 +1,2 @@
+__code-examples__sql__sql_remove_decimal_places__?
+-- use cast UPDATE my_table SET my_column = CAST(my_column AS INT) WHERE ...; -- or convert UPDATE my_table SET my_column = CONVERT(INT, my_column) WHERE ...;

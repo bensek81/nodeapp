@@ -1,0 +1,7 @@
+__code-examples__html__how_to_use_document.getelementbyid__?
+var element = document.getElementById(&quot;YourElementId&quot;);
+document.getElementById(&quot;someid&quot;);
+document.getElementById(&quot;some_id&quot;);
+var myElement=document.getElementById(&quot;someElementID&quot;);
+&lt;p id=&quot;YourId&quot;&gt;How to use document.GetElementById in HTML&lt;/p&gt; &lt;script&gt; document.GetElementById('YourId')./* The thing you need to do to your code... Here I want .innerHTML you can take any...  */.innerHTML('/* what will it change... */') &lt;/script&gt;
+&lt;p id=&quot;YourId&quot;&gt;How to use document.GetElementById in HTML&lt;/p&gt; &lt;script&gt;   function demo(){ document.GetElementById('YourId')./* The thing you need to do to your code... Here I want .innerHTML you can take any...  */.innerHTML('/* what will it change... */')   } &lt;/script&gt; &lt;!-- Now execute it by writing the button tag!--&gt;&lt;button onclick=&quot;demo()&quot;&gt;Click Me!!!&lt;/button&gt;

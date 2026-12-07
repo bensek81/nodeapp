@@ -1,0 +1,5 @@
+__code-examples__shell__composer_uninstall__?
+composer remove vendor/package
+composer remove vendor/package 
+Syntax: composer remove &lt;package&gt;  Example: composer remove laravel/tinker
+Delete the file composer.phar. Delete the Cache Folder: Linux: /home/&lt;user&gt;/.composer Windows: C:\Users\&lt;username&gt;\AppData\Roaming\Composer 

@@ -1,0 +1,4 @@
+__code-examples__php__php_convert_array_to_json_object__?
+$myArr = array(&quot;apple&quot;, &quot;banana&quot;, &quot;mango&quot;, &quot;jackfruit&quot;);  $toJSON = json_encode($myArr);  echo $toJSON;
+{} = json_encode([]);
+&lt;?php   // Loop through Array   $someArray = ...; // Replace ... with your PHP Array   foreach ($someArray as $key =&gt; $value) {     echo $value[&quot;name&quot;] . &quot;, &quot; . $value[&quot;gender&quot;] . &quot;&lt;br&gt;&quot;;   }    // Loop through Object   $someObject = ...; // Replace ... with your PHP Object   foreach($someObject as $key =&gt; $value) {     echo $value-&gt;name . &quot;, &quot; . $value-&gt;gender . &quot;&lt;br&gt;&quot;;   } ?&gt; 

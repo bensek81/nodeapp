@@ -1,0 +1,2 @@
+__code-examples__cpp__function_return_floatin_c%2B%2B__?
+#include &lt;iostream&gt;  float sum(float a, float b) {     return a+b; } int main(int argc, char *argv[]) {      float num1 = 10.2;     float num2 = 15.3;     float result = sum(num1,num2);     std::cout&lt;&lt; result;     return 0; } 

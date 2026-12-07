@@ -1,0 +1,2 @@
+__code-examples__python__python_-_drop_a_column__?
+# axis=1 tells Python that we want to apply function on columns instead of rows # To delete the column permanently from original dataframe df, we can use the option inplace=True df.drop(['A', 'B', 'C'], axis=1, inplace=True)

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_attr_multiple_attributes__?
+.attr({
+    target:"nw", 
+    title:"Opens in a new window",
+    "data-value":"internal link" // attributes which contain dash(-) should be covered in quotes.
+});

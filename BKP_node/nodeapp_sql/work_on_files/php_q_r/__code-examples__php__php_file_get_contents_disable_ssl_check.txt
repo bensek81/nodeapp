@@ -1,0 +1,2 @@
+__code-examples__php__php_file_get_contents_disable_ssl_check__?
+&lt;?php $arrContextOptions=array(     &quot;ssl&quot;=&gt;array(         &quot;verify_peer&quot;=&gt;false,         &quot;verify_peer_name&quot;=&gt;false,     ), );    $response = file_get_contents(&quot;https://maps.co.weber.ut.us/arcgis/rest/services/SDE_composite_locator/GeocodeServer/findAddressCandidates?Street=&amp;SingleLine=3042+N+1050+W&amp;outFields=*&amp;outSR=102100&amp;searchExtent=&amp;f=json&quot;, false, stream_context_create($arrContextOptions));  echo $response; ?&gt;

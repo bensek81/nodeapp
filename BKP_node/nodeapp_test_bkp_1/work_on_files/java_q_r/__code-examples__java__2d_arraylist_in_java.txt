@@ -1,0 +1,4 @@
+__code-examples__java__2d_arraylist_in_java__?
+int vertexCount = 3; ArrayList&lt;ArrayList&lt;Integer&gt;&gt; graph = new ArrayList&lt;&gt;(vertexCount); //Next, we'll initialize each element of ArrayList with another ArrayList:  for(int i=0; i &lt; vertexCount; i++) {     graph.add(new ArrayList()); }
+List&lt;List&lt;String&gt;&gt; listOfLists = new ArrayList&lt;List&lt;String&gt;&gt;(size);  for(int i=0; i&lt;size; i++) { 	listOfLists.add(new ArrayList&lt;String&gt;()); }
+ArrayList&lt;ArrayList&lt;Object&gt;&gt; a = new ArrayList&lt;ArrayList&lt;Object&gt;&gt;();

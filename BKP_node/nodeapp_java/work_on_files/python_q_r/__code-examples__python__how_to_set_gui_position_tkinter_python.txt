@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_gui_position_tkinter_python__?
+import tkinter as tk #We'll use tkinter  class main: #This will be the main class   def __init__(self,master):     master.title('Simple Interface') #This is the title of the window     master.geometry('1200x700+0+0') #You can utilize +300+300 for example     								#So now you can change the position of       								#Your window  if __name__=='__main__':   master = tk.Tk() #Master is the name of our window   main = main(master)   master.mainloop #We're creating the loop

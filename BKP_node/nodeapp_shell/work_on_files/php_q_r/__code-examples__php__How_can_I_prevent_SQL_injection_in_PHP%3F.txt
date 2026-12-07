@@ -1,0 +1,2 @@
+__code-examples__php__How_can_I_prevent_SQL_injection_in_PHP%3F__?
+//Connect $unsafe_variable = $_POST[&quot;user-input&quot;]; $safe_variable = mysql_real_escape_string($unsafe_variable);  mysql_query(&quot;INSERT INTO table (column) VALUES ('&quot; . $safe_variable . &quot;')&quot;); //Disconnect

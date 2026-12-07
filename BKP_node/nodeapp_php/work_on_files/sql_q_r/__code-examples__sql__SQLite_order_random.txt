@@ -1,0 +1,2 @@
+__code-examples__sql__SQLite_order_random__?
+SELECT FIELD_NAME FROM TABLE_NAME ORDER BY random() LIMIT 1 /* NOTE if this doesnt work try RAND() */

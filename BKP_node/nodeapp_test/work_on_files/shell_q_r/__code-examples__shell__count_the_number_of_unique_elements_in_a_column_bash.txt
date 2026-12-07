@@ -1,0 +1,2 @@
+__code-examples__shell__count_the_number_of_unique_elements_in_a_column_bash__?
+# Example usage: awk -F '\t' '{print $7}' input_file | sort | uniq -c # Breakdown:  # awk returns the 7th tab-delimited column/field of the input_file # sort sorts the entries so that duplicate entries are adjacent # uniq -c returns the counts of each type of element  # Note, add &quot;| cut -c 9-&quot; to remove the counts if you only want the # 	unique values found in the column/field 

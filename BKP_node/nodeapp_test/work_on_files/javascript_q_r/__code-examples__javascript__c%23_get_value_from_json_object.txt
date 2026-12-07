@@ -1,0 +1,2 @@
+__code-examples__javascript__c%23_get_value_from_json_object__?
+using System; using Newtonsoft.Json.Linq;  namespace testClient {     class Program     {         static void Main()         {             var myJsonString = &quot;{report: {Id: \&quot;aaakkj98898983\&quot;}}&quot;;             var jo = JObject.Parse(myJsonString);             var id = jo[&quot;report&quot;][&quot;Id&quot;].ToString();             Console.WriteLine(id);             Console.Read();         }     } }    

@@ -1,0 +1,2 @@
+__code-examples__javascript__get_input_value_on_keypress_jquery__?
+$('#dSuggest').keypress(function() {     var dInput = this.value;     console.log(dInput);     $(&quot;.dDimension:contains('&quot; + dInput + &quot;')&quot;).css(&quot;display&quot;,&quot;block&quot;); });

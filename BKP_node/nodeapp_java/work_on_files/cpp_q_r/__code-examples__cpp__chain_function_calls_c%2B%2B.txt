@@ -1,0 +1,2 @@
+__code-examples__cpp__chain_function_calls_c%2B%2B__?
+class foo {   private:     int x;     int y;   public:     foo&amp; setx(int x_)     {   x = x_;         return *this; }     foo&amp; sety(int y_)     {   y = y_;         return *this; }     foo&amp; print()     {std::cout &lt;&lt; x &lt;&lt; ' ' &lt;&lt; y;      return *this;} };  int main() {     foo bar;     bar.setx(1).sety(2).print(); }

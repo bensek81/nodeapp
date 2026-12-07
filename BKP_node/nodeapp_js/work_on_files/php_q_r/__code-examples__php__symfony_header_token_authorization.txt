@@ -1,0 +1,2 @@
+__code-examples__php__symfony_header_token_authorization__?
+$authorizationHeader = $request-&gt;headers-&gt;get('Authorization');         $authorizationHeaderArray = explode(' ', $authorizationHeader);         $token = $authorizationHeaderArray[1] ?? null;         $jwtToken = $this-&gt;JWTEncoder-&gt;decode($token);         dd($jwtToken);

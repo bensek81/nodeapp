@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+$('#form_id').trigger("reset");__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+$('.login-form').trigger("reset");__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+$('#form').get(0).reset()__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+$('#form_id')[0].reset();__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+<td><input type="reset" id="configreset" value="Reset"></td>
+__code-examples__javascript__frameworks__jquery__form_reset_jquery__?
+$('yourdiv').find('form')[0].reset();

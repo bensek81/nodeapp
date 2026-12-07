@@ -1,0 +1,2 @@
+__code-examples__php__how_send_parameter_with_command_in_laravel__?
+1 ) protected $signature = 'testCommand:refresh {name} {option}'; 2 ) php artisan help testCommand:refresh 3 ) Usage:   testCommand:refresh &lt;name&gt; &lt;option&gt; 4 ) public function handle()     {         return $this-&gt;info('the name is =&gt; '.$this-&gt;argument('name'). &quot; the option is =&gt;&quot; .$this-&gt;argument('option'));     }    

@@ -1,0 +1,4 @@
+__code-examples__css__css_how_to_make_2d_animations_at_once__?
+.scaler {     position: absolute;     top: 100%;     left: 50%;     width: 120px;     height: 120px;     margin:-60px 0 0 -60px;     animation: scale 4s infinite linear;     }  .spinner {     position: relative;     top: 150px;     animation: spin 2s infinite linear; }   @keyframes spin {      100% {          transform: rotate(180deg);     }  }  @keyframes scale {     100% {          transform: scaleX(2) scaleY(2);     } }
+&lt;div class=&quot;spinner&quot;&gt; &lt;img class=&quot;scaler&quot; src=&quot;http://makeameme.org/media/templates/120/grumpy_cat.jpg&quot; alt=&quot;&quot; width=&quot;120&quot; height=&quot;120&quot;&gt; &lt;div&gt;
+animation: rotate 1s, spin 3s; 

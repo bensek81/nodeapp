@@ -1,0 +1,2 @@
+__code-examples__javascript__convert_firestore_timnestamp_to_javascript__?
+new Date(firebase.firestore.Timestamp.now().seconds*1000).toLocaleDateString() 

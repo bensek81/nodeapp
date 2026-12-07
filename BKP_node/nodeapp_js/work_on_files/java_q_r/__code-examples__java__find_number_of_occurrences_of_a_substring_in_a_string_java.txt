@@ -1,0 +1,3 @@
+__code-examples__java__find_number_of_occurrences_of_a_substring_in_a_string_java__?
+public class StringNumberOfOccurenceLetter {      private static int countOccurences(String word, char character){          int count = 0;         for (int i = 0; i &lt; word.length() ; i++) {             if (word.charAt(i)==character){                 count++;             }         }         return count;      }          public static void main(String[] args) {           int count = countOccurences(&quot;dddssad&quot;, 'a');     }   }
+public static int count(String str, String target) {     return (str.length() - str.replace(target, &quot;&quot;).length()) / target.length(); } 

@@ -1,0 +1,2 @@
+__code-examples__php__phpexcel_set_width__?
+$this-&gt;PhpExcel-&gt;createSheet($page); $this-&gt;PhpExcel-&gt;setActiveSheetIndex($page); $sheet = $this-&gt;PhpExcel-&gt;getActiveSheet();  $sheet-&gt;getColumnDimension('A')-&gt;setWidth(40); $sheet-&gt;getColumnDimension('B')-&gt;setWidth(28); $sheet-&gt;getColumnDimension('C')-&gt;setWidth(25); $sheet-&gt;getStyle(&quot;A8:C8&quot;)-&gt;getAlignment()-&gt;setVertical(PHPExcel_Style_Alignment::VERTICAL_CENTER);

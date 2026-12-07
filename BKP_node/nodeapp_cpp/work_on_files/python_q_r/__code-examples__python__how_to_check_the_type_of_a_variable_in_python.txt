@@ -1,0 +1,5 @@
+__code-examples__python__how_to_check_the_type_of_a_variable_in_python__?
+v = 10 type(v) # &lt;type 'int'&gt;
+print(type(x))
+&gt;&gt;&gt; i = 123 &gt;&gt;&gt; type(i) &lt;type 'int'&gt; &gt;&gt;&gt; type(i) is int True &gt;&gt;&gt; i = 123.456 &gt;&gt;&gt; type(i) &lt;type 'float'&gt; &gt;&gt;&gt; type(i) is float True 
+str = &quot;Hello&quot; type(str)

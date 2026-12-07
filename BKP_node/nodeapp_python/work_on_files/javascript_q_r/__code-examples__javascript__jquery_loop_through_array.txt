@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_loop_through_array__?
+var arr = ['one','two','three','four','five']; $.each(arr, function(index, value){ 	console.log('The value at arr[' + index + '] is: ' + value); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); }); 
+//looping through list elements in jquery $('#myUlID li').each(function() {   console.log($(this)); })
+//Array $.each( arr, function( index, value ){     sum += value; });  //Object $.each( obj, function( key, value ) {     sum += value; });
+$( &quot;li&quot; ).each( function( index, element ){     console.log( $( this ).text() ); });   // Logs the following: // Link 1 // Link 2 // Link 3 
+// Generic Jquery Loop var i; for (i = 0; i &lt; substr.length; ++i) {     // do something with `substr[i]` }

@@ -1,0 +1,6 @@
+__code-examples__python__from_csv_to_pandas_dataframe__?
+df.to_csv('file_name.csv', index=False)
+df = pd.read_csv('data.csv')   
+df.to_csv('file_name.csv')
+df.to_csv(file_name, sep='\t')
+df.to_csv(r'Path where you want to store the exported CSV file\File Name.csv') 

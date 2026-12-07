@@ -1,0 +1,2 @@
+__code-examples__javascript__reactjs_change_window_name__?
+import React, { useEffect } from 'react' import ReactDOM from 'react-dom'  const App = () =&gt; {   // This effect runs once, after the first render   useEffect(() =&gt; {     document.title = &quot;This is a title&quot;   }, [])      return &lt;h1&gt;Hello, World!&lt;/h1&gt; };

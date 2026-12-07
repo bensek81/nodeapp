@@ -1,0 +1,7 @@
+__code-examples__php__php_sha256__?
+echo hash('sha256', $_POST['ppasscode']);
+$hash = hash('sha256', 'hello, world!'); var_dump($hash); 
+echo hash('sha256', 'some string');
+$password = 'test123';  /* 	Always use salt for security reasons.     I'm using the BCRYPT algorithm use any valid one you like. */ $options['salt'] = 'usesomesillystringforsalt'; $options['cost'] = 3; echo password_hash($password, PASSWORD_BCRYPT, $options)
+ &lt;?php echo&nbsp;hash('ripemd160',&nbsp;'The&nbsp;quick&nbsp;brown&nbsp;fox&nbsp;jumped&nbsp;over&nbsp;the&nbsp;lazy&nbsp;dog.'); ?&gt;  
+hash($hashingMethod, $dataToBeHashed, $BinaryOutputMode = false)    some hashingMethod options:  md5 sha1 sha256 sha384 sha512

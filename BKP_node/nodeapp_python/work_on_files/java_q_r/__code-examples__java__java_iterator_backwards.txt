@@ -1,0 +1,2 @@
+__code-examples__java__java_iterator_backwards__?
+ArrayList&lt;...&gt; a = new ArrayList&lt;...&gt;();  // Add elements to list.  // Generate an iterator. Start just after the last element. ListIterator li = a.listIterator(a.size());  // Iterate in reverse. while(li.hasPrevious()) {   System.out.println(li.previous()); } 

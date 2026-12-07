@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__ovelay_text_on_image_in_react_native__?
+<View style={styles.imageWrapper}>
+     <ImageBackground style={styles.theImage} source={{uri : item.imageUrl}}>
+          <Text>Hey</Text>
+     </ImageBackground>
+</View>
+
+const styles = StyleSheet.create({
+    imageWrapper: {
+        height: 200,
+        width: 200,
+        overflow : "hidden"
+    },
+    theImage: {
+        width: "100%",
+        height: "100%",
+        resizeMode: "cover",
+    }
+})

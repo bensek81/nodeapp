@@ -1,0 +1,4 @@
+__code-examples__shell__restart_wsl2__?
+wsl --shutdown wsl 
+wsl.exe --shutdown wsl
+Get-Service LxssManager | Restart-Service

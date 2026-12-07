@@ -1,0 +1,2 @@
+__code-examples__python__random_forest_regressor_python__?
+from sklearn.ensemble import RandomForestRegressor   clf = RandomForestRegressor(max_depth=2, random_state=0)  clf.fit(X, y)  print(clf.predict([[0, 0, 0, 0]]))

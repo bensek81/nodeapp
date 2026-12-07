@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_apex_collection_delete_member__?
+BEGIN     APEX_COLLECTION.DELETE_MEMBER(         p_collection_name =&gt; 'EMPLOYEES_CL',         p_seq =&gt; '2');	-- sequence ID of the collection member to be deleted  	-- Deletes all members having 'ADMIN' for attr n&deg;5     APEX_COLLECTION.DELETE_MEMBERS(             p_collection_name =&gt; 'EMPLOYEE_CL',             p_attr_number =&gt; 5,             p_attr_value =&gt; 'ADMIN'); END;
+BEGIN     APEX_COLLECTION.DELETE_COLLECTION(p_collection_name =&gt; 'EMPLOYEE_CL');     -- All collections belonging to current session     APEX_COLLECTION.DELETE_ALL_COLLECTIONS_SESSION;     -- All collections belonging to current user     APEX_COLLECTION.DELETE_ALL_COLLECTIONS; END;

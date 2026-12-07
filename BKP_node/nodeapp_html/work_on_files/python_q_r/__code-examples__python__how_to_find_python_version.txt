@@ -1,0 +1,7 @@
+__code-examples__python__how_to_find_python_version__?
+# To check your Python version in the command line use: python --version  # To check your Python verson inside a script use: import sys print(sys.version)
+python --version
+python3 --version	# This is to check the python 3 version on mac terminal
+import platform print(platform.python_version())
+# To check Python version  python -V ----or---- python --version
+python --version #in command line  python #or by enterng interactiv mode

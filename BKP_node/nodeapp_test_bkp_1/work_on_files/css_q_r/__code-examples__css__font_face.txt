@@ -1,0 +1,7 @@
+__code-examples__css__font_face__?
+@font-face {     font-family: CustomFont;     src: url('CustomFont.ttf'); }  @font-face {     font-family: CustomFont2;     src: url('CustomFont2.ttf'); }
+@font-face {   // Defining what the font will be called   font-family: thisSpecialFont;   // Linking to the font file   src: url(linkToFontFile.woff); } body {   font-family: thisSpecialFont; }
+@font-face {   font-family: myFirstFont;   src: url(sansation_light.woff); }
+@font-face { 	font-family: Chunkfive; 	src: url('Chunkfive.otf'); }
+@font-face {  font-family: &quot;The name of your font for your file&quot;;  src: url(&quot;The link to your .ttf or .otf file&quot;); }
+@font-face { font-family: 'meine-schrift';              src: url('pfad/zu/meinerschrift.ttf') format('truetype'); }  

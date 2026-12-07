@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_each_break__?
+$.each(array, function(key, value) {      if(value === &quot;foo&quot;) {         return false; // breaks     } });  // or  $(selector).each(function() {   if (condition) {     return false;   } });
+return false; // this is equivalent of 'break' for jQuery loop return;       // this is equivalent of 'continue' for jQuery loop
+$.each(array, function(key, value) {      if(value === &quot;foo&quot;) {         return false; // breaks     } });  // or  $(selector).each(function() {   if (condition) {     return false;   } }); 

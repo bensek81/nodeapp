@@ -1,0 +1,3 @@
+__code-examples__python__python_tts__?
+from gtts import gTTS  # ask for text to speak text = input(&quot;enter text to speak: &quot;)  # generate tts output = gTTS(text=text, lang=&quot;en&quot;, tld=&quot;co.in&quot;) output.save(f&quot;tts.mp3&quot;) 
+The best library because you dont have to save the text file or open the file to start the speech  pip install pyttsx3  import pyttsx3 engine = pyttsx3.init() engine.say(&quot;Hello world&quot;) engine.runAndWait()

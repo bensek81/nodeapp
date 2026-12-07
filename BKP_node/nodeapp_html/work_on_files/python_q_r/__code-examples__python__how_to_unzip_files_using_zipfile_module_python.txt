@@ -1,0 +1,2 @@
+__code-examples__python__how_to_unzip_files_using_zipfile_module_python__?
+import zipfile with zipfile.ZipFile(&quot;file.zip&quot;,&quot;r&quot;) as zip_ref:     zip_ref.extractall(&quot;targetdir&quot;)

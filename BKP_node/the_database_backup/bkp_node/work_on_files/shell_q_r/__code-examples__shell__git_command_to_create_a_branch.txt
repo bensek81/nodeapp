@@ -1,0 +1,7 @@
+__code-examples__shell__git_command_to_create_a_branch__?
+// Example for creating a new branch named myNewBranch git checkout -b myNewBranch  // First Push git push --set-upstream origin myNewBranch
+//Create a New Branch git checkout -b [name_of_your_new_branch] //First Push git push --set-upstream origin [name_of_your_new_branch]
+# Create New Branch And Switch To It $ git checkout -b myBranchName
+How to create a new branch in git   $ git checkout -b good  here good is new branch name the line 3 after executing we will go to that branch
+// create and checkout new branch  git checkout -b new_branch
+$ git checkout -b [your_branch_name] # Switched to a new branch [your_branch_name]  # This is shorthand for: $ git branch [your_branch_name] $ git checkout [your_branch_name]

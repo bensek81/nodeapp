@@ -1,0 +1,6 @@
+__code-examples__python__remove_punctuation_from_string_python__?
+#with re import re s = &quot;string. With. Punctuation?&quot; s = re.sub(r'[^\w\s]','',s) #without re s = &quot;string. With. Punctuation?&quot; s.translate(str.maketrans('', '', string.punctuation))
+import string #make translator object translator=str.maketrans('','',string.punctuation) string_name=string_name.translate(translator)
+s.translate(str.maketrans('', '', string.punctuation))
+# define punctuation punctuations = '''!()-[]{};:'&quot;\,&lt;&gt;./?@#$%^&amp;*_~'''  my_str = &quot;Hello!!!, he said ---and went.&quot;  # To take input from the user # my_str = input(&quot;Enter a string: &quot;)  # remove punctuation from the string no_punct = &quot;&quot; for char in my_str:    if char not in punctuations:        no_punct = no_punct + char  # display the unpunctuated string print(no_punct) 
+import string  sentence = &quot;Hey guys !, How are 'you' ?&quot; no_punc_txt = &quot;&quot; for char in sentence:    if char not in string.punctuation:        no_punc_txt = no_punc_txt + char print(no_punc_txt);                 # Hey guys  How are you  # or: no_punc_txt = sentence.translate(sentence.maketrans('', '', string.punctuation)) print(no_punc_txt);                 # Hey guys  How are you 

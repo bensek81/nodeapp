@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__hide_header_react_navigation__?
+Hide header in a single screen 
+<Stack.Screen name='Home' component={HomeScreen} options={{headerShown: false}}/>__code-examples__javascript__frameworks__react__hide_header_react_navigation__?
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false
+  }}
+>
+  <Stack.Screen name="route-name" component={ScreenComponent} />
+</Stack.Navigator>
+__code-examples__javascript__frameworks__react__hide_header_react_navigation__?
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false
+  }}
+>
+  <Stack.Screen name="route-name" component={ScreenComponent} />
+</Stack.Navigator>__code-examples__javascript__frameworks__react__hide_header_react_navigation__?
+Hide header in a single screen 
+<Stack.Screen name='Home' component={HomeScreen} options={{headerShown: false}}/>__code-examples__javascript__frameworks__react__hide_header_react_navigation__?
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false
+  }}
+>
+  <Stack.Screen name="route-name" component={ScreenComponent} />
+</Stack.Navigator>

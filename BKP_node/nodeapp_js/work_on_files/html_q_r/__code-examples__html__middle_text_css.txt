@@ -1,0 +1,4 @@
+__code-examples__html__middle_text_css__?
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.container{	 	margin: 0;     position: absolute;     top: 50%;     left: 50%;     -ms-transform: translate(-50%, -50%);     transform: translate(-50%, -50%);   	width: /* Define the width here; */     height: /* Define the height here; */ }  /*You have to define the width and height! */
+text-align: center;

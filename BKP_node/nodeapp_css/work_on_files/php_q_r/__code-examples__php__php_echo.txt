@@ -1,0 +1,7 @@
+__code-examples__php__php_echo__?
+&lt;?php   echo &quot;Hello World!&quot;; // You can also do this with a variable: $YourVariable = &quot;Hello World!&quot;; echo $YourVariable; ?&gt;
+&lt;?php   echo &quot;your text&quot;; ?&gt;
+&lt;?php  $string = &quot;Hello, World!&quot;; echo $string; ?&gt;
+Source link: https://www.programmingquest.com/2019/04/difference-between-echo-and-print.html  1. echo Statement * we can write echo statement with parenthesis like 'echo()' or without parenthesis 'echo'. * In the echo we can pass multiple variable in comma separated form to see the output like 'echo $a,$b,$c;' * echo doesn&rsquo;t return any value * echo is faster then print  2. Print Statement * we can write print statement with parenthesis like 'print()' or without parenthesis 'print'. * In the print we can not pass multiple variable in comma separated form like echo. * print statement always returns 1. * print is slower than echo
+print_r(&quot;&quot;);
+echo '';

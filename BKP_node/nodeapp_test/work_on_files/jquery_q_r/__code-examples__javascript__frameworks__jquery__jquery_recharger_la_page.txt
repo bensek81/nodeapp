@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_recharger_la_page__?
+// with jquery selector
+$(document).ready(function() {
+    $("button").click(function() {
+        location.reload(true);
+    });
+});
+
+// with simple function
+function reload() {
+    location.reload(true);
+}

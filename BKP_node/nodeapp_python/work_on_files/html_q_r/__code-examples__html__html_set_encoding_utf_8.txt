@@ -1,0 +1,4 @@
+__code-examples__html__html_set_encoding_utf_8__?
+&lt;head&gt; &lt;meta charset=&quot;utf-8&quot;&gt; &lt;!-- it defines the character encoding , utf-8 stands for       unicode transformation format - 8 bits, utf-8 means it will       support to display any language --&gt;      &lt;/head&gt;
+&lt;head&gt;   &lt;meta charset=&quot;UTF-8&quot;&gt; &lt;/head&gt; 
+String rawString = &quot;Entwickeln Sie mit Vergn&uuml;gen&quot;; byte[] bytes = rawString.getBytes(StandardCharsets.UTF_8);

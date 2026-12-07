@@ -1,0 +1,3 @@
+__code-examples__shell__crt_secure_no_warnings__?
+// If #define _CRT_SECURE_NO_WARNINGS // doesn't work, put the line to the top or do #pragma warning(disable:4996)
+#define _CRT_SECURE_NO_WARNINGS

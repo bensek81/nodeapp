@@ -1,0 +1,2 @@
+__code-examples__javascript__mustache_nested_array__?
+const users = [ 	['prop'],     ['prop'] ]  ...  {{ #users }}   &lt;tr&gt;   {{ #. }}   	&lt;td&gt;{{ . }}&lt;/td&gt;   {{ /. }}   &lt;/tr&gt; {{ /users }}

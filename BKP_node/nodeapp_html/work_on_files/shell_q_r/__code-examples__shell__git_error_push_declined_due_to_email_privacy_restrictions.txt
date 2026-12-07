@@ -1,0 +1,4 @@
+__code-examples__shell__git_error_push_declined_due_to_email_privacy_restrictions__?
+Try unchecking the &ldquo;Block command line pushes that expose my email&rdquo; box in your email settings and then pushing again.
+git config --global user.email {ID}+{username}@users.noreply.github.com
+git commit --amend --reset-author

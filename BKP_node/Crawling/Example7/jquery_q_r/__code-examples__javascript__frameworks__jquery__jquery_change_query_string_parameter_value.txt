@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_change_query_string_parameter_value__?
+var currentUrl = 'http://www.example.com/hello.png?w=100&h=100&bg=white';
+var url = new URL(currentUrl);
+url.searchParams.set("w", "200"); // setting your param
+var newUrl = url.href; 
+console.log(newUrl);

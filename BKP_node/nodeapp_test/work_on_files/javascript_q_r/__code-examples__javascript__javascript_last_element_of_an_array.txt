@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_last_element_of_an_array__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; var green = colors[colors.length - 1];//get last item in the array
+var my_array = /* some array here */; var last_element = my_array[my_array.length - 1];
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; var green = colors[colors.length - 1];//get last
+let arr = ['a', 'b', 'c'] arr.slice(-1)[0] // returns last element in an array
+arr.slice(-1)[0] 
+var heroes = [&quot;Batman&quot;, &quot;Superman&quot;, &quot;Hulk&quot;]; var lastHero = heroes.pop(); // Returns last elment of the Array // lastHero = &quot;Hulk&quot;

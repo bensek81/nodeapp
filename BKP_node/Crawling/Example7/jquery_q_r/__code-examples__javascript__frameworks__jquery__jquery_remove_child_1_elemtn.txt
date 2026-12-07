@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_child_1_elemtn__?
+//for remove the child in jquery you can use the below code
+$(".parent").empty();__code-examples__javascript__frameworks__jquery__jquery_remove_child_1_elemtn__?
+//for remove the child in jquery you can use the below code
+$("selectorname").empty();__code-examples__javascript__frameworks__jquery__jquery_remove_child_1_elemtn__?
+$(this).find('span:first');
+$(this).find(':first-child');
+$(this).find('span').eq(0);
+
+// Note that you don't need to use $(deleteElement) as deleteElement is already a jQuery object. So you can do it like this:
+$(this).find('span:first').remove();

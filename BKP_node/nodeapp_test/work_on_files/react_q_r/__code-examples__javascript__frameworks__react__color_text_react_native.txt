@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__color_text_react_native__?
+// Some code....
+<Text 
+	// Topic 2: Text Style
+	style={styles.headline}>Hi, Lunox!
+</Text>
+
+// Some code....
+
+headline: {
+	color: 'white', // <-- The magic
+	textAlign: 'center', // <-- The magic
+	fontWeight: 'bold',
+	fontSize: 50,
+	backgroundColor: 'purple',
+}
+// Some code....
+
+Look how I use it here:
+https://github.com/Lunox-code/100dayscode-react.native/blob/master/App.js

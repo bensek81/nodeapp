@@ -1,0 +1,5 @@
+__code-examples__python__python_run_server__?
+python3 -m http.server 8000 # LINUX  python -m http.server 8000 # WINDOWS
+# If Python version returned above is 3.X python3 -m http.server # On windows try &quot;python&quot; instead of &quot;python3&quot;, or &quot;py -3&quot; # If Python version returned above is 2.X python -m SimpleHTTPServer
+On Ubuntu go to Commands and hit these two commands-&gt; cd folderName python3 -m http.server 8080
+python -m http.server --directory /tmp/ 

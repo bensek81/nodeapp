@@ -1,0 +1,2 @@
+__code-examples__python__color_to_black_and_white_cv2__?
+import cv2  originalImage = cv2.imread(&quot;PATH/TO/IMG&quot;) grayImage = cv2.cvtColor(originalImage, cv2.COLOR_BGR2GRAY)

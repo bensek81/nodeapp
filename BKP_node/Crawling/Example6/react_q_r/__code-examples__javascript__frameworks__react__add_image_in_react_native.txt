@@ -1,0 +1,42 @@
+__code-examples__javascript__frameworks__react__add_image_in_react_native__?
+<Image
+  source={{ uri: 'app_icon' }}
+  style={{ width: 40, height: 40 }}
+/>
+__code-examples__javascript__frameworks__react__add_image_in_react_native__?
+// useing require is more secure
+<Image 
+	source = {require('C:/Users/Tutorialspoint/Desktop/NativeReactSample/logo.png')} 
+/>__code-examples__javascript__frameworks__react__add_image_in_react_native__?
+<Image //change imagePath with the real path of your image, for example ./src/image/image.jpg
+	source={require("imagePath")} 
+/>__code-examples__javascript__frameworks__react__add_image_in_react_native__?
+		<Image
+        style={styles.tinyLogo}
+        source={require('@expo/snack-static/react-native-logo.png')}
+     	/>__code-examples__javascript__frameworks__react__add_image_in_react_native__?
+Adding Image
+Let us create a new folder img inside the src folder. We will add our image (myImage.png) inside this folder.
+
+We will show images on the home screen.
+
+App.js
+import React from 'react';
+import ImagesExample from './ImagesExample.js'
+
+const App = () => {
+   return (
+      <ImagesExample />
+   )
+}
+export default App
+Local image can be accessed using the following syntax.
+
+image_example.js
+import React, { Component } from 'react'
+import { Image } from 'react-native'
+
+const ImagesExample = () => (
+   <Image source = {require('C:/Users/Tutorialspoint/Desktop/NativeReactSample/logo.png')} />
+)
+export default ImagesExample

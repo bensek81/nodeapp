@@ -1,0 +1,5 @@
+__code-examples__php__php_get_file_contents__?
+&lt;?php file_get_contents(&quot;file.txt&quot;); ?&gt;
+ &lt;?php //&nbsp;Read&nbsp;14&nbsp;characters&nbsp;starting&nbsp;from&nbsp;the&nbsp;21st&nbsp;character $section&nbsp;=&nbsp;file_get_contents('./people.txt',&nbsp;FALSE,&nbsp;NULL,&nbsp;20,&nbsp;14); var_dump($section); ?&gt;  
+$header = 'Content-Type: multipart/form-data; boundary='.MULTIPART_BOUNDARY;
+$postdata = http_build_query([  	'var1' =&gt; 'some content',     'var2' =&gt; 'doh' ]);  $opts = [   'https' =&gt;     [     	'method'  =&gt; 'POST',         'header'  =&gt; 'Content-Type: application/x-www-form-urlencoded',         'content' =&gt; $postdata     ] );  $result = file_get_contents('http://example.com/submit.php', false, stream_context_create($opts));

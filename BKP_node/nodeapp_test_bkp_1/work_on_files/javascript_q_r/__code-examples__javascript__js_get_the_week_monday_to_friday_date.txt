@@ -1,0 +1,2 @@
+__code-examples__javascript__js_get_the_week_monday_to_friday_date__?
+var currentDate = new Date(); var firstday = new Date(currentDate.setDate(currentDate.getDate() - currentDate.getDay())).toUTCString(); var lastday = new Date(currentDate.setDate(currentDate.getDate() - currentDate.getDay() + 7)).toUTCString(); console.log(firstday, lastday)

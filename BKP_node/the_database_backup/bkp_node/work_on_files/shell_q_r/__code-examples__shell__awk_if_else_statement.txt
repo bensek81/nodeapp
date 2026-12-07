@@ -1,0 +1,2 @@
+__code-examples__shell__awk_if_else_statement__?
+# Basic syntax: awk 'BEGIN {if(condition) outcome}' # if awk 'BEGIN {if(condition_1) outcome_1; else outcome_2}' # if else awk 'BEGIN {if(condition_1) outcome_1; else if(condition_2) outcome_2}' # if else if  # Example usage: awk 'BEGIN {if(2&gt;3) print &quot;1_is_true&quot;; else print 6}' --&gt; 6  # For multi-line and ternary operator syntax, see source

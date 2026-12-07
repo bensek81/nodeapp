@@ -1,0 +1,7 @@
+__code-examples__php__redirect_php__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+&lt;?php // This will just redirect you to example.com header(&quot;Location: https://example.com&quot;);   ?&gt;
+&lt;?php   header(&quot;Location: (redirect url)&quot;); ?&gt;
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt;
+header(&quot;Location: http://example.com&quot;); die();
+header(&quot;Location: pagetoredirectfor.php&quot;); exit();

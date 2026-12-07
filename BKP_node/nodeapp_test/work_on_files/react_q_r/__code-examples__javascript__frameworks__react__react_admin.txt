@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__react_admin__?
+// in src/App.js
+import * as React from "react";
+
+import { Admin, Resource } from 'react-admin';
+import simpleRestProvider from 'ra-data-simple-rest';
+
+import { PostList } from './posts';
+
+const App = () => (
+    <Admin dataProvider={simpleRestProvider('http://path.to.my.api')}>
+        <Resource name="posts" list={PostList} />
+    </Admin>
+);
+
+export default App;
+__code-examples__javascript__frameworks__react__react_admin__?
+const authProvider = {
+    login: params => Promise.resolve(),
+    logout: params => Promise.resolve(),
+    checkAuth: params => Promise.resolve(),
+    checkError: error => Promise.resolve(),
+    getPermissions: params => Promise.resolve(),
+};
+
+const App = () => (
+    <Admin authProvider={authProvider} dataProvider={simpleRestProvider('http://path.to.my.api')}>
+        ...
+    </Admin>
+);

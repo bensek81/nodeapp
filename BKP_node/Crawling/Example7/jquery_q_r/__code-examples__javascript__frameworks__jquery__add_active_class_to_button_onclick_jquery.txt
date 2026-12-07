@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__add_active_class_to_button_onclick_jquery__?
+/*
+  CSS:
+  .active{
+    background-color: red;
+    color: #fff;
+    font-weight: bold;
+  }
+*/
+/* Before Execution*/
+<button class="my-btn">Login</button>
+$(".my-btn").click(function() {
+  $(this).addClass("active");
+})
+______________________________________________
+/* After Execution*/
+<button class="my-btn active">Login</button>

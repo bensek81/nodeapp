@@ -1,0 +1,2 @@
+__code-examples__javascript__discord.js_all_intents__?
+const Discord = require('discord.js')  const CLIENT = new Discord.Client({ 	intents: new Discord.Intents(32767) })

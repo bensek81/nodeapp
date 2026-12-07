@@ -1,0 +1,3 @@
+__code-examples__shell__stop_all_container_in_docker__?
+docker stop $(docker ps -a -q) docker rm $(docker ps -a -q)
+docker stop &lt;Container_Name&gt; Example:$ docker stop de150daf2910 

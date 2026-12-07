@@ -1,0 +1,2 @@
+__code-examples__php__how_get_last_item_in_foreach_in_laravel__?
+$loop-&gt;last  @foreach ($colors as $k =&gt; $v)      @if($loop-&gt;last)          // at last loop, code here      @endif @endforeach 

@@ -1,0 +1,9 @@
+__code-examples__html__Embed_Facebook_feed_into_website__?
+&lt;div style=&quot;width: 100px;&quot;&gt; &lt;!-- Page plugin's width will be 180px --&gt; &lt;div class=&quot;fb-page&quot; data-href=&quot;{url}&quot; data-width=&quot;320&quot;&gt;&lt;/div&gt; &lt;/div&gt;
+js.src = &quot;https://connect.facebook.net/ru_RU/sdk.js#xfbml=1&amp;version=v2.5&quot;;
+&lt;div class=&quot;fb-page&quot; data-href=&quot;https://www.facebook.com/imdb&quot;  data-width=&quot;340&quot; data-hide-cover=&quot;false&quot; data-show-facepile=&quot;true&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width: 190px;&quot;&gt; &lt;!-- Page plugin's width will be 190px --&gt; &lt;div class=&quot;fb-page&quot; data-href=&quot;{url}&quot; data-width=&quot;420&quot;&gt;&lt;/div&gt; &lt;/div&gt;
+&lt;div class=&quot;fb-page&quot;  data-tabs=&quot;timeline,events,messages&quot; data-href=&quot;https://www.facebook.com/YoloBookStore&quot; data-width=&quot;380&quot;  data-hide-cover=&quot;false&quot;&gt;&lt;/div&gt;
+&lt;div style=&quot;width: 600px;&quot;&gt; &lt;!-- Page plugin's width will be 500px --&gt; &lt;div class=&quot;fb-page&quot; data-href=&quot;{url}&quot; data-width=&quot;500&quot;&gt;&lt;/div&gt; &lt;/div&gt;
+Fire fire
+&lt;div class=&quot;fb-page&quot;  data-href=&quot;https://www.facebook.com/facebook&quot; data-width=&quot;380&quot;  data-hide-cover=&quot;false&quot; data-show-facepile=&quot;false&quot;&gt;&lt;/div&gt;

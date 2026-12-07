@@ -1,0 +1,4 @@
+__code-examples__shell__restart_redis_ubuntu__?
+sudo apt update sudo apt install redis-server  sudo nano /etc/redis/redis.conf  # change &quot;supervised no&quot; to &quot;supervised systemd&quot;  supervised systemd  sudo systemctl restart redis.service  sudo systemctl status redis  redis-cli  
+# restart redis service sudo service redis-server restart  # stop redis service sudo service redis-server stop
+wget http://download.redis.io/redis-stable.tar.gz tar xvzf redis-stable.tar.gz cd redis-stable make 

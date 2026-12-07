@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_8%3A_seed_users_%2B_Jetstream_teams__?
+\App\Models\User::factory(10)-&gt;withPersonalTeam()-&gt;create();

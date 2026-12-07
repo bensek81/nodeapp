@@ -1,0 +1,5 @@
+__code-examples__php__where%28%27created_at%27%2C_%27%3D%27%2C_date%28%27Y-m-d%27%29%29%3B__?
+$q-&gt;whereDay('created_at', '=', date('d')); $q-&gt;whereMonth('created_at', '=', date('m')); $q-&gt;whereYear('created_at', '=', date('Y'));
+$q-&gt;whereDate('created_at', '=', date('Y-m-d'));
+$q-&gt;where('created_at', '&gt;=', date('Y-m-d').' 00:00:00'));
+$q-&gt;where(DB::raw(&quot;DATE(created_at) = '&quot;.date('Y-m-d').&quot;'&quot;));

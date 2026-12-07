@@ -1,0 +1,7 @@
+__code-examples__shell__install_eslint__?
+npm install -g eslint 
+$ npm install eslint --save-dev $ ./node_modules/.bin/eslint --init
+#install globally npm i -g eslint  #install in project npm install eslint --save-dev
+npm install eslint --save-dev  # or  yarn add eslint --dev 
+// package.json &quot;devDependencies&quot;: {     &quot;eslint&quot;: &quot;^7.2.0&quot;, 	&quot;eslint-plugin-node&quot;: &quot;^11.1.0&quot; }  // .eslintrc.json {    &quot;extends&quot;: [       &quot;eslint:recommended&quot;,       &quot;plugin:node/recommended&quot;    ],    &quot;parserOptions&quot;: {       // Only ESLint 6.2.0 and later support ES2020.       &quot;ecmaVersion&quot;: 2020    },    &quot;rules&quot;: {       &quot;node/exports-style&quot;: [&quot;error&quot;, &quot;module.exports&quot;],       &quot;node/file-extension-in-import&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-global/buffer&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-global/console&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-global/process&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-global/url-search-params&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-global/url&quot;: [&quot;error&quot;, &quot;always&quot;],       &quot;node/prefer-promises/dns&quot;: &quot;error&quot;,       &quot;node/prefer-promises/fs&quot;: &quot;error&quot;    } }
+yarn add eslint -D 

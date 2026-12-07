@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_click_on_parent_but_not_child__?
+$(document).ready(function(){     $(&quot;.header&quot;).click(function(){         $(this).children(&quot;.children&quot;).toggle();     });    $(&quot;.header a&quot;).click(function(e) {         e.stopPropagation();    }); });

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_substract_two_numbers_to_give_positive_outcome_in_c%2B%2B_by_the_hep_of_pointers__?
+#include &lt;cstdio&gt; #include &lt;cstdlib&gt;  void update(int *a,int *b) {     int temp = *a;     *a = *a + *b;     *b = abs(temp - *b);  }  int main() {     int a, b;     int *pa = &amp;a, *pb = &amp;b;          scanf(&quot;%d %d&quot;, &amp;a, &amp;b);     update(pa, pb);     printf(&quot;%d\n%d&quot;, a, b);      return 0; }

@@ -1,0 +1,3 @@
+__code-examples__python__how_to_add_legend_to_python_plot__?
+import numpy as np import matplotlib.pyplot as plt  x = np.linspace(0, 20, 1000) y1 = np.sin(x) y2 = np.cos(x)  plt.plot(x, y1, &quot;-b&quot;, label=&quot;sine&quot;) plt.plot(x, y2, &quot;-r&quot;, label=&quot;cosine&quot;) plt.legend(loc=&quot;upper left&quot;) plt.ylim(-1.5, 2.0) plt.show() 
+plt.legend(['first', 'second']);

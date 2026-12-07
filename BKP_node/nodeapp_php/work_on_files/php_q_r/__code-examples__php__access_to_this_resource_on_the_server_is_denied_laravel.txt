@@ -1,0 +1,2 @@
+__code-examples__php__access_to_this_resource_on_the_server_is_denied_laravel__?
+Create and put this .htaccess file in your laravel installation(root) folder.  &lt;IfModule mod_rewrite.c&gt;     RewriteEngine on     RewriteCond %{REQUEST_URI} !^public     RewriteRule ^(.*)$ public/$1 [L] &lt;/IfModule&gt;

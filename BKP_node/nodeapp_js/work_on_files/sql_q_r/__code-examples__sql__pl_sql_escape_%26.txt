@@ -1,0 +1,2 @@
+__code-examples__sql__pl_sql_escape_%26__?
+-- syntax (This is specifically for PLSQL) ||CHR(38)||  -- example (You want: 'This symbol, &amp;, works!') 'This symbol, '||CHR(38)||', works!'  -- Note: You could also use the &quot;SET DEFINE ~;&quot; code. Please see the  -- reference/source (URL) for more details

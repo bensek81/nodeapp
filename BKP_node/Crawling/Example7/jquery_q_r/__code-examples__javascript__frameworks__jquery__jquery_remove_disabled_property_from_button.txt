@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_disabled_property_from_button__?
+ $('#edit').click(function(){ // click to
+            $('.inputDisabled').attr('disabled',false); // removing disabled in this class
+ });__code-examples__javascript__frameworks__jquery__jquery_remove_disabled_property_from_button__?
+$("#edit").click(function(event){
+   event.preventDefault();
+   $('.inputDisabled').prop("disabled", false); // Element(s) are now enabled.
+});

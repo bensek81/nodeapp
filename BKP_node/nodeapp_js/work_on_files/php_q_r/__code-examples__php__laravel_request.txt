@@ -1,0 +1,7 @@
+__code-examples__php__laravel_request__?
+Try to use the following: \Request::getRequestUri()
+    public function store(Request $request)     {         $name = $request-&gt;input('name');          //     }
+if ($request-&gt;has('name')) {     // } 
+$myRequest = new \Illuminate\Http\Request(); $myRequest-&gt;setMethod('POST'); //default METHOD $myRequest-&gt;request-&gt;add(['foo' =&gt; 'bar']); dd($request-&gt;foo);
+&lt;?php  namespace App\Http\Controllers;  use Illuminate\Http\Request;  class UserController extends Controller {     /**      * Store a new user.      *      * @param  \Illuminate\Http\Request  $request      * @return \Illuminate\Http\Response      */     public function store(Request $request)     {         $name = $request-&gt;input('name');          //     } }
+$client = new GuzzleHttp\Client(); $res = $client-&gt;get('https://api.github.com/user', ['auth' =&gt;  ['user', 'pass']]); echo $res-&gt;getStatusCode(); // 200 echo $res-&gt;getBody(); // { &quot;type&quot;: &quot;User&quot;, ....

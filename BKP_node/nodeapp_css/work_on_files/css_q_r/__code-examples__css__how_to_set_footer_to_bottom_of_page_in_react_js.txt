@@ -1,0 +1,5 @@
+__code-examples__css__how_to_set_footer_to_bottom_of_page_in_react_js__?
+position:absolute; left:0; bottom:0; right:0; 
+padding-bottom:60px; 
+height: calc(100% - 60px); 
+In this way you can easily set footer to bottom no matter how much content is present in body    apply this line of css code to parent element: #app{   display: flex;   flex-direction: column;   height: 100vh; }   and apply this line of single code to your footer which must be direct child of parent element  .footer{   margin-top: auto; }

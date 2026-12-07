@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__autofocus_react__?
+const emailInputRef = React.useRef(null);
+
+React.useEffect(()=>{
+  emailInputRef.current.focus();
+}, []);
+
+<input type="email" name="email" ref={this.emailInputRef} />__code-examples__javascript__frameworks__react__autofocus_react__?
+<!DOCTYPE html>
+<html>
+  <head> </head>
+  <body>
+    <label>
+      Title
+      <input type="text" autofocus value="Untitled" />
+    </label>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+__code-examples__php__php_get_remote_file_last_modified__?
+&lt;?php // outputs e.g.  somefile.txt was last modified: December 29 2002 22:16:23.  $filename = 'somefile.txt'; if (file_exists($filename)) {     echo &quot;$filename was last modified: &quot; . date (&quot;F d Y H:i:s.&quot;, filemtime($filename)); } ?&gt;

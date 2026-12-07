@@ -1,0 +1,7 @@
+__code-examples__java__function_in_java__?
+package com.company;  public class Main {     static void one(){ // youCanPutWhatEverNameYouLikeInThePlaceOf&quot;One&quot;         System.out.println(&quot;HELLO&quot;);     }     public static void main(String[] args) {         one(); //theTerminalShouldSay&quot;HELLO&quot;     } } 
+public class MyClass {       static void myMethod() {         System.out.println(&quot;You have called me! My name is: myMethod!&quot;);     }       public static void main(String[] args) {         myMethod();     } }
+public class Main {     static void function(){         System.out.println(&quot;I am a function!&quot;);     } 	public static void main(String[] args) { 		function(); 	} }
+//declare a function like this: void function(int parameter1) { 	//function body } //call the function like this: function(1);
+  static void myMethod() {     //LINES OF CODE   }
+Method is a collection of statements which returns a value upon its execution.   Method have a return and the method's name may or not be same as the class name. Method is invoked explicitly. Method is not provided by compiler in any case. Methods are inherited by child classes.

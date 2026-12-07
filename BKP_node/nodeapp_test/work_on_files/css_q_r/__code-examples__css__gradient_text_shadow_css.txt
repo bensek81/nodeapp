@@ -1,0 +1,2 @@
+__code-examples__css__gradient_text_shadow_css__?
+h1 {     position: relative; }  h1::after {     background-image: linear-gradient(#f00, #fcc);     -webkit-background-clip: text;     background-clip: text;     -webkit-text-fill-color: transparent;     content: attr(data-content);     position: absolute;     top: 0;     left: 0; }  h1::before {     text-shadow: #000 1px 1px 2px;     content: attr(data-content);     position: absolute;     top: 0;     left: 0; }

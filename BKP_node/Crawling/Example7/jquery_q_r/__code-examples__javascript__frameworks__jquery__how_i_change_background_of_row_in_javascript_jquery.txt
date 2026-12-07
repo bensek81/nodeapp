@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_i_change_background_of_row_in_javascript_jquery__?
+<script>
+var tableElements = document.getElementById("myTableData");
+for(var j = 0; j < tableElements.rows.length; j++){
+    var row = tableElements.rows.item(j);
+    row.style.backgroundColor = "yellow";
+}
+</script>

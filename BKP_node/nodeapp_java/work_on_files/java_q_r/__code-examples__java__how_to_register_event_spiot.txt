@@ -1,0 +1,2 @@
+__code-examples__java__how_to_register_event_spiot__?
+PluginManager pm = Bukkit.getPluginManager(); 			 			pm.registerEvents((Listener) this, this); 			pm.registerEvents((Listener) new ClassName(), this);  //This will register the events in the main class and in other class //while not taking up much room and being easy adapt.

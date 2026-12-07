@@ -1,0 +1,7 @@
+__code-examples__javascript__eslint_disable_block__?
+alert('foo'); // eslint-disable-line  // eslint-disable-next-line alert('foo'); 
+const message = 'foo'; console.log(message); // eslint-disable-line no-console  // eslint-disable-next-line no-console console.log(message);
+/* eslint-disable */
+/* eslint-disable */ // Block / line of code /* eslint-enable */
+ /* eslint-disable */
+/* eslint-disable no-alert, no-console */  alert('foo'); console.log('bar');  /* eslint-enable no-alert, no-console */ 

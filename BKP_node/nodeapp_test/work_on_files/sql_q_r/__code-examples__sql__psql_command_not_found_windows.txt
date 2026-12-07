@@ -1,0 +1,2 @@
+__code-examples__sql__psql_command_not_found_windows__?
+Assuming you installed PostgreSQL on Windows with the PostgreSQL &quot;One-click&quot; installer packaged by EnterpriseDB, psql is not added to the PATH automatically. That's partly because adding it to the path could otherwise cause confusion when people have multiple versions of PostgreSQL installed.  You need to specify the full explicit path to psql, eg:  &quot;%PROGRAMFILES%\Postgresql\9.2\bin\psql.exe&quot; or add psql to the user PATH environment variable, see eg this guide.

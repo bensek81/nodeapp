@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_and_replace_all_the_punctuation_in_python_strings__?
+#import the regex library (pip install it with -&gt; &quot;pip install regex&quot; import re  test_phrase = 'This is a string! Bust it has punctuation. How can we remove it?'  #We're going to replace the punctution with a whitespace clean = ' '.join(re.findall('[^!.?]+', test_phrase)) #         						^ Place the punctuation that you want #								  to remove in the square brackets. print(clean) &gt; 'This is a string But it has punctuation How can we remove it'

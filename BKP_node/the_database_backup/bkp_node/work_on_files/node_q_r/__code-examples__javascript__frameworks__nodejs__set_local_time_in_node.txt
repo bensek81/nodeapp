@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__set_local_time_in_node__?
+const nDate = new Date().toLocaleString('en-US', {
+  timeZone: 'Asia/Calcutta'
+});
+
+console.log(nDate);

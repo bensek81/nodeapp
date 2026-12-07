@@ -1,0 +1,2 @@
+__code-examples__javascript__Error%3A_If_ngModel_is_used_within_a_form_tag__?
+// If form is used, all the input fields which have [(ngModel)]=&quot;&quot; must have  // an attribute name with a value.  &lt;input [(ngModel)]=&quot;firstname&quot; name=&quot;something&quot;&gt;

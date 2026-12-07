@@ -1,0 +1,7 @@
+__code-examples__css__css_padding_property__?
+padding: 5px 10px 15px 20px; //top right bottom left  padding: 10px 20px;//top &amp; bottom then left &amp; right  padding-top: 5px; //just top padding padding-right: 10px; //just right padding padding-bottom: 15px; //just bottom padding padding-left: 20px; //just left padding
+padding: 00px 00px 0px 0px; //top right bottom left // mnemonic to remeber positions Te-Rri-B-Le (terrible)
+padding: top, right, bottom, and left
+.yourClass {   padding-left: 50px; // or   padding-left: 1%; // to scale it in relation to its parent }
+&lt;h2 style=&quot;padding-top: 20px; padding-right: 20px; padding-bottom: 20px; padding-left: 20px&quot;&gt;London&lt;/h2&gt; 
+An element's padding area is the space between its content and its border. Note: Padding creates extra space within an element. In contrast, margin creates extra space around an element.

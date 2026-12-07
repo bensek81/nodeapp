@@ -1,0 +1,7 @@
+__code-examples__sql__change_column_name_in_sql__?
+-- Oracle, MySQL 8+ ALTER TABLE table_name RENAME COLUMN current_name TO new_name; -- MySQL &lt; 8: ALTER TABLE table_name CHANGE current_name new_name datatype(length); -- SQL Server: EXEC SP_RENAME 'table_name.current_name' , 'new_name', 'COLUMN'
+ALTER TABLE table_name RENAME COLUMN old_name TO new_name;
+ALTER TABLE table_name CHANGE COLUMN old_name TO new_name; 
+ALTER TABLE `Table Name` MODIFY COLUMN `Column Name` Datatype(Size);
+ALTER TABLE nom_table RENAME COLUMN colonne_ancien_nom TO colonne_nouveau_nom
+MySQL: ALTER TABLE Customer CHANGE Address Addr char(50);  Oracle: ALTER TABLE Customer RENAME COLUMN Address TO Addr;

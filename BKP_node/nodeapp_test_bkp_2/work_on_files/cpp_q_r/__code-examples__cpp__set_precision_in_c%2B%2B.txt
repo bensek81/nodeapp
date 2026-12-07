@@ -1,0 +1,5 @@
+__code-examples__cpp__set_precision_in_c%2B%2B__?
+#include&lt;iomanip&gt; #include &lt;iostream&gt; using namespace std;  int main() {    int num = 45;   cout &lt;&lt; &quot;it is: &quot; &lt;&lt; fixed &lt;&lt; setprecision(2) &lt;&lt; num &lt;&lt; &quot; the end&quot;&lt;&lt; endl;      return 0; } 
+int x = 109887; cout &lt;&lt; fixed &lt;&lt; setprecision(3) &lt;&lt; x;
+#include &lt;iomanip.h&gt; #include &lt;iomanip&gt; int main() {     double num1 = 3.12345678;     cout &lt;&lt; fixed &lt;&lt; showpoint;     cout &lt;&lt; setprecision(2);     cout &lt;&lt; num1 &lt;&lt; endl; } 
+#include&lt;iostream&gt; #include&lt;iomanip&gt; using namespace std; int main() {   int i = 18;   cout&lt;&lt;setw(10)i; }

@@ -1,0 +1,2 @@
+__code-examples__python__check_32_or_64_bit_python__?
+import sys sys.maxsize &gt; 2**32  # it should display True in case of 64bit and False in case of 32bit

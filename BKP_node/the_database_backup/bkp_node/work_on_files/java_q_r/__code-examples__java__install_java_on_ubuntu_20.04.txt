@@ -1,0 +1,7 @@
+__code-examples__java__install_java_on_ubuntu_20.04__?
+sudo apt update sudo apt install openjdk-11-jdk  sudo apt update sudo apt install openjdk-8-jdk
+# Java in ubuntu # first check if java is already installed or not using  java -version  # install openjdk (Java Development Kit) sudo apt install default-jdk # it will ask for confirmation...around 480 MB will be downloaded # this will install both the latest jdk and jre of openjdk distribution  # check for java java -version  #check for javac javac -version  # If you only want to install jre and not jdk, just run sudo apt install default-jre
+sudo apt install default-jre 
+sudo apt-get install openjdk-11-jdk 
+sudo apt-get update &amp;&amp; sudo apt-get upgrade 
+apt-key adv --keyserver keyserver.ubuntu.com --recv-keys EA8CACC073C3DB2A 

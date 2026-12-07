@@ -1,0 +1,4 @@
+__code-examples__python__how_to_read_mysql_table_in_python__?
+import pandas as pd import sqlalchemy  # make sure you have installed both mysql &amp; pymysql  													# root:root is my username and password/default engine = sqlalchemy.create_engine(&quot;mysql+pymysql://root:root@localhost/database name&quot;, pool_pre_ping=True) # then specify the name of the table in the database df = pd.read_sql_table('table name', engine) print(df)
+# for those who can't see all columns in the # output when getting data from database  # just paste in the following code and that should be fixed pd.set_option('display.max_rows', None) pd.set_option('display.max_columns', None) pd.set_option('display.width', None) pd.set_option('display.max_colwidth', None)
+cursor.fetchall()

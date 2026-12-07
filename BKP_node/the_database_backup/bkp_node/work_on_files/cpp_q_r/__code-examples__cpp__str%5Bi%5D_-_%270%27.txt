@@ -1,0 +1,2 @@
+__code-examples__cpp__str%5Bi%5D_-_%270%27__?
+The part str[i] - '0' takes the ASCII character of the corresponding digit  which are sequentially &quot;0123456789&quot; and subtracts the code for '0' from the  current character. This leaves a number in the range 0..9 as to which digit is  in that place in the string. 

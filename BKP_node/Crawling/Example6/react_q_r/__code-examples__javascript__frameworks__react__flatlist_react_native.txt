@@ -1,0 +1,159 @@
+__code-examples__javascript__frameworks__react__flatlist_react_native__?
+<FlatList 
+  data={[{name: 'a'}, {name: 'b'}]} 
+  renderItem={
+    ({item}) => <Text>{item.name}</Text>
+  } 
+  keyExtractor={(item, index) => index.toString()}
+/>
+__code-examples__javascript__frameworks__react__flatlist_react_native__?
+const [isFetching, setIsFetching] = useState(false);
+
+const fetchData = () => {
+  dispatch(getAllTopicAction(userParamData));
+  setIsFetching(false);
+};
+
+const onRefresh = () => {
+  setIsFetching(true);
+  fetchData();
+};
+
+<FlatList
+  data={topics}
+  keyExtractor={(item) => item.id.toString()}
+  renderItem={renderItem}
+  onRefresh={onRefresh}
+  refreshing={isFetching}
+  progressViewOffset={100}
+  ListEmptyComponent={<Empty message="No data found." />}
+/>;
+__code-examples__javascript__frameworks__react__flatlist_react_native__?
+import React from 'react';
+import { SafeAreaView, View, FlatList, StyleSheet, Text, StatusBar } from 'react-native';
+
+const DATA = [
+  {
+    id: 'bd7acbea-c1b1-46c2-aed5-3ad53abb28ba',
+    title: 'First Item',
+  },
+  {
+    id: '3ac68afc-c605-48d3-a4f8-fbd91aa97f63',
+    title: 'Second Item',
+  },
+  {
+    id: '58694a0f-3da1-471f-bd96-145571e29d72',
+    title: 'Third Item',
+  },
+];
+
+const Item = ({ title }) => (
+  <View style={styles.item}>
+    <Text style={styles.title}>{title}</Text>
+  </View>
+);
+
+const App = () => {
+  const renderItem = ({ item }) => (
+    <Item title={item.title} />
+  );
+
+  return (
+    <SafeAreaView style={styles.container}>
+      <FlatList
+        data={DATA}
+        renderItem={renderItem}
+        keyExtractor={item => item.id}
+      />
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    marginTop: StatusBar.currentHeight || 0,
+  },
+  item: {
+    backgroundColor: '#f9c2ff',
+    padding: 20,
+    marginVertical: 8,
+    marginHorizontal: 16,
+  },
+  title: {
+    fontSize: 32,
+  },
+});
+
+export default App;__code-examples__javascript__frameworks__react__flatlist_react_native__?
+export default function App() {
+  const [enteredGoal,setEnteredGoal] = useState('');
+  const [courseGoals, setCourseGoals] = useState([]);
+  const goalInputHandler = (enteredText) => {
+    setEnteredGoal(enteredText);
+  }
+  const addGoalHandler = () => {
+    setCourseGoals(currentGoals => 
+      [...currentGoals,enteredGoal]
+    )
+  }
+
+  return (
+    <View style={styles.screen}>
+      <View>
+        <View style={styles.otherview}>
+          <TextInput 
+          placeholder='A goal' 
+          style={styles.textinput} 
+          onChangeText={goalInputHandler} 
+          value={enteredGoal}/>
+          <Button title='Add' onPress={addGoalHandler}/>
+        </View>
+      </View>
+        <ScrollView>
+          {courseGoals.map((goal) => 
+            <View key={goal} style={styles.listItem}>
+              <Text>{goal}</Text>
+            </View>)
+          }
+        </ScrollView>
+	</View>__code-examples__javascript__frameworks__react__flatlist_react_native__?
+// In App.js in a new project
+
+import * as React from 'react';
+import { View, Text } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
+
+function HomeScreen() {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Home Screen</Text>
+    </View>
+  );
+}
+
+const Stack = createStackNavigator();
+
+function App() {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen name="Home" component={HomeScreen} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+export default App;__code-examples__javascript__frameworks__react__flatlist_react_native__?
+<FlatList
+        data={listing}
+        keyExtractor={(listing) => listing.id.toString()}
+        renderItem={({ item }) => (
+          <Card //function  using the data in the listing  
+            title={item.title}
+            subTitle={"₹" + item.price}
+            image={item.image}
+          />
+        )}
+      />

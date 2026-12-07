@@ -1,0 +1,3 @@
+__code-examples__python__python_get_domain_from_url__?
+from urllib.parse import urlparse  domain = urlparse('http://www.example.test/foo/bar').netloc print(domain) # --&gt; www.example.test
+from urllib.parse import urlparse domain = urlparse('https://supermavster.com').netloc

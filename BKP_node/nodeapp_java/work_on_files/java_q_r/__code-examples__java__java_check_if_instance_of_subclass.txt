@@ -1,0 +1,3 @@
+__code-examples__java__java_check_if_instance_of_subclass__?
+subclass instanceof superclass
+boolean is_subclass = Superclass.class.isAssignableFrom(Subclass.class); // example: // List.class.isAssignableFrom(LinkedList.class) is true // List.class.isAssignableFrom(HashMap.class) is false

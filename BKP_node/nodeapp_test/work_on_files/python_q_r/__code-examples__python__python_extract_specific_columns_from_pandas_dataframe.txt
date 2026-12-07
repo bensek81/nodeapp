@@ -1,0 +1,3 @@
+__code-examples__python__python_extract_specific_columns_from_pandas_dataframe__?
+# Basic syntax: new_dataframe = dataframe.filter(['col_name_1', 'col_name_2']) # Where the new_dataframe will only have the column names specified  # Note, use df.filter(['names', ... ], axis=0] to select rows 
+import pandas as pd  input_file = &quot;C:\\....\\consumer_complaints.csv&quot; dataset = pd.read_csv(input_file) df = pd.DataFrame(dataset) cols = [1,2,3,4] df = df[df.columns[cols]] 

@@ -1,0 +1,4 @@
+__code-examples__php__list_all_files_in_directory_php__?
+$path    = './'; $files = scandir($path); $files = array_diff(scandir($path), array('.', '..')); foreach($files as $file){   echo &quot;&lt;a href='$file'&gt;$file&lt;/a&gt;&quot;; }
+foreach(glob('includes/*.php') as $file) {     ... }
+scandir ( string $directory [, int $sorting_order = SCANDIR_SORT_ASCENDING [, resource $context ]] ) : array

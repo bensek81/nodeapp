@@ -1,0 +1,5 @@
+__code-examples__css__how_to_make_image_a_circle_css__?
+img{     clip-path: circle(); }
+img.rounded {   object-fit: cover;   border-radius: 50%;   height: 100px;   width: 100px; }
+img{ 	clip-path: circle(); }  or  img{ 	border-radius: 50%; }   
+&lt;div class=&quot;MagicScroll&quot; data-options=&quot;loop: rewind;&quot;&gt;&nbsp; &nbsp; &lt;img src=&quot;example1.jpg&quot; /&gt;&nbsp; &nbsp; &lt;img src=&quot;example2.jpg&quot; /&gt;&nbsp; &nbsp; ...&lt;/div&gt;

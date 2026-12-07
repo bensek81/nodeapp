@@ -1,0 +1,4 @@
+__code-examples__sql__delete_all_records_from_table_except_sql__?
+DELETE FROM table_name;
+delete from yourTableName where yourColumnName NOT IN(&lsquo;yourValue1&rsquo;,&lsquo;yourValue2&rsquo;,&lsquo;yourValue3&rsquo;,.........N);
+DELETE FROM my_table WHERE col1 &gt; 2; DELETE FROM my_table WHERE col1 IS NOT NULL;

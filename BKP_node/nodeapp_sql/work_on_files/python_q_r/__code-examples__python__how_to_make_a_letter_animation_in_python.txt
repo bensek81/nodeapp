@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_letter_animation_in_python__?
+import sys from time import sleep  def animate(text):   for letter in text:     print(letter, end=&quot;&quot;)     sys.stdout.flush()     sleep(0.05) # I use 0.05 but you can change it   animate(&quot;This will be animated&quot;)

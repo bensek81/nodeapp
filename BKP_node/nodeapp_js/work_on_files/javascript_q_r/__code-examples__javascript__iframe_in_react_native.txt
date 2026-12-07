@@ -1,0 +1,3 @@
+__code-examples__javascript__iframe_in_react_native__?
+import { WebView } from 'react-native-webview'; &lt;WebView    source={{html: '&lt;iframe width=&quot;100%&quot; height=&quot;50%&quot; src=&quot;https://www.youtube.com/embed/cqyziA30whE&quot; frameborder=&quot;0&quot; allow=&quot;autoplay; encrypted-media&quot; allowfullscreen&gt;&lt;/iframe&gt;'}}    style={{marginTop: 20}} /&gt; 
+import React from 'react'; import {View} from 'react-native'; import YoutubePlayer from 'react-native-youtube-iframe';  const App = () =&gt; {    return (     &lt;View&gt;       &lt;YoutubePlayer         height={300}         play={true}         videoId={'84WIaK3bl_s'}       /&gt;     &lt;/View&gt;   ); };

@@ -1,0 +1,4 @@
+__code-examples__python__get_hour_python__?
+import datetime now = datetime.datetime.now() print now.year, now.month, now.day, now.hour, now.minute, now.second # 2015 5 6 8 53 40
+import datetime date = '2021-05-21 11:22:03' datem = datetime.datetime.strptime(date, &quot;%Y-%m-%d %H:%M:%S&quot;) print(datem.day)        # 25 print(datem.month)      # 5 print(datem.year)       # 2021 print(datem.hour)       # 11 print(datem.minute)     # 22 print(datem.second)     # 3
+import datetime now = datetime.datetime.now() print(now.year, now.month, now.day, now.hour, now.minute, now.second)

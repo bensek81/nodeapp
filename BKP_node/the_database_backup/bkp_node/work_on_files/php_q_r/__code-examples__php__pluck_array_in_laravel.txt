@@ -1,0 +1,4 @@
+__code-examples__php__pluck_array_in_laravel__?
+$users = User::all()-&gt;pluck('field_name'); //for keys instead of [User::all()-&gt;pluck('id');] use $user_ids = User::all()-&gt;modelKeys();
+$name = DB::table('users')-&gt;where('name', 'John')-&gt;pluck('name');
+$users = Users::pluck('name','email'); dd($users);

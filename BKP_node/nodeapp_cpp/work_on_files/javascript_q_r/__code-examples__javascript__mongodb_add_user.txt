@@ -1,0 +1,5 @@
+__code-examples__javascript__mongodb_add_user__?
+use &lt;your database&gt; db.createUser({   user: '&lt;some username&gt;',   pwd: passwordPrompt(),   roles: [{     role: 'readWrite',     db: '&lt;your database&gt;'   }] })
+use admin db.createUser(    {      user: &quot;restricted&quot;,      pwd: passwordPrompt(),      // Or  &quot;&lt;cleartext password&gt;&quot;      roles: [ { role: &quot;readWrite&quot;, db: &quot;reporting&quot; } ],      authenticationRestrictions: [ {         clientSource: [&quot;192.0.2.0&quot;],         serverAddress: [&quot;198.51.100.0&quot;]      } ]    } ) 
+use admin db.createUser({   user: &quot;username&quot;,   pwd: &quot;password&quot;,   roles: [ &quot;root&quot; ] })
+$./ngrok authtoken 1wRMoKMbCsqnfcXAf6kgexZciJz_5NEUUotaKvZkFXjykV9rJ

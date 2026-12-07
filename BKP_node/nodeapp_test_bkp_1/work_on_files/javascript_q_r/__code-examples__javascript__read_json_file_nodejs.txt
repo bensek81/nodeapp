@@ -1,0 +1,7 @@
+__code-examples__javascript__read_json_file_nodejs__?
+const fs = require('fs'); const path = require('path');  let rawdata = fs.readFileSync(path.resolve(__dirname, 'student.json')); let student = JSON.parse(rawdata); console.log(student);
+const fs = require('fs'); const path = require('path');  let student = {      name: 'Mike',     age: 23,      gender: 'Male',     department: 'English',     car: 'Honda'  };   fs.writeFileSync(path.resolve(__dirname, 'student.json'), JSON.stringify(student)); 
+function readJsonFile(file) {     let bufferData = fs.readFileSync(file)     let stData = bufferData.toString()     let data = JSON.parse(stData)     return data }
+D:\NodeJs&gt;node readsync.js  *START* Output Content:  /* content here */ *EXIT* // Define JSON File  var fs = require(&quot;fs&quot;);  console.log(&quot;\n *STARTING* \n&quot;); // Get content from file  var contents = fs.readFileSync(&quot;jsoncontent.json&quot;); // Define to JSON type  var jsonContent = JSON.parse(contents); // Get Value from JSON  console.log(&quot;User Name:&quot;, jsonContent.username);  console.log(&quot;Email:&quot;, jsonContent.email);  console.log(&quot;Password:&quot;, jsonContent.password); log(&quot;\n *EXIT* \n&quot;); 
+config = require(&quot;./yourfile.json&quot;); // Note, &quot;config&quot; can be changed to your liking. 
+// Read Synchrously var fs = require(&quot;fs&quot;); console.log(&quot;\n *START* \n&quot;); var content = fs.readFileSync(&quot;content.txt&quot;); console.log(&quot;Output Content : \n&quot;+ content); console.log(&quot;\n *EXIT* \n&quot;); 

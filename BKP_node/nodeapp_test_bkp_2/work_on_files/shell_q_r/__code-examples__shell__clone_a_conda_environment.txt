@@ -1,0 +1,6 @@
+__code-examples__shell__clone_a_conda_environment__?
+conda create -n myenv python=3.6 
+conda create --clone &lt;env_name&gt; --name &lt;new_name&gt;
+conda env export &gt; environment_droplet.yml
+conda remove --name myenv --all 
+conda create --name myclone --clone myenv

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_take_user_input_in_joption_pane_jav__?
+import javax.swing.JOptionPane;  public class UserInput { public static void main (String[] args) { String userenters;  userenters= JOptionPane.showInputDialog (&quot;What is your name?&quot;);  System.out.println(&quot;You entered&quot; + userenters + &quot;.&quot;); }  } 

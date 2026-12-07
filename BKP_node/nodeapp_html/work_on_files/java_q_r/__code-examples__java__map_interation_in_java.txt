@@ -1,0 +1,4 @@
+__code-examples__java__map_interation_in_java__?
+Map map = new HashMap(); Iterator entries = map.entrySet().iterator(); while (entries.hasNext()) {     Map.Entry entry = (Map.Entry) entries.next();     Integer key = (Integer)entry.getKey();     Integer value = (Integer)entry.getValue();     System.out.println(&quot;Key = &quot; + key + &quot;, Value = &quot; + value); } 
+Map&lt;Integer, Integer&gt; map = new HashMap&lt;Integer, Integer&gt;();  // Iterating over keys only for (Integer key : map.keySet()) {     System.out.println(&quot;Key = &quot; + key); }  // Iterating over values only for (Integer value : map.values()) {     System.out.println(&quot;Value = &quot; + value); } 
+Map&lt;Integer, Integer&gt; map = new HashMap&lt;Integer, Integer&gt;(); for (Map.Entry&lt;Integer, Integer&gt; entry : map.entrySet()) {     System.out.println(&quot;Key = &quot; + entry.getKey() + &quot;, Value = &quot; + entry.getValue()); } 

@@ -1,0 +1,79 @@
+__code-examples__javascript__frameworks__react__use_effect_react__?
+  useEffect(() => {
+	
+  },[]);__code-examples__javascript__frameworks__react__use_effect_react__?
+  useEffect(() => {
+	//your code goes here
+    return () => {
+      //your cleanup code codes here
+    };
+  },[]);__code-examples__javascript__frameworks__react__use_effect_react__?
+function App() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    longResolve().then(() => {
+      alert(count);
+    });
+  }, []);
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          setCount(count + 1);
+        }}
+      >
+        Count: {count}
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__use_effect_react__?
+import React, { useState } from 'react';
+
+function Example() {
+  // Declare a new state variable, which we'll call "count"  
+  const [count, setCount] = useState(0);
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__use_effect_react__?
+import React, { useState, useEffect } from 'react';
+function Example() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {    document.title = `You clicked ${count} times`;  });
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__use_effect_react__?
+class Example extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      count: 0
+    };
+  }
+
+  componentDidMount() {    document.title = `You clicked ${this.state.count} times`;  }  componentDidUpdate() {    document.title = `You clicked ${this.state.count} times`;  }
+  render() {
+    return (
+      <div>
+        <p>You clicked {this.state.count} times</p>
+        <button onClick={() => this.setState({ count: this.state.count + 1 })}>
+          Click me
+        </button>
+      </div>
+    );
+  }
+}

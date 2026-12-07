@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__html_string_to_object_jquery__?
+var dom_nodes = $($.parseHTML('<div><input type="text" value="val" /></div>'));
+
+alert( dom_nodes.find('input').val() );

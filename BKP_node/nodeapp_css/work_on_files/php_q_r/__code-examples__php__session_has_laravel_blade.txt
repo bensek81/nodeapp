@@ -1,0 +1,4 @@
+__code-examples__php__session_has_laravel_blade__?
+{{ session()-&gt;get('name') }}
+@if(session()-&gt;has('qwick'))     @else      @endif
+@if(Session::has('error')) &lt;div class=&quot;alert alert-danger&quot;&gt;   {{ Session::get('error')}} &lt;/div&gt; @endif 

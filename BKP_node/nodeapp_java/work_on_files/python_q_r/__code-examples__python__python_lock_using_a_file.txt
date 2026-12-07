@@ -1,0 +1,2 @@
+__code-examples__python__python_lock_using_a_file__?
+from filelock import FileLock  with FileLock(&quot;myfile.txt.lock&quot;):     print(&quot;Lock acquired.&quot;)     with open(&quot;myfile.txt&quot;):         # work with the file as it is now locked 

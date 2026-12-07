@@ -1,0 +1,5 @@
+__code-examples__css__css_pointer_event__?
+pointer-events: none;
+pointer-events: auto; pointer-events: none; pointer-events: visiblePainted; /* SVG only */ pointer-events: visibleFill;    /* SVG only */ pointer-events: visibleStroke;  /* SVG only */ pointer-events: visible;        /* SVG only */ pointer-events: painted;        /* SVG only */ pointer-events: fill;           /* SVG only */ pointer-events: stroke;         /* SVG only */ pointer-events: all;            /* SVG only */  /* Global */ pointer-events: inherit; pointer-events: initial; pointer-events: unset; 
+cursor: pointer; /* Mouse image is a hand */
+body {   	/*(Cursor image must be 32*32 pixles)*/ 	cursor: url(CURSOR_URL), auto; }

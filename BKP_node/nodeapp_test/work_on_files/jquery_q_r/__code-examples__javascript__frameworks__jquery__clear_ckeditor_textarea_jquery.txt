@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__jquery__clear_ckeditor_textarea_jquery__?
+function CKupdate(){
+    for ( instance in CKEDITOR.instances ){
+        CKEDITOR.instances[instance].updateElement();
+        CKEDITOR.instances[instance].setData('');
+    }
+}
+
+$(document).ready(function(){   
+    CKEDITOR.replace( 'comment-textarea' );
+
+    var options = {
+        success: function (html) {
+            $('#comments').append(html);
+        },
+        clearForm: true 
+    };
+
+    $('#formcomments').submit(function() {
+        CKupdate();
+    });
+    $('#formcomments').ajaxForm(options);
+}); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_add_active_class__?
+/*   CSS:   .active{     color: red;     font-weight: bold;   } */ /* Before Execution*/ &lt;a href=&quot;google.com&quot; class=&quot;my-link&quot;&gt;Google&lt;/a&gt; $(&quot;.my-link&quot;).click(function() {   $(this).addClass(&quot;active&quot;); }) ______________________________________________ /* After Execution*/ &lt;a href=&quot;google.com&quot; class=&quot;my-link active&quot;&gt;Google&lt;/a&gt; 

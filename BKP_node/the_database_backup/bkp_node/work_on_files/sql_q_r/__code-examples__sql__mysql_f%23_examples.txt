@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_f%23_examples__?
+let connectionStr = &quot;Data Source=localhost; Port=3306; User ID=root; Password=q1w2e3;&quot; let connection : IDbConnection = upcast new MySql.Data.MySqlClient.MySqlConnection(connectionStr) 

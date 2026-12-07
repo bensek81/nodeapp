@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_module_that_generates_a_random_letter_in_python__?
+# -random letter generator- import string var1 = string.ascii_letters  import random var2 = random.choice(string.ascii_letters) print(var2)

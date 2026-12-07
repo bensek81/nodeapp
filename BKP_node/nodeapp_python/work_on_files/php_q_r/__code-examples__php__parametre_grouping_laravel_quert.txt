@@ -1,0 +1,2 @@
+__code-examples__php__parametre_grouping_laravel_quert__?
+DB::table('users')             -&gt;where('name', '=', 'John')             -&gt;where(function ($query) {                 $query-&gt;where('votes', '&gt;', 100)                       -&gt;orWhere('title', '=', 'Admin');             })             -&gt;get();

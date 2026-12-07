@@ -1,0 +1,2 @@
+__code-examples__javascript__pyspark_dataframe_json_string__?
+newJson = '{&quot;Name&quot;:&quot;something&quot;,&quot;Url&quot;:&quot;https://stackoverflow.com&quot;,&quot;Author&quot;:&quot;jangcy&quot;,&quot;BlogEntries&quot;:100,&quot;Caller&quot;:&quot;jangcy&quot;}' df = spark.read.json(sc.parallelize([newJson])) df.show(truncate=False)

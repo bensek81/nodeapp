@@ -1,0 +1,4 @@
+__code-examples__shell__linux_create_virtualenv__?
+# Install virtualenv using pip3 sudo pip3 install virtualenv  # Create virtualenv virtualenv venv virtualenv -p python3 venv # To create virtualenv with python3 for example virtualenv -p /usr/bin/python2.7 # To create virtualenv with Python interpreter of your choice  # Activate virtualenv source venv/bin/activate  # Desactivate venv deactivate
+python3 -m venv env python -m virtualenv env #py2  source env/bin/activate  #all this is on same directory 
+# If any of the other dont work try &lt;env name&gt;\bin\activate

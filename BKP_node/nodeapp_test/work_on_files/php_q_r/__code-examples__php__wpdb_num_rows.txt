@@ -1,0 +1,2 @@
+__code-examples__php__wpdb_num_rows__?
+global $wpdb; $wpdb-&gt;get_results(&quot;                     SELECT * FROM &quot; . $wpdb-&gt;prefix . &quot;product_order                          WHERE                          rel = '&quot; . $post[&quot;id&quot;] . &quot;' AND                          `range` = '&quot; . $range . &quot;' AND                          category = '&quot; . $range . &quot;'                 &quot;);   echo $wpdb-&gt;num_rows; 

@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_add_leading_zeros__?
+SELECT lpad(42::text, 4, '0')

@@ -1,0 +1,7 @@
+__code-examples__css__remove_duplicate_array_es6__?
+const names = ['John', 'Paul', 'George', 'Ringo', 'John'];  let unique = [...new Set(names)]; console.log(unique); // 'John', 'Paul', 'George', 'Ringo'
+const names = ['John', 'Paul', 'George', 'Ringo', 'John'];  function removeDups(names) {   let unique = {};   names.forEach(function(i) {     if(!unique[i]) {       unique[i] = true;     }   });   return Object.keys(unique); }  removeDups(names); // // 'John', 'Paul', 'George', 'Ringo'
+let a = [10,20,30,10,30]; let b = a.filter((item,index) =&gt; a.indexOf(item) === index); console.log(b); 
+// Using the Set constructor and the spread syntax:  arrayWithOnlyUniques = [...new Set(arrayWithDuplicates)]
+let a = [10,20,30,10,30]; let b = [... new Set(a)]; console.log(b);
+let a = [10,20,30,50,30]; let b = a.reduce((unique,item) =&gt; unique.includes(item) ? unique: [... unique, item] ,[]);  console.log(b);

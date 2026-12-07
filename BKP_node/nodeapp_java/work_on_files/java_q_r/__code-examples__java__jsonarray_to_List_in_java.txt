@@ -1,0 +1,4 @@
+__code-examples__java__jsonarray_to_List_in_java__?
+JSONArray data = new JSONArray(); //create data from this -&gt; [{&quot;thumb_url&quot;:&quot;tb-1370913834.jpg&quot;,&quot;event_id&quot;:...}]  List&lt;JSONObject&gt; list = data.stream().map(o -&gt; (JSONObject) o).collect(Collectors.toList()); 
+List&lt;Employee&gt; list = mapper.readValue(jsonString, TypeFactory.defaultInstance().constructCollectionType(List.class,      Employee.class)); 
+// Top of file import java.lang.reflect.Type;  // ...  private void parseJSON() {     Gson gson = new Gson();     Type type = new TypeToken&lt;List&lt;ContactModel&gt;&gt;(){}.getType();     List&lt;ContactModel&gt; contactList = gson.fromJson(jsonString, type);     for (ContactModel contact : contactList){         Log.i(&quot;Contact Details&quot;, contact.id + &quot;-&quot; + contact.name + &quot;-&quot; + contact.email);     } }

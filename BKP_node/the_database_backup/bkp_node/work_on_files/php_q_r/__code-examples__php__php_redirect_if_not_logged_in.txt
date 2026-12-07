@@ -1,0 +1,2 @@
+__code-examples__php__php_redirect_if_not_logged_in__?
+if(!isset($_SESSION['login'])){ //if login in session is not set     header(&quot;Location: http://www.example.com/login.php&quot;); }

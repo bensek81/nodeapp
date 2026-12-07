@@ -1,0 +1,3 @@
+__code-examples__php__invalid_argument_supplied_for_foreach%28%29__?
+&lt;?php if (is_array($array) || is_object($array)) {     foreach ($array as $row)     {         ...     } } ?&gt;
+$array = ['dog', 'cat', 'lion'];  if (!empty($array) &amp;&amp; isset($array) &amp;&amp; is_array($array) {     //loop     foreach ($array as $values) {         echo $values;      } } 

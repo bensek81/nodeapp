@@ -1,0 +1,4 @@
+__code-examples__html__change_inner_html_in_jquery__?
+$(&quot;#myID&quot;).html(&quot;&lt;div&gt;New inner html&lt;/div&gt;&quot;); //replace element innerHTML in jQuery
+$(&quot;#element&quot;).html(&quot;Hello World&quot;);
+var itemtoReplaceContentOf = $('#regTitle'); itemtoReplaceContentOf.html(''); newcontent.appendTo(itemtoReplaceContentOf);

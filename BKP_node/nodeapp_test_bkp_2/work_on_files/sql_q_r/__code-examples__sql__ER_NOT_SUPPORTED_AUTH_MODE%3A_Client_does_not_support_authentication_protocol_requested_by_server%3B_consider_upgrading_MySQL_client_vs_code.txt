@@ -1,0 +1,5 @@
+__code-examples__sql__ER_NOT_SUPPORTED_AUTH_MODE%3A_Client_does_not_support_authentication_protocol_requested_by_server%3B_consider_upgrading_MySQL_client_vs_code__?
+npm install mysql2 
+A possible workaround is to alter the type of user account to use the old authentication plugin:  ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'MyNewPass';  Or create a different one that uses that same plugin:  CREATE USER 'foo'@'localhost' IDENTIFIED WITH mysql_native_password BY 'bar';
+const mysql = require(&quot;mysql2&quot;) 
+import mysql from &quot;mysql2&quot;; 

@@ -1,0 +1,6 @@
+__code-examples__java__how_to_get_int_from_string_java__?
+	String number = &quot;10&quot;; 	int result = Integer.parseInt(number);			 	System.out.println(result); Copy
+Integer.parseInt(str);
+// You will receive an error if there are non-numeric characters in the String. String num = &quot;5&quot;; int i = Integer.parseInt(num);
+public class JavaStringToIntExample {   public static void main (String[] args)   {     // String s = &quot;fred&quot;;  // use this if you want to test the exception below     String s = &quot;100&quot;;       try     {       // the String to int conversion happens here       int i = Integer.parseInt(s.trim());         // print out the value after the conversion       System.out.println(&quot;int i = &quot; + i);     }     catch (NumberFormatException nfe)     {       System.out.println(&quot;NumberFormatException: &quot; + nfe.getMessage());     }   } }
+String.valueOf(i)

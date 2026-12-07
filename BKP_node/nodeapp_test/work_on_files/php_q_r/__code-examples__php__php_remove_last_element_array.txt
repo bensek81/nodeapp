@@ -1,0 +1,3 @@
+__code-examples__php__php_remove_last_element_array__?
+$stack = array(&quot;yellow&quot;, &quot;red&quot;, &quot;green&quot;, &quot;orange&quot;, &quot;purple&quot;);   // delete the last element of an array $removed = array_pop($stack); print_r($stack);
+if(empty($transport[count($transport)-1])) {     unset($transport[count($transport)-1]); }

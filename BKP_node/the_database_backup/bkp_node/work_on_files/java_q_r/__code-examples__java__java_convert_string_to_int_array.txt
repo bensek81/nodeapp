@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_string_to_int_array__?
+import java.util.Arrays; public class StringToIntegerArray {    public static void main(String args[]) {       String [] str = {&quot;123&quot;, &quot;345&quot;, &quot;437&quot;, &quot;894&quot;};       int size = str.length;       int [] arr = new int [size];       for(int i=0; i&lt;size; i++) {          arr[i] = Integer.parseInt(str[i]);       }       System.out.println(Arrays.toString(arr));    } }

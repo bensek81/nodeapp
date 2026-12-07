@@ -1,0 +1,2 @@
+__code-examples__cpp__nested_anonymous_namespace__?
+#include &lt;iostream&gt;  using namespace std;  namespace{ int x; namespace one{     int x= 250; void display(){ cout &lt;&lt; x &lt;&lt; endl; } }  }  int main() {  x = 100;  cout &lt;&lt; x &lt;&lt;endl;  one :: display();     return 0; }   

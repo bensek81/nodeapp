@@ -1,0 +1,2 @@
+__code-examples__javascript__discord_bot_javascript_make_online__?
+// require the discord.js module const Discord = require('discord.js');  // create a new Discord client const client = new Discord.Client();  // when the client is ready, run this code // this event will only trigger one time after logging in client.once('ready', () =&gt; { 	console.log('Ready!'); });  // login to Discord with your app's token client.login('your-token-goes-here');

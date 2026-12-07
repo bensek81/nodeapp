@@ -1,0 +1,7 @@
+__code-examples__php__session_laravel__?
+/**   * Static method  */ Session::put('key', $value);	// Set session variable Session::get('key')				// Get session variable  /**  * Instance method  */ session(['key' =&gt; $value]);		// Set session variable session('key');					// Get session variable
+use Illuminate\Support\Facades\Session;  Session::flash('message','This is a message!');   then in your view::  @if(Session::has('message'))  &lt;p class=&quot;alert {{ Session::get('alert-class', 'alert-info') }}&quot;&gt;{{Session::get('message') }}&lt;/p&gt;  @endif
+Session::put('key', 'value');  session(['key' =&gt; 'value']);
+$data = $request-&gt;session()-&gt;all();
+Session::put('variableName', $value);
+session(['name' =&gt; 'data']);

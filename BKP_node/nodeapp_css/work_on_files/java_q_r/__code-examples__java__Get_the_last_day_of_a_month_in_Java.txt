@@ -1,0 +1,2 @@
+__code-examples__java__Get_the_last_day_of_a_month_in_Java__?
+LocalDate now = LocalDate.now();  LocalDate lastDay = now.with(TemporalAdjusters.lastDayOfMonth());

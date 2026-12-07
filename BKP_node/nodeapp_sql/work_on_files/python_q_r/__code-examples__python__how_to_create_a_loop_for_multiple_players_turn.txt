@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_a_loop_for_multiple_players_turn__?
+num = 0 num_of_plyrs = 4 count = 0 stop = False  while not stop:     if count == 4:         stop = True     if num != num_of_plyrs:         num += 1         count += 1         print(&quot;It's Player {0}'s&quot;.format(num))     elif num == num_of_plyrs:         num = 0

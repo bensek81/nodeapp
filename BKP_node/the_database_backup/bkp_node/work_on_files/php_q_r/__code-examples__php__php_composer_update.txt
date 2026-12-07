@@ -1,0 +1,6 @@
+__code-examples__php__php_composer_update__?
+composer self-update 
+php composer.phar update
+php7.3 -f /usr/local/bin/composer update
+ To update composer command just find location of composer.phar and update as:  where composer 	#Retrieves you location of your composer.phar  cd path_to_composer.phar #Move to directory with composer.phar  php composer.phar self-update	#Update your composer
+composer require name-of-package

@@ -1,0 +1,7 @@
+__code-examples__html__join_array_javascript__?
+var colors = [&quot;red&quot;, &quot;blue&quot;, &quot;green&quot;];  var colorsCSV = colors.join(&quot;,&quot;); //&quot;red,blue,green&quot;
+var array = [&quot;Joe&quot;, &quot;Kevin&quot;, &quot;Peter&quot;]; array.join(); // &quot;Joe,Kevin,Peter&quot; array.join(&quot;-&quot;); // &quot;Joe-Kevin-Peter&quot; array.join(&quot;&quot;); // &quot;JoeKevinPeter&quot; array.join(&quot;. &quot;); // &quot;Joe. Kevin. Peter&quot;
+const elements = ['Sun', 'Earth', 'Moon'];  console.log(elements.join()); // output: &quot;Sun,Earth,Moon&quot;  console.log(elements.join('')); // output: &quot;SunEarthMoon&quot;  console.log(elements.join('-')); // output: &quot;Sun-Earth-Moon&quot;
+//turns array to string  const elements = ['Fire', 'Air', 'Water'];  console.log(elements.join()); // expected output: &quot;Fire,Air,Water&quot;  console.log(elements.join('')); // expected output: &quot;FireAirWater&quot;  console.log(elements.join('-')); // expected output: &quot;Fire-Air-Water&quot; 
+const cities = ['London', 'Paris', 'Tokyo']; const joinedCities = cities.join('-');  console.log(joinedCities); // London-Paris-Tokyo 
+&lt;html&gt;   &lt;select multiple class=&quot;select-colors&quot;&gt;     &lt;option&gt;blue&lt;/option&gt;     &lt;option&gt;green&lt;/option&gt;   &lt;/select&gt; &lt;/html&gt;    &lt;script&gt;   var myColorSelect = $(&quot;.select-colors&quot;).val().join();     console.log(myColorSelect); &lt;/script&gt;  

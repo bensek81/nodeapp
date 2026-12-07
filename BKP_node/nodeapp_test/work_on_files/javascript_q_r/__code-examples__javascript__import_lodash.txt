@@ -1,0 +1,2 @@
+__code-examples__javascript__import_lodash__?
+// import entire library import _ from &quot;lodash&quot; const nums = [1, 2, 2, 3, 1, 4] let res = _.uniq(nums)  // import methods by name // Still loads entire lodash library!! import { uniq } from &quot;lodash&quot; const nums = [1, 2, 2, 3, 1, 4] let res = uniq(nums) // better readability  // import only what you need import uniq from &quot;loadash/uniq&quot; const nums = [1, 2, 2, 3, 1, 4] let res = uniq(nums) 

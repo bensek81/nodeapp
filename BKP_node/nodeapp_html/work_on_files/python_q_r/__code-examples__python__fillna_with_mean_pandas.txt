@@ -1,0 +1,7 @@
+__code-examples__python__fillna_with_mean_pandas__?
+df.fillna(df.mean(), inplace=True)
+sub2['income'].fillna((sub2['income'].mean()), inplace=True)
+df['column'] = df['column'].fillna(0)
+# importing pandas module import pandas as pd&nbsp;&nbsp; # making data frame from csv file nba = pd.read_csv(&quot;nba.csv&quot;) &nbsp;&nbsp; # replacing na values in college with No college nba[&quot;College&quot;].fillna(&quot;No College&quot;, inplace = True) # OR nba.College.fillna(&quot;No College&quot;, inplace = True) &nbsp;&nbsp; print(nba)
+df.fillna(df.mean())
+df[&quot;newColumName&quot;] = df[&quot;originalColumnName&quot;].fillna(df[&quot;originalColumnName&quot;].mean())

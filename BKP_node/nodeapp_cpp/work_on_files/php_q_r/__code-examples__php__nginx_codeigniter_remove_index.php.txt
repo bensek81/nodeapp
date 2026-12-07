@@ -1,0 +1,5 @@
+__code-examples__php__nginx_codeigniter_remove_index.php__?
+&lt;?php  #By default, the index.php file will be included in your URLs:    # Create a .htaccess file in your root folder and paste the below code  RewriteEngine On RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule ^(.*)$ index.php/$1 [L] ?&gt;
+RewriteEngine on RewriteCond $1 !^(index\.php|resources|robots\.txt) RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule ^(.*)$ index.php/$1 [L,QSA] 
+# Only for Nginx server location / {     try_files $uri $uri/ /index.php$is_args$args; }
+//find the below code    $config['index_page'] = &quot;index.php&quot;  //replace with the below code $config['index_page'] = &quot;&quot; 

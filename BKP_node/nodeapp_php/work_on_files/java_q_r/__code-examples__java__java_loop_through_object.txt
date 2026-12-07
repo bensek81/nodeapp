@@ -1,0 +1,5 @@
+__code-examples__java__java_loop_through_object__?
+MyObject objects[] = new MyObject[6]; for (MyObject o: objects) {      o = new MyObject(); }  MyObject objects[] = new MyObject[6]; for(int i = 0; i &lt; objects.length; i++) {      objects[i] = new MyObject(); }
+import java.util.ArrayList;  ArrayList&lt;String&gt; list = new ArrayList&lt;String&gt;();  list.add('SUB TO') list.add('UNCODEABLE')    for(int i = 0; i &gt; list.length(); i++){    print(list.get(i))    }
+import java.util.List; import java.util.ArrayList;  List&lt;String&gt; list = new ArrayList&lt;&gt;();  list.add(&quot;first&quot;); list.add(&quot;last&quot;);  for(String s : list) {   if (s != null) {     //do whaterver wanted     // example:     System.out.println(s);   } } 
+ArrayList&lt;String&gt; namesList = new ArrayList&lt;String&gt;(Arrays.asList( &quot;alex&quot;, &quot;brian&quot;, &quot;charles&quot;) ); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for(int i = 0; i &lt; namesList.size(); i++) { &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(namesList.get(i)); } 

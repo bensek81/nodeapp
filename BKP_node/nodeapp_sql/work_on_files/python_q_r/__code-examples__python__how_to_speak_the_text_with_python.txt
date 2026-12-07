@@ -1,0 +1,2 @@
+__code-examples__python__how_to_speak_the_text_with_python__?
+#pip install pyttsx3 in the prompt import pyttsx3 def speak(text):   if text == None and text == &quot;&quot;:     return &quot;The argument text is None or empty&quot;   speaking = pyttsx3.speak(text)   return speaking

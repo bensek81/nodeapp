@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_add_days_to_date__?
+UPDATE classes  SET `date` = DATE_ADD(`date`, INTERVAL 2 DAY) WHERE id = 161
+UPDATE classes  SET `date` = DATE_ADD(`date` , INTERVAL 2 DAY) WHERE `id` = 161;

@@ -1,0 +1,2 @@
+__code-examples__javascript__minus_month_javascript_date__?
+var d = new Date(&quot;January 14, 2012&quot;); console.log(d.toLocaleDateString()); d.setMonth(d.getMonth() - 3); console.log(d.toLocaleDateString());

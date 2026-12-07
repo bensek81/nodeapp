@@ -1,0 +1,2 @@
+__code-examples__sql__psql_get_sequences__?
+# Get all sequences SELECT c.relname FROM pg_class c WHERE c.relkind = 'S';  # Get last value of a sequence SELECT last_value FROM test_id_seq;

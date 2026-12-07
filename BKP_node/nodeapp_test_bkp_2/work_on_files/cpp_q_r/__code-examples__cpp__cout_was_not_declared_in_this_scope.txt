@@ -1,0 +1,3 @@
+__code-examples__cpp__cout_was_not_declared_in_this_scope__?
+#include &lt;iostream&gt; using namespace std;  adding above two lines before main will help you  NOTE: note: suggested alternative: In file included from class.cpp:1:0: /usr/include/c++/7/iostream:61:18: note:   &lsquo;std::cout&rsquo;    extern ostream cout;  /// Linked to standard output                   ^~~~ 
+#include&lt;iostream&gt; using namespace std; //use this int main(){     char t = 'f';     char *t1;     char **t2;     cout&lt;&lt;t;             return 0; }

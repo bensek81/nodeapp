@@ -1,0 +1,4 @@
+__code-examples__java__java_tomorrow_date__?
+LocalDate today = LocalDate.now(); LocalDate tomorrow = today.plusDays(1);  // In string format LocalDate today = LocalDate.now(); String tomorrow = (today.plusDays(1)).format(DateTimeFormatter.ISO_DATE);
+Date dt = new Date(); DateTime dtOrg = new DateTime(dt); DateTime dtPlusOne = dtOrg.plusDays(1);
+LocalDate tomorrow = today.plusDays(1);

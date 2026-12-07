@@ -1,0 +1,2 @@
+__code-examples__php__wp_query_get_by_taxonomy__?
+$the_query = new WP_Query( array(     'post_type' =&gt; 'Adverts',     'tax_query' =&gt; array(         array (             'taxonomy' =&gt; 'advert_tag',             'field' =&gt; 'slug',             'terms' =&gt; 'politics',         )     ), ) );    // The Loop     if ( $the_query-&gt;have_posts() ) {         while ( $the_query-&gt;have_posts() ) {           $the_query-&gt;the_post();           the_title(); //show post title          }     }

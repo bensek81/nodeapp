@@ -1,0 +1,2 @@
+__code-examples__html__put_divs_in_rows_and_colums__?
+//html  &lt;div class=&quot;Row&quot;&gt;     &lt;div class=&quot;Column&quot;&gt;C1&lt;/div&gt;     &lt;div class=&quot;Column&quot;&gt;C2&lt;/div&gt;     &lt;div class=&quot;Column&quot;&gt;C3&lt;/div&gt; &lt;/div&gt;  //css  .Row {     display: table;     width: 100%; /*Optional*/     table-layout: fixed; /*Optional*/     border-spacing: 10px; /*Optional*/ } .Column {     display: table-cell;     background-color: red; /*Optional*/ }

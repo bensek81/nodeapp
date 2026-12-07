@@ -1,0 +1,3 @@
+__code-examples__javascript__opal_find_element__?
+el = Element.find('.class')
+el = Element.new(:div) el.id = &quot;title&quot; p el# =&gt; #&lt;Element [&lt;div id=&quot;title&quot;&gt;]&gt;

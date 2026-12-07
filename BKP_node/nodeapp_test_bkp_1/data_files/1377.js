@@ -1,0 +1,32 @@
+1377
+
+Fri Oct 15 2021 11:22:14 GMT+0100 (GMT+01:00)
+
+ python demo json from python all in one
+
+import json
+
+x = {
+    "name": "John",
+    "age": 30,
+    "married": True,
+    "divorced": False,
+    "children": ("Ann", "Billy"),
+    "pets": None,
+    "cars": [{
+            "model": "BMW 230",
+            "mpg": 27.5
+        },
+        {
+            "model": "Ford Edge",
+            "mpg": 24.1
+        }
+    ]
+}
+
+# convert into JSON:
+    y = json.dumps(x)
+
+# the result is a JSON string:
+    print(y)
+

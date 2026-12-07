@@ -1,0 +1,2 @@
+__code-examples__cpp__Given_the_following_declarations_below._Write_a_loop_to_read_a_list_of_numbers_from_the_keyboard_terminated_by_-999_and_store_the_even_numbers_%28skip_over_the_odd_numbers%29_in_the_vector_v.__?
+cin &gt;&gt; x;  while (x != -999) {       if (x % 2 == 0)        {            v.push_back(x);       }      cin &gt;&gt; x;  }

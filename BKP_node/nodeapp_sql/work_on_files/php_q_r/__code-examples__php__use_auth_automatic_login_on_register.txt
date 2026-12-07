@@ -1,0 +1,2 @@
+__code-examples__php__use_auth_automatic_login_on_register__?
+// do not forget validation! $this-&gt;validate($request, [             'name' =&gt; 'required|max:255',             'email' =&gt; 'required|email|max:255|unique:users',             'password' =&gt; 'required|confirmed|min:6',         ]);  $data = $request-&gt;all();  $user = User::create([             'name' =&gt; $data['name'],             'email' =&gt; $data['email'],             'password' =&gt; bcrypt($data['password']),         ]); Auth::login($user);

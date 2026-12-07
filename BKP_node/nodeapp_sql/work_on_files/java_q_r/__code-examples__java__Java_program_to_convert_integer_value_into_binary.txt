@@ -1,0 +1,6 @@
+__code-examples__java__Java_program_to_convert_integer_value_into_binary__?
+int n = 1000; String s = Integer.toBinaryString(n);
+import java.util.*; import java.util.Scanner; public class IntegerToBinary {    public static void main(String[] args)    {       int num;       String str = &quot;&quot;;       Scanner sc = new Scanner(System.in);       System.out.println(&quot;Please enter the a number : &quot;);       num = sc.nextInt();       // convert int to binary java       while(num &gt; 0)       {          int y = num % 2;          str = y + str;          num = num / 2;       }       System.out.println(&quot;The binary conversion is : &quot; + str);       sc.close();    } }
+public static String makeBinaryString(int n) { 	StringBuilder sb = new StringBuilder(); 	while (n &gt; 0) {     sb.append(n % 2); 		n /= 2; 	}   	sb.reverse();  	   	return sb.toString(); }
+Integer.toString(100,8) // prints 144 --octal representation  Integer.toString(100,2) // prints 1100100 --binary representation  Integer.toString(100,16) //prints 64 --Hex representation
+Integer.toBinaryString(int i)

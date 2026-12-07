@@ -1,0 +1,5 @@
+__code-examples__php__laravel_8_foreign_key_migration__?
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); }); OR Schema::table('posts', function (Blueprint $table) {     $table-&gt;foreignId('user_id')-&gt;constrained(); });
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });
+use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;  Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });

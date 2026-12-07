@@ -1,0 +1,2 @@
+__code-examples__java__base64.decode_android__?
+// Sending side byte[] data = text.getBytes(&quot;UTF-8&quot;); String base64 = Base64.encodeToString(data, Base64.DEFAULT);  // Receiving side byte[] data = Base64.decode(base64, Base64.DEFAULT); String text = new String(data, &quot;UTF-8&quot;);

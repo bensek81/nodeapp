@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_last_path_from_url_in_javascript__?
+const lastSegmentOfUrl = this.href.substring(this.href.lastIndexOf('/') + 1);

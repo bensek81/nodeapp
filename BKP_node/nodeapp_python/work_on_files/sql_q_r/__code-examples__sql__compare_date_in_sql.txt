@@ -1,0 +1,2 @@
+__code-examples__sql__compare_date_in_sql__?
+WHERE DATEDIFF(my_date,'2008-11-20') &gt;=0; WHERE my_date &gt;= '2008-11-20'; WHERE to_date(my_date, 'YYYY-MM-DD') &gt;= '2008-11-20'; WHERE to_date(my_date, 'YYYY-MM-DD') &gt;= to_date('2008-11-20', 'YYYY-MM-DD');

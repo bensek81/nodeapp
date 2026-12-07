@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__get_url_query_in_react__?
+new URLSearchParams(location.search).get("your_query_param_key")
+______________________________________
+
+    if(location && location?.search?.includes("registration_token")){
+      const emailValue = new URLSearchParams(location.search).get("email")
+      const regTokenValue = new URLSearchParams(location.search).get("registration_token")
+
+      setValue("email", emailValue) 
+      setValue("registration_token", regTokenValue) 
+      console.log(regTokenValue, emailValue);
+    }__code-examples__javascript__frameworks__react__get_url_query_in_react__?
+const getQueryParams = () => window.location.search.replace('?', '').split('&').reduce((r,e) => (r[e.split('=')[0]] = decodeURIComponent(e.split('=')[1]), r), {});

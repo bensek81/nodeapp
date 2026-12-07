@@ -1,0 +1,5 @@
+__code-examples__php__wordpress_get_theme_uri__?
+// Get template directory example: &lt;img src=&quot;&lt;?php echo get_template_directory_uri(); ?&gt;/images/logo.png&quot; /&gt;  // If you use child theme you will have to use another function: &lt;img src=&quot;&lt;?php echo get_stylesheet_directory_uri(); ?&gt;/images/logo.png&quot; /&gt;   
+include( get_template_directory_uri() . '/includes/my_file.php' );
+&lt;?php echo get_template_directory_uri(); ?&gt;/images/logo.png&quot;&gt;
+add_action('wp_enqueue_scripts', 'wpdocs_scripts_method'); &nbsp; /* &nbsp;* Enqueue a script with the correct path. &nbsp;*/ function wpdocs_scripts_method() { &nbsp;&nbsp;&nbsp;&nbsp;wp_enqueue_script( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'custom_script', &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;get_template_directory_uri() . '/js/custom_script.js', &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;array('jquery') &nbsp;&nbsp;&nbsp;&nbsp;); } 

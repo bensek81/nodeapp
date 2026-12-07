@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_clear_radio_field_in_jquery__?
+$('input[name="correctAnswer"]').prop('checked', false);__code-examples__javascript__frameworks__jquery__how_to_clear_radio_field_in_jquery__?
+$("[name=color]").removeAttr("checked");
+or
+var presetValue = "black";
+$("[name=color]").filter("[value='"+presetValue+"']").prop("checked",true);

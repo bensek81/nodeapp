@@ -1,0 +1,4 @@
+__code-examples__cpp__check_uppercase_c%2B%2B__?
+#include &lt;algorithm&gt;  any_of(str.begin(), str.end(), isupper)
+char character = 'A'; //0100 0001 if((character &amp; 0x20) == 0) { 	//is uppercase }
+if (isupper(str[i])) { 	// str[i] is uppercase }

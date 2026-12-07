@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_add_contenteditable%3D%22true%22__?
+$( &quot;#mylabel&quot; ).click(function() {     var value = $('#editablediv').attr('contenteditable');      if (value == 'false') {         $('#editablediv').attr('contenteditable','true');     }     else {         $('#editablediv').attr('contenteditable','false');     } });

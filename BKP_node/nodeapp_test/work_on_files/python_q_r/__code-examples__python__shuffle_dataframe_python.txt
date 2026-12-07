@@ -1,0 +1,4 @@
+__code-examples__python__shuffle_dataframe_python__?
+df = df.sample(frac=1).reset_index(drop=True)
+df = df.sample(frac=1).reset_index(drop=True) #Use if you want to reset index order  df.sample(frac=1) # Use for no reset in index order 
+&nbsp;&nbsp;shuffled_train_df&nbsp;=&nbsp;train_df.reindex(np.random.permutation(train_df.index))

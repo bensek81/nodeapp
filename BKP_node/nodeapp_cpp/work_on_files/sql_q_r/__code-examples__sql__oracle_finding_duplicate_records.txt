@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_finding_duplicate_records__?
+SELECT column_name, COUNT(column_name) FROM table_name GROUP BY column_name HAVING COUNT(column_name) &gt; 1;

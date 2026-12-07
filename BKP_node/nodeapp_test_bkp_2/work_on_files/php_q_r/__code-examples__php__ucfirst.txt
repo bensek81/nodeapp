@@ -1,0 +1,3 @@
+__code-examples__php__ucfirst__?
+ &lt;?php $foo&nbsp;=&nbsp;'hello&nbsp;world!'; $foo&nbsp;=&nbsp;ucfirst($foo);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Hello&nbsp;world!  $bar&nbsp;=&nbsp;'HELLO&nbsp;WORLD!'; $bar&nbsp;=&nbsp;ucfirst($bar);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;HELLO&nbsp;WORLD! $bar&nbsp;=&nbsp;ucfirst(strtolower($bar));&nbsp;//&nbsp;Hello&nbsp;world! ?&gt; // string manipulation function  
+&lt;?php /* Convert the first character of &quot;hello&quot; to uppercase:  */ echo ucfirst(&quot;hello samy!&quot;);  //output : Hello samy! ?&gt;

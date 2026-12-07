@@ -1,0 +1,6 @@
+__code-examples__javascript__how_to_push_string_into_array_in_javascript__?
+var arr = [&quot;Hi&quot;,&quot;Hello&quot;,&quot;Bonjour&quot;]; arr.push(&quot;Hola&quot;); console.log(arr);
+var colors= [&quot;red&quot;,&quot;blue&quot;]; 	colors.push(&quot;yellow&quot;); //[&quot;red&quot;,&quot;blue&quot;,&quot;yellow&quot;]
+some_array = [&quot;John&quot;, &quot;Sally&quot;]; some_array.push(&quot;Mike&quot;);  console.log(some_array); //output will be =&gt; [&quot;John&quot;, &quot;Sally&quot;, &quot;Mike&quot;]
+const fruits = [&quot;Banana&quot;, &quot;Orange&quot;, &quot;Apple&quot;, &quot;Mango&quot;]; fruits.push(&quot;Kiwi&quot;);
+var vegetables = ['Capsicum',' Carrot','Cucumber','Onion']; vegetables.push('Okra'); //expected output ['Capsicum',' Carrot','Cucumber','Onion','Okra'];  // .push adds a thing at the last of an array

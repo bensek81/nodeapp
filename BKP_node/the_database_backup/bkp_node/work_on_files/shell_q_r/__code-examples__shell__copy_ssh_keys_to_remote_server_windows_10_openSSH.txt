@@ -1,0 +1,3 @@
+__code-examples__shell__copy_ssh_keys_to_remote_server_windows_10_openSSH__?
+type $env:USERPROFILE\.ssh\id_rsa.pub | ssh {IP-ADDRESS-OR-FQDN} &quot;cat &gt;&gt; .ssh/authorized_keys&quot; 
+ssh-copy-id -i ~/.ssh/mykey.pub user@host

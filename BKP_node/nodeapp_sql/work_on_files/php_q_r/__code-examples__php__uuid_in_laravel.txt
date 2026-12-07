@@ -1,0 +1,5 @@
+__code-examples__php__uuid_in_laravel__?
+//above in controller use Illuminate\Support\Str;  //in function $uuid = Str::uuid()-&gt;toString();  //terminal composer require &quot;webpatser/laravel-uuid:^3.0&quot;
+use Illuminate\Support\Str;  $uuid = Str::uuid()-&gt;toString(); 
+$table-&gt;uuid('id');
+use Illuminate\Support\Str;  $isUuid = Str::isUuid('a0a2a2d2-0b87-4a18-83f2-2529882be2de');  // true  $isUuid = Str::isUuid('laravel');  // false

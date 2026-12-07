@@ -1,0 +1,2 @@
+__code-examples__cpp__Function_Template%09with_multiple_parameters__?
+#include &lt;iostream&gt; using namespace std;  template &lt;class TFirst, class TSecond&gt;  //returns smaller number TFirst smaller(TFirst A, TSecond B) {  	return (A&lt;B?A:B); //if A is less then B then return A; if not, return B }  int main() {  	int x = 58; 	double y = 56.78;   	std::cout &lt;&lt; smaller(x, y) &lt;&lt; endl; //TFisrt = int, TSecond = double 	std::cout &lt;&lt; smaller(y, x) &lt;&lt; endl; //TFisrt = double, TSecond = int }

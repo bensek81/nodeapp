@@ -1,0 +1,2 @@
+__code-examples__java__how_to_listen_to_a_port_in_java__?
+int portNumber = Integer.parseInt(args[0]);  try (      ServerSocket serverSocket = new ServerSocket(portNumber);     Socket clientSocket = serverSocket.accept();     PrintWriter out =         new PrintWriter(clientSocket.getOutputStream(), true);     BufferedReader in = new BufferedReader(         new InputStreamReader(clientSocket.getInputStream())); ) { 

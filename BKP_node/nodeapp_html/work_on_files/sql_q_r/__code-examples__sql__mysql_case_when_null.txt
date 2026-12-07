@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_case_when_null__?
+SELECT IF(guides.colName IS NULL, 'Yes','No') FROM tableName;  -- Or SELECT 	CASE        WHEN colName IS NULL THEN 'Yes'       ELSE 'No' 	END FROM tableName;

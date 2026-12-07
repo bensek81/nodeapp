@@ -1,0 +1,6 @@
+__code-examples__shell__install_python_3.8_ubuntu__?
+sudo apt-get install python3
+sudo apt-get install python3.7
+- Run the following commands as root or user with sudo access to update the packages list and install the prerequisites:  sudo apt update sudo apt install software-properties-common  - Add the deadsnakes PPA to your system&rsquo;s sources list:  sudo add-apt-repository ppa:deadsnakes/ppa When prompted press Enter to continue:  - Press [ENTER] to continue or Ctrl-c to cancel adding it. - Once the repository is enabled, install Python 3.8 with:  sudo apt install python3.8  - Verify that the installation was successful by typing:  python3.8 --version
+wget https://www.python.org/ftp/python/3.8.0/Python-3.8.0.tgz
+sudo apt update sudo apt -y upgrade 

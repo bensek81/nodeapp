@@ -1,0 +1,4 @@
+__code-examples__php__open_json_file_php__?
+$filedata = file_get_contents('filename.json'); $details = json_decode($filedata); print_r($details);
+// Get the contents of the JSON file  $strJsonFileContents = file_get_contents(&quot;css-color-names.json&quot;); var_dump($strJsonFileContents); // show contentsCopy
+$json = json_decode(file_get_contents('/path/to/your/file.json'));

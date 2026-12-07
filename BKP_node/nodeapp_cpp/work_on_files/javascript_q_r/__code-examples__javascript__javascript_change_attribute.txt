@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_change_attribute__?
+var element = document.getElementById(&quot;elemId&quot;); element.setAttribute(&quot;attributeName&quot;, &quot;value&quot;);
+element.setAttribute(&lt;name&gt;, &lt;value&gt;); // ex var aElement = document.querySelector(&quot;a&quot;);  aElement.setAttribute(&quot;href&quot;, &quot;https://isitchristmas.com/&quot;);  // same as &lt;a href=&quot;https://isitchristmas.com/&quot;&gt;&lt;/a&gt;
+Element.setAttribute(name, value);
+//Fetch id from html var a = document.getElementById(&quot;id&quot;);  //variable.setAttribute(&quot;Attributes&quot;,&quot;Properties:Values&quot;) a.setAttribute(&quot;style&quot;, &quot;visibility:hidden;&quot;); 
+  document.getElementsByTagName(&quot;H1&quot;)[0].setAttribute(&quot;class&quot;, &quot;democlass&quot;); 

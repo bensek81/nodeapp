@@ -1,0 +1,3 @@
+__code-examples__python__convert_date_time_to_date_pandas__?
+df['date_column'] = pd.to_datetime(df['datetime_column']).dt.date 
+# Changing object type column to datetime df['date_col'] = pd.to_datetime(df.date_col)  # Creating new column with just the date df['new_date_col'] = df['date_col'].dt.date

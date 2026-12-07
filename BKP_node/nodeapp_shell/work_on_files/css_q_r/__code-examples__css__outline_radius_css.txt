@@ -1,0 +1,7 @@
+__code-examples__css__outline_radius_css__?
+/* Set rounded corners with border-radius property */  .class {   border-radius: 4px; }  .circle {   border-radius: 50%; }
+/* Radius is set for all 4 sides */ border-radius: 10px;  /* top-left-and-bottom-right | top-right-and-bottom-left */ border-radius: 10px 5%;  /* top-left | top-right-and-bottom-left | bottom-right */ border-radius: 2px 4px 2px;  /* top-left | top-right | bottom-right | bottom-left */ border-radius: 1px 0 3px 4px;  /* The syntax of the second radius allows one to four values */ /* first radius / radius */ border-radius: 10px / 20px; /* first radius =&gt; corner point to left or right side*/ /* second radius =&gt; corner point to top or bottom side*/ /* radius =&gt; corner point to both sides*/
+div {   outline: auto;   outline-style: round; }
+/*A box-shadow can be used for a similar effect*/  .your-box-or-button-class{ box-shadow: 0 0 3px #000000; }
+/*need perfix until now 4/23/2021*/  /* -webkit- =&gt; Chrome, Safari, New Opera Version -moz- =&gt; Firefox -ms- =&gt; Ie, Edge -o- =&gt; Old Version of Opera */  /* One value */ -moz-outline-radius: 25px;  /* Two values */ -moz-outline-radius: 25px 1em;  /* Three values */ -moz-outline-radius: 25px 1em 12%;  /* Four values */ -moz-outline-radius: 25px 1em 12% 4mm;  /* Global values */ -moz-outline-radius: inherit; -moz-outline-radius: initial; -moz-outline-radius: unset; 
+/* use box-shadow instead of outline radius */ box-sizing: border-box; border-radius: 100%; border: 3px solid #dadada; box-shadow: 0 0 0 2px #fff inset;

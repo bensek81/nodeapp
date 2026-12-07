@@ -1,0 +1,2 @@
+__code-examples__python__python_download_s3_image__?
+import boto3  s3 = boto3.client('s3', aws_access_key_id=... , aws_secret_access_key=...) s3.download_file('BUCKET_NAME', 'OBJECT_NAME', 'FILE_NAME')

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+BY LOVE
+$('#ddlName option:selected').val();__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+$('select[name^="salesrep"] option[value="Bruce Jones"]').attr("selected","selected");__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+$("#comboboxid").val(yourvalue).trigger("chosen:updated");
+__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+$('#ddlID').val('New_OptionValue').change()__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+$('select[name^="salesrep"] option:selected').attr("selected",null);__code-examples__javascript__frameworks__jquery__how_to_set_dropdown_value_in_jquery__?
+BY LOVE
+$("#ddlPartnerType").val(0);

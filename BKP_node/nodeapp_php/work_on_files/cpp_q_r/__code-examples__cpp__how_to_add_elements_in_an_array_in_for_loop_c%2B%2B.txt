@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_add_elements_in_an_array_in_for_loop_c%2B%2B__?
+  int * myVar = new int [5]; for (int i = 0; i &lt; 5; i++) 	myVar[i] = i  // 0 1 2 3 4 myVar in the array   // delete stuff *optional* delete [] myVar; myVar = NULL;   // free up memory declared on the stack  

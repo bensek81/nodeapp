@@ -1,0 +1,2 @@
+__code-examples__java__firestore_add_to_field_array__?
+DocumentReference washingtonRef = db.collection(&quot;cities&quot;).document(&quot;DC&quot;);  // Atomically add a new region to the &quot;regions&quot; array field. washingtonRef.update(&quot;regions&quot;, FieldValue.arrayUnion(&quot;greater_virginia&quot;));  // Atomically remove a region from the &quot;regions&quot; array field. washingtonRef.update(&quot;regions&quot;, FieldValue.arrayRemove(&quot;east_coast&quot;));

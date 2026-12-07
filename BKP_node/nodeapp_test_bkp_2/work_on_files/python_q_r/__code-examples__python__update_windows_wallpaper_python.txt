@@ -1,0 +1,2 @@
+__code-examples__python__update_windows_wallpaper_python__?
+import ctypes ctypes.windll.user32.SystemParametersInfoW(20, 0, &quot;absolute path&quot; , 0)

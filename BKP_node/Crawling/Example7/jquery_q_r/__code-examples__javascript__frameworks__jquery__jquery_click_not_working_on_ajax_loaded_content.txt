@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_click_not_working_on_ajax_loaded_content__?
+$(document).on("click", '.mylink', function(event) { 
+    alert("new link clicked!");
+});__code-examples__javascript__frameworks__jquery__jquery_click_not_working_on_ajax_loaded_content__?
+The problem is that .click only works for elements already on the page.
+You have to use something like on if you are wiring up future elements
+
+$("#LangTable").on("click",".deletelanguage", function(){
+  alert("success");
+});

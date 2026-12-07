@@ -1,0 +1,2 @@
+__code-examples__php__create_table_in_wordpress_plugin__?
+&lt;?php function table_create() { global $wpdb; $table_name = $wpdb-&gt;prefix . &quot;wpactable&quot;;  $charset_collate = $wpdb-&gt;get_charset_collate();  $sql = &quot;CREATE TABLE IF NOT EXISTS $table_name (   id mediumint(9) NOT NULL AUTO_INCREMENT,   name tinytext NOT NULL,   email tinytext NOT NULL,   number tinytext NOT NULL,   Website text NOT NULL,   PRIMARY KEY  (id) ) $charset_collate&quot;; require_once( ABSPATH .'wp-admin/includes/upgrade.php' ); dbDelta( $sql ); }  ?&gt;

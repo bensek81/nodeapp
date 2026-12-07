@@ -1,0 +1,2 @@
+__code-examples__java__cannot_set_char_field_to_null_value_java__?
+//The primitive datatype int isn't nullable.  //What you can do is set its value to 0 char [] c= {'a','b','c','d'}; c[2] = 0; //now c becomes {'a','b',0,'d'} 

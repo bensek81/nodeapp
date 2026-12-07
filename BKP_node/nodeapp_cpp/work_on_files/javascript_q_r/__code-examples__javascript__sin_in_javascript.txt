@@ -1,0 +1,2 @@
+__code-examples__javascript__sin_in_javascript__?
+Math.sin(Math.PI / 2);//it uses radians, pi/2 = 90 degrees, output:1 //make a function  const DegToRad = num =&gt; {return num * Math.PI / 180;}; Math.sin(DegToRad(90));//now its easy to read, output still 1 

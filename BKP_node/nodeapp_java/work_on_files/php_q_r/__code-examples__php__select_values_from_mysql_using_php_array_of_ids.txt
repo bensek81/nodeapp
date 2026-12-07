@@ -1,0 +1,2 @@
+__code-examples__php__select_values_from_mysql_using_php_array_of_ids__?
+$sql = 'SELECT *            FROM `table`           WHERE `id` IN (' . implode(',', array_map('intval', $array)) . ')';

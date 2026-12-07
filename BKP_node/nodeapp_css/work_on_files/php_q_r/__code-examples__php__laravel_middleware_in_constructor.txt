@@ -1,0 +1,7 @@
+__code-examples__php__laravel_middleware_in_constructor__?
+php artisan make:middleware nameOfMiddleware
+public function __construct(User $user) {   	$this-&gt;user = $user;        $this-&gt;middleware(function ($request, $next) {         $user = auth()-&gt;user();         if ($user) {           	$this-&gt;user = $user;         }                return $next($request);     }); }
+&lt;?php # Run: # php artisan make:middleware EnsureTokenIsValid    namespace App\Http\Middleware;  use Closure;  class EnsureTokenIsValid {     /**      * Handle an incoming request.      *      * @param  \Illuminate\Http\Request  $request      * @param  \Closure  $next      * @return mixed      */     public function handle($request, Closure $next)     {         if ($request-&gt;input('token') !== 'my-secret-token') {             return redirect('home');         }          return $next($request);     } }
+&lt;?php  namespace App\Http\Middleware;  use Closure;  class CheckAge {     /**      * Handle an incoming request.      *      * @param  \Illuminate\Http\Request  $request      * @param  \Closure  $next      * @return mixed      */     public function handle($request, Closure $next)     {         if ($request-&gt;age &lt;= 200) {             return redirect('home');         }          return $next($request);     } }
+php artisan make:middleware &lt;middleware-name&gt; 
+php artisan make:middleware EnsureTokenIsValid

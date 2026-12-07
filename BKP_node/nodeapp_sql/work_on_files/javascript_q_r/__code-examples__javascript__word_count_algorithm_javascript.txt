@@ -1,0 +1,2 @@
+__code-examples__javascript__word_count_algorithm_javascript__?
+function getWordCount() {  let map = {};for (let i = 0; i &lt; array.length; i++) {    let item = array[i];    map[item] = (map[item] + 1) || 1;  }  return map;}getWordCount(array); // { apple: 3, orange: 2 }

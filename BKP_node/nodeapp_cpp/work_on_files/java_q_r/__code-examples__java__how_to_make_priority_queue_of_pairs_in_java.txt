@@ -1,0 +1,2 @@
+__code-examples__java__how_to_make_priority_queue_of_pairs_in_java__?
+PriorityQueue&lt;Pair&lt;Integer,Integer&gt; &gt; pq=                 new PriorityQueue&lt;Pair&lt;Integer,Integer&gt;&gt;(n, Comparator.comparing(Pair::getKey)); 

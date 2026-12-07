@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__truncate_function_react__?
+const truncate = (str, n) => {
+		return str?.length > n ? str.substr(0, n - 1) + "..." : str;
+	};

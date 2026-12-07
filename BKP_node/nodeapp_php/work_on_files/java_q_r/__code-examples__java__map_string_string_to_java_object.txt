@@ -1,0 +1,2 @@
+__code-examples__java__map_string_string_to_java_object__?
+final ObjectMapper mapper = new ObjectMapper(); // jackson's objectmapper final MyPojo pojo = mapper.convertValue(map, MyPojo.class);

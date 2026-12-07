@@ -1,0 +1,2 @@
+__code-examples__cpp__get_nth_fibonacci_c%2B%2B__?
+#include &lt;bits/stdc++.h&gt; using namespace std; #define ll long long; const ll mod =1e9+7; unordered_map &lt;ll,ll&gt; f;  ll fib(ll n) { 	if(n &lt; 2) return 1; 	if (f.find(n) != f.end())  		return f[n]; 	f[n] = (fib((n+1)/2)*fib(n/2) + fib((n-1)/2)*fib((n-2)/2)) % mod; 	return f[n]; } main() { 	int t; cin &gt;&gt; t; 	while ( t--) { 		ll n; 		cin &gt;&gt; n; 		cout &lt;&lt; fib(n-1) &lt;&lt; &quot;\n&quot;; 	} } /* Input         Output 3            2             1 6             8 20            6765 */

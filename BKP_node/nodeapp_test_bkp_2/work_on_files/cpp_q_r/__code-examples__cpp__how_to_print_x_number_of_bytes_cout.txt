@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_x_number_of_bytes_cout__?
+#include &lt;iostream&gt; #include &lt;cstring&gt;  #define x 4  int main() {   const char* str = &quot;1234567890&quot;;   char temp[x+1] = {0};      std::memcopy(temp, str, x);      std::cout &lt;&lt; temp &lt;&lt; std::endl;      return 0; }

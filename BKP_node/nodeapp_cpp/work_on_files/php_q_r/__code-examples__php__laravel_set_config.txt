@@ -1,0 +1,5 @@
+__code-examples__php__laravel_set_config__?
+env('APP_URL')
+config()-&gt;set('config.path', $value);
+if (\Illuminate\Support\Facades\App::environment('production')) {     // The environment is production }
+use Illuminate\Support\Facades\Config;

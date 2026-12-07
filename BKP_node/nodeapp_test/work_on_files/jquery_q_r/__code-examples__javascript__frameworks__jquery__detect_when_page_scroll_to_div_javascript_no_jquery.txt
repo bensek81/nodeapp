@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__detect_when_page_scroll_to_div_javascript_no_jquery__?
+window.addEventListener("scroll", function() {
+  var elementTarget = document.getElementById("section-2");
+  if (window.scrollY > (elementTarget.offsetTop + elementTarget.offsetHeight)) {
+      alert("You've scrolled past the second div");
+  }
+});

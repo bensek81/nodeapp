@@ -1,0 +1,4 @@
+__code-examples__java__java_download_image_file__?
+ URL url = new URL(&quot;http://www.yahoo.com/image_to_read.jpg&quot;); InputStream in = new BufferedInputStream(url.openStream()); ByteArrayOutputStream out = new ByteArrayOutputStream(); byte[] buf = new byte[1024]; int n = 0; while (-1!=(n=in.read(buf))) {    out.write(buf, 0, n); } out.close(); in.close(); byte[] response = out.toByteArray(); 
+(throws IOException)  Image image = null; try {     URL url = new URL(&quot;http://www.yahoo.com/image_to_read.jpg&quot;);     image = ImageIO.read(url); } catch (IOException e) { } 
+URL url = new URL(&quot;http://upload.wikimedia.org/wikipedia/commons/9/9c/Image-Porkeri_001.jpg&quot;); InputStream in = new BufferedInputStream(url.openStream()); OutputStream out = new BufferedOutputStream(new FileOutputStream(&quot;Image-Porkeri_001.jpg&quot;));  for ( int i; (i = in.read()) != -1; ) {     out.write(i); } in.close(); out.close(); 

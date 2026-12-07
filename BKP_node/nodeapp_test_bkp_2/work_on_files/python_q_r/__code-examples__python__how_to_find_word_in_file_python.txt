@@ -1,0 +1,3 @@
+__code-examples__python__how_to_find_word_in_file_python__?
+with open('example.txt') as f:     if 'blabla' in f.read():         print(&quot;true&quot;)
+ f = open(filename,  &quot;r&quot;)    whattoReturn = &quot;None&quot;    if strToFind in f.read():       whattoReturn = strToFind

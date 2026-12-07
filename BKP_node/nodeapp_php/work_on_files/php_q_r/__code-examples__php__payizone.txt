@@ -1,0 +1,2 @@
+__code-examples__php__payizone__?
+$ch = curl_init(&quot;https://service.payizone.com/token&quot;); $payload = json_encode( array( &quot;app_id&quot;=&gt; 'M&uuml;şteri APP ID', &quot;app_secret&quot; =&gt; &quot;M&uuml;şteri APP SECRET&quot; ) ); curl_setopt( $ch, CURLOPT_POSTFIELDS, $payload ); curl_setopt( $ch, CURLOPT_HTTPHEADER, array('Content-Type:application/json')); curl_setopt( $ch, CURLOPT_RETURNTRANSFER, true ); $result = curl_exec($ch); curl_close($ch); $result = json_decode($result);

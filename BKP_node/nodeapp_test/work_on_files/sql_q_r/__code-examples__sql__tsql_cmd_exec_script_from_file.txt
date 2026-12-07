@@ -1,0 +1,2 @@
+__code-examples__sql__tsql_cmd_exec_script_from_file__?
+#Integrated Security sqlcmd -S Serverinstance -E -i import_file.sql #UserName and Password sqlcmd -S &lt;server Name&gt; -U sa -P sapassword -i inputquery_file_name -o outputfile_name 

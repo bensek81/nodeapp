@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__express__npm_express__?
+$ npm install express// npm install express
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res)=> {
+  res.send('Hello World');
+}) 
+
+app.listen(3000,()=>{
+ console.log("starting...");
+});npm install --save express mongoose ejs dotenv$ npm install express --no-save
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res)=> {
+  res.send('Hello World');
+}) 
+
+app.listen(3000,()=>{
+ console.log("starting...");
+});

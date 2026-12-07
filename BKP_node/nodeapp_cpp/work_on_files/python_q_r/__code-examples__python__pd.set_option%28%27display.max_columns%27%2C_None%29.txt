@@ -1,0 +1,5 @@
+__code-examples__python__pd.set_option%28%27display.max_columns%27%2C_None%29__?
+pd.set_option('display.max_columns', None)
+pd.set_option('display.max_columns', None) pd.set_option('display.max_rows', None) #used for expanding the no o viible columns of dataframe
+import pandas as pd pd.set_option('display.max_rows', 500) pd.set_option('display.max_columns', 500) pd.set_option('display.width', 1000) 
+print(dataframe.columns)

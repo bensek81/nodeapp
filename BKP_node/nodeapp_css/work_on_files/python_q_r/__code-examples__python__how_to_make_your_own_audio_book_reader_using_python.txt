@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_your_own_audio_book_reader_using_python__?
+import pyttsx3 import PyPDF2  book = open(&quot;File Name document&quot;,&quot;rb&quot;) pdfreader = PyPDF2.PdfFileReader(book) pages_in_book = pdfreader.numPages for num in range(0,pages_in_book):     page = pdfreader.getPage(num)     text = page.extractText()     speeaker = pyttsx3.init()     speeaker.say(text)     speeaker.runAndWait() #output #python will start reading your document

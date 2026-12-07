@@ -1,0 +1,4 @@
+__code-examples__shell__batch_delete_folder__?
+# NOTE: for cmd/batch/DOS only (not bash/Linux)  # EXAMPLE: rmdir /s /q &quot;C:\Users\TomDickHarry\DeletableStuff&quot;  # SYNTAX # rmdir /s /q &quot;&lt;your-folder-to-delete&gt;&quot;
+rmdir example
+del /f /q &quot;%appdata%\uTorrent\CompletedDL\*.*&quot; for /d %%d in (&quot;%appdata%\uTorrent\CompletedDL\*.*&quot;) do rmdir /s /q &quot;%%d&quot; 

@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_sort_by_date__?
+from datetime import datetime my_dates = ['5-Nov-18', '25-Mar-17', '1-Nov-18', '7-Mar-17'] my_dates.sort(key=lambda date: datetime.strptime(date, &quot;%d-%b-%y&quot;)) print(my_dates)

@@ -1,0 +1,2 @@
+__code-examples__shell__Write_a_code_to_extract_each_digit_from_an_integer%2C_in_the_reverse_order__?
+x = int(input('Enter a number : ')) y = int(str(x)[::-1]) print(&quot;The reversed number is:&quot; ,y)

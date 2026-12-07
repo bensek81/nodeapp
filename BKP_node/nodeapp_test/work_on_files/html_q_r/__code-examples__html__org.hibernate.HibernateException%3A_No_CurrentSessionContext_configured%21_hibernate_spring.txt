@@ -1,0 +1,2 @@
+__code-examples__html__org.hibernate.HibernateException%3A_No_CurrentSessionContext_configured%21_hibernate_spring__?
+&lt;!-- For Properties File --&gt; spring.jpa.properties.hibernate.current_session_context_class=org.springframework.orm.hibernate4.SpringSessionContext  &lt;!-- For XML Config --&gt; &lt;property name=&quot;hibernate.current_session_context_class&quot;&gt;thread&lt;/property&gt;

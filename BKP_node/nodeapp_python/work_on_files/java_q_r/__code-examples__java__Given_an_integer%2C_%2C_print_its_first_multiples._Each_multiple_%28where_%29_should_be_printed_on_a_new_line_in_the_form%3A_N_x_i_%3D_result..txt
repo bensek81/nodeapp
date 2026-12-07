@@ -1,0 +1,2 @@
+__code-examples__java__Given_an_integer%2C_%2C_print_its_first_multiples._Each_multiple_%28where_%29_should_be_printed_on_a_new_line_in_the_form%3A_N_x_i_%3D_result.__?
+        int sum;                  for(int i = 1; i &lt;= 10; i++){             sum = n * i;             System.out.println(n + &quot; x &quot; + i + &quot; = &quot; + sum);         }

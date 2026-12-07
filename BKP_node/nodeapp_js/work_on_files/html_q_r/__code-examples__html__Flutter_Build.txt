@@ -1,0 +1,7 @@
+__code-examples__html__Flutter_Build__?
+flutter build apk --split-per-abi
+&lt;!-- Android --&gt; flutter build apk --release  &lt;!-- IOS (You need a Mac to build for IOS) --&gt; flutter build ios --release
+flutter build apk --split-per-abi 
+flutter clean flutter build apk
+flutter build web
+keytool -genkey -v -keystore c:\Users\USER_NAME\key.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias key 

@@ -1,0 +1,4 @@
+__code-examples__php__numbric_validate_laravel__?
+$rules = ['Fno' =&gt; 'numeric|min:2|max:5', 'Lno' =&gt; 'numeric|min:2']; 
+'item' =&gt; 'required|integer|between:1,10',
+/**  * Store a new blog post.  *  * @param  Request  $request  * @return Response  */ public function store(Request $request) {     $validatedData = $request-&gt;validate([         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]);      // The blog post is valid... }

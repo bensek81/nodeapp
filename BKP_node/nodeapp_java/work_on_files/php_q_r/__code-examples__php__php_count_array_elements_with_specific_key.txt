@@ -1,0 +1,3 @@
+__code-examples__php__php_count_array_elements_with_specific_key__?
+$cnt = count(array_filter($array,function($element) {   return $element['your_key']=='foo'; }));
+$tmp = array_count_values($uid); $cnt = $tmp[12]; //Or $cnt = count(array_filter($uid,function($a) {return $a==12;})); //In both cases $var will be a number

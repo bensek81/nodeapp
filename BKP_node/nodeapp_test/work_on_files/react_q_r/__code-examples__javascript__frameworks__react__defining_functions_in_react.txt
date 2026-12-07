@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__defining_functions_in_react__?
+class Foo extends Component {
+  constructor(props) {
+    super(props);
+    this.handleClick = this.handleClick.bind(this);
+  }
+  handleClick() {
+    console.log('Click happened');
+  }
+  render() {
+    return <button onClick={this.handleClick}>Click Me</button>;
+  }
+}__code-examples__javascript__frameworks__react__defining_functions_in_react__?
+export default class Archive extends React.Component { 
+
+    saySomething(something) {
+        console.log(something);
+    }
+
+    handleClick(e) {
+        this.saySomething("element clicked");
+    }
+
+    componentDidMount() {
+        this.saySomething("component did mount");
+    }
+
+    render() {
+        return <button onClick={this.handleClick.bind(this)} value="Click me" />;
+    }
+}

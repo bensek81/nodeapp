@@ -1,0 +1,4 @@
+__code-examples__css__button_style_none__?
+button {   background: transparent;   box-shadow: 0px 0px 0px transparent;   border: 0px solid transparent;   text-shadow: 0px 0px 0px transparent; }  button:hover {   background: transparent;   box-shadow: 0px 0px 0px transparent;   border: 0px solid transparent;   text-shadow: 0px 0px 0px transparent; }  button:active {   outline: none;   border: none; }  button:focus {   outline: 0; }
+button, input[type=&quot;submit&quot;], input[type=&quot;reset&quot;] { 	background: none; 	color: inherit; 	border: none; 	padding: 0; 	font: inherit; 	cursor: pointer; 	outline: inherit; }
+button {     border: none; }  button:focus {     border: none;     outline: none; }  button:focus{     outline:none !important; } (add !important if it is used in Bootstrap)

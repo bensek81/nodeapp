@@ -1,0 +1,2 @@
+__code-examples__java__get_value_textfield_java__?
+button.addActionListener(new ActionListener(){    public void actionPerformed(ActionEvent ae){       String textFieldValue = testField.getText();       // .... do some operation on value ...    } })

@@ -1,0 +1,2 @@
+__code-examples__css__css_every_other_element_than_self__?
+/* 	This selector gets all the elements under their shared parent and 	checks if they are NOT hovered. */ parentelement:hover &gt; *:not(:hover) {}

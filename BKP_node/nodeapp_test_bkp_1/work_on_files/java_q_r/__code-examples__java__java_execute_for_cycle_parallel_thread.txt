@@ -1,0 +1,2 @@
+__code-examples__java__java_execute_for_cycle_parallel_thread__?
+fooCollection.parallelStream().forEach(foo -&gt; {   			//DO things here             foo.count();         });  //Check exception version fooCollection.parallelStream().forEach(foo -&gt; {   			//DO things here   			try{             	foo.count();             }catch(Exception e){                throw new RuntimeException(e);             }         });

@@ -1,0 +1,7 @@
+__code-examples__php__php_include__?
+&lt;?php 	include 'archive.php'; ?&gt;
+&lt;!-- Wrap inside the head tag --&gt; &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js&quot;&gt;&lt;/script&gt;
+// Include a file, if it can't be found: continue. &lt;?php include 'mainfile.php'; ?&gt;    // Alternatively: Require a file to be imported or quit if it can't be found &lt;?php  require 'requiredfile.php'; ?&gt;
+&lt;body&gt; &lt;?php      define('ROOT_PATH', dirname(__DIR__).'/');     include ROOT_PATH.'header.php';     include ROOT_PATH.'main.php';     include ROOT_PATH.'footer.php'; ?&gt; &lt;/body&gt;
+// Require a file to be imported or quit if it can't be found &lt;?php  require 'requiredfile.php'; ?&gt;
+include 'docName.php';

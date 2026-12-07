@@ -1,0 +1,3 @@
+__code-examples__javascript__nodemail_self_signed_certificate_in_certificate_chain__?
+var transporter = nodemailer.createTransport({       host: &quot;outmail.abc.co.th&quot;, // hostname       secure: false, // use SSL       port: 25, // port for secure SMTP       auth: {           user: &quot;username@abc.co.th&quot;,           pass: &quot;passwordmail&quot;       },       tls: {           rejectUnauthorized: false       }   });   
+Disable your antivirus software

@@ -1,0 +1,2 @@
+__code-examples__sql__email_datatype_in_sql__?
+I've always used VARCHAR(320). Here's why. The standard dictates the following limitations:  64 characters for the &quot;local part&quot; (username). 1 character for the @ symbol. 255 characters for the domain name.

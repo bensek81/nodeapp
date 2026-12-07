@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_set_the_axis_ranges_in_seaborn__?
+# Short answer: # Seaborn uses matplotlib, so you can set the axes in the same way with # plt.xlim(lower, upper) and plt.ylim(lower, upper)  # Example usage: import seaborn as sns import matplotlib.pyplot as plt sns.set_style(&quot;whitegrid&quot;) tips = sns.load_dataset(&quot;tips&quot;) sns.boxplot(x=&quot;day&quot;, y=&quot;total_bill&quot;, data=tips) plt.ylim(5, 45)

@@ -1,0 +1,7 @@
+__code-examples__java__string_replace_java__?
+public static void main(String args[]){   String s1=&quot;my name is khan my name is java&quot;;   String replaceString=s1.replace(&quot;is&quot;,&quot;was&quot;);//replaces all occurrences of &quot;is&quot; to &quot;was&quot;   System.out.println(replaceString);   }}   
+String str = &quot;..............................&quot;;           int index = 5;             char ch = '|';            StringBuilder string = new StringBuilder(str);          string.setCharAt(index, ch);           System.out.println(string); 
+String s1 = &quot;my name is khan and my name is java&quot;; String replaceString = s1.replace(&quot;is&quot;,&quot;was&quot;); //replaces all occurrences of &quot;is&quot; to &quot;was&quot; System.out.println(replaceString);
+String a = &quot;Cool&quot;; a = a.replace(&quot;o&quot;,&quot;yy&quot;); 
+public static void main(String args[]){   String s1=&quot;my name is khan my name is java&quot;;   String replaceString=s1.replace(&quot;is&quot;,&quot;was&quot;);//replaces all occurrences of &quot;is&quot; to &quot;was&quot;   System.out.println(replaceString);   }}  
+String str = &quot;helloslkhellodjladfjhello&quot;; String findStr = &quot;hello&quot;; int lastIndex = 0; int count = 0; while(lastIndex != -1){     lastIndex = str.indexOf(findStr,lastIndex);     if(lastIndex != -1){         count ++;         lastIndex += findStr.length();     } } System.out.println(count);

@@ -1,0 +1,3 @@
+__code-examples__java__split_each_character_in_a_string_%28java%29__?
+String s=&quot;abcd&quot;; char[] a=s.toCharArray();
+ class Test {          public static void main( String[] args) {              String[] result = &quot;Stack Me 123 Heppa1 oeu&quot;.split(&quot;\\a&quot;);                                                                                                  // output should be              // S              // t              // a              // c              // k              // M              // e              // H              // e              // ...              for ( int x=0; x&lt;result.length; x++) {                  System.out.println(result[x] + &quot;\n&quot;);              }          }      } 

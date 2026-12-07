@@ -1,0 +1,2 @@
+__code-examples__shell__add_a_linux_header_ubuntu_18.04__?
+You should be able to install the kernel header files  for the currently running kernel by running the following  in a terminal:  sudo apt-get install linux-headers-$(uname -r)  In general, the kernel header packages are named  linux-header-* where &quot;*&quot; indicates the version &amp; variant  (generic, server, etc.). 

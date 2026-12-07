@@ -1,0 +1,5 @@
+__code-examples__css__how_to_make_fixed_background_image_in_css__?
+body {   background-image: url(&quot;img_tree.gif&quot;);   background-repeat: no-repeat;   background-attachment: fixed; } 
+body {   background-image: url(&quot;img_tree.gif&quot;);      background-position: center;   background-repeat: no-repeat;   background-attachment: fixed;      background-size: cover; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+fixed background

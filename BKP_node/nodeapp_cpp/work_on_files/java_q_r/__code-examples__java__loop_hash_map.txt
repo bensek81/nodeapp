@@ -1,0 +1,2 @@
+__code-examples__java__loop_hash_map__?
+public static void printMap(Map mp) {     Iterator it = mp.entrySet().iterator();     while (it.hasNext()) {         Map.Entry pair = (Map.Entry)it.next();         System.out.println(pair.getKey() + &quot; = &quot; + pair.getValue());         it.remove(); // avoids a ConcurrentModificationException     } }

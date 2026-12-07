@@ -1,0 +1,5 @@
+__code-examples__python__remove_empty_strings_from_list_python__?
+def compact(lst):     return list(filter(None, lst))  compact([0, 1, False, 2, '', 3, 'a', 's', 34])     # [ 1, 2, 3, 'a', 's', 34 ]
+without_empty_strings = [string for string in a_list if string != &quot;&quot;]
+list2 = filter(None, list1)
+[name for name in starring if name.strip()]

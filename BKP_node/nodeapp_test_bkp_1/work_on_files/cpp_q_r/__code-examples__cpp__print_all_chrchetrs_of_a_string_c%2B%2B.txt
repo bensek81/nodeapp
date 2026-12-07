@@ -1,0 +1,2 @@
+__code-examples__cpp__print_all_chrchetrs_of_a_string_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;string&gt;  int main() {   std::string s = &quot;Hello, World!&quot;;      for (int i = 0; i &lt; s.length(); i++) {     std::cout &lt;&lt; s[i] &lt;&lt; std::endl;   } }

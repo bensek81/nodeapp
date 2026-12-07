@@ -1,0 +1,2 @@
+__code-examples__shell__how_upgrade_the_thins_upgradable_in_ubuntu__?
+echo &quot;sudo apt update &amp;&amp; sudo apt -y upgrade &amp;&amp; sudo apt -y dist-upgrade &amp;&amp; sudo apt -y autoremove &amp;&amp; sudo apt autoclean&quot; &gt; update &amp;&amp; sudo mv update /usr/local/bin/update &amp;&amp; sudo chmod +x /usr/local/bin/update 

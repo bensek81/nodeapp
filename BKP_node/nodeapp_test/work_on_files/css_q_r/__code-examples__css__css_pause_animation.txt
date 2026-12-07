@@ -1,0 +1,2 @@
+__code-examples__css__css_pause_animation__?
+/* On a une seule animation */ animation-play-state: running; animation-play-state: paused;  /* On g&egrave;re plusieurs animations */ /* avec des valeurs respectives */ animation-play-state: paused, running, running;  /* Valeurs globales */ animation-play-state: inherit; animation-play-state: initial; animation-play-state: unset;

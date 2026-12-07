@@ -1,0 +1,7 @@
+__code-examples__css__split_text_javascript__?
+//split into array of strings. var str = &quot;Well, how, are , we , doing, today&quot;; var res = str.split(&quot;,&quot;);
+// Split string into an array of strings const path = &quot;/usr/home/chucknorris&quot; let result = path.split(&quot;/&quot;) console.log(result) // result // [&quot;&quot;, &quot;usr&quot;, &quot;home&quot;, &quot;chucknorris&quot;] let username = result[3] console.log(username) // username // &quot;chucknorris&quot;
+var names = 'Harry ;Fred Barney; Helen Rigby ; Bill Abel ;Chris Hand ';  console.log(names);  var re = /\s*(?:;|$)\s*/; var nameList = names.split(re);  console.log(nameList);
+let countWords = function(sentence){     return sentence.split(' ').length; }  console.log(countWords('Type any sentence here'));  //result will be '4'(for words in the sentence)
+var arr = ['hey', 'nay', 'wey']; var let = arr.split(' '); console.log(let);
+&lt;p className=&quot;text-bold-500 mb-0&quot;&gt;{row.BusinessDescription.length &gt; 100 ? `${row.BusinessDescription.slice(0, 100)}...` : row.BusinessDescription}&lt;/p&gt; 

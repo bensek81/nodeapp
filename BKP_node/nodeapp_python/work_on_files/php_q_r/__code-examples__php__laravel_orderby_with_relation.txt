@@ -1,0 +1,2 @@
+__code-examples__php__laravel_orderby_with_relation__?
+$users = User::with(['student' =&gt; function ($q) {             $q-&gt;orderBy('id', 'desc');         }]);

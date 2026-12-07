@@ -1,0 +1,2 @@
+__code-examples__python__python_selenium_scroll_all_down__?
+from selenium import webdriver import time  browser = webdriver.Firefox() browser.get(&quot;https://en.wikipedia.org&quot;) browser.execute_script(&quot;window.scrollTo(0,document.body.scrollHeight)&quot;) time.sleep(3) browser.close()

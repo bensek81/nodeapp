@@ -1,0 +1,2 @@
+__code-examples__cpp__traverse_through_a_string_cpp__?
+ void print(const std::string &amp;s) {     for (std::string::size_type i = 0; i &lt; s.size(); i++) {         std::cout &lt;&lt; s[i] &lt;&lt; ' ';     } }

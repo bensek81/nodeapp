@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_run_function_after_animation_complete_jquery__?
+$('#header .pointerarrow').animate(
+    { left: linksstart + breedte },
+     400, function() {
+       // Animation complete.
+  });

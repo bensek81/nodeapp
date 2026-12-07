@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__add_new_array_at_the_back_of_react_state__?
+this.setState(prevState => ({
+  myArray: [...prevState.myArray, "new value"]
+}))
+__code-examples__javascript__frameworks__react__add_new_array_at_the_back_of_react_state__?
+this.setState(prevState => ({
+  myArray: ["new value", ...prevState.myArray]
+}))
+__code-examples__javascript__frameworks__react__add_new_array_at_the_back_of_react_state__?
+this.setState(prevState => ({
+  myArray: [...prevState.myArray, {"name": "object"}]
+}))
+__code-examples__javascript__frameworks__react__add_new_array_at_the_back_of_react_state__?
+this.setState(prevState => ({
+  myArray: [ {"name": "object"}, ...prevState.myArray]
+}))

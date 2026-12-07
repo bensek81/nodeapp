@@ -1,0 +1,7 @@
+__code-examples__shell__npm_install_react__?
+npm install -g react-cli react 
+RUN IN CMD  npm install -g create-react-app
+npx create-react-app my-app cd my-app npm start
+//Is used to update the version only such as 16.0.0 can be update to latest 16.13.0 but..  //but.. 15.0.0 can't be updated to 16.13.0 or to 16.0.0 with this npm update react  //Use this to go from 15.0.0 to 16.13.0 npm install --save react@latest
+npm i react
+npx create-react-app &lt;appname&gt;  //  eg:  npx create-react-app blog cd &lt;appname&gt;  // cd blog npm start  //runs on localhost:3000

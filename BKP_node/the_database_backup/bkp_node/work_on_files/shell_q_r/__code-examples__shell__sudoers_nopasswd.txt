@@ -1,0 +1,4 @@
+__code-examples__shell__sudoers_nopasswd__?
+# skipping ask password for users with sudo &lt;USER_NAME&gt;	ALL=(ALL:ALL) NOPASSWD: ALL
+# user user	ALL=(ALL:ALL) NOPASSWD: ALL  # group  %sudo	ALL=(ALL:ALL) NOPASSWD: ALL
+%sudo   ALL=(ALL:ALL) ALL 

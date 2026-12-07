@@ -1,0 +1,5 @@
+__code-examples__python__get_the_list_of_file_names_from_a_folder_in_python__?
+import os  files = os.listdir('.') print(files) for file in files:   # do something   
+from os import listdir from os.path import isfile, join  # Getting file path from user and store it on path variable path = input(&quot;Please enter a directory name:\n&quot;)  # Try catch for printing error message if the user enter invalid path try:     # Getting list of file from the given path and store it in (onlyfiles) variable   onlyfiles = [f for f in listdir(path) if isfile(join(path, f))]      # Looping through the file and print each file   for file in onlyfiles:     print(file)  except Exception as e:     # If there is some error, print error message   print(&quot;Incorrect path.&quot;)  
+lstJson = [f for f in os.listdir(str(self.pathJson)) if f.endswith('.json')]         return lstJson
+import os path = '/folder1/folder2/' files = os.listdir(path)

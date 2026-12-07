@@ -1,0 +1,2 @@
+__code-examples__php__php_include_multiple_files_at_once__?
+array_map( function ($a) { return include($a); }, array('xx.php','yy.php','zz.php'));

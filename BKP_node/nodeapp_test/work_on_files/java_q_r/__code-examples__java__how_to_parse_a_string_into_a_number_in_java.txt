@@ -1,0 +1,2 @@
+__code-examples__java__how_to_parse_a_string_into_a_number_in_java__?
+String toBeParsed = &quot;15&quot;; int parsedString = Integer.parseInt(String.valueOf(toBeParsed)); /*this makes the integer value of parsedString the number held in the string toBeParsed*/ /*Side note: you will have to import java.lang.String to be able to use Integer.parseInt() and String.valeOf() */

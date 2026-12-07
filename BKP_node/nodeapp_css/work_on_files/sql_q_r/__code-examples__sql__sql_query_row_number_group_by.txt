@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_row_number_group_by__?
+SELECT     Date,        ROW_NUMBER() OVER (PARTITION BY Date ORDER By Date, Cat) as ROW,    Cat,    Qty FROM SOURCE 

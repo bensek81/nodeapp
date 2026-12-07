@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_associative_array__?
+$arr = array(   'key1' =&gt; 'val1',   'key2' =&gt; 'val2',   'key3' =&gt; 'val3' );  foreach ($arr as $key =&gt; $val) {   echo &quot;$key =&gt; $val&quot; . PHP_EOL; }

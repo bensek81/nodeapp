@@ -1,0 +1,4 @@
+__code-examples__sql__mysqldump%3A_couldn__?
+mysqldump --column-statistics=0 --host=&lt;server&gt; --user=&lt;user&gt; --password=&lt;password&gt; 
+mysqldump --column-statistics=0 --host=&lt;server&gt; --user &lt;user&gt; --password &lt;securepass&gt; 
+mysqldump -uroot -p omnichannel_store_india &gt; omnichannel_store_india.sql

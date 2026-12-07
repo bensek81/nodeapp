@@ -1,0 +1,3 @@
+__code-examples__php__php_self__?
+&lt;form name=&quot;form1&quot; method=&quot;post&quot; action=&quot;&lt;?php echo $_SERVER['PHP_SELF']; ?&gt;&quot; &gt;  
+class X {     private $non_static_member = 1;     private static $static_member = 2;      function __construct() {         echo $this-&gt;non_static_member . ' '            . self::$static_member;     } }  new X();

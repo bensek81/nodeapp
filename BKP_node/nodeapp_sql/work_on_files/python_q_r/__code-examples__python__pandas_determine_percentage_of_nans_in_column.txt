@@ -1,0 +1,3 @@
+__code-examples__python__pandas_determine_percentage_of_nans_in_column__?
+&gt;&gt;&gt; flights.isna().mean().round(4) * 100
+SELECT column_name FROM table_name  WHERE column_name IS NOT NULL;

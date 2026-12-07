@@ -1,0 +1,7 @@
+__code-examples__shell__find_folder_size_in_linux__?
+# show all folder size in the current directory du -h --max-depth=1
+du -sh /home/user/
+du -sh /var
+df -sh .
+du -lh --max-depth=1 --block-size=M | sort -nr
+du -sh /home/george 2.1G    /home/george 

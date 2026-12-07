@@ -1,0 +1,2 @@
+__code-examples__css__horizontal_rule_plus_text__?
+with_horizontal_rule {    width: 100%;     text-align: center; /* Remove this to align left */    border-bottom: 1px solid #000;     line-height: 0.1em;    margin: 10px 0 20px;  }   p span {      background:#fff;      padding:0 10px;  }  /* HTML */ &lt;p class=&quot;with_horizontal_rule&quot;&gt;&lt;span&gt;Your text goes here&lt;/span&gt;&lt;/p&gt;

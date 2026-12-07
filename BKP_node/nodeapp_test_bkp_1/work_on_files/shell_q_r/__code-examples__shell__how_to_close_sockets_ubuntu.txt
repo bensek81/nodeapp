@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_close_sockets_ubuntu__?
+sudo netstat -ap | grep :&lt;port_number&gt;     #The second line will contain the process id. e.g: 7838/python3 (7838 is the pid) kill &lt;pid&gt;

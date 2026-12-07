@@ -1,0 +1,2 @@
+__code-examples__java__add_a_value_to_a_list_java_in_java_hashmap__?
+if (map.get(id) == null) { //gets the value for an id)     map.put(id, new ArrayList&lt;String&gt;()); //no ArrayList assigned, create new ArrayList  map.get(id).add(value); //adds value to list.

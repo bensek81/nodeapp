@@ -1,0 +1,2 @@
+__code-examples__php__array_key_exists_vs_isset__?
+$a = array('key1' =&gt; 'text', 'key2' =&gt; null);  isset($a['key1']);             // true array_key_exists('key1', $a);  // true  isset($a['key2']);             // false array_key_exists('key2', $a);  // true

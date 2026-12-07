@@ -1,0 +1,2 @@
+__code-examples__javascript__disregard_empty_field_in_array__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,,null,undefined,,&quot;green&quot;];    //remove null and undefined elements from colors  var realColors = colors.filter(function (e) {return e != null;});  console.log(realColors);

@@ -1,0 +1,6 @@
+__code-examples__javascript__js_get_number_from_string__?
+&quot;1.23-45/6$7.8,9&quot;.replace(/[^0-9]/g,'')  // Response: &quot;123456789&quot;
+ thenum = &quot;foo3bar5&quot;.match(/\d+/)[0] // &quot;3&quot; 
+ // Html: &lt;span id=&quot;foo&quot;&gt;280ms&lt;/span&gt;  var text = $('#foo').text(); var number = parseInt(text, 10); alert(number);  // parseInt('ms120'.replace(/[^0-9\.]/g, ''), 10);
+var regex = /\d+/g; var string = &quot;Any string you want!&quot;; var matches = string.match(regex);  // creates array from matches  if (matches){   // There is a digit in the string. } else {   // No Digits found in the string. }
+const num = 123; //&gt; type number 123 const str = num.toString(); //&gt; type string &quot;123&quot;

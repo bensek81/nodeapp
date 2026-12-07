@@ -1,0 +1,2 @@
+__code-examples__cpp__concatenate_two_vectors_c%2B%2B__?
+#include &lt;vector&gt; // vector  #include &lt;iostream&gt; // output  using namespace std;  int main() {   // two vectors to concatenate   vector&lt;int&gt; A = {1,3,5,7};   vector&lt;int&gt; B = {2,4,6,8};   // vector that will hold the combined values of A and B   std::vector&lt;int&gt; AB = A;   AB.insert(AB.end(), B.begin(), B.end());   // output    for (auto i : AB) {       cout &lt;&lt; i &lt;&lt; ' ';   } }

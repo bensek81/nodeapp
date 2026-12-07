@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_last_day_of_next_month__?
+SELECT LAST_DAY(CURDATE());						-- Current month SELECT LAST_DAY(CURDATE() - INTERVAL 1 MONTH);	-- Previous month SELECT LAST_DAY(CURDATE() + INTERVAL 1 MONTH);	-- Next month

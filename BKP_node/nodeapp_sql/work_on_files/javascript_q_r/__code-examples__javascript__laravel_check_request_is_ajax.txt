@@ -1,0 +1,2 @@
+__code-examples__javascript__laravel_check_request_is_ajax__?
+         /**                 * Display a listing of the resource.          *          * @param  Illuminate\Http\Request $request          * @return Response          */         public function index(Request $request)         {             if($request-&gt;ajax()){                 return &quot;AJAX&quot;;             }             return &quot;HTTP&quot;;         }

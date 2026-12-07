@@ -1,0 +1,4 @@
+__code-examples__html__UnexpectedValueException_The_stream_or_file_%22%2Fvar%2Fwww%2Fhtml%2Fstorage%2Flogs%2Flaravel.log%22_could_not_be_opened_in_append_mode%3A_failed_to_open_stream%3A_Permission_denied__?
+$ chmod -R 775 storage bootstrap/cache 
+ chmod 777 -R storage bootstrap/cache
+# setenforce 0 

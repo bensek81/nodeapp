@@ -1,0 +1,2 @@
+__code-examples__php__how_to_redirect_to_another_page_in_php_after_submit__?
+Right after @mail($email_to, $email_subject, $email_message, $headers);  header('Location: nextpage.php');  Note that you will never see 'Thanks for subscribing to our mailing list'  That should be on the next page, if you echo any text you will get an error because the headers would have been already created, if you want to redirect never return any text, not even a space! 

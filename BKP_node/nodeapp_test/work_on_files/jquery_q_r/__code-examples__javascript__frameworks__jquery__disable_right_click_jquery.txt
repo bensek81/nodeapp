@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__disable_right_click_jquery__?
+//Disable mouse right click
+$("body").on("contextmenu", function(e) {
+  return false;
+});

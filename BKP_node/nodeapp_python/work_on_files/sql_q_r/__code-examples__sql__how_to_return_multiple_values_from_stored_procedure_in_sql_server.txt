@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_return_multiple_values_from_stored_procedure_in_sql_server__?
+CREATE PROC myproc AS  BEGIN      SELECT name FROM SYSOBJECTS END go  DECLARE @t TABLE (name varchar(100)) INSERT @t (name) exec myproc
+Declare @Phone nvarchar(30);  Declare @Fax nvarchar(30);   select @Phone = phone , @Fax = fax from customer where customerID = 1;

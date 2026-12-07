@@ -1,0 +1,3 @@
+__code-examples__javascript__hr_react__?
+const ColoredLine = ({ color }) =&gt; (     &lt;hr         style={{             color: color,             backgroundColor: color,             height: 5         }}     /&gt; );
+&lt;hr  style={{     color: '#000000',     backgroundColor: '#000000',     height: .5,     borderColor : '#000000' }}/&gt; 

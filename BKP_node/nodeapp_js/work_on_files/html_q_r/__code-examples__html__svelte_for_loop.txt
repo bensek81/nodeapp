@@ -1,0 +1,3 @@
+__code-examples__html__svelte_for_loop__?
+&lt;ul&gt; 	{#each cats as cat} 		&lt;li&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.youtube.com/watch?v={cat.id}&quot;&gt; 			{cat.name} 		&lt;/a&gt;&lt;/li&gt; 	{/each} &lt;/ul&gt;
+{#each {length: 3} as _, i}     &lt;li&gt;{i + 1}&lt;/li&gt; {/each}

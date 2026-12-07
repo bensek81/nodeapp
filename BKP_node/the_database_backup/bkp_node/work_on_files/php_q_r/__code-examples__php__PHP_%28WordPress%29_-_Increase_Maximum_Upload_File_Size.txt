@@ -1,0 +1,2 @@
+__code-examples__php__PHP_%28WordPress%29_-_Increase_Maximum_Upload_File_Size__?
+// Increase Maximum Upload File Size @ini_set( 'upload_max_filesize' , '128M' ); //set this to a value &gt; than your backup @ini_set( 'post_max_size', '128M'); //set this to a value &gt; than your backup @ini_set( 'memory_limit', '256M' ); //set this to a value &gt; than your backup @ini_set( 'max_execution_time', '300' ); //set this to 0 (infinite) @ini_set( 'max_input_time', '300' );

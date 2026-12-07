@@ -1,0 +1,2 @@
+__code-examples__javascript__componentdidmount_hooks__?
+For componentDidMount useEffect(() =&gt; {   // Your code here }, []);  For componentDidUpdate useEffect(() =&gt; {   // Your code here }, [yourDependency]);  For componentWillUnmount useEffect(() =&gt; {   // componentWillUnmount   return () =&gt; {      // Your code here   } }, [yourDependency]); 

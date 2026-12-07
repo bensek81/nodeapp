@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_product_of_vector__?
+#include &lt;functional&gt; // multiplies #include &lt;numeric&gt; // accumulate // ... std::vector&lt;int&gt; v {2,3,4}; int result = std::accumulate(v.begin(), v.end(), 1, std::multiplies&lt;int&gt;());

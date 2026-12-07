@@ -1,0 +1,6 @@
+__code-examples__javascript__jquery_run_after_page_load__?
+$(window).on('load', function() {  // code here });
+$(document).ready(function() {  }); 
+$(document).ready(function() {     // Code to run as soon as the page is ready })
+$(function(){   // equal to $( document ).ready(function() { });   
+// jQuery document ready function $(function() {  // do stuff });

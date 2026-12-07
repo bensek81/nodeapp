@@ -1,0 +1,6 @@
+__code-examples__python__replacing_values_in_pandas_dataframe__?
+df['column'] = df['column'].str.replace(',','-') df 
+# this will replace &quot;Boston Celtics&quot; with &quot;Omega Warrior&quot; df.replace(to_replace =&quot;Boston Celtics&quot;, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;value =&quot;Omega Warrior&quot;) 
+ df['coloum'] = df['coloum'].replace(['value_1','valu_2'],'new_value')
+df.loc[df['column'] == 'column_value', 'column'] = 'new_column_value'
+# importing pandas as pd import pandas as pd &nbsp;&nbsp; # Making data frame from the csv file df = pd.read_csv(&quot;nba.csv&quot;) &nbsp;&nbsp; # this will replace &quot;Boston Celtics&quot; and &quot;Texas&quot; with &quot;Omega Warrior&quot; df.replace(to_replace =[&quot;Boston Celtics&quot;, &quot;Texas&quot;],&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;value =&quot;Omega Warrior&quot;) 

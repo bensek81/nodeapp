@@ -1,0 +1,2 @@
+__code-examples__php__how_to_create_a_logfile_in_php%3F__?
+&lt;?php //Something to write to txt log $log  = &quot;User: &quot;.$_SERVER['REMOTE_ADDR'].' - '.date(&quot;F j, Y, g:i a&quot;).PHP_EOL.         &quot;Attempt: &quot;.($result[0]['success']=='1'?'Success':'Failed').PHP_EOL.         &quot;User: &quot;.$username.PHP_EOL.         &quot;-------------------------&quot;.PHP_EOL;  //Save string to log, use FILE_APPEND to append. file_put_contents('./log_'.date(&quot;j.n.Y&quot;).'.log', $log, FILE_APPEND);

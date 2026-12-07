@@ -1,0 +1,2 @@
+__code-examples__php__remove_storefront_footer__?
+// remove default storefront footer (credit) function pk_remove_storefront_footer() { 	remove_action('storefront_footer', 'storefront_credit', 20); } add_action('init', 'pk_remove_storefront_footer', 10);

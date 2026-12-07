@@ -1,0 +1,3 @@
+__code-examples__sql__t_sql_null_or_empty_string__?
+select * from vendor where isnull(vendor_email,'') = ''
+IF ISNULL(@param) OR @param = '' THEN doSomething...

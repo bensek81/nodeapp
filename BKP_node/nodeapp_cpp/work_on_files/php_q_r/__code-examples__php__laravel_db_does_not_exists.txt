@@ -1,0 +1,2 @@
+__code-examples__php__laravel_db_does_not_exists__?
+if (DB::table('orders')-&gt;where('finalized', 1)-&gt;exists()) {     // ... }  if (DB::table('orders')-&gt;where('finalized', 1)-&gt;doesntExist()) {     // ... }

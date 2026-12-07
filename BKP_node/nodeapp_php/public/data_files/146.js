@@ -1,0 +1,24 @@
+146
+
+Tue Oct 12 2021 10:12:16 GMT+0000 (temps universel coordonné)
+
+ Get the number of days between two dates in PHP
+
+//get Date diff as intervals  $d1 = new DateTime("2018-01-10 00:00:00"); $d2 = new DateTime("2019-05-18 01:23:45"); $interval = $d1->diff($d2); $diffInSeconds = $interval->s; //45 $diffInMinutes = $interval->i; //23 $diffInHours   = $interval->h; //8 $diffInDays    = $interval->d; //21 $diffInMonths  = $interval->m; //4 $diffInYears   = $interval->y; //1  //or get Date difference as total difference $d1 = strtotime("2018-01-10 00:00:00"); $d2 = strtotime("2019-05-18 01:23:45"); $totalSecondsDiff = abs($d1-$d2); //42600225 $totalMinutesDiff = $totalSecondsDiff/60; //710003.75 $totalHoursDiff   = $totalSecondsDiff/60/60;//11833.39 $totalDaysDiff    = $totalSecondsDiff/60/60/24; //493.05 $totalMonthsDiff  = $totalSecondsDiff/60/60/24/30; //16.43 $totalYearsDiff   = $totalSecondsDiff/60/60/24/365; //1.35
+$startDate = new DateTime("2019-10-27");
+$endDate = new DateTime("2020-04-11");
+$difference = $endDate - > diff($startDate);
+echo $difference - > format("%a");
+$now = time(); // or your date as well $your_date = strtotime("2010-01-31"); $datediff = $now - $your_date;  echo round($datediff / (60 * 60 * 24));
+$from_date = '01-01-2013';
+$to_date = '05-01-2013';
+$from_date = new DateTime($from_date);
+$to_date = new DateTime($to_date);
+for ($date = $from_date; $date <= $to_date; $date - > modify('+1 day')) {
+    echo $date - > format('l').
+    "\n";
+}
+date('Y/m/d', strtotime("-1 days"));
+Or Use DateTime class like this - $date = new DateTime();
+echo $date - > modify("-1 days") - > format('Y-m-d');
+

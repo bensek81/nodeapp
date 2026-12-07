@@ -1,0 +1,4 @@
+__code-examples__python__python_selenium_screenshot__?
+driver.save_screenshot(&quot;screenshot.png&quot;)
+from selenium import webdriver from time import sleep  driver = webdriver.Firefox() driver.get('https://www.python.org') sleep(1)  driver.get_screenshot_as_file(&quot;screenshot.png&quot;) driver.quit() print(&quot;end...&quot;)
+Java Yes, it is possible. The following example is in Java:  WebDriver driver = new FirefoxDriver(); driver.get(&quot;http://www.google.com/&quot;); File scrFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE); // Now you can do whatever you need to do with it, for example copy somewhere FileUtils.copyFile(scrFile, new File(&quot;c:\\tmp\\screenshot.png&quot;));

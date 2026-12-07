@@ -1,0 +1,6 @@
+__code-examples__python__python_datetime_to_string_iso_8601__?
+from datetime import datetime my_date = datetime.now() print(my_date.strftime('%Y-%m-%dT%H:%M:%S.%f%z'))
+from datetime import datetime my_date = datetime.now() print(my_date.isoformat())
+__code-examples__python__python_datetime_to_string_iso_8601__?
+from datetime import datetime my_date = datetime.now() print(my_date.strftime('%Y-%m-%dT%H:%M:%S.%f%z'))
+from datetime import datetime my_date = datetime.now() print(my_date.isoformat())

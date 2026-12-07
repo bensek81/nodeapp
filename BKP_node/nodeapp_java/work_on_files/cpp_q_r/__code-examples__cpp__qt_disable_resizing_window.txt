@@ -1,0 +1,3 @@
+__code-examples__cpp__qt_disable_resizing_window__?
+// in QMainWindow this-&gt;statusBar()-&gt;setSizeGripEnabled(false);
+void MyDialog::MyDialog() { 	// Qt::Widget, Qt::Window or Qt::Dialog.   setWindowFlags(Qt::Dialog | Qt::MSWindowsFixedSizeDialogHint); } 

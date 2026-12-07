@@ -1,0 +1,2 @@
+__code-examples__php__php_create_file_if_not_exist__?
+&lt;?php  $file = 'test.txt';  if(!is_file($file)){     $contents = 'This is a test!';           // Some simple example content.     file_put_contents($file, $contents);     // Save our content to the file. }  ?&gt; 

@@ -1,0 +1,4 @@
+__code-examples__shell__install_spyder_conda__?
+conda install -c anaconda spyder
+#To install specific package version into a specific named environment conda install package-name=2.3.4 -n some-environment
+print(2 ** 3)

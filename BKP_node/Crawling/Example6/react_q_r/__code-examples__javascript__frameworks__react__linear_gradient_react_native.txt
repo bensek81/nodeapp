@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__linear_gradient_react_native__?
+yarn add react-native-linear-gradient__code-examples__javascript__frameworks__react__linear_gradient_react_native__?
+import LinearGradient from 'react-native-linear-gradient'; // Within your render function<LinearGradient colors={['#4c669f', '#3b5998', '#192f6a']} style={styles.linearGradient}>  <Text style={styles.buttonText}>    Sign in with Facebook  </Text></LinearGradient> // Later on in your styles..var styles = StyleSheet.create({  linearGradient: {    flex: 1,    paddingLeft: 15,    paddingRight: 15,    borderRadius: 5  },  buttonText: {    fontSize: 18,    fontFamily: 'Gill Sans',    textAlign: 'center',    margin: 10,    color: '#ffffff',    backgroundColor: 'transparent',  },});__code-examples__javascript__frameworks__react__linear_gradient_react_native__?
+<button style={{ backgroundImage: `linear-gradient(to right, rgba(0, 224, 255, 1), rgba(0, 133, 255, 1))`, }} >
+__code-examples__javascript__frameworks__react__linear_gradient_react_native__?
+npx expo install expo-linear-gradient

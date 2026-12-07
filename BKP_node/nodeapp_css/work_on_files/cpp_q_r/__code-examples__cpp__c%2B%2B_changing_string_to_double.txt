@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_changing_string_to_double__?
+#include &lt;iostream&gt; using namespace std; int main() { &nbsp; &nbsp;char s[20] = &quot;18.2894 is a number&quot;; &nbsp; &nbsp;char *p; &nbsp; &nbsp;double result; &nbsp; &nbsp;result = strtod(s, &amp;p); &nbsp; &nbsp;cout&lt;&lt;&quot;The number after conversion of string : &quot;&lt;&lt;result; &nbsp; &nbsp;return(0); }

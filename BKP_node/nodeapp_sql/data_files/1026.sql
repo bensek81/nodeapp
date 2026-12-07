@@ -1,0 +1,14 @@
+1026
+
+Tue Oct 12 2021 10:55:18 GMT+0100 (GMT+01:00)
+
+ find value if not null in sql
+
+SELECT
+  FIRST_NAME,
+  MANAGER_ID
+FROM
+  EMPLOYEES
+WHERE
+  MANAGER_ID IS NOT NULL;
+

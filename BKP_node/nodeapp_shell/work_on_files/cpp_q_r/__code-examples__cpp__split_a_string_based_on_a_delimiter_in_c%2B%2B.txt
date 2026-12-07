@@ -1,0 +1,2 @@
+__code-examples__cpp__split_a_string_based_on_a_delimiter_in_c%2B%2B__?
+void tokenize(string &amp;str, char delim, vector&lt;string&gt; &amp;out) { 	size_t start; 	size_t end = 0;  	while ((start = str.find_first_not_of(delim, end)) != string::npos) 	{ 		end = str.find(delim, start); 		out.push_back(str.substr(start, end - start)); 	} }  int main() {     string s=&quot;a;b;c&quot;;     char d=';';     vector&lt;string&gt; a;     tokenize(s,d,a);     for(auto it:a)  cout&lt;&lt;it&lt;&lt;&quot; &quot;;      return 0; }

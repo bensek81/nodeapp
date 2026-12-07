@@ -1,0 +1,3 @@
+__code-examples__python__ggplot2_histogram__?
+library(ggplot2) # Basic histogram ggplot(df, aes(x=weight)) + geom_histogram() # Change the width of bins ggplot(df, aes(x=weight)) +    geom_histogram(binwidth=1) # Change colors p&lt;-ggplot(df, aes(x=weight)) +    geom_histogram(color=&quot;black&quot;, fill=&quot;white&quot;) p
+# Add mean line p+ geom_vline(aes(xintercept=mean(weight)),             color=&quot;blue&quot;, linetype=&quot;dashed&quot;, size=1) # Histogram with density plot ggplot(df, aes(x=weight)) +   geom_histogram(aes(y=..density..), colour=&quot;black&quot;, fill=&quot;white&quot;)+  geom_density(alpha=.2, fill=&quot;#FF6666&quot;) 

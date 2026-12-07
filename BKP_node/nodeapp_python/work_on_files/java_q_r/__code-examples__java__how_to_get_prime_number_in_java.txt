@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_prime_number_in_java__?
+public class Prime {     public static void main(String[] args) {          int num = 29;         boolean flag = false;         for(int i = 2; i &lt;= num/2; ++i){             if(num % i == 0){                 flag = true;                 break;             }         }          if (!flag)             System.out.println(num + &quot; is a prime number.&quot;);         else             System.out.println(num + &quot; is not a prime number.&quot;); }}

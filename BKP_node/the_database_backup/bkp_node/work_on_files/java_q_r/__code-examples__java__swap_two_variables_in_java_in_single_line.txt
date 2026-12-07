@@ -1,0 +1,2 @@
+__code-examples__java__swap_two_variables_in_java_in_single_line__?
+// swap two variables in java in single line public class SwapTwoVariablesInOneLine {    public static void main(String[] args)    {       int x = 23;       int y = 75;       System.out.println(&quot;Before swapping two numbers: x = &quot; + x + &quot; y = &quot; + y);       x = x ^ y ^ (y = x);       System.out.println(&quot;After swapping two numbers: x = &quot; + x + &quot; y = &quot; + y);    } }

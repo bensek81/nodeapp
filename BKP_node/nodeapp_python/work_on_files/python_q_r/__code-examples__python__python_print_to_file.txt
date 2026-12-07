@@ -1,0 +1,7 @@
+__code-examples__python__python_print_to_file__?
+file = open(&quot;text.txt&quot;, &quot;w&quot;)  file.write(&quot;Your text goes here&quot;)  file.close()  'r' open for reading (default) 'w' open for writing, truncating the file first 'x' open for exclusive creation, failing if the file already exists 'a' open for writing, appending to the end of the file if it exists
+file = open(&ldquo;testfile.txt&rdquo;,&rdquo;w&rdquo;)&nbsp; &nbsp; file.write(&ldquo;Hello World&rdquo;)&nbsp; file.write(&ldquo;This is our new text file&rdquo;)&nbsp; file.write(&ldquo;and this is another line.&rdquo;)&nbsp; file.write(&ldquo;Why? Because we can.&rdquo;)&nbsp; &nbsp; file.close()&nbsp;
+import sys  # only this print call will write in the file print(&quot;Hello Python!&quot;, file=open('output.txt','a'))  # not this one (std output) print(&quot;Not written&quot;)  # any further print will be done in the file sys.stdout = open('output.txt','wt') print(&quot;Hello Python!&quot;)
+import sys  print('This message will be displayed on the screen.')  original_stdout = sys.stdout # Save a reference to the original standard output  with open('filename.txt', 'w') as f:     sys.stdout = f # Change the standard output to the file we created.     print('This message will be written to a file.')     sys.stdout = original_stdout # Reset the standard output to its original value 
+with open(filename,&quot;w&quot;) as f:   f.write('Hello World')
+with open(&quot;file.txt&quot;, &quot;w&quot;) as file:   for line in [&quot;hello&quot;, &quot;world&quot;]:     file.write(line)

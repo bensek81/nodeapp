@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__how_to_add_react.memo_in_export_list__?
+export const MemoMainPostTopic = React.memo(MainPostTopic);
+ 
+
+//or
+
+const MainPostTopic = memo(() => {
+ ...
+})
+export { MainPostTopic };

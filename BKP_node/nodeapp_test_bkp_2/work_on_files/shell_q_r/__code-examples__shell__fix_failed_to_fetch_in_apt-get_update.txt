@@ -1,0 +1,2 @@
+__code-examples__shell__fix_failed_to_fetch_in_apt-get_update__?
+This error can happen when fetching the latest repositories during &quot;apt-get update&quot; was interrupted, and a subsequent &quot;apt-get update&quot; is not able to resume the interrupted fetch. In this case, remove the content in /var/lib/apt/lists before retrying &quot;apt-get update&quot;.  $ sudo rm -rf /var/lib/apt/lists/* $ sudo apt-get update If the above does not solve the problem, use the following commands instead.  $ sudo rm -R /var/lib/apt/lists/partial/* $ sudo apt-get update

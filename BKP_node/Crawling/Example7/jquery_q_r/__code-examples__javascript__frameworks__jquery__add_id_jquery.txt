@@ -1,0 +1,54 @@
+__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+$('element').attr('id', 'value');__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+var $newdiv1 = $( "<div id='object1'></div>" ),
+  newdiv2 = document.createElement( "div" ),
+  existingdiv1 = document.getElementById( "foo" );
+ 
+$( "body" ).append( $newdiv1, [ newdiv2, existingdiv1 ] );
+__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+$( "li" ).add( "<p id='new'>new paragraph</p>" )
+  .css( "background-color", "red" );
+__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+$( "p" ).add( "div" ).addClass( "widget" );
+var pdiv = $( "p" ).add( "div" );
+__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>id demo</title>
+  <style>
+  div {
+    width: 90px;
+    height: 90px;
+    float: left;
+    padding: 5px;
+    margin: 5px;
+    background-color: #eee;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<div id="notMe"><p>id="notMe"</p></div>
+<div id="myDiv">id="myDiv"</div>
+ 
+<script>
+$( "#myDiv" ).css( "border", "3px solid red" );
+</script>
+ 
+</body>
+</html>
+__code-examples__javascript__frameworks__jquery__add_id_jquery__?
+<h2>Greetings</h2>
+<div class="container">
+  <div class="inner">
+    Hello
+    <p>Test</p>
+  </div>
+  <div class="inner">
+    Goodbye
+    <p>Test</p>
+  </div>
+</div>

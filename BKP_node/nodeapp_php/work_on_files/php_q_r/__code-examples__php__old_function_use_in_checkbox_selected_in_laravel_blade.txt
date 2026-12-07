@@ -1,0 +1,2 @@
+__code-examples__php__old_function_use_in_checkbox_selected_in_laravel_blade__?
+// old selected checkbox in blade template using old function &lt;label class=&quot;form-check-inline&quot;&gt;     &lt;input class=&quot;form-check-input&quot; type=&quot;checkbox&quot; name=&quot;hobby[]&quot; value=&quot;1&quot;  	{{ (is_array(old('hobby')) &amp;&amp; in_array(1, old('hobby'))) ? ' checked' : '' }}&gt; football &lt;/label&gt; //@sujay

@@ -1,0 +1,3 @@
+__code-examples__cpp__if_else_program_in_c_%2B%2B__?
+if (condition) {     // block of code if condition is true } else {     // block of code if condition is false }
+// Program to check whether an integer is positive or negative // This program considers 0 as a positive number  #include &lt;iostream&gt; using namespace std;  int main() {      int number;      cout &lt;&lt; &quot;Enter an integer: &quot;;     cin &gt;&gt; number;     if (number &gt;= 0) {         cout &lt;&lt; &quot;You entered a positive integer: &quot; &lt;&lt; number &lt;&lt; endl;     }     else {         cout &lt;&lt; &quot;You entered a negative integer: &quot; &lt;&lt; number &lt;&lt; endl;     }     cout &lt;&lt; &quot;This line is always printed.&quot;;     return 0; }

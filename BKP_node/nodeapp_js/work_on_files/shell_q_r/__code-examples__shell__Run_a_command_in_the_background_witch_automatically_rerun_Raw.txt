@@ -1,0 +1,2 @@
+__code-examples__shell__Run_a_command_in_the_background_witch_automatically_rerun_Raw__?
+#!/bin/bash  if [[ $1 == &quot;--non-background&quot; ]] then         yourCommand         sleep 120         ./start.sh         exit else         screen -AmdS soulbot ./start.sh --non-background fi

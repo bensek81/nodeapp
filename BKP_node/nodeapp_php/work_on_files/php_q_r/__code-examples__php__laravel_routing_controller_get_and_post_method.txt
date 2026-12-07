@@ -1,0 +1,2 @@
+__code-examples__php__laravel_routing_controller_get_and_post_method__?
+Route::match(['GET', 'POST'], '/page-name', [App\Http\Controllers\NameController::class, 'index']); 

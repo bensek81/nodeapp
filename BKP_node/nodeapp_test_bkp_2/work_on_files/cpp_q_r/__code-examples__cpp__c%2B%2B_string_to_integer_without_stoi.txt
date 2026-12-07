@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_string_to_integer_without_stoi__?
+#include &lt;iostream&gt; #include &lt;sstream&gt;  using namespace std;  int main()  {     string s = &quot;999&quot;;      stringstream degree(s);      int x = 0;     degree &gt;&gt; x;      cout &lt;&lt; &quot;Value of x: &quot; &lt;&lt; x; }

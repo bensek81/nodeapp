@@ -1,0 +1,4 @@
+__code-examples__shell__bash_message_partial_match__?
+if [[ $string == *&quot;foo&quot;* ]]; then   echo &quot;It's there!&quot; fi
+string=&quot;My string&quot; 
+if [ $string ?? 'foo' ]; then   echo &quot;It's there!&quot; fi 

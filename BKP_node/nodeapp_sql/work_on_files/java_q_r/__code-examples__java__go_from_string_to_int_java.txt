@@ -1,0 +1,5 @@
+__code-examples__java__go_from_string_to_int_java__?
+String myString = &quot;1234&quot;; int foo = Integer.parseInt(myString);
+int result = Integer.parseInt(&quot;500&quot;); System.out.println(result) // prints 500 as int
+String myString = &quot;1234&quot;; int number = Integer.parseInt(myString);
+class scratch{     public static void main(String[] args) {         String str = &quot;54&quot;;         int num = Integer.parseInt(&quot;54&quot;);         double doub = Double.parseDouble(&quot;54&quot;);     } }

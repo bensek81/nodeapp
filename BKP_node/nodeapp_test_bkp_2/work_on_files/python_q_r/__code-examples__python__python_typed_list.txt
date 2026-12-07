@@ -1,0 +1,4 @@
+__code-examples__python__python_typed_list__?
+from typing import List  to_addresses: List[str] 
+from typing import List  def my_func(l: List[int]):     pass 
+# For collections, the name of the type is capitalized, and the # name of the type inside the collection is in brackets x: List[int] = [1] x: Set[int] = {6, 7}    # For simple built-in types, just use the name of the type x: int = 1 x: float = 1.0 x: bool = True x: str = &quot;test&quot; x: bytes = b&quot;test&quot;

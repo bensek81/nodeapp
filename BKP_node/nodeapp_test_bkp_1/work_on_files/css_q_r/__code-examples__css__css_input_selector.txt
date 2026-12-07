@@ -1,0 +1,5 @@
+__code-examples__css__css_input_selector__?
+/* For Example, If we want to change css of &quot;text&quot; type from &lt;input&gt; we do this:*/  input[type=text] {     /* Your Code Here */  }
+input[type=&quot;text&quot;] {   background-color: blue; }
+tag[name=&quot;nameofthetag&quot;] { 	//style your html tag }  Example:  &lt;input type=&quot;submit&quot; value=&quot;Go&quot; name=&quot;goButton&quot;&gt; input[name=&quot;goButton&quot;] {   background: red; }
+input[type=&quot;text&quot;] {  font-size: 0.9em;  padding-top: 0.35rem;}

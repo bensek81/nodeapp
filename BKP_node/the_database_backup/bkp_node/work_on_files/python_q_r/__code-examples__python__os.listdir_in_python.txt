@@ -1,0 +1,4 @@
+__code-examples__python__os.listdir_in_python__?
+#import libs import os  #set path of file or website on which listdir is to be applied path='/users/desktop/dummy'  #Print all data in path  for file in os.listdir(path):   print(file)
+os.chdir(&quot;directory name&quot;)
+from os import listdir  ## Prints the current directory as a list (including file types) print(os.listdir()) 

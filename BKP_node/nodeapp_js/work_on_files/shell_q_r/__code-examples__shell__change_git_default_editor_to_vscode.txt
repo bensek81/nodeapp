@@ -1,0 +1,4 @@
+__code-examples__shell__change_git_default_editor_to_vscode__?
+git config --global core.editor &quot;code --wait&quot;
+git config --global core.editor code
+git config --global core.editor &quot;'C:\Program Files (x86)\Microsoft VS Code\code.exe' -w&quot; 

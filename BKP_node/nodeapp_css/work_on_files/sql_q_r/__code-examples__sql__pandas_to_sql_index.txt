@@ -1,0 +1,2 @@
+__code-examples__sql__pandas_to_sql_index__?
+resultDf.to_sql('table_name', engine, schema=&quot;schema_name&quot;, if_exists=&quot;append&quot;, index=False)

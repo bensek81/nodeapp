@@ -1,0 +1,2 @@
+__code-examples__java__java_timestamp_from_string__?
+//parse ISO local date time String LocalDateTime timestamp=LocalDateTime.parse(&quot;2007-12-03T10:15:30&quot;); //parse custom String DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy MM dd HH:mm&quot;); LocalDate parsedDate = LocalDate.parse(&quot;1970 01 01 00:00&quot;, formatter);

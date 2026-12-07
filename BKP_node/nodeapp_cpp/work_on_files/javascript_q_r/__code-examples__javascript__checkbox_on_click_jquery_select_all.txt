@@ -1,0 +1,2 @@
+__code-examples__javascript__checkbox_on_click_jquery_select_all__?
+$(&quot;#checkAll&quot;).click(function(){     $('input:checkbox').not(this).prop('checked', this.checked); }); 

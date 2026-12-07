@@ -1,0 +1,6 @@
+__code-examples__css__css_grid_cheat_sheet__?
+grid-template-columns: 1fr 1fr 2fr
+grid-template-rows: 50px 100px
+grid-template-columns: 90px 50px 120px
+.item {   grid-column-start: &lt;number&gt; | &lt;name&gt; | span &lt;number&gt; | span &lt;name&gt; | auto;   grid-column-end: &lt;number&gt; | &lt;name&gt; | span &lt;number&gt; | span &lt;name&gt; | auto;   grid-row-start: &lt;number&gt; | &lt;name&gt; | span &lt;number&gt; | span &lt;name&gt; | auto;   grid-row-end: &lt;number&gt; | &lt;name&gt; | span &lt;number&gt; | span &lt;name&gt; | auto; }
+.container {   display: grid | inline-grid; }

@@ -1,0 +1,2 @@
+__code-examples__php__how_to_use_groupby_and_orderby_together_in_laravel__?
+You can use unique('field_name'); instead of groupBy('field_name'); /**  * Show the application dashboard.  *  * @return \Illuminate\Http\Response  */ public function index() {     $messages = Message::select(&quot;*&quot;)                             -&gt;where('receiver_id',$id)                             -&gt;orderBy('created_at', 'desc')                             -&gt;get()                             -&gt;unique('sender_id');        dd($messages); }

@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__empty_input_of_clone_jquery__?
+$(document).ready(function() {
+  $(".Add").click(function() {
+    $(".formi")
+      .eq(0)
+      .clone()
+      .find("input").val("").end() // ***
+      .show()
+      .insertAfter(".formi:last");
+    
+  });
+  $('.all').on('click', ".cancel", function() {
+      $(this).closest('.formi').remove();
+    });
+});

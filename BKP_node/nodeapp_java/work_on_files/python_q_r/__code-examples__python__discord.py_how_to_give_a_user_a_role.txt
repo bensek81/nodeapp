@@ -1,0 +1,5 @@
+__code-examples__python__discord.py_how_to_give_a_user_a_role__?
+# If ctx is not defined and you are handling a message, use this code ctx = await bot.get_context(message)  # This is the code needed to give a user a role member = ctx.message.author # Member object that you want to add the role to role = discord.utils.get(lambda role: role.name == &quot;Role Name&quot;, ctx.guild.roles) # The role object await member.add_roles(role) # Adds the role to the member
+member = message.author var = discord.utils.get(message.guild.roles, name = &quot;role name&quot;) member.add_role(var)
+@client.command(aliases=['make_role']) @commands.has_permissions(manage_roles=True) # Check if the user executing the command can manage roles async def create_role(ctx, *, name): 	guild = ctx.guild 	await guild.create_role(name=name) 	await ctx.send(f'Role `{name}` has been created')
+guild = ctx.guild await guild.create_role(name=&quot;role name&quot;) 

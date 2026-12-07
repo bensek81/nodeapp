@@ -1,0 +1,7 @@
+__code-examples__python__python_random_word__?
+#First pip install random-word from random_word import RandomWords r = RandomWords()  # Return a single random word r.get_random_word() # Return list of Random words r.get_random_words() # Return Word of the day r.word_of_the_day() 
+#easy random word generator import random words = (&quot;Rock&quot;, &quot;Paper&quot;, &quot;scissor&quot;) word = random.choice(words) correct = word print(word)
+from RandomWordGenerator import RandomWord  # Creating a random word object rw = RandomWord(max_word_size,                 constant_word_size=True,                 include_digits=False,                 special_chars=r&quot;@_!#$%^&amp;*()&lt;&gt;?/\|}{~:&quot;,                 include_special_chars=False) 
+from RandomWordGenerator import RandomWord  rw = RandomWord(max_word_size=5,                 constant_word_size=False)  print(rw.generate()) 
+Output will be some random word like &gt; hdsjq 
+Output will be some random word like &gt; gw 

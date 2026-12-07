@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__google_places_autocomplete_react_native__?
+yarn add react-native-google-places-autocomplete
+__code-examples__javascript__frameworks__react__google_places_autocomplete_react_native__?
+<GooglePlacesAutocomplete
+  placeholder='Enter Location'
+  minLength={2}
+  autoFocus={false}
+  returnKeyType={'default'}
+  fetchDetails={true}
+  styles={{
+    textInputContainer: {
+      backgroundColor: 'grey',
+    },
+    textInput: {
+      height: 38,
+      color: '#5d5d5d',
+      fontSize: 16,
+    },
+    predefinedPlacesDescription: {
+      color: '#1faadb',
+    },
+  }}
+/>

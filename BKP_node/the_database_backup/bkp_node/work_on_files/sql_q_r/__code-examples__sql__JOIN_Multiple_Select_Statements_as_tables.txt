@@ -1,0 +1,2 @@
+__code-examples__sql__JOIN_Multiple_Select_Statements_as_tables__?
+SELECT t1.ks, t1.[# Tasks], COALESCE(t2.[# Late], 0) AS [# Late] FROM      (SELECT ks, COUNT(*) AS '# Tasks' FROM Table GROUP BY ks) t1 LEFT JOIN     (SELECT ks, COUNT(*) AS '# Late' FROM Table WHERE Age &gt; Palt GROUP BY ks) t2 ON (t1.ks = t2.ks); 

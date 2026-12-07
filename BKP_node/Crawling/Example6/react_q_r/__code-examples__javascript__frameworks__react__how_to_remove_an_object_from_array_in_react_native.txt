@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__how_to_remove_an_object_from_array_in_react_native__?
+const items = ['a', 'b', 'c', 'd', 'e', 'f']
+const valueToRemove = 'c'
+const filteredItems = items.filter(item => item !== valueToRemove)
+// ["a", "b", "d", "e", "f"]

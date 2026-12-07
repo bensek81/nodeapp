@@ -1,0 +1,5 @@
+__code-examples__python__python_selenium_clear_input__?
+element = driver.find_element_by_xpath('//*') element = element.get_attribute('innerHTML')
+driver.find_element_by_id('foo').clear()
+driver.find_element_by_xpath(username_input).send_keys(&ldquo;username&rdquo;)driver.find_element_by_xpath(password_input).send_keys(&ldquo;password&rdquo;)driver.find_element_by_xpath(login_submit).click()
+element.text

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__get_value_for_radio_button_in_jquery_label__?
+$('input[name="name_of_your_radiobutton"]:checked').val();__code-examples__javascript__frameworks__jquery__get_value_for_radio_button_in_jquery_label__?
+By LOVE
+Here , name=Gender is the name attribute value of the radio button
+
+$("input[name='Gender']:checked").val()__code-examples__javascript__frameworks__jquery__get_value_for_radio_button_in_jquery_label__?
+$('form input[type=radio]:checked').val();__code-examples__javascript__frameworks__jquery__get_value_for_radio_button_in_jquery_label__?
+//id you have a label to your checkbox use this one
+$("input[type='radio']:checked").parent().text()

@@ -1,0 +1,2 @@
+__code-examples__cpp__one_dimensiol_array_to_two_dimen_c%2B%2B__?
+int arrayOne[100]; /// One dimensional int arrayTwo[10][10];  for(int i = 0;i&lt;10;i++){  for(int j = 0;j&lt;10;j++){    arrayTwo[i][j] = arrayOne[(i * 10) + j];    //replace 10 width the width of the array when its multidimensional  } }  //pee pee poo poo :))))(((

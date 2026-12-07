@@ -1,0 +1,2 @@
+__code-examples__python__TypeError%3A_exceptions_must_derive_from_BaseException__?
+#When using raise, it must be given an Exeption class or one that inherits from it. #e.g.ValueError, IndexError, KeyError raise ValueError(&quot;I'm a fancy error message&quot;)

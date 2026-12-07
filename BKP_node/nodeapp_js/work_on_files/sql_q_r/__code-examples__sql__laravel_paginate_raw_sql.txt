@@ -1,0 +1,2 @@
+__code-examples__sql__laravel_paginate_raw_sql__?
+$items = DB::table('team')        -&gt;selectRaw('SELECT *,earth_distance(ll_to_earth(team.lat, team.lng), ll_to_earth(23.1215939329,113.3096030895)) AS distance')     -&gt;whereRaw('earth_box(ll_to_earth(23.1215939329,113.3096030895),1000) @&gt; ll_to_earth(team.lat, team.lng)')     -&gt;paginate(10);  foreach($items as $item) {     echo $item-&gt;distance; }

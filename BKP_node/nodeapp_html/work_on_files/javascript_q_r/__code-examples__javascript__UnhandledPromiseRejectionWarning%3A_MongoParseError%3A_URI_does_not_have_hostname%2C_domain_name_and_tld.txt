@@ -1,0 +1,3 @@
+__code-examples__javascript__UnhandledPromiseRejectionWarning%3A_MongoParseError%3A_URI_does_not_have_hostname%2C_domain_name_and_tld__?
+Ensure special characters in your password are encoded.  For example if your password contains '#' you should replace the literal '#' character with '%23' where 23 is the hex code for '#'  see: https://docs.atlas.mongodb.com/troubleshoot-connection/#special-characters-in-connection-string-password
+You should encode your password, for example, my password  had # character in it I used this site to convert # to hex which is 23 https://cryptii.com/pipes/hex-to-text Now, after converting it you need to put it inside your js  file like this %23 

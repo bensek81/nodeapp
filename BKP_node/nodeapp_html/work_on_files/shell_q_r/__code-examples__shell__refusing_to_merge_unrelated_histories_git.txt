@@ -1,0 +1,6 @@
+__code-examples__shell__refusing_to_merge_unrelated_histories_git__?
+git pull origin master --allow-unrelated-histories
+git pull origin branchname --allow-unrelated-histories 
+git pull origin master --allow-unrelated-histories 
+I think its get sorted after using below command &gt;git pull --allow-unrelated-histories
+git pull origin master --allow-unrelated-histories then when asked for merging vim editor opens click insert (i) type msg and :wq to save and exit

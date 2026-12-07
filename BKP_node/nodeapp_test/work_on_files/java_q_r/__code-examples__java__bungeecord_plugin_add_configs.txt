@@ -1,0 +1,2 @@
+__code-examples__java__bungeecord_plugin_add_configs__?
+// Load config Configuration config = ConfigurationProvider.getProvider(YamlConfiguration.class).load(new File(getDataFolder(), &quot;config.yml&quot;));  // Sets a string config.set('test', 'This is a test'); // Loads a string config.getString('test'); // test  // Save config ConfigurationProvider.getProvider(YamlConfiguration.class).save(config, new File(getDataFolder(), &quot;config.yml&quot;));

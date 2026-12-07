@@ -1,0 +1,2 @@
+__code-examples__python__module_subprocess_has_no_attribute_popen__?
+You are probably shadowing the built in subprocess.py with your own file. Do not name your files the same thing as the externals you are importing.

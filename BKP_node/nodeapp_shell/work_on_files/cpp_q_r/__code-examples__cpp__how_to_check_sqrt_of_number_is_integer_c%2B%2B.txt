@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_sqrt_of_number_is_integer_c%2B%2B__?
+bool isPerfectSquare(long double x)  {      // Find floating point value of     // square root of x.    long double sr = sqrt(x);       // If square root is an integer    return ((sr - floor(sr)) == 0);  } 

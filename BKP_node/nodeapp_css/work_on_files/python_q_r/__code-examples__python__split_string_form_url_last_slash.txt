@@ -1,0 +1,2 @@
+__code-examples__python__split_string_form_url_last_slash__?
+url = 'http://www.test.com/TEST1' l = url.split('/', -1)[-1]

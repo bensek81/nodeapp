@@ -1,0 +1,4 @@
+__code-examples__php__composer_autoload__?
+composer dumpautoload -o
+require __DIR__ . '/vendor/autoload.php';  $log = new Monolog\Logger('name'); $log-&gt;pushHandler(new Monolog\Handler\StreamHandler('app.log', Monolog\Logger::WARNING)); $log-&gt;addWarning('Foo');
+composer require name-of-package

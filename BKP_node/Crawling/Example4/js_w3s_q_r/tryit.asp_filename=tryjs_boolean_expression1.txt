@@ -1,0 +1,16 @@
+tryit.asp?filename=tryjs_boolean_expression1__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Booleans</h2>
+<p>Display the value of Boolean(10 > 9):</p>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = Boolean(10 > 9);
+</script>
+
+</body>
+</html>

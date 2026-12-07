@@ -1,0 +1,4 @@
+__code-examples__sql__sql_change_column_name_based_on_value__?
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;
+SELECT CASE lower(col1) 	WHEN 'agree' THEN 'Ok'     ELSE         CASE              WHEN col2 = 1 THEN 'Ko'             ELSE 'Maybe'         END END AS my_result FROM table_name;
+ALTER TABLE `table_name`  CHANGE `old_name` `new_name` VARCHAR(10)  CHARACTER SET utf8  COLLATE utf8_general_ci NULL  DEFAULT NULL;

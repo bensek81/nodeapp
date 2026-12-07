@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_GLFWwindow%2A_to_IntPtr__?
+// C++/CLR // Convert to IntPtr IntPtr ptr(window);  // Convert back to GLFWwindow* (GLFWwindow*) ptr.ToPointer();

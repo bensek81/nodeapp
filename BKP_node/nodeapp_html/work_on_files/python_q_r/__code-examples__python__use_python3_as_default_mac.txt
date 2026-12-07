@@ -1,0 +1,5 @@
+__code-examples__python__use_python3_as_default_mac__?
+ln -s -f /usr/local/bin/python3.7 /usr/local/bin/python 
+# it is said not to do but I used it anyway, because of the conveniency $ echo &quot;alias python=/usr/local/bin/python3.7&quot; &gt;&gt; ~/.zshrc 
+$ brew install pyenv 
+[ -e ~/.profile ] &amp;&amp; . ~/.profile 

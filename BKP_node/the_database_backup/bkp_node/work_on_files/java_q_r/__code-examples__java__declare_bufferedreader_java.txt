@@ -1,0 +1,4 @@
+__code-examples__java__declare_bufferedreader_java__?
+import java.io.BufferedReader; // BufferedReader reader = new BufferedReader(new InputStreamReader(System.in)); System.out.println(reader.readLine());
+class Main { 	public static void main (String[] args) throws IOException{                        		BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); 		String[] str = br.readLine().split(&quot; &quot;);      // 6 2 		String[] input = br.readLine().split(&quot; &quot;);   // 1 2 3 4 5 6   		int n = Integer.parseInt(str[0]);  // 6 		int k = Integer.parseInt(str[1]);  // 2  		       	int [] arr = new int [n]; 		       	for(int i=0; i&lt;n; i++)  		{          arr[i] = Integer.parseInt(input[i]);  // 1 2 3 4 5 6         } 	   	   	} } 
+BufferedReader br = new BufferedReader(new InputStreamReader(System.in));

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_set_view_width_programmatically_in_android__?
+View view = findViewById(R.id.nutrition_bar_filled); LayoutParams layoutParams = view.getLayoutParams(); layoutParams.width = newWidth; view.setLayoutParams(layoutParams);

@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_scroll_to_bottom_of_div__?
+// To scroll to the bottom of a div const theElement = document.getElementById('elementID');  const scrollToBottom = (node) =&gt; { 	node.scrollTop = node.scrollHeight; }  scrollToBottom(theElement); // The specified node scrolls to the bottom.
+//scroll to the bottom of &quot;#myDiv&quot;  var myDiv = document.getElementById(&quot;myDiv&quot;);      myDiv.scrollTop = myDiv.scrollHeight;
+$(&quot;#mydiv&quot;).scrollTop($(&quot;#mydiv&quot;)[0].scrollHeight);
+// if using jQuery function scrollSmoothToBottom (id) {    var div = document.getElementById(id);    $('#' + id).animate({       scrollTop: div.scrollHeight - div.clientHeight    }, 500); }  //pure JS function scrollToBottom (id) {    var div = document.getElementById(id);    div.scrollTop = div.scrollHeight - div.clientHeight; }
+//For a smooth scroll using jQuery animate $('#DebugContainer').stop().animate({   scrollTop: $('#DebugContainer')[0].scrollHeight }, 800); 

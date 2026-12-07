@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__laravel_react__?
+composer require laravel/ui
+
+// Generate basic scaffolding...
+php artisan ui react
+
+// Generate login / registration scaffolding...
+php artisan ui react --auth

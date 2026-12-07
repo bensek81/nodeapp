@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_select_record_with_max_id__?
+select ID , ProductCatId , ProductCode , Price   from (         select ID , ProductCatId , ProductCode , Price, row_number() over (partition by ProductCatId order by ID desc) as rn          from myTable         ) as t   where t.rn = 1 

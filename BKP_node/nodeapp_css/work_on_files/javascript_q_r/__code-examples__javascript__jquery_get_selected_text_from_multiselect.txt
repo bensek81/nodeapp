@@ -1,0 +1,5 @@
+__code-examples__javascript__jquery_get_selected_text_from_multiselect__?
+$('.select2-multi option').prop('selected','true').map(option =&gt; option.value).join(',');
+ $(&quot;#id :selected&quot;).each(function (i,sel) {    alert($(sel).text());  }); 
+$(&quot;#fm_delivery_or_collection option:selected&quot;).each(function () {    var $this = $(this);    if ($this.length) {     var selText = $this.text();     console.log(selText);    } }); 
+var text = $('#selector option:selected').toArray().map(item =&gt; item.text).join(); 

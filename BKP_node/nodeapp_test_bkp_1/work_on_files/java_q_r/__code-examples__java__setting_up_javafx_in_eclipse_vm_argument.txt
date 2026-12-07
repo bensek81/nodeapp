@@ -1,0 +1,2 @@
+__code-examples__java__setting_up_javafx_in_eclipse_vm_argument__?
+After you set your user library with the required JavaFX classes, click the dropdown menu next to the run button Click &quot;Run Configurations&quot; and go to the &quot;Arguments&quot; tab  In the &quot;VM arguments&quot; box copypaste the following: --module-path=&quot;Add\path\to\JavaFX\lib&quot; --add-modules=javafx.controls,javafx.fxml

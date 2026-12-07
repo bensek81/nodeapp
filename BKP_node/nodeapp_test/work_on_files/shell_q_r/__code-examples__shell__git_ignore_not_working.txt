@@ -1,0 +1,7 @@
+__code-examples__shell__git_ignore_not_working__?
+git rm -r --cached . git add . git commit -m &quot;fixed untracked files&quot;
+git rm -r --cached .; git add .; git commit -m &quot;Untracked files issue resolved to fix .gitignore&quot;; 
+git rm -r --cached . git add . git commit -m &ldquo;.gitignore is now working&rdquo;
+# Remember to commit everything you've changed before you do this! git rm -rf --cached . git add .  # This removes all files from the repository and adds them back # (this time respecting the rules in your .gitignore).  # Source: https://stackoverflow.com/a/25436481
+# First save your changes to a branch on the remote repo # If you don't have changes skip these three git add . git commit -m &quot;commit message&quot; git push origin [branchname] # Then remove all cached files git rm -r --cached . # Add all the files back in  git add . # The files you added to the .gitignore should now be greyed out in # the file explorer window if you're using vscode
+- Copy file to ignore in other location - Push a commit with deleted file - Copy back the deleted file

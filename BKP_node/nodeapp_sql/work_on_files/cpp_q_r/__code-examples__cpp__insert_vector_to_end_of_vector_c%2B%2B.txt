@@ -1,0 +1,2 @@
+__code-examples__cpp__insert_vector_to_end_of_vector_c%2B%2B__?
+vector&lt;int&gt; a; vector&lt;int&gt; b;  a.insert(a.end(), b.begin(), b.end()); // or a.insert(std::end(a), std::begin(b), std::end(b)); 

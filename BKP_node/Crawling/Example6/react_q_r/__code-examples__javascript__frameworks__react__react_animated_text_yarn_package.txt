@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__react_animated_text_yarn_package__?
+Letters.map((letter, index) =>
+      <MovingComponent
+        type="shadow"
+        duration="1100ms"
+        delay="index * 100ms"
+        direction="reverse"
+        timing="linear"
+        iteration="5"
+        fillMode="none">
+        {letter}
+      </MovingComponent>)

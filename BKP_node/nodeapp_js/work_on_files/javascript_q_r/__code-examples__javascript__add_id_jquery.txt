@@ -1,0 +1,7 @@
+__code-examples__javascript__add_id_jquery__?
+$('element').attr('id', 'value');
+var $newdiv1 = $( &quot;&lt;div id='object1'&gt;&lt;/div&gt;&quot; ),   newdiv2 = document.createElement( &quot;div&quot; ),   existingdiv1 = document.getElementById( &quot;foo&quot; );   $( &quot;body&quot; ).append( $newdiv1, [ newdiv2, existingdiv1 ] ); 
+$( &quot;li&quot; ).add( &quot;&lt;p id='new'&gt;new paragraph&lt;/p&gt;&quot; )   .css( &quot;background-color&quot;, &quot;red&quot; ); 
+$( &quot;p&quot; ).add( &quot;div&quot; ).addClass( &quot;widget&quot; ); var pdiv = $( &quot;p&quot; ).add( &quot;div&quot; ); 
+&lt;!doctype html&gt; &lt;html lang=&quot;en&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;utf-8&quot;&gt;   &lt;title&gt;add demo&lt;/title&gt;   &lt;script src=&quot;https://code.jquery.com/jquery-3.5.0.js&quot;&gt;&lt;/script&gt; &lt;/head&gt; &lt;body&gt;   &lt;p&gt;Hello&lt;/p&gt; &lt;span&gt;Hello Again&lt;/span&gt;   &lt;script&gt; $( &quot;p&quot; ).add( &quot;span&quot; ).css( &quot;background&quot;, &quot;yellow&quot; ); &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt; 
+&lt;!doctype html&gt; &lt;html lang=&quot;en&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;utf-8&quot;&gt;   &lt;title&gt;add demo&lt;/title&gt;   &lt;script src=&quot;https://code.jquery.com/jquery-3.5.0.js&quot;&gt;&lt;/script&gt; &lt;/head&gt; &lt;body&gt;   &lt;p&gt;Hello&lt;/p&gt;   &lt;script&gt; $( &quot;p&quot; ).clone().add( &quot;&lt;span&gt;Again&lt;/span&gt;&quot; ).appendTo( document.body ); &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt; 

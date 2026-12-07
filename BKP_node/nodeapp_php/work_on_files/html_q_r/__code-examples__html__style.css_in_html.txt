@@ -1,0 +1,7 @@
+__code-examples__html__style.css_in_html__?
+&lt;head&gt; 	&lt;link rel='stylesheet' href='style.css'&gt; &lt;/head&gt;
+&lt;p style=&quot;color: blue; font-size: 46px;&quot;&gt;
+put in the &lt;header&gt; tag:  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+/*a normal, unvisited link*/ a:link{ 	color: green; } /*a link the user has visited*/ a:visited{ 	color: purple; } /*a link when the user mouses over it*/ a:hover{ 	color: yellow; } /*a link the moment it is clicked*/ a:active{ 	color: brown; }
+&lt;html&gt; &lt;head&gt; &lt;style&gt; body{ 	direction:rtl; }   &lt;/style&gt;   &lt;/head&gt;   &lt;body&gt;   &lt;/body&gt; &lt;/html&gt;
+&lt;!-- There are 3 ways to do this--&gt;  &lt;!-- #1: Inline CSS--&gt; &lt;h1 style=&quot;color: red;&quot;&gt;Red Heading&lt;/h1&gt;  &lt;!-- #2 Element CSS--&gt; &lt;style&gt;   h1 {     color: red;   } &lt;/style&gt; &lt;h1&gt;Red Heading&lt;/h1&gt;  &lt;!-- #3 Stylesheet CSS--&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;[stylesheet link]&quot;&gt;

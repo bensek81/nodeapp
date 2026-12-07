@@ -1,0 +1,5 @@
+__code-examples__cpp__if_c%2B%2B__?
+   if( a == 10 ) {       cout &lt;&lt; &quot;Value of a is 10&quot; &lt;&lt; endl;    } else if( a == 20 ) {       // if else if condition is true       cout &lt;&lt; &quot;Value of a is 20&quot; &lt;&lt; endl;    } 
+int x = 20; int y = 18; if (x &gt; y) {   cout &lt;&lt; &quot;x is greater than y&quot;; }
+if (condition) { &nbsp; // block of code to be executed if the condition is true }
+#include&lt;iostream&gt; using namespace std; int main(){ 	int eta;  	cout&lt;&lt;&quot;Ciao Utente inserisci la tua eta'! &quot;&lt;&lt;&quot;\n&quot;; 	cin&gt;&gt;eta; 	if(eta &gt;= 18){ 		cout&lt;&lt;&quot;Benvenuto al cinema!&quot;; 	} }

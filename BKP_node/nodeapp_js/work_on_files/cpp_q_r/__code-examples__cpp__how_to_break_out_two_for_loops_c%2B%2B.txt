@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_break_out_two_for_loops_c%2B%2B__?
+  for (int i = 0; i &lt; n1; ++i) {     [&amp;] {       for (int j = 0; j &lt; n2; ++j) {         for (int k = 0; k &lt; n3; ++k) {           return; // yay we're breaking out of 2 loops here         }       }     }();   } 

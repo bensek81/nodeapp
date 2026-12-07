@@ -1,0 +1,5 @@
+__code-examples__css__transition_shorthand_css__?
+transition: [transition-property] [transition-duration]  			[transition-timing-function] [transition-delay]
+-webkit-transition: all .3s ease-in-out; -moz-transition:    all .3s ease-in-out; -o-transition:      all .3s ease-in-out; -ms-transition:     all .3s ease-in-out; transition:         all .3s ease-in-out;
+div {   transition: width 2s linear 1s;   /* property duration timing-functiom delay */ }
+/* Simple CSS color transition effect on selector */  div { 	color: white;   	background-color: black;  }  div:hover { 	background-color: red; }   /* Additional transition effects on selector */  div { 	background-color: black;   	color: white;   	height: 100px;   	transition: width 1.5s, height 3s;   	width: 100px;   	 }  div:hover { 	background-color: red;   	height: 300px;	   	width: 150px; }   

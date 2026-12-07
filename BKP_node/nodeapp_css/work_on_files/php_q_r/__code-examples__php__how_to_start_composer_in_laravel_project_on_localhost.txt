@@ -1,0 +1,4 @@
+__code-examples__php__how_to_start_composer_in_laravel_project_on_localhost__?
+The full command works like this:  php artisan serve --host=&lt;host IP address&gt; --port=&lt;port to use&gt;  php artisan serve --host=127.0.0.1 --port=8080
+php artisan serve   /*  To START composer in project folder on MacOS:    The original answer is:    The full command works like this:  php artisan serve --host=&lt;host IP address&gt; --port=&lt;port to use&gt;  php artisan serve --host=127.0.0.1 --port=8080 AFTER: php artisan serve TERMINAL SHOWS: Laravel development server started: &lt;http://127.0.0.1:8000&gt;  IN WEB BROWSER ENTER THE: http://127.0.0.1:8000 , OR: http://localhost:8000/ AND YOU ARE IN ! ! !   */ http://127.0.0.1:8000/ http://localhost:8000/
+php artisan serve   // The original answer is:   /*    The full command works like this:  php artisan serve --host=&lt;host IP address&gt; --port=&lt;port to use&gt;  php artisan serve --host=127.0.0.1 --port=8080   */

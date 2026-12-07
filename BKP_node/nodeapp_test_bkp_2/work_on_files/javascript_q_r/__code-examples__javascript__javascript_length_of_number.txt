@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_length_of_number__?
+x.toString().length // x is a number
+var number = 773;  number.toString().length;
+var num = 1234 number.toString().length; // 4
+var num = 1024, str = num.toString(), len = str.length;  console.log(len); 
+export function numberLength(number) { 	let length = 0; 	let n = Math.abs(number); 	do { 		n /= 10; 		length++; 	} while (n &gt;= 1); 	return length; }  export default numberLength;

@@ -1,0 +1,2 @@
+__code-examples__javascript__nativescript_vue_back_button_handler__?
+if (application.android) {     application.android.on(application.AndroidApplication.activityBackPressedEvent, function() {         // commit or dispatch stop player     ); }

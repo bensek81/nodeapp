@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_current_times__?
+var today = new Date(); var date = today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate(); var time = today.getHours() + &quot;:&quot; + today.getMinutes() + &quot;:&quot; + today.getSeconds(); var dateTime = date+' '+time; 

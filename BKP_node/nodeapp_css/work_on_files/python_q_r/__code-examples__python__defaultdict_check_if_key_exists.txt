@@ -1,0 +1,3 @@
+__code-examples__python__defaultdict_check_if_key_exists__?
+dct.get(key, 'ham')  # will return dct[key] or 'ham' but never stores anything 
+'in' is the intended way to test for the existence of a key in a dict.  d = {&quot;key1&quot;: 10, &quot;key2&quot;: 23}  if &quot;key1&quot; in d:     print(&quot;this will execute&quot;)  if &quot;nonexistent key&quot; in d:     print(&quot;this will not&quot;)

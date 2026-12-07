@@ -1,0 +1,2 @@
+__code-examples__python__how_to_sort_a_list_by_the_second_element_in_tuple_python__?
+# lists_of_tuples = [('item', 'price'), ('item', 'price'), ('item', 'price')] def sort_prices(list_of_tuples): #sort the list b*y the price of each tuple     list_of_tuples.sort(key=lambda x: x[1], reverse=True) #earse the &quot;reverse&quot; part to sort in small to big.     return list_of_tuples, print(list_of_tuples)

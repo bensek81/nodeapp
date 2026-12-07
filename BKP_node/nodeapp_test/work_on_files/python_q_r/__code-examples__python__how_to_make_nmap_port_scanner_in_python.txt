@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_nmap_port_scanner_in_python__?
+#Here I am Using API  import requests as r  host = input(&quot;Enter Your Host IP/Domain&quot;) api = r.get(f&quot;https://api.hackertarget.com/nmap/?q={host}&quot;) out = api.text  print(out) 

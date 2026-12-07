@@ -1,0 +1,2 @@
+__code-examples__python__check_if_special_character_in_string_python__?
+string = &quot;Daneshwar$/?$Daneshwar&quot; regex = re.compile('[@_!#$%^&amp;*()&lt;&gt;?/\|}{~:]') if(regex.search(string) == None): 	print(&quot;special is absent&quot;) else: 	print(&quot;present&quot;)

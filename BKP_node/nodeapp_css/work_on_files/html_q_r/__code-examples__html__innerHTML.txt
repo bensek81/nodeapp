@@ -1,0 +1,7 @@
+__code-examples__html__innerHTML__?
+// .innerHTML method is used to change the html contents of a DOM object document.getElementById(&quot;demo&quot;).innerHTML = &quot;Paragraph changed!&quot;;
+document.getElementById(&quot;example&quot;).innerHTML = &quot;Paragraph changed!&quot;;
+document.getElementById(&quot;Test&quot;).innerHTML = &quot;&lt;p style='color:red;'&gt;Test&lt;/p&gt;&quot;;
+&lt;p id=&quot;demo&quot; class=&quot;demo_class&quot;&gt;&lt;/p&gt;  &lt;script&gt; //simple document.getElementById(&quot;demo&quot;).innerHTML = &quot;hello World&quot;;  //advance document.getElementById(&quot;demo&quot;).innerHTML = person(&quot;ahsan&quot;, &quot;21&quot;);  function person(name1, age1) {     return (&quot;Your name is &quot; + name1 + &quot;. You're &quot; + age1 + &quot; years old.&quot;); }  &lt;/script&gt;
+var itemtoReplaceContentOf = $('#regTitle'); itemtoReplaceContentOf.html(''); newcontent.appendTo(itemtoReplaceContentOf);
+document.getElementById(&quot;Test&quot;).innerHTML = &quot;&lt;h1&gt;Test&lt;/h1&gt;&quot;;

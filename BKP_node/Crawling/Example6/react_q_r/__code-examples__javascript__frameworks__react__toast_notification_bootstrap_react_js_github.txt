@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__toast_notification_bootstrap_react_js_github__?
+import { useToasts } from 'react-toast-notifications'
+
+export const ToastDemo = ({ content }) => {
+  const { addToast } = useToasts()
+  return (
+    <Button onClick={() => addToast(content, {
+      appearance: 'warning',
+      autoDismiss: true,
+    placement: 'top-center'
+    })}>
+      Add Toast
+    </Button>
+  )
+}

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_pass_header_in_requests__?
+import requests r=requests.get(&quot;http://www.example.com/&quot;, headers={&quot;content-type&quot;:&quot;text&quot;})

@@ -1,0 +1,2 @@
+__code-examples__sql__insert_into_table_from_another_table_mysql__?
+INSERT INTO table1 (emp_id, fname) SELECT emp_id, fname  FROM table2 WHERE status = 'Active';

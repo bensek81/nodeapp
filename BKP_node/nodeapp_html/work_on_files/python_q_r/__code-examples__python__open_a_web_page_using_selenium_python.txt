@@ -1,0 +1,2 @@
+__code-examples__python__open_a_web_page_using_selenium_python__?
+from selenium import webdriver from selenium.webdriver.common.keys import Keys  driver = webdriver.Chrome('./chromedriver') driver.get(&quot;https://www.python.org&quot;) print(driver.title) search_bar = driver.find_element_by_name(&quot;q&quot;) search_bar.clear() search_bar.send_keys(&quot;getting started with python&quot;) search_bar.send_keys(Keys.RETURN) print(driver.current_url) driver.close()

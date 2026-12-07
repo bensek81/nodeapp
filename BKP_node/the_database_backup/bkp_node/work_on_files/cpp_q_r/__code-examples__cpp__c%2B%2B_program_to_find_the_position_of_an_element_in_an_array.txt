@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_program_to_find_the_position_of_an_element_in_an_array__?
+#include &lt;iostream&gt; using namespace std;   int main() {     int arr[] = { 6, 3, 5, 2, 8 };     int n = sizeof(arr)/sizeof(arr[0]);       int elem = 2;       int i = 0;     while (i &lt; n)     {         if (arr[i] == elem) {             break;         }         i++;     }       if (i &lt; n)     {         cout &lt;&lt; &quot;Element &quot; &lt;&lt; elem &lt;&lt; &quot; is present at index &quot; &lt;&lt; i              &lt;&lt; &quot; in the given array&quot;;     }     else {         cout &lt;&lt; &quot;Element is not present in the given array&quot;;     }       return 0; }
+#include &lt;iostream&gt; using namespace std;   

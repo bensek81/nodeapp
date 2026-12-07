@@ -1,0 +1,2 @@
+__code-examples__sql__sql_compare_strings__?
+SELECT * FROM table WHERE Column = 'test';			-- can use index SELECT * FROM table WHERE Column LIKE '%test%';		-- can't use index SELECT * FROM table WHERE CONTAINS(Column, 'test'); -- faster with full text index

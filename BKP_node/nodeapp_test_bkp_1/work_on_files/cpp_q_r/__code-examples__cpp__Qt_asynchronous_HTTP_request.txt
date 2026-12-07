@@ -1,0 +1,2 @@
+__code-examples__cpp__Qt_asynchronous_HTTP_request__?
+QNetworkAccessManager *manager = new QNetworkAccessManager(this); connect(manager, &amp;QNetworkAccessManager::finished,         this, &amp;MyClass::replyFinished);  manager-&gt;get(QNetworkRequest(QUrl(&quot;http://qt-project.org&quot;)));

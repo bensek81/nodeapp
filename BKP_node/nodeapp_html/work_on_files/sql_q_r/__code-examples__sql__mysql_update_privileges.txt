@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_update_privileges__?
+mysql&gt; REVOKE ALL ON example_database.* FROM 'user_name'@'host_name';  mysql&gt; GRANT privilege1, privilege2 ON example_database.* TO 'user_name'@'host_name';

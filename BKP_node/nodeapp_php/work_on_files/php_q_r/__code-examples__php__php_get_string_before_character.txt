@@ -1,0 +1,3 @@
+__code-examples__php__php_get_string_before_character__?
+$data = &quot;123_String&quot;;     $whatIWant = substr($data, strpos($data, &quot;_&quot;) + 1);     echo $whatIWant;
+$arr = explode(&quot;/&quot;, $string, 2); $first = $arr[0]; 

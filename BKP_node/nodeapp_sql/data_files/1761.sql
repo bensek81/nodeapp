@@ -1,0 +1,26 @@
+1761
+
+Tue Oct 12 2021 10:56:34 GMT+0100 (GMT+01:00)
+
+ list all the tables in sql
+
+SELECT
+  TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_TYPE = 'BASE TABLE'
+  AND TABLE_CATALOG = 'YOUR_Database_name' BY LOVE SINGH on May 19 2020
+SELECT
+  TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_TYPE = 'BASE TABLE'
+  AND TABLE_CATALOG = 'YOUR_Database_name'
+select
+  tablespace_name,
+  table_name
+from
+  all_tables;
+

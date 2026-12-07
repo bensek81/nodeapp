@@ -1,0 +1,3 @@
+__code-examples__php__php_date_start_of_day__?
+&lt;?php  $query_date = '2010-02-04';  // First day of the month. echo date('Y-m-01', strtotime($query_date));  // Last day of the month. echo date('Y-m-t', strtotime($query_date));
+$startOfDay=date(&quot;Y-m-d 00:00:00&quot;);

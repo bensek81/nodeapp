@@ -1,0 +1,4 @@
+__code-examples__python__how_to_print_a_random_part_of_a_list_in_python__?
+import random  list = [&quot;Item 1&quot;, &quot;Item 2&quot;, &quot;Item 3&quot;]			# List item = random.choice(list)						# Chooses from list print(item)					# Prints choice  # From stackoverflow # Tried and tested method
+import random  foo = ['a', 'b', 'c', 'd', 'e'] print(random.choice(foo))
+import random list = [20, 30, 40, 50 ,60, 70, 80] sampling = random.choices(list, k=4)      # Choices with repetition sampling = random.sample(list, k=4)       # Choices without repetition

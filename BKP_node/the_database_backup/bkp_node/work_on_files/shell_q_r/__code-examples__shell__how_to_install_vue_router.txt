@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_install_vue_router__?
+npm install vue-router 
+//Installing Vue Router npm install vue-router  //Implementation //main.js - Add below lines import VueRouter from 'vue-router';  Vue.use(VueRouter);  const router = new VueRouter({   routes,   mode: 'history' });  new Vue({   router,   render: h =&gt; h(App) }).$mount('#app')  //App.vue - Add below line in v-content /* &lt;template&gt;   &lt;v-app&gt;     &lt;v-content&gt;       &lt;router-view&gt;&lt;/router-view&gt;     &lt;/v-content&gt;   &lt;/v-app&gt; &lt;/template&gt; */  //route.js - We need to craate file under src import linkName from './components/fileName.vue'; export const routes = [   {     path: '/',     component: linkName   } ]
+npm install --save vue-router@next  # Install the latest version
+import Vue from 'vue' import VueRouter from 'vue-router'  Vue.use(VueRouter) 
+cd [project] npm install --save vue-router // install only on the project that we are in
+npm install vue-router

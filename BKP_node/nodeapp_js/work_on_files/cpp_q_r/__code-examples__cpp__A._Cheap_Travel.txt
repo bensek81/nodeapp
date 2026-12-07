@@ -1,0 +1,2 @@
+__code-examples__cpp__A._Cheap_Travel__?
+#include &lt;iostream&gt;#include &lt;math.h&gt;&nbsp;using namespace std;&nbsp;int main(){    int n, m, a, b;        cin &gt;&gt; n &gt;&gt; m &gt;&gt; a &gt;&gt; b;    if (m * a &lt;= b)        cout &lt;&lt; n * a &lt;&lt; &quot;\n&quot;;    else         cout &lt;&lt; (n/m) * b + min((n%m) * a, b) &lt;&lt; &quot;\n&quot;;&nbsp;    return 0;}

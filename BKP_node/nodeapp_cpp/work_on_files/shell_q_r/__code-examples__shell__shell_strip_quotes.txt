@@ -1,0 +1,2 @@
+__code-examples__shell__shell_strip_quotes__?
+temp=&quot;${opt%\&quot;}&quot; temp=&quot;${temp#\&quot;}&quot; echo &quot;$temp&quot; 

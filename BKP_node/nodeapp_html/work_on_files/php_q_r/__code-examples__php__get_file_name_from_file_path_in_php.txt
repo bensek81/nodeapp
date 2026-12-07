@@ -1,0 +1,2 @@
+__code-examples__php__get_file_name_from_file_path_in_php__?
+&lt;?php $path_parts = pathinfo('/www/htdocs/inc/lib.inc.php');  echo $path_parts['dirname'], &quot;\n&quot;; echo $path_parts['basename'], &quot;\n&quot;; echo $path_parts['extension'], &quot;\n&quot;; echo $path_parts['filename'], &quot;\n&quot;; // since PHP 5.2.0 ?&gt; 

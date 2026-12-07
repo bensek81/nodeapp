@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+$('.'+$classOfBtn)
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+$(document).ready(function () {
+    var $allClasses = $("[name='submit']").attr('class').split(' ');
+    for(var i=0; i < $allClasses.length; i++)
+    {
+        // Check $allClasses[i] here.
+    }
+});
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+var classArray = $('input').attr('class').split(' ');
+// So now you can declare variables
+var classbtn1 = classArray[0];
+var classbtn2 = classArray[1];
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+<input id="btn" class="wpsc-buy-now-button wpsc-buy-now-button-64" type="image"
+    name="submit" border="0" src="https://www.paypal.com/en_US/i/btn/btn_buynow_LG.gif"
+    alt="PayPal - The safer, easier way to pay online" />
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+$('.' + $classOfBtn) //note the dot
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+ $('.setvalue').on('click', function() {
+       var id = $(this).data("id");
+       var inp =  $('#applicantstatus_' + id).val();__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+var $classOfBtn = wpsc-buy-now-button-64;
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+var $classOfBtn = 'wpsc-buy-now-button-64';
+__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+var id = $(this).attr("id")__code-examples__javascript__frameworks__jquery__how_to_get_the_class_name_dynamically_using_jquery__?
+var className = $('#id').attr('class');

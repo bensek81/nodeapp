@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__clear_arrays_in_jquery__?
+arr = [];   // set array=[]
+
+//function
+const empty = arr => arr.length = 0;
+//example
+var arr= [1,2,3,4,5];
+empty(arr) // arr=[]__code-examples__javascript__frameworks__jquery__clear_arrays_in_jquery__?
+arr.splice(0, arr.length)

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_progress_bar__?
+        cout &lt;&lt; &quot;[&quot;;         int pos = value;         for (int i = 0; i &lt; 100;i++) {             if (i &lt; pos)             {                 cout &lt;&lt; &quot;=&quot;;             }             else if (i == pos)             {                 cout &lt;&lt; &quot;&gt;&quot;;             }             else             {                 cout &lt;&lt; &quot; &quot;;             }         }          cout &lt;&lt; &quot;] &quot; &lt;&lt; int(value) &lt;&lt; &quot; %\r&quot;;         cout.flush();

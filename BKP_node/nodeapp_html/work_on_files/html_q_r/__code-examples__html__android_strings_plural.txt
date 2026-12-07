@@ -1,0 +1,2 @@
+__code-examples__html__android_strings_plural__?
+&lt;plurals name=&quot;test0&quot;&gt;   &lt;item quantity=&quot;one&quot;&gt;Test ok&lt;/item&gt;   &lt;item quantity=&quot;other&quot;&gt;Tests ok&lt;/item&gt; &lt;/plurals&gt;  // Use case int count=3; getResources().getQuantityString(R.plurals.test0, count);

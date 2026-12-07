@@ -1,0 +1,2 @@
+__code-examples__cpp__QT_error%3A_invalid_use_of_%27this%27_outside_of_a_non-static_member_function__?
+/**  * your function may not be part of an object  * didn't you forget how to declare a member function?  */ returnType className::function_name(type arg1, type arg2, type argN){ 	//any code }

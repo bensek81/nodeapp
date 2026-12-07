@@ -1,0 +1,2 @@
+__code-examples__css__css_background_image_slide_animation__?
+The html is below: &lt;div class=&quot;wrapper&quot;&gt;   &lt;div class=&quot;sliding-background&quot;&gt;&lt;/div&gt; &lt;/div&gt;    .wrapper {   overflow: hidden; }  .sliding-background {   background: url(&quot;..path/to/image&quot;) repeat-x;   height: 500px;   width: 5076px;   animation: slide 60s linear infinite; } @keyframes .slide {   0%{     transform: translate3d(0, 0, 0);   }   100%{     transform: translate3d(-1692px, 0, 0);   } }

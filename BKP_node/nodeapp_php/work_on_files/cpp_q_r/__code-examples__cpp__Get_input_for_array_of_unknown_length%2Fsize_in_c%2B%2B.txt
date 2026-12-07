@@ -1,0 +1,2 @@
+__code-examples__cpp__Get_input_for_array_of_unknown_length%2Fsize_in_c%2B%2B__?
+#include&lt;iostream&gt; #include&lt;sstream&gt;  using namespace std;  int main() { 	string s;     getline(cin, s);          int data     istringstream iss(s);     while(iss&gt;&gt;data)     	cout&lt;&lt;data&lt;&lt;&quot; &quot;; 	return 0; }

@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_display_post_comment_number__?
+&lt;?php   // https://developer.wordpress.org/reference/functions/comments_number/   function comments_number( $zero = false, $one = false, $more = false, $post_id = 0 ) {       echo get_comments_number_text( $zero, $one, $more, $post_id );   } ?&gt;  &lt;span&gt;   &lt;i class=&quot;far fa-comment text-info&quot;&gt;&lt;/i&gt;  	  &lt;?php comments_number(); ?&gt; &lt;/span&gt;  

@@ -1,0 +1,5 @@
+__code-examples__shell__show_all_remote_branches_git__?
+git branch -r 
+git remote show &lt;remote-name&gt; 
+git for-each-ref --format=' %(authorname) %09 %(refname)' --sort=authorname  
+git ls-remote --heads &lt;remote-name&gt; 

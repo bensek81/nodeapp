@@ -1,0 +1,2 @@
+__code-examples__shell__else_if_statement_bash_syntax__?
+#!/bin/bash &nbsp; read -p &quot;Enter your marks: &quot; marks &nbsp; if [ $marks -ge 80 ] then &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;Very Good&quot; &nbsp; elif [ $marks -ge 50 ] then &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;Good&quot; &nbsp; elif [ $marks -ge 33 ] then &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;Just Satisfactory&quot; else &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;Not OK&quot; fi 

@@ -1,0 +1,6 @@
+__code-examples__python__parse_dates_format_pandas__?
+mydateparser = lambda x: pd.datetime.strptime(x, &quot;%Y %m %d %H:%M:%S&quot;) df = pd.read_csv(&quot;file.csv&quot;, sep='\t', names=['date_column', 'other_column'], parse_dates=['date_column'], date_parser=mydateparser) 
+pd.read_csv('data/data_1.csv', parse_dates=['date'], dayfirst=True)
+import pandas as pd  values = {'dates':  ['20190902','20190913','20190921'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  print (df) print (df.dtypes) 
+import pandas as pd  values = {'dates':  ['02Sep2019','13Sep2019','21Sep2019'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%d%b%Y')  print (df) print (df.dtypes) 
+format='%Y%m%d%H%M%S' 

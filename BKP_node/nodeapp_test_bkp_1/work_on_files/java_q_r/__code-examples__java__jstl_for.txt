@@ -1,0 +1,2 @@
+__code-examples__java__jstl_for__?
+&lt;c:forEach var=&quot;i&quot; begin=&quot;0&quot; end=&quot;10&quot; step=&quot;2&quot;&gt;     &lt;p&gt;Un message n&deg;&lt;c:out value=&quot;${ i }&quot; /&gt; !&lt;/p&gt; &lt;/c:forEach&gt; 

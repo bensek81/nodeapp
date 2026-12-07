@@ -1,0 +1,7 @@
+__code-examples__html__html_button_disabled__?
+button:disabled, button[disabled]{   border: 1px solid #999999;   background-color: #cccccc;   color: #666666; }
+&lt;button type=&quot;button&quot; disabled&gt;This button is disabled&lt;/button&gt;
+ .disabled { &nbsp; opacity: 0.6; &nbsp;&nbsp;cursor: not-allowed; } 
+$('#Button').prop('disabled', true);
+&lt;button type=&quot;button&quot; disabled={condition? condition_true : condition_false}&gt;Disabled with ternary&lt;/button&gt;  ex: disabled={coin &gt; 0 ? buy_a_car() : &quot;No money&quot;}
+from tkinter import *  ws = Tk() ws.title('PythonGuides') ws.geometry('200x80')  def isChecked():     if cb.get() == 1:         btn['state'] = NORMAL         btn.configure(text='Awake!')     elif cb.get() == 0:         btn['state'] = DISABLED         btn.configure(text='Sleeping!')     else:         messagebox.showerror('PythonGuides', 'Something went wrong!')  cb = IntVar()  Checkbutton(ws, text=&quot;accept T&amp;C&quot;, variable=cb, onvalue=1, offvalue=0, command=isChecked).pack() btn = Button(ws, text='Sleeping!', state=DISABLED, padx=20, pady=5) btn.pack()  ws.mainloop()

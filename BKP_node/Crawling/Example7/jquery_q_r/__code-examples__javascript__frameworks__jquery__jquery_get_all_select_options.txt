@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_all_select_options__?
+//looping through options select with jQuery
+$("#mySelectID option").each(function(){
+    var thisOptionValue=$(this).val();
+});__code-examples__javascript__frameworks__jquery__jquery_get_all_select_options__?
+$("#mySelectID option").each(function(){
+    var thisOptionValue=$(this).val();
+});

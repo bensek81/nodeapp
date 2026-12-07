@@ -1,0 +1,2 @@
+__code-examples__sql__get_date_ISO_in_psql__?
+SELECT cast(to_char (now()::timestamp at time zone 'UTC', 'YYYY-MM-DD&quot;T&quot;HH24:MI:SS&quot;Z&quot;') as varchar)

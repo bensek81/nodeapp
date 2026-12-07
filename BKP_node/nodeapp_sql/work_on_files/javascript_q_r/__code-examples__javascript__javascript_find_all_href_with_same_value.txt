@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_find_all_href_with_same_value__?
+document.getElementById(&quot;link&quot;)[0].getAttribute(&quot;href&quot;);
+//Selects all links which have href='http://google.com' document.querySelectorAll(&quot;a[href='http://google.com']&quot;);

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_class_method_example__?
+class Object { public: 	int var; 	void setVar(int n) { 		var = n; 	} 	int getNum() { 		return var; 	} };  int main() { 	Object obj; 	obj.setVar(13); 	std::cout &lt;&lt; obj.getNum() &lt;&lt; std::endl; 	return 0; }

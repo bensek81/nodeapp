@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__dangerouslySetInnerHTML_did_not_match_error_in_React__?
+//https://flaviocopes.com/react-fix-dangerouslysetinnerhtml-did-not-match/
+
+<div
+  dangerouslySetInnerHTML={{
+    __html: '<p>test</p>'
+  }}></div>

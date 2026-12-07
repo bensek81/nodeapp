@@ -1,0 +1,7 @@
+__code-examples__html__html_date_input__?
+&lt;input type=&quot;date&quot; data-date-inline-picker=&quot;true&quot; /&gt; 
+&lt;label for=&quot;meeting&quot;&gt;Next meeting (August 2021):&lt;/label&gt; &lt;input type=&quot;date&quot;         id=&quot;meeting&quot;         name=&quot;meeting&quot;        min=&quot;2021-08-01&quot;         max=&quot;2021-08-31&quot;        defaultValue=&quot;2021-08-01&quot;&gt;
+&lt;label for=&quot;start&quot;&gt;Start date:&lt;/label&gt;  &lt;input type=&quot;date&quot; id=&quot;start&quot; name=&quot;trip-start&quot;        value=&quot;2018-07-22&quot;        min=&quot;2018-01-01&quot; max=&quot;2018-12-31&quot;&gt;
+&lt;label for=&quot;birthday&quot;&gt;Birthday:&lt;/label&gt; &lt;input type=&quot;date&quot; id=&quot;birthday&quot; name=&quot;birthday&quot;&gt; 
+The &lt;input type=&quot;date&quot;&gt; defines a date picker. The resulting value includes the year, month, and day. Tip: Always add the &lt;label&gt; tag for best accessibility practices!  &lt;label for=&quot;birthday&quot;&gt;Birthday:&lt;/label&gt; &lt;input type=&quot;date&quot; id=&quot;birthday&quot; name=&quot;birthday&quot;&gt; 
+&lt;input type=&quot;date&quot; &gt;

@@ -1,0 +1,2 @@
+__code-examples__cpp__function_return_with_int_c%2B%2B__?
+#include &lt;iostream&gt;   int getValueFromUser() {  	std::cout &lt;&lt; &quot;Enter an integer: &quot;; 	int input{}; 	std::cin &gt;&gt; input;     	return input; }   int main() {     int x{ getValueFromUser() }; // first call to getValueFromUser     int y{ getValueFromUser() }; // second call to getValueFromUser       std::cout &lt;&lt; x &lt;&lt; &quot; + &quot; &lt;&lt; y &lt;&lt; &quot; = &quot; &lt;&lt; x + y &lt;&lt; '\n';       return 0; } 

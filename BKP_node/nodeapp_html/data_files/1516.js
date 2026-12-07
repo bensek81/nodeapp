@@ -1,0 +1,9 @@
+1516
+
+Mon Oct 04 2021 19:27:14 GMT+0100 (GMT+01:00)
+
+  code-examples  javascript  length of dict js  ?
+
+// check length of dictionary  let dict = {a:1 , b:2 , c:3}  console.log(Object.keys(dict).length) // expected result : 3
+Object.keys(dictionary).length
+

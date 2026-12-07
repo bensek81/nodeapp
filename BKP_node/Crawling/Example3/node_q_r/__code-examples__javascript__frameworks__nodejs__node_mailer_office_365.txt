@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__node_mailer_office_365__?
+{ 
+    host: 'smtp.office365.com',
+    port: '587',
+    auth: { user: 'xxxx', pass: 'xxxx' },
+    secureConnection: false,
+    tls: { ciphers: 'SSLv3' }
+}

@@ -1,0 +1,7 @@
+__code-examples__php__php_compare_two_dates__?
+$today = date(&quot;Y-m-d&quot;); $expire = $row-&gt;expireDate; //from database  $today_time = strtotime($today); $expire_time = strtotime($expire);  if ($expire_time &lt; $today_time) { /* do Something */ }
+&lt;?php  $datetime1 = new DateTime('2009-10-11 12:12:00'); $datetime2 = new DateTime('2009-10-13 10:12:00');  if ($datetime1 &gt; $datetime2) {     echo 'datetime1 greater than datetime2'; }  if ($datetime1 &lt; $datetime2) {     echo 'datetime1 lesser than datetime2'; }  if ($datetime1 == $datetime2) {     echo 'datetime2 is equal than datetime1'; }
+$period = new DatePeriod(      new DateTime('2010-10-01'),      new DateInterval('P1D'),      new DateTime('2010-10-05') );  //Which should get you an array with DateTime objects.   //To iterate  foreach ($period as $key =&gt; $value) {     //$value-&gt;format('Y-m-d')        }
+$date1 = new DateTime(&quot;now&quot;); $date2 = new DateTime(&quot;tomorrow&quot;);  var_dump($date1 == $date2); // false var_dump($date1 &lt; $date2); // true var_dump($date1 &gt; $date2); // false 
+$date_now = date(&quot;Y-m-d h:i:s&quot;); $variable = new DateTime($date_now); $to_compare = &quot;2018-06-01 12:48:09&quot;; $variable1 = new DateTime($to_compare); $difference = date_diff($variable, $variable1)-&gt;format(&quot;Difference =&gt; %Y years, %m months, %d days, %h hours, and %i minutes&quot;); echo $difference;
+Select if(Date('2020-10-01') &gt; Date('2020-11-01'), '1', '2' ) as rslt_date

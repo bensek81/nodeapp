@@ -1,0 +1,2 @@
+__code-examples__cpp__malloc%28%29_in_c_and_c%2B%2B__?
+/* malloc example: random string generator*/ #include &lt;stdio.h&gt;      /* printf, scanf, NULL */ #include &lt;stdlib.h&gt;     /* malloc, free, rand */  int main () {   int i,n;   char * buffer;    printf (&quot;How long do you want the string? &quot;);   scanf (&quot;%d&quot;, &amp;i);    buffer = (char*) malloc (i+1);   if (buffer==NULL) exit (1);    for (n=0; n&lt;i; n++)     buffer[n]=rand()%26+'a';   buffer[i]='\0';    printf (&quot;Random string: %s\n&quot;,buffer);   free (buffer);    return 0; }

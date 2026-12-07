@@ -1,0 +1,5 @@
+__code-examples__javascript__call_a_function_when_page_loads_javascript__?
+window.onload = function() {   yourFunction(param1, param2); };
+&lt;body onload=&quot;yourFunction()&quot;&gt; &lt;/body&gt;
+window.onload = function() {   yourFunction(param1, param2); }; 
+&lt;script src=&quot;js/jquery-1.11.0.min.js&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt; &lt;script type=&quot;text/javascript&quot;&gt;      $(document).ready(function () {         yourFunction();     });     function yourFunction(){       //some code     } &lt;/script&gt;

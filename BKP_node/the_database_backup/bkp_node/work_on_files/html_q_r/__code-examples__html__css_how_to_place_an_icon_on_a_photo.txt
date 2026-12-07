@@ -1,0 +1,3 @@
+__code-examples__html__css_how_to_place_an_icon_on_a_photo__?
+&lt;link href=&quot;https://use.fontawesome.com/releases/v5.7.1/css/all.css&quot; rel=&quot;stylesheet&quot;/&gt;  &lt;div class=&quot;container&quot;&gt;    &lt;img src=&quot;https://placekitten.com/300/300&quot;&gt;    &lt;a href=&quot;dog.png&quot; download=&quot;new-filename&quot;&gt;&lt;i class=&quot;fas fa-download&quot;&gt;&lt;/i&gt;&lt;/a&gt; &lt;/div&gt;
+.container { position: relative; } .container img { display: block; } .container .fa-download { position: absolute; bottom:0; left:0; }

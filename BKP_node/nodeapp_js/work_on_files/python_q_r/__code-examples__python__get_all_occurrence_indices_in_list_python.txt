@@ -1,0 +1,2 @@
+__code-examples__python__get_all_occurrence_indices_in_list_python__?
+a_list = [1, 2, 3, 1]  indices = [] for i in range(len(a_list)):    if a_list[i] == 1:       indices.append(i)  # more concise way a_list = [1, 2, 3, 1] indices = [index for index, element in enumerate(a_list) if element == 1]

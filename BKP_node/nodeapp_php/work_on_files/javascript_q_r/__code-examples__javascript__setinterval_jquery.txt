@@ -1,0 +1,7 @@
+__code-examples__javascript__setinterval_jquery__?
+  setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000);  
+setInterval(function(){    // stuff needs to be done }, 3000);
+setInterval(function(){  	console.log(&quot;Oooo Yeaaa!&quot;); }, 2000);//run this thang every 2 seconds
+function func(){   console.log(&quot;Ran&quot;) } setInterval(func,1000)//Runs the &quot;func&quot; function every second
+setInterval(function() {   //Your code }, 1000); //Every 1000ms = 1sec
+setInterval(function(){  	console.log(&quot;print this once every 3 second&quot;); }, 3000);//run this thang every 3 seconds

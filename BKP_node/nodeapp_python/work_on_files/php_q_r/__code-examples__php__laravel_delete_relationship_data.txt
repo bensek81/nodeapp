@@ -1,0 +1,2 @@
+__code-examples__php__laravel_delete_relationship_data__?
+class User extends Eloquent {     public function photos()     {         return $this-&gt;has_many('Photo');     }      // this is a recommended way to declare event handlers     public static function boot() {         parent::boot();          static::deleting(function($user) { // before delete() method call this              $user-&gt;photos()-&gt;delete();              // do the rest of the cleanup...         });     } } 

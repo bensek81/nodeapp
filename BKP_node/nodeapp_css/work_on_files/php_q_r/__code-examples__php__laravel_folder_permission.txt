@@ -1,0 +1,7 @@
+__code-examples__php__laravel_folder_permission__?
+cd [..LARAVEL PROJECT ROOT] sudo find . -type f -exec chmod 644 {} \; sudo find . -type d -exec chmod 755 {} \; sudo chmod -R 777 ./storage sudo chmod -R 777 ./bootstrap/cache/
+sudo chmod -R 777 path/to/root sudo chown -R www-data:www-data /path/to/root sudo usermod -a -G www-data ubuntu sudo find /path/to/root -type f -exec chmod 644 {} \; sudo find /path/to/root -type d -exec chmod 755 {} \; sudo chgrp -R www-data storage bootstrap/cache sudo chmod -R ug+rwx storage bootstrap/cache
+sudo chgrp -R www-data storage bootstrap/cache sudo chmod -R ug+rwx storage bootstrap/cache
+cd /path/to/root; sudo chmod -R 777 ./  sudo chown -R www-data:www-data ./ sudo usermod -a -G www-data ubuntu sudo find ./ -type f -exec chmod 644 {} \; sudo find ./ -type d -exec chmod 755 {} \; sudo chgrp -R www-data storage bootstrap/cache sudo chmod -R ug+rwx storage bootstrap/cache
+//install laravel permission with composer installer for Laravel 6.0 or higher composer require spatie/laravel-permission php artisan vendor:publish --provider=&quot;Spatie\Permission\PermissionServiceProvider&quot;
+protected $routeMiddleware = [     // ...     'role' =&gt; \Spatie\Permission\Middlewares\RoleMiddleware::class,     'permission' =&gt; \Spatie\Permission\Middlewares\PermissionMiddleware::class,     'role_or_permission' =&gt; \Spatie\Permission\Middlewares\RoleOrPermissionMiddleware::class, ]; 

@@ -1,0 +1,3 @@
+__code-examples__php__smtp_server_xampp__?
+//in php.ini file find [mail function] and change  SMTP=smtp.gmail.com smtp_port=587 sendmail_from = my-gmail-id@gmail.com sendmail_path = &quot;\&quot;C:\xampp\sendmail\sendmail.exe\&quot; -t&quot;
+//Now Open C:\xampp\sendmail\sendmail.ini.  //Replace all the existing code in sendmail.ini with following code  [sendmail]  smtp_server=smtp.gmail.com smtp_port=587 error_logfile=error.log debug_logfile=debug.log auth_username=my-gmail-id@gmail.com auth_password=my-gmail-password

@@ -1,0 +1,2 @@
+__code-examples__java__java_jpanel_message_error_messages__?
+import javax.swing.JOptionPane; import javax.swing.JPanel;  public class JOptionPaneERROR_MESSAGE {    public static void main(String[] args) {     final JPanel panel = new JPanel();//create new Jpannel      JOptionPane.showMessageDialog(panel,             &quot;Could not open file&quot;, &quot;Error&quot;, JOptionPane.ERROR_MESSAGE);     //show gui message in object panel, message with ERROR icon and Error text    }

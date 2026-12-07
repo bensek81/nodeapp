@@ -1,0 +1,2 @@
+__code-examples__java__how_to_randomize_an_array_java__?
+void shuffle(int [] arr) {         for (int i = 0; i &lt; arr.length; i++) {             int index = (int) (Math.random() * arr.length);             int temp = arr[i];             arr[i] = arr[index];             arr[index] = temp;         }     }

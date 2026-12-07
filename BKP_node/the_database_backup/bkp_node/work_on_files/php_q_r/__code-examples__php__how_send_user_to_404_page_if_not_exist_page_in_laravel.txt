@@ -1,0 +1,2 @@
+__code-examples__php__how_send_user_to_404_page_if_not_exist_page_in_laravel__?
+//step 1 ) create the errors/404.blade.php in view.  // step 2 ) go to Handler.php and replace the render function to belwo function.   public function render($request, Throwable $exception)     {         if ($exception instanceof AccessDeniedHttpException) {             return response(view('errors.404'), 404);         }         return parent::render($request, $exception);     }

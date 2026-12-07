@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_check_if_a_folder_exists_in_node_js__?
+const fs = require(&quot;fs&quot;)  fs.access(&quot;./directory-name&quot;, function(error) {   if (error) {     console.log(&quot;Directory does not exist.&quot;)   } else {     console.log(&quot;Directory exists.&quot;)   } })

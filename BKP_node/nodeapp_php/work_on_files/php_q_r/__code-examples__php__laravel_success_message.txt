@@ -1,0 +1,3 @@
+__code-examples__php__laravel_success_message__?
+return redirect()-&gt;back()-&gt;with('message', 'IT WORKS!');  Displaying message if it exists:  @if(session()-&gt;has('message'))     &lt;div class=&quot;alert alert-success&quot;&gt;         {{ session()-&gt;get('message') }}     &lt;/div&gt; @endif
+//If it didn't help (still, keep routes.php without web middleware), you can try little bit different approach:  return redirect()-&gt;back()-&gt;with('message', 'IT WORKS!'); // Displaying message if it exists:  @if(session()-&gt;has('message'))     &lt;div class=&quot;alert alert-success&quot;&gt;         {{ session()-&gt;get('message') }}     &lt;/div&gt; @endif

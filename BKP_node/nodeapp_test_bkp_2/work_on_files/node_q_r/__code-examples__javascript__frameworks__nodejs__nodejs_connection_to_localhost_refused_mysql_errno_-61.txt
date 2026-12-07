@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_connection_to_localhost_refused_mysql_errno_-61__?
+var db = mysql.createConnection({
+    host: 'localhost',
+    user: 'root',
+    password: '',
+    database: 'user_data',
+    port: 3036
+});
+db.connect();

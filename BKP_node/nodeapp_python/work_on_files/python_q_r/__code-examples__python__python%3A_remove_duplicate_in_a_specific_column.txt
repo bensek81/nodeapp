@@ -1,0 +1,3 @@
+__code-examples__python__python%3A_remove_duplicate_in_a_specific_column__?
+df = df.drop_duplicates(subset=['Column1', 'Column2'], keep='first')
+df.drop_duplicates(['A','B'],keep= 'last')

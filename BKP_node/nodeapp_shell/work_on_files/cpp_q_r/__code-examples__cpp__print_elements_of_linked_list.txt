@@ -1,0 +1,3 @@
+__code-examples__cpp__print_elements_of_linked_list__?
+typedef struct node{     int value; //this is the value the node stores     struct node *next; //this is the node the current node points to. this is how the nodes link }node;  void printList(node *head){     node *tmp = head;      while(tmp != NULL){         if(tmp-&gt;next == NULL){             printf(&quot;%d&quot;, tmp-&gt;value);         }         else{             printf(&quot;%d, &quot;, tmp-&gt;value);         }         tmp = tmp-&gt;next;     } }
+void printLinkedList(SinglyLinkedListNode* head) { while(head!=NULL) { cout&lt;&lt;head-&gt;data&lt;&lt;endl; head=head-&gt;next; } ​ }

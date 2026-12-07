@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react_current_path__?
+//Add your component to router
+<Router path="/" component={Navigation}  />
+//Get your path
+this.props.location.pathname

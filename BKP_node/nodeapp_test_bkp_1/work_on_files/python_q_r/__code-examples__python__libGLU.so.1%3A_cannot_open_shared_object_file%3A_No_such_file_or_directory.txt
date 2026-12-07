@@ -1,0 +1,7 @@
+__code-examples__python__libGLU.so.1%3A_cannot_open_shared_object_file%3A_No_such_file_or_directory__?
+sudo apt-get install libglu1
+1- Remove yay by running $ sudo pacman -R yay  2- Make a new directory and change to it (makes for easier cleanup):  $ mkdir /tmp/yay &amp;&amp; cd /tmp/yay  3- Download the latest PKGBUILD for yay by running  $ curl -OJ 'https://aur.archlinux.org/cgit/aur.git/plain/PKGBUILD?h=yay'  4- Build and install the package by running  $ makepkg -si  5- Get rid of of the evidence:  $ rm -rf /tmp/yay
+sudo apt-get update &amp;&amp; sudo apt-get install espeak 
+sudo apt-get install libasound2 
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64/

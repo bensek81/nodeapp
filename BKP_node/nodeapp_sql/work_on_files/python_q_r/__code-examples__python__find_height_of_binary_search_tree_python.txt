@@ -1,0 +1,2 @@
+__code-examples__python__find_height_of_binary_search_tree_python__?
+ def getHeight(self,root):         return -1 if root is None else 1 + max(self.getHeight(root.left), self.getHeight(root.right))

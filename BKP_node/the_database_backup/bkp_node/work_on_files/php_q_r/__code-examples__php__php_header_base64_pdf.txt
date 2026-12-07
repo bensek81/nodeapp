@@ -1,0 +1,2 @@
+__code-examples__php__php_header_base64_pdf__?
+&lt;?php   	header(&quot;Pragma: public&quot;);     header(&quot;Expires: 0&quot;);     header(&quot;Accept-Ranges: bytes&quot;);     header(&quot;Cache-Control: must-revalidate, post-check=0, pre-check=0&quot;);     header(&quot;Content-Type: application/pdf&quot;);     header(&quot;Content-Disposition: attachment; filename=order.pdf&quot;);     header(&quot;Content-Transfer-Encoding: binary&quot;);      print base64_decode($res);

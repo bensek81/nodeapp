@@ -1,0 +1,4 @@
+__code-examples__javascript__redirect_to_link_using_jquery_on_new_tab__?
+function NewTab() {              window.open(                &quot;https://www.yourURL.com&quot;, &quot;_blank&quot;); }
+window.open(&quot;https://www.yourURL.com&quot;, &quot;_blank&quot;);
+var win = window.open('http://stackoverflow.com/', '_blank'); if (win) {     //Browser has allowed it to be opened     win.focus(); } else {     //Browser has blocked it     alert('Please allow popups for this website'); }

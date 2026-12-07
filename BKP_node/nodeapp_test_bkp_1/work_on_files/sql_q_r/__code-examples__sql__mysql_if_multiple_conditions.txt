@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_if_multiple_conditions__?
+SELECT CASE col1 	WHEN 'agree' THEN 'Ok' 	WHEN 'disagree' THEN 'Ko'     ELSE         CASE              WHEN col2 &gt;= 1 THEN 'Ko'             ELSE 'Maybe'         END END AS my_result FROM table_name;

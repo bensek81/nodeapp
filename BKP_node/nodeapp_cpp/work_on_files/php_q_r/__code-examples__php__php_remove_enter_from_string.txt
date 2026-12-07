@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_enter_from_string__?
+$_result = trim(preg_replace('/\s+/', ' ', $original_text));

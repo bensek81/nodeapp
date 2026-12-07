@@ -1,0 +1,2 @@
+__code-examples__cpp__floor_divide_c%2B%2B__?
+#include&lt;iostream&gt;  int main() {   //Random float f;   float f = 12.33;      //Getting the floor value of f which is the the whole number part.   //This will return an int.   int result = std::floor(f);      //Printing the answer to the screen.   std::cout &lt;&lt; result &lt;&lt; std::endl;      //The result should be: 12.      //exiting.   return 0; }

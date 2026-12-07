@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__express__how_to_get_data_send_from_a_form_express__?
+const express = require('express')
+const app = express()
+
+app.use(express.urlencoded())

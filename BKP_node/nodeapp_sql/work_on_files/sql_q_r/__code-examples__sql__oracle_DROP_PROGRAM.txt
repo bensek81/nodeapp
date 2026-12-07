@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_DROP_PROGRAM__?
+BEGIN   DBMS_SCHEDULER.drop_program (program_name =&gt; 'program_name'); END;

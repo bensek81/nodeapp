@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_number_format_in_javascript__?
+function formatNumber(num) {   return num.toString().replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1,') }  console.info(formatNumber(2665)) // 2,665 console.info(formatNumber(102665)) // 102,665 console.info(formatNumber(111102665)) // 111,102,665 console.info(formatNumber(1240.5)) // 1,240.5 console.info(formatNumber(1000240.5)) // 1,000,240.5

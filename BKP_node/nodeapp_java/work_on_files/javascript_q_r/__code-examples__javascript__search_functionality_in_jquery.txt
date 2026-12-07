@@ -1,0 +1,2 @@
+__code-examples__javascript__search_functionality_in_jquery__?
+&lt;input id=&quot;search-date1&quot; class=&quot;pull-right&quot; value=&quot;&quot; placeholder=&quot;Search Material&quot; type=&quot;text&quot;/&gt;   $('#search-date1').keyup(function(){   var value = this.value.toLowerCase();   $('.modal_iterator_row').each(function(){     var id = $(this).text().toLowerCase();     $(this).toggle(id.indexOf(value) !== -1);   }) });

@@ -1,0 +1,2 @@
+__code-examples__cpp__popualte_an_array_c%2B%2B__?
+ const int arraysize = 10;     int a[arraysize] = {1, 2, 3, 6, 8, 5, 5, 0, 2, 7};     int b[arraysize] = {1, 2, 3};     int c[arraysize] = {};       for(int i = 0; i &lt; arraysize; ++i) {         std::cout &lt;&lt; a[i] &lt;&lt; ' ' &lt;&lt; b[i] &lt;&lt; ' ' &lt;&lt; c[i] &lt;&lt; std::endl;     }  This outputs  1 1 0 2 2 0 3 3 0 6 0 0 8 0 0 5 0 0 5 0 0 0 0 0  2 0 0  7 0 0 

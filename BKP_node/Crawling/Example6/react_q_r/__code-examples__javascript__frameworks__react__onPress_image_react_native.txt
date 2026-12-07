@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__onPress_image_react_native__?
+//use Touchable Opacity
+<TouchableOpacity onPress={()=> alert('image clicked)}>
+          <Image source={require('./sampleimage.png')} style = {styles.ImageClass} />
+        </TouchableOpacity>

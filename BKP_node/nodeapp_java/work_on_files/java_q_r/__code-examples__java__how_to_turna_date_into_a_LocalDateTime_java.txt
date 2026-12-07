@@ -1,0 +1,4 @@
+__code-examples__java__how_to_turna_date_into_a_LocalDateTime_java__?
+public LocalDateTime convertToLocalDateTimeViaInstant(Date dateToConvert) {     return dateToConvert.toInstant()       .atZone(ZoneId.systemDefault())       .toLocalDateTime(); }
+public LocalDateTime convertToLocalDateTimeViaMilisecond(Date dateToConvert) {     return Instant.ofEpochMilli(dateToConvert.getTime())       .atZone(ZoneId.systemDefault())       .toLocalDateTime(); }
+public LocalDate convertToLocalDateViaInstant(Date dateToConvert) {     return dateToConvert.toInstant()       .atZone(ZoneId.systemDefault())       .toLocalDate(); }

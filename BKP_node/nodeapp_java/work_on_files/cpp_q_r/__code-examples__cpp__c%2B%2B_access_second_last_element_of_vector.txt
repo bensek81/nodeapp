@@ -1,0 +1,5 @@
+__code-examples__cpp__c%2B%2B_access_second_last_element_of_vector__?
+vector&lt;int&gt; v; cout &lt;&lt; v[v.size() - 1]; cout &lt;&lt; *(v.end() - 1); cout &lt;&lt; *v.rbegin(); // all three of them work
+vector&lt;int&gt; vec; vec.push_back(0); vec.push_back(1); int last_element = vec.back(); int also_last_element = vec[vec.size() - 1]; 
+arr2.rbegin()[1] // rbegin() is reverse order starting at 0 for last element, 1 for second-last
+std::v.back()

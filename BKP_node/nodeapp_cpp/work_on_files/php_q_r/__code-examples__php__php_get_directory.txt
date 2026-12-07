@@ -1,0 +1,2 @@
+__code-examples__php__php_get_directory__?
+$currentDirectoryName = basename(__DIR__); echo 'Currently in the '.$currentDirectoryName .' directory &lt;br&gt;&lt;br&gt;';  $fullPath = dir(getcwd()); echo 'The full path is: ' . $fullPath-&gt;path . '&lt;br&gt;';

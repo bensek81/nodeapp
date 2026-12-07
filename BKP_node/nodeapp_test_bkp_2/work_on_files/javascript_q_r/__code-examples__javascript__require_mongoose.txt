@@ -1,0 +1,5 @@
+__code-examples__javascript__require_mongoose__?
+const mongoose = require('mongoose')
+// getting-started.js const mongoose = require('mongoose'); mongoose.connect(&quot;mongodb://localhost:27017/name&quot;, { useUnifiedTopology: true, useNewUrlParser: true });
+const db = mongoose.connection; db.on('error', console.error.bind(console, 'connection error:')); db.once('open', function() {   // we're connected! });
+const mongoose = require('mongoose'); mongoose.connect(&quot;mongodb://localhost:27017/name&quot;, { useUnifiedTopology: true, useNewUrlParser: true });

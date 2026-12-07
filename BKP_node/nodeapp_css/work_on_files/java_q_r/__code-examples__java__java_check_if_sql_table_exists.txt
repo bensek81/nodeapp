@@ -1,0 +1,2 @@
+__code-examples__java__java_check_if_sql_table_exists__?
+DatabaseMetaData dbm = con.getMetaData(); // check if &quot;employee&quot; table is there ResultSet tables = dbm.getTables(null, null, &quot;employee&quot;, null); if (tables.next()) {   // Table exists } else {   // Table does not exist }

@@ -1,0 +1,2 @@
+__code-examples__cpp__query_for_rmq_using_sqrt_decomposition__?
+int query(int l, int r) {   int LB = l/Blk; //Blk = block size   int RB = r/Blk;   int minimum = INT_MAX;      if(LB == RB) {     for(int i=l; i&lt;=r; i++) {       minimum = min(minimum, arr[i]);     }   }   else {     for(int i=l; i&lt;Blk*(LB+1); i++) minimum = min(minimum, arr[i]);     for(int i=LB+1; i&lt;RB; i++) minimum = min(minimum, seg[i]);     for(int i=RB*Blk; i&lt;=r; i++) minimum = min(minimum, arr[i]);   }   return min; }

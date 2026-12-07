@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_check_if_record_exist__?
+SELECT column_name(s) FROM table_name WHERE EXISTS (SELECT column_name FROM table_name WHERE condition);

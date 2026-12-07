@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_loop_through_object_example__?
+Object.entries(obj).forEach(     ([key, value]) =&gt; console.log(key, value) );
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+const object = { a: 1, b: 2, c: 3 };  for (const property in object) {   console.log(`${property}: ${object[property]}`); }

@@ -1,0 +1,2 @@
+__code-examples__php__indian_time_laravel__?
+Go to your_project/config/app.php, there is a line: 	'timezone' =&gt; '' set it to: 	'timezone' =&gt; 'Asia/Kolkata'  It will set the default timezone to Asia/Kolkata. After setting this you will  get Indian time.  Here is the list of Supported Timezones https://www.php.net/manual/en/timezones.php

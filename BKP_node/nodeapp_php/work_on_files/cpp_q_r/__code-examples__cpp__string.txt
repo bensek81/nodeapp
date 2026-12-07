@@ -1,0 +1,7 @@
+__code-examples__cpp__string__?
+Input: strings: &quot;XXXXZY&quot;, &quot;XXY&quot;, &quot;XXZ&quot; Output: XXXXZY is interleaved of XXY and XXZ The string XXXXZY can be made by  interleaving XXY and XXZ String:    XXXXZY String 1:    XX Y String 2:  XX  Z  Input: strings: &quot;XXY&quot;, &quot;YX&quot;, &quot;X&quot; Output: XXY is not interleaved of YX and X XXY cannot be formed by interleaving YX and X. The strings that can be formed are YXX and XYX
+#A string is a type of data. There are many data types. It can be manipulated. #It can be storerd as a variable myString = &quot;Hello world&quot; #WE can print it: print(myString) #You can append it to arraY: myArr = [] myArr.append(myString) #You can find the index of a character in a string: H = myString[0] #You can use methods on it: lowercase = myString.lower() #You can convert it into a integer provided it is a numerical string myInt = int(myString) #So thats the basics, hope i haven't left anything out.
+#include &lt;iostream&gt; int main() { 	using namespace std;  	char name[20];       //declaring string 'name'  	cin.getline(name, sizeof(name)); //taking string input 	cout &lt;&lt; name &lt;&lt; endl; //printing string 	return 0; } 
+ x = str(&quot;s1&quot;) # x will be 's1'  y = str(2)&nbsp;&nbsp;&nbsp; # y will be '2'  z = str(3.0)&nbsp; # z will be '3.0'  
+Hola que tal
+     char data[] = {'a', 'b', 'c'};      String str = new String(data);  

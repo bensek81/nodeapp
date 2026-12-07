@@ -1,0 +1,6 @@
+__code-examples__java__stringbuffer_vs_stringbuilder_vs_string_in_java__?
+The StringBuffer and StringBuilder class both produces mutable string objects.  The main difference between them is that StringBuffer is thread safe;  StringBuilder is not thread safe. 
+The main similarity between String and StringBuffer class is that both are thread safe.  The main difference is that String is immutable; StringBuffer is mutable.  
+The StringBuffer and StringBuilder class both produces mutable string objects.  The main difference between them is that StringBuffer is thread safe;  StringBuilder is not thread safe. String is immutable and thread safe. We are using StringBuffer when we are doing parallel testing since it is a thread safe.
+String is immutable and thread safe String builder mutable and not thread safe
+They both mutable, they are exactly same but String buffer is thread safe so it runs slower than String builder. We are using StringBuffer when we are doing parallel testing since it is a thread safe.

@@ -1,0 +1,4 @@
+__code-examples__css__iphne_media_query_csss__?
+/* BOOSTRAP MEDIA BREAKPOINTS */ /* Small devices (landscape phones, 576px and up) */ @media (min-width: 576px) {     .selector {   	background-color:#f00;   } } /* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */ @media (min-width: 768px) {} /* Large devices (desktops, 992px and up) */ @media (min-width: 992px) {} /* Extra large devices (large desktops, 1200px and up) */ @media (min-width: 1200px) {}
+@supports (-webkit-touch-callout: none) {    /* CSS specific to iOS devices */  }  @supports not (-webkit-touch-callout: none) {    /* CSS for other than iOS devices */  }
+@media only screen  and (min-device-width : 768px)  and (max-device-width : 1024px)  { /* STYLES GO HERE */} 

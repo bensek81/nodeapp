@@ -1,0 +1,2 @@
+__code-examples__java__how_to_find_selenium_webelement_java__?
+//required imports  WebDriver driver = new ChromeDriver(); WebElement objWE; //There are many way most common are id and xpath objWE = driver.findElement(By.id(&quot;String of id attribute&quot;)); //To find the xpath easily hit F12 and right click the element you want //and copy xpath then paste it objWE = driver.findElement(By.xpath(&quot;//*[@id=&quot;search&quot;]/div[2]/div[6]/div[1]/div/div&quot;));

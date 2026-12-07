@@ -1,0 +1,3 @@
+__code-examples__javascript__js_even_or__?
+function isEven(n) {    return n % 2 == 0; }  function isOdd(n) {    return Math.abs(n % 2) == 1; }
+for(let count =0; count&lt;=100;count++){  count%2==0? console.log(`${count} is even`):console.log(`${count} is odd`);  ; }

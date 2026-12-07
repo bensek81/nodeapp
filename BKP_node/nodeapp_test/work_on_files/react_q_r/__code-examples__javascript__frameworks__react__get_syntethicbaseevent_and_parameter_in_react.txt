@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__get_syntethicbaseevent_and_parameter_in_react__?
+//Event hadling in react
+function ActionLink() {
+  function handleClick(e) {
+    e.preventDefault();
+    console.log('The link was clicked.');
+  }
+
+  return (
+    <a href="#" onClick={handleClick}>
+      Click me
+    </a>
+  );
+}__code-examples__javascript__frameworks__react__get_syntethicbaseevent_and_parameter_in_react__?
+Try this:
+
+<button onClick={(e) => clickMe(e, someParameter)}>Click Me!</button>
+
+And in your function:
+
+function clickMe(event, someParameter){
+     //do with event
+}

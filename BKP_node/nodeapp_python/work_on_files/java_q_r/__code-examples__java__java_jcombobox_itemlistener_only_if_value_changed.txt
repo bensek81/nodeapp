@@ -1,0 +1,2 @@
+__code-examples__java__java_jcombobox_itemlistener_only_if_value_changed__?
+comboBox.addItemListener(new ItemListener() { 	@Override     public void itemStateChanged(ItemEvent e) {       if(e.getStateChange() == ItemEvent.SELECTED) { // Check if the value got selected, ignore if it has been deselected         //Do stuff       }     } });

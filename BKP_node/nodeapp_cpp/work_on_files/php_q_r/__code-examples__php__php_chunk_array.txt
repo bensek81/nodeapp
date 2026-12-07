@@ -1,0 +1,2 @@
+__code-examples__php__php_chunk_array__?
+$array=['a','b','c','d','e','f','g']; $chunckedArray=array_chunk($array,3); //output: $chunkedArray=[['a','b','c'],['d','e','f'],['g']] //Array ( [0] =&gt; Array ( [0] =&gt; a [1] =&gt; b [2] =&gt; c ) [1] =&gt; Array ( [0] =&gt; d [1] =&gt; e [2] =&gt; f ) [2] =&gt; Array ( [0] =&gt; g ) )

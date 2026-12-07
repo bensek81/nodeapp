@@ -1,0 +1,2 @@
+__code-examples__php__laravel_vue_csrf__?
+data() {         return {             csrf: document.querySelector('meta[name=&quot;csrf-token&quot;]').getAttribute('content')         } }

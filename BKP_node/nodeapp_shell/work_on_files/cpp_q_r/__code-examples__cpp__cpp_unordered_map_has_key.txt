@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_unordered_map_has_key__?
+// Function to check if the key is present or not string check_key(map&lt;int, int&gt; m, int key) { &nbsp;&nbsp;&nbsp;&nbsp;// Key is not present &nbsp;&nbsp;&nbsp;&nbsp;if (m.find(key) == m.end()) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return &quot;Not Present&quot;; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;return &quot;Present&quot;; }

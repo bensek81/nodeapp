@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_get_last_2_month_data__?
+SELECT * FROM d_jobs WHERE  `job_date` &gt;= last_day(now()) + interval 1 day - interval 3 month;

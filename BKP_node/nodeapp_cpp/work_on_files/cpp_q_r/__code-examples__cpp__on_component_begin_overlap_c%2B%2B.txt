@@ -1,0 +1,4 @@
+__code-examples__cpp__on_component_begin_overlap_c%2B%2B__?
+UFUNCTION() void OnOverlapEnd(class UPrimitiveComponent* OverlappedComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
+// Signature for OnOverlapBegin UFUNCTION() void OnOverlapBegin(UPrimitiveComponent* OverlappedComp, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult&amp; SweepResult);  // In the constructor make sure to use AddDynamic to handle this function dynamically TriggerComp-&gt;OnComponentBeginOverlap.AddDynamic(this, &amp;AClass::OnOverlapBegin);
+UFUNCTION() void OnOverlapBegin(class UPrimitiveComponent* OverlappedComp, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult&amp; SweepResult);

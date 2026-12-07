@@ -1,0 +1,2 @@
+__code-examples__java__file_to_multipartfile_in_java__?
+File file = new File(&quot;src/test/resources/input.txt&quot;); FileInputStream input = new FileInputStream(file); MultipartFile multipartFile = new MockMultipartFile(&quot;file&quot;,             file.getName(), &quot;text/plain&quot;, IOUtils.toByteArray(input)); 

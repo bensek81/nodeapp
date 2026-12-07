@@ -1,0 +1,4 @@
+__code-examples__java__throw_and_throws_keyword_in_java__?
+public void doChangePin(int oldPin, int pin) throws Exception {	//need to add throws followed by exception name 		if (oldPin == pinCode) { 			pinCode = pin; 		} else { 			throw new Exception(&quot;some message&quot;);	//throwing the exception by creating its new object 		} 	}
+Generally JVM throws the exception and we handle the exceptions by  using try catch block. But there are situations where we have to throw  userdefined exceptions or runtime exceptions.   In such case we use throw keyword  to throw exception explicitly.    Syntax : throw throwableInstance;  
+Throws keyword used for handling exceptions.    Where do you use it? Methods signature.   If you want to handling right away in selenium or Api use &ldquo;throws&rdquo; keyword. Throw is creating an exception. Basically there are doing opposite.  Where do you use it? We use it with in the block.

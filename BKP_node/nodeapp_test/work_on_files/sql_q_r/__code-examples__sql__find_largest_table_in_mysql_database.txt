@@ -1,0 +1,2 @@
+__code-examples__sql__find_largest_table_in_mysql_database__?
+SELECT table_schema as &quot;Database&quot;, table_name AS &quot;Table&quot;,  ROUND(((data_length + index_length) / 1024 / 1024), 2) AS &quot;Size (MB)&quot;  FROM information_schema.TABLES  WHERE (data_length + index_length) &gt; 1000000  ORDER BY table_schema, (data_length + index_length) DESC

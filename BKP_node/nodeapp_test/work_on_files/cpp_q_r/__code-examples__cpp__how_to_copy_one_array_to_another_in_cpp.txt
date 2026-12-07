@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_copy_one_array_to_another_in_cpp__?
+// credit to Stack Overflow user in the source link // C++ 11 and beyond  std::array&lt;int,4&gt; A = {10,20,30,40}; std::array&lt;int,4&gt; B = A; //copy array A into array B

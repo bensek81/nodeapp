@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__Gif_Animation_on_Image_jquery__?
+$(function(){
+  $('img').each(function(e){
+    var src = $(e).attr('src');
+    $(e).hover(function(){
+      $(this).attr('src', src.replace('.gif', '_anim.gif'));
+    }, function(){
+      $(this).attr('src', src);
+    });
+  });
+});

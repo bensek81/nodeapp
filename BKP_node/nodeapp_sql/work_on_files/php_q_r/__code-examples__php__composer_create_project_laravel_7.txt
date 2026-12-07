@@ -1,0 +1,5 @@
+__code-examples__php__composer_create_project_laravel_7__?
+composer create-project --prefer-dist laravel/laravel:^7.0 blog 
+composer create-project --prefer-dist laravel/laravel ProjectName dev-develop
+composer create-project laravel/laravel=4.1.27 your-project-name --prefer-dist
+curl -s https://laravel.build/app-name | bash &lt;!-- OR --&gt; composer create-project --prefer-dist laravel/laravel app-name &quot;8.*&quot;

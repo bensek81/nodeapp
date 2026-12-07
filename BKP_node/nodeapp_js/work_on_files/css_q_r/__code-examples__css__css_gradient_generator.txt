@@ -1,0 +1,6 @@
+__code-examples__css__css_gradient_generator__?
+/* 5 Best CSS Gradient Generator Links */ https://cssgradient.io/ https://www.colorzilla.com/gradient-editor/ https://www.css-gradient.com/ https://mycolor.space/gradient https://uigradients.com/#Orca
+/*CSS Gradient Generator*/  https://cssgradient.io/  /*Example*/ .My-Class {  background: linear-gradient(to right, blue/*Color1*/, dodgerblue/*Color1*/);  }
+/* &quot;element&quot; bieng the target class item to style */ .element{     background: rgb(2,0,36) !important;     background: linear-gradient(331deg, rgba(2,0,36,1) 0%, rgba(139,88,94,1) 0%, rgba(53,101,125,1) 14%, rgba(40,127,156,1) 29%, rgba(0,212,255,1) 100%) !important;     padding-bottom: 4%; }
+background-image: linear-gradient(90deg, #020024 0%, #090979 35%, #00d4ff 100%);
+background: linear-gradient(Direction (keyword or degrees), color1 10% (10% width), color2 width (it's not neccessary), ...);

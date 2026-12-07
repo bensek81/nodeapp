@@ -1,0 +1,2 @@
+__code-examples__python__How_to_normalize_the_data_to_get_to_the_same_range_in_python_pandas__?
+# Assuming same lines from your example cols_to_norm = ['Age','Height'] survey_data[cols_to_norm] = survey_data[cols_to_norm].apply(lambda x: (x - x.min()) / (x.max() - x.min()))

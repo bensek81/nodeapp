@@ -1,0 +1,9 @@
+__code-examples__php__preg_match_in_php__?
+&lt;?php //Syntex : int preg_match( $pattern, $input, $matches, $flags, $offset)    // Declare a variable and initialize it  $str = &quot;Check For Testing.&quot;;     // case-Insensitive search for the word &quot;Check&quot;  if (preg_match(&quot;/\bCheck\b/i&quot;, $str, $match))       echo &quot;Matched!&quot;;  else     echo &quot;not matched&quot;;        // Output : Matched ?&gt;
+&lt;?php    $line = &quot;Vi is the greatest word processor ever created!&quot;;    // perform a case-Insensitive search for the word &quot;Vi&quot;        if (preg_match(&quot;/\bVi\b/i&quot;, $line, $match)) :       print &quot;Match found!&quot;;       endif; ?&gt;
+&lt;?php $my_email = &quot;name@company.com&quot;; if (preg_match(&quot;/^[a-zA-Z0-9._-]+@[a-zA-Z0-9-]+\.[a-zA-Z.]{2,5}$/&quot;, $my_email)) { echo &quot;$my_email is a valid email address&quot;; } else {   echo &quot;$my_email is NOT a valid email address&quot;; } ?&gt;
+&lt;?php $my_url = &quot;www.guru99.com&quot;; if (preg_match(&quot;/guru/&quot;, $my_url)) { 	echo &quot;the url $my_url contains guru&quot;; } else { 	echo &quot;the url $my_url does not contain guru&quot;; } ?&gt;
+&lt;?php  $my_text=&quot;I Love Regular Expressions&quot;;  $my_array  = preg_split(&quot;/ /&quot;, $my_text);  print_r($my_array );  ?&gt;
+int preg_match (string pattern, string string [, array pattern_array], [, int $flags [, int $offset]]]); 
+&lt;?php function_name('/pattern/',subject); ?&gt;
+&lt;html&gt;        &lt;head&gt;       &lt;title&gt;Hello World&lt;/title&gt;    &lt;/head&gt;        &lt;body&gt;       &lt;?php echo &quot;Hello, World!&quot;;?&gt;    &lt;/body&gt;  &lt;/html&gt;

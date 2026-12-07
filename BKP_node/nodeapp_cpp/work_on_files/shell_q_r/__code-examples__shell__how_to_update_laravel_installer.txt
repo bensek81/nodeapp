@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_update_laravel_installer__?
+composer global update laravel/installer
+FIRST METHOD : =============== # uninstall the package composer global remove laravel/installer  # reinstall composer global require laravel/installer    SECOND METHOD :  ================    Just upgraded from Laravel 7 to 8, and running    composer global require &quot;laravel/installer:^4.0&quot;   did the trick for me (i.e., without removeing first)

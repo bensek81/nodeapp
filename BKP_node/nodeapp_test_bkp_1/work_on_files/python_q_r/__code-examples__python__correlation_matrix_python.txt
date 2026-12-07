@@ -1,0 +1,4 @@
+__code-examples__python__correlation_matrix_python__?
+import seaborn as sns df = sns.load_dataset('iris') corr_matrix = df.corr() corr_matrix.style.background_gradient(cmap='coolwarm') # 'RdBu_r', 'BrBG_r', &amp; PuOr_r are other good diverging colormaps 
+import numpy as np import scipy.stats x = np.arange(15, 20) y = np.arange(5, 10) stat, p = scipy.stats.pearsonr(x, y) 
+df.corr()

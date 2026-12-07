@@ -1,0 +1,7 @@
+__code-examples__java__for_each_java__?
+list.forEach((MyType myObject) -&gt; {/* code */});
+const fruits = ['mango', 'papaya', 'pineapple', 'apple'];  // Iterate over fruits below  // Normal way fruits.forEach(function(fruit){   console.log('I want to eat a ' + fruit) });
+int [] intArray = { 10, 20, 30, 40, 50 };          for( int value : intArray ) {    System.out.println( value ); }
+//itemset contains variables of type &lt;Data Type&gt; for(&lt;Data Type&gt; item : itemset) {   //loop }
+public class ForEachLoopExample {    public static void main(String[] args)    {       int[] numbers = {2, 4, 6, 8, 10};       // for each loop       for(int n : numbers)       {          System.out.println(n);       }    } }
+public class JavaArray {      public static void main(String[] s) {         int[] age = new int[5];         age[0] = 21;         age[1] = 23;         age[2] = 45;         age[3] = 31;         age[4] = 33;         for (int a : age) {             System.out.println(&quot;age= &quot; + a);         }      } } 

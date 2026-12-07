@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_extract_domain_name_of_url_of_current_page_in_javascript__?
+var url = window.location.href; var domain = url.replace('http://','').replace('https://','').split(/[/?#]/)[0]; 

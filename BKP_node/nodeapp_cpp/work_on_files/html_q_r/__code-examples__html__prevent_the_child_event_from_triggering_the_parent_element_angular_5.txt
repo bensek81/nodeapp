@@ -1,0 +1,2 @@
+__code-examples__html__prevent_the_child_event_from_triggering_the_parent_element_angular_5__?
+Use the stopPropagation method on the angular $event object:  &lt;div ng-click=&quot;parent()&quot;&gt;   &lt;div ng-click=&quot;d(); $event.stopPropagation();&quot;&gt;&lt;/div&gt; &lt;/div&gt;

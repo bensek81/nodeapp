@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_datatable_returning_current_datetime__?
+{     title: &quot;Date&quot;,// name      render: function (data, type, row) {//data         return moment(row.updatedDate).format('DD/MM/YYYY hh:mm:ss');     } }

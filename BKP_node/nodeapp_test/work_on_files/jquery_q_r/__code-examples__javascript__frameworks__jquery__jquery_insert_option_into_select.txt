@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_insert_option_into_select__?
+//add option to select with jQuery
+$('#selectID').append($('<option>', {
+    value: 1,
+    text: 'Option Text'
+}));__code-examples__javascript__frameworks__jquery__jquery_insert_option_into_select__?
+$('#ID_DO_SELECT').append('<option value="valor">texto</option>');
+__code-examples__javascript__frameworks__jquery__jquery_insert_option_into_select__?
+$("#selectList").append(new Option("option text", "value"));__code-examples__javascript__frameworks__jquery__jquery_insert_option_into_select__?
+$('#ddlGroup').append(new Option('Select group', '0'));

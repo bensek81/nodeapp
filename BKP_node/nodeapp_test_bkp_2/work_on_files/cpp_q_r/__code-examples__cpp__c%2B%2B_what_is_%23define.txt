@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_what_is_%23define__?
+// #define is a macro that lets you use an alias name to // make code more readable. During C++'s preproccessing stage, your macro // will be replaced with the suitable code needed for proper compiling.   #include &lt;iostream&gt; // used to define constants, types, functions and more....  #define SIZE 5  #define MacroInt int  #define getmax(a,b) ((a)&gt;(b)?(a):(b))  int main(){   	MacroInt myIntAsMacro = 7;     std::cout&lt;&lt; getmax(SIZE, myIntAsMacro); // will return 7 } 

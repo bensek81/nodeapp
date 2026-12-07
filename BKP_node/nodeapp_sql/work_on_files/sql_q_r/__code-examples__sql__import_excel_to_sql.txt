@@ -1,0 +1,2 @@
+__code-examples__sql__import_excel_to_sql__?
+You can also use OPENROWSET to import excel file in sql server.  SELECT * INTO Your_Table FROM OPENROWSET('Microsoft.ACE.OLEDB.12.0',                         'Excel 12.0;Database=C:\temp\MySpreadsheet.xlsx',                         'SELECT * FROM [Data$]')

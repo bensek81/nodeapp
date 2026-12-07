@@ -1,0 +1,3 @@
+__code-examples__html__emitter_angular__?
+  @Output() open: EventEmitter&lt;any&gt; = new EventEmitter();     toggel() {   	this.open.emit(null);   }	
+&lt;component   (open)=&quot;open($event)&quot; &gt;&lt;/component&gt;

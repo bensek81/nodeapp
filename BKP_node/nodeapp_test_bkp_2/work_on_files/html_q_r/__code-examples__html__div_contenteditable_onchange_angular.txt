@@ -1,0 +1,2 @@
+__code-examples__html__div_contenteditable_onchange_angular__?
+You can use the input event, like so: ... &lt;div contenteditable (input)=&quot;onNameChange($event.target.innerHTML)&quot;&gt;    Type your name &lt;/div&gt;

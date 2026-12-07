@@ -1,0 +1,2 @@
+__code-examples__php__php_force_download_csv__?
+  header('Content-Type: text/csv');   header('Content-Disposition: attachment; filename=&quot;ramais.csv&quot;');    $saida = $stmt-&gt;fetchAll(PDO::FETCH_ASSOC);   echo &quot;id;nome;ramal;email;setor;diretor\r\n&quot;;   foreach ($saida as $s){   	foreach ($s as $k =&gt; $v){   		echo &quot;{$v};&quot;; 	  } 	  echo &quot;\r\n&quot;;   }

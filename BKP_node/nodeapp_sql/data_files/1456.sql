@@ -1,0 +1,9 @@
+1456
+
+Tue Oct 12 2021 10:56:02 GMT+0100 (GMT+01:00)
+
+ how to remove tablespace in oracle
+
+DROP TABLESPACE tbs_02 INCLUDING CONTENTS
+AND DATAFILES;
+

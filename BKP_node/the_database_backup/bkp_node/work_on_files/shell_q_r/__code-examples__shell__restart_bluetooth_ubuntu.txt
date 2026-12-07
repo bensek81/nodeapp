@@ -1,0 +1,4 @@
+__code-examples__shell__restart_bluetooth_ubuntu__?
+sudo service bluetooth restart 
+sudo systemctl enable bluetooth
+sudo rmmod btusb sudo modprobe btusb

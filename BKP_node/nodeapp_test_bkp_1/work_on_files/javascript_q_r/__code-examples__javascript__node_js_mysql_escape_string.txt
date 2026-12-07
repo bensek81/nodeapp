@@ -1,0 +1,2 @@
+__code-examples__javascript__node_js_mysql_escape_string__?
+// Escape values:  let escaped = mysql.escape('myString');  // or  mysql.query(   &quot;SELECT * FROM `table` WHERE `str1`=? AND `str2`=?&quot;,   ['myString1', 'myString2'],   (err, result)=&gt;{} );  // Escape identifiers:  mysql.query(   &quot;SELECT * FROM ??&quot;,	// note the double ?   ['tablename'],   (err, result)=&gt;{} );

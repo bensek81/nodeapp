@@ -1,0 +1,3 @@
+__code-examples__html__how_to_open_new_html_page_on_button_click__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;script&gt; function openLink() {   window.open(&quot;https://www.w3schools.com&quot;); } &lt;/script&gt; &lt;/head&gt; &lt;body&gt;  &lt;form&gt;   &lt;input type=&quot;button&quot; value=&quot;Open Window&quot; onclick=&quot;openWin()&quot;&gt; &lt;/form&gt;  &lt;/body&gt; &lt;/html&gt;
+&lt;button id=&quot;myButton&quot; class=&quot;float-left submit-button&quot; &gt;Home&lt;/button&gt;  &lt;script type=&quot;text/javascript&quot;&gt;     document.getElementById(&quot;myButton&quot;).onclick = function () {         location.href = &quot;www.yoursite.com&quot;;     }; &lt;/script&gt;

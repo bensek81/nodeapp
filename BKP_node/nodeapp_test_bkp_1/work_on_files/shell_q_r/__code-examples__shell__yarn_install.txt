@@ -1,0 +1,7 @@
+__code-examples__shell__yarn_install__?
+npm install --global yarn 
+npm install --global yarn
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | sudo tee /etc/apt/sources.list.d/yarn.list sudo apt update &amp;&amp; sudo apt install yarn
+brew install yarn 
+npm install 'pckg-name'   -&gt; yarn add 'pckg-name' npm uninstall 'pckg-name' -&gt; yarn remove 'pckg-name' npm run 'your-script'     -&gt; yarn run 'your-script' npm init 				  -&gt; yarn init npm install 			  -&gt; yarn OR yarn install  ## In yarn flags like: --save-dev --save are used the same way
+curl -o- -L https://yarnpkg.com/install.sh | bash 

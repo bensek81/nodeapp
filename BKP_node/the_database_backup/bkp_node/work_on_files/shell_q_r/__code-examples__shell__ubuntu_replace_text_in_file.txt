@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_replace_text_in_file__?
+sed -i 's/original/new/g' file.txt 
+sed -i 's/old-text/new-text/g' input.txt
+sed -i 's/foo/bar/g' hello.txt
+echo dog dog dos | sed -e 's:dog:log:g'  #You can also use the above answer with appropriate slashes like echo &quot;grepper is a nice grepper&quot; | sed &quot;s/grepper/blow/g&quot;

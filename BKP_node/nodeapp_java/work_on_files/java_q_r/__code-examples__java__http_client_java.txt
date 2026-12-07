@@ -1,0 +1,2 @@
+__code-examples__java__http_client_java__?
+HttpClient client = HttpClient.newHttpClient(); HttpRequest request = HttpRequest.newBuilder()       .uri(URI.create(&quot;http://openjdk.java.net/&quot;))       .build(); client.sendAsync(request, BodyHandlers.ofString())       .thenApply(HttpResponse::body)       .thenAccept(System.out::println)       .join();

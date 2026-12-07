@@ -1,0 +1,2 @@
+__code-examples__php__laravel_collection_find_by_key__?
+$collection = collect([     ['product_id' =&gt; 'prod-100', 'name' =&gt; 'Desk'],     ['product_id' =&gt; 'prod-200', 'name' =&gt; 'Chair'], ]);  $keyed = $collection-&gt;keyBy('product_id');  $keyed-&gt;all();  /*     [         'prod-100' =&gt; ['product_id' =&gt; 'prod-100', 'name' =&gt; 'Desk'],         'prod-200' =&gt; ['product_id' =&gt; 'prod-200', 'name' =&gt; 'Chair'],     ] */

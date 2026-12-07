@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__node_js_get_time_in_timezone__?
+// Javascript timestamps are specified in milliseconds
+let ts = 1581338765000;
+
+let nz_date_string = new Date(ts).toLocaleString("en-US", { timeZone: "Pacific/Chatham" });
+
+// rest of the code

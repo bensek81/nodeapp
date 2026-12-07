@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_pause_linux__?
+//replaced system(&quot;pause&quot;) for linux friendly cin.ignore; //if you have newline before this line, then you should add this(or just use it because why not?) cin.get(); // waits for a character (or just waits for your enter)

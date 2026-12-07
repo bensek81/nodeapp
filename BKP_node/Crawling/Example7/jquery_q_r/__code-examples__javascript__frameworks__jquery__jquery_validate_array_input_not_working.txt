@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__jquery_validate_array_input_not_working__?
+$('[name^="reg_number"]').each(function() {
+    $(this).rules('add', {
+        required: true,
+        minlength: 2,
+        messages: {
+            required: "Enter Reg Number",
+            minlength: "Enter at least {0} characters",
+        }
+    })
+});

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__how_to_map_objects_in_react_native__?
+const api = { 'foo': 'bar', 'foz': 'baz'};
+...
+render() {
+  return (
+    Object.entries(api).map(([key, value]) => {
+      return <View key={key}>{value}</View>
+    });
+  )
+}

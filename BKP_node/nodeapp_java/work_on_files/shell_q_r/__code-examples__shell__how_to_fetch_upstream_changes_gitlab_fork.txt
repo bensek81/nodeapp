@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_fetch_upstream_changes_gitlab_fork__?
+# Git CLI  # Add a secondary remote called upstream.  git remote add upstream https://...  # Fetch the remote and then pull its changes into your local master branch.  git checkout master git fetch upstream git pull upstream master  # Last, push to your own remote origin to keep the forked repo in sync.  git push origin master

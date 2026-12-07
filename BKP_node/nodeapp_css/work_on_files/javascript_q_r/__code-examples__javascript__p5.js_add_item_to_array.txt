@@ -1,0 +1,2 @@
+__code-examples__javascript__p5.js_add_item_to_array__?
+function setup() {   let myArray = ['Mango', 'Apple', 'Papaya'];   print(myArray); // ['Mango', 'Apple', 'Papaya']    append(myArray, 'Peach');   print(myArray); // ['Mango', 'Apple', 'Papaya', 'Peach'] }

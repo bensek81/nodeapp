@@ -1,0 +1,2 @@
+__code-examples__java__copy_arraylist_java__?
+List&lt;Something&gt; original=new ArrayList&lt;&gt;(); //insert elements List&lt;Something&gt; copy=new ArrayList&lt;&gt;(original);//create copy here System.out.println(copy.equals(original));//true because the copy has the same elements System.out.println(copy==original);//false because it is another List

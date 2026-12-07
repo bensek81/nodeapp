@@ -1,0 +1,9 @@
+4238
+
+Tue Oct 12 2021 11:00:46 GMT+0100 (GMT+01:00)
+
+ sql server read uncommitted
+
+SET
+  TRANSACTION ISOLATION LEVEL READ UNCOMMITTED
+

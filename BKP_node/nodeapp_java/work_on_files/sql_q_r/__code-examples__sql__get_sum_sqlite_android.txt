@@ -1,0 +1,2 @@
+__code-examples__sql__get_sum_sqlite_android__?
+ Cursor cursor = db.rawQuery(&quot;SELECT SUM(&quot; + DbHelper.CART_TOTAL + &quot;) as Total FROM &quot; + DbHelper.CART_TABLE, null);   if (cur.moveToFirst()) {   int total = cursor.getInt(cursor.getColumnIndex(&quot;Total&quot;));// get final total

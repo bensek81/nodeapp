@@ -1,0 +1,2 @@
+__code-examples__php__remove_link_from_product_name_in_woocommerce_cart__?
+add_filter( 'woocommerce_cart_item_permalink', '__return_null' );

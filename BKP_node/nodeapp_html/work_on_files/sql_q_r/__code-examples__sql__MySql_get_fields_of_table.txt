@@ -1,0 +1,4 @@
+__code-examples__sql__MySql_get_fields_of_table__?
+SHOW COLUMNS FROM mydb.mytable;
+SELECT COLUMN_NAME   FROM INFORMATION_SCHEMA.COLUMNS   WHERE TABLE_SCHEMA = 'my_database' AND TABLE_NAME = 'my_table'; 
+DESCRIBE my_table; 

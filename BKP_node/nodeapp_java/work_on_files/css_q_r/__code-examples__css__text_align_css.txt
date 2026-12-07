@@ -1,0 +1,7 @@
+__code-examples__css__text_align_css__?
+&lt;p align=&quot;justify&quot;&gt;
+/* To center text, you need to use text-align. */  .centerText {   text-align: center; /* This puts the text into the center of the    screen. */ }  /* There are also other things that you can use in text-align: left, right, and justify. Left and right make the test align to the right or left of the screen, while justify makes the text align both sides by spreading out spaces between some words and squishing others. */
+.class { 	text-align: center; }
+/* Character-based alignment in a table column */  text-align: center;  /* The inline contents are centered within the line box. */
+p{     text-align:center;/*values: center, left, right, etc...*/ }
+body {   text-align: center; }

@@ -1,0 +1,3 @@
+__code-examples__java__break_for_loop_java__?
+//Conclusion         break == jump out side the loop         continue == next loop cycle         return == return the method/end the method.              for(int i = 0; i &lt; 5; i++) {       System.out.println(i +&quot;&quot;);       if(i == 3){         break;                }     }   System.out.println(&quot;finish!&quot;); /* Output 0 1 2 3 finish! */
+public class Test {     public static void main(String args[]) {       int [] numbers = {10, 20, 30, 40, 50};        for(int x : numbers ) {          if( x == 30 ) {             break;          }          System.out.print( x );          System.out.print(&quot;\n&quot;);       }    } } 

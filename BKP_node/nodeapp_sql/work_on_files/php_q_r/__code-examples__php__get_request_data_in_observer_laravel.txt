@@ -1,0 +1,2 @@
+__code-examples__php__get_request_data_in_observer_laravel__?
+request() helper should work: if (request()-&gt;has('password')) {     $user-&gt;password = bcrypt(request()-&gt;password); }

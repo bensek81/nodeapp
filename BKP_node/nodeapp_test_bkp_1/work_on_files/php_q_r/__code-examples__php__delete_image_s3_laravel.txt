@@ -1,0 +1,2 @@
+__code-examples__php__delete_image_s3_laravel__?
+Storage::disk('s3')-&gt;delete('path/to/image/in/bucket'); 

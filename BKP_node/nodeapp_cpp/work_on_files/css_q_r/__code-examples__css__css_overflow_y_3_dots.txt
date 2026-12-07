@@ -1,0 +1,3 @@
+__code-examples__css__css_overflow_y_3_dots__?
+.overflow-information{      overflow: hidden;     display: inline-block;     text-overflow: ellipsis;     white-space: nowrap;   	width:150px; //change based on when you want the dots to appear }
+#content{   overflow: hidden;   width:100px;   display: -webkit-box;   -webkit-line-clamp: 3;   -webkit-box-orient: vertical; }

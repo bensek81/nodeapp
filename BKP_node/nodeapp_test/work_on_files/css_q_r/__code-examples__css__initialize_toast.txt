@@ -1,0 +1,2 @@
+__code-examples__css__initialize_toast__?
+var toastTrigger = document.getElementById('liveToastBtn') var toastLiveExample = document.getElementById('liveToast') if (toastTrigger) {   toastTrigger.addEventListener('click', function () {     var toast = new bootstrap.Toast(toastLiveExample)      toast.show()   }) } 

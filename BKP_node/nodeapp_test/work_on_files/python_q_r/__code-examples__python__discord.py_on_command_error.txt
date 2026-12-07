@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_on_command_error__?
+@client.event() #Replace 'client' with whatever neccesary async def on_command_error(ctx, error):   if isinstance(error, commands.MissingRequiredArguments):     # Replace MissingRequiredArguments with your error     ctx.send(&quot;Please pass all required arguments&quot;)

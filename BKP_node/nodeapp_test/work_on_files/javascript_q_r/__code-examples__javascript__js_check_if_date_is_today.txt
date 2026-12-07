@@ -1,0 +1,2 @@
+__code-examples__javascript__js_check_if_date_is_today__?
+const isToday = (someDate) =&gt; {   const today = new Date()   return someDate.getDate() == today.getDate() &amp;&amp;     someDate.getMonth() == today.getMonth() &amp;&amp;     someDate.getFullYear() == today.getFullYear() } 

@@ -1,0 +1,2 @@
+__code-examples__shell__Port_3000_is_already_in_use%2C_but_when_I_try_to_kill_nothing_is_found__?
+netstat -ano | findstr :3000 taskkill /PID &quot;123&quot; /F 

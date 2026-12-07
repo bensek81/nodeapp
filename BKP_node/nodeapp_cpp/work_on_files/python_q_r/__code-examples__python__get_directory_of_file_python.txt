@@ -1,0 +1,7 @@
+__code-examples__python__get_directory_of_file_python__?
+import os  dir_path = os.path.dirname(os.path.realpath(__file__))
+import os files_and_directories = os.listdir(&quot;path/to/directory&quot;)
+import os  #full path dir_path = os.path.dirname(os.path.realpath(__file__))  #current dir cwd = os.getcwd() 
+from pathlib import Path for txt_path in Path(&quot;/path/folder/directory&quot;).glob(&quot;*.txt&quot;):   print(txt_path)
+# option A (i think this is faster, not in micropython)  import os  if os.path.isfile(&quot;test.dat&quot;): 	print(&quot;yes&quot;) #file found else: 	print(&quot;no&quot;) #file not found  # also this is posible # from os.path import isfile # if isfile(&quot;test.dat&quot;):   # option B (posible in micropython)  import os  if &quot;test.dat&quot; in os.listdir(): 	print(&quot;yes&quot;) # file found else: 	print(&quot;no&quot;) # file not found  # os.lisdir() return a array whit all the files found in the directory
+from os import path dir_path = path.dirname(__file__)

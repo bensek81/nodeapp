@@ -1,0 +1,4 @@
+__code-examples__javascript__store_data_in_browser_javascript__?
+var testObject = { 'one': 1, 'two': 2, 'three': 3 };  // Put the object into storage localStorage.setItem('testObject', JSON.stringify(testObject));  // Retrieve the object from storage var retrievedObject = localStorage.getItem('testObject');  console.log('retrievedObject: ', JSON.parse(retrievedObject)); 
+// localStorage for objects, arrays or any data type var obj = { 	firstName: &quot;Bob&quot;,     lastName: &quot;Jeff&quot;,     age: 13 } localStorage.setItem(&quot;itemname&quot;, JSON.stringify(obj)); // Save the obj as string var item = JSON.parse(localStorage.getItem(&quot;itemname&quot;));  // ^^ Parse string then set `item` as the obj
+localStorage.setItem(&quot;user_name&quot;, &quot;Bob&quot;);  document.body.addEventListener(&quot;click&quot;, function(){   alert(localStorage.getItem(&quot;user_name&quot;)) });

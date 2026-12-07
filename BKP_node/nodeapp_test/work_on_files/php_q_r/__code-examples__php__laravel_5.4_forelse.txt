@@ -1,0 +1,3 @@
+__code-examples__php__laravel_5.4_forelse__?
+@forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse
+{{ request()-&gt;has('faq') ? request()-&gt;get('faq') : '' }}

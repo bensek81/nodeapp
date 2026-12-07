@@ -1,0 +1,7 @@
+__code-examples__javascript__refresh_page_js__?
+window.location.reload();
+BY LOVE window.location.reload();
+location.reload();
+//with no cache document.location.reload(true);  //else  document.location.reload();
+window.location.reload(true); 
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;     &lt;p id=&quot;demo&quot;&gt;Click the button Try it &lt;/p&gt;     &lt;button onclick=&quot;myFunction()&quot;&gt;Try it&lt;/button&gt;      &lt;button onClick=&quot;window.location.reload();&quot;&gt;Refresh Page&lt;/button&gt;      &lt;script&gt;         function myFunction() {             document.getElementById(&quot;demo&quot;).innerHTML = &quot;Click the button refrech PAGE&quot;;         }     &lt;/script&gt; &lt;/body&gt; &lt;/html&gt;

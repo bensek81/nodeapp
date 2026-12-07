@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_program_to_find_gcd_of_3_numbers__?
+#include&lt;stdio.h&gt; int main() {       int a,b,c,hcf,st;   printf(&quot;Enter three numbers : &quot;);   scanf(&quot;%d,%d,%d&quot;, &amp;a,&amp;b,&amp;c);   st=a&lt;b?(a&lt;c?a:c):(b&lt;c?b:c);   for (hcf=st;hcf&gt;=1;hcf--) 	{  	       if (a%hcf==0 &amp;&amp; b%hcf==0 &amp;&amp; c%hcf==0)       break;   }   printf(&quot;%d&quot;,hcf); return 0; }

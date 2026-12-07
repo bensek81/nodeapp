@@ -1,0 +1,2 @@
+__code-examples__java__java_add_listent_to_button__?
+JButton button = new JButton(&quot;Do Something&quot;); button.addActionListener( new ActionListener() {     @Override     public void actionPerformed(ActionEvent e)     {         System.out.println(&quot;Do Something Clicked&quot;);     } });

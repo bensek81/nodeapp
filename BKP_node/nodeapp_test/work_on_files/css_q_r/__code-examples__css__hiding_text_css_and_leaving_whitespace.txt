@@ -1,0 +1,4 @@
+__code-examples__css__hiding_text_css_and_leaving_whitespace__?
+//Truncate text overflow  .element { 	white-space: nowrap;   	overflow: hidden;   	text-overflow: ellipsis; }
+.element{    text-overflow: ellipsis;    /* Required for text-overflow to do anything */   white-space: nowrap;   overflow: hidden; } 
+visibility: hidden;

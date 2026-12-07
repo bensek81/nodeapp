@@ -1,0 +1,2 @@
+__code-examples__java__filesaver_javafx__?
+FileChooser fileChooser = new FileChooser();   //Set extension filter for text files FileChooser.ExtensionFilter extFilter = new FileChooser.ExtensionFilter(&quot;TXT files (*.txt)&quot;, &quot;*.txt&quot;); fileChooser.getExtensionFilters().add(extFilter);  //Show save file dialog File file = fileChooser.showSaveDialog(primaryStage); //Its important towrite showSaveDialog!!!

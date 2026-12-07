@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__antd_tooltip_width_react_jss__?
+.ant-tooltip-inner {
+  color: yellow;
+  background-color: green;
+  width: 200px;
+}
+// for React-JSS
+<ToolTip overlayClassName="toolTipOverlay" {...props} >Content</ToolTip>
+
+JSS style Object = {
+	toolTipOverlay: {
+    	'& .ant-tooltip-inner': {
+           width: 'max-content';
+        }
+    }
+}

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_make_a_bot_to_wait_in_jda__?
+// Using Rest Action channel.sendMessage(&quot;Your Message&quot;).queue( (m) -&gt; m.delete().queueAfter(5, TimeUnit.SECONDS));

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_displayan_inteiger_to_a_tenth_in_javascript__?
+Math.round(3.14159 * 100) / 100  // 3.14  3.14159.toFixed(2);              // 3.14 returns a string parseFloat(3.14159.toFixed(2));  // 3.14 returns a number  Math.round(3.14159)  // 3 Math.round(3.5)      // 4 Math.floor(3.8)      // 3 Math.ceil(3.2)       // 4

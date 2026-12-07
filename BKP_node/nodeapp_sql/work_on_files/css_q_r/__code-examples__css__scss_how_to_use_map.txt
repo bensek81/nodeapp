@@ -1,0 +1,2 @@
+__code-examples__css__scss_how_to_use_map__?
+// _component.scss $configuration: (   padding: 1em,   margin: 0 1em,   color: grey );  .element {   color: map-get($configuration, color);   padding: map-get($configuration, padding);   margin: map-get($configuration, margin);    &amp;::before {     background-color: map-get($configuration, color);   } }

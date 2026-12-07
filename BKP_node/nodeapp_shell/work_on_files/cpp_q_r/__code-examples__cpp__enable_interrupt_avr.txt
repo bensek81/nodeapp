@@ -1,0 +1,2 @@
+__code-examples__cpp__enable_interrupt_avr__?
+#include&lt;avr/io.h&gt; #include&lt;avr/interrupt.h&gt;  ISR (INT0_vect) { 	code1;			//Add your code } ISR (INT1_vect) { 	code2;			//Add your code }  int main { GICR=0xc0;   //Enable External Interrupts INT0 and INT1 	MCUCR=0x08;  //Configure INT0 active low level triggered and INT1 as falling edge 	 	sei();     // Enable global interrupts by setting global interrupt enable bit in SREG } 

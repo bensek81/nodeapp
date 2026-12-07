@@ -1,0 +1,2 @@
+__code-examples__javascript__check_device_in_flutter__?
+  import 'dart:io' show Platform;      Widget getWidget() {     if (Platform.isAndroid) {       return YOUR_ANDROID_WIDGET;     } else if (Platform.isIOS) {       return YOUR_IOS_WIDGET;     }   }

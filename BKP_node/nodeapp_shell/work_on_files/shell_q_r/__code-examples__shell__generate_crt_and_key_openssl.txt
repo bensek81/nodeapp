@@ -1,0 +1,2 @@
+__code-examples__shell__generate_crt_and_key_openssl__?
+openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes \   -keyout example.key -out example.crt -subj &quot;/CN=example.com&quot; \   -addext &quot;subjectAltName=DNS:example.com,DNS:www.example.net,IP:10.0.0.1&quot;

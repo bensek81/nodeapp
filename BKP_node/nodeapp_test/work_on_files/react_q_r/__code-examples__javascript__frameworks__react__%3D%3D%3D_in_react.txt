@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__%3D%3D%3D_in_react__?
+0==false   // true, because false is equivalent of 0
+0===false  // false, because both operands are of different type
+2=="2"     // true, auto type coercion, string converted into number
+2==="2"    // false, since both operands are not of same type

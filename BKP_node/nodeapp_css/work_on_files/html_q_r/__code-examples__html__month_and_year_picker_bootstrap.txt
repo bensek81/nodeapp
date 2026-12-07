@@ -1,0 +1,2 @@
+__code-examples__html__month_and_year_picker_bootstrap__?
+&lt;div class=&quot;input-append date&quot; id=&quot;datepicker&quot; data-date=&quot;02-2012&quot;       data-date-format=&quot;mm-yyyy&quot;&gt;   &lt;input  type=&quot;text&quot; readonly=&quot;readonly&quot; name=&quot;date&quot; &gt;      &lt;span class=&quot;add-on&quot;&gt;&lt;i class=&quot;icon-th&quot;&gt;&lt;/i&gt;&lt;/span&gt;       &lt;/div&gt;         $(&quot;#datepicker&quot;).datepicker({         viewMode: 'years',          format: 'mm-yyyy'     }); 

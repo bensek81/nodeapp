@@ -1,0 +1,2 @@
+__code-examples__shell__if_else_in_mac_terminal__?
+#!/bin/bash  defaultsReturn=$(defaults read com.apple.finder AppleShowAllFiles)  if [ '1' = &quot;$defaultsReturn&quot; ]; then     echo &quot;AppleShowAllFiles is enabled&quot; elif [ '0' = &quot;$defaultsReturn&quot; ]; then     echo &quot;AppleShowAllFiles is not enabled&quot; else     echo &quot;defaults returned some other value: $defaultsReturn&quot; fi 

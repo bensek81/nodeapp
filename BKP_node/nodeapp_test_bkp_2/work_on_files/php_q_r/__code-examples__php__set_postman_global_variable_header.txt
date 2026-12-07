@@ -1,0 +1,3 @@
+__code-examples__php__set_postman_global_variable_header__?
+// set postman global variable in header pm.request.headers.add({key: 'CustomHeader', value: 'CustomValue' });  pm.request.headers.add({key: 'Content-Type', value: 'application/json' });
+ var data = JSON.parse(responseBody); postman.clearGlobalVariable(&quot;jwt_token&quot;); postman.setGlobalVariable(&quot;jwt_token&quot;, data.jwt_token); 

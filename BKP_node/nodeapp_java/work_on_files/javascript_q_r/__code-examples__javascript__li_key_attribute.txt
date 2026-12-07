@@ -1,0 +1,2 @@
+__code-examples__javascript__li_key_attribute__?
+//A &ldquo;key&rdquo; is a special string attribute you need  //to include when creating lists of elements.  function NumberList(props) {   const numbers = props.numbers;   const listItems = numbers.map((number) =&gt;     &lt;li key={number.toString()}&gt;      {number}     &lt;/li&gt;   );   return (     &lt;ul&gt;{listItems}&lt;/ul&gt;   ); }  const numbers = [1, 2, 3, 4, 5]; ReactDOM.render(   &lt;NumberList numbers={numbers} /&gt;,   document.getElementById('root') );

@@ -1,0 +1,4 @@
+__code-examples__shell__git_remove_all_files_from_gitignore__?
+git ls-files -i --exclude-from=.gitignore | %{git rm --cached $_}  // works with windows powershell
+git ls-files --ignored --exclude-standard -z | xargs -0 git rm --cached git commit -am &quot;Remove ignored files&quot;   // answer from: thSoft
+git ls-files -i -z --exclude-from=.gitignore | xargs -0 git rm --cached

@@ -1,0 +1,4 @@
+__code-examples__php__wordpress_is_home_page__?
+if ( is_front_page() ) :     get_header( 'front' ); else :     get_header(); endif;
+// Determines whether the query is for the blog homepage. is_home()
+is_home()

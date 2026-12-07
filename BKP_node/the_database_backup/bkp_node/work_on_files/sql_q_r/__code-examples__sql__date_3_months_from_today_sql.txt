@@ -1,0 +1,2 @@
+__code-examples__sql__date_3_months_from_today_sql__?
+SELECT * FROM MyTable WHERE MyDate &lt; DATEADD(month, -2, GETDATE()) 

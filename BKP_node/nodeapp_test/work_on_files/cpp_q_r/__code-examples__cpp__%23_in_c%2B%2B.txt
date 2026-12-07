@@ -1,0 +1,2 @@
+__code-examples__cpp__%23_in_c%2B%2B__?
+You can use '#' sign to get exact name of an argument passed to a macro: #define what_is(x) cerr &lt;&lt; #x &lt;&lt; &quot; is &quot; &lt;&lt; x &lt;&lt; endl; int variable = 376; what_is(variable); // prints &quot;variable is 376&quot;

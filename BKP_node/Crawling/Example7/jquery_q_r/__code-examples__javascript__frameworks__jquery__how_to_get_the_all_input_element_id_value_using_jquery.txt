@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_the_all_input_element_id_value_using_jquery__?
+BY LOVE
+This function will give you all the ID values of input element 
+
+$('input').each(function (i, item)
+            {
+                alert(item.id);
+            });

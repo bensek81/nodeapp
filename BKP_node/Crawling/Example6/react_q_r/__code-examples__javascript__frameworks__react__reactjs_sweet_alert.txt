@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__reactjs_sweet_alert__?
+<SweetAlert
+  warning
+  showCancel
+  confirmBtnText="Yes, delete it!"
+  confirmBtnBsStyle="danger"
+  title="Are you sure?"
+  onConfirm={this.deleteFile}
+  onCancel={this.onCancel}
+  focusCancelBtn
+  You will not be able to recover this imaginary file!
+</SweetAlert>

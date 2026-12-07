@@ -1,0 +1,7 @@
+__code-examples__css__add_css_file_to_html__?
+&lt;head&gt; 	&lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt; &lt;/head&gt;
+&lt;link rel=&ldquo;stylesheet&rdquo; type=&ldquo;text/css&rdquo; href=&ldquo;style.css&rdquo; /&gt;
+&lt;head&gt;   &lt;!-- Linking external Css document --&gt;   &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt;      &lt;!-- Writing Css inside HTML element --&gt;   &lt;style&gt;     ...   &lt;/style&gt; &lt;/head&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt; 
+/* Adding css file into html document */  &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;yourstylesheetname.css&quot;&gt;  /* add this line into head tag of the file with change in file name. */  /* I hope it will help you. Namaste */
+&lt;head&gt; 	&lt;link rel=&quot;stylesheet&quot; href=&quot;mystyle.css&quot;&gt; &lt;/head&gt;

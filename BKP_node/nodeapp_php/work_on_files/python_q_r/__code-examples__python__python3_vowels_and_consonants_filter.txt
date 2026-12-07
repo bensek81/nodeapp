@@ -1,0 +1,7 @@
+__code-examples__python__python3_vowels_and_consonants_filter__?
+def anti_vowel(c):     newstr = c     vowels = ('a', 'e', 'i', 'o', 'u')     for x in c.lower():         if x in vowels:             newstr = newstr.replace(x,&quot;&quot;)      return newstr 
+def eliminate_consonants(x):         vowels= ['a','e','i','o','u']         for char in x:             if char in vowels:                 print(char,end = &quot;&quot;)  eliminate_consonants('mississippi') 
+letterList = ['a', 'b', 'c', 'd'] vowelList = []  for letter in letterList:     if letter in 'aeiou':         vowelList.append(letter) 
+def anti_vowel(text):   new_text = &quot;&quot;   for i in text:     if i == 'a' or i == 'A':       pass     elif i == 'e' or i == 'E':       pass     elif i == 'I' or i == 'i':       pass     elif i == 'o' or i == 'O':       pass     elif i == 'u' or i == 'U':       pass     else:       new_text = new_text + i   return new_text  print anti_vowel('Hey look Words!') 
+def getVowels(text):  vowel_letters = [] vowel_list = ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U',]  for vowels in text:     if vowels in vowel_list:         vowel_letters.append(vowels)  return vowel_letters  print(getVowels('Hi, How are you today!')) ## Output: ['i', 'o', 'a', 'e', 'o', 'u', 'o', 'a'] 
+class Vowels(object):     def __init__(self, vowelList):         self.vowelList = vowelList          lettersList = self.vowelList.s.split(&quot;,&quot;)         self.vowelList = [letter for letter in self.lettersList if letter in 'aeiou'] 

@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_delete_view_if_exists__?
+if exists(select 1 from sys.views where name='tst' and type='v') drop view tst; go  create view tst as select * from test

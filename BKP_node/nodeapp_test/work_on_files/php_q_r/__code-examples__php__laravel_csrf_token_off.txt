@@ -1,0 +1,6 @@
+__code-examples__php__laravel_csrf_token_off__?
+{{ csrf_token() }} {{ csrf_field() }}
+&lt;head&gt;      &lt;meta name=&quot;csrf-token&quot; content=&quot;{{ csrf_token() }}&quot; /&gt;  &lt;/head&gt;
+//In laravel 7. Open file \App\Http\Middleware\VerifyCsrfToken.php //Disable for all routes  protected $except = [     '*', ]; //Disable for some routes  protected $except = [     'mobile/*',     'news/articles', ]; //I searched for a long time how to disable CSRF completely, //there are many identical examples but they do not help
+&lt;form method=&quot;POST&quot; action=&quot;/profile&quot;&gt;     @csrf     &lt;input name=&quot;name&quot;&gt;   	&lt;button type=&quot;submit&quot;&gt;send&lt;/button&gt; &lt;/form&gt;
+&lt;?php  namespace App\Http\Middleware;  use Illuminate\Foundation\Http\Middleware\VerifyCsrfToken as Middleware;  class VerifyCsrfToken extends Middleware {     /**      * The URIs that should be excluded from CSRF verification.      *      * @var array      */     protected $except = [         'stripe/*',         'http://example.com/foo/bar',         'http://example.com/foo/*',     ]; }

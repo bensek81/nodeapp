@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_interview_questions_githu__?
+SELECT e.name AS 'Employee Name', e2.name AS 'Boss',  e.salary AS 'Employee salary', e2.salary AS 'Boss salary' FROM employees e JOIN employees e2 ON e.boss_id = e2.employee_id WHERE e2.salary &lt; e.salary;

@@ -1,0 +1,4 @@
+__code-examples__java__change_color_of_action_bar_android_studio__?
+getSherlockActivity().getSupportActionBar().setBackgroundDrawable(new ColorDrawable(0xff00ACED)); mActionBar.setBackgroundDrawable(new ColorDrawable(0xff00DDED)); mActionBar.setDisplayShowTitleEnabled(false); mActionBar.setDisplayShowTitleEnabled(true);
+getSupportActionBar().setBackgroundDrawable(new ColorDrawable(getResources().getColor(R.color.red))); 
+getActionBar()/* or getSupportActionBar() */.setTitle(Html.fromHtml(&quot;&lt;font color=\&quot;red\&quot;&gt;&quot; + getString(R.string.app_name) + &quot;&lt;/font&gt;&quot;)); 

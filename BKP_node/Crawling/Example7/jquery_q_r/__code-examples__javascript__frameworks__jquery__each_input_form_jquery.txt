@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__each_input_form_jquery__?
+$("form#formID :input").each(function(){
+ var input = $(this); // This is the jquery object of the input, do what you will
+});__code-examples__javascript__frameworks__jquery__each_input_form_jquery__?
+$("form").submit(function(){ return validateForm($(this)) });
+function validateForm(form){
+var retVal = true;
+var re;
+$.each(form.serializeArray(), function(i, field) {
+  var input = $('input[name='+field.name+']');
+  field.value = $.trim(field.value);
+  switch(field.name){
+    case "name" :
+        and another cases...
+      }
+    })
+ }

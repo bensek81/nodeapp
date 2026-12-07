@@ -1,0 +1,2 @@
+__code-examples__python__insert_column_at_specific_position_in_pandas_dataframe__?
+idx = 0 new_col = [7, 8, 9]  # can be a list, a Series, an array or a scalar    df.insert(loc=idx, column='Col_name', value=new_col)

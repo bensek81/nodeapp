@@ -1,0 +1,2 @@
+__code-examples__python__override_python_print_for_class__?
+&gt;&gt;&gt; class Test: ...     def __repr__(self): ...         return &quot;Test()&quot; ...     def __str__(self): ...         return &quot;member of Test&quot; ...  &gt;&gt;&gt; t = Test() &gt;&gt;&gt; t Test() &gt;&gt;&gt; print(t) member of Test

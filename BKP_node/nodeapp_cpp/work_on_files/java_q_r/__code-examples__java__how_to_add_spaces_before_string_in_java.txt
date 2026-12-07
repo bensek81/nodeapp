@@ -1,0 +1,2 @@
+__code-examples__java__how_to_add_spaces_before_string_in_java__?
+    String s = &quot;%s Hellow World!&quot;;     StringBuilder builder = new StringBuilder();     for(int i=0;i&lt;10;i++){         builder.append(&quot; &quot;);     }      System.out.println(s.format(s,builder.toString())); 

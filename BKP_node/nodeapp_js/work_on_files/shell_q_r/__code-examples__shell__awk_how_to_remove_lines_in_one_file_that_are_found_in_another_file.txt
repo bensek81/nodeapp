@@ -1,0 +1,2 @@
+__code-examples__shell__awk_how_to_remove_lines_in_one_file_that_are_found_in_another_file__?
+# Example 1 awk 'NR==FNR{a[$0];next} !($0 in a)' file_2 file_1 # This returns all lines in file_1 that are not found in file_2 # See source for more info on how the command works

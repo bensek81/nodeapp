@@ -1,0 +1,2 @@
+__code-examples__sql__dbms_scheduler_drop_job__?
+BEGIN   dbms_scheduler.drop_job(job_name =&gt; 'MY_JOB'); END;

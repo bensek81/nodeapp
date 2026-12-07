@@ -1,0 +1,2 @@
+__code-examples__css__how_to_compile_scss_to_css__?
+// Install node-sass npm i node-sass  // In package.json:   &quot;scripts&quot;: { 	  ...       &quot;scss&quot;: &quot;node-sass &mdash; watch scss -o css&quot; }  // Run the compilation npm run scss 

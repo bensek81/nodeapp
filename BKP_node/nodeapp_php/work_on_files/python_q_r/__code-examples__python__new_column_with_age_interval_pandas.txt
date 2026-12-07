@@ -1,0 +1,2 @@
+__code-examples__python__new_column_with_age_interval_pandas__?
+df_ages['age_bins'] = pd.cut(x=df_ages['age'], bins=[20, 29, 39, 49]) 

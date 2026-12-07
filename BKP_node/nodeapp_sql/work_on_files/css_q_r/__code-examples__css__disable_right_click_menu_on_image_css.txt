@@ -1,0 +1,2 @@
+__code-examples__css__disable_right_click_menu_on_image_css__?
+var client = {      init: function() {           var o=this;            // this will disable dragging of all images           $(&quot;img&quot;).mousedown(function(e){                e.preventDefault()           });            // this will disable right-click on all images           $(&quot;body&quot;).on(&quot;contextmenu&quot;,function(e){                return false;           });     } };

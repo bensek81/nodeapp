@@ -1,0 +1,7 @@
+__code-examples__shell__install_pyenv__?
+# Linux and Mac only (at the moment) curl https://pyenv.run | bash
+pyenv install --list | grep -v - | grep -v a | grep -v b | grep -v c | tail -1
+root@ubuntu:~# apt install -y make build-essential libssl-dev zlib1g-dev \ &gt; libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev\ &gt; libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl\ &gt; git
+$ ls ~/.pyenv/versions/ 2.7.15  3.6.8  3.8-dev 
+$ pyenv versions * system (set by /home/realpython/.pyenv/version)   2.7.15   3.6.8   3.8-dev 
+You can use below link to install pyenv

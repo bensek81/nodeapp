@@ -1,0 +1,2 @@
+__code-examples__java__how_to_write_a_programme_to_display_all_the_factors_of_a_number_in_java__?
+public class Factors {      public static void main(String[] args) {          int number = 60;          System.out.print(&quot;Factors of &quot; + number + &quot; are: &quot;);         for(int i = 1; i &lt;= number; ++i) {             if (number % i == 0) {                 System.out.print(i + &quot; &quot;);             }         }     } }

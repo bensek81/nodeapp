@@ -1,0 +1,2 @@
+__code-examples__python__how_to_check_if_an_element_is_visible_on_the_web_page_in_selenium_python__?
+driver.findElement(By.cssSelector(&quot;a &gt; font&quot;)).isDisplayed()

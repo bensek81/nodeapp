@@ -1,0 +1,5 @@
+__code-examples__javascript__jquery_reload_page__?
+$('#myElement').click(function() {      location.reload();  });
+location.reload();
+// reload page from cache: location.reload(); // reload page from server: location.reload(true);
+$('#something').click(function() {     location.reload(); });

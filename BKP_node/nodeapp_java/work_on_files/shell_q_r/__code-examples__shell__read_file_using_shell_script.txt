@@ -1,0 +1,2 @@
+__code-examples__shell__read_file_using_shell_script__?
+#!/bin/bash input=&quot;/path/to/txt/file&quot; while IFS= read -r line do   echo &quot;$line&quot; done &lt; &quot;$input&quot;

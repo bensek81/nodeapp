@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_check_string_is_number__?
+public static boolean isNumeric(String strNum) {     if (strNum == null) {         return false;     }     try {         double d = Double.parseDouble(strNum);     } catch (NumberFormatException nfe) {         return false;     }     return true; }

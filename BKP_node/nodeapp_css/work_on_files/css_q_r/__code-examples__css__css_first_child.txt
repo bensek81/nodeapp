@@ -1,0 +1,6 @@
+__code-examples__css__css_first_child__?
+:first-child { 	//styles here }  :nth-child(1) { //the benefit of this is you can do it for 2nd, 3rd etc... 	//styles here  }
+/*CSS First - forth child*/ :first-child {}  :nth-child(2){} :nth-child(3){} :nth-child(4){}
+p:first-child {   background-color: yellow; }
+li:nth-child(-n+5) {     color: green;    }
+.MyClass&gt;tbody&gt;tr&gt;td { border: solid 1px red; }

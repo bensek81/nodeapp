@@ -1,0 +1,3 @@
+__code-examples__python__python_color_text_on_windows__?
+import termcolor import os os.system('color') print(termcolor.colored(&quot;I want to help&quot;, &quot;red&quot;))
+import os # To get all possible colors for the command line, open the command prompt # and enter the command &quot;color help&quot; os.system('color FF')

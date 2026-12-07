@@ -1,0 +1,2 @@
+__code-examples__php__laravel_s3_presigned_url__?
+$s3 = \Storage::disk('s3'); $client = $s3-&gt;getDriver()-&gt;getAdapter()-&gt;getClient(); $expiry = &quot;+10 minutes&quot;;  $command = $client-&gt;getCommand('GetObject', [     'Bucket' =&gt; \Config::get('filesystems.disks.s3.bucket'),     'Key'    =&gt; &quot;file/in/s3/bucket&quot; ]);  $request = $client-&gt;createPresignedRequest($command, $expiry);  return (string) $request-&gt;getUri();

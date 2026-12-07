@@ -1,0 +1,2 @@
+__code-examples__cpp__iterating_string_in_cpp__?
+std::string s(&quot;Hello world&quot;);  for (char &amp; c : s) {     std::cout &lt;&lt; &quot;One character: &quot; &lt;&lt; c &lt;&lt; &quot;\n&quot;;     c = '*'; } 

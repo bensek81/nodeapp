@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__express__get_express_variable__?
+app.get('/user/:id', function(req, res) {
+  res.send('user' + req.params.id);    
+});

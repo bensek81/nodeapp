@@ -1,0 +1,2 @@
+__code-examples__php__php_script_to_generate_random_date__?
+//Generate a timestamp using mt_rand. $timestamp = mt_rand(1, time());  //Format that timestamp into a readable date string. $randomDate = date(&quot;d M Y&quot;, $timestamp);  //Print it out. echo $randomDate;

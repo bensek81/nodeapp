@@ -1,0 +1,3 @@
+__code-examples__html__android_ellipsize_attribute__?
+ &lt;TextView        ....        android:text=&quot;Hi I am Amiyo,you can see how to ellipse works.&quot;        android:ellipsize = &quot;end&quot;      /&gt;
+Example :  &lt;TextView        ....        android:text=&quot;aaabbbccc&quot;        android:singleLine = &quot;true&quot;        android:ellipsize = &quot;end&quot;      /&gt;  Say original value pf text view is aaabbbccc and its fitting inside the view  start's output will be : ...bccc  end's output will be : aaab...  middle's output will be : aa...cc  marquee's output will be : aaabbbccc auto sliding from right to left

@@ -1,0 +1,3 @@
+__code-examples__python__python_how_to_count_the_lines_in_a_file__?
+# Basic syntax: count = len(open('/path/to/the/file.ext').readlines())
+filename = &quot;test.txt&quot; count = 0 with open(filename, 'r') as f: &nbsp;&nbsp;&nbsp;&nbsp;for line in f: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;count += 1 print(&quot;Total number of lines is:&quot;, count) 

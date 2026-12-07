@@ -1,0 +1,2 @@
+__code-examples__java__java_product_1_to_n__?
+public class Main {   public static void main(String[] args) {     var scanner = new java.util.Scanner(System.in);     System.out.print(&quot;What is n? &quot;);     int n = scanner.nextInt();     int product = 1;     for (int i = 2; i &lt;= n; ++i) {       product *= i;     }     System.out.println(&quot;The product of 1..n is &quot; + product);   } }

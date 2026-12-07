@@ -1,0 +1,7 @@
+__code-examples__html__gsap_cdn__?
+&lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js&quot;&gt;&lt;/script&gt; &lt;!-- version 3.6.1--&gt;
+&lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.3/TweenMax.min.js&quot;&gt;&lt;/script&gt;
+npm install gsap
+&lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.0/gsap.min.js&quot;&gt;&lt;/script&gt;
+//create a timeline instance var tl = gsap.timeline();  //the following two lines do the SAME thing: tl.add( gsap.to(&quot;#id&quot;, {duration: 2, x: 100}) ); tl.to(&quot;#id&quot;, {duration: 2, x: 100}); //shorter syntax!
+&lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js&quot;&gt;&lt;/script&gt;

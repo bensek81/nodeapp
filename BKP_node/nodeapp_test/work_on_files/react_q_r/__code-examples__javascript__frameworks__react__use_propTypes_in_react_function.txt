@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__use_propTypes_in_react_function__?
+import React from 'react';
+import { PropTypes } from 'prop-types';
+
+const student = (props) => {
+  return (
+    <div>
+      <p>Student Name: {props.name}</p>
+      <p>Age: {props.age}</p>
+    </div>
+  );
+};
+
+student.propTypes = {
+  name: PropTypes.string,
+  age: PropTypes.number
+};
+
+export default student;

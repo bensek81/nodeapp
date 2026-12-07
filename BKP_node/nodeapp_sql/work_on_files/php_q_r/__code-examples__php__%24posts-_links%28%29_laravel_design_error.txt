@@ -1,0 +1,2 @@
+__code-examples__php__%24posts-_links%28%29_laravel_design_error__?
+use Illuminate\Pagination\Paginator;  /**  * Bootstrap any application services.  *  * @return void  */ public function boot() {     Paginator::useBootstrap(); }

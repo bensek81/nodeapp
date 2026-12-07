@@ -1,0 +1,4 @@
+__code-examples__sql__django.db.utils.OperationalError%3A_no_such_table%3A__?
+python manage.py makemigrations python manage.py migrate
+find . -path &quot;*/migrations/*.py&quot; -not -name &quot;__init__.py&quot; -delete  find . -path &quot;*/migrations/*.pyc&quot;  -delete
+rm db.sqlite3

@@ -1,0 +1,2 @@
+__code-examples__css__media_queries_les_plus_utilisees__?
+/* Sur les &eacute;crans, quand la largeur de la fen&ecirc;tre fait au maximum 1280px */ @media screen and (max-width: 1280px)  /* Sur tous types d'&eacute;cran, quand la largeur de la fen&ecirc;tre est comprise entre 1024px et 1280px */ @media all and (min-width: 1024px) and (max-width: 1280px)  /* Sur les t&eacute;l&eacute;viseurs */ @media tv  /* Sur tous types d'&eacute;crans orient&eacute;s verticalement */ @media all and (orientation: portrait) 

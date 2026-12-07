@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_add_minutes_to_date__?
+//add 30 minutes to date  var minutesToAdd=30;  var currentDate = new Date();  var futureDate = new Date(currentDate.getTime() + minutesToAdd*60000);  

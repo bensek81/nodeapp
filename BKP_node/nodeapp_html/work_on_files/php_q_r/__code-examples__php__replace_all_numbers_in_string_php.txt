@@ -1,0 +1,4 @@
+__code-examples__php__replace_all_numbers_in_string_php__?
+str_replace ($search, $replace, $subject);
+$new_string = str_replace( $take_out, $put_in, $string);
+$words = preg_replace('/[0-9]+/', '', $words); 

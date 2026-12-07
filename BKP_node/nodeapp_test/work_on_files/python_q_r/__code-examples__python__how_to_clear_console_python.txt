@@ -1,0 +1,7 @@
+__code-examples__python__how_to_clear_console_python__?
+import sys, os  os.system('cls') 
+print('\033[H\033[J', end='')
+import os os.system('cls' if os.name == 'nt' else 'clear')
+import os os.system('clear')
+def clear():         # for windows      if name == 'nt':          _ = system('cls')         # for mac and linux(here, os.name is 'posix')      else:          _ = system('clear') 
+import sys  sys.stdout.flush()

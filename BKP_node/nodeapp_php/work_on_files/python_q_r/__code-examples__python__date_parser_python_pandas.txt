@@ -1,0 +1,11 @@
+__code-examples__python__date_parser_python_pandas__?
+mydateparser = lambda x: pd.datetime.strptime(x, &quot;%Y %m %d %H:%M:%S&quot;) df = pd.read_csv(&quot;file.csv&quot;, sep='\t', names=['date_column', 'other_column'], parse_dates=['date_column'], date_parser=mydateparser) 
+df['DataFrame Column'] = pd.to_datetime(df['DataFrame Column'], format=specify your format) 
+format='%d-%b-%Y' 
+import pandas as pd  values = {'dates':  ['02-Sep-2019','13-Sep-2019','21-Sep-2019'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%d-%b-%Y')  print (df) print (df.dtypes) 
+import pandas as pd  values = {'dates':  ['20190902093000','20190913093000','20190921200000'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%Y%m%d%H%M%S')  print (df) print (df.dtypes) 
+import pandas as pd  values = {'dates':  ['20190902','20190913','20190921'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%Y%m%d')  print (df) print (df.dtypes) 
+format='%d%m%Y' 
+import pandas as pd  values = {'dates':  ['02092019','13092019','21092019'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%d%m%Y')  print (df) print (df.dtypes) 
+import pandas as pd  values = {'dates':  ['02Sep2019','13Sep2019','21Sep2019'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  df['dates'] = pd.to_datetime(df['dates'], format='%d%b%Y')  print (df) print (df.dtypes) 
+import pandas as pd  values = {'dates':  ['20190902','20190913','20190921'],           'status': ['Opened','Opened','Closed']           }  df = pd.DataFrame(values, columns = ['dates','status'])  print (df) print (df.dtypes) 

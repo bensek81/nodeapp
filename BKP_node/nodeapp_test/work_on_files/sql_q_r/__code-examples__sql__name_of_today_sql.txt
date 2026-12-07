@@ -1,0 +1,2 @@
+__code-examples__sql__name_of_today_sql__?
+SELECT GETDATE() 'Today', DATENAME(weekday,GETDATE()) 'Day Name' SELECT GetDate() 'Today', DATENAME(dw,GETDATE()) 'Day Name' 

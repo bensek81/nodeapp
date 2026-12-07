@@ -1,0 +1,2 @@
+__code-examples__python__delete_files_with_same_extensions__?
+import os  dir_name = &quot;/Users/ben/downloads/&quot; test = os.listdir(dir_name)  for item in test:     if item.endswith(&quot;.zip&quot;):         os.remove(os.path.join(dir_name, item)) 

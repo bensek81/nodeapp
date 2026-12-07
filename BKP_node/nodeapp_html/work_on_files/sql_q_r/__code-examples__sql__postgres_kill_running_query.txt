@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_kill_running_query__?
+--Stop the query normally SELECT pg_cancel_backend(pid);  --Terminate immediately SELECT pg_terminate_backend(pid);

@@ -1,0 +1,5 @@
+__code-examples__css__css_animation_infinite_loop__?
+animation: name time func delay iteration dir fill play; animation: none 0s ease 0s 1 normal none running;  animation-name: none; animation-duration: 0s; animation-timing-function: ease; animation-delay: 0s; animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: none; animation-play-state: running;
+div {   animation-iteration-count: number|infinite|initial|inherit; }
+animation: name time func delay iteration dir fill play; animation: none 0s ease 0s 1 normal none running;
+animation-name: none; animation-duration: 0s; animation-timing-function: ease; animation-delay: 0s; animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: none; animation-play-state: running;

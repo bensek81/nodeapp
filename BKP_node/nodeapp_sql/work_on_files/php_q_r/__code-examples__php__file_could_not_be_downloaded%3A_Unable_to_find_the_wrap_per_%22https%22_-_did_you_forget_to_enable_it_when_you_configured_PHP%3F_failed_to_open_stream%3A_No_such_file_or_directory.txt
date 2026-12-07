@@ -1,0 +1,2 @@
+__code-examples__php__file_could_not_be_downloaded%3A_Unable_to_find_the_wrap_per_%22https%22_-_did_you_forget_to_enable_it_when_you_configured_PHP%3F_failed_to_open_stream%3A_No_such_file_or_directory__?
+solved it in XAMPP by uncommenting ;extension=php_openssl.dll in  /apache/bin/php.ini despite  phpinfo() telling me /php/php.ini  was the loaded ini file.    And You just uncomment the extension_dir in php.ini  

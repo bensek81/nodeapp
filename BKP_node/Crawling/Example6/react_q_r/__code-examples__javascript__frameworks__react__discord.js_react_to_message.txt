@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__discord.js_react_to_message__?
+client.on('messageReactionAdd', (reaction, user) => {
+    console.log('a reaction has been added');
+});__code-examples__javascript__frameworks__react__discord.js_react_to_message__?
+client.on('message', message => {
+    if (message.channel.id === `channel id`) {
+        message.react('✔');
+    }
+});

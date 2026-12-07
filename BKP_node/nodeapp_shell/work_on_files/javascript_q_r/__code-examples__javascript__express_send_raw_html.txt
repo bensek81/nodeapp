@@ -1,0 +1,2 @@
+__code-examples__javascript__express_send_raw_html__?
+res.set('Content-Type', 'text/html'); res.send(new Buffer('&lt;h2&gt;Test String&lt;/h2&gt;'));

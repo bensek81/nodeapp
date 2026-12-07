@@ -1,0 +1,3 @@
+__code-examples__javascript__mongodb_query_to_check_empty_array__?
+collection.find({ arrayElementName: { $exists: true, $not: {$size: 0} } })
+db.collection.update({}, { $set : {'myArray': [] }} , {multi:true} ) 

@@ -1,0 +1,5 @@
+__code-examples__css__flex-grow_css__?
+#content {   display: flex;    justify-content: space-around;   flex-flow: row wrap;   align-items: stretch; }  .box {   flex-grow: 1;   border: 3px solid rgba(0,0,0,.2); }  .box1 {   flex-grow: 2;   border: 3px solid rgba(0,0,0,.2); } 
+flex-grow: &lt;number&gt;  /*example*/ .flex-item {   flex-grow: 2; }
+&lt;h4&gt;This is a Flex-Grow&lt;/h4&gt; &lt;h5&gt;A,B,C and F are flex-grow:1 . D and E are flex-grow:2 .&lt;/h5&gt; &lt;div id=&quot;content&quot;&gt;   &lt;div class=&quot;box&quot; style=&quot;background-color:red;&quot;&gt;A&lt;/div&gt;   &lt;div class=&quot;box&quot; style=&quot;background-color:lightblue;&quot;&gt;B&lt;/div&gt;   &lt;div class=&quot;box&quot; style=&quot;background-color:yellow;&quot;&gt;C&lt;/div&gt;   &lt;div class=&quot;box1&quot; style=&quot;background-color:brown;&quot;&gt;D&lt;/div&gt;   &lt;div class=&quot;box1&quot; style=&quot;background-color:lightgreen;&quot;&gt;E&lt;/div&gt;   &lt;div class=&quot;box&quot; style=&quot;background-color:brown;&quot;&gt;F&lt;/div&gt; &lt;/div&gt; 
+flex-grow: &lt;number&gt;  .flex-item {   flex-grow: 2; }

@@ -1,0 +1,4 @@
+__code-examples__shell__certbot_remove_certificate_nginx__?
+certbot delete --cert-name example.com
+sudo certbot delete --cert-name example.com
+# Show the list of certificates certbot certificates  # Remove certificates for a given domain sudo certbot delete --cert-name $mydomain

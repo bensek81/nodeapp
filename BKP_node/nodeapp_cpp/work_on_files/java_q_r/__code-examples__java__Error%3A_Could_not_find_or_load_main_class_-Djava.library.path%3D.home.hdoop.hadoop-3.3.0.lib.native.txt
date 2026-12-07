@@ -1,0 +1,2 @@
+__code-examples__java__Error%3A_Could_not_find_or_load_main_class_-Djava.library.path%3D.home.hdoop.hadoop-3.3.0.lib.native__?
+Sounds silly, but if you've copied .bashrc lines from somewhere check that the quotation marks are like this:     export HADOOP_OPTS=&quot;-Djava.library.path=$HADOOP_HOME/lib/native&quot; and not like this     export HADOOP_OPTS=&rdquo;-Djava.library.path=$HADOOP_HOME/lib/native&rdquo;  ...took me some time

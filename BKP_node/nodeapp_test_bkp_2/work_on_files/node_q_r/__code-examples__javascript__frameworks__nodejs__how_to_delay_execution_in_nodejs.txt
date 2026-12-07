@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__how_to_delay_execution_in_nodejs__?
+function sayHello() {
+  console.log("hello");
+}
+
+// calls the sayHello function after 1000 milisecends
+setTimeout(sayHello, 1000);
+"scripts": {  "test:system": "npm-run-all build -p -r serve test",  "build": "webpack",  "serve": "serve -p 8000",  "test": "wait-on http://localhost:8001 && npm run test:codecept",  "test:codecept": "codecept",}

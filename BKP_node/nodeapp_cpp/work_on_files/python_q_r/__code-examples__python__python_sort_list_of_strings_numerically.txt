@@ -1,0 +1,2 @@
+__code-examples__python__python_sort_list_of_strings_numerically__?
+# Example usage: your_list = ['cmd1','cmd10', 'cmd111', 'cmd50', 'cmd99'] your_list.sort(key=lambda x: int(x[3:])) print(your_list) --&gt; ['cmd1', 'cmd10', 'cmd50', 'cmd99', 'cmd111']

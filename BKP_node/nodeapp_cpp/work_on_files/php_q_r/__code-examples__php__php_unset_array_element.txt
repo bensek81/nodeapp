@@ -1,0 +1,3 @@
+__code-examples__php__php_unset_array_element__?
+$items = ['banana', 'apple'];  unset($items[0]);  var_dump($items); // ['apple']
+//Delete array items with unset(no re-index) or array_splice(re-index)  $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);                               unset($colors[1]);//remove second element, do not re-index array    $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);  array_splice($colors, 1, 1); //remove second element, re-index array

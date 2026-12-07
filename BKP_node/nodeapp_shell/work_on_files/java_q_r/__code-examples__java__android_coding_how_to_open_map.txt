@@ -1,0 +1,2 @@
+__code-examples__java__android_coding_how_to_open_map__?
+//Moves you to different intent with the map on it  String uri = String.format(Locale.ENGLISH, &quot;geo:%f,%f&quot;, latitude, longitude); Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(uri)); context.startActivity(intent); 

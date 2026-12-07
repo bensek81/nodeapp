@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_try__?
+try { 	//do } catch (...){ 	//if error do }
+// exceptions #include &lt;iostream&gt; using namespace std;  int main () {   try   {     throw 20;   }   catch (int e)   {     cout &lt;&lt; &quot;An exception occurred. Exception Nr. &quot; &lt;&lt; e &lt;&lt; '\n';   }   return 0; }

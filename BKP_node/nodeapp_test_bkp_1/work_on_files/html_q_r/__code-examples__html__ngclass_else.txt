@@ -1,0 +1,2 @@
+__code-examples__html__ngclass_else__?
+&lt;p class=&quot;{{condition ? 'checked' : 'unchecked'}}&quot;&gt; &lt;!-- or --&gt; &lt;p [ngClass]=&quot;condition ? 'checked' : 'unchecked'&quot;&gt; &lt;!--or --&gt; &lt;p [ngClass]=&quot;[condition ? 'checked' : 'unchecked']&quot;&gt;

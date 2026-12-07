@@ -1,0 +1,2 @@
+__code-examples__sql__sqlite_to_csv_statement__?
+import pandas as pd  conn = sqlite3.connect(db_file, isolation_level=None,                        detect_types=sqlite3.PARSE_COLNAMES) db_df = pd.read_sql_query(&quot;SELECT * FROM table&quot;, conn) db_df.to_csv('database.csv', index=False) 

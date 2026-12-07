@@ -1,0 +1,2 @@
+__code-examples__php__find_substring_regx_php__?
+if (preg_match(&quot;/\bweb\b/i&quot;, &quot;PHP is the web scripting language of choice.&quot;)) {     echo &quot;A match was found.&quot;; } else {     echo &quot;A match was not found.&quot;; }

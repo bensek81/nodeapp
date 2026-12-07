@@ -1,0 +1,2 @@
+__code-examples__cpp__Overloading_euqals_to_operator_in_C%2B%2B__?
+bool Complex::operator==(const Complex c1){   if(real == c1.real &amp;&amp; imag == c1.imag){     return true;   }   else   return false; }

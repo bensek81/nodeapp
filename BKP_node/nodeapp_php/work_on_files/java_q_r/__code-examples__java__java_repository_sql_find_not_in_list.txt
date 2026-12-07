@@ -1,0 +1,3 @@
+__code-examples__java__java_repository_sql_find_not_in_list__?
+@Query( &quot;select o from MyObject o where inventoryId in :ids&quot; ) List&lt;MyObject&gt; findByInventoryIds(@Param(&quot;ids&quot;) List&lt;Long&gt; inventoryIdList);
+    @Query(&quot;FROM entity AS e WHERE e.id NOT IN ?1&quot;)     List&lt;ObjectName&gt; findByNotId(List&lt;Long&gt; ids); 

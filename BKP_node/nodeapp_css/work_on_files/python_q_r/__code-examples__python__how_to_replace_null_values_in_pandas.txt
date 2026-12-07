@@ -1,0 +1,4 @@
+__code-examples__python__how_to_replace_null_values_in_pandas__?
+df.column.fillna(0,inplace=True)
+df['DataFrame Column'] = df['DataFrame Column'].fillna(0) 
+#Python #Col 1 = where you want the values replaced #Col 2 = where you want to take the values from df[&quot;Col 1&quot;].fillna(df[&quot;Col 2&quot;], inplace=True) 

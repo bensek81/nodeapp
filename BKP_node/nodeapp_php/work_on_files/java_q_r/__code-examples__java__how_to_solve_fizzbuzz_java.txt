@@ -1,0 +1,2 @@
+__code-examples__java__how_to_solve_fizzbuzz_java__?
+class FizzBuzz {   public static void main(String[] args) {     for (int i=1; i&lt;=100; i++) {       if (i%15==0) {         System.out.println(&quot;FizzBuzz&quot;);       } else if (i%5==0) {         System.out.println(&quot;Buzz&quot;);       } else if (i%3==0) {         System.out.println(&quot;Fizz&quot;);       } else {         System.out.println(i);       }     }   } }

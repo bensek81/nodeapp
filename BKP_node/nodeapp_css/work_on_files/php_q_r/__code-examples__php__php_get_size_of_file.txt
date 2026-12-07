@@ -1,0 +1,4 @@
+__code-examples__php__php_get_size_of_file__?
+$fileSizeInBytes=filesize(&quot;/path/to/myfile.txt&quot;); 
+$file = '/path/to/your/file'; $filesize = filesize($file); &nbsp; echo &quot;The size of your file is $filesize bytes.&quot;; 
+$img = get_headers(&quot;file URL&quot;, 1); echo $img[&quot;Content-Length&quot;];

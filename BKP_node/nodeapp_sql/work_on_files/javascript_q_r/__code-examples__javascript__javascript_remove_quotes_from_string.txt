@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_remove_quotes_from_string__?
+var someStr = 'He said &quot;Hello, my name is Foo&quot;'; console.log(someStr.replace(/['&quot;]+/g, ''));

@@ -1,0 +1,2 @@
+__code-examples__javascript__react_check_if_focused__?
+function Input(props) {   const [hasFocus, setFocus] = useState(false);    return (     &lt;input       {...props}       onFocus={() =&gt; setFocus(true)}       onBlur={() =&gt; setFocus(false)}     /&gt;   ); }

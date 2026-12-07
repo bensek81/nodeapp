@@ -1,0 +1,2 @@
+__code-examples__java__java_8_hash_list__?
+return map 		.values() 		.stream() 		.flatMap(List::stream) 		.collect(Collectors.toList());

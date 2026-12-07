@@ -1,0 +1,3 @@
+__code-examples__html__js_open_pdf_in_new_tab__?
+&lt;!--Download or Open tab with PDF--&gt; &lt;!--IN PURE HTML--&gt;  &lt;a href=&quot;PDF URL&quot; download=&quot;pdf&quot;&gt;Download&lt;/a&gt; &lt;a href=&quot;PDF URL&quot; target=&quot;_blank&quot;&gt;View&lt;/a&gt; 
+window.open(&quot;Here Download PDF url&quot;, '_blank');

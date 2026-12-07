@@ -1,0 +1,2 @@
+__code-examples__python__get_all_files_within_multiple_directories_python__?
+from pathlib import Path for f in Path().cwd().glob(&quot;../*.ext&quot;):     print(f)     # do other stuff

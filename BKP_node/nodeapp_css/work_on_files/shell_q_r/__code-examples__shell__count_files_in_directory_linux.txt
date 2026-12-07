@@ -1,0 +1,6 @@
+__code-examples__shell__count_files_in_directory_linux__?
+ls | wc -l
+$ ls | wc -l
+ls -1q log* | wc -l
+find . -type d -print0 | while read -d '' -r dir; do     files=(&quot;$dir&quot;/*)     printf &quot;%5d files in directory %s\n&quot; &quot;${#files[@]}&quot; &quot;$dir&quot; done
+#count files in a directory faster with: ls -f | wc -l

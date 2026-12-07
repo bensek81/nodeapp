@@ -1,0 +1,5 @@
+__code-examples__shell__take_ownership_directory_linux__?
+sudo chown -R $USER ~/.blabla
+chown -R username:group directory
+sudo chown -R $USER ~/.blabla 
+# Using the '*' wildcard you can include all other files and dirs # Only us as many wildcards as you have layers in you directory sudo chown &lt;username:username&gt; &lt;directory_name&gt;/*/*

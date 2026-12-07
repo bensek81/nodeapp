@@ -1,0 +1,5 @@
+__code-examples__php__array_loop_function_php__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+foreach (array as $value){    //code to be executed;    print(&quot;value : $value&quot;); }   foreach (array as  $key =&gt; $value){    //code to be executed;    print(&quot;key[$key] =&gt; $value&quot;); } 
+$ar = ['Rudi', 'Morie', 'Halo', 'Miki'];  for ($i=0, $len=count($ar); $i&lt;$len; $i++) {     echo &quot;$ar[$i] \n&quot;; } /* Rudi  Morie  Halo  Miki  */
+foreach (array_expression as $value)     statement foreach (array_expression as $key =&gt; $value)     statement

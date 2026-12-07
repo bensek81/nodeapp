@@ -1,0 +1,2 @@
+__code-examples__sql__bigrock_database_connection_string__?
+        &lt;!--? 	$connect=mysql_connect(&quot;dbserver&quot;,&quot;dbuser&quot;,&quot;dbpassword&quot;) or die(&quot;Unable to Connect&quot;); 	mysql_select_db(&quot;dbname&quot;) or die(&quot;Could not open the db&quot;); 	$showtablequery=&quot;SHOW TABLES FROM dbname&quot;; 	$query_result=mysql_query($showtablequery); 	while($showtablerow = mysql_fetch_array($query_result)) 	{ 	echo $showtablerow[0].&quot; &quot;; 	}  	?--&gt;

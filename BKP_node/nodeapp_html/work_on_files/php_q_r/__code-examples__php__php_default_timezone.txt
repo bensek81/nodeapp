@@ -1,0 +1,5 @@
+__code-examples__php__php_default_timezone__?
+date_default_timezone_set(&quot;Asia/Kolkata&quot;); // List of Supported Timezones https://www.php.net/manual/en/timezones.php
+echo date_default_timezone_get(); //UTC  //Read more at https://www.php.net/manual/en/function.date-default-timezone-get.php
+$date = new \DateTime(); $date-&gt;setTimezone(new \DateTimeZone('+0800')); //GMT echo $date-&gt;format('Y-m-d H:i:s'); // 2020-11-20 15:23:49
+date_default_timezone_set(&quot;Asia/Ho_Chi_Minh&quot;); echo(date('Y-m-d H:i:s');)

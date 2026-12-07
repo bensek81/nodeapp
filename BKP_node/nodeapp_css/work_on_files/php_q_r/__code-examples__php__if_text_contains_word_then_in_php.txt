@@ -1,0 +1,5 @@
+__code-examples__php__if_text_contains_word_then_in_php__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+if (strpos($haystack,$needle) !== false) {     echo &quot;$haystack contains $needle&quot;; }
+$mystring = 'abc'; $findme   = 'a'; $pos = strpos($mystring, $findme);
+// returns true if $needle is a substring of $haystack function contains($haystack, $needle){     return strpos($haystack, $needle) !== false; }

@@ -1,0 +1,2 @@
+__code-examples__java__java_string_to_decimal__?
+String strDecimal = &quot;0.00000008880000&quot;; double f = Double.parseDouble(strDecimal); System.out.println(f); System.out.println(String.format(&quot;%.7f&quot;, f)); System.out.println(String.format(&quot;%.9f&quot;, new BigDecimal(f))); System.out.println(String.format(&quot;%.35f&quot;, new BigDecimal(f))); System.out.println(String.format(&quot;%.2f&quot;, new BigDecimal(f)));

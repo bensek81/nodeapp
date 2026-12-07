@@ -1,0 +1,7 @@
+__code-examples__javascript__checkbox_is_checked_jquery__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+$('.myCheckbox').prop('checked', true); $('.myCheckbox').prop('checked', false);
+$(&quot;checkbox&quot;).is(&quot;:checked&quot;)
+$(&quot;.checkbox&quot;).change(function() {     if(this.checked) {         //Do stuff     } }); 
+$(your_checkbox).is(':checked');
+$(&quot;#out_of_stock_toggle&quot;).click(function(){       if($(this).is(':checked')){         //show oos         $(&quot;.oos&quot;).fadeIn();       }else{         //hide oos         $(&quot;.oos&quot;).fadeOut();       }     });

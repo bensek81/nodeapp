@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_td_to_tr_dynamically__?
+$('#myTable tr:last'). after('<tr>...</tr><tr>...</tr>');
+​
+//OR.
+​
+$('#myTable > tbody:last-child'). append('<tr>...</tr><tr>...</tr>');

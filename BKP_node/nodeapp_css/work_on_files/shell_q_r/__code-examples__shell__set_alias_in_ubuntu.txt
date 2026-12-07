@@ -1,0 +1,6 @@
+__code-examples__shell__set_alias_in_ubuntu__?
+# open terminal  Ctrl+Alt+T  # open ~/.bashrc_alias by running gedit ~/.bashrc_alias # the file opened might be empty  # add you aliases and commands one alias in a line alias name_of_alias=&quot;command you want to execute&quot; alias name_of_another_alias=&quot;another command you want to execute&quot;  # save  Ctrl+S  # for immediate effect run in terminal source ~/.bashrc_alias
+sudo nano ~/.bashrc  #at the end of the file, add your alias alias name_of_alias=&quot;your_command&quot; #save the file  source ~/.bashrc
+printf &quot;%s\n&quot; &quot;alias shh='sqlplus hfdora/hfdora@hfd1&quot; &gt;&gt; ~/.bashrc source ~/.bashrc # for immediate effect  #or add your alias to ~/.bashrc directly
+alias l=&quot;ls -al&quot; 
+# syntax # alias *&lt;alias-name&gt;=&quot;*&lt;what-alias-represents&gt;&quot;  # example alias ll=&quot;ls -lrt&quot;

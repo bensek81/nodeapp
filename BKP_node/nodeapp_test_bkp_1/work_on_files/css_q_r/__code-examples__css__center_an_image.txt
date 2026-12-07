@@ -1,0 +1,7 @@
+__code-examples__css__center_an_image__?
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+.centerImg {   display: block;   margin: 0 auto; }
+&lt;img src=&quot;myImg.png&quot; class=&quot;center&quot;&gt;  .center {   display: block;   margin-left: auto;   margin-right: auto;   width: 50%; }
+.someclass {   display: block;   margin-left: auto;   margin-right: auto; }
+&lt;style type=&quot;text/css&quot;&gt; .centerImage {  text-align:center;  display:block; } &lt;/style&gt;
+.classNameOfImage {   display: block;   margin-left: auto;   margin-right: auto; }

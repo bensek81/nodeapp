@@ -1,0 +1,3 @@
+__code-examples__sql__bulk_kill_mysql_processlist__?
+mysql&gt; select group_concat(concat('KILL ',id,';')) from  information_schema.processlist where user='root' and time &gt; 500;  mysql&gt; source /tmp/a.txt;
+SELECT CONCAT('KILL ',id,';') AS IDs FROM information_schema.processlist  WHERE TIME &gt;10 AND command = &quot;sleep&quot; 

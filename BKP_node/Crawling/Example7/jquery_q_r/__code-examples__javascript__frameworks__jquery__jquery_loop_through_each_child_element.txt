@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_loop_through_each_child_element__?
+$('#mydiv').children('input').each(function () {
+    alert(this.value); // "this" is the current element in the loop
+});__code-examples__javascript__frameworks__jquery__jquery_loop_through_each_child_element__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});

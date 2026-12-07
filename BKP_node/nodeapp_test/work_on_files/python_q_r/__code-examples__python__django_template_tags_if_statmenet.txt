@@ -1,0 +1,2 @@
+__code-examples__python__django_template_tags_if_statmenet__?
+{% if athlete_list %}     Number of athletes: {{ athlete_list|length }} {% elif athlete_in_locker_room_list %}     Athletes should be out of the locker room soon! {% else %}     No athletes. {% endif %}

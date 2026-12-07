@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__react_set_multible_attribute_values__?
+render () {
+  return <div className='form-field'>
+    <label className='form-label' htmlFor='user-email'>Email: </label>
+    <input className='form-input form-input--email' id='user-email' type='email' name='user-email' placeholder={this.props.placeholder} required>
+  </div>	
+}
+__code-examples__javascript__frameworks__react__react_set_multible_attribute_values__?
+render () {
+  const attributes = {
+    className: 'form-input form-input--email',
+    id: 'user-email',
+    type: 'email',
+    name: 'user-email',
+    placeholder: this.props.placeholder,
+    required: this.state.required
+  }
+  return <div className='form-field'>
+    <label className='form-label' htmlFor='user-email'>Email: </label>
+    <input {...attributes}>
+  </div>	
+}

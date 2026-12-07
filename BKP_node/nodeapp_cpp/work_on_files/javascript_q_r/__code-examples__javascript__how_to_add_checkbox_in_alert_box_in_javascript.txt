@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_add_checkbox_in_alert_box_in_javascript__?
+&lt;input type='checkbox' onchange='handleChange(this);'&gt; Checkbox. function handleChange(checkbox) { if(checkbox. checked == true){ document. getElementById(&quot;submit&quot;). removeAttribute(&quot;disabled&quot;); }else{ document. getElementById(&quot;submit&quot;). setAttribute(&quot;disabled&quot;, &quot;disabled&quot;); }

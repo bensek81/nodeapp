@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_disable_all_buttons_in_javascript__?
+//disable the button document.getElementById(BUTTON_ID).disabled = true; //reable the button document.getElementById(BUTTON_ID).removeAttribute('disabled');
+$(&quot;input[type=button]&quot;).attr(&quot;disabled&quot;, &quot;disabled&quot;);

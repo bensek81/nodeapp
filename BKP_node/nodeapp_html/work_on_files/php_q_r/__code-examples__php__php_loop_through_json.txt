@@ -1,0 +1,2 @@
+__code-examples__php__php_loop_through_json__?
+$arr = json_decode('[{&quot;var1&quot;:&quot;9&quot;,&quot;var2&quot;:&quot;16&quot;,&quot;var3&quot;:&quot;16&quot;},{&quot;var1&quot;:&quot;8&quot;,&quot;var2&quot;:&quot;15&quot;,&quot;var3&quot;:&quot;15&quot;}]');  foreach($arr as $item) { //foreach element in $arr     $uses = $item['var1']; //etc }

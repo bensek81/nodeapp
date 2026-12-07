@@ -1,0 +1,2 @@
+__code-examples__php__update_a_pivot_table_using_Eloquent__?
+$user = User::find(1);  $user-&gt;roles()-&gt;updateExistingPivot($roleId, [     'active' =&gt; false, ], false);  //The last param is to not update time updated_at column timestamp.

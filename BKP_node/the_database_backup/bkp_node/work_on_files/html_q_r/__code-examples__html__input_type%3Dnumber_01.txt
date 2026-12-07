@@ -1,0 +1,2 @@
+__code-examples__html__input_type%3Dnumber_01__?
+//How to make a number field with always 2 numbers displayed : 01, 02, 03 ...--&gt; &lt;input id=&quot;&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;99&quot; step=&quot;1&quot; onchange=&quot;if(parseInt(this.value,10)&lt;10)this.value='0'+this.value;&quot; /&gt;

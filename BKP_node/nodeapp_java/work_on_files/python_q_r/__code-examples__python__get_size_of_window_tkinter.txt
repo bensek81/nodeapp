@@ -1,0 +1,4 @@
+__code-examples__python__get_size_of_window_tkinter__?
+# Change window_name to the name of the window object, i.e. root window_name.geometry(&quot;500x500&quot;) # To ensure widgets resize: widget_name.pack(fill=&quot;both&quot;, expand=True)
+# Where w is a widget: w.winfo_height() w.winfo_width()
+ window = Tk() 	# or window = TopLevel()  # &quot;350x150&quot; == window size (350 pixels wide and 150 pixels high)  # &quot;+220+80&quot; == window position (220 pixels from the left screen margin and  # 				80 pixels from the top screen margin   window.geometry(&quot;350x150+220+80&quot;)

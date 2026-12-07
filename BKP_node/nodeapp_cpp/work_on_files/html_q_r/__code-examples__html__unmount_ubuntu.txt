@@ -1,0 +1,2 @@
+__code-examples__html__unmount_ubuntu__?
+See if mounted, get path (/dev/...): df -h unmount: sudo umount &lt;path&gt;    See all devices, mounted and unmounted: sudo parted -ls   or: sudo lsblk -fm  mount: sudo mount &lt;path&gt; &lt;mountpath&gt;

@@ -1,0 +1,4 @@
+__code-examples__sql__having_in_sql__?
+Having keyword basically similar to if condition Only returns true conditions  SELECT FIRST_NAME , COUNT(*) FROM EMPLOYEES  GROUP BY FIRST_NAME HAVING COUNT(*) &gt; 1
+HAVING clause in SQL is used to filter records in combination with the GROUP BY clause. It is different from WHERE, since  WHERE clause cannot filter  aggregated records. HAVING is a column operation.  Select department_id, Min (Salary) From Employees Group By Department_id Having MIN (salary) &lt; 3500; 
+HAVING clause in SQL is used to filter records in combination with the GROUP BY clause. It is different from WHERE, since  WHERE clause cannot filter  aggregated records. HAVING is a column operation.  Select department_id, Min (Salary) From Employees Group By Department_id Having MIN (salary) &lt; 3500;

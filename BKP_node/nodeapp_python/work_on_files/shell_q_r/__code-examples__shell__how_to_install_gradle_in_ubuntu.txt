@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_gradle_in_ubuntu__?
+sudo apt update sudo apt install openjdk-8-jdk -y java -version  wget https://services.gradle.org/distributions/gradle-5.0-bin.zip -P /tmp sudo unzip -d /opt/gradle /tmp/gradle-*.zip ls /opt/gradle/gradle-5.0 sudo nano /etc/profile.d/gradle.sh  ####/etc/profile.d/gradle.sh export GRADLE_HOME=/opt/gradle/gradle-5.0 export PATH=${GRADLE_HOME}/bin:${PATH} ## save and exit  source /etc/profile.d/gradle.sh gradle -v

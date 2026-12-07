@@ -1,0 +1,2 @@
+__code-examples__javascript__gatsby-plugin-create-client-paths__?
+$ npm install gatsby-plugin-create-client-paths      or  $ yarn add gatsby-plugin-create-client-paths        // add to gatsby-config.js        {       resolve: `gatsby-plugin-create-client-paths`,       options: { prefixes: [`/app/*`] },     },

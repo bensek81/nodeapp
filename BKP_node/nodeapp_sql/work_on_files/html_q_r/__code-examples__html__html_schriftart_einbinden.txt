@@ -1,0 +1,2 @@
+__code-examples__html__html_schriftart_einbinden__?
+@font-face { font-family: 'meine-schrift';              src: url('pfad/zu/meinerschrift.woff2')  format('woff2'),                   url('pfad/zu/meinerschrift.woff')  format('woff'); }  p { font-family: meine-schrift, arial, sans-serif; } 

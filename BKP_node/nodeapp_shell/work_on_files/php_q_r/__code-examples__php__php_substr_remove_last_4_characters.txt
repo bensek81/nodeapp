@@ -1,0 +1,4 @@
+__code-examples__php__php_substr_remove_last_4_characters__?
+//Remove the last character using substr $string = substr($string, 0, -1);
+echo substr($string, 0, -3); 
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;; echo(&quot;This is the string before removal: $mystring\n&quot;); $newstring = rtrim($mystring, &quot;. &quot;); echo(&quot;This is the string after removal: $newstring&quot;); ?&gt; 

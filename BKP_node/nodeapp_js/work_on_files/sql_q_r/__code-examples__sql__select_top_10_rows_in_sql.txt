@@ -1,0 +1,4 @@
+__code-examples__sql__select_top_10_rows_in_sql__?
+SELECT TOP 10 * FROM Customers;
+syntax -&gt; SELECT column_name(s) FROM table_name WHERE ROWNUM &lt;= number  ////example/// SELECT * FROM Persons WHERE ROWNUM &lt;=5 
+In MySQL, top 50 rows are displayed by using this following query: SELECT * FROM LIMIT 0, 50;

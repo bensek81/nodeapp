@@ -1,0 +1,2 @@
+__code-examples__sql__backup_mysql_schema_only__?
+mysqldump -u testuser -p --no-data testdb &gt; /tmp/testdb_schema.sql  #Syntax: mysqldump -u [MYSQL_USER] -p --no-data [DB_NAME] &gt; [OUTPUT_FILE]

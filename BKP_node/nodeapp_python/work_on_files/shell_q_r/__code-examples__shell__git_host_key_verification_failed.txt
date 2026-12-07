@@ -1,0 +1,2 @@
+__code-examples__shell__git_host_key_verification_failed__?
+#Windows: ssh-keyscan -t rsa github.com &gt;&gt; %userprofile%/.ssh/known_hosts  #Mac: ssh-keyscan -t rsa github.com &gt;&gt; ~/.ssh/known_hosts  # (If it says 'Command not found', try to run the command in your Git Bash.)

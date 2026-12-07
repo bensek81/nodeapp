@@ -1,0 +1,5 @@
+__code-examples__javascript__get_highest_value_in_array_of_object_javascript__?
+Math.max.apply(Math, array.map(function(o) { return o.y; }))
+var obj = {a: 1, b: 2, undefined: 1};  Object.keys(obj).reduce((a, b) =&gt; obj[a] &gt; obj[b] ? a : b);
+Math.max.apply(Math, array.map(function(o) { return o.y; })) 
+Math.max(...arr.map({ value } =&gt; value));

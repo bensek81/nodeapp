@@ -1,0 +1,6 @@
+__code-examples__cpp__sqrt_cpp__?
+#include &lt;cmath&gt; sqrt(x);
+#include &lt;math.h&gt;  //get square root of a number &quot;b&quot; int main(){   	int a = 2; //declare number you want to take square root of   	int sqrtNum = sqrt (a); //assign the sqrt value to a variable   	cout &lt;&lt; sqrtNum &lt;&lt; endl; 	return 0; }
+#include &lt;stdlib.h&gt; #include &lt;stdio.h&gt; #include &lt;math.h&gt;  /* square root of a number */  int main(){ float num, raiz; printf(&quot;enter a number: \t&quot;); scanf(&quot;%f&quot;,&amp;num); raiz = sqrt(num); printf(&quot;The square root of %f is: %f.\n&quot;, num, raiz); system(&quot;pause&quot;); return 0;     }
+double sqrt(double arg);
+#include &lt;iostream&gt; #include &lt;cmath&gt; using namespace std;  int main() { 	int x = 625; 	int result = sqrt(x); 	cout &lt;&lt; &quot;Square root of &quot; &lt;&lt; x &lt;&lt; &quot; is &quot; &lt;&lt; result &lt;&lt; endl; 	return 0; }

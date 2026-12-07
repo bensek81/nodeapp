@@ -1,0 +1,2 @@
+__code-examples__php__Remove_all_attributes_from_HTML_tags_in_PHP__?
+$text = '&lt;div class=&quot;test&quot;&gt;&lt;p onmousemove=&quot;javascript:alert(1);&quot;&gt;Clean &lt;a href=&quot;#&quot;&gt;text&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;';  $cleanText = preg_replace(&quot;/&lt;([a-z][a-z0-9]*)[^&gt;]*?(\/?)&gt;/si&quot;,'&lt;$1$2&gt;', $text);

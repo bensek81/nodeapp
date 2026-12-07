@@ -1,0 +1,2 @@
+__code-examples__php__check_null_in_array_php__?
+if (!empty($data_days) &amp;&amp; in_array(1, $data_days, true)){ // use numeric value 1, not string

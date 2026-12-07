@@ -1,0 +1,7 @@
+__code-examples__java__java_for_each_loop__?
+int [] intArray = { 10, 20, 30, 40, 50 };          for( int value : intArray ) {    System.out.println( value ); }
+//itemset contains variables of type &lt;Data Type&gt; for(&lt;Data Type&gt; item : itemset) {   //loop }
+List&lt;String&gt; someList = new ArrayList&lt;String&gt;(); // add &quot;monkey&quot;, &quot;donkey&quot;, &quot;skeleton key&quot; to someList for (String item : someList) {     System.out.println(item); }
+for (String name : names) {     System.out.println(name); }
+// definition eine Datenstruktur, hier ein Array mit 9 Werten int[] array = new int[]{4, 8, 4, 2, 2, 1, 1, 5, 9};  // ForEach Schleife for( int k: array ) { 	System.out.println(&quot;k = &quot;+k); } 
+public class ForEachLoopExample {    public static void main(String[] args)    {       int[] numbers = {2, 4, 6, 8, 10};       // for each loop       for(int n : numbers)       {          System.out.println(n);       }    } }

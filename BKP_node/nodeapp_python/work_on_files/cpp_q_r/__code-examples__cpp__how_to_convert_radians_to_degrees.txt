@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_convert_radians_to_degrees__?
+radians = degrees * pi / 180;
+double radians = Math.toRadians(degrees);
+// Math is in the System namespace. double radians = degrees * Math.PI / 180;
+// Math is in the System namespace. double degrees = radians * 180 / Math.PI;

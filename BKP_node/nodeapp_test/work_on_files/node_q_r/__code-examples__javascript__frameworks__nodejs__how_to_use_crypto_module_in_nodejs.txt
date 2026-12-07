@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__how_to_use_crypto_module_in_nodejs__?
+const crypto = require('crypto');
+
+const secret = 'abcdefg';
+const hash = crypto.createHmac('sha256', secret)
+                   .update('I love cupcakes')
+                   .digest('hex');
+console.log(hash);
+// Prints:
+//   c0fa1bc00531bd78ef38c628449c5102aeabd49b5dc3a2a516ea6ea959d6658e
+require("crypto").createHmac("sha256", "password")
+  .update("If you love node so much why don't you marry it?")
+  .digest("hex");

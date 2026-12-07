@@ -1,0 +1,7 @@
+__code-examples__python__clear_screen_python__?
+Import os   os.system(&quot;clear&quot;) # Linux - OSX os.system(&quot;cls&quot;) # Windows
+print('\033[H\033[J', end='')
+import os os.system('clear')
+def clear():         # for windows      if name == 'nt':          _ = system('cls')         # for mac and linux(here, os.name is 'posix')      else:          _ = system('clear') 
+import os  # Windows os.system('cls')  # Linux os.system('clear')
+As you mentioned, you can do a system call:  For Windows &gt;&gt;&gt; import os &gt;&gt;&gt; clear = lambda: os.system('cls') &gt;&gt;&gt; clear()  For Linux the lambda becomes &gt;&gt;&gt; clear = lambda: os.system('clear')

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_append_character_at_first_position_in_stringbuilder_java__?
+StringBuilder sb = new StringBuilder(); for(int i=0;i&lt;100;i++){     sb.insert(0, Integer.toString(i)); }

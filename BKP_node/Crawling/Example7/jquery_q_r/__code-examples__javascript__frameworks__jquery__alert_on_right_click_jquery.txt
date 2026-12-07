@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__alert_on_right_click_jquery__?
+$(document).ready(function(){
+    $(document).bind("contextmenu",function(e){
+        $('.alert').fadeToggle();
+        return false;
+    });
+});

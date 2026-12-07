@@ -1,0 +1,7 @@
+__code-examples__php__%3Cbr_%2F%3E%3Cb%3ENotice%3C%2Fb%3E%3A_Undefined_variable%3A_username_in_%3Cb%3EG%3A%5Cxampp%5Chtdocs%5COnline_Class_Platform%5Cstudents_register.php%3C%2Fb%3E_on_line_%3Cb%3E166%3C%2Fb%3E%3Cbr_%2F%3E__?
+function sum() {   	// args looks like: array(1,2,3)     $args = func_get_args();       return array_sum($args); }  echo sum(1,2,3);   // prints 6
+There is no variable. thats the reason      function sum() {   	// args looks like: array(1,2,3)     $args = func_get_args();       return array_sum($args); }  echo sum(1,2,3);   // prints 6  $name = isset($_POST['name']) ? $_POST['name'] : ''; if (isset($_POST['submit']) &amp;&amp; $human == '4') {   
+$name = isset($_POST['name']) ? $_POST['name'] : ''; if (isset($_POST['submit']) &amp;&amp; $human == '4') {   
+#change php version with your version apt install php7.4-bcmath  #nginx  systemctl restart nginx #For Apache systemctl restart apache2
+add_compile_options(-pthread)
+SET(CMAKE_CXX_FLAGS &quot;${CMAKE_CXX_FLAGS} -pthread&quot;)

@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_input_from_terminal_when_program_is_called__?
+  int i;   cout &lt;&lt; &quot;Please enter an integer value: &quot;;   cin &gt;&gt; i;
+#include &lt;iostream&gt;  int main(){   std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; // prints &quot;Hello World&quot; }
+#include &lt;iostream&gt; #include &lt;string&gt;  int main( int argc, char* argv[] ) {     std::string my_arg;      // First argument is always the name of your program     std::cout &lt;&lt; argv[0] &lt;&lt; std::endl;      if( argc == 2 )     {         // Something has been passed in         my_arg = argv[1];         std::cout &lt;&lt; &quot;Argument passed in is &quot; &lt;&lt; my_arg &lt;&lt; std::endl;     }      return 0; }

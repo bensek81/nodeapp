@@ -1,0 +1,3 @@
+__code-examples__shell__powershell_for_loop__?
+&gt; $array = @(&quot;item1&quot;, &quot;item2&quot;, &quot;item3&quot;)   &gt; for($i = 0; $i -lt $array.length; $i++){ $array[$i] } item1 item2 item3
+&gt; $array = @(&quot;item1&quot;, &quot;item2&quot;, &quot;item3&quot;)   &gt; foreach ($element in $array) { $element } item1 item2 item3   &gt; $array | foreach { $_ } item1 item2 item3

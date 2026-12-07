@@ -1,0 +1,2 @@
+__code-examples__cpp__lists_occurrences_of_characters_in_the_string_c%2B%2B__?
+int d[27]={0}; for (int i = 0; i &lt; str.length(); i++)	  //AABBCC 	d[str[i] - 'A']++; for (int i = 0; i &lt; str.length(); i++)  	if (d[str[i] - 'A'] != 0) { 		cout &lt;&lt; str[i] &lt;&lt; &quot; &quot;&lt;&lt; d[str[i] - 'A'] &lt;&lt; &quot; &quot;; //A 2 B 2 C 2  }

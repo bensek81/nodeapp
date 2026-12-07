@@ -1,0 +1,2 @@
+__code-examples__python__python_clipboard_to_image__?
+from PIL import ImageGrab image = ImageGrab.grabclipboard() image.save('clipboard.jpg','JPG')

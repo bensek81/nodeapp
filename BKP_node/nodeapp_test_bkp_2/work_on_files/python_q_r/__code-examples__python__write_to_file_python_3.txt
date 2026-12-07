@@ -1,0 +1,4 @@
+__code-examples__python__write_to_file_python_3__?
+with open(filename, 'a') as out:     out.write(var + '\n') 
+with open(filename, 'a') as f:     print(var, file=f) 
+&gt;&gt;&gt; with open('workfile') as f: ...     read_data = f.read()  &gt;&gt;&gt; # We can check that the file has been automatically closed. &gt;&gt;&gt; f.closed True 

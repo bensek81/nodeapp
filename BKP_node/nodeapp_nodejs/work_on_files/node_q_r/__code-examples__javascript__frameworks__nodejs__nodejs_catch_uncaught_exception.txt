@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_catch_uncaught_exception__?
+process
+	.on('uncaughtException', (err) => console.error(err, 'Uncaught Exception'))
+	.on('unhandledRejection', (reason, promise) =>
+		console.error(reason, 'Unhandled Rejection at', promise)
+	);

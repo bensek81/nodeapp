@@ -1,0 +1,2 @@
+__code-examples__python__python_shortest_path_of_list_of_nodes_site%3Astackoverflow.com__?
+def short_path_length(row):     return nx.shortest_path_length(G, row['Orgin_nodes'], row['Destination_nodes'], weight='length')  df['short_path_length'] = df.apply(short_path_length, axis=1) 

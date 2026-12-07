@@ -1,0 +1,2 @@
+__code-examples__shell__avrdude%3A_ser_open%28%29%3A_can%27t_open_device_%22%2Fdev%2FttyACM0%22%3A_Permission_denied_ioctl%28%22TIOCMGET%22%29%3A__?
+# On a terminal:  #If you use Ubuntu, Debian etc... sudo adduser &lt;yourname&gt; dialout  # If you user Arch Linux... sudo gpasswd -a &lt;yourname&gt; dialout  #then  sudo chmod a+rw /dev/ttyACM0

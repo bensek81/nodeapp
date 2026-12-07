@@ -1,0 +1,2 @@
+__code-examples__css__bootstrap_required_asterisk_class__?
+//The CSS:  .form-group.required .control-label:after {   content:&quot;*&quot;;   color:red; }  //Then in your HTML:  &lt;form&gt;   &lt;div class=&quot;form-group required&quot;&gt;     &lt;label class=&quot;control-label&quot;&gt;Required Field&lt;/label&gt;     ...   &lt;/div&gt; &lt;/form&gt;

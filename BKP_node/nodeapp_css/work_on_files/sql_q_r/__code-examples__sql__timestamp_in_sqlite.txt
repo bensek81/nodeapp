@@ -1,0 +1,2 @@
+__code-examples__sql__timestamp_in_sqlite__?
+CREATE TABLE MyTable(     ID INTEGER PRIMARY KEY,     Name TEXT,     Other STUFF,     Timestamp DATETIME DEFAULT CURRENT_TIMESTAMP );

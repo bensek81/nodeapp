@@ -1,0 +1,2 @@
+__code-examples__java__java_string_to_instant__?
+// Java program to demonstrate  // Instant.parse() method     import java.time.*;     public class GFG {      public static void main(String[] args)      {             // get Instant using parse method          Instant instant              = Instant.parse(&quot;2018-11-30T18:35:24.00Z&quot;);             // print result          System.out.println(&quot;Instant: &quot;                            + instant);      }  }    

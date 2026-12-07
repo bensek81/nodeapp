@@ -1,0 +1,6 @@
+__code-examples__python__reset_index_pandas__?
+df.reset_index(drop=True, inplace=True) 
+&gt;&gt;&gt; s.reset_index(inplace=True, drop=True) &gt;&gt;&gt; s 0    1 1    2 2    3 3    4 Name: foo, dtype: int64 
+df.reset_index(drop=True) 
+In [194]: df.reset_index(drop=True) Out[194]:    _worker_id  foo 0          A    1 1          B    2 2          C    3
+df = pd.DataFrame({&quot;name&quot;: ['Alfred', 'Batman', 'Catwoman'], ...                    &quot;toy&quot;: [np.nan, 'Batmobile', 'Bullwhip'], ...                    &quot;born&quot;: [pd.NaT, pd.Timestamp(&quot;1940-04-25&quot;), ...                             pd.NaT]}) &gt;&gt;&gt; df        name        toy       born 0    Alfred        NaN        NaT 1    Batman  Batmobile 1940-04-25 2  Catwoman   Bullwhip        NaT  ##Drop the rows where at least one element is missing. &gt;&gt;&gt; df.dropna()      name        toy       born 1  Batman  Batmobile 1940-04-25

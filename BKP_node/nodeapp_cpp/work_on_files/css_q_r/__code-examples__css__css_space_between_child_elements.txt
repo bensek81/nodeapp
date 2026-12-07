@@ -1,0 +1,2 @@
+__code-examples__css__css_space_between_child_elements__?
+/* 	this method will add bottom space but will not apply bottom space in last child */  div &gt; *:not(:last-child) {     display: block;     margin-bottom: 30px;  } 

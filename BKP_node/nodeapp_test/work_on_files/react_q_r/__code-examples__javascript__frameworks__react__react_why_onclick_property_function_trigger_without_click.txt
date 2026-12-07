@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_why_onclick_property_function_trigger_without_click__?
+change:
+  <button type="button" onClick={this.myFunction(argument)}> myButton </button>
+  
+to this: 
+  <button type="button" onClick={this.myFunction.bind(this, argument)}> myButton </button>

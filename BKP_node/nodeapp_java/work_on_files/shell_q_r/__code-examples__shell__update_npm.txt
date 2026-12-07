@@ -1,0 +1,7 @@
+__code-examples__shell__update_npm__?
+// update npm// npm install -g npm@latest 
+npm install -g npm@latest #may require the use of sudo depending on your distro sudo npm install -g npm@latest
+// update npm to latest version // npm install -g npm@latest
+npm install -g npm@latest  // for global install		
+// update node package manager npm install -g npm@latest // -g = global // npm@latest = latest version
+npm config get prefix -g

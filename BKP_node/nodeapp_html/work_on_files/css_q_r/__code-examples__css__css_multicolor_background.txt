@@ -1,0 +1,5 @@
+__code-examples__css__css_multicolor_background__?
+background: linear-gradient(to left, #333, #333 50%, #eee 100%);
+background: linear-gradient(110deg, #fdcd3b 60%, #ffed4b 60%);
+The general syntax of linear-gradient is- background: linear-gradient(gradient direction, color1 , color2 , color3, .....);  Forexample- background: linear-gradient(46deg,green,blue,yellow,pink);  NOTE: (common mistake) we forget to write the semi-colon (;) 
+background: linear-gradient(&lt;angle&gt;, color1 color1-stop-at, color2 color2-start-at);

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_a_parameter_optional_in_c%2B%2B__?
+void myfunc(int blah, int mode = 0) {     if (mode == 0)         do_something();      else         do_something_else(); } //Optional parameter must be the rightmost parameter.

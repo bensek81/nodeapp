@@ -1,0 +1,2 @@
+__code-examples__cpp__z_function_cp_algorithm__?
+vector&lt;int&gt; z_function(string s) {     int n = (int) s.length();     vector&lt;int&gt; z(n);     for (int i = 1, l = 0, r = 0; i &lt; n; ++i) {         if (i &lt;= r)             z[i] = min (r - i + 1, z[i - l]);         while (i + z[i] &lt; n &amp;&amp; s[z[i]] == s[i + z[i]])             ++z[i];         if (i + z[i] - 1 &gt; r)             l = i, r = i + z[i] - 1;     }     return z; } 

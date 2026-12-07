@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__react_native_blur_view_crashing_on_android__?
+{/*It is happens due to u are using: 
+BlurView inside BlurView 
+
+so that why chnange the inner BlurView with normal View then this will work
+*/}
+
+<BlurView>
+  <View>
+  
+  </View>
+</BlurView>

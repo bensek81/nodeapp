@@ -1,0 +1,6 @@
+__code-examples__javascript__check_if_element_is_visible_jquery__?
+.is(':visible') //Selects all elements that are visible.  if($('#yourDiv').is(':visible')){ 	//do stuff in here } //or $('#yourDiv:visible').callYourFunction();
+.is(':visible') //Selects all elements that are visible.  if($('#Div').is(':visible')){ 	// add whatever code you want to run here. }  $('#yourDiv:visible').callYourFunction();
+// Checks css for display:[none|block], ignores visibility:[true|false]  $(element).is(&quot;:hidden&quot;);   
+$('.eipC:visible').length   //or  $('.eipC').is(':visible').length 
+$.fn.isInViewport = function() {var elementTop = $(this).offset().top;var elementBottom = elementTop + $(this).outerHeight();var viewportTop = $(window).scrollTop();var viewportBottom = viewportTop + $(window).height();return elementBottom &gt; viewportTop &amp;&amp; elementTop &lt; viewportBottom;};

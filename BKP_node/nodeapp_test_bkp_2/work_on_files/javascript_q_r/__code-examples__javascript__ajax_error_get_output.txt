@@ -1,0 +1,2 @@
+__code-examples__javascript__ajax_error_get_output__?
+$.ajax({     type:     &quot;post&quot;,     data:     {id: 0},     cache:    false,     url:      &quot;doIt.php&quot;,     dataType: &quot;text&quot;,     error: function (request, error) {         console.log(arguments);         alert(&quot; Can't do because: &quot; + error);     },     success: function () {         alert(&quot; Done ! &quot;);     } });

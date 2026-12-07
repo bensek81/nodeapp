@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_pythoon_turtle_follow_another%3F__?
+t1 = turtle.Turtle() #creating turtles t2 = turtle.Turtle() x = t1.xcor() # getting t1 coordinates y = t1.ycor() angle = t2.towards(x,y) # finding the angle t2.setheading(angle) t2.forward(75)

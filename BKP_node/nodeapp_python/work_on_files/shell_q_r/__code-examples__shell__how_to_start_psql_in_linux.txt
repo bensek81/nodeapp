@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_start_psql_in_linux__?
+sudo service postgresql start # To start the postgresql service
+brew services start postgresql 
+brew services stop postgresql 
+sudo service postgresql-9.3 initdb

@@ -1,0 +1,4 @@
+__code-examples__shell__stacer_ubuntu__?
+sudo add-apt-repository ppa:oguzhaninan/stacer
+sudo apt-get update -y sudo apt-get upgrade -y wget https://jaist.dl.sourceforge.net/project/stacer/v1.0.9/stacer_1.0.9_amd64.deb sudo dpkg -i stacer_1.0.9_amd64.deb
+# Ubuntu 16.04 LTS upwards sudo add-apt-repository ppa:oguzhaninan/stacer sudo apt update sudo apt install stacer  # To run in command line stacer

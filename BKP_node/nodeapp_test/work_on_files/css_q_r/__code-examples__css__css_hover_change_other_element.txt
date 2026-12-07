@@ -1,0 +1,6 @@
+__code-examples__css__css_hover_change_other_element__?
+// If the cube is directly inside the container: #container:hover &gt; #cube { background-color: yellow; }  // If cube is next to (after containers closing tag) the container: #container:hover + #cube { background-color: yellow; }  // If the cube is somewhere inside the container: #container:hover #cube { background-color: yellow; }  // If the cube is a sibling of the container: #container:hover ~ #cube { background-color: yellow; }
+#container:hover ~ #cube { background-color: yellow; }
+#a:hover ~ #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div&gt;random other elements&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt; 
+#container:hover &gt; #cube { background-color: yellow; }
+#a:hover + #b {     background: #ccc }  &lt;div id=&quot;a&quot;&gt;Div A&lt;/div&gt; &lt;div id=&quot;b&quot;&gt;Div B&lt;/div&gt; 

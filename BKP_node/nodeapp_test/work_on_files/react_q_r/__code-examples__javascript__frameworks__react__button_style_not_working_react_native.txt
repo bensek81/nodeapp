@@ -1,0 +1,71 @@
+__code-examples__javascript__frameworks__react__button_style_not_working_react_native__?
+//React Native Button element doesn't have style props and offers very 
+//few customization. Use TochableXXX elements instead.
+//TouchableOpacity works fine
+//Or you can use Button from React-native-elements library
+
+import {
+  TouchableOpacity,
+  Text,
+} from "react-native";
+
+<TouchableOpacity
+          style={styles.button}
+          onPress={this.onSubmit}
+          disabled={!this.state.isFormValid}
+        >
+          <Text style={styles.btnText}>Add
+			</Text>
+</TouchableOpacity>
+
+const styles = StyleSheet.create({
+
+  button: {
+    width: 200,
+    marginTop: 20,
+    backgroundColor: "green",
+    padding: 15,
+    borderRadius: 50,
+  },
+  btnText: {
+    color: "white",
+    fontSize: 20,
+    justifyContent: "center",
+    textAlign: "center",
+  },
+});__code-examples__javascript__frameworks__react__button_style_not_working_react_native__?
+//React Native Button element doesn't have style props and offers very 
+//few customization. Use TochableXXX elements instead.
+//TouchableOpacity works fine
+//Or you can use Button from React-native-elements library
+
+import {
+  TouchableOpacity,
+  Text,
+} from "react-native";
+
+<TouchableOpacity
+          style={styles.button}
+          onPress={this.onSubmit}
+          disabled={!this.state.isFormValid}
+        >
+          <Text style={styles.btnText}>Add
+			</Text>
+</TouchableOpacity>
+
+const styles = StyleSheet.create({
+
+  button: {
+    width: 200,
+    marginTop: 20,
+    backgroundColor: "green",
+    padding: 15,
+    borderRadius: 50,
+  },
+  btnText: {
+    color: "white",
+    fontSize: 20,
+    justifyContent: "center",
+    textAlign: "center",
+  },
+});

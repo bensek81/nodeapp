@@ -1,0 +1,5 @@
+__code-examples__java__stringbuilder_java__?
+StringBuilder stringBuilder = new StringBuilder();  stringBuilder.append(&quot;string&quot;);  System.out.println(&quot;String = &quot; + stringBuilder.toString());
+StringBuilder objects are like String objects, except that they can be modified
+Java StringBuilder class is used to create   mutable (modifiable) string. The Java   StringBuilder class is same as StringBuffer   class except that it is non-synchronized.      StringBuilder()     creates an empty string Builder with the initial capacity of 16. StringBuilder(String str)     creates a string Builder with the specified string. StringBuilder(int length)     creates an empty string Builder with the specified capacity as length.    
+It is mutable char sequence and it is not thread safe.

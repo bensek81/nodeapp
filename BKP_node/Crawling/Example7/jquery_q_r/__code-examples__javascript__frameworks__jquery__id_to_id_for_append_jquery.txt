@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__id_to_id_for_append_jquery__?
+$('element').attr('id', 'value');__code-examples__javascript__frameworks__jquery__id_to_id_for_append_jquery__?
+var e = $('<div style="display:block; float:left;width:'+width+'px; height:'+height+'px; margin-top:'+positionY+'px;margin-left:'+positionX+'px;border:1px dashed #CCCCCC;"></div>');
+$('#box').append(e);    
+e.attr('id', 'myid');
+__code-examples__javascript__frameworks__jquery__id_to_id_for_append_jquery__?
+<ul>
+  <li>list item 1</li>
+  <li>list item 2</li>
+  <li>list item 3</li>
+</ul>
+<p>a paragraph</p>
+__code-examples__javascript__frameworks__jquery__id_to_id_for_append_jquery__?
+<div class="container">
+  <div class="inner">Hello</div>
+  <div class="inner">Goodbye</div>
+  <h2>Greetings</h2>
+</div>

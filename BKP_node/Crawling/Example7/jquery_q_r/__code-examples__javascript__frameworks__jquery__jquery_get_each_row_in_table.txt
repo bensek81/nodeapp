@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_each_row_in_table__?
+$('table > tbody  > tr').each(function(index, tr) { 
+   console.log(index);
+   console.log(tr);
+});

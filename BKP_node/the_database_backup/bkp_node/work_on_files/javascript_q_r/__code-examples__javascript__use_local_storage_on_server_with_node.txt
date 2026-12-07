@@ -1,0 +1,2 @@
+__code-examples__javascript__use_local_storage_on_server_with_node__?
+const LocalStorage = require('node-localstorage').LocalStorage, localStorage = new LocalStorage('./scratch');

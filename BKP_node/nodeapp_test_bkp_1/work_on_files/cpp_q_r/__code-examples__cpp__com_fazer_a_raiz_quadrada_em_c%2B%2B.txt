@@ -1,0 +1,2 @@
+__code-examples__cpp__com_fazer_a_raiz_quadrada_em_c%2B%2B__?
+#include &lt;stdlib.h&gt; #include &lt;stdio.h&gt; #include &lt;math.h&gt;  /* square root of a number */  int main(){ float num, raiz; printf(&quot;enter a number: \t&quot;); scanf(&quot;%f&quot;,&amp;num); raiz = sqrt(num); printf(&quot;The square root of %f is: %f.\n&quot;, num, raiz); system(&quot;pause&quot;); return 0;     }

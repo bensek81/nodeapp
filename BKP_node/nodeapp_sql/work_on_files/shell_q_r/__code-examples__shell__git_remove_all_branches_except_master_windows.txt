@@ -1,0 +1,2 @@
+__code-examples__shell__git_remove_all_branches_except_master_windows__?
+git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }

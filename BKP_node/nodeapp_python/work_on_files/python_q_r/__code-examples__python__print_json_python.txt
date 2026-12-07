@@ -1,0 +1,7 @@
+__code-examples__python__print_json_python__?
+import json  uglyjson = '{&quot;firstnam&quot;:&quot;James&quot;,&quot;surname&quot;:&quot;Bond&quot;,&quot;mobile&quot;:[&quot;007-700-007&quot;,&quot;001-007-007-0007&quot;]}'  #json.load method converts JSON string to Python Object parsed = json.loads(uglyjson)  print(json.dumps(parsed, indent=2, sort_keys=True))
+# This is a print statement print(&quot;Hello, world!&quot;)
+# Python program to read  # json file        import json     # Opening JSON file  f = open('data.json',)     # returns JSON object as   # a dictionary  data = json.load(f)     # Iterating through the json  # list  for i in data['emp_details']:      print(i)     # Closing file  f.close()  
+import json  json.dumps(['foo', {'bar': ('baz', None, 1.0, 2)}]) '[&quot;foo&quot;, {&quot;bar&quot;: [&quot;baz&quot;, null, 1.0, 2]}]'  print(json.dumps({&quot;c&quot;: 0, &quot;b&quot;: 0, &quot;a&quot;: 0}, sort_keys=True)) {&quot;a&quot;: 0, &quot;b&quot;: 0, &quot;c&quot;: 0} 
+ import json  with open('path_to_file/person.json') as f:   data = json.load(f)  # Output: {'name': 'Bob', 'languages': ['English', 'Fench']} print(data) 
+print(&quot;Hello, World!&quot;) #Output: Hello, World!  print(5+5) # Output:10  x=10 y=11 print(x+y) #Output: 21

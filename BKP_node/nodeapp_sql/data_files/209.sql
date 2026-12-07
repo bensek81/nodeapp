@@ -1,0 +1,24 @@
+209
+
+Tue Oct 12 2021 10:53:54 GMT+0100 (GMT+01:00)
+
+ SQL Date Format
+
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 101) AS DATE
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 102) AS DATE
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 103) AS DATE
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 104) AS DATE
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 105) AS DATE
+SELECT
+  CONVERT(VARCHAR, GETDATE(), 106) AS DATE
+SELECT
+  DATE = FORMAT(GETDATE(), 'dd-MM-yyyy') Cast('2011-07-07' as date) as convertedDate
+SELECT
+  FORMAT(dbo.column, 'M/dd/yyyy') convert(datetime, fecha, 103) DATE - format YYYY - MM - DD DATETIME - format: YYYY - MM - DD HH: MI: SS TIMESTAMP - format: YYYY - MM - DD HH: MI: SS YEAR - format YYYY
+  or YY default date format of my sql - YYYY - MM - DD
+

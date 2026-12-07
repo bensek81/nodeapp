@@ -1,0 +1,3 @@
+__code-examples__cpp__isalpha_c%2B%2B__?
+#include&lt;stdio.h&gt; #include&lt;ctype.h&gt;  int main() { &nbsp; &nbsp;char val1 = 's'; &nbsp; &nbsp;char val2 = '8';  &nbsp; &nbsp;if(isalpha(val1)) &nbsp; &nbsp;printf(&quot;The character is an alphabet\n&quot;); &nbsp; &nbsp;else &nbsp; &nbsp;printf(&quot;The character is not an alphabet\n&quot;);  &nbsp; &nbsp;if(isalpha(val2)) &nbsp; &nbsp;printf(&quot;The character is an alphabet\n&quot;); &nbsp; &nbsp;else &nbsp; &nbsp;printf(&quot;The character is not an alphabet&quot;);  &nbsp; &nbsp;return 0; }
+char test='a'; cout&lt;&lt;isalpha(test);

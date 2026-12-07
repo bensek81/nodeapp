@@ -1,0 +1,2 @@
+__code-examples__html__jinja_for_loop__?
+&lt;!-- Create an unordered list from the navigation iterable --&gt; &lt;ul id=&quot;navigation&quot;&gt;     {% for item in navigation %}         &lt;li&gt;&lt;a href=&quot;{{ item.href }}&quot;&gt;{{ item.caption }}&lt;/a&gt;&lt;/li&gt;     {% endfor %} &lt;/ul&gt;

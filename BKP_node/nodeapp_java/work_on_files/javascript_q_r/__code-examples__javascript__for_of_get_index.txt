@@ -1,0 +1,5 @@
+__code-examples__javascript__for_of_get_index__?
+for (const v of ['a', 'b', 'c']) {   console.log(v) }  // get index for (const [i, v] of ['a', 'b', 'c'].entries()) {   console.log(i, v) }
+for (const [index, value] of [1, 2, 3, 4, 5].entries()) {   console.log(index, value); }
+for (const [i, v] of ['a', 'b', 'c'].entries()) {   console.log(i, v) } 
+for (const [i, v] of ['a', 'b', 'c'].entries()) {   console.log(i, v) }

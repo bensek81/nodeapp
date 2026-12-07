@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__react_redux_hooks__?
+import React from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { addCount } from "./store/counter/actions";
+
+export const Count = () => {
+  const count = useSelector(state => state.counter.count);
+  const dispatch = useDispatch();
+
+  return (
+    <main>
+      <div>Count: {count}</div>
+      <button onClick={() => dispatch(addCount())}>Add to count</button>
+    </main>
+  );
+};
+__code-examples__javascript__frameworks__react__react_redux_hooks__?
+useDispatch({ type: '', playload });__code-examples__javascript__frameworks__react__react_redux_hooks__?
+const result: any = useSelector(selector: Function, equalityFn?: Function)
+Copied

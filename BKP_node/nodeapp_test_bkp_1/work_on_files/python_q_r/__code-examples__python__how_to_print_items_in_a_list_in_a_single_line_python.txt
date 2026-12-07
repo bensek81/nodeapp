@@ -1,0 +1,2 @@
+__code-examples__python__how_to_print_items_in_a_list_in_a_single_line_python__?
+&gt;&gt;&gt; l = [1, 2, 3] &gt;&gt;&gt; print(' '.join(str(x) for x in l)) 1 2 3 &gt;&gt;&gt; print(' '.join(map(str, l))) 1 2 3

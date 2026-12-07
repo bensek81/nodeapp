@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_regex_check_if_string_is_empty__?
+function IsEmptyOrWhiteSpace(str) {     return (str.match(/^\s*$/) || []).length &gt; 0; }

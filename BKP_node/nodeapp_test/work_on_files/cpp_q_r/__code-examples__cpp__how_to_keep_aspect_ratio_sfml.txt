@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_keep_aspect_ratio_sfml__?
+// the event loop sf::Event event; while (window.pollEvent(event)) {     ...      // catch the resize events     if (event.type == sf::Event::Resized)     {         // update the view to the new size of the window         sf::FloatRect visibleArea(0, 0, event.size.width, event.size.height);         window.setView(sf::View(visibleArea));     } } 

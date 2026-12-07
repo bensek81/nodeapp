@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_multiple_inheritance_diamond_problem__?
+class Parent; class a : virtual public Parent; //add virtual class b : virtual public Parent; //add virtual class c : public a, public b;

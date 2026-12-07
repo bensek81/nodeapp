@@ -1,0 +1,4 @@
+__code-examples__python__pandas_read_csv_without_index__?
+import pandas as pd fec = pd.read_csv('P00000001-ALL.csv',nrows=10,index_col=None) 
+df = pd.read_csv('data.csv') 
+df = pd.read_csv(data, skiprows = n)

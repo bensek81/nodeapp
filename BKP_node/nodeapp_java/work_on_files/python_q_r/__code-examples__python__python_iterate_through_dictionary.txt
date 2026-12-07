@@ -1,0 +1,7 @@
+__code-examples__python__python_iterate_through_dictionary__?
+a_dict = {'color': 'blue', 'fruit': 'apple', 'pet': 'dog'} for key, value in a_dict.items():   print(key, '-&gt;', value)
+dictionary = {52:&quot;E&quot;,126:&quot;A&quot;,134:&quot;B&quot;,188:&quot;C&quot;,189:&quot;D&quot;} for key, value in dictionary.items(): 	print(key) 	print(value)
+a_dict = {'apple':'red', 'grass':'green', 'sky':'blue'} for key in a_dict:   print key # for the keys   print a_dict[key] # for the values
+#iterate the dict by keys for key in a_dict: 	print(key) #iterate the dict by items - (key,value) for item in a_dict.items():     print(item) #iterate the dict by values for value in a_dict.values():     print(value)
+new_list = [something(key, value) for key, value in a_dict.items()]
+a_dict = {&quot;color&quot;: &quot;blue&quot;, &quot;fruit&quot;: &quot;apple&quot;, &quot;pet&quot;: &quot;dog&quot;}  # Will loop through the dict's elements (key, value) WITHOUT ORDER for key, value in a_dict.items():   print(key, '-&gt;', value)

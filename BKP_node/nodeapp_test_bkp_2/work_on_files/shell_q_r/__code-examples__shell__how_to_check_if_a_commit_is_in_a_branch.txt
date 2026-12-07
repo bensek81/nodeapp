@@ -1,0 +1,3 @@
+__code-examples__shell__how_to_check_if_a_commit_is_in_a_branch__?
+// This command gets all the branches that contain the specific commit id git branch --contains $COMMIT_ID
+git branch --contains $COMMIT_ID

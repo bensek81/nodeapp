@@ -1,0 +1,2 @@
+__code-examples__php__php_mkdir_with_777_permission__?
+$oldmask = umask(0); mkdir(&quot;test&quot;, 0777); umask($oldmask);

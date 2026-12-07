@@ -1,0 +1,11 @@
+3224
+
+Tue Oct 12 2021 10:59:03 GMT+0100 (GMT+01:00)
+
+ postgresql cast
+
+SELECT
+  '100':: INTEGER;
+SELECT
+  CAST ('100' AS INTEGER);
+

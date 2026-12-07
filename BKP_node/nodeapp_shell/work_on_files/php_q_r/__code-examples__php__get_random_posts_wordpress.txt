@@ -1,0 +1,2 @@
+__code-examples__php__get_random_posts_wordpress__?
+$randomPosts = get_posts(array(    'orderby' =&gt; 'rand',    'posts_per_page' =&gt; 5,    'tag' =&gt; $tag, )); 

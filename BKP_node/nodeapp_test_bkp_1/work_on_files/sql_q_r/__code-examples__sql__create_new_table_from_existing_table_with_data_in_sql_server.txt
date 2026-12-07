@@ -1,0 +1,3 @@
+__code-examples__sql__create_new_table_from_existing_table_with_data_in_sql_server__?
+INSERT INTO new_table SELECT * FROM old_table 
+CREATE TABLE florist  AS SELECT &nbsp;&nbsp;* FROM product WHERE category = &rsquo;flower&rsquo;; 

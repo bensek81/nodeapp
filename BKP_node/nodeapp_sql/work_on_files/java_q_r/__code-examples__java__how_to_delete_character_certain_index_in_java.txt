@@ -1,0 +1,2 @@
+__code-examples__java__how_to_delete_character_certain_index_in_java__?
+public static String charRemoveAt(String str, int p) { return str.substring(0, p) + str.substring(p + 1); }

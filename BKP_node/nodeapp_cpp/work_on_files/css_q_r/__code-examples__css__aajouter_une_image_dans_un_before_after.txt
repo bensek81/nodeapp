@@ -1,0 +1,2 @@
+__code-examples__css__aajouter_une_image_dans_un_before_after__?
+h2:before{ 	content: '';     background-image: url(../img/img.svg);     background-size: 32px 32px;     display: inline-block;     width: 32px;     height: 32px;     background-repeat: no-repeat;     padding: 0 7px; }

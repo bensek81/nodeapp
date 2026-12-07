@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_split_string__?
+-- Splits a comma separated string into rows SELECT regexp_substr('SARAH,JOE,PIMPO,LOUIS', '[^,]+', 1, LEVEL) FROM DUAL CONNECT BY regexp_substr('SARAH,JOE,PIMPO,LOUIS', '[^,]+', 1, LEVEL) IS NOT NULL;

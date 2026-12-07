@@ -1,0 +1,3 @@
+__code-examples__java__set_iteration_java__?
+import java.util.HashSet; import java.util.Set;  class IterateHashSet{    public static void main(String[] args) {      Set&lt;String&gt; hset = new HashSet&lt;String&gt;();      hset.add(&quot;Chaitanya&quot;);      hset.add(&quot;Rahul&quot;);        for (String temp : hset) {         System.out.println(temp);      }   } }
+import java.util.HashSet; import java.util.Iterator;  class IterateHashSet{    public static void main(String[] args) {      HashSet&lt;String&gt; hset = new HashSet&lt;String&gt;();      hset.add(&quot;Chaitanya&quot;);      hset.add(&quot;Rahul&quot;);        Iterator&lt;String&gt; it = hset.iterator();      while(it.hasNext()){         System.out.println(it.next());      }   } }

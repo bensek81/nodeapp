@@ -1,0 +1,2 @@
+__code-examples__python__SQL_Query_to_Join_Two_Tables_Based_Off_Closest_Timestamp__?
+SELECT case.id, case.resolution, case.timestamp, class.value   FROM closed_cases AS case   LEFT JOIN (select c.*,                      (select min(timestamp)                      from classifications c1                       where c1.timestamp &gt; c.timestamp) timeend              from classifications c) AS class    ON case.timestamp &gt;= class.timestamp and       (case.timestamp &lt; class.timeend or class.timeend IS NULL)   WHERE case.timestamp BETWEEN $1 AND $2; 

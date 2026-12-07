@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_delete_multiple_rows_in_sql__?
+DELETE FROM employees WHERE last_name = 'Johnson' AND employee_id &gt;= 80;
+DELETE projects, images  FROM projects, images  WHERE projects.p_id = ?  AND projects.p_id = images.p_id; 
+// in order to do such use between keyword  delete from students where id between 6 and 10

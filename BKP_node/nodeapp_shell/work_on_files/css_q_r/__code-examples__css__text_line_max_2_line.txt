@@ -1,0 +1,2 @@
+__code-examples__css__text_line_max_2_line__?
+div {   width: 200px; }  p {   display: block; /* Fallback for non-webkit */   display: -webkit-box;   height: 2.6em; /* Fallback for non-webkit, line-height * 2 */   line-height: 1.3em;   -webkit-line-clamp: 2; /* if you change this, make sure to change the fallback line-height and height */   -webkit-box-orient: vertical;   overflow: hidden;   text-overflow: ellipsis; }  &lt;div&gt;   &lt;p&gt;     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore   &lt;/p&gt; &lt;div&gt;

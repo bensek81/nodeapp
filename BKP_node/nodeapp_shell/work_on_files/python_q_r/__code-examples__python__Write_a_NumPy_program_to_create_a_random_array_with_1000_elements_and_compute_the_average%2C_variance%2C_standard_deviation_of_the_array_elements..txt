@@ -1,0 +1,2 @@
+__code-examples__python__Write_a_NumPy_program_to_create_a_random_array_with_1000_elements_and_compute_the_average%2C_variance%2C_standard_deviation_of_the_array_elements.__?
+import numpy as np x = np.random.randn(1000) print(&quot;Average of the array elements:&quot;) mean = x.mean() print(mean) print(&quot;Standard deviation of the array elements:&quot;) std = x.std() print(std) print(&quot;Variance of the array elements:&quot;) var = x.var() print(var)

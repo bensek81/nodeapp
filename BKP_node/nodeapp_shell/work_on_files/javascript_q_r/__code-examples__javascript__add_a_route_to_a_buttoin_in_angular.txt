@@ -1,0 +1,2 @@
+__code-examples__javascript__add_a_route_to_a_buttoin_in_angular__?
+&lt;button type=&quot;button&quot; class=&quot;btn btn-primary-outline pull-right&quot; (click)=&quot;btnClick();&quot;&gt;&lt;i class=&quot;fa fa-plus&quot;&gt;&lt;/i&gt; Add&lt;/button&gt;      // myComponent.component.ts file  import { Router } from '@angular/router';  constructor(private router: Router) {  } // myComponent.component.thml btnClick= function () {         this.router.navigateByUrl('/user'); }; 

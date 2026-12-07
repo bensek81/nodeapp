@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_from_js__?
+$(document).ready(function() {
+  $('a').click(function(event) {
+    event.preventDefault();
+    $(this).hide("slow");
+  });
+});__code-examples__javascript__frameworks__jquery__jquery_from_js__?
+<script src="jquery-1.6.1.js"></script>
+<script src="my_jquery.js"></script>__code-examples__javascript__frameworks__jquery__jquery_from_js__?
+$(document).ready(function() {
+  $('a').click(function(event) {
+    event.preventDefault();
+    $(this).hide("slow");
+  });
+});__code-examples__javascript__frameworks__jquery__jquery_from_js__?
+<script src="jquery-1.6.1.js"></script>
+<script src="my_jquery.js"></script>

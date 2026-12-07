@@ -1,0 +1,2 @@
+__code-examples__javascript__number_pyramid_in_javascript__?
+// Display pyramid of number using JavaScript var totalNumberOfRows = 5; var output = &quot;&quot;; for (var i = 1; i &lt;= totalNumberOfRows; i++) {    for (var j = 1; j &lt;= i; j++) {       output += j + &quot; &quot;;    }    console.log(output);    output = &quot;&quot;; }

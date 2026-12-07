@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+if ($( "#foo" ).hasClass('className')) {
+	$( "#foo" ).removeClass( 'className');
+} else {
+  $( "#foo" ).addClass( 'className');
+}__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+if ($(".mydivclass").length){
+    // Do something if class exists
+} else {
+    // Do something if class does not exist
+}__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+$("#EL_ID").hasClass("CLASS_NAME");__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+if ($(".mydivclass")[0]){
+    // Do something if class exists
+} else {
+    // Do something if class does not exist
+}__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+$( "#mydiv" ).hasClass( "foo" )
+__code-examples__javascript__frameworks__jquery__if_element_has_class_jquery__?
+if ($(".mydivclass")[0]){
+    // Do something if class exists
+} else {
+    // Do something if class does not exist
+}

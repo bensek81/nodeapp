@@ -1,0 +1,3 @@
+__code-examples__php__php_constant_array__?
+&lt;?php define(&quot;vehicles&quot;, [   &quot;car&quot;,   &quot;bike&quot;,   &quot;jcb&quot; ]); echo vehicles[0];		//car ?&gt;
+&lt;?php     const ANIMALS = array('dog', 'cat', 'ant');     define('ANIMALS', array('dog', 'cat', 'ant')); ?&gt;

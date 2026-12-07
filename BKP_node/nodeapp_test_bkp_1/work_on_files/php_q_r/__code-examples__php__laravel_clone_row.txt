@@ -1,0 +1,2 @@
+__code-examples__php__laravel_clone_row__?
+$data = Model::find(1); $new_data = $data-&gt;replicate(); $new_data-&gt;created_at = now(); $new_data-&gt;save();

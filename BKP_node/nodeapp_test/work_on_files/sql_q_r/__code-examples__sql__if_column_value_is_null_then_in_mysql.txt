@@ -1,0 +1,2 @@
+__code-examples__sql__if_column_value_is_null_then_in_mysql__?
+ SELECT      contactname, IFNULL(bizphone, homephone) phone FROM     contacts;

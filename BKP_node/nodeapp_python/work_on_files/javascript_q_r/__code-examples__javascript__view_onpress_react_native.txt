@@ -1,0 +1,3 @@
+__code-examples__javascript__view_onpress_react_native__?
+// View does not support on press event, instead, use touchable components // that support this prop // Example: &lt;TouchableOpacity onPress={onPressFunction}&gt; 	&lt;&gt; 		// Elements with onpress event 	&lt;/&gt; &lt;/TouchableOpacity&gt;
+&lt;TouchableOpacity style={{backgroundColor: &quot;red&quot;, padding: 20}} onPress={()=&gt; {     console.log('does not work');     }   }&gt;   &lt;Text&gt;X&lt;/Text&gt; &lt;/TouchableOpacity&gt; 

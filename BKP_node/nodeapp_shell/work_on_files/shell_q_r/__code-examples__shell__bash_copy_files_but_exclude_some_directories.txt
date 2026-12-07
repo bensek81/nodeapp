@@ -1,0 +1,2 @@
+__code-examples__shell__bash_copy_files_but_exclude_some_directories__?
+# Basic syntax: rsync -a /directory/to/copy --exclude=directory_to_ignore  # Note, the directory_to_ignore can be anywhere within the  #	/directory/to/copy # Note, to add additional directories to ignore, add more --exclude #	statements

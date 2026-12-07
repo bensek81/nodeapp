@@ -1,0 +1,3 @@
+__code-examples__shell__debian_kill_open_port__?
+kill -9 $(sudo lsof -t -i:8080) 
+fuser -k 3000/tcp 	//will kill that process.

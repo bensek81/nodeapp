@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_add_css_based_on_route_react__?
+// do something when clicking on route 
+
+function handler() {
+  // do something;
+}
+
+<Route path='/' component={App}>
+  <Route path="foo" component={Foo} onEnter={handler}/>
+  <Route path="life" component={Life} onEnter={handler}/>
+</Route>

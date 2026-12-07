@@ -1,0 +1,2 @@
+__code-examples__php__wpdb-%3Eprepare__?
+$table_name='myTable'; &nbsp; $myID=12; &nbsp; $wpdb-&gt;query($wpdb-&gt;prepare(&quot;UPDATE `$table_name` SET `your_column_1` = 1 WHERE `$table_name`.`your_column_id` = %d&quot;, $myID)); 

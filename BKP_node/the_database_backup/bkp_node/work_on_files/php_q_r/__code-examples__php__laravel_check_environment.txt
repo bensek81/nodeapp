@@ -1,0 +1,5 @@
+__code-examples__php__laravel_check_environment__?
+if (App::environment('local')) {     // The environment is local }  if (App::environment(['local', 'staging'])) {     // The environment is either local OR staging... }  // or using the 'app' helper if (app()-&gt;environment('local')) {     // The environment is local }  if (app()-&gt;environment(['local', 'staging'])) {     // The environment is either local OR staging... }  // using config if(config('app.env' == 'local')){ 	// The environment is local }  if(in_array(config('app.env'), ['local', 'staging'])){ 	// The environment is either local OR staging... }
+dd(env('APP_NAME'));
+if (\Illuminate\Support\Facades\App::environment('production')) {     // The environment is production }
+if (App::environment('local')) {     // The environment is local }  if (App::environment(['local', 'staging'])) {     // The environment is either local OR staging... }

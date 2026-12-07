@@ -1,0 +1,2 @@
+__code-examples__java__how_to_call_a_void_method_with_parameters_in_java__?
+public class methods{   public static void main(String[] args){     printSum(5, 15); // Print 20   }   public static void printSum(int a, int b){     System.out.println(a + b);   }   // Our method should be outside the main methods bounds   // Call your function inside the main method. }

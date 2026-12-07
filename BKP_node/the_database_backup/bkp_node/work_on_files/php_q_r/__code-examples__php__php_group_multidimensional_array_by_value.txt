@@ -1,0 +1,2 @@
+__code-examples__php__php_group_multidimensional_array_by_value__?
+function arraySort($input,$sortkey){   foreach ($input as $key=&gt;$val) $output[$val[$sortkey]][]=$val;   return $output; }

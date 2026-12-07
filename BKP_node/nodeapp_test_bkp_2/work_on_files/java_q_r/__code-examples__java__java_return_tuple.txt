@@ -1,0 +1,2 @@
+__code-examples__java__java_return_tuple__?
+public Map.Entry&lt;String,String&gt; getSomeTuple(){ 	return Map.entry&lt;&gt;(&quot;Hello&quot;,&quot;World&quot;); } public Map.Entry&lt;String,String&gt; getSomeTupleJava8(){   	return new AbstractMap.SimpleEntry&lt;&gt;(&quot;Hello&quot;,&quot;World&quot;); }

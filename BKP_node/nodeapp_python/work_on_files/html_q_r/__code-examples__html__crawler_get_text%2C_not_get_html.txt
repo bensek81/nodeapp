@@ -1,0 +1,2 @@
+__code-examples__html__crawler_get_text%2C_not_get_html__?
+	$node-&gt;filter('span[class=&quot;final-price&quot;]')-&gt;each(function ($n) {   $html = $n-&gt;html();    $html = explode(&quot;&lt;span&quot;, $html);       // &lt;span&gt;      //		11 USD     // 		&lt;span&gt; -37% &lt;/span&gt;     // &lt;/span&gt;     pr (trim($html[0]));	// just get 11 USD only   });

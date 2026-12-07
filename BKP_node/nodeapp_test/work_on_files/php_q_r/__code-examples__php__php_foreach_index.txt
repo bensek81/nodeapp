@@ -1,0 +1,5 @@
+__code-examples__php__php_foreach_index__?
+$index = 0; foreach($data as $key=&gt;$val) {     // Use $key as an index, or...      // ... manage the index this way..     echo &quot;Index is $index\n&quot;;     $index++; }
+foreach($array as $key=&gt;$value) {     // do stuff } 
+Blog::whereYear('created_at', 2017)-&gt;get(); 
+$array = array('a', 'b', 'c'); foreach ($array as $letter=&gt;$index) {    echo $letter; //Here $letter content is the actual index   echo $array[$letter]; // echoes the array value  }//foreach  

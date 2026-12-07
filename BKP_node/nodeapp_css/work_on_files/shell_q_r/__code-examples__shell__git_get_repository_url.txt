@@ -1,0 +1,6 @@
+__code-examples__shell__git_get_repository_url__?
+ git config --get remote.origin.url
+git config --get remote.origin.url
+git remote show origin 
+without network git config --get remote.origin.url  with network (detailed) git remote show origin
+git remote -v git config --get remote.origin.url git remote show origin git config --get remote.origin.url

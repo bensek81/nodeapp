@@ -1,0 +1,4 @@
+__code-examples__shell__remove_nginx_from_ubuntu__?
+sudo apt-get remove nginx nginx-common or sudo apt-get purge nginx nginx-common  sudo apt-get autoremove
+sudo apt-get purge nginx nginx-common 
+sudo apt-get remove nginx* --purge

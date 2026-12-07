@@ -1,0 +1,3 @@
+__code-examples__css__ssh%3A_connect_to_host_165.22.132.219_port_22%3A_Connection_refused__?
+# First Check whats your ssh Port # in Server.  $ grep -i port /etc/ssh/sshd_config #Port 22 #GatewayPorts no  ssh root@ipaddress -p port-Number  ssh root@00.00.00.11 -p 2020
+Your ISP may block connections to port 22 (nothing you or your router can do about it). Just set SSHd to run on a different port, e.g. 2222.  In /etc/ssh/sshd_config, change Port 22 to Port 2222 and then sudo service ssh restart. Port forward 2222 (or whatever), and try again.

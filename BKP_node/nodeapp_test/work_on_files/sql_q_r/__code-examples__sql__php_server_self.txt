@@ -1,0 +1,3 @@
+__code-examples__sql__php_server_self__?
+&lt;form action=&quot;&lt;?php echo $_SERVER['PHP_SELF']; ?&gt;&quot;&gt;  //there is no reason to use this to submit form data to the same page &lt;form action=&quot;&quot;&gt;  //will do the same thing
+CREATE DATABASE databasename;

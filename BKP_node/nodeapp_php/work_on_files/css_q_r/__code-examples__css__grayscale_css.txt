@@ -1,0 +1,6 @@
+__code-examples__css__grayscale_css__?
+.custom-2 {   filter:  brightness(0) invert(1); }
+.image { filter: invert(1);  }
+ -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */   filter: grayscale(100%);
+  filter: grayscale(100%); 
+  filter: blur(8px);   -webkit-filter: blur(8px);

@@ -1,0 +1,2 @@
+__code-examples__python__python_test_if_number_in_string__?
+&gt;&gt;&gt; def hasNumbers(inputString): ...     return any(char.isdigit() for char in inputString) ...  &gt;&gt;&gt; hasNumbers(&quot;I own 1 dog&quot;) True &gt;&gt;&gt; hasNumbers(&quot;I own no dog&quot;) False

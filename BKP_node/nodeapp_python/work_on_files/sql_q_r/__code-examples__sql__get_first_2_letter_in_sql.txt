@@ -1,0 +1,2 @@
+__code-examples__sql__get_first_2_letter_in_sql__?
+SELECT FIRST_NAME ,  SUBSTR(FIRST_NAME, 1 , 3 ) , LENGTH(FIRST_NAME) FROM EMPLOYEES ; 

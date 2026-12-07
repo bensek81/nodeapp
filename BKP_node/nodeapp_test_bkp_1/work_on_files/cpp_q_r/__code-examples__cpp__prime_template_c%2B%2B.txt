@@ -1,0 +1,2 @@
+__code-examples__cpp__prime_template_c%2B%2B__?
+template&lt;class T&gt; bool isPrime(T n)  { 	T i; 	if(i &lt; 2) return false; 	for(i = 2; i * i &lt;= n; i++) {     	if(n % i == 0) return false;     return true; }

@@ -1,0 +1,3 @@
+__code-examples__java__swap_two_variables_without_temporary_java__?
+import java.*;     class noTemp {         public static void main(String a[])      {          int x = 10;          int y = 5;          x = x + y;          y = x - y;          x = x - y;          System.out.println(&quot;After swaping:&quot;                            + &quot; x = &quot; + x + &quot;, y = &quot; + y);      }  } 
+import java.*;     class noTemp {         public static void main(String a[])      {          int x = 10;          int y = 5;          x = x + y;          y = x - y;          x = x - y;          System.out.println(x , y);      }  } 

@@ -1,0 +1,5 @@
+__code-examples__python__how_to_know_if_a_input_is_a_interger_in_python__?
+whatever = input(&quot;Pick an integer &gt; &quot;)     try:         whatever_as_an_integer = int(whatever)         print(&quot;That was an integer.&quot;)      except ValueError:         print(&quot;That is not an integer.&quot;)
+inp = input('somrthing: ')  if inp.isnumeric():     print('THat was a integer.') else:     print('That was not a integer.')
+whatever = input(&quot;Pick an integer &gt; &quot;) try: 	whatever_as_an_integer = int(whatever)    	print(&quot;That was an integer.&quot;)  except ValueError:     print(&quot;That is not an integer.&quot;)
+def check_user_input(input):     try:         # Convert it into integer         val = int(input)         print(&quot;Input is an integer number. Number = &quot;, val)     except ValueError:         try:             # Convert it into float             val = float(input)             print(&quot;Input is a float  number. Number = &quot;, val)         except ValueError:             print(&quot;No.. input is not a number. It's a string&quot;)

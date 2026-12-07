@@ -1,0 +1,5 @@
+__code-examples__shell__remove_unused_images_docker_manually__?
+$ docker rmi $(docker images -q -f dangling=true)
+docker image prune
+docker system prune
+docker image rm [OPTIONS] IMAGE_ID [IMAGE_ID...] #[OPTIONS] --force , -f		Force removal of the image --no-prune		Do not delete untagged parents

@@ -1,0 +1,2 @@
+__code-examples__python__cannot_import_name_%27imputer%27__?
+from sklearn.impute import SimpleImputer  imputer = SimpleImputer(missing_values=np.nan, strategy='mean') 

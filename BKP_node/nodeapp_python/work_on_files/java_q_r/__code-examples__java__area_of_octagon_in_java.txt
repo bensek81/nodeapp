@@ -1,0 +1,2 @@
+__code-examples__java__area_of_octagon_in_java__?
+import java.util.Scanner; public class AreaOfOctagon {    public static void main(String[] args)    {       Scanner sc = new Scanner(System.in);       System.out.println(&quot;Please enter length of side of octagon: &quot;);       int side = sc.nextInt();       float area = (float) (2 * (1 + Math.sqrt(2)) * side * side);       System.out.println(&quot;Area of octagon is: &quot; + area);       sc.close();    } }

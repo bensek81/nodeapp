@@ -1,0 +1,4 @@
+__code-examples__php__php_decode_json_file__?
+$personJSON = '{&quot;name&quot;:&quot;Johny Carson&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // Johny Carson
+$json = json_decode(file_get_contents('/path/to/your/file.json'));
+&lt;?php  $json = '{&quot;firstName&quot;:&quot;Peter&quot;,&quot;lastName:&quot;:&quot;Silva&quot;,&quot;age&quot;:23}';  $personInfo = json_decode(json);  echo $personInfo-&gt;age;  ?&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__jquery__jquery_change_the_label_of_a_value_in_select__?
+$("#FIELDID").find("option:contains(\"OptionLabel\")").text('NewLabel');

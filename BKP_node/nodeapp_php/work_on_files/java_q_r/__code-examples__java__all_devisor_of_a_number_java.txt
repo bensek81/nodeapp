@@ -1,0 +1,2 @@
+__code-examples__java__all_devisor_of_a_number_java__?
+public static ArrayList&lt;Integer&gt; getDivisors(int n){         ArrayList&lt;Integer&gt; divisors = new ArrayList&lt;&gt;();         //without 1 or n         for (int i = 2; i * i &lt;= n; ++i)             if (n % i == 0) {                 divisors.add(i);                 if (i != n / i) divisors.add(n / i);             }         return divisors;     }

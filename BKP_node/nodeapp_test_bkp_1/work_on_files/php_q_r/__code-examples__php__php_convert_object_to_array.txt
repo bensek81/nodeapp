@@ -1,0 +1,7 @@
+__code-examples__php__php_convert_object_to_array__?
+//This works best $array = json_decode(json_encode($object), true);
+//It is verry  easy : just cast object to array $array =  (array)$object;
+$array = (array) $yourObject;
+$person = new stdClass(); $person-&gt;firstName = &quot;Taylor&quot;; $person-&gt;age = 32;  //Convert Single-Dimention Object to array $personArray = (array) $person;  //Convert Multi-Dimentional Object to Array $personArray = objectToArray($person); function objectToArray ($object) {     if(!is_object($object) &amp;&amp; !is_array($object)){     	return $object;     }     return array_map('objectToArray', (array) $object); }
+&lt;?php  class sample {             /* Member variables */     var $var1;      var $var2;             function __construct( $par1, $par2 )       {          $this-&gt;var1 = $par1;          $this-&gt;var2 = $par2;      }  }     // Creating the object  $myObj = new sample(1000, &quot;second&quot;);  echo &quot;Before conversion: \n&quot;;  var_dump($myObj);     // Converting object to associative array  $myArray = json_decode(json_encode($myObj), true);  echo &quot;After conversion: \n&quot;;  var_dump($myArray);  ?&gt;     Output: Before conversion:  object(sample)#1 (2) {   [&quot;var1&quot;]=&gt;   int(1000)   [&quot;var2&quot;]=&gt;   string(6) &quot;second&quot; }  After conversion:  array(2) {   [&quot;var1&quot;]=&gt;   int(1000)   [&quot;var2&quot;]=&gt;   string(6) &quot;second&quot; }
+array_values(get_object_vars($object));

@@ -1,0 +1,2 @@
+__code-examples__shell__Call_to_undefined_function_factory%28%29_in_Psy_Shell_code_on_line_1__?
+In Laravel 8, the factory helper is no longer available. Your Thread model  class should use `HasFactory` trait, then you can use your factory like this:  Thread::factory()-&gt;count(50)-&gt;create();  For more : https://laravel.com/docs/8.x/database-testing#creating-models

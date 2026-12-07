@@ -1,0 +1,4 @@
+__code-examples__python__print_bold_python__?
+print('\033[1m' + 'Text' + '\033[0m')
+from simple_colors import * print(green('hello', 'bold'))
+from __future__ import unicode_literals, print_function from prompt_toolkit import print_formatted_text, HTML  print_formatted_text(HTML('&lt;b&gt;This is bold&lt;/b&gt;')) print_formatted_text(HTML('&lt;i&gt;This is italic&lt;/i&gt;')) print_formatted_text(HTML('&lt;u&gt;This is underlined&lt;/u&gt;')) 

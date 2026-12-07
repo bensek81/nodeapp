@@ -1,0 +1,2 @@
+__code-examples__javascript__vue_js_select_option_disabled_false__?
+&lt;option v-for=&quot;option in options&quot;          :disabled=&quot;!option.id&quot;         v-bind:value=&quot;option.id&quot;&gt;     {{ option.name }} &lt;/option&gt; 

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__add_on_click_to_div_using_jquery__?
+$(document).ready( function() {
+
+  $("#viewclick").click( function() {
+    // this will fire when you click view
+  });
+  $("#editclick").click( function() {
+    // this will fire when you click edit
+    // hide the view button here and upon submit, show it again
+    // like $("#viewclick").hide() or $("#viewclick").fadeOut()
+  });
+
+});

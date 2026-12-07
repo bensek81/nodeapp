@@ -1,0 +1,2 @@
+__code-examples__sql__get_record_which_is_available_in_one_table_but_not_in_another_mysql__?
+SELECT  * FROM    Call WHERE   phone_number NOT IN (SELECT phone_number FROM Phone_book)

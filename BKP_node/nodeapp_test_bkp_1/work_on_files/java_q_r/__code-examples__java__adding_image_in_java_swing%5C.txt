@@ -1,0 +1,3 @@
+__code-examples__java__adding_image_in_java_swing%5C__?
+BufferedImage myPicture = ImageIO.read(new File(&quot;path-to-file&quot;)); JLabel picLabel = new JLabel(new ImageIcon(myPicture)); add(picLabel);
+import java.awt.*;   import javax.swing.JFrame;      public class MyCanvas extends Canvas{              public void paint(Graphics g) {              Toolkit t=Toolkit.getDefaultToolkit();           Image i=t.getImage(&quot;p3.gif&quot;);           g.drawImage(i, 120,100,this);                  }           public static void main(String[] args) {           MyCanvas m=new MyCanvas();           JFrame f=new JFrame();           f.add(m);           f.setSize(400,400);           f.setVisible(true);       }      } 

@@ -1,0 +1,5 @@
+__code-examples__sql__postgresql_grant_owner_to_user__?
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA schema_name TO username; 
+GRANT ALL PRIVILEGES ON dbname TO username;
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA schema_name TO username; 
+ALTER DATABASE name OWNER TO new_owner;

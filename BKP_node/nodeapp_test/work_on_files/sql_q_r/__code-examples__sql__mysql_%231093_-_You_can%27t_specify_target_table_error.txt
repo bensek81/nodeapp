@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_%231093_-_You_can%27t_specify_target_table_error__?
+DELETE FROM story_category WHERE category_id NOT IN (     SELECT cid FROM (         SELECT DISTINCT category.id AS cid FROM category          INNER JOIN story_category ON category_id=category.id     ) AS c )

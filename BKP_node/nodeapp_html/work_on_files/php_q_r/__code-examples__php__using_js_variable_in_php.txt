@@ -1,0 +1,5 @@
+__code-examples__php__using_js_variable_in_php__?
+&lt;script type=&quot;text/javascript&quot;&gt; var abc= 'this is text'; &lt;?php $abc = &quot;&lt;script&gt;document.write(abc)&lt;/script&gt;&quot;?&gt;    &lt;/script&gt; &lt;?php echo $abc;?&gt;
+&lt;script type=&quot;text/javascript&quot;&gt;    var php_var = &quot;&lt;?php echo $php_var; ?&gt;&quot;; &lt;/script&gt;
+&lt;script&gt;    var res = &quot;success&quot;; &lt;/script&gt; &lt;?php    echo &quot;&lt;script&gt;document.writeln(res);&lt;/script&gt;&quot;; ?&gt;
+&lt;script&gt; var p1 = &quot;success&quot;; &lt;/script&gt;  &lt;?php echo &quot;&lt;script&gt;document.writeln(p1);&lt;/script&gt;&quot;; ?&gt;

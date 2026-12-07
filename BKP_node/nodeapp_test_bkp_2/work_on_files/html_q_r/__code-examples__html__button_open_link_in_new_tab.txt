@@ -1,0 +1,5 @@
+__code-examples__html__button_open_link_in_new_tab__?
+&lt;!DOCTYPE html&gt; ## Code by Scratchy (Twitter @S_cratchy) &lt;html&gt; &lt;body&gt;  &lt;a href=&quot;https://www.Google.com&quot; target=&quot;_blank&quot;&gt;Gooooooooogle!&lt;/a&gt;   &lt;/body&gt; &lt;/html&gt;
+ &lt;button class=&quot;btn btn-success&quot; onclick=&quot; window.open('http://google.com','_blank')&quot;&gt; Google&lt;/button&gt; 
+&lt;a href=&quot;https://insert.url&quot; target=&quot;_blank&quot;&gt;The Website Linked&lt;/a&gt;
+&lt;!-- add target=&quot;_blank&quot; to open new tab when link is clicked [in HTML]--&gt; &lt;a href=&quot;YourLink&quot; target=&quot;_blank&quot;&gt;YourText&lt;/a&gt;

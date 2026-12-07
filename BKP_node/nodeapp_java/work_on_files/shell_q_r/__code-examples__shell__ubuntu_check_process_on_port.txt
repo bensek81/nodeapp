@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_check_process_on_port__?
+sudo lsof -i:22
+sudo lsof -i:8080
+lsof -i -P -n

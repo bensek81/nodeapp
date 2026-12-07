@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_pivot__?
+SELECT          -- Total invoices per gender   sums.F AS &quot;Women&quot;, sums.M AS &quot;Men&quot;, sums.M + sums.F AS &quot;Total&quot; FROM (   SELECT     SUM( IF(gender='M', invoice, 0) ) As 'M',     SUM( IF(gender='F', invoice, 0) ) As 'F'   FROM sales ) AS sums; -- Table Sales: CREATE TABLE sales (     gender VARCHAR(1),      -- 'F' or 'M'     invoice NUMBER );

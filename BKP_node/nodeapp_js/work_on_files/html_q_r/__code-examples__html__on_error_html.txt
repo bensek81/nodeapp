@@ -1,0 +1,4 @@
+__code-examples__html__on_error_html__?
+&lt;img src=&quot;imagenotfound.gif&quot; alt=&quot;Image not found&quot; onerror=&quot;this.onerror=null;this.src='imagefound.gif';&quot; /&gt;
+&lt;img src=&quot;logo1.jpg&quot; onerror=&quot;this.src='error.jpg';&quot; class=&quot;posting-logo-img&quot;&gt;
+ &lt;!-- Web.Config Configuration File --&gt;  &lt;configuration&gt;     &lt;system.web&gt;         &lt;customErrors mode=&quot;On&quot;/&gt;     &lt;/system.web&gt; &lt;/configuration&gt;

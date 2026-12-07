@@ -1,0 +1,4 @@
+__code-examples__css__responsive_css_grid__?
+@supports (display: grid) {   main {      max-width: 10000px;     margin: 0;   }   .grid-container {     display: grid;     grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));     grid-gap: 1rem;   } }
+@media (min-width: 700px) {   .user-profile {     display: flex;     ...   } } 
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));

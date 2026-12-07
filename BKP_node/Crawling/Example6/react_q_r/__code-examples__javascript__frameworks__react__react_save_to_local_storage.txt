@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__react_save_to_local_storage__?
+localStorage.setItem('myCat', 'Tom');
+
+var cat = localStorage.getItem('myCat');
+
+localStorage.removeItem('myCat');
+
+// Clear all items
+localStorage.clear();
+__code-examples__javascript__frameworks__react__react_save_to_local_storage__?
+Local Storage is key-value storage where key is string and value is string also.
+
+You must stringify your data, you can do this
+
+localStorage.setItem('user', JSON.stringify(user));
+
+
+And get it like
+
+const user = JSON.parse(localStorage.getItem('user'));
+__code-examples__javascript__frameworks__react__react_save_to_local_storage__?
+// setter
+localStorage.setItem('myData', data);
+// getter
+localStorage.getItem('myData');
+// remove
+localStorage.removeItem('myData');
+// remove all
+localStorage.clear();__code-examples__javascript__frameworks__react__react_save_to_local_storage__?
+handleFormSubmit = () => {
+  const { user, rememberMe } = this.state;
+  localStorage.setItem('rememberMe', rememberMe);
+  localStorage.setItem('user', rememberMe ? user : '');
+};__code-examples__javascript__frameworks__react__react_save_to_local_storage__?
+var cat = localStorage.getItem('myCat');

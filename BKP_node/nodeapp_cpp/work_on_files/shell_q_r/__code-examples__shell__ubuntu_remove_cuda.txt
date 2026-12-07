@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_remove_cuda__?
+sudo apt-get purge nvidia* sudo apt-get autoremove sudo apt-get autoclean sudo rm -rf /usr/local/cuda*

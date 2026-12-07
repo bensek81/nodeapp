@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_vector_quick_search__?
+for ( auto iter = serverList.begin();         iter != serverList.end();         ++ iter ) {     if ( std::search( iter-&gt;begin(), iter-&gt;end(),                       index.begin(), index.end() ) != iter-&gt;end() ) {         indexResult.push_back( iter - serverList.begin() );     } }

@@ -1,0 +1,7 @@
+__code-examples__python__python_get_directory_path_of_script__?
+import os os.path.abspath(os.getcwd())
+import os  # To get absolute path to current script absolutePath = os.path.realpath(__file__) print(absoultePath) # c:\File\Path\to\Current\Script.py  # To get absolute path excluding file name directory = (&quot;//&quot;.join(os.path.realpath(__file__).split('//')[:-1])) print(directory) 	# c:\File\Path\to\Current	  split('\\') for windows
+import os print(os.path.abspath('')) 
+#Python 3  #For the directory of the script being run:  import pathlib pathlib.Path(__file__).parent.resolve()  #For the current working directory:  import pathlib pathlib.Path().resolve()  #Python 2 and 3  #For the directory of the script being run:  import os os.path.dirname(os.path.abspath(__file__))  #If you mean the current working directory:  import os os.path.abspath(os.getcwd())
+import os os.path.abspath(__file__) # Directory of current python script #Output will look something like: C:\Users\UserName\Desktop\py-script.py
+from os import getcwd # only import &quot;getcwd&quot; from os  getcwd() # Get the current working directory

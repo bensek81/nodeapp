@@ -1,0 +1,2 @@
+__code-examples__python__how_to_check_if_how_much_time_is_your_code_taking_to_run_in_python__?
+def program_time_checker():     start_time = time.time()     print(&quot;Grepper&quot;)     num = 90     print(num)     end_time = time.time()     return end_time-start_time #call the function to get the time taken by your program to run print(program_time_checker())

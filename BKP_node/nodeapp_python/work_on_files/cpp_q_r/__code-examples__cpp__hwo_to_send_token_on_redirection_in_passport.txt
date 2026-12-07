@@ -1,0 +1,4 @@
+__code-examples__cpp__hwo_to_send_token_on_redirection_in_passport__?
+res.set('x-token', token); res.redirect(...); 
+res.cookie('token', token, ...); res.redirect(...); 
+res.redirect(`/some/url?token=${token}`); 

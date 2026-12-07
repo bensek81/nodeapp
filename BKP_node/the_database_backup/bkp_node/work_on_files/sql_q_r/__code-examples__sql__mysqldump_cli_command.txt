@@ -1,0 +1,4 @@
+__code-examples__sql__mysqldump_cli_command__?
+mysqldump -u username -p dbname &gt; filename.sql
+# Syntax mysqldump -u [username] -p [database-to-dump] &gt; [database-to-receive]  # Pipe it! Exporting DB from external host mysqldump -u [username] -P [port] -h [host] [database-to-dump] | mysql -u root -h 127.0.0.1 [database-to-receive]  # Export specific tables by typing the name after the targeted DB mysqldump -u [username] -P [port] -h [host] [database-to-dump] [tabl1] [table2] [table3] | mysql -u root -h 127.0.0.1 [database-to-receive]
+Press CTRL+C to copy shell&gt; mysqldump --databases db1 db2 db3 &gt; dump.sql

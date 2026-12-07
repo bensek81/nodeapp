@@ -1,0 +1,2 @@
+__code-examples__java__read_input_from_terminal_java__?
+// create scanner that reads the terminal / user Scanner scanner = new Scanner(System.in);  //Get next line of input from terminal String nameSurname = scanner.nextLine();  //Get next symbol of input from terminal String gender = scanner.next();  //Save input from terminal int age = scanner.nextInt(); double height = scanner.nextDouble();  //remember try catch

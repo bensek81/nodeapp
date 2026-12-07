@@ -1,0 +1,3 @@
+__code-examples__php__laravel_form_action_with_parameter__?
+&lt;form method=&quot;POST&quot; action=&quot;{{ route('welcome.login') }}&quot;&gt; &lt;/form&gt; 
+{!! Form::open([     'action'=&gt; 'PagesController@increment', 'method' =&gt; 'POST/GET',   'style' =&gt; 'display:inline' ]) !!}   //   {!!Form::close()!!}

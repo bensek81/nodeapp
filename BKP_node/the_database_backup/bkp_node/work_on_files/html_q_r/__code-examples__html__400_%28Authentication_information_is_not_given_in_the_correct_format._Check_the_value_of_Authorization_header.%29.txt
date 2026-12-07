@@ -1,0 +1,2 @@
+__code-examples__html__400_%28Authentication_information_is_not_given_in_the_correct_format._Check_the_value_of_Authorization_header.%29__?
+For people reaching this page and wondering why you get this error even though you are using a Shared Access Signature URL,  then you most likely are sending YOUR APP token to Azure. Make sure to NOT include the Authorization header in this case.

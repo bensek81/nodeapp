@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_the_div_value_in_jquery__?
+//for imput field given in HTML
+
+<input type="text" id="myid" class="myclass" >
+  
+// Using ID to find value
+  
+$("#myid").val();
+
+// Using Class to find value
+
+$(".myclass").val();
+ __code-examples__javascript__frameworks__jquery__how_to_get_the_div_value_in_jquery__?
+.text()

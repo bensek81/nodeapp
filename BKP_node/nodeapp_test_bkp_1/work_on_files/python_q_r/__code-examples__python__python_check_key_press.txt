@@ -1,0 +1,4 @@
+__code-examples__python__python_check_key_press__?
+import keyboard # if key 'a' is pressed  if keyboard.is_pressed('a'): 	print('a key has ben pressed')
+import keyboard  # using module keyboard while True:  # making a loop     try:  # used try so that if user pressed other than the given key error will not be shown         if keyboard.is_pressed('q'):  # if key 'q' is pressed              print('You Pressed A Key!')             break  # finishing the loop     except:         break  # if user pressed a key other than the given key the loop will break
+# pip3 install pynput  from pynput.keyboard import Key, Listener   def show(key):      pressed_key = str(key).replace(&quot;'&quot;, &quot;&quot;)     print(&quot; key: &quot;, pressed_key)      if key == Key.esc:         # Stop listener         return False   # Listener with Listener(on_press=show) as listener:     listener.join() 

@@ -1,0 +1,5 @@
+__code-examples__shell__git_files_changed_between_two_commits__?
+git diff --name-only SHA1 SHA2 
+git diff mybranch master -- myfile.cs 
+$ git diff HEAD^^ HEAD main.c $ # show diff between HEAD(current commit) and HEAD^^(two commits back) for main.c 
+git diff --name-only SHA1 SHA2

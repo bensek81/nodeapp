@@ -1,0 +1,2 @@
+__code-examples__css__regex_remove_css_comment__?
+\/\*.+?\*\/ use the above expression to remove /* CSS comments */  &lt;!--(.*?)--&gt; use the above expression to remove &lt;!-- HTML comment --&gt;  ((?:\/\*(?:[^*]|(?:\*+[^*\/]))*\*+\/)|(?:\/\/.*)) this one is a general expression to remove also //JS comment + /* CSS comment */ 

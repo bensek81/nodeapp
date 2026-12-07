@@ -1,0 +1,7 @@
+__code-examples__html__responsive_image_in_bootstrap__?
+&lt;img src=&quot;...&quot; class=&quot;img-responsive&quot;&gt;
+&lt;img class=&quot;img-fluid&quot; src=&quot;&quot; alt=&quot;&quot;&gt; //This will make your image responsive
+&lt;img src=&quot;fox.png&quot; class=&quot;img-fluid&quot; /&gt;
+In addition to our border-radius utilities, you can use  .img-thumbnail to give an image a rounded 1px border appearance.  &lt;img src=&quot;...&quot; alt=&quot;...&quot; class=&quot;img-thumbnail&quot;&gt;
+&lt;img src=&quot;...&quot; class=&quot;rounded mx-auto d-block&quot; alt=&quot;...&quot;&gt;
+&lt;!-- Circuler Image --&gt;  &lt;img src=&quot;cinqueterre.jpg&quot; class=&quot;img-circle&quot; alt=&quot;Cinque Terre&quot;&gt;    &lt;!-- Image With some border-raduis property  --&gt;  &lt;img src=&quot;cinqueterre.jpg&quot; class=&quot;img-rounded&quot; alt=&quot;Cinque Terre&quot;&gt;    &lt;!-- Image like thumbnail  --&gt;  &lt;img src=&quot;cinqueterre.jpg&quot; class=&quot;img-thumbnail&quot; alt=&quot;Cinque Terre&quot;&gt; 

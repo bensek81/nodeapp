@@ -1,0 +1,2 @@
+__code-examples__javascript__local_storage_javascript_object__?
+var person = { &quot;name&quot;: &quot;billy&quot;, &quot;age&quot;: 23};    localStorage.setItem('person', JSON.stringify(person)); //stringify object and store  var retrievedPerson = JSON.parse(localStorage.getItem('person')); //retrieve the object

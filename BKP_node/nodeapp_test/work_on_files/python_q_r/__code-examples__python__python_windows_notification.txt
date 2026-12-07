@@ -1,0 +1,3 @@
+__code-examples__python__python_windows_notification__?
+from win10toast import ToastNotifier toaster = ToastNotifier() toaster.show_toast(&quot;Sample Notification&quot;,&quot;Python is awesome!!!&quot;)
+# If win10toast is not installed on your machine open the command prompt and run # pip install win10toast # or # pip3 install win10toast from win10toast import ToastNotifier toaster = ToastNotifier() toaster.show_toast(&quot;Sample Notification&quot;,&quot;Python is awesome!!!&quot;)

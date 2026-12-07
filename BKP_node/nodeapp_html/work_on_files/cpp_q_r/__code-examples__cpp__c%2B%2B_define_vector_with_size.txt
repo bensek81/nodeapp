@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_define_vector_with_size__?
+vector&lt;vector&lt;int&gt;&gt; v(10, vector&lt;int&gt;(10));
+#include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myVector = { 666, 1337, 420 };      size_t size = myVector.size(); // 3      myVector.push_back(399); // Add 399 to the end of the vector      size = myVector.size(); // 4 }
+#include &lt;iostream&gt; #include &lt;vector&gt;  using namespace std;  int main(void) {    vector&lt;int&gt; v;     cout &lt;&lt; &quot;Initial vector size = &quot; &lt;&lt; v.size() &lt;&lt; endl;     v.resize(5, 10);    cout &lt;&lt; &quot;Vector size after resize = &quot; &lt;&lt; v.size() &lt;&lt; endl;     cout &lt;&lt; &quot;Vector contains following elements&quot; &lt;&lt; endl;    for (int i = 0; i &lt; v.size(); ++i)       cout &lt;&lt; v[i] &lt;&lt; endl;     return 0; }
+// create a vector with 20 integer elements std::vector&lt;int&gt; arr(20);  for(int x = 0; x &lt; 20; ++x)    arr[x] = x;
+#include &lt;vector&gt;  auto n = 20 // create a vector with n=20 integer elements std::vector&lt;int&gt; arr(n);
+vector&lt;Entry&gt; array(1000);//size of 1000 

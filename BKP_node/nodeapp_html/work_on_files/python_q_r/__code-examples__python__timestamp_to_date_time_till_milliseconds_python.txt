@@ -1,0 +1,2 @@
+__code-examples__python__timestamp_to_date_time_till_milliseconds_python__?
+from datetime import datetime  print datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S.%f')[:-3]  &gt;&gt;&gt;&gt; OUTPUT &gt;&gt;&gt;&gt; 2020-05-04 10:18:32.926

@@ -1,0 +1,4 @@
+__code-examples__python__plt_subplots_figsize__?
+f, axs = plt.subplots(2,2,figsize=(15,15))
+fig, ax = plt.subplots(10,4, figsize=(16,40))
+f, (a0, a1) = plt.subplots(1, 2, gridspec_kw={'width_ratios': [3, 1]})

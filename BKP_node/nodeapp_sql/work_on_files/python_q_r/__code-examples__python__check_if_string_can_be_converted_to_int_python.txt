@@ -1,0 +1,5 @@
+__code-examples__python__check_if_string_can_be_converted_to_int_python__?
+# CHECKING IF INT variable='3' try:     int(variable)     # this will execute if it is integer     print('You typed an int') except ValueError:   	# otherwise this will execute     print('You did not type an int')  # CHECKING IF FLOAT variable='3' try:     float(variable)     print('You typed a float') except ValueError:     print('You did not type a float')
+try:     float(element) except ValueError:     print &quot;Not a float&quot;
+if element.isdigit():   newelement = int(element)
+def isfloat(value):   try:     float(value)     return True   except ValueError:     return False

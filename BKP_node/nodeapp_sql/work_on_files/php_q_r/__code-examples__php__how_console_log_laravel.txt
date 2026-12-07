@@ -1,0 +1,3 @@
+__code-examples__php__how_console_log_laravel__?
+use Illuminate\Support\Facades\Log;  Log::info(&quot;the message for log&quot;);
+error_log('Some message here.');

@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__hidden_jquery__?
+// Checks CSS content for display:[none|block], ignores visibility:[true|false]
+$(element).is(":visible");
+
+// The same works with hidden
+$(element).is(":hidden");__code-examples__javascript__frameworks__jquery__hidden_jquery__?
+$('#yourid').attr('hidden', false);
+$('#yourid').attr('hidden', true);__code-examples__javascript__frameworks__jquery__hidden_jquery__?
+// Checks css for display:[none|block], ignores visibility:[true|false]
+$(element).is(":hidden"); 
+__code-examples__javascript__frameworks__jquery__hidden_jquery__?
+if (to_timing <= time) {
+            $('#cancel').hide();
+        }

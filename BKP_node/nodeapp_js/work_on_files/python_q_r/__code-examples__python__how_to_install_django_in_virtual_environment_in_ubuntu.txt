@@ -1,0 +1,6 @@
+__code-examples__python__how_to_install_django_in_virtual_environment_in_ubuntu__?
+pip install django 
+django-admin --version 
+python3.8 -m venv my_env 
+python manage.py migrate 
+django-admin startproject myDjangoProject . 

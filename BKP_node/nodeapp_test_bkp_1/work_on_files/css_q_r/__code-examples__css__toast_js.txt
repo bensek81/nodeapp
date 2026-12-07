@@ -1,0 +1,3 @@
+__code-examples__css__toast_js__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;https://cdn.jsdelivr.net/npm/toastify-js&quot;&gt;&lt;/script&gt;
+var toastTrigger = document.getElementById('liveToastBtn') var toastLiveExample = document.getElementById('liveToast') if (toastTrigger) {   toastTrigger.addEventListener('click', function () {     var toast = new bootstrap.Toast(toastLiveExample)      toast.show()   }) } 

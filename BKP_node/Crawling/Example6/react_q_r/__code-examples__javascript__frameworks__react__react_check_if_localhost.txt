@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__react_check_if_localhost__?
+if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" || window.location.hostname === "") {
+    alert("It's a local server!");
+}

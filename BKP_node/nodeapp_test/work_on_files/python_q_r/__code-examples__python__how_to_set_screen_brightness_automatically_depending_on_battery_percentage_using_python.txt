@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_screen_brightness_automatically_depending_on_battery_percentage_using_python__?
+import psutil import screen_brightness_control as screen while True:     battery =  psutil.sensors_battery()     if battery.power_plugged == True:         screen.set_brightness(50)     elif battery.percent &gt;= 30 and battery.power_plugged == False:         screen.set_brightness(0)

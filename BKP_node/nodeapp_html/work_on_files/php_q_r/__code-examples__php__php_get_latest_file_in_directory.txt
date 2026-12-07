@@ -1,0 +1,2 @@
+__code-examples__php__php_get_latest_file_in_directory__?
+$files = scandir('data', SCANDIR_SORT_DESCENDING); $newest_file = $files[0];

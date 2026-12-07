@@ -1,0 +1,2 @@
+__code-examples__cpp__sum_of_number__?
+// Find Sum of Digits of a Number using for Loop // ----codescracker.com----  #include&lt;iostream&gt; using namespace std; int main() {     int num, rem, sum;     cout&lt;&lt;&quot;Enter the Number: &quot;;     cin&gt;&gt;num;     for(sum=0; num&gt;0; num=num/10)     {         rem = num%10;         sum = sum+rem;     }     cout&lt;&lt;&quot;\nSum of Digits = &quot;&lt;&lt;sum;     cout&lt;&lt;endl;     return 0; }

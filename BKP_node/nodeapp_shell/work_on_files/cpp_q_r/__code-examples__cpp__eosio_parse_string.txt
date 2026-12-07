@@ -1,0 +1,2 @@
+__code-examples__cpp__eosio_parse_string__?
+  const size_t fb = str.find(&quot;,&quot;);   auto d1 = str.substr(0 , fb);   auto d2 = str.substr(fb + 1);

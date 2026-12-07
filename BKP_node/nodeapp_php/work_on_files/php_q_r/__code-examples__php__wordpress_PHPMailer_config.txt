@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_PHPMailer_config__?
+add_action( 'phpmailer_init', 'setup_phpmailer_init' ); function setup_phpmailer_init( $phpmailer ) {     $phpmailer-&gt;Host = 'HOSTNAME'; // for example, smtp.mailtrap.io     $phpmailer-&gt;Port = 587; // set the appropriate port: 465, 2525, etc.     $phpmailer-&gt;Username = 'YOURUSERNAME'; // your SMTP username     $phpmailer-&gt;Password = 'YOURPASSWORD'; // your SMTP password     $phpmailer-&gt;SMTPAuth = true;     $phpmailer-&gt;SMTPSecure = 'tls'; // preferable but optional     $phpmailer-&gt;IsSMTP();

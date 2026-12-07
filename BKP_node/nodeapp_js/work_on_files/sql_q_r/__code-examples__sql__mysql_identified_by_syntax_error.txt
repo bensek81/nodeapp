@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_identified_by_syntax_error__?
+# You don't use IDENTIFIED BY in GRANT queries, it's used in CREATE USER CREATE USER 'root'@'%' IDENTIFIED BY 'password'; GRANT ALL PRIVILEGES ON *.* TO 'root'@'%';

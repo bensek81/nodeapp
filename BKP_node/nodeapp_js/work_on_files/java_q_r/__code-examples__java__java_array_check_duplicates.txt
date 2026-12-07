@@ -1,0 +1,3 @@
+__code-examples__java__java_array_check_duplicates__?
+duplicates = false;  for(i = 0; i &lt; zipcodeList.length; i++) { 	for(j = i + 1; k &lt; zipcodeList.length; j++) {   		if(j != i &amp;&amp; zipcodeList[j] == zipcodeList[i]) {    	  		duplicates = true; 		} 	} }
+// Uses a set, which does not allow duplicates   for (String name : names)  {      if (set.add(name) == false)       {         // print name your duplicate element      } }

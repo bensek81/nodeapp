@@ -1,0 +1,7 @@
+__code-examples__css__Uncaught_TypeError%3A_%24_is_not_a_function__?
+&lt;script src=&quot;http://ajax.aspnetcdn.com/ajax/jquery.validate/1.9/jquery.validate.js&quot;&gt;&lt;/script&gt;
+There are quite lots of answer based on situation.  1) Try to replace '$' with &quot;jQuery&quot;  2) Check that code you are executed are always below the main jquery script.  &lt;script src=&quot;http://code.jquery.com/jquery-1.11.3.min.js&quot;&gt;&lt;/script&gt; &lt;script type=&quot;text/javascript&quot;&gt; jQuery(document).ready(function(){  }); &lt;/script&gt; 3) Pass $ into the function and add &quot;jQuery&quot; as a main function like below.  &lt;script type=&quot;text/javascript&quot;&gt; jQuery(document).ready(function($){  }); &lt;/script&gt;
+&lt;script src='jquery.js'&gt;&lt;/script&gt;     if (typeof $ == 'undefined') {    var $ = jQuery; } 
+(function( $ ) {   &quot;use strict&quot;;    $(function() {      //Your code here    });  }(jQuery)); 
+(function ($) {    $(document). }(jQuery)); 
+(function($){    $(document).ready(function(){       // write code here   });    // or also you can write jquery code like this    jQuery(document).ready(function(){       // write code here   });  })(jQuery); 

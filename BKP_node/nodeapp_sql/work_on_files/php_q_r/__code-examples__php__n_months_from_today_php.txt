@@ -1,0 +1,2 @@
+__code-examples__php__n_months_from_today_php__?
+$effectiveDate = date('Y-m-d', strtotime(&quot;+3 months&quot;, strtotime($effectiveDate)));

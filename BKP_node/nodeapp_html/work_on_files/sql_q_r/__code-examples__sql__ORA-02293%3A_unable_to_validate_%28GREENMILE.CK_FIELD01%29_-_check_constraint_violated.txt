@@ -1,0 +1,2 @@
+__code-examples__sql__ORA-02293%3A_unable_to_validate_%28GREENMILE.CK_FIELD01%29_-_check_constraint_violated__?
+ALTER TABLE suppliers ADD CONSTRAINT check_supplier_name   CHECK (supplier_name IN ('IBM', 'Microsoft', 'NVIDIA'));

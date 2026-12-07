@@ -1,0 +1,92 @@
+__code-examples__javascript__frameworks__react__react_router_dom_useparams__?
+import React from 'react'
+import ReactDOM from 'react-dom'
+import { useParams } from 'react-router-dom'
+
+function BlogPost() {
+  // We can call useParams() here to get the params,
+  // or in any child element as well!
+  let { slug } = useParams()
+  // ...
+}
+
+ReactDOM.render(
+  <Router>
+    <div>
+      <Switch>
+        {/* No weird props here, just use
+            regular `children` elements! */}
+        <Route path="/posts/:slug">
+          <BlogPost />
+        </Route>
+      </Switch>
+    </div>
+  </Router>,
+  document.getElementById('root')
+)__code-examples__javascript__frameworks__react__react_router_dom_useparams__?
+import { useLocation } from 'react-router-dom'
+
+// Location is, for example: http://localhost:3000/users/new
+
+// Care! MyComponent must be inside Router to work
+const MyComponent = () => {
+	const location = useLocation()
+    
+    // location.pathname is '/users/new'
+    return <span>Path is: {location.pathname}</span>
+}
+
+export default MyComponent__code-examples__javascript__frameworks__react__react_router_dom_useparams__?
+import React from "react";
+import ReactDOM from "react-dom";
+import {
+  BrowserRouter as Router,
+  Switch,
+  Route,
+  useParams
+} from "react-router-dom";
+
+function BlogPost() {
+  let { slug } = useParams();
+  return <div>Now showing post {slug}</div>;
+}
+
+ReactDOM.render(
+  <Router>
+    <Switch>
+      <Route exact path="/">
+        <HomePage />
+      </Route>
+      <Route path="/blog/:slug">
+        <BlogPost />
+      </Route>
+    </Switch>
+  </Router>,
+  node
+);
+__code-examples__javascript__frameworks__react__react_router_dom_useparams__?
+import {
+  BrowserRouter as Router,
+  Switch,
+  Route,
+  useParams
+} from "react-router-dom";
+
+function BlogPost() {
+  let { slug } = useParams();
+  return <div>Now showing post {slug}</div>;
+}
+
+ReactDOM.render(
+  <Router>
+    <Switch>
+      <Route exact path="/">
+        <HomePage />
+      </Route>
+      <Route path="/blog/:slug">
+        <BlogPost />
+      </Route>
+    </Switch>
+  </Router>,
+  node
+);

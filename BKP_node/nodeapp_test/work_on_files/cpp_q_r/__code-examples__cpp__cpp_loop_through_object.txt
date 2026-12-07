@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_loop_through_object__?
+std::list&lt;Student&gt;::iterator it; for (it = data.begin(); it != data.end(); ++it){     std::cout &lt;&lt; it-&gt;name; }

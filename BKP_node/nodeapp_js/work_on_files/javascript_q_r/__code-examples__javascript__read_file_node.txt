@@ -1,0 +1,6 @@
+__code-examples__javascript__read_file_node__?
+// load fs const fs = require(&quot;fs&quot;); // read the file const content = fs.readFileSync(&quot;./my_file.txt&quot;); // print it console.log(content.toString());
+const fs = require('fs');  fs.readFile('/Users/joe/test.txt', 'utf8' , (err, data) =&gt; {   if (err) {     console.error(err);     return   }   console.log(data); });
+const fs = require('fs');  fs.readFile('my-file.txt', 'utf8', function(err, data) {     if (err) throw err;     console.log(data); });
+let myFile = &quot;./myText.txt&quot;; const fs = require(&quot;fs&quot;); 		 app.all('/test', async (req, res) =&gt; { 	try { 		const readData = fs.readFileSync(myFile, 'utf8'); 		if (readData) { 			res.send(readData) 		} 	} catch (error) { 		res.send(&quot;something is wrong&quot;, error) 	} })
+fs = require('fs') fs.readFile('/etc/hosts', 'utf8', function (err,data) {   if (err) {     return console.log(err);   }   console.log(data); });

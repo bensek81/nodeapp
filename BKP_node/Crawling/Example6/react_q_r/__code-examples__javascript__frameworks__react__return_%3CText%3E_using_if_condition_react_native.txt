@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__react__return_%3CText%3E_using_if_condition_react_native__?
+constructor() {
+   super();
+
+   this.state ={
+     status:true
+   }
+}
+
+render() {
+   return( 
+
+     { this.state.status === true ?
+           <TouchableHighlight onPress={()=>this.hideView()}>
+             <View style={styles.optionView}>
+               <Text>Ok Fine :)</Text>
+             </View>
+          </TouchableHighlight>
+           :
+           <Text>Ok Fine.</Text>
+     }
+  );
+}
+
+hideView(){
+  this.setState({
+    home:!this.state.status
+  });
+}

@@ -1,0 +1,4 @@
+__code-examples__java__how_to_take_space_separated_input_in_java__?
+String s[]= scanner.nextLine().split(&quot; &quot;);for(int i =0 ;i &lt; s.length;i++){    a[i]= Integer.parseInt(s[i]);}
+ Scanner scanner = new Scanner(System.in);  int numOfBlocks = scanner.nextInt();  int weightArray[] = new weightArray[numOfBlocks];  for(int i=0;i&lt;numOfBlocks;i++)        {         weightArray[i] = scanner.nextInt();        }  scanner.close(); //your logic
+import java.util.*;  public class buffer  { 	public static void main(String[] args)  	{ 		Scanner scan = new Scanner(System.in); 		System.out.println(); 		int i; 		 int a[]=new int[100]; 		 String s[]= scan.nextLine().split(&quot; &quot;); 		for(i =0 ;i &lt; s.length;i++){ 		 a[i]= Integer.parseInt(s[i]); 		} 		for(i =0 ;i &lt; s.length;i++) 		 System.out.println(a[i]); 	} }

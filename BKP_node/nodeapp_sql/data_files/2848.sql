@@ -1,0 +1,15 @@
+2848
+
+Tue Oct 12 2021 10:58:24 GMT+0100 (GMT+01:00)
+
+ oracle list roles
+
+SELECT
+  *
+FROM
+  DBA_ROLES;
+SELECT
+  *
+FROM
+  DBA_ROLE_PRIVS;
+

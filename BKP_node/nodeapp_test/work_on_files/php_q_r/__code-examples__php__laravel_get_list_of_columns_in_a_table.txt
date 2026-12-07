@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_list_of_columns_in_a_table__?
+use Illuminate\Support\Facades\Schema;  use Illuminate\Support\Facades\DB;  public function getTableColumns($table) {     return DB::getSchemaBuilder()-&gt;getColumnListing($table);      // OR      return Schema::getColumnListing($table);  }

@@ -1,0 +1,3 @@
+__code-examples__php__how_to_truncate_the_given_string_to_the_specified_length_in_blade.php__?
+{{Str::limit($category-&gt;name, 20)}}  if to end     {{Str::limit($category-&gt;name, 20, $end='.......')}}               or    {{\Illuminate\Support\Str::limit($category-&gt;name, 20)}}            
+#insert this line in blade.php it will truncate your string #first parameter accept the string to be truncate  #second parameter accept the lenght  $third accept waht should print after the truncate string {{ \Illuminate\Support\Str::limit($string, 150, $end='...') }}

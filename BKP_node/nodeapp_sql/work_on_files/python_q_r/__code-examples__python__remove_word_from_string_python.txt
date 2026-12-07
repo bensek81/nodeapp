@@ -1,0 +1,4 @@
+__code-examples__python__remove_word_from_string_python__?
+#You can remove a word from a string using str.replace () myString = 'papa is a good man' newString = myString.replace('papa', '') &gt;&gt;&gt;' is a good man'
+#you can use replace function to remove specific word. message = 'you can use replace function' message = message.replace('function', '') print(message)
+#you can use replace function to remove specific word. &gt;&gt;&gt; message = 'you can use replace function' &gt;&gt;&gt; message.replace('function', '') &gt;&gt;&gt;'you can use replace '

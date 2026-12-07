@@ -1,0 +1,2 @@
+__code-examples__html__laravel_route_regular_expression_constraints__?
+Route::get('user/{name}', function ($name) {     // })-&gt;where('name', '[A-Za-z]+');  Route::get('user/{id}', function ($id) {     // })-&gt;where('id', '[0-9]+');  Route::get('user/{id}/{name}', function ($id, $name) {     // })-&gt;where(['id' =&gt; '[0-9]+', 'name' =&gt; '[a-z]+']);

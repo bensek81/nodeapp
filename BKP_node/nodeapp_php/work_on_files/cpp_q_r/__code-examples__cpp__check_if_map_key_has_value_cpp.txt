@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_map_key_has_value_cpp__?
+#include&lt;map&gt;  int main(){    	map&lt;int,char&gt; m;   	   	char ch = '!';    	if (m.find(ch) != m.end()) { 		std::cout &lt;&lt; &quot;Key found&quot;; 	} else { 		std::cout &lt;&lt; &quot;Key not found&quot;; 	}    	return 0; }

@@ -1,0 +1,2 @@
+__code-examples__python__check_if_user_log_in_flask__?
+from flask_login import current_user  @app.route(...) def your_route():     return current_user.is_authenticated

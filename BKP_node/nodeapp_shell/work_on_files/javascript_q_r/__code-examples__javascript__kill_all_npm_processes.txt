@@ -1,0 +1,5 @@
+__code-examples__javascript__kill_all_npm_processes__?
+killall -s KILL node 
+killall node 
+taskkill /im node.exe
+killall -9 node 

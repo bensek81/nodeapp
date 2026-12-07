@@ -1,0 +1,2 @@
+__code-examples__sql__sql_counter_column__?
+SELECT my_first_column, my_second_column,     ROW_NUMBER() OVER (ORDER BY my_order_column) AS Row_Counter FROM my_table 

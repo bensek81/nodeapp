@@ -1,0 +1,2 @@
+__code-examples__shell__find_large_files_in_ubuntu__?
+sudo du -a /your_dir/ | sort -n -r | head -n 20

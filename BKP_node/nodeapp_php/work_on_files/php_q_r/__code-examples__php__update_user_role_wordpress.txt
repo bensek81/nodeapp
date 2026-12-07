@@ -1,0 +1,3 @@
+__code-examples__php__update_user_role_wordpress__?
+$user_meta = get_userdata( $user_id );  $user_roles = $user_meta-&gt;roles; // array with all the roles the user is part of. 
+$wp_user_object = new WP_User($current_user-&gt;ID); $wp_user_object-&gt;set_role('editor'); 

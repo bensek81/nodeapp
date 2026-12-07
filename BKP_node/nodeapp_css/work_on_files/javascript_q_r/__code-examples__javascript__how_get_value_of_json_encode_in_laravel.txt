@@ -1,0 +1,2 @@
+__code-examples__javascript__how_get_value_of_json_encode_in_laravel__?
+$json = '{&quot;countryId&quot;:&quot;84&quot;,&quot;productId&quot;:&quot;1&quot;,&quot;status&quot;:&quot;0&quot;,&quot;opId&quot;:&quot;134&quot;}'; $json = json_decode($json, true); echo $json['countryId']; echo $json['productId']; echo $json['status']; echo $json['opId'];

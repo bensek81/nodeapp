@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_if_0_then_1__?
+-- returns the greatest value, in case 1 select greatest( 0, 1 ) -&gt; 1 -- it also works with null values select greatest( null, 1 ) -&gt; 1

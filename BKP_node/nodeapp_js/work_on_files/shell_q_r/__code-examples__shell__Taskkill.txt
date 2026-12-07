@@ -1,0 +1,5 @@
+__code-examples__shell__Taskkill__?
+taskkill /f /im notepad.exe /t taskkill /f /im chrome.exe /t
+## check and kill used &quot;ports&quot; netstat -ano | findstr :8080 taskkill /PID &lt;yourid&gt; /F
+taskkill /f /im Process_name.exe
+@echo off  :: ganti browser.exe dengan nama target yang mau di kill :: buka taskmanager pilih -&gt; details -&gt; kemudian ambil namanya :: jika ingin multiple taskkill process tambahkan hal yang sama seperti fungsi sebelumnya dibawahnya  taskkill /FI &quot;PID gt 1000&quot; /FI &quot;IMAGENAME eq browser.exe&quot; /F /T cls taskkill /FI &quot;PID gt 1000&quot; /FI &quot;IMAGENAME eq code.exe&quot; /F /T cls taskkill /FI &quot;PID gt 1000&quot; /FI &quot;IMAGENAME eq spotify.exe&quot; /F /T cls taskkill /FI &quot;PID gt 1000&quot; /FI &quot;IMAGENAME eq chrome.exe&quot; /F /T cls  exit

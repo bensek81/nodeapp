@@ -1,0 +1,4 @@
+__code-examples__javascript__axios_cdn__?
+&lt;script&nbsp;src=&quot;https://unpkg.com/axios/dist/axios.min.js&quot;&gt;&lt;/script&gt;
+// Axios CDN minified version 0.21.1 &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js&quot; integrity=&quot;sha512-bZS47S7sPOxkjU/4Bt0zrhEtWx0y0CRkhEp8IckzK+ltifIIE9EMIMTuT/mEzoIMewUINruDBIR/jJnbguonqQ==&quot; crossorigin=&quot;anonymous&quot;&gt;&lt;/script&gt;  // axios is promise based HTTP client for the browser and node.js
+const FormData = require('form-data');   const form = new FormData(); form.append('my_field', 'my value'); form.append('my_buffer', new Buffer(10)); form.append('my_file', fs.createReadStream('/foo/bar.jpg'));  axios.post('https://example.com', form, { headers: form.getHeaders() })

@@ -1,0 +1,2 @@
+__code-examples__php__multiple_submit_button_in_php__?
+&lt;?php     if (isset($_POST['publish'])) {         # Publish-button was clicked     }     elseif (isset($_POST['save'])) {         # Save-button was clicked     } ?&gt; 

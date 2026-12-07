@@ -1,0 +1,2 @@
+__code-examples__shell__what_process_consuming_RAM__?
+ps -o pid,user,%mem,command ax | sort -b -k3 -r

@@ -1,0 +1,5 @@
+__code-examples__shell__show_all_processes_linux__?
+ps -aux | less
+ps -ef   OR  ps -ef | grep &lt;process-to-filter&gt;  e.g  ps-ef | grep node
+ps top w
+htop

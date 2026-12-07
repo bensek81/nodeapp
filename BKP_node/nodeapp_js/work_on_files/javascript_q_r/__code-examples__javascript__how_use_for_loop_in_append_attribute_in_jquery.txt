@@ -1,0 +1,2 @@
+__code-examples__javascript__how_use_for_loop_in_append_attribute_in_jquery__?
+$('#date').append(     '&lt;select id=&quot;date&quot;&gt;'+     '&lt;option value=&quot;0&quot;&gt;- - SELECT - -&lt;/option&gt;');     for(var i in data){     $('#date').append(     '&lt;option value=&quot;&quot;&gt;'+data[i]['date_time']+'&lt;/option&gt;');     }); $('#date').append('&lt;/select&gt;'); 

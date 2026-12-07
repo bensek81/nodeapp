@@ -1,0 +1,7 @@
+__code-examples__shell__for_loop_in_shell_script__?
+for i in {1..5} do    echo &quot;Welcome $i times&quot; done
+#!/bin/bash for (( c=1; c&lt;=5; c++ )) do      echo &quot;Welcome $c times&quot; done 
+years=(2018 2019) days=(74 274)  for year in &quot;${years[@]}&quot;; do     for day in $(seq -w ${days[0]} ${days[1]}); do                echo $year                echo $day     done done
+for VARIABLE in file1 file2 file3 do 	command1 on $VARIABLE 	command2 	commandN done
+for i in `seq 1 10` do 	echo $i #Do something here. done
+#!/bin/bash START=1 END=5 echo &quot;Countdown&quot; &nbsp; for (( c=$START; c&lt;=$END; c++ )) do 	echo -n &quot;$c &quot; 	sleep 1 done &nbsp; echo echo &quot;Boom!&quot;

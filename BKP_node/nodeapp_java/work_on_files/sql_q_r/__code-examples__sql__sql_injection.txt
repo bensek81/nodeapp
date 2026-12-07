@@ -1,0 +1,4 @@
+__code-examples__sql__sql_injection__?
+-- Examples of SQL injections: &quot; or &quot;&quot;=&quot; 105 OR 1=1
+$value = &quot;your value here&quot;;  try {             $pdo = new PDO($dsn, $username, $password, $&gt;drivers);         } catch (\PDOException $e) {             echo 'Connection Failed: ' . $e-&gt;getMessage();         }          $sql = &quot;INSERT INTO `my_db` SET `field` = ? &quot;; $stmt = $this-&gt;pdo-&gt;prepare($sql);         $stmt-&gt;bindValue(1, $value, PDO::PARAM_STR);         $stmt-&gt;execute();         $stmt = null;
+String tableName; switch(PARAM):   case &quot;Value1&quot;: tableName = &quot;fooTable&quot;;                  break;   case &quot;Value2&quot;: tableName = &quot;barTable&quot;;                  break;   ...   default      : throw new InputValidationException(&quot;unexpected value provided&quot;                                         

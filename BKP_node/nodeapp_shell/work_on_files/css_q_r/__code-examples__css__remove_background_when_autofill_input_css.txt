@@ -1,0 +1,2 @@
+__code-examples__css__remove_background_when_autofill_input_css__?
+@-webkit-keyframes autofill {     0%,100% {         color: #666;         background: transparent;     } }  input:-webkit-autofill {     -webkit-animation-delay: 1s; /* Safari support - any positive time runs instantly */     -webkit-animation-name: autofill;     -webkit-animation-fill-mode: both; } 

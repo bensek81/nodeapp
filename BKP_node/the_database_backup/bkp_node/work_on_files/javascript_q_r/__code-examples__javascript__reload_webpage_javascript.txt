@@ -1,0 +1,7 @@
+__code-examples__javascript__reload_webpage_javascript__?
+window.location.reload();
+location.reload();
+location.reload(): 
+$('#thisdiv').load(document.URL +  '  #thisdiv');  &bull;	Be sure to include a space before the id selector when concatenate. 
+location.reload(); // OR window.location.reload();
+window.location.href = window.location.pathname + window.location.search + window.location.hash;

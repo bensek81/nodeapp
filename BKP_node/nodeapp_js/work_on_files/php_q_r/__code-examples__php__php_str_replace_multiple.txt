@@ -1,0 +1,4 @@
+__code-examples__php__php_str_replace_multiple__?
+str_replace(array(':', '\\', '/', '*'), ' ', $string); 
+// Provides: You should eat pizza, beer, and ice cream every day $phrase  = &quot;You should eat fruits, vegetables, and fiber every day.&quot;; $healthy = [&quot;fruits&quot;, &quot;vegetables&quot;, &quot;fiber&quot;]; $yummy   = [&quot;pizza&quot;, &quot;beer&quot;, &quot;ice cream&quot;];  $newPhrase = str_replace($healthy, $yummy, $phrase);
+print str_replace(     array(&quot;search1&quot;,&quot;search2&quot;),     array(&quot;replace1&quot;, &quot;replace2&quot;),     &quot;search1 search2&quot; ); 

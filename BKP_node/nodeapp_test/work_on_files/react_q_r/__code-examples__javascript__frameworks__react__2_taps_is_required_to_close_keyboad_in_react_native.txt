@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__2_taps_is_required_to_close_keyboad_in_react_native__?
+<ScrollView contentContainerStyle={{flexGrow: 1}}
+  keyboardShouldPersistTaps='handled'
+>
+  <TextInput keyboardType='numeric'/>
+</ScrollView>

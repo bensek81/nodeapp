@@ -1,0 +1,4 @@
+__code-examples__php__print_query_statement_in_laravel__?
+DB::enableQueryLog(); $users = User::select(&quot;*&quot;)-&gt;get(); $quries = DB::getQueryLog(); dd($quries); DB::table('users')-&gt;toSql(); dd($query);
+$query = str_replace(array('?'), array('\'%s\''), $builder-&gt;toSql()); $query = vsprintf($query, $builder-&gt;getBindings()); dump($query);
+Use the toSql() method on a QueryBuilder instance.  DB::table('users')-&gt;toSql()

@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__width_and_height_with_node_js__?
+gm = require('gm');
+
+// obtain the size of an image
+gm('test.jpg')
+.size(function (err, size) {
+  if (!err) {
+    console.log('width = ' + size.width);
+    console.log('height = ' + size.height);
+  }
+});
+var sizeOf = require('image-size');
+sizeOf('images/funny-cats.png', function (err, dimensions) {
+  console.log(dimensions.width, dimensions.height);
+});

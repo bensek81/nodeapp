@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__react_native_textinput_number_keyboard__?
+keyboardType#
+Determines which keyboard to open, e.g.numeric.
+
+The following values work across platforms:
+
+default
+number-pad
+decimal-pad
+numeric
+email-address
+phone-pad
+
+<TextInput
+style={styles.input}
+onChangeText={onChangeNumber}
+value={number}
+placeholder="useless placeholder"
+keyboardType="numeric"
+/>

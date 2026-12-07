@@ -1,0 +1,2 @@
+__code-examples__cpp__resizing_dynamic_array_c%2B%2B__?
+void resize() {     size_t newSize = size * 2;     int* newArr = new int[newSize];      memcpy( newArr, arr, size * sizeof(int) );      size = newSize;     delete [] arr;     arr = newArr; } 

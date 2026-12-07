@@ -1,0 +1,6 @@
+__code-examples__java__declare_array_with_values_java__?
+int intArray[];    //declaring array intArray = new int[20];  // allocating memory to array //OR int[] intArray = new int[20]; // combining both statements in one
+int[] array = new int[/*size*/]; // Works for double, char, etc.
+int[] myIntArray = new int[3]; int[] myIntArray = {1, 2, 3}; int[] myIntArray = new int[]{1, 2, 3};
+//Given values must match array type int[] myIntArray = {1, 2, 3}; 
+int[] arr = new int[n];

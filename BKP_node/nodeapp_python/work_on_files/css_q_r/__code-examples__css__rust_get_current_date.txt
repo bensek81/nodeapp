@@ -1,0 +1,2 @@
+__code-examples__css__rust_get_current_date__?
+use chrono;  fn main() {     println!(&quot;{:?}&quot;, chrono::offset::Local::now());     println!(&quot;{:?}&quot;, chrono::offset::Utc::now()); }

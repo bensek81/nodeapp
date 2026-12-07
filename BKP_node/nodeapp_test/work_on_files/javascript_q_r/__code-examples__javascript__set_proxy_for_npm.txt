@@ -1,0 +1,4 @@
+__code-examples__javascript__set_proxy_for_npm__?
+npm config set proxy http://username:password@host:port npm config set https-proxy http://username:password@host:port 
+npm config set proxy http://proxy_host:port 
+proxy=http://username:password@host:port https-proxy=http://username:password@host:port https_proxy=http://username:password@host:port 

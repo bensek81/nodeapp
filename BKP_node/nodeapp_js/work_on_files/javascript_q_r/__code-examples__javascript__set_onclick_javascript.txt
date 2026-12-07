@@ -1,0 +1,2 @@
+__code-examples__javascript__set_onclick_javascript__?
+&lt;button id=&quot;myBtn&quot;&gt;Try it&lt;/button&gt; &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; document.getElementById(&quot;myBtn&quot;).onclick=function(){displayDate()};  function displayDate() {     document.getElementById(&quot;demo&quot;).innerHTML=Date(); } &lt;/script&gt; 

@@ -1,0 +1,2 @@
+__code-examples__cpp__iterate_const_vector__?
+void func(const std::vector&lt;type&gt;&amp; vec) {   std::vector&lt;type&gt;::const_iterator iter;   for (iter = vec.begin(); iter != vec.end(); ++iter)     // do something with *iter }

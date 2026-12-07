@@ -1,0 +1,2 @@
+__code-examples__sql__psql_set_access_privileges__?
+REVOKE ALL ON DATABASE example_database FROM example_user; GRANT CONNECT ON DATABASE example_database TO example_user; GRANT SELECT ON ALL TABLES IN SCHEMA public TO example_user;

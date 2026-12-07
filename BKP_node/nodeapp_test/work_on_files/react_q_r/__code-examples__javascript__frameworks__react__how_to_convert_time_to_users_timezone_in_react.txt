@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__how_to_convert_time_to_users_timezone_in_react__?
+<select value={this.state.timezone} onChange={this.onSelect}>
+           {Timezones.map((timezone) => <option value={timezone.value}>{timezone.name}</option>)}
+</select>
+__code-examples__javascript__frameworks__react__how_to_convert_time_to_users_timezone_in_react__?
+const dateToTime = date => date.toLocaleString('en-US', {
+  hour: 'numeric',
+  minute: 'numeric'
+});
+
+const dateString = "2019-05-05T10:30:00Z";
+const userOffset = new Date().getTimezoneOffset()*60*1000;
+const localDate = new Date(dateString);
+const utcDate = new Date(localDate.getTime() + userOffset);
+
+console.log(`${dateToTime(utcDate)} (${dateToTime(localDate)} Your Time)`);

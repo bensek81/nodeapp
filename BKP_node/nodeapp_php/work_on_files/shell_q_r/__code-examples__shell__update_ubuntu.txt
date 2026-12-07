@@ -1,0 +1,7 @@
+__code-examples__shell__update_ubuntu__?
+sudo apt update &amp;&amp; sudo apt upgrade -y #or use it seperately sudo apt update sudo apt upgrade #you make wanna run below command to remove unwanted #and free up some space sudo apt autoremove
+sudo apt update &amp;&amp; sudo apt upgrade -y
+# &quot;To update Linux type:&quot; sudo apt-get update # Enter your user's password.
+# Upgrades all applications sudo apt-get upgrade 
+sudo -s -- &lt;&lt;EOF apt-get update apt-get upgrade -y apt-get dist-upgrade -y apt-get autoremove -y apt-get autoclean -y EOF 
+sudo -- sh -c 'apt-get update; apt-get upgrade -y; apt-get dist-upgrade -y; apt-get autoremove -y; apt-get autoclean -y' 

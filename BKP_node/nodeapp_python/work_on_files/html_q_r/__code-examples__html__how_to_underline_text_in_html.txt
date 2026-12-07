@@ -1,0 +1,6 @@
+__code-examples__html__how_to_underline_text_in_html__?
+&lt;!-- Using 'u' tag we can draw underline below the text in HTML --&gt; &lt;p&gt;Hello all &lt;u&gt;Welcome here !!!&lt;/u&gt;&lt;/p&gt;
+&lt;!-- Here are two ways to underline text in HTML --&gt;  &lt;!--Method 1--&gt; &lt;p&gt;The deer started &lt;u&gt;running&lt;/u&gt; &lt;/p&gt; 		&lt;!--&quot;Running&quot; is underlined.--&gt;  &lt;!--Method 2--&gt; .myStyle {													   	&lt;!--CSS--&gt;   text-decoration: underline; }  &lt;p&gt;The deer started &lt;span style=&quot;myStyle&quot;&gt;running&lt;/span&gt; &lt;/p&gt; 	&lt;!--HTML--&gt;
+Ex. Underline word &quot;parragraph&quot; using 'u' tag:  &lt;p&gt;This is a &lt;u&gt;parragraph&lt;/u&gt;.&lt;/p&gt;
+&lt;u&gt; text &lt;/u&gt;
+&lt;u&gt;underline&lt;/u&gt;

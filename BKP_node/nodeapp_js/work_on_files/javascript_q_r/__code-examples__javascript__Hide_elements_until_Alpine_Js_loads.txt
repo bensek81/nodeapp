@@ -1,0 +1,2 @@
+__code-examples__javascript__Hide_elements_until_Alpine_Js_loads__?
+//Add `x-cloak` to any element you wish to hide while alpine loads // It'll be removed when Alpine is loaded &lt;div class=&quot;step2&quot; x-show=&quot;condition&quot; x-cloak &gt;... // Also add the following to your css [x-cloak] {     display: none !important; } 

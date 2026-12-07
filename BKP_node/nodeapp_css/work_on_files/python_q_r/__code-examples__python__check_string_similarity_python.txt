@@ -1,0 +1,3 @@
+__code-examples__python__check_string_similarity_python__?
+from difflib import SequenceMatcher  def similar(a, b):     return SequenceMatcher(None, a, b).ratio()  &gt;&gt;&gt; similar(&quot;Apple&quot;,&quot;Appel&quot;) 0.8 &gt;&gt;&gt; similar(&quot;Apple&quot;,&quot;Mango&quot;) 0.0
+def similar(w1, w2):     w1 = w1 + ' ' * (len(w2) - len(w1))     w2 = w2 + ' ' * (len(w1) - len(w2))     return sum(1 if i == j else 0 for i, j in zip(w1, w2)) / float(len(w1)) 

@@ -1,0 +1,3 @@
+__code-examples__sql__sql_from_null_to_not_null__?
+SELECT column_name FROM table_name  WHERE column_name IS NOT NULL;
+ALTER TABLE ime_tabele ALTER stolpec SET NOT NULL;

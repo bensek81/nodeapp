@@ -1,0 +1,3 @@
+__code-examples__css__css_module_multiple_classes__?
+&lt;div className={[styles.App, styles.bold, styles['d-flex-c']].join(' ')}&gt;
+&lt;div className={`${styles.text} ${styles.class}`}&gt;&lt;/div&gt;

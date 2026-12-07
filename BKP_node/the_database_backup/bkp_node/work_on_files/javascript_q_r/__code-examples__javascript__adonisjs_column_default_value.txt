@@ -1,0 +1,2 @@
+__code-examples__javascript__adonisjs_column_default_value__?
+this.alter('mytable', (table) =&gt; { 	table.boolean('columnxxxxx').defaultTo(true) 	table.boolean('columnyyyyy').defaultTo(true) })

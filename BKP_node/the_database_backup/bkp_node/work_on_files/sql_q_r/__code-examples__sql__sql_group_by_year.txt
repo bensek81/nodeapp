@@ -1,0 +1,2 @@
+__code-examples__sql__sql_group_by_year__?
+SELECT value1, extract(YEAR FROM my_date) FROM my_table GROUP BY value1, extract(YEAR FROM my_date);

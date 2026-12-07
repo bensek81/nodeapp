@@ -1,0 +1,7 @@
+__code-examples__css__warning%3A_LF_will_be_replaced_by_CRLF_in__?
+Linux and MacOS: use characters as in file $ git config --global core.autocrlf input  Windows: deactivate the automatic conversion to CRLF $ git config --global core.autocrlf false
+#If you are a single developer working on a windows machine, and you don't care #that git automatically replaces LFs to CRLFs, you can turn this warning off by #typing the following in the git command line git config core.autocrlf true  #If you&rsquo;re programming on Windows and working with people who are not (or vice-versa),  #you&rsquo;ll probably run into line-ending issues at some point. $ git config --global core.autocrlf true  #If you&rsquo;re on a Linux or Mac system that uses LF line endings, then you don&rsquo;t  #want Git to automatically convert them when you check out files; however, if a  #file with CRLF endings accidentally gets introduced, then you may want Git to  #fix it. $ git config --global core.autocrlf input  #If you&rsquo;re a Windows programmer doing a Windows-only project,  #then you can turn off this functionality, recording the carriage returns in  #the repository by setting the config value to false: $ git config --global core.autocrlf false
+$ git config --global core.autocrlf input 
+git config core.autocrlf true 
+$ git config --global core.autocrlf false $ git config --global core.safecrlf false
+git config --global core.autocrlf false

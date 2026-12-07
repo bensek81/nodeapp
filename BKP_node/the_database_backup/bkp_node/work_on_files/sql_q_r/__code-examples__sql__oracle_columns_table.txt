@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_columns_table__?
+SELECT * FROM USER_TAB_COLS WHERE TABLE_NAME = 'my_table'; SELECT * FROM ALL_TAB_COLS WHERE TABLE_NAME = 'my_table'; SELECT * FROM DBA_TAB_COLS WHERE TABLE_NAME = 'my_table';

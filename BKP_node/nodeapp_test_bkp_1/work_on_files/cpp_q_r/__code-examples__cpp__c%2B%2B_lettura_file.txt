@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_lettura_file__?
+#include &lt;fstream.h&gt;  void main()  {   ifstream OpenFile(&quot;cpp-input.txt&quot;);   char ch;   while(!OpenFile.eof())   {     OpenFile.get(ch);     cout &lt;&lt; ch;   }   OpenFile.close(); }

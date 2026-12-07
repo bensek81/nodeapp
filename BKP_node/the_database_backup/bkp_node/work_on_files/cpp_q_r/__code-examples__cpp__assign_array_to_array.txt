@@ -1,0 +1,2 @@
+__code-examples__cpp__assign_array_to_array__?
+#include &lt;algorithm&gt; int main() {   int numbers[5] = {1, 2, 3};   int values[5] = {};   std::copy(numbers, numbers + 5, values); }  

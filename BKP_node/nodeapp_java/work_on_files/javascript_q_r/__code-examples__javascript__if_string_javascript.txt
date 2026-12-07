@@ -1,0 +1,5 @@
+__code-examples__javascript__if_string_javascript__?
+if (typeof myVar === 'string') { /* code */ };
+if (typeof myVar === 'string'){      //I am indeed a string  }
+function isString(x) {   return Object.prototype.toString.call(x) === &quot;[object String]&quot; } 
+let eventValue = event.target.value;      if (/^\d+$/.test(eventValue)) {       eventValue = parseInt(eventValue, 10);     }  //If value is a string, it converts to integer.   //Otherwise it remains integer.

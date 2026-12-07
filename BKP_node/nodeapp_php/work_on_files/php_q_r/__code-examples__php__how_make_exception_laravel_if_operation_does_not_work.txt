@@ -1,0 +1,2 @@
+__code-examples__php__how_make_exception_laravel_if_operation_does_not_work__?
+        if(!isset($user_id)){             throw new \Exception('your message');         }

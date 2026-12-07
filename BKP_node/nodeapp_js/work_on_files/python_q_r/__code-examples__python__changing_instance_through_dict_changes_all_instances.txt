@@ -1,0 +1,2 @@
+__code-examples__python__changing_instance_through_dict_changes_all_instances__?
+class Myclass: 	SOME_ARRAY = []     def __init__(self):       self.SOME_ARRAY2 = []      #SOME_ARRAY has the same adress across all instances of the class. #SOME_ARRAY2 has a specific adress for each instance

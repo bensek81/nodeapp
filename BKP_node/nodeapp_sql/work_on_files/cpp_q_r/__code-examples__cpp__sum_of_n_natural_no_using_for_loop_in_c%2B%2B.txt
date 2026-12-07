@@ -1,0 +1,2 @@
+__code-examples__cpp__sum_of_n_natural_no_using_for_loop_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	int sum=0; 	cin&gt;&gt;n; 	for(int i=1;i&lt;=n;i++) 	{ 		sum+=i; 	 	} 		cout&lt;&lt;sum&lt;&lt;&quot; &quot;; 	cout&lt;&lt;endl; 	return 0; }

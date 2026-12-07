@@ -1,0 +1,2 @@
+__code-examples__shell__has_add_permission%28%29_takes_2_positional_arguments_but_3_were_given__?
+#change: def has_add_permission(self, request):     return False #to:  def has_add_permission(self, request, obj=None):     return False

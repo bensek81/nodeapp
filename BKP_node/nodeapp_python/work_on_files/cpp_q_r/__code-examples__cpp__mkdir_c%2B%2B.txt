@@ -1,0 +1,2 @@
+__code-examples__cpp__mkdir_c%2B%2B__?
+#include &lt;boost/filesystem.hpp&gt;  namespace fs = boost::filesystem; fs::create_directory( fs::current_path() + mysubdirectoryname );

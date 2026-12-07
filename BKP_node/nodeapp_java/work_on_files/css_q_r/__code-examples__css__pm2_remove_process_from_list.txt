@@ -1,0 +1,5 @@
+__code-examples__css__pm2_remove_process_from_list__?
+pm2 start &lt;process&gt; pm2 stop &lt;process&gt; pm2 restart &lt;process&gt; pm2 delete &lt;process&gt;
+pm2 delete &lt;process&gt;
+pm2 start app.js --name &quot;my-api&quot; pm2 start web.js --name &quot;web-interface&quot;  pm2 stop web-interface  pm3 restart web-interface
+pm2 stop &lt;processname&gt;

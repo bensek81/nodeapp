@@ -1,0 +1,6 @@
+__code-examples__php__get_current_month_php__?
+current month   //half name in words   date('M'); //full name in words date('F'); //number date('m');
+$month = date(&quot;m&quot;,strtotime($mydate));
+//get first day of the current month  $start = date(&quot;Y-m-1 00:00:00&quot;); //get current date of the month $end = date(&quot;Y-m-d H:i:s&quot;);  //query data for the current month so far $query = $this-&gt;db_model-&gt;run_query(&quot;select column_1, column_2 from table where date_column BETWEEN '&quot;.$start.&quot;' AND '&quot;.$end.&quot;'&quot;);
+date('m');
+echo 'Day' . date('d', strtotime($row['Date'])); echo 'Month' . date('m', strtotime($row['Date'])); echo 'Year' . date('Y', strtotime($row['Date']));

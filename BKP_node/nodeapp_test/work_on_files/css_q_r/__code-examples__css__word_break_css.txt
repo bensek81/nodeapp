@@ -1,0 +1,6 @@
+__code-examples__css__word_break_css__?
+.example {   overflow-wrap: break-word; }
+/* Schl&uuml;sselwortwerte */ word-break: normal;  word-break: break-all;  word-break: keep-all;  /* Globale Werte */ word-break: inherit; word-break: initial; word-break: unset; 
+&lt;span style=&quot;white-space: nowrap&quot;&gt;no-breaks-here&lt;/span&gt; 
+word-break: break-all;
+As long as you specify a width on the element, it should wrap itself without needing anything else.

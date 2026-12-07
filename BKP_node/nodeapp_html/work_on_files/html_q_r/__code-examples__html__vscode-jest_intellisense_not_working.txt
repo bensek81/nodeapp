@@ -1,0 +1,3 @@
+__code-examples__html__vscode-jest_intellisense_not_working__?
+create jsconfig.json in the root directory of your project. the file should contain the following: { &quot;typeAcquisition&quot;: { &quot;include&quot;: [ &quot;jest&quot; ] } }  after saving reload vscode. Worked for me.
+npm install @types/jest 

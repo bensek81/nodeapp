@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__react__clear_form_inside_modal_after_close_reactjs__?
+If the data from the inputs is in your component you can try something like this : In closeModal you can set the initial state of the component
+
+
+const initialState = { name: null, inStock: null, price: null, type:null }
+
+closeModal = () => {
+        this.setState({ 
+         ...initialState,
+         modalIsOpen: false 
+        });
+    }
+But if the stat of the inputs is coming from the Parent you need a new method to reset the data of the parent component that cpuld be added as a callback in the same method.
+
+const initialState = { name: null, inStock: null, price: null, type:null }
+
+closeModal = () => {
+        this.setState({ 
+         modalIsOpen: false 
+        }, () => {
+        this.props.resetInputData();
+      });
+    }__code-examples__javascript__frameworks__react__clear_form_inside_modal_after_close_reactjs__?
+435435

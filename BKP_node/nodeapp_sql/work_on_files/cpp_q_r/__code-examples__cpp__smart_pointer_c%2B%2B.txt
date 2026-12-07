@@ -1,0 +1,2 @@
+__code-examples__cpp__smart_pointer_c%2B%2B__?
+void my_func() {     int* valuePtr = new int(15);     int x = 45;     // ...     if (x == 45)         return;   // here we have a memory leak, valuePtr is not deleted     // ...     delete valuePtr; } &nbsp; int main() { }

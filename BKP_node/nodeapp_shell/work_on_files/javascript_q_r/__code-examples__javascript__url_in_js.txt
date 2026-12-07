@@ -1,0 +1,5 @@
+__code-examples__javascript__url_in_js__?
+var currentUrl = window.location.href;
+window.location.protocol = &ldquo;http:&rdquo; window.location.host = &ldquo;css-tricks.com&rdquo; window.location.pathname = &ldquo;/example/index.html&rdquo; window.location.search = &ldquo;?s=flexbox&rdquo;const postID = (new URLSearchParams(window.location.search)).get('post'); 
+window.location.hostname
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;h2&gt;JavaScript&lt;/h2&gt;  &lt;h3&gt;The window.location object&lt;/h3&gt;  &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; document.getElementById(&quot;demo&quot;).innerHTML =  &quot;The full URL of this page is:&lt;br&gt;&quot; + window.location.href; &lt;/script&gt;  &lt;/body&gt; &lt;/html&gt; 

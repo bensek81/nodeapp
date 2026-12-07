@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_know_username__?
+whoami or echo $USER
+echo $USER 
+# -l changes login name # -d changes home directory # -m copies over contents from old home directory usermod -l &lt;newname&gt; -d /home/&lt;newname&gt; -m &lt;oldname&gt;  # NOTE: will not work if you are currently logged on as user # - workaround by temporarily enabling root account and running above command there # [sudo passwd root]  # - after root account has been used to change username lock it using # [sudo passwd -l root]

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_export_only_procedures_mysql__?
+# specific database mysqldump -h the_host -u the_user -p -n -d -t --routines --triggers the_database_name &gt; the_routines.sql # all databases mysqldump -h the_host -u the_user -p -n -d -t --routines --triggers --all-databases &gt; the_routines.sql

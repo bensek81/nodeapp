@@ -1,0 +1,2 @@
+__code-examples__shell__Ubuntu_fix_broken_package__?
+sudo apt-get update --fix-missing sudo dpkg --configure -a sudo apt-get install -f sudo apt upgrade

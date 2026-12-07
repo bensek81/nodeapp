@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_sum_group_by_id_laravel__?
+Document::groupBy('users_editor_id')    -&gt;selectRaw('sum(no_of_pages) as sum, users_editor_id')    -&gt;pluck('sum','users_editor_id');     // originally lists(), which was deprecated in favour of pluck in 5.2    // and dropped completely in 5.3    // -&gt;lists('sum','users_editor_id');   // returns array like this: array(   users_editor_id =&gt; sum,   ... )

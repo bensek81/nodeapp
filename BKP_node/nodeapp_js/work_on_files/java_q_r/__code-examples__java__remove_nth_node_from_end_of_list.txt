@@ -1,0 +1,2 @@
+__code-examples__java__remove_nth_node_from_end_of_list__?
+class Solution {     public ListNode removeNthFromEnd(ListNode head, int n) {                  ListNode slow = head, fast = head;         int count = 0;         while(fast != null &amp;&amp; fast.next != null){             fast = fast.next;             if(count &gt;= n)                 slow = slow.next;             count++;         }                  if(count+1 == n) return slow.next;                  slow.next = slow.next.next;         return head;     } }

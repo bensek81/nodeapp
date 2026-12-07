@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__react_PropTypes.instanceOf__?
+Component.propTypes = {
+
+  booleanObjectProp: PropTypes.objectOf(
+    PropTypes.bool
+  ),
+  
+  multipleObjectProp: PropTypes.objectOf(
+    PropTypes.oneOfType([
+      PropType.func,
+      PropType.number,
+      PropType.string,
+      PropType.instanceOf(Person)
+    ])
+  )
+  
+}__code-examples__javascript__frameworks__react__react_PropTypes.instanceOf__?
+Pokemon.propTypes = {
+  pokemon: PropTypes.shape({
+    name: PropTypes.string,
+    id: PropTypes.number,
+    base_stamina: PropTypes.number,
+    base_defense: PropTypes.number
+  })
+}__code-examples__javascript__frameworks__react__react_PropTypes.instanceOf__?
+// You can also declare that a prop is an instance of a class. This uses
+// JS's instanceof operator.
+optionalMessage: React.PropTypes.instanceOf(Message),

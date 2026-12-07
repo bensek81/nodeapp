@@ -1,0 +1,2 @@
+__code-examples__php__curl_init%28%29_in_php__?
+ &lt;?php //&nbsp;create&nbsp;a&nbsp;new&nbsp;cURL&nbsp;resource $ch&nbsp;=&nbsp;curl_init();  //&nbsp;set&nbsp;URL&nbsp;and&nbsp;other&nbsp;appropriate&nbsp;options curl_setopt($ch,&nbsp;CURLOPT_URL,&nbsp;&quot;http://www.example.com/&quot;); curl_setopt($ch,&nbsp;CURLOPT_HEADER,&nbsp;0);  //&nbsp;grab&nbsp;URL&nbsp;and&nbsp;pass&nbsp;it&nbsp;to&nbsp;the&nbsp;browser curl_exec($ch);  //&nbsp;close&nbsp;cURL&nbsp;resource,&nbsp;and&nbsp;free&nbsp;up&nbsp;system&nbsp;resources curl_close($ch); ?&gt;  

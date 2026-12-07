@@ -1,0 +1,2 @@
+__code-examples__css__text_below_filter_css_using_pseudo__?
+.blur {   height: 222px;   position:relative;   font-size:40px;   text-align:center; }  .blur:before {   content: &quot;&quot;;   position: absolute;   top: 0;   left: 0;   right: 0;   bottom: 0;   background-color: #ccc;   filter: blur(5px);   z-index:0; } .blur span {   position:relative;   z-index:1; }

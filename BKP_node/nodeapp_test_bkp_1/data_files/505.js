@@ -1,0 +1,11 @@
+505
+
+Thu Oct 14 2021 20:40:56 GMT+0100 (GMT+01:00)
+
+ frameworks  nodejs  node js create pdf from html
+
+The problem with using PDF converter libraries available on NPM like pdfkit is that, you gonna have to recreate the page structures again in your html templates to get the desired output.
+
+One of the best approach to rendering html and convert to pdf is by using Puppeteer on NodeJs.Puppeteer is a Node library which provides a high - level API to control Chrome or Chromium over the DevTools Protocol.It can be used to generate screenshots and PDFs of html pages in your
+case.app.use('/pdf', express.static(__dirname + '/pathToPDF'));
+

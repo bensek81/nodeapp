@@ -1,0 +1,4 @@
+__code-examples__sql__update_mongodb_version_ubuntu__?
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 656408E390CFB1F5 
+echo &quot;deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.4 multiverse&quot; | sudo tee /etc/apt/sources.list.d/mongodb.list 
+mongodb-org is already the newest version (4.0.10). 

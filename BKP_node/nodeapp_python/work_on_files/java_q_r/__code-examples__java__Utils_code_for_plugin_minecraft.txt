@@ -1,0 +1,2 @@
+__code-examples__java__Utils_code_for_plugin_minecraft__?
+package ____________;  import org.bukkit.ChatColor;  public class Utils {      public  static String chat (String s) {         return ChatColor.translateAlternateColorCodes('&amp;', s);     }  }

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_print_palindrome_in_100_between_250_in_python__?
+&gt;&gt;&gt; def isPalindrome(s):     ''' check if a number is a Palindrome '''     s = str(s)     return s == s[::-1]  &gt;&gt;&gt; def generate_palindrome(minx,maxx):     ''' return a list of Palindrome number in a given range '''     tmpList = []     for i in range(minx,maxx+1):         if isPalindrome(i):             tmpList.append(i)      return tmpList  &gt;&gt;&gt; generate_palindrome(1,120)  [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99, 101, 111] 

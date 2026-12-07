@@ -1,0 +1,2 @@
+__code-examples__java__android_sqlite_select_query__?
+SQLiteDatabase db = this.getReadableDatabase(); Cursor c = db.rawQuery(&quot;SELECT column1,column2,column3 FROM table &quot;, null); if (c.moveToFirst()){     do {         // Passing values          String column1 = c.getString(0);         String column2 = c.getString(1);         String column3 = c.getString(2);          // Do something Here with values     } while(c.moveToNext()); } c.close(); db.close();

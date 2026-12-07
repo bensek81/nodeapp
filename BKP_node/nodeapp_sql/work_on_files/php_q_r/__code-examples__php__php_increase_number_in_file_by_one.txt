@@ -1,0 +1,2 @@
+__code-examples__php__php_increase_number_in_file_by_one__?
+&lt;?php $file = 'count.txt'; $fdata = file_get_contents ( $file ); $fdata = intval($fdata) + 1; file_put_contents($file, $fdata); ?&gt;

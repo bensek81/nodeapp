@@ -1,0 +1,2 @@
+__code-examples__java__music_loop_java__?
+// Makes a music loop Thread music = new Thread() { 	public void run() { 		Clip clip; 		try { 			AudioInputStream input = AudioSystem.getAudioInputStream(new File(&quot;music.wav&quot;)); 			clip = AudioSystem.getClip(); 			clip.open(input); 			clip.loop(Clip.LOOP_CONTINUOUSLY); 			clip.start(); 		} catch (UnsupportedAudioFileException e) { 			e.printStackTrace(); 		} catch (IOException e) { 			e.printStackTrace(); 		} catch (LineUnavailableException e) { 			e.printStackTrace(); 		} 	} }; music.start();

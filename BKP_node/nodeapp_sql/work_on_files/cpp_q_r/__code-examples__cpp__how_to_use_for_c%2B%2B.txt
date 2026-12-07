@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_for_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main(){    for(int i=1; i&lt;=6; i++){       /* This statement would be executed        * repeatedly until the condition        * i&lt;=6 returns false.        */       cout&lt;&lt;&quot;Value of variable i is: &quot;&lt;&lt;i&lt;&lt;endl;    }    return 0; }

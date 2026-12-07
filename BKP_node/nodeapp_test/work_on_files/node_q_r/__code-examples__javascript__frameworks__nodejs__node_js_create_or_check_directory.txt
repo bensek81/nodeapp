@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__node_js_create_or_check_directory__?
+//Synchronously
+fs.mkdirSync('./path/to/my/directory', { recursive: true })
+
+//Asynchronously
+await fs.promise.mkdir('./path/to/my/directory', { recursive: true })

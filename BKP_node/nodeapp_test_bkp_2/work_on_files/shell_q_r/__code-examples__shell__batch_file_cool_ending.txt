@@ -1,0 +1,2 @@
+__code-examples__shell__batch_file_cool_ending__?
+:end set num=%random% if exist temp%num%.vbs goto num echo ' &gt; &quot;temp%num%.vbs&quot; echo set speech = Wscript.CreateObject(&quot;SAPI.spVoice&quot;) &gt;&gt; &quot;temp%num%.vbs&quot; echo speech.speak &quot;Goodbye&quot; &gt;&gt; &quot;temp%num%.vbs&quot; start temp%num%.vbs timeout 2 del temp%num%.vbs

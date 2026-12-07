@@ -1,0 +1,4 @@
+__code-examples__shell__reset_to_master_git__?
+git fetch origin git reset --hard origin/master
+$ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git reset --hard origin/master; git commit -m 'reset to remote';git push --force local dev

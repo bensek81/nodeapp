@@ -1,0 +1,2 @@
+__code-examples__cpp__make_cin_cout_faster__?
+int main() {     ios_base::sync_with_stdio(false);     cin.tie(NULL);     return 0; }

@@ -1,0 +1,2 @@
+__code-examples__php__force_https_with_php__?
+if($_SERVER[&quot;HTTPS&quot;] != &quot;on&quot;) {     header(&quot;Location: https://&quot; . $_SERVER[&quot;HTTP_HOST&quot;] . $_SERVER[&quot;REQUEST_URI&quot;]);     exit(); }

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__jquery_element_distance_from_top_of_window__?
+var scrollTop     = $(window).scrollTop(),
+    elementOffset = $('#my-element').offset().top,
+    distance      = (elementOffset - scrollTop);

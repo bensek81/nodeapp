@@ -1,0 +1,2 @@
+__code-examples__javascript__sweet_alert_after_click_ok_redirect__?
+swal({     title: &quot;Wow!&quot;,     text: &quot;Message!&quot;,     type: &quot;success&quot; }).then(function() {     window.location = &quot;redirectURL&quot;; }); 

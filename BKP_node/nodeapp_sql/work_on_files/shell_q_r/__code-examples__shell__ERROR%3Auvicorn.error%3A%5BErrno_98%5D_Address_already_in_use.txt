@@ -1,0 +1,2 @@
+__code-examples__shell__ERROR%3Auvicorn.error%3A%5BErrno_98%5D_Address_already_in_use__?
+sudo lsof -t -i tcp:8000 | xargs kill -9

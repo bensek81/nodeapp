@@ -1,0 +1,3 @@
+__code-examples__python__python_transpose_list__?
+list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]  numpy_array = np.array(list_of_lists) transpose = numpy_array.T  transpose_list = transpose.tolist()
+# Use numpy. T to transpose a list of lists, from kite.com  list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]  numpy_array = np.array(list_of_lists) transpose = numpy_array.T transpose `numpy_array`  transpose_list = transpose.tolist()

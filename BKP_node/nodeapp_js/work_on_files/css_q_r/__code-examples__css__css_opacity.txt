@@ -1,0 +1,7 @@
+__code-examples__css__css_opacity__?
+background: rgba(255, 255, 255, 0.25);
+.opacity30 {   opacity: 0.3;   filter: alpha(opacity=30); /* For IE8 and earlier */ }
+h1 {background-color:rgba(255,0,0,0.3);}
+.div{   opacity: 0.8; /* 1 means fully visible, 0 means invisible */ }
+div {   width: 200px;   height: 200px;   display: block;   position: relative; }  div::after {   content: &quot;&quot;;   background: url(image.jpg);   opacity: 0.5;   top: 0;   left: 0;   bottom: 0;   right: 0;   position: absolute;   z-index: -1;    }
+div {   opacity: 0.5; }

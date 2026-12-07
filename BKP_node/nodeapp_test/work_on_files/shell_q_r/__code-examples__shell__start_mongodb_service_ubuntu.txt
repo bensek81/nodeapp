@@ -1,0 +1,5 @@
+__code-examples__shell__start_mongodb_service_ubuntu__?
+sudo apt update sudo apt install -y mongodb //checking service and db sudo systemctl status mongodb or service mongodb status //start service sudo systemctl start mongod or service mongodb start //stop service sudo systemctl stop mongod  or service mongodb stop 
+sudo systemctl start mongod sudo systemctl stop mongod
+ sudo systemctl start mongodb # it will starts mongodb server
+sudo mongod --fork --config /etc/mongod.conf

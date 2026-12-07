@@ -1,0 +1,2 @@
+__code-examples__sql__left_join_in_codeigniter_query_builder__?
+$this-&gt;db-&gt;select('p.id, p.photo, p.desc, info.desc'); $this-&gt;db-&gt;from('products as p'); $this-&gt;db-&gt;join('lang_info as info', 'info.id=p.id and info.lang='.$this-&gt;lang, 'left'); $this-&gt;db-&gt;where('p.id', $this-&gt;product_id); $this-&gt;db-&gt;where_in('info.name', ['good', 'bad']);

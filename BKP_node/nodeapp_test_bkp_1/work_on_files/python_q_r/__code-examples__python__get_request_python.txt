@@ -1,0 +1,5 @@
+__code-examples__python__get_request_python__?
+import requests  x = requests.get('https://w3schools.com') print(x.status_code)
+import requests  response = requests.get('&lt;api-endpoint&gt;') response.raise_for_status()  data = response.json() print(data)
+import requests  r = requests.get('https://api.github.com', auth=('user', 'pass'))  print r.status_code print r.headers['content-type']
+# pip install requests import requests req = requests.get('&lt;url here&gt;', 'html.parser') print(req.text)

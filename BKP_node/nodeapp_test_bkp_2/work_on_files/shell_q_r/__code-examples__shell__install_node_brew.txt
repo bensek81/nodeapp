@@ -1,0 +1,4 @@
+__code-examples__shell__install_node_brew__?
+brew install node
+brew update #As a safe measure you should run brew doctor to make sure your system is ready to brew. Run the command below and follow any recommendations from brew doctor.  brew doctor #Next, add Homebrew&rsquo;s location to your $PATH in your .bash_profile or .zshrc file.  echo 'export PATH=&quot;/usr/local/opt/icu4c/sbin:$PATH&quot;' &gt;&gt; ~/.profile echo 'export PATH=&quot;/usr/local/opt/icu4c/bin:$PATH&quot;' &gt;&gt; ~/.profile #Next, install Node (npm will be installed with Node):  brew install node node -v
+$ /usr/bin/ruby -e &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)&quot;

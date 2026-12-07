@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__discord_js_remove_reaction_from_user__?
+Since this question is getting a lot of attraction, I decided to post what worked for me
+
+Remove Specific User's Specific Reaction
+
+// Channel = the channel object of the message's original channel
+// MessageID = ID of the message, if hard coding, put around quotations eg: "1234"
+
+const msg = await channel.messages.fetch(MessageID);
+
+msg.reactions.resolve("REACTION EMOJI, 
+REACTION OBJECT OR REACTION ID").users.remove("ID OR OBJECT OF USER TO REMOVE");
+Note: If using an older version of discord.js, simply replace channel.messages.fetch with channel.fetchMessage__code-examples__javascript__frameworks__react__discord_js_remove_reaction_from_user__?
+<Message>.reactions.resolve(EMOJI).users.remove(USER)
+<MessageReaction>.users.remove(USER)__code-examples__javascript__frameworks__react__discord_js_remove_reaction_from_user__?
+@client.event
+async def on_reaction_add(reaction, user):
+    if reaction.message.content == "try me":
+        await reaction.remove(user)__code-examples__javascript__frameworks__react__discord_js_remove_reaction_from_user__?
+const userReactions = message.reactions.cache.filter(reaction => reaction.users.cache.has(userId));
+
+try {
+	for (const reaction of userReactions.values()) {
+		await reaction.users.remove(userId);
+	}
+} catch (error) {
+	console.error('Failed to remove reactions.');
+}

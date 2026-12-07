@@ -1,0 +1,2 @@
+__code-examples__php__phpmyadmin_get_actual_ip__?
+select * from GLOBAL_variables where variable_name like 'hostname'; 

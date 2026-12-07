@@ -1,0 +1,2 @@
+__code-examples__java__how_to_set_current_date_in_android_studio__?
+Calendar c = Calendar.getInstance(); SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss&quot;); String strDate = sdf.format(c.getTime()); Log.d(&quot;Date&quot;,&quot;DATE : &quot; + strDate)

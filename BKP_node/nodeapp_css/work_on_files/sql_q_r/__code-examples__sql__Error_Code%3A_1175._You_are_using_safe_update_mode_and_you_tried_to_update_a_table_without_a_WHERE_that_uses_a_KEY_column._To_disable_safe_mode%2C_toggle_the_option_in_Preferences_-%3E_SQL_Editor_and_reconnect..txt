@@ -1,0 +1,3 @@
+__code-examples__sql__Error_Code%3A_1175._You_are_using_safe_update_mode_and_you_tried_to_update_a_table_without_a_WHERE_that_uses_a_KEY_column._To_disable_safe_mode%2C_toggle_the_option_in_Preferences_-%3E_SQL_Editor_and_reconnect.__?
+SET SQL_SAFE_UPDATES = 0;
+UPDATE tablename SET columnname=1;

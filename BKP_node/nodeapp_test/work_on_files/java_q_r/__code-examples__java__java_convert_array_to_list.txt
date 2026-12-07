@@ -1,0 +1,7 @@
+__code-examples__java__java_convert_array_to_list__?
+new ArrayList&lt;&gt;(Arrays.asList(array));
+String[] arr = list.toArray(new String[list.size()]);
+Integer[] spam = new Integer[] { 1, 2, 3 }; List&lt;Integer&gt; list = Arrays.asList(spam);
+new ArrayList&lt;&gt;(Arrays.asList(array)) 
+Arrays.asList(array);
+Integer[] array = new Integer[] {   23, 54, 12 };  java.util.List&lt;Integer&gt; list = java.util.Arrays.asList(array); System.out.println(list);

@@ -1,0 +1,4 @@
+__code-examples__html__webdriver_manager__?
+npm install -g webdriver-manager 
+from selenium import webdriver from webdriver_manager.chrome import ChromeDriverManager  driver = webdriver.Chrome(ChromeDriverManager().install()) 
+webdriver-manager update help webdriver-manager start help webdriver-manager clean help webdriver-manager status help 

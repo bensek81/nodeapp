@@ -1,0 +1,2 @@
+__code-examples__javascript__disable_text_selection_in_js__?
+onselectstart = (e) =&gt; {   e.preventDefault()   console.log(&quot;nope!&quot;)   }

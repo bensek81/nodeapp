@@ -1,0 +1,2 @@
+__code-examples__java__android_kill_other_app_programmatically_by_package__?
+ActivityManager am = (ActivityManager) getSystemService(Activity.ACTIVITY_SERVICE); am.killBackgroundProcesses(packageName); 	 Permission:  &lt;uses-permission android:name=&quot;android.permission.KILL_BACKGROUND_PROCESSES&quot; /&gt;

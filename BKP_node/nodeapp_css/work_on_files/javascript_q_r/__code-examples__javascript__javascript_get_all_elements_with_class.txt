@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_get_all_elements_with_class__?
+const allElementContainGrepperClassName = document.querySelectorAll('.grepper'); // =&gt; return array of all elements   const firstElementContainGrepperClassName = document.querySelector('.grepper');
+var allHiddenElements = document.getElementsByClassName(&quot;hidden&quot;);
+document.querySelectorAll(&quot;[class^=page]&quot;)

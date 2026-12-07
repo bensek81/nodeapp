@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_get_the_selected_text_of_dropdown_in_jquery__?
+$('#id').children(':selected').text();
+BY LOVE $(&quot;#Id option:selected&quot;).text()
+$('#id option:selected').text()
+ $(&quot;#mySelect option:selected&quot;).html();

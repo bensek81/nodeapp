@@ -1,0 +1,5 @@
+__code-examples__java__how_to_solve_Caused_by%3A_java.lang.IllegalStateException%3A_You_need_to_use_a_Theme.AppCompat_theme_%28or_descendant%29_with_this_activity.__?
+&lt;style name=&quot;AppFullScreenTheme&quot; parent=&quot;Theme.AppCompat.Light.NoActionBar&quot;&gt;     &lt;item name=&quot;android:windowNoTitle&quot;&gt;true&lt;/item&gt;     &lt;item name=&quot;android:windowActionBar&quot;&gt;false&lt;/item&gt;     &lt;item name=&quot;android:windowFullscreen&quot;&gt;true&lt;/item&gt;     &lt;item name=&quot;android:windowContentOverlay&quot;&gt;@null&lt;/item&gt; &lt;/style&gt;
+&lt;application     android:theme=&quot;@style/AppTheme&quot;&gt;
+&lt;activity android:name=&quot;.MainActivity&quot;     android:theme=&quot;@android:style/Theme.NoTitleBar.Fullscreen&quot; &gt;
+&lt;activity android:name=&quot;.MainActivity&quot;     android:theme=&quot;@style/AppFullScreenTheme&quot; &gt;

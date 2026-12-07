@@ -1,0 +1,5 @@
+__code-examples__java__random_between_two_numbers_java__?
+	(int)(Math.random() * ((max - min) + 1)) + min Copy
+Random r = new Random(); int low = 10; int high = 100; int result = r.nextInt(high-low) + low; 
+import java.util.concurrent.ThreadLocalRandom;  // nextInt is normally exclusive of the top value, // so add 1 to make it inclusive int randomNum = ThreadLocalRandom.current().nextInt(min, max + 1); 
+Min + (int)(Math.random() * ((Max - Min) + 1)) 

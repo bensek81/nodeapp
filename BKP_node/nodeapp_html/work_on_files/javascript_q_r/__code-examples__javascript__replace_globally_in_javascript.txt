@@ -1,0 +1,5 @@
+__code-examples__javascript__replace_globally_in_javascript__?
+var str = str.replace(/ /g,'-');
+var res = str.replace(&quot;find&quot;, &quot;replace&quot;);
+let string = 'soandso, my name is soandso';  let replaced = string.replace(/soandso/gi, 'Dylan');  console.log(replaced); //Dylan, my name is Dylan
+str.split(search).join(replacement);

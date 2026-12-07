@@ -1,0 +1,3 @@
+__code-examples__sql__run_mysql_command_from_bash__?
+mysql --user=&quot;$user&quot; --password=&quot;$password&quot; --database=&quot;$database&quot; --execute=&quot;DROP DATABASE $user; CREATE DATABASE $database;&quot; 
+apt-get install mysql-server

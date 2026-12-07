@@ -1,0 +1,2 @@
+__code-examples__css__CSS_technique_for_a_horizontal_line_with_icons_in_the_middle__?
+&lt;h1&gt;Heading&lt;/h1&gt; &lt;h1&gt;This is a longer heading&lt;/h1&gt;  h1 {   overflow: hidden;   text-align: center; }  h1:before, h1:after {   background-color: #000;   content: &quot;&quot;;   display: inline-block;   height: 1px;   position: relative;   vertical-align: middle;   width: 50%; }  h1:before {   right: 0.5em;   margin-left: -50%; }  h1:after {   left: 0.5em;   margin-right: -50%; }

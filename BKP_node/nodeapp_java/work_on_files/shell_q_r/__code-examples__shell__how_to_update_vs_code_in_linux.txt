@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_update_vs_code_in_linux__?
+sudo add-apt-repository -y &quot;deb https://packages.microsoft.com/repos/vscode stable main &quot; sudo apt update sudo apt -y install code
+wget https://vscode-update.azurewebsites.net/latest/linux-deb-x64/stable -O /tmp/code_latest_amd64.deb sudo dpkg -i /tmp/code_latest_amd64.deb 
+wget https://vscode-update.azurewebsites.net/latest/linux-deb-x64/stable -O /tmp/code_latest_amd64.deb sudo dpkg -i /tmp/code_latest_amd64.deb
+wget 'https://code.visualstudio.com/sha/download?build=stable&amp;os=linux-deb-x64' -O /tmp/code_latest_amd64.deb sudo dpkg -i /tmp/code_latest_amd64.deb 
+update vscode

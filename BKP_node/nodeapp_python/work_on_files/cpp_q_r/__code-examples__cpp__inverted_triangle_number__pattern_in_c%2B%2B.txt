@@ -1,0 +1,3 @@
+__code-examples__cpp__inverted_triangle_number__pattern_in_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	cin&gt;&gt;n; 	for(int i=1;i&lt;=n;i++) 	{ 		for(int j=1;j&lt;=n+1-i;j++) 		{ 			cout&lt;&lt;j&lt;&lt;&quot; &quot;; 		}cout&lt;&lt;endl; 			 	} 	return 0; 	 }
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	cin&gt;&gt;n;	 	for(int i=n;i&gt;=1;i--) 	{ 		for(int j=1;j&lt;=i;j++){ 			cout&lt;&lt;&quot;8*&quot;;		 		} 		cout&lt;&lt;endl; 	} 	return 0; }

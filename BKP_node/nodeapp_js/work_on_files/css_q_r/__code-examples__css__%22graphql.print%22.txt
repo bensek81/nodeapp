@@ -1,0 +1,2 @@
+__code-examples__css__%22graphql.print%22__?
+Cypress.Commands.add('createUser', ({ email, name, password }) =&gt; {  cy.request('POST', Cypress.env('apiEndpoint'), {   query: print(SIGNUP),   variables: {    input: {     email,     name,     password    }   }  }); }); 

@@ -1,0 +1,2 @@
+__code-examples__php__php_exception_message__?
+try {     throw new Exception(&quot;Some error message&quot;); } catch(Exception $e) {     echo $e-&gt;getMessage(); }

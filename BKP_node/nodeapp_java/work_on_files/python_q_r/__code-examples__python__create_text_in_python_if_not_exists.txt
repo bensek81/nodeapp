@@ -1,0 +1,3 @@
+__code-examples__python__create_text_in_python_if_not_exists__?
+#It will creates Text file in path directory using name of file.txt import os  path = 'some/path/to/file.txt' if not os.path.exists(path):     with open(path, 'w') as f:     	f.write('Hello, world') #==== OR === mode = 'a' if os.path.exists(path) else 'w' with open(path, mode) as f:     f.write('Hello, world!\n')
+#Updated dec 2020 #It will creates Text file in path directory using name of file.txt import os  path = 'some/path/to/file.txt' if not os.path.exists(path):     with open(path, 'w') as f:     	f.write('Hello, world') #==== OR === mode = 'a' if os.path.exists(path) else 'w' with open(path, mode) as f:     f.write('Hello, world!\n') 

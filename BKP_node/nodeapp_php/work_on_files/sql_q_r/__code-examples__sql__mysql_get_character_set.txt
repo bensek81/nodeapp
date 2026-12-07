@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_get_character_set__?
+SELECT default_character_set_name FROM information_schema.SCHEMATA  WHERE schema_name = &quot;schemaname&quot;;

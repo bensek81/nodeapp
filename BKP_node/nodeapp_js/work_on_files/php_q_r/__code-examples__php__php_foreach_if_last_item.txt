@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_if_last_item__?
+$numItems = count($arr); $i = 0; foreach($arr as $key=&gt;$value) {   if(++$i === $numItems) {     echo &quot;last index!&quot;;   } }    

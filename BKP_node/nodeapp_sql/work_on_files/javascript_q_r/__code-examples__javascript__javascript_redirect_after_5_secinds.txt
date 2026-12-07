@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_redirect_after_5_secinds__?
+setTimeout(function(){             window.location.href = 'https://url.com';          }, 5000);
+&lt;!DOCTYPE html&gt; &lt;html&gt; &nbsp; &nbsp;&lt;body&gt; &nbsp; &nbsp; &nbsp; &lt;script&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;setTimeout(function(){ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; window.location.href = 'https://www.tutorialspoint.com/javascript/'; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}, 5000); &nbsp; &nbsp; &nbsp; &lt;/script&gt; &nbsp; &nbsp; &nbsp; &lt;p&gt;Web page redirects after 5 seconds.&lt;/p&gt; &nbsp; &nbsp;&lt;/body&gt; &lt;/html&gt;
+// Redirect to index page after 5 sec setTimeout(function(){ window.location=&quot;index&quot;; },5000);

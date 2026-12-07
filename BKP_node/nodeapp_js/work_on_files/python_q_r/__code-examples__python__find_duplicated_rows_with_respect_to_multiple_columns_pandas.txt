@@ -1,0 +1,2 @@
+__code-examples__python__find_duplicated_rows_with_respect_to_multiple_columns_pandas__?
+df = df[df.duplicated(subset=['val1','val2'], keep=False)] print (df)    id  val1  val2 0   1   1.1   2.2 1   1   1.1   2.2 3   3   8.8   6.2 4   4   1.1   2.2 5   5   8.8   6.2

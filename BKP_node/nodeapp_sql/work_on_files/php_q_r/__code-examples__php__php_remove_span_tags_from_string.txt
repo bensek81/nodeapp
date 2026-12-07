@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_span_tags_from_string__?
+echo $new_string = preg_replace('/&lt;span[^&gt;]+\&gt;/i', '', $content); 

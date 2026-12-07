@@ -1,0 +1,2 @@
+__code-examples__cpp__Road_sign_detection_and_recognition_by_OpenCV_in_c__?
+opencv_traincascade -data data -vec signs.vec -bg bg.txt -numPos 60 -numNeg 200 -numStages 15 -w 50 -h 50 -featureType LBP 

@@ -1,0 +1,6 @@
+__code-examples__java__android_java_string_to_double__?
+public class stringtodouble { 	public static void main(String args) {     	String string = &quot;1.23&quot;;       	double decimal = Double.parseDouble(string);     } }
+String s; DecimalFormat dF = new DecimalFormat(&quot;0.00&quot;); Number num = dF.parse(s); double final = num.doubleValue();
+double total = a;        String total2 = String.valueOf(total); a = variabile inserita dall&rsquo;utente nel plain text 
+Double lat; String lat_str = &quot;17.456174&quot;; try { lat = Double.parseDouble(lat_str); }catch (NumberFormatException e) { //lat_string does not contain valid double value }   
+double a = Double.parseDouble(editText.getText().toString()); Double.toString() 

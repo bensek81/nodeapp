@@ -1,0 +1,2 @@
+__code-examples__php__the_token_has_been_blacklisted_laravel_jwt__?
+//  Men sizga bunday qilishni maslahat bermayman. Lekin u ishlaydi // I do not advise you to do so. But it works    //You can edit your config/jwt.php about line 224. 'blacklist_enabled' =&gt; env('JWT_BLACKLIST_ENABLED', false),

@@ -1,0 +1,4 @@
+__code-examples__php__bind_method_in_pdo_in_php__?
+If we had a value:  $sql = &quot;SELECT * FROM myTable WHERE id = ?&quot;; $stmt = $conn-&gt;prepare($sql); $stmt-&gt;bindValue(1,1); $stmt-&gt;execute();  If we had two values:   $sql = &quot;SELECT * FROM myTable WHERE id = ? and name = ?&quot;; $stmt = $conn-&gt;prepare($sql); $stmt-&gt;bindValue(1,1); $stmt-&gt;bindValue(2,&quot;alireza&quot;); $stmt-&gt;execute();
+$sql = &quot;SELECT * FROM myTable WHERE id = ?&quot;; $stmt = $conn-&gt;prepare($sql); $stmt-&gt;execute([$id]);
+$sql = &quot;SELECT * FROM myTable WHERE id = :id&quot;; $stmt = $conn-&gt;prepare($sql); $stmt-&gt;execute([&quot;:id&quot;=&gt;$id]);

@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_show_users__?
+select * from mysql.user; #or for less data select user, host from mysql.user;
+//To show all data use following query select * from mysql.user; // To show user and host use following query select User,Host from mysql.user;
+SELECT User FROM mysql.user;
+mysql&gt; select host, user, password from mysql.user; 
+SELECT User, Host, Password, password_expired FROM mysql.user;
+SELECT * FROM mysql.user; ## OR SELECT user, host FROM mysql.user;

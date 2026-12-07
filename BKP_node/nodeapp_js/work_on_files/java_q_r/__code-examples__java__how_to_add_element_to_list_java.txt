@@ -1,0 +1,4 @@
+__code-examples__java__how_to_add_element_to_list_java__?
+package com.journaldev.examples;  import java.util.ArrayList; import java.util.List;  public class ListAddExamples {  	public static void main(String[] args) {  		List&lt;String&gt; vowels = new ArrayList&lt;&gt;();  		vowels.add(&quot;A&quot;); // [A] 		vowels.add(&quot;E&quot;); // [A, E] 		vowels.add(&quot;U&quot;); // [A, E, U]  		System.out.println(vowels); // [A, E, U]  		vowels.add(2, &quot;I&quot;); // [A, E, I, U] 		vowels.add(3, &quot;O&quot;); // [A, E, I, O, U]  		System.out.println(vowels); // [A, E, I, O, U] 	} }
+myList.add(item)
+List mylist.addAll(secondList);

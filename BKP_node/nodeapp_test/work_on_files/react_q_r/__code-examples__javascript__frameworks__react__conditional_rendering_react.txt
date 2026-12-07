@@ -1,0 +1,90 @@
+__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+class Component extends React.Component {
+	const a = true
+	render() {
+      return (
+    	<Container>
+          {a == true
+           ? (<Button/>)
+           : null
+          }
+        </Container>    	
+	  )
+	}
+}
+
+This is staying: if a == true, render a button component. 
+Otherwise render null, in other words nothing.__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+renderElement(){
+   if(this.state.value == 'news')
+      return <Text>data</Text>;
+   return null;
+}
+
+render() {
+    return (   
+        <View style={styles.container}>
+            { this.renderElement() }
+        </View>
+    )
+}__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    
+	</div>
+  );
+}__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+// single prop
+propName={ condition ? something : somethingElse }
+propName={ condition && something }
+// multiple props
+{ ...( condition ? { ...setOfProps } : { ...setOfOtherProps })}
+{ ...( condition && { ...setOfProps })}__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+import React, { Component } from 'react';
+
+// @params [] * denotes optional param (we will need to use conditional rendering for some of these)
+// [type](Bulma CSS class): Hero type, focuses on the base styling
+// size(Bulma CSS Class): The size of the hero, small, medium, large, etc...
+// heading: The main heading
+// [subheading]: The subheading if desired
+// [alignment](Bulma CSS Class): Aligns the content horizontally
+
+// This Simple HeroComponent is bases upon the following
+// https://bulma.io/documentation/layout/hero/ 
+
+export class HeroComponent extends Component
+{
+	render() {
+		return (
+          	// The following ternary simply applies a class if it has been specified
+			<section className={"hero" + (this.props.type ? " " + this.props.type + " " : " ") + this.props.size}>
+				<div className="hero-body">
+                  	// Again, another ternary applying a class... blah blah blah....
+					<div className={"container" + this.props.alignment ? " " + this.props.alignment : ""}>
+						<h1 className="title">{this.props.heading}</h1>
+						// So, to answer the question...
+						// The following is one way to do conditional rendering, probably the simplest and cleanest
+						// If this.props.subheading exists, render <h2 .. />
+						{this.props.subheading && <h2 className="subtitle">{this.props.subheading}</h2>}
+					</div>
+				</div>
+			</section>
+		)
+	}
+}__code-examples__javascript__frameworks__react__conditional_rendering_react__?
+function Mailbox(props) {
+  const unreadMessages = props.unreadMessages;
+  return (
+    <div>
+      <h1>Hello!</h1>
+      {unreadMessages.length > 0 &&        <h2>          You have {unreadMessages.length} unread messages.        </h2>      }    </div>
+  );
+}
+
+const messages = ['React', 'Re: React', 'Re:Re: React'];
+ReactDOM.render(
+  <Mailbox unreadMessages={messages} />,
+  document.getElementById('root')
+);

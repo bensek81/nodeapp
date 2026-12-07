@@ -1,0 +1,2 @@
+__code-examples__java__java_jackson_cast_to_list__?
+ObjectMapper mapper = new ObjectMapper(); List&lt;Object&gt; participantJsonList = mapper.readValue(jsonString, new TypeReference&lt;List&lt;Object&gt;&gt;(){});

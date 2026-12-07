@@ -1,0 +1,2 @@
+__code-examples__sql__laravel_database_Using_Named_Bindings__?
+$results = DB::select('select * from users where id = :id', ['id' =&gt; 1]);

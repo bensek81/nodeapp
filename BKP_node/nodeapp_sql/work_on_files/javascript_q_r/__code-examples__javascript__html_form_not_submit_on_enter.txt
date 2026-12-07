@@ -1,0 +1,2 @@
+__code-examples__javascript__html_form_not_submit_on_enter__?
+$(document).ready(function() {   $(window).keydown(function(event){     if(event.keyCode == 13) {       event.preventDefault();       return false;     }   }); });

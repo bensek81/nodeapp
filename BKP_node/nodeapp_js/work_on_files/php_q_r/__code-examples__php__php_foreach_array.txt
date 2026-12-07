@@ -1,0 +1,7 @@
+__code-examples__php__php_foreach_array__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+$arr&nbsp;=&nbsp;array(1,&nbsp;2,&nbsp;3,&nbsp;4); foreach&nbsp;($arr&nbsp;as&nbsp;&amp;$value)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;$value&nbsp;=&nbsp;$value&nbsp;*&nbsp;2; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+$arr = array(1, 2, 3); foreach ($arr as $key =&gt; $value) {     echo &quot;{$key} =&gt; {$value} &quot;; }
+&lt;?php $age = array(&quot;Peter&quot;=&gt;&quot;35&quot;, &quot;Ben&quot;=&gt;&quot;37&quot;, &quot;Joe&quot;=&gt;&quot;43&quot;);  foreach($age as $x =&gt; $val) {   echo &quot;$x = $val&lt;br&gt;&quot;; } ?&gt;
+$arr = array( 	'key1' =&gt; 'val', 	'key2' =&gt; 'another', 	'another' =&gt; 'more stuff'  ); foreach ($arr as $key =&gt; $val){ 	//do stuff }  //or alt syntax foreach ($arr as $key =&gt; $val) :    //do stuff here as well endforeach;

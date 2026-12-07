@@ -1,0 +1,5 @@
+__code-examples__php__php_mysql_if_not_exists_insert__?
+$mysqli = new mysqli(SERVER, DBUSER, DBPASS, DATABASE); $result = $mysqli-&gt;query(&quot;SELECT id FROM mytable WHERE city = 'c7'&quot;); if($result-&gt;num_rows == 0) {      // row not found, do stuff... } else {     // do other stuff... } $mysqli-&gt;close();
+INSERT INTO table_name (firstname, lastname) SELECT 'NEW FIRSTNAME', 'NEW LASTNAME' FROM DUAL WHERE NOT EXISTS(     SELECT 1     FROM table_name     WHERE firstname = 'NEW FIRSTNAME' AND lastname = 'NEW LASTNAME' ) LIMIT 1;
+INSERT IGNORE INTO companies     (id, full_name, address, phone_number) VALUES     (1, 'Apple', '1 Infinite Loop, Cupertino, California', 18002752273); 
+INSERT IGNORE INTO `transcripts` SET `ensembl_transcript_id` = 'ENSORGT00000000001', `transcript_chrom_start` = 12345, `transcript_chrom_end` = 12678;

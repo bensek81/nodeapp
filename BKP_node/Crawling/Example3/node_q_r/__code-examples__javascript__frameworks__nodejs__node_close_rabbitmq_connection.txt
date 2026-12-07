@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__node_close_rabbitmq_connection__?
+  async sendMsg(msg) {
+    const channel = await this.initChannel();
+
+    const sendResult = channel.sendToQueue(this.queue, Buffer.from(msg), {
+      persistent: true,
+    });
+
+    if (!sendResult) {
+      await new Promise((resolve) => channel.once('drain', () => resolve));
+    }
+  }
+
+  async close() {
+    if (this.channel) await this.channel.close();
+    await this.conn.close();
+  }

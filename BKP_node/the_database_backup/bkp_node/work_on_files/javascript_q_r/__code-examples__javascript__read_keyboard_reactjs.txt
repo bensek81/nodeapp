@@ -1,0 +1,2 @@
+__code-examples__javascript__read_keyboard_reactjs__?
+handleKeyPress = (event) =&gt; {   if(event.key === 'Enter'){     console.log('enter press here! ')   } } render: function(){      return(          &lt;div&gt;            &lt;input type=&quot;text&quot; id=&quot;one&quot; onKeyPress={this.handleKeyPress} /&gt;         &lt;/div&gt;      ); }

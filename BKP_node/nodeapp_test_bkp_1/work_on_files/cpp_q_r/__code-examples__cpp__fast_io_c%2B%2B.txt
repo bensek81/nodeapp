@@ -1,0 +1,5 @@
+__code-examples__cpp__fast_io_c%2B%2B__?
+#define fast ios_base::sync_with_stdio(false); cin.tie(NULL);
+#include &lt;bits/stdc++.h&gt; using namespace std;  template &lt;typename T&gt; void in(T&amp; x) // fast input {     x = 0; T f = 1;     char ch = getchar();     while (!isdigit(ch)) f = ch == '-' ? - f : f, ch = getchar();     while (isdigit(ch)) x = x * 10 + ch - '0', ch = getchar();     x *= f; }  template&lt;typename T&gt; void out(T n) //fast output {  	bool neg = 0;   	if (n &lt; 0)  		n *= -1, neg = 1;   	char snum[20];  	int i = 0;  	do 	{  		snum[i++] = n % 10 + '0';  		n /= 10;  	}   	while (n);  	--i;   	if (neg)  		putchar('-');   	while (i &gt;= 0)  		putchar(snum[i--]);   	putchar('\n');  }   main() { //My Test   	int n; 	in(n);   	out(n); } 
+fastio.pythonanywhere.com    /* A tool to optimize execution time of C++ codes by replacing methods of reading and writing variables */
+#define FastIO ios_base::sync_with_stdio(false); cin.tie(NULL); 

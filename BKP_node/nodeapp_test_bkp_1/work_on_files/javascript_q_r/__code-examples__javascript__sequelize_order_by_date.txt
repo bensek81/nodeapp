@@ -1,0 +1,2 @@
+__code-examples__javascript__sequelize_order_by_date__?
+Users.findAll({ order: [['updatedAt', 'DESC']]}); // or ASC

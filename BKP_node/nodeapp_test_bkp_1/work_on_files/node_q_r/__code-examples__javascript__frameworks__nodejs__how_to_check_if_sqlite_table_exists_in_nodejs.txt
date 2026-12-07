@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__how_to_check_if_sqlite_table_exists_in_nodejs__?
+const sqlite3 = require( 'sqlite3' );
+const db = new sqlite3.Database( './db.sqlite' );
+
+db.get( 'SELECT name FROM sqlite_master WHERE type=table AND name=?', tbl, ( err, row ) => {
+  if ( err ) { console.error( err ); }
+} );const sqlite3 = require( 'sqlite3' );
+const db = new sqlite3.Database( './db.sqlite' );
+
+db.get( 'SELECT name FROM sqlite_master WHERE type=table AND name=?', tbl, ( err, row ) => {
+	if ( err ) { console.error( err ); }
+} );

@@ -1,0 +1,7 @@
+__code-examples__php__get_day_of_month_php__?
+$month = date(&quot;m&quot;,strtotime($mydate));
+$dayofweek = date('w', strtotime($date)); $result    = date('Y-m-d', strtotime(($day - $dayofweek).' day', strtotime($date)));
+$lastDateOfNextMonth =strtotime('last day of next month') ;  $lastDay = date('d/m/Y', $lastDateOfNextMonth);     print_r($lastDay);
+// get day of month php // Method 1; some server not work, I had check php 7.3.24 not worked, php 7.3.8 worked cal_days_in_month(CAL_GREGORIAN, $month, $year) echo (cal_days_in_month(CAL_GREGORIAN, 2, 2020)); // =&gt; 29  // Method 2; function days_in_month($month, $year) {     // calculate number of days in a month     return $month == 2 ? ($year % 4 ? 28 : ($year % 100 ? 29 : ($year % 400 ? 28 : 29))) : (($month - 1) % 7 % 2 ? 30 : 31); }  // Method 3; echo (date('t', strtotime('2020-02-1')));	// 29   
+echo cal_days_in_month(CAL_GREGORIAN, 8, 2009); 
+$mydate = '2016-01-01'; echo date('l, F jS, Y', strtotime($mydate)); # Friday, January 1st, 2016 

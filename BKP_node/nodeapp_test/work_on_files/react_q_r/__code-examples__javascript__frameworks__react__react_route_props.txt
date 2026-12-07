@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__react_route_props__?
+<Route
+  path='/dashboard'
+  render={(props) => (
+    <Dashboard {...props} isAuthed={true} />
+  )}
+/>__code-examples__javascript__frameworks__react__react_route_props__?
+        <Route
+          path="/page"
+          render={() => (
+            <Page
+            //pass the props through the route
+              username={username}
+              password={password}
+              email={email}
+            />
+          )}
+          exact={true}
+        />

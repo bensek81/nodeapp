@@ -1,0 +1,4 @@
+__code-examples__php__laravel_target_class_does_not_exist__?
+//accessing any function in the controller (this is web.php file) use App\Http\Controllers\PostsController;  Route::get('/post', 'App\Http\Controllers\PostsController@index');
+Uncomment this line in app&gt;&gt;provider&gt;&gt;RouteServiceProvider.php file // protected $namespace = 'App\\Http\\Controllers';
+ Route::get('/users', [UserController::class, 'index']);

@@ -1,0 +1,4 @@
+__code-examples__java__java_wait_2_seconds__?
+try         {     Thread.sleep(1000); }  catch(InterruptedException ex)  {     Thread.currentThread().interrupt(); } 
+Syntax : ========================================================= 	Thread.sleep(1000); // 1000 milliseconds..          | ========================================================= int i=0; for(;;){ 	Thread.sleep(2000); // set time delay to 2 seconds..    	System.out.println(i++); // output : every output will display after 2 seconds..   	 }
+/** from: java.util.concurrent.TimeUnit **/  // Sleep for 1 second TimeUnit.SECONDS.sleep(1);  // Sleep for 1 minute TimeUnit.MINUTES.sleep(1);

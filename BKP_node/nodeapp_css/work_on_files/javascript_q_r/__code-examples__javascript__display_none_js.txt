@@ -1,0 +1,5 @@
+__code-examples__javascript__display_none_js__?
+document.getElementById(&quot;myDIV&quot;).style.display = &quot;none&quot;;
+document.getElementById(&quot;someElementId&quot;).style.display = &quot;block&quot;;
+// 1) Hide an element based on its respective &quot;ID&quot; document.getElementById(&quot;elemID&quot;).style.display = &quot;none&quot;;  // 2) Hide an element based on its respective &quot;class&quot; name (this will hide multiple items if they share the same class!) document.getElementsByClassName('elemClass').style.display = &quot;none&quot;;  // 3) Hide an element based on its respective &quot;HTML tag&quot; (the below example detects &lt;li&gt; tags) document.getElementsByTagName(&quot;LI&quot;).style.display = &quot;none&quot;;  // 4) Hide an element based on its &quot;Name attribute&quot; (the below example detects element with the name &quot;fname&quot;) document.getElementsByName(&quot;fname&quot;).style.display = &quot;none&quot;;
+&lt;style&gt;body{display:none;}&lt;/style&gt;

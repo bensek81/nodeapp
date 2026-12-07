@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__press_enter_reaction_js__?
+window.addEventListener('keypress', (e) => {
+        if (e.key !== "Enter") return
+        addTask()
+    })

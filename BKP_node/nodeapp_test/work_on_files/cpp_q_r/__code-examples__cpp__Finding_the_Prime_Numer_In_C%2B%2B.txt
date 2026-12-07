@@ -1,0 +1,2 @@
+__code-examples__cpp__Finding_the_Prime_Numer_In_C%2B%2B__?
+#include &lt;iostream&gt;#include &lt;conio.h&gt;using namespace std;int main (){    int i,n;    int count =0;    cout &lt;&lt;&quot;enter a number=&quot;;    cin &gt;&gt;n;    for (i=1;i&lt;=n;i++)    {        if (n%i==0)        count++;    }    if (count==2)    cout&lt;&lt;n&lt;&lt;&quot;prime number.&quot;;    else     cout &lt;&lt;n&lt;&lt;&quot;not prime number.&quot;;    return 0;}

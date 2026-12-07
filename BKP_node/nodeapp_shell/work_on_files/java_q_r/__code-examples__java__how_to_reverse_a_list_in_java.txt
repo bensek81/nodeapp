@@ -1,0 +1,4 @@
+__code-examples__java__how_to_reverse_a_list_in_java__?
+    List&lt;String&gt; stringList = Arrays.asList(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;);     Collections.reverse(stringList);     assertThat(stringList).containsExactly(&quot;C&quot;, &quot;B&quot;, &quot;A&quot;);
+//import java.util.Collections; //create and add items to list Collectons.reverse(list);
+public static void main(String[] args) {          ArrayList&lt;Integer&gt;list = new ArrayList&lt;&gt;();         for(int i = 1; i &lt; 6; i++){ // bu element index degil.             list.add(i);         }         System.out.println(list); // [1, 2, 3, 4, 5]          for (int i = list.size()-1; i &gt;= 0; i--) {             int each = list.get(i);  // unboxing             System.out.print(each + &quot; &quot;); // 5 4 3 2 1         }

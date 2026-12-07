@@ -1,0 +1,2 @@
+__code-examples__sql__sqlite_busy%3A_database_is_locked__?
+SQLITE_BUSY means that another database connection (probably in another process) is using the database in a way that prevents you from using it. SQLITE_LOCKED means the source of contention is internal and comes from the same database connection that received the SQLITE_LOCKED error.

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_or__?
+Used alongside WHERE to include data when either condition is true. Example: Returns users that live in either Sheffield or Manchester. SELECT * FROM users WHERE city = 'Sheffield' OR 'Manchester';

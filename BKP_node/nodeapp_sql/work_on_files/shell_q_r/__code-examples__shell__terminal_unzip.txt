@@ -1,0 +1,7 @@
+__code-examples__shell__terminal_unzip__?
+// install sudo apt install zip unzip  // zip zip -r example.zip original_folder  // unzip unzip file.zip -d destination_folder
+sudo apt-get install unzip unzip file.zip
+unzip file.zip -d destination_folder 
+# basic command unzip filename.zip  # Use the following options to modify how the base unzip command works:  -d /path/to/extact/location: Unzip an archive to a different directory. -j: Unzip without creating new folders, if the zipped archive contains a folder structure. -l: Lists the contents of an archive file without extracting it. -n: Do not overwrite existing files; supply an alternative filename instead. -o: Overwrite files, if relevant. -P password: Supplies a password to unzip a protected archive file. -q: Unzips without writing status messages to the standard output. -t: Tests whether an archive file is valid. -v: Displays detailed (verbose) information about the archive without extracting it. -x filename: Extract the archive but do not extract the specified files.
+unzip zipped_file.zip -d unzipped_directory
+unzip zipname.zip

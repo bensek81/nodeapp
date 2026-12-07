@@ -1,0 +1,5 @@
+__code-examples__python__python_get_numbers_from_string__?
+&gt;&gt;&gt; str = &quot;h3110 23 cat 444.4 rabbit 11 2 dog&quot; &gt;&gt;&gt; [int(s) for s in str.split() if s.isdigit()] [23, 11, 2] 
+string = &quot;abc123&quot; # Method 1 ''.join(char for char in string if char.isdigit())  #Method 2 import re re.sub(&quot;[^0-9]&quot;, &quot;&quot;, string)
+string = &quot;I am 14 years old&quot; for i in string.split():   if i.isdigit():     print(i) print() 
+&gt;&gt;&gt; import re &gt;&gt;&gt; string1 = &quot;498results should get&quot; &gt;&gt;&gt; int(re.search(r'\d+', string1).group()) 498

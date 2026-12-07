@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_backup_mysql_database_linux__?
+mysqldump -u&lt;user_name&gt; -p&lt;user_password&gt; &lt;database_name&gt; &gt; &lt;file_name&gt;.sql
+mysqldump -u username -p databasename &gt; database_backup.sql
+mysqldump database_name &gt; database_name.sql
+mysql -u&lt;user_name&gt; -puser_password&gt; &lt;database_name&gt; source /path/db.sql

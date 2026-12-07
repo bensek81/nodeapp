@@ -1,0 +1,2 @@
+__code-examples__css__inherit_styles__?
+@mixin stuff {   color: red; } .foo {   @include stuff; }  .bar {   @include stuff; }

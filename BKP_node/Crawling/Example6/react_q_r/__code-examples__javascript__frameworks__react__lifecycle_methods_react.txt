@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+Every component in React goes through a lifecycle of events. I like to think of them as going through a cycle of birth, growth, and death.
+
+Mounting – Birth of your component
+Update – Growth of your component
+Unmount – Death of your component__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+class Clock extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {date: new Date()};
+  }
+
+  componentDidMount() {  }
+  componentWillUnmount() {  }
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+INITIALIZATION= setup props and state 
+MOUNTING= constructor->componentWillMount->render->componentDidMount//Birth
+UPDATE= shouldComponentUpdate->componentWillUpdate->render
+  		->componentDidUpdate //Growth
+UNMOUNTING= componentWillUnmount //Death__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+class Test extends React.Component {
+  constructor() {
+    console.log('Constructor')
+    super();
+    this.state = {
+      count: 0
+    };
+  }
+
+  componentDidMount() {
+    console.log("component did mount");
+  }
+  componentDidUpdate() {
+    console.log("component did update");
+  }
+
+  onClick = () => {
+    this.setState({ count: this.state.count + 1 });
+  };
+  render() {
+    console.log("render");
+    return (
+      <div>
+        Hello Test
+        <button onClick={this.onClick}>
+      		{this.state.count}
+		</button>
+      </div>
+    );
+  }
+}
+
+
+//--for first time
+//Constructor
+//render
+//component did mount
+//--for any update
+//render
+//component did update__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+shouldComponentUpdate(nextProps, nextState) {
+  return true;
+}__code-examples__javascript__frameworks__react__lifecycle_methods_react__?
+componentDidMount()

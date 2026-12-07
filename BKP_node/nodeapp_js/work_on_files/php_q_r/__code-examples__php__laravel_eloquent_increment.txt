@@ -1,0 +1,2 @@
+__code-examples__php__laravel_eloquent_increment__?
+Customer::find($customer_id)-&gt;increment('loyalty_points');       // increment by 20    Customer::find($customer_id)-&gt;increment('loyalty_points',20);

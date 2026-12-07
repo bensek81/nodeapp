@@ -1,0 +1,2 @@
+__code-examples__python__Can_only_use_.dt_accessor_with_datetimelike_values__?
+df['Date'] = pd.to_datetime(df['Date'], errors='coerce') 

@@ -1,0 +1,2 @@
+__code-examples__sql__login_failed_for_login_due_to_trigger_execution__?
+SELECT * FROM sys.server_triggers; DISABLE TRIGGER triggername ON ALL SERVER;

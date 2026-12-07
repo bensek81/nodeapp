@@ -1,0 +1,2 @@
+__code-examples__php__get_url_segment_in_php__?
+$uri_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH); $uri_segments = explode('/', $uri_path);  echo $uri_segments[0]; // for www.example.com/user/account you will get 'user'

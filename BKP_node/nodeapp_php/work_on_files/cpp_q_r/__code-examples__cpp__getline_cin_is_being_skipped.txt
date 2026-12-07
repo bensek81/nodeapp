@@ -1,0 +1,2 @@
+__code-examples__cpp__getline_cin_is_being_skipped__?
+// The reason getline is not getting user input is because // getline does not remove new lines from the buffer. // Before calling getline(), use cin.ignore() to clear the buffer  std::cin.ignore(); getline(std::cin, str);

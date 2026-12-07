@@ -1,0 +1,2 @@
+__code-examples__cpp__ouvrir_un_fichier_en_cpp__?
+#include &lt;iostream&gt; #include &lt;fstream&gt; #include &lt;string&gt; using namespace std;   int main() {    ifstream fichier(&quot;YOUR_FILE&quot;);     if(fichier) {       string ligne;        while(getline(fichier, ligne)) {          cout &lt;&lt; ligne &lt;&lt; endl;       }    } else {       cout &lt;&lt; &quot;ERREUR: Impossible d'ouvrir le fichier en lecture.&quot; &lt;&lt; endl;    }    return 0; }

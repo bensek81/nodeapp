@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_a_variable_is_tring_c%2B%2B__?
+	if (typeid(variable) == typeid(std::string)) { 		std::cout &lt;&lt; variable &lt;&lt; &quot; is a string&quot; &lt;&lt; std::endl; 	} 	else { 		std::cout &lt;&lt; variable &lt;&lt; &quot; is not a string&quot; &lt;&lt; std::endl; 	}

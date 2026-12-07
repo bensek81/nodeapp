@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_delete_all_duplicate_items_in_mysql__?
+DELETE FROM FriendsData WHERE fID         NOT IN ( SELECT fID FROM FriendsData                     GROUP BY UserID, FriendsUserID, IsSpecial, CreatedBy) 

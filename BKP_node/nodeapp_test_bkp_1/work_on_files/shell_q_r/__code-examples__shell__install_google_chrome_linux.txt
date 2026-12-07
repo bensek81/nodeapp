@@ -1,0 +1,6 @@
+__code-examples__shell__install_google_chrome_linux__?
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb sudo apt install ./google-chrome-stable_current_amd64.deb
+sudo apt update sudo apt upgrade sudo apt install wget wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb sudo dpkg -i google-chrome-stable_current_amd64.deb sudo apt-get install -f google-chrome
+sudo dpkg -i --force-depends google-chrome-stable_current_amd64.deb 
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm sudo dnf localinstall ./google-chrome-stable_current_x86_64.rpm
+chrome 

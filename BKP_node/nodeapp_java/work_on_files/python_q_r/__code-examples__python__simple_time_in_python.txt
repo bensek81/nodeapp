@@ -1,0 +1,2 @@
+__code-examples__python__simple_time_in_python__?
+t = time.localtime()            # Gets the local time current_time = time.strftime(&quot;%H:%M&quot;, t)          # Gets the time in the desired format current_time = &quot;The time is &quot; + current_time  

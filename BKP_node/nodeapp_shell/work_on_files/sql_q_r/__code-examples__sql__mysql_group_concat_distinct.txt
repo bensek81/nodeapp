@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_group_concat_distinct__?
+SELECT GROUP_CONCAT(DISTINCT categories ORDER BY categories ASC SEPARATOR ' ') FROM table 

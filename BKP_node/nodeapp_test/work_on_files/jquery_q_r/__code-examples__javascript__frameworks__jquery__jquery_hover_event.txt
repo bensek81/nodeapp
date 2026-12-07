@@ -1,0 +1,66 @@
+__code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$( "td" ).hover(
+  	() => { //hover
+    	$(this).addClass("hover");
+  	}, 
+  	() => { //out
+    	$(this).removeClass("hover");
+  	}
+);
+
+//or
+$( "td" )
+  	.mouseover( () => {
+    	$(this).addClass("hover");
+  	}) 
+  	.mouseout( () => {
+    	$(this).removeClass("hover");
+  	}
+);
+
+//or
+$( "td" )
+  	.mouseenter( () => {
+    	$(this).addClass("hover");
+  	}) 
+  	.mouseleave( () => {
+    	$(this).removeClass("hover");
+  	}
+);__code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$( "div.enterleave" )
+  .mouseenter(function() {
+    n += 1;
+    $( this ).find( "span" ).text( "mouse enter x " + n );
+  })
+  .mouseleave(function() {
+    $( this ).find( "span" ).text( "mouse leave" );
+  });__code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$(".selector").on({
+    mouseenter: function () {
+        //stuff to do on mouse enter
+    },
+    mouseleave: function () {
+        //stuff to do on mouse leave
+    }
+});
+__code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$(document).ready(function() {
+            $("p").hover(function() {
+                $(this).css("background-color", "green");
+            }, function() {
+                $(this).css("background-color", "yellow");
+            });
+        });__code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$("#p1").hover(function(){
+
+  alert("You entered p1!");
+
+ },
+
+ function(){
+
+  alert("Bye! You now leave p1!");
+
+});
+ __code-examples__javascript__frameworks__jquery__jquery_hover_event__?
+$( selector ).mouseenter( handlerIn ).mouseleave( handlerOut );

@@ -1,0 +1,2 @@
+__code-examples__java__find_shortest_string_in_array_java__?
+public static String smallest(String words[]) {     if (words == null || words.length &lt; 1) {         return &quot;&quot;;     }     String smallest = words[0];     for (int i = 1; i &lt; words.length; i++) {         if (words[i].length() &lt; smallest.length()) {             smallest = words[i];         }     }     return smallest; }// smallest

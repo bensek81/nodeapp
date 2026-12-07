@@ -1,0 +1,2 @@
+__code-examples__python__count_the_frequency_of_words_in_a_file__?
+from collections import Counter def word_count(fname):         with open(fname) as f:                 return Counter(f.read().split())  print(&quot;Number of words in the file :&quot;,word_count(&quot;test.txt&quot;))

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_set_height_of_material_ui_dialog_react__?
+import { makeStyles } from '@material-ui/core/styles';  const useStyles = makeStyles(theme =&gt; ({     dialogPaper: {                 height : '400px'     }, }));  //then in your dialog  &lt;Dialog  classes={{ paper : classes.dialogPaper}} &gt;     //...  &lt;/Dialog&gt;

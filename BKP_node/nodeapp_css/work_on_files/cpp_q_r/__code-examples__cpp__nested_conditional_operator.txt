@@ -1,0 +1,2 @@
+__code-examples__cpp__nested_conditional_operator__?
+	cout &lt;&lt; &quot;Execute expression using &quot;     &lt;&lt; &quot;ternary operator: &quot;;     int a = 2 &gt; 3 ? 2 : 3 &gt; 4 ? 3 : 4;     cout &lt;&lt; a &lt;&lt; endl;            cout &lt;&lt; &quot;Execute expression using &quot;     &lt;&lt; &quot;if else statement: &quot;;     if ( 2 &gt; 3 )         cout &lt;&lt; &quot;2&quot;;     else if ( 3 &gt; 4 )         cout &lt;&lt; &quot;3&quot;;     else          cout &lt;&lt; &quot;4&quot;;

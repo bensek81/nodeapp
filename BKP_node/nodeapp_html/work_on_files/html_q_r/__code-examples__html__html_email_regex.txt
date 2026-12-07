@@ -1,0 +1,3 @@
+__code-examples__html__html_email_regex__?
+&lt;input name=&quot;email&quot; type=&quot;email&quot; pattern=&quot;[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{1,63}$&quot; class=&quot;form-control&quot; placeholder=&quot;Email*&quot; id=&quot;email&quot; required=&quot;&quot;&gt; 
+var email = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$/; 

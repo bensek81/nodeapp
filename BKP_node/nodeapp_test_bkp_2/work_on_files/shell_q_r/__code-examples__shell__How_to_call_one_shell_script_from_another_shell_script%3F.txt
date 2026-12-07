@@ -1,0 +1,2 @@
+__code-examples__shell__How_to_call_one_shell_script_from_another_shell_script%3F__?
+ #!/bin/bash  #By Andrei Krasutski  SCRIPT_PATH=&quot;/path/to/script.sh&quot;  # Here you execute your script &quot;$SCRIPT_PATH&quot;  # or . &quot;$SCRIPT_PATH&quot;  # or source &quot;$SCRIPT_PATH&quot;  # or bash &quot;$SCRIPT_PATH&quot;  # or eval '&quot;$SCRIPT_PATH&quot;'  # or OUTPUT=$(&quot;$SCRIPT_PATH&quot;) echo $OUTPUT  # or OUTPUT=`&quot;$SCRIPT_PATH&quot;` echo $OUTPUT  # or (&quot;$SCRIPT_PATH&quot;)  # or (exec &quot;$SCRIPT_PATH&quot;)

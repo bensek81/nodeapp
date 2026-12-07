@@ -1,0 +1,7 @@
+__code-examples__php__array_values_php__?
+array_values(array)
+&lt;?php    $array = array(&quot;size&quot; =&gt; &quot;XL&quot;, &quot;color&quot; =&gt; &quot;gold&quot;);  print_r(array_values($array));  ?&gt;
+ &lt;?php $array&nbsp;=&nbsp;array(&quot;size&quot;&nbsp;=&gt;&nbsp;&quot;XL&quot;,&nbsp;&quot;color&quot;&nbsp;=&gt;&nbsp;&quot;gold&quot;); print_r(array_values($array)); ?&gt; // [&quot;XL&quot;,&quot;gold&quot;]  
+ &lt;?php $array&nbsp;=&nbsp;array( &nbsp;&nbsp;&nbsp;&nbsp;&quot;foo&quot;&nbsp;=&gt;&nbsp;&quot;bar&quot;, &nbsp;&nbsp;&nbsp;&nbsp;&quot;bar&quot;&nbsp;=&gt;&nbsp;&quot;foo&quot;, );  //&nbsp;as&nbsp;of&nbsp;PHP&nbsp;5.4 $array&nbsp;=&nbsp;[ &nbsp;&nbsp;&nbsp;&nbsp;&quot;foo&quot;&nbsp;=&gt;&nbsp;&quot;bar&quot;, &nbsp;&nbsp;&nbsp;&nbsp;&quot;bar&quot;&nbsp;=&gt;&nbsp;&quot;foo&quot;, ]; ?&gt;  
+&lt;?php  function data() {     $out[0] = &quot;abc&quot;;     $out[1] = &quot;def&quot;;     $out[2] = &quot;ghi&quot;;     return $out; }  $data = data(); foreach($data as $items){     echo $items; } 
+&lt;?php $array = array(     &quot;foo&quot; =&gt; &quot;bar&quot;,     &quot;bar&quot; =&gt; &quot;foo&quot;, );  // as of PHP 5.4 $array = [     &quot;foo&quot; =&gt; &quot;bar&quot;,     &quot;bar&quot; =&gt; &quot;foo&quot;, ]; ?&gt; 

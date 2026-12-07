@@ -1,0 +1,3 @@
+__code-examples__html__input_date_max_today__?
+&lt;input type=&quot;date&quot; class=&quot;form-control &quot; name=&quot;tugash&quot; value=&quot;{{ $end_time }}&quot; max=&quot;{{ $max-&gt;time }}&quot; min=&quot;{{ $min-&gt;time }}&quot;&gt;
+// Use Javascript var today = new Date(); var dd = today.getDate(); var mm = today.getMonth()+1; //January is 0 so need to add 1 to make it 1! var yyyy = today.getFullYear(); if(dd&lt;10){   dd='0'+dd }  if(mm&lt;10){   mm='0'+mm }   today = yyyy+'-'+mm+'-'+dd; document.getElementById(&quot;datefield&quot;).setAttribute(&quot;min&quot;, today);

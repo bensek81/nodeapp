@@ -1,0 +1,2 @@
+__code-examples__java__print_values_of_bst_java__?
+ void printTree(TreeNode node, String prefix)  {     if(node == null) return;      System.out.println(prefix + &quot; + &quot; + node.data);     printTree(node.left , prefix + &quot; &quot;);     printTree(node.right , prefix + &quot; &quot;);  }

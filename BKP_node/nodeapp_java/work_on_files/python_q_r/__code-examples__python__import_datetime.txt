@@ -1,0 +1,5 @@
+__code-examples__python__import_datetime__?
+from datetime import datetime  date = datetime.now() print(date) # Prints in the format year, month, day, hour, minute, second, and microsecond
+from datetime import datetime as d date = d.now() print(date.strftime(&quot;%Y-%m-%d %H:%M:%S&quot;))
+import datetime  x = datetime.datetime(2018, 9, 15)  print(x.strftime(&quot;%b %d %Y %H:%M:%S&quot;)) 
+import datetime now = datetime.datetime.now() print(now.year, now.month, now.day, now.hour, now.minute, now.second)

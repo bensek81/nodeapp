@@ -1,0 +1,2 @@
+__code-examples__php__category_name_wp_query__?
+$query = new WP_Query( array( 'category_name' =&gt; 'staff' ) );  cat (int) &ndash; use category id. category_name (string) &ndash; use category slug. category__and (array) &ndash; use category id. category__in (array) &ndash; use category id. category__not_in (array) &ndash; use category id.

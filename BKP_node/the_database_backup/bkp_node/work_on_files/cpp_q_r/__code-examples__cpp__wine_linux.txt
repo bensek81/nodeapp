@@ -1,0 +1,7 @@
+__code-examples__cpp__wine_linux__?
+wget -nc https://dl.winehq.org/wine-builds/winehq.key sudo apt-key add winehq.key 
+sudo apt install --install-recommends winehq-staging 
+sudo apt install --install-recommends winehq-stable 
+sudo apt install --install-recommends winehq-devel 
+sudo dpkg --add-architecture i386  
+sudo apt install --install-recommends winehq-stable

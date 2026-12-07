@@ -1,0 +1,3 @@
+__code-examples__cpp__find_function_in_c%2B%2B__?
+#include &lt;algorithm&gt; #include &lt;vector&gt;  if ( std::find(vec.begin(), vec.end(), item) != vec.end() )    do_this(); else    do_that();
+// find function for strings // my linkedin : https://www.linkedin.com/in/vaalarivan-prasanna-3a07bb203/ str = &quot;Ilayathapathy&quot;; subStr = &quot;thalapathy&quot;; cout &lt;&lt; str.find(subStr, 1);  // prints 5 (first occurrence of substring \n // starting at index 1

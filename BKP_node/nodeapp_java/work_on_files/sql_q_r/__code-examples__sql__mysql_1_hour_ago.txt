@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_1_hour_ago__?
+DELETE FROM wp_posts  WHERE post_date &lt; DATE_SUB(NOW(), INTERVAL 1 HOUR)    AND post_status = 'publish' 

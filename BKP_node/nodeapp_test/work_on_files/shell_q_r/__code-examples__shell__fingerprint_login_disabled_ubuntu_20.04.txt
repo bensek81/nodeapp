@@ -1,0 +1,2 @@
+__code-examples__shell__fingerprint_login_disabled_ubuntu_20.04__?
+sudo apt-add-repository ppa:fingerprint/fingerprint-gui &amp;&amp; sudo apt-get update  sudo apt-get install libbsapi policykit-1-fingerprint-gui fingerprint-gui

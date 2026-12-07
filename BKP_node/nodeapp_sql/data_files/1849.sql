@@ -1,0 +1,9 @@
+1849
+
+Tue Oct 12 2021 10:56:43 GMT+0100 (GMT+01:00)
+
+ month mysql
+
+SELECT
+  MONTH("2017-06-15");
+

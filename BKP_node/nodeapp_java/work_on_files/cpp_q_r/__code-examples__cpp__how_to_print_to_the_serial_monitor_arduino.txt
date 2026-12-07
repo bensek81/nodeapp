@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_to_the_serial_monitor_arduino__?
+void setup() {     Serial.begin( 9600 ); }  void loop() {     // This will write to the monitor and end the line     Serial.println( &quot;test text&quot; );        // This will write to the monitor but will not end the line     Serial.print( &quot;test text&quot; ); } 

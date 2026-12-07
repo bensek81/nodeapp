@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_the_calendar_of_current_month_in_python__?
+import calendar import datetime month = datetime.date.today().month year = datetime.date.today().year print (calendar.month(year,month))

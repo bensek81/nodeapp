@@ -1,0 +1,2 @@
+__code-examples__css__ubuntu_toggle_always_on_top__?
+bash -c 'wmctrl -r :ACTIVE: -b $([[ $(xprop -id $(xprop -root -f _NET_ACTIVE_WINDOW 0x &quot; \$0\\n&quot; _NET_ACTIVE_WINDOW | awk &quot;{print \$2}&quot;) _NET_WM_STATE) =~ &quot;ABOVE&quot; ]] &amp;&amp; echo &quot;remove&quot; || echo &quot;add&quot;),above'

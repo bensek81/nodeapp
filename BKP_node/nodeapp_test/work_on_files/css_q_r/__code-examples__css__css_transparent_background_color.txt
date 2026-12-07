@@ -1,0 +1,7 @@
+__code-examples__css__css_transparent_background_color__?
+/* Use RGBA */ background-color: rgba(255, 255, 0, 0.75); /* Transparent Yellow */
+div { 	background: transparent }
+body {   background-color: rgb(255,255,255); }
+.opacity30 {   opacity: 0.3;   filter: alpha(opacity=30); /* For IE8 and earlier */ }
+html,body {   background-color: red; }
+div {  opacity:25% ;  }

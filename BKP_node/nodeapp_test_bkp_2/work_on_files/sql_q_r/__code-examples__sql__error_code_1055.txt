@@ -1,0 +1,2 @@
+__code-examples__sql__error_code_1055__?
+SELECT name, ANY_VALUE(address), MAX(age) FROM t GROUP BY name;

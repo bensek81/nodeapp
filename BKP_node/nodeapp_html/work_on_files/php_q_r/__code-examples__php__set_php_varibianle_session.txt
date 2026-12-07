@@ -1,0 +1,2 @@
+__code-examples__php__set_php_varibianle_session__?
+&lt;?php    // Start the session   session_start(); ?&gt; &lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;body&gt;   &lt;?php     // Set session variables     $_SESSION[&quot;color&quot;]= &quot;blue&quot;;     $_SESSION[&quot;animal&quot;]= &quot;dog&quot;;     echo &quot;The session variable are set up.&quot;;   ?&gt;   &lt;/body&gt; &lt;/html&gt;

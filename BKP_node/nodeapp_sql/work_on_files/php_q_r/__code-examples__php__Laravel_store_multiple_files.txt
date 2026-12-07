@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_store_multiple_files__?
+    public function fileUpload(Request $request)     {         if ($request-&gt;hasfile('filenames')) {             foreach ($request-&gt;file('filenames') as $file) {                 $name = $file-&gt;getClientOriginalName();                 $file-&gt;move(public_path() . '/mytestfile/', $name);                 $data[] = $name;             }             return back()-&gt;with('Success!','Data Added!');         }     } 

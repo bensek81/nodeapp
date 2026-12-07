@@ -1,0 +1,4 @@
+__code-examples__php__get_result_count_codeigniter__?
+$this-&gt;db   -&gt;where(['field'=&gt;'foo'])   -&gt;from(&quot;tablename&quot;)   -&gt;count_all_results();  //OR  $this-&gt;db   -&gt;where(['field'=&gt;'foo'])   -&gt;count_all_results(&quot;tablename&quot;);
+public function record_count() {    return $this-&gt;db-&gt;count_all(&quot;tablename&quot;); }
+$this-&gt;db-&gt;select('id'); $this-&gt;db-&gt;from('table'); $this-&gt;db-&gt;where($your_conditions); $num_results = $this-&gt;db-&gt;count_all_results();

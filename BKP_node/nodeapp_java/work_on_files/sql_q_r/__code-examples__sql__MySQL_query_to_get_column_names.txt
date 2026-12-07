@@ -1,0 +1,3 @@
+__code-examples__sql__MySQL_query_to_get_column_names__?
+SELECT `COLUMN_NAME`  FROM `INFORMATION_SCHEMA`.`COLUMNS`  WHERE `TABLE_SCHEMA`='yourdatabasename'      AND `TABLE_NAME`='yourtablename'; 
+SELECT table_name, column_name from information_schema.columns WHERE column_name LIKE '%column_name_to_search%';

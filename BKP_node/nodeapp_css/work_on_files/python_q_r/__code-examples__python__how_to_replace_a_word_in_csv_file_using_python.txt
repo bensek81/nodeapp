@@ -1,0 +1,2 @@
+__code-examples__python__how_to_replace_a_word_in_csv_file_using_python__?
+import csv  inputfile = csv.reader(open('civil-war-battles.csv','r')) outputfile = open('placelist.txt','w')  i=0  for row in inputfile:     place = row[2].replace(' ,',',')     print place     outputfile.write(place+'\n')     i+=1

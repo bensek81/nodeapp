@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__fc_in_react__?
+const Header = ({ loading, children } : { loading: boolean; children: React.ReactNode }) => {
+  if (loading) {
+    return undefined
+  }
+
+  return <header>{children}</header>
+}

@@ -1,0 +1,2 @@
+__code-examples__html__vuejs_ref__?
+&lt;template&gt; 	&lt;input ref=&quot;input&quot;&gt; &lt;/template&gt;  &lt;script&gt;   export default {     methods: { 	  // used to put the focus on this field from the parent       focus() {         this.$refs.input.focus();       }     }   }; &lt;/script&gt;

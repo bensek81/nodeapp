@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_read_integers_from_file__?
+int main() { 	     ifstream file(&quot;o.txt&quot;);   	     int num;     while (file &gt;&gt; num){       //whatever you need to do     }   	 }

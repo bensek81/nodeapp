@@ -1,0 +1,4 @@
+__code-examples__php__declare_boolean_php__?
+ &lt;?php $foo&nbsp;=&nbsp;True;&nbsp;//&nbsp;assign&nbsp;the&nbsp;value&nbsp;TRUE&nbsp;to&nbsp;$foo ?&gt;  
+The is_bool() function checks whether a variable is a boolean or not. This function returns true (1) if the variable is a boolean, otherwise it returns false/nothing.
+Booleans can be one of two constants: true false These values are not case sensitive, therefore true is the same as TRUE  booleans are also often used in control structures, either directly or as a result of an operation. For example:  if ($waterDrankToday &gt; 3.7) {  echo &quot;Good work staying hydrated!&quot;;  if ($havingABadDay)    hug(); } else   echo &quot;You should drink more water&quot;;

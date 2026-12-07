@@ -1,0 +1,3 @@
+__code-examples__python__selenium_close_browser__?
+driver.close()
+driver.close() #It closes the browser window on which the focus is set.  driver.quit() #It basically calls the driver.dispose method which in turn closes all the browser windows and ends the WebDriver session gracefully.

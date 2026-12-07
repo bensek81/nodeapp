@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_change_a_commit_message_after_push__?
+git commit --amend -m &quot;New commit message&quot; Then git push --force and you're done
+git commit --amend 
+git push --force &lt;repository&gt; &lt;branch&gt; 

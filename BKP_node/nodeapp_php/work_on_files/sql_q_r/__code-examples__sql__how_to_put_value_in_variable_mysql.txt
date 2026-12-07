@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_put_value_in_variable_mysql__?
+-- MySQL  SET @variable_name := value;
+SET variable = (SELECT SUM(tax) FROM taxable_transactions);

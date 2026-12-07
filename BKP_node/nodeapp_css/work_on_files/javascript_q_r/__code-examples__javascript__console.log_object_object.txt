@@ -1,0 +1,7 @@
+__code-examples__javascript__console.log_object_object__?
+console.log(JSON.parse(JSON.stringify(obj)));
+const language = this.converstaionLanguage; // {&quot;lang&quot;:&quot;en&quot;} &lt;- this is JSON  console.log(language); // [object Object] console.log(JSON.stringify(language) // {&quot;lang&quot;:&quot;en&quot;}
+const util = require('util')  console.log(util.inspect(myObject, {showHidden: false, depth: null}))  // alternative shortcut console.log(util.inspect(myObject, false, null, true /* enable colors */))
+require('util').inspect.defaultOptions.depth = null
+console.log(Object.getOwnPropertyNames(Math)); //-&gt; [&quot;E&quot;, &quot;LN10&quot;, &quot;LN2&quot;, &quot;LOG2E&quot;, &quot;LOG10E&quot;, &quot;PI&quot;, ...etc ] 
+console.log(Object.getOwnPropertyNames(Math).filter(function (p) {     return typeof Math[p] === 'function'; })); //-&gt; [&quot;random&quot;, &quot;abs&quot;, &quot;acos&quot;, &quot;asin&quot;, &quot;atan&quot;, &quot;ceil&quot;, &quot;cos&quot;, &quot;exp&quot;, ...etc ] 

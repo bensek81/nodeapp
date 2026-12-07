@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_ignore_space_in_string_in_c%2B%2B__?
+#include &lt;iostream&gt;  std::string IgnoreWhitespace(std::string str) {     for(int i = 0; i &lt; str.length(); i++)     {         if(str[i] == ' ') str.erase(i, 1);     }      return str; }  int main()  {     std::string str = &quot;W h i t e s p a c e&quot;;      std::cout &lt;&lt; IgnoreWhitespace(str); // Output = Whitespace      return 0; }

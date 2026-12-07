@@ -1,0 +1,8 @@
+==============================
+ how to see if a web site is useing react  
+==============================
+if(!!window.React ||    !!document.querySelector('[data-reactroot], [data-reactid]'))   console.log('React.js');  if(!!window.angular ||    !!document.querySelector('.ng-binding, [ng-app], [data-ng-app], [ng-controller], [data-ng-controller], [ng-repeat], [data-ng-repeat]') ||    !!document.querySelector('script[src*="angular.js"], script[src*="angular.min.js"]'))   console.log('Angular.js');  if(!!window.Backbone) console.log('Backbone.js'); if(!!window.Ember) console.log('Ember.js'); if(!!window.Vue) console.log('Vue.js'); if(!!window.Meteor) console.log('Meteor.js'); if(!!window.Zepto) console.log('Zepto.js'); if(!!window.jQuery) console.log('jQuery.js');
+  
+==============================
+1823 at  Tue Oct 12 2021 13:29:12 GMT+0100 (GMT+01:00)
+==============================

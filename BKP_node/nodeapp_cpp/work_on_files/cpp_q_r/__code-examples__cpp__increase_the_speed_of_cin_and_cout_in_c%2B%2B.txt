@@ -1,0 +1,2 @@
+__code-examples__cpp__increase_the_speed_of_cin_and_cout_in_c%2B%2B__?
+#include &lt;iostream&gt;  int main(int argc, char **argv) {    int parity = 0;   int x; //you can use scanf , printf alternatively for speed   std::ios::sync_with_stdio(false);// this increases the speed of i/o    while (std::cin &gt;&gt; x)     parity ^= x;   std::cout &lt;&lt; parity &lt;&lt; std::endl;    return 0; }

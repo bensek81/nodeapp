@@ -1,0 +1,2 @@
+__code-examples__shell__linux_which_process_is_using_a_port__?
+$ sudo netstat -ltnp | grep ':80' 

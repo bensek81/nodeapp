@@ -1,0 +1,2 @@
+__code-examples__java__Decimal_number_to_binary_in_java_using_recursion__?
+public class DecimalToBinaryUsingRecursion {    public static void main(String[] args)    {       int inputDecimal = 50;       System.out.println(toBinary(inputDecimal));    }    static int toBinary(int decimal)    {       if(decimal == 0)          return 0;       else          return(decimal % 2 + 10 * toBinary(decimal / 2));    } }

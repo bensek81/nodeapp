@@ -1,0 +1,4 @@
+__code-examples__php__round_up_built_in_function_php__?
+// round down echo floor(1.5); // prints 1  // round up echo ceil(1.5); // prints 2
+echo ceil(0.5); //Prints 1
+ &lt;?php echo&nbsp;'Rounding&nbsp;modes&nbsp;with&nbsp;9.5'&nbsp;.&nbsp;PHP_EOL; var_dump(round(9.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_UP)); var_dump(round(9.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_DOWN)); var_dump(round(9.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_EVEN)); var_dump(round(9.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_ODD));  echo&nbsp;'Rounding&nbsp;modes&nbsp;with&nbsp;8.5'&nbsp;.&nbsp;PHP_EOL; var_dump(round(8.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_UP)); var_dump(round(8.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_DOWN)); var_dump(round(8.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_EVEN)); var_dump(round(8.5,&nbsp;0,&nbsp;PHP_ROUND_HALF_ODD)); ?&gt;  

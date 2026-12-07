@@ -1,0 +1,2 @@
+__code-examples__javascript__if_%28%21firebase.apps.length%29_%7B_firebase.initializeApp%28%7B%7D%29%3B_%7Delse_%7B_firebase.app%28%29%3B_%2F%2F_if_already_initialized%2C_use_that_one_%7D__?
+if (!firebase.apps.length) {    firebase.initializeApp({}); }else {    firebase.app(); // if already initialized, use that one } 

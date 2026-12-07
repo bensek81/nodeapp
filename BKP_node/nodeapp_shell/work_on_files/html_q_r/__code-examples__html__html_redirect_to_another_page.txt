@@ -1,0 +1,7 @@
+__code-examples__html__html_redirect_to_another_page__?
+&lt;!DOCTYPE HTML&gt; &lt;html lang=&quot;en-US&quot;&gt;     &lt;head&gt;         &lt;meta charset=&quot;UTF-8&quot;&gt;         &lt;meta http-equiv=&quot;refresh&quot; content=&quot;0; url=http://example.com&quot;&gt;         &lt;script type=&quot;text/javascript&quot;&gt;             window.location.href = &quot;http://example.com&quot;         &lt;/script&gt;         &lt;title&gt;Page Redirection&lt;/title&gt;     &lt;/head&gt;     &lt;body&gt;         &lt;!-- Note: don't tell people to `click` the link, just tell them that it is a link. --&gt;         If you are not redirected automatically, follow this &lt;a href='http://example.com'&gt;link to example&lt;/a&gt;.     &lt;/body&gt; &lt;/html&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &nbsp; &nbsp;&lt;head&gt; &nbsp; &nbsp; &nbsp; &lt;title&gt;HTML Meta Tag&lt;/title&gt; &nbsp; &nbsp; &nbsp; &lt;meta http-equiv = &quot;refresh&quot; content = &quot;2; url = https://www.tutorialspoint.com&quot; /&gt; &nbsp; &nbsp;&lt;/head&gt; &nbsp; &nbsp;&lt;body&gt; &nbsp; &nbsp; &nbsp; &lt;p&gt;Hello HTML5!&lt;/p&gt; &nbsp; &nbsp;&lt;/body&gt; &lt;/html&gt;
+&lt;meta http-equiv=&quot;Refresh&quot; content=&quot;0; url=https://www.w3docs.com&quot; /&gt;
+&lt;meta http-equiv=&quot;refresh&quot; content=&quot;time; URL=new_url&quot; /&gt;
+&lt;script&gt;   function foo() {   	window.location.href = url   } &lt;/script&gt;

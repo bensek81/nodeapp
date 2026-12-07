@@ -1,0 +1,7 @@
+__code-examples__sql__oracle_substring__?
+-- ORACLE substr(string, start, [, length ]) SELECT substr('Hello World', 4, 5) FROM DUAL;       -- lo Wo SELECT substr('Hello World', 4) FROM DUAL;          -- lo World SELECT substr('Hello World', -3) FROM DUAL;         -- rld SELECT substr('Hello World', -3, 2) FROM DUAL;      -- rl
+SUBSTR( &quot;20190601&quot;, 0, 6 )
+SUBSTR( string, start_position [, length ] )
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,1,&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',1,10) -- OUTPUT: Useless st  -- practical example SELECT SUBSTR('Useless stuff',1,10) FROM DUAL;
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,-&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',-9) -- OUTPUT: ess stuff  -- practical example SELECT SUBSTR('Useless stuff',-9) FROM DUAL;
+SUBSTR(string, :START_POS, :SUBSTR_LENGTH);  SELECT SUBSTR('ABCDEFG',3,4) FROM DUAL; --OUTPUT: CDEF

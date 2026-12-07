@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react_native_app_crashes_without_error__?
+in react native node-modules go 
+ node modules >>  react -native-admob>> android >>Build.gradle 
+instead of follwing line
+'com.google.android.gms:play-services-ads:+'
+
+write this line 
+'com.google.android.gms:play-services-ads:16.0.0'

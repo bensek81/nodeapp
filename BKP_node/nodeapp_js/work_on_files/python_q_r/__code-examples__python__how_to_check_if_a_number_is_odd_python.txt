@@ -1,0 +1,5 @@
+__code-examples__python__how_to_check_if_a_number_is_odd_python__?
+# Python program to check if the input number is odd or even. # A number is even if division by 2 gives a remainder of 0. # If the remainder is 1, it is an odd number.  num = int(input(&quot;Enter a number: &quot;)) if (num % 2) == 0:    print(&quot;{0} is Even&quot;.format(num)) else:    print(&quot;{0} is Odd&quot;.format(num))
+m = int(input(&quot;Enter number&quot;)) if m % 2 == 0:     print(m,&quot;is an even number&quot;) else:     print(m,&quot;is an odd number&quot;)      
+num&nbsp;=&nbsp;int(input(&quot;Enter&nbsp;a&nbsp;number:&nbsp;&quot;))&nbsp;&nbsp; if&nbsp;(num&nbsp;%&nbsp;2)&nbsp;==&nbsp;0:&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;print(&quot;{0}&nbsp;is&nbsp;Even&nbsp;number&quot;.format(num))&nbsp;&nbsp; else:&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;print(&quot;{0}&nbsp;is&nbsp;Odd&nbsp;number&quot;.format(num))&nbsp;&nbsp;
+num = int(input(&quot;Enter a number: &quot;)) if (num % 2) == 0:    print(&quot;{0} is Even&quot;.format(num)) else:    print(&quot;{0} is Odd&quot;.format(num))      

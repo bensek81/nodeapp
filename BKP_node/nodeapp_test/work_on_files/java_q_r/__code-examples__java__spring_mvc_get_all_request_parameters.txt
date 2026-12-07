@@ -1,0 +1,2 @@
+__code-examples__java__spring_mvc_get_all_request_parameters__?
+@RequestMapping(value = {&quot;/search/&quot;, &quot;/search&quot;}, method = RequestMethod.GET) public String search(@RequestParam Map&lt;String,String&gt; allRequestParams) {    return &quot;viewName&quot;; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_system_date__?
+#include &lt;string&gt; #include &lt;sstream&gt; #include &lt;iostream&gt;  time_t t = time(0);   // get time now struct tm * now = localtime( &amp; t );  ostringstream osTime; osTime &lt;&lt; (now-&gt;tm_year + 1900) &lt;&lt;    (now-&gt;tm_mon + 1) &lt;&lt;    now-&gt;tm_mday &lt;&lt;    &quot;\n&quot;;  cout &lt;&lt; osTime.str();

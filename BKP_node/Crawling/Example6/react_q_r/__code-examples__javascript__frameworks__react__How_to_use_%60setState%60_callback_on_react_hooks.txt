@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__How_to_use_%60setState%60_callback_on_react_hooks__?
+//You need to use useEffect hook to achieve this.
+
+const [counter, setCounter] = useState(0);
+
+const doSomething = () => {
+  setCounter(123);
+}
+
+useEffect(() => {
+   console.log('Do something after counter has changed', counter);
+}, [counter]);

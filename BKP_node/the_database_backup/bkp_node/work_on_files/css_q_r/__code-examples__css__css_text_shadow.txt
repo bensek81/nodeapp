@@ -1,0 +1,7 @@
+__code-examples__css__css_text_shadow__?
+/* offset-x | offset-y | blur-radius | color */ text-shadow: 1px 1px 2px black;  /* color | offset-x | offset-y | blur-radius */ text-shadow: #fc0 1px 0 10px;  /* offset-x | offset-y | color */ text-shadow: 5px 5px #558abb;  /* color | offset-x | offset-y */ text-shadow: white 2px 5px;  /* offset-x | offset-y /* Use defaults for color and blur-radius */ text-shadow: 5px 10px;  /* Global values */ text-shadow: inherit; text-shadow: initial; text-shadow: unset; 
+p{   /* text-shadow: x y blur spread color */    text-shadow: 2px 2px 5px 5px #f00; }
+.myClass{   /*           x   y   blur color */   text-shadow: 1px 1px 0px #ff0000; }
+text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.4); 
+/* Text-Shadow is CSS property that is used to add the shadow to the text, simply  you can add horizontal and vertical shodow alongwtith the blur and the color of shadow options */  /* It's general syntax would be like*/   /* x-offset | y-offset | blur-raduis | color */   text-shadow: 2px 2px 0px #808080;    /* x-offset | y-offset | color */   text-shadow: 2px 2px #808080;    /* x-offset | y-offset(not required) | blur-raduis | color */   text-shadow: 2px 0 2px #808080; 
+text-shadow: x, y, blur, color;

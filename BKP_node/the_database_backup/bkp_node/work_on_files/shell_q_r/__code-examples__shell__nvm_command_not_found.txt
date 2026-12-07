@@ -1,0 +1,6 @@
+__code-examples__shell__nvm_command_not_found__?
+source ~/.nvm/nvm.sh 
+source $HOME/.nvm/nvm.sh
+brew reinstall nvm
+# NVM Stuff export NVM_DIR=&quot;$HOME/.nvm&quot; . &quot;/usr/local/opt/nvm/nvm.sh&quot;
+# Check your .bash_profile, .zshrc, or .profile file. # You most likely had a problem during the installation. # You should have the following at the end of one of those files. [[ -s $HOME/.nvm/nvm.sh ]] &amp;&amp; . $HOME/.nvm/nvm.sh  # This loads NVM

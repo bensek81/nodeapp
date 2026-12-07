@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__concurrently_node_react__?
+{
+    "scripts": {
+        "server": "node index.js",
+        "client": "npm start --prefix client",
+        "dev": "concurrently \"npm run server\" \"npm run client\""
+    }
+}
+__code-examples__javascript__frameworks__react__concurrently_node_react__?
+npm i -D concurrently

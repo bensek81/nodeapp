@@ -1,0 +1,4 @@
+__code-examples__javascript__NullInjectorError%3A_No_provider_for_HttpClient%21__?
+@NgModule({ ... imports:[ HttpClientModule ] ... })
+import { HttpClientModule } from '@angular/common/http';  
+import { HttpClientModule } from '@angular/common/http';  @NgModule({  imports: [    BrowserModule,    HttpClientModule  ],  ...

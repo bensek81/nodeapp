@@ -1,0 +1,7 @@
+__code-examples__html__html_mail__?
+&lt;a href=&quot;mailto:name@email.com&quot;&gt;Link text&lt;/a&gt;
+&lt;a href=&quot;mailto:raunak.00o201@gmail.com&quot;&gt; Email_id &lt;/a&gt;
+&lt;?php $to = $_POST['email']; $subject = &quot;Email Subject&quot;;  $message = 'Dear '.$_POST['name'].',&lt;br&gt;'; $message .= &quot;We welcome you to be part of family&lt;br&gt;&lt;br&gt;&quot;; $message .= &quot;Regards,&lt;br&gt;&quot;;  // Always set content-type when sending HTML email $headers = &quot;MIME-Version: 1.0&quot; . &quot;\r\n&quot;; $headers .= &quot;Content-type:text/html;charset=UTF-8&quot; . &quot;\r\n&quot;;  // More headers $headers .= 'From: &lt;enquiry@example.com&gt;' . &quot;\r\n&quot;; $headers .= 'Cc: myboss@example.com' . &quot;\r\n&quot;;  mail($to,$subject,$message,$headers); ?&gt;
+&lt;a href=&quot;mailto:lorem@ipsum.com&quot;&gt;Mail me!&lt;/a&gt;
+&lt;a href=&quot;mailto:webmaster@example.com&quot;&gt;Contattaci&lt;/a&gt; 
+&lt;a href= &quot;mailto:abc@example.com&quot;&gt;Send Email&lt;/a&gt;

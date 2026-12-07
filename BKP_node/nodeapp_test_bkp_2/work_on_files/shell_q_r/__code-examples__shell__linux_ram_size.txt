@@ -1,0 +1,4 @@
+__code-examples__shell__linux_ram_size__?
+$ cat /proc/meminfo
+free -m
+grep MemTotal /proc/meminfo

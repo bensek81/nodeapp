@@ -1,0 +1,4 @@
+__code-examples__css__how_can_set_background_fit_full__?
+html {     height: 100% } body {     background-image:url(&quot;../images/myImage.jpg&quot;);     background-repeat: no-repeat;     background-size: 100% 100%; }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+&lt;div id=&quot;bg&quot;&gt;   &lt;img src=&quot;images/bg.jpg&quot; alt=&quot;&quot;&gt; &lt;/div&gt;

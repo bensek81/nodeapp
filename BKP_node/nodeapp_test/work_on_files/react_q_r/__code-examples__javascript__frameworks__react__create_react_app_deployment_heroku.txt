@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__create_react_app_deployment_heroku__?
+npm install -g create-react-app
+create-react-app my-app
+cd my-app
+git init
+heroku create -b https://github.com/mars/create-react-app-buildpack.git
+git add .
+git commit -m "react-create-app on Heroku"
+git push heroku master
+heroku open
+__code-examples__javascript__frameworks__react__create_react_app_deployment_heroku__?
+const path = require('path');const express = require('express');const app = express();const publicPath = path.join(__dirname, '..', 'public');const port = process.env.PORT || 3000;app.use(express.static(publicPath));app.get('*', (req, res) => {   res.sendFile(path.join(publicPath, 'index.html'));});app.listen(port, () => {   console.log('Server is up!');});

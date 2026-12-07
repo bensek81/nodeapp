@@ -1,0 +1,5 @@
+__code-examples__html__sweetalert2_cdn__?
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/sweetalert2@10/dist/sweetalert2.all.min.js&quot;&gt;&lt;/script&gt;
+Swal.fire({     title: 'Do you want to save the changes?',     showDenyButton: true,  showCancelButton: true,     confirmButtonText: `Save`,     denyButtonText: `Don't save`, }).then((result) =&gt; {   	/* Read more about isConfirmed, isDenied below */       if (result.isConfirmed) {         	Swal.fire('Saved!', '', 'success')       } else if (result.isDenied) {         	Swal.fire('Changes are not saved', '', 'info')    	} });
+swal({   title: &quot;Are you sure?&quot;,   text: &quot;Your will not be able to recover this imaginary file!&quot;,   type: &quot;danger&quot;,   showCancelButton: true,   confirmButtonClass: &quot;btn-danger&quot;,   confirmButtonText: &quot;Yes, delete it!&quot;,   closeOnConfirm: false }, function(){   swal(&quot;Deleted!&quot;, &quot;Your imaginary file has been deleted.&quot;, &quot;success&quot;); });
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/sweetalert2@9&quot;&gt;&lt;/script&gt;

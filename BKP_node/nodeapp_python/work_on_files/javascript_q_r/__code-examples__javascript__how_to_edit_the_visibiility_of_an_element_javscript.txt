@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_edit_the_visibiility_of_an_element_javscript__?
+const element = document.getElementById(&quot;id&quot;);	// Get element element.style.visibility = &quot;hidden&quot;;			// Hide element element.style.visibility = &quot;visible&quot;;			// Show element const visible = element.style.visibility;		// Get visibility

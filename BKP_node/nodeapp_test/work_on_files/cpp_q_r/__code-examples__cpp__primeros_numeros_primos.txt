@@ -1,0 +1,2 @@
+__code-examples__cpp__primeros_numeros_primos__?
+#include&lt;bits/stdc++.h&gt; using namespace std; bool Is_Prime(long long x){ 	if(x%2==0)return false; 	for(int i=3;i*i&lt;=x;i+=2) 		if(x%i==0)return false; 	return true; } int main(){ 	//first n prime numbers 	int n; 	cin&gt;&gt;n; 	int i=1; 	while(n--){ 		while(!Is_Prime(++i)); 		cout&lt;&lt;i&lt;&lt;&quot; &quot;; 	} }

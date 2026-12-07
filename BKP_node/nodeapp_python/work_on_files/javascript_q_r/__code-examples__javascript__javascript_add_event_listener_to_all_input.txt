@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_add_event_listener_to_all_input__?
+ document     .querySelectorAll(&quot;input&quot;)     .forEach((elem) =&gt; elem.addEventListener(&quot;keyup&quot;, calculateSum));

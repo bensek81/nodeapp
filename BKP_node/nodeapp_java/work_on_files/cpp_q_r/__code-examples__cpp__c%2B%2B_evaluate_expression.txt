@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_evaluate_expression__?
+#include &quot;tinyexpr.h&quot; #include &lt;stdio.h&gt;  int main() {     double answer = te_interp(&quot;3*2+4*1+(4+9)*6&quot;, 0);     printf(&quot;Answer is %f\n&quot;, answer);     return 0; }

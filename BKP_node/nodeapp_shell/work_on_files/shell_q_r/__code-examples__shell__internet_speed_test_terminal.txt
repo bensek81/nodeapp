@@ -1,0 +1,5 @@
+__code-examples__shell__internet_speed_test_terminal__?
+curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python - 
+sudo apt install speedtest-cli
+pip install --user speedtest-cli
+$ speedtest Retrieving speedtest.net configuration... Testing from CenturyLink (65.128.194.58)... Retrieving speedtest.net server list... Selecting best server based on ping... Hosted by CenturyLink (Cambridge, UK) [20.49 km]: 31.566 ms Testing download speed................................................................................ Download: 68.62 Mbit/s Testing upload speed...................................................................................................... Upload: 10.93 Mbit/s

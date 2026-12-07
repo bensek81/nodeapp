@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__device_height_react_native__?
+import { Dimensions } from 'react-native';
+
+console.log({
+	width: Dimensions.get('window').width,
+	height: Dimensions.get('window').height
+})__code-examples__javascript__frameworks__react__device_height_react_native__?
+import { Dimensions } from 'react-native';
+
+console.log({
+	width: Dimensions.get('window').width,
+	height: Dimensions.get('window').height
+})

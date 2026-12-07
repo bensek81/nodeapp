@@ -1,0 +1,2 @@
+__code-examples__shell__linux_mesuare_request_time_http__?
+curl -w &quot;\n\n%{time_connect} + %{time_starttransfer} = %{time_total}\n&quot; www.google.com  

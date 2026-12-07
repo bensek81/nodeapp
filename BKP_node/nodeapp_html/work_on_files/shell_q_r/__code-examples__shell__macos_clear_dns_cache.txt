@@ -1,0 +1,2 @@
+__code-examples__shell__macos_clear_dns_cache__?
+macbook$ sudo killall -HUP mDNSResponder;sudo killall mDNSResponderHelper;sudo dscacheutil -flushcache

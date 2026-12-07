@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__how_to_append_rows_in_table_using_jquery_each_function__?
+$('#myTable tr:last').after('<tr>...</tr><tr>...</tr>');
+
+//OR
+
+$('#myTable > tbody:last-child').append('<tr>...</tr><tr>...</tr>');__code-examples__javascript__frameworks__jquery__how_to_append_rows_in_table_using_jquery_each_function__?
+BY LOVE
+Note : 1- 'tblEmployee' is the ID of the table body
+$.each(Result, function (key, value) 
+  {
+     $('#tblEmployee').append('<tr> <td>' + value.EmployeeId + '</td>  <td>' + value.Name + '</td> <td>' + value.Gender + '</td> <td>' + value.StateId + '</td> <td>' + value.CityId + '</td> <td>' + value.PhoneNumber + '</td> <td>' + value.Salary + '</td></tr>');
+  })__code-examples__javascript__frameworks__jquery__how_to_append_rows_in_table_using_jquery_each_function__?
+$('#someTableID tr:last').after('<tr><td>Some data here</td></tr>');__code-examples__javascript__frameworks__jquery__how_to_append_rows_in_table_using_jquery_each_function__?
+$('#myTable tr:last').after('<tr>...</tr><tr>...</tr>');

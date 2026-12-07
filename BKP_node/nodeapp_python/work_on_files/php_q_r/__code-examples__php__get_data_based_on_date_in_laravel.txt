@@ -1,0 +1,2 @@
+__code-examples__php__get_data_based_on_date_in_laravel__?
+PrescriptionTbl::whereDate('created_at', date('Y-m-d'))-&gt;get();

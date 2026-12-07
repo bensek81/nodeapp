@@ -1,0 +1,2 @@
+__code-examples__sql__wp_query_raw_sql__?
+global $wpdb; $post_id = $wpdb-&gt;get_results(&quot;SELECT post_id FROM $wpdb-&gt;postmeta WHERE (meta_key = 'mfn-post-link1' AND meta_value = '&quot;. $from .&quot;')&quot;);

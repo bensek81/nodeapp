@@ -1,0 +1,50 @@
+__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+/* html */
+<a data-id="123">link</a>
+
+/* js */
+$(this).attr("data-id") // returns string "123"
+
+$(this).data("id") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+var some_var = $( some_jquery_selector ).attr( 'some_attribute_name' );__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$input.attr("attributeName", "attributeValue");__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$( some_item ).attr( "id", "some-id" );
+// for setting multiple attributes, it's similar to the css() property. However, quotes are not always required for attr()
+$( some_item ).attr({
+  id: "some-id",
+  // or others.
+  title: "Opens in a new window",
+  // attributes which contain dash(-), should be covered in quotes.
+  "data-value": "internal link"
+});__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$( "div" ).data( "role" ) === "page";
+$( "div" ).data( "lastValue" ) === 43;
+$( "div" ).data( "hidden" ) === true;
+$( "div" ).data( "options" ).name === "John";
+__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+<div data-role="page" data-last-value="43" data-hidden="true" data-options='{"name":"John"}'></div>
+__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+/* html */
+<a data-id="123">link</a>
+
+/* js */
+$(this).attr("data-id") // returns string "123"
+
+$(this).data("id") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+var some_var = $( some_jquery_selector ).attr( 'some_attribute_name' );__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$input.attr("attributeName", "attributeValue");__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$( some_item ).attr( "id", "some-id" );
+// for setting multiple attributes, it's similar to the css() property. However, quotes are not always required for attr()
+$( some_item ).attr({
+  id: "some-id",
+  // or others.
+  title: "Opens in a new window",
+  // attributes which contain dash(-), should be covered in quotes.
+  "data-value": "internal link"
+});__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+$( "div" ).data( "role" ) === "page";
+$( "div" ).data( "lastValue" ) === 43;
+$( "div" ).data( "hidden" ) === true;
+$( "div" ).data( "options" ).name === "John";
+__code-examples__javascript__frameworks__jquery__get_attribute_value_jquery__?
+<div data-role="page" data-last-value="43" data-hidden="true" data-options='{"name":"John"}'></div>

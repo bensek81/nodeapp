@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react_paper_FAB_styling__?
+ <FAB 
+   onPress={() => { 
+     onPress && onPress(); 
+     this._toggle(); 
+   }} 
+   icon={icon} 
+   color={this.props.color} 
+   accessibilityLabel={accessibilityLabel} 
+   accessibilityTraits="button" 
+   accessibilityComponentType="button" 
+   accessibilityRole="button" 
+   style={styles.fab} 
+ /> 

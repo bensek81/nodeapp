@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__different_ways_to_write_react_file_paths__?
+Writing a path to a react file/project file
+import something from '/thatThing'; this is the current tree
+import something from '../thatThing';
+import something from '../../thatThing';
+
+dipending on your level of files you should be able to find a way to map through your project files with this tips.

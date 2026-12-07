@@ -1,0 +1,3 @@
+__code-examples__cpp__delete_file_cpp__?
+/* remove example: remove myfile.txt */ #include &lt;stdio.h&gt;  int main () {   if( remove( &quot;myfile.txt&quot; ) != 0 )     perror( &quot;Error deleting file&quot; );   else     puts( &quot;File successfully deleted&quot; );   return 0; }
+std::remove(&quot;location here Trump#4380&quot;);

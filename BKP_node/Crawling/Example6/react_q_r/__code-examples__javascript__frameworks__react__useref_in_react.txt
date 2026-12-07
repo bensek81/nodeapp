@@ -1,0 +1,114 @@
+__code-examples__javascript__frameworks__react__useref_in_react__?
+/*
+	A common use case is to access a child imperatively: 
+*/
+
+function TextInputWithFocusButton() {
+  const inputEl = useRef(null);
+  const onButtonClick = () => {
+    // `current` points to the mounted text input element
+    inputEl.current.focus();
+  };
+  return (
+    <>
+      <input ref={inputEl} type="text" />
+      <button onClick={onButtonClick}>Focus the input</button>
+    </>
+  );
+}__code-examples__javascript__frameworks__react__useref_in_react__?
+import React, {useRef, useEffect} from "react";
+
+export default function (props) {
+  // Initialized a hook to hold the reference to the title div.
+  const titleRef = useRef();
+  
+  useEffect(function () {
+    setTimeout(() => {
+      titleRef.current.textContent = "Updated Text"
+    }, 2000); // Update the content of the element after 2seconds 
+  }, []);
+  
+  return <div className="container">
+    {/** The reference to the element happens here **/ }
+    <div className="title" ref={titleRef}>Original title</div>
+  </div>
+}__code-examples__javascript__frameworks__react__useref_in_react__?
+const initialState = {count: 0};
+
+function reducer(state, action) {
+  switch (action.type) {
+    case 'increment':
+      return {count: state.count + 1};
+    case 'decrement':
+      return {count: state.count - 1};
+    default:
+      throw new Error();
+  }
+}
+
+function Counter() {
+  const [state, dispatch] = useReducer(reducer, initialState);
+  return (
+    <>
+      Count: {state.count}
+      <button onClick={() => dispatch({type: 'decrement'})}>-</button>
+      <button onClick={() => dispatch({type: 'increment'})}>+</button>
+    </>
+  );
+}__code-examples__javascript__frameworks__react__useref_in_react__?
+import React, { useRef } from 'react';
+
+function TextInputWithFocusButton() {
+  const inputEl = useRef(null);
+  const onButtonClick = () => {
+    // `current` points to the mounted text input element
+    inputEl.current.focus();
+  };
+  return (
+    <>
+      <input ref={inputEl} type="text" />
+      <button onClick={onButtonClick}>Focus the input</button>
+    </>
+  );
+}__code-examples__javascript__frameworks__react__useref_in_react__?
+import React, { useState, useEffect, useRef } from "react";
+import ReactDOM from "react-dom";
+
+import "./styles.css";
+
+function CountMyRenders() {
+  const countRenderRef = useRef(1);
+
+  useEffect(function afterRender() {
+    countRenderRef.current++;
+  });
+
+  return <div>I've rendered {countRenderRef.current} times</div>;
+}
+
+function App() {
+  const [count, setCount] = useState(0);
+  return (
+    <div className="App">
+      <CountMyRenders />
+      <button onClick={() => setCount(count => count + 1)}>
+        Click to re-render
+      </button>
+    </div>
+  );
+}
+
+const rootElement = document.getElementById("root");
+ReactDOM.render(<App />, rootElement);__code-examples__javascript__frameworks__react__useref_in_react__?
+import { useRef } from 'react';
+
+function LogButtonClicks() {
+  const countRef = useRef(0);  
+  const handle = () => {
+    countRef.current++;    console.log(`Clicked ${countRef.current} times`);
+  };
+
+  console.log('I rendered!');
+
+  return <button onClick={handle}>Click me</button>;
+}

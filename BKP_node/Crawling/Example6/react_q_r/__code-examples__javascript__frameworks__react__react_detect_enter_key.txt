@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__react__react_detect_enter_key__?
+onKeyPress={(e) => e.key === 'Enter' && handleSearch()}__code-examples__javascript__frameworks__react__react_detect_enter_key__?
+const Enter = () => {
+  	const handle = () => console.log('Enter pressed');
+  
+	return <input type="text" onKeyDown={e => e.key === 'Enter' && handle} />;
+};__code-examples__javascript__frameworks__react__react_detect_enter_key__?
+var Input = React.createClass({
+  render: function () {
+    return <input type="text" onKeyDown={this._handleKeyDown} />;
+  },
+  _handleKeyDown: function(e) {
+    if (e.key === 'Enter') {
+      console.log('do validate');
+    }
+  }
+});

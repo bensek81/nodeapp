@@ -1,0 +1,2 @@
+__code-examples__php__group_concat_mysql_limit_issue__?
+DB::statement('SET GLOBAL group_concat_max_len = 1000000');

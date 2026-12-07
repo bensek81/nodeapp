@@ -1,0 +1,4 @@
+__code-examples__python__how_to_change_turtle_shape_in_python__?
+import turtle t = turtle.Turtle() t.color(color) # choose a color t.begin_fill() # if you want it to be filled with color later t.circle(10) # the function &quot;circle&quot; and the radious. t.end_fill() # completing the filling of the circle.  # try to do it and see if it works. it worked for me.
+import turtle as turtle turtle.shape(&quot;arrow&quot;)#can be many shapes
+ &gt;&gt;&gt; tp = turtle.pos()  &gt;&gt;&gt; tp  (0.00,0.00)  &gt;&gt;&gt; turtle.setpos(60,30)  &gt;&gt;&gt; turtle.pos()  (60.00,30.00)  &gt;&gt;&gt; turtle.setpos((20,80))  &gt;&gt;&gt; turtle.pos()  (20.00,80.00)  &gt;&gt;&gt; turtle.setpos(tp)  &gt;&gt;&gt; turtle.pos()  (0.00,0.00) 

@@ -1,0 +1,2 @@
+__code-examples__java__set_html_text_android_java__?
+if (Build.VERSION.SDK_INT &gt;= Build.VERSION_CODES.N) {     textView.setText(Html.fromHtml(&quot;&lt;h2&gt;Title&lt;/h2&gt;&lt;br&gt;&lt;p&gt;Description here&lt;/p&gt;&quot;, Html.FROM_HTML_MODE_COMPACT)); } else {      textView.setText(Html.fromHtml(&quot;&lt;h2&gt;Title&lt;/h2&gt;&lt;br&gt;&lt;p&gt;Description here&lt;/p&gt;&quot;)); } 

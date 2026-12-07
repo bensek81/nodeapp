@@ -1,0 +1,2 @@
+__code-examples__java__how_to_read_file_in_java_jacakson__?
+try {     // create object mapper instance     ObjectMapper mapper = new ObjectMapper();      // convert JSON file to map     Map&lt;?, ?&gt; map = mapper.readValue(Paths.get(&quot;book.json&quot;).toFile(), Map.class);      // print map entries     for (Map.Entry&lt;?, ?&gt; entry : map.entrySet()) {         System.out.println(entry.getKey() + &quot;=&quot; + entry.getValue());     }  } catch (Exception ex) {     ex.printStackTrace(); } 

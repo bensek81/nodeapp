@@ -1,0 +1,2 @@
+__code-examples__java__Sort_the_map_by_values__?
+Map -- Sort the map by values Write a method that can sort the Map by values   Solution: public static Map&lt;String, Integer&gt;  sortByValue(Map&lt;String, Integer&gt; map){ List&lt;Entry&lt;String, Integer&gt;&gt; list = new ArrayList(map.entrySet()); list.sort(Entry.comparingByValue()); map = new LinkedHashMap(); for(Entry&lt;String, Integer&gt; each : list) { map.put(each.getKey(), each.getValue()); } return map; }

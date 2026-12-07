@@ -1,0 +1,4 @@
+__code-examples__sql__postgres_json_to_string__?
+SELECT CAST( json_column AS TEXT ) FROM table or SELECT json_column::TEXT FROM table
+SELECT  	ID 	,( 		SELECT string_agg(trim(JsonString::text, '&quot;'), ', ') 		FROM jsonb_array_elements(JsonData-&gt;'Name') JsonString 	) AS StringArray FROM&nbsp;&nbsp; tbl_TestJsonArray; 
+                                     SELECT info -&gt;&gt; 'customer' AS customer, 	info -&gt; 'items' -&gt;&gt; 'product' AS product FROM orders WHERE CAST ( info -&gt; 'items' -&gt;&gt; 'qty' AS INTEGER) = 2

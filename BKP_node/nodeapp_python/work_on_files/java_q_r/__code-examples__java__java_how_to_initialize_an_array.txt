@@ -1,0 +1,7 @@
+__code-examples__java__java_how_to_initialize_an_array__?
+int[] data = {10,20,30,40,50,60,71,80,90,91}; // or int[] data; data = new int[] {10,20,30,40,50,60,71,80,90,91}; // or int[] data = new int[10]; data = {10,20,30,40,50,60,71,80,90,91};
+int[] arr = new int[10];	//Can hold 10 elements
+int[] arr = new int[5];	 // integer array of size 5 you can also change data type 
+int[] numbers = new int[5]; /* size of the array is 5 */ int[] nums = new int[] {1, 2, 3, 4, 5}; /* Fill the array ny these numbers*/ String[] names = new String[10]; /* array of type string and size 10 */ String[] countries = new String[] {&quot;Germany&quot;, &quot;US&quot;}; 
+int[] data = {10,20,30,40,50,60,71,80,90,91};  // or  int[] data; data = new int[] {10,20,30,40,50,60,71,80,90,91}; 
+int[] array=new int[5]; int[] array2=new int[]{1,2};

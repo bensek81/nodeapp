@@ -1,0 +1,3 @@
+__code-examples__css__styles_only_for_IE__?
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {    #myElement {         /* Enter your style code */    } }
+    @media all and (-ms-high-contrast:none)      {      .foo { color: green } /* IE10 */      *::-ms-backdrop, .foo { color: red } /* IE11 */      }

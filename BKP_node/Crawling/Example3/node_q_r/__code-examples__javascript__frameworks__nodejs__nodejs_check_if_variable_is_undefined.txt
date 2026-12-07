@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_check_if_variable_is_undefined__?
+if (typeof myVar !== "undefined") {
+    console.log("myVar is DEFINED");
+}if(typeof comment === 'undefined') {
+
+  alert('Variable "comment" is undefined.');
+
+} else if(comment === null){
+
+  alert('Variable "comment" is null.');
+
+}if ( typeof query !== 'undefined' && query )
+{
+  //do stuff if query is defined and not null
+}
+else
+{
+
+}
+let foo = undefined
+//will return true
+typeof foo === 'undefined'

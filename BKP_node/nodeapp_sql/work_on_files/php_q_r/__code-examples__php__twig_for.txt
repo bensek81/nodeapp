@@ -1,0 +1,7 @@
+__code-examples__php__twig_for__?
+&lt;ul&gt;     {% for key, user in users %}         &lt;li&gt;{{ key }}: {{ user.username|e }}&lt;/li&gt;     {% endfor %} &lt;/ul&gt;
+{% for i in 0..10 %}     * {{ i }} {% endfor %} 
+{% for user in users %}     {{ loop.index }} - {{ user.username }} {% endfor %} 
+{% for i in 0..10 %}     * {{ i }} {% endfor %}
+{% for letter in 'a'..'z' %}     * {{ letter }} {% endfor %} 
+&lt;?php // menu.php // inclure  l'autoloader include 'vendor/autoload.php';  try {     // le dossier ou on trouve les templates     $loader = new Twig\Loader\FilesystemLoader('templates');      // initialiser l'environement Twig     $twig = new Twig\Environment($loader);      // load template     $template = $twig-&gt;load('Menu.html');      // set template variables     // render template     echo $template-&gt;render(array(         'lundi' =&gt; 'Steak Frites',         'mardi' =&gt; 'Raviolis',         'mercredi' =&gt; 'Pot au Feu',         'jeudi' =&gt; 'Couscous',         'vendredi' =&gt; 'Poisson',     ));  } catch (Exception $e) {     die ('ERROR: ' . $e-&gt;getMessage()); } 

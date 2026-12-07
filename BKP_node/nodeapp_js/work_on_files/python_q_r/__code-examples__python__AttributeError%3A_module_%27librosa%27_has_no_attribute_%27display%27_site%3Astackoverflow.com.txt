@@ -1,0 +1,2 @@
+__code-examples__python__AttributeError%3A_module_%27librosa%27_has_no_attribute_%27display%27_site%3Astackoverflow.com__?
+# just import the display  import librosa.display plt.figure(figsize=(12, 4)) librosa.display.waveplot(data, sr=sampling_rate)

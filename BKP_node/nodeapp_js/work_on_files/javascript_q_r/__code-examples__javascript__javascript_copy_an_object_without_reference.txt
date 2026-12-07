@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_copy_an_object_without_reference__?
+var obj = {a: 25, b: 50, c: 75}; var A = Object.create(obj); var B = Object.create(obj);  A.a = 30; B.a = 40;  alert(obj.a + &quot; &quot; + A.a + &quot; &quot; + B.a); // 25 30 40

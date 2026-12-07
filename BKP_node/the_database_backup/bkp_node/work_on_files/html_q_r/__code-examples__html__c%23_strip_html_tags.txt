@@ -1,0 +1,2 @@
+__code-examples__html__c%23_strip_html_tags__?
+public static string StripHTML(string input) {    return Regex.Replace(input, &quot;&lt;.*?&gt;&quot;, String.Empty); }

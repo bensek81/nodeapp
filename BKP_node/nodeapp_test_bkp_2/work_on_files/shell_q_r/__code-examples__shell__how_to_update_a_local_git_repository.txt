@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_update_a_local_git_repository__?
+git pull origin master 
+C:\&gt; git update-git-for-windows 
+First, navigate to the desired directory:  $ cd ~/Documents/GitHub/DI-NEON-participants  And then type:  $ git remote add upstream https://github.com/NEONS...  Update local repo using git pull with the added directions of  upstream indicating the central repository and master specifying  which branch you are pulling down:  $ git pull upstream master
+git pull origin my_default_branch_name 

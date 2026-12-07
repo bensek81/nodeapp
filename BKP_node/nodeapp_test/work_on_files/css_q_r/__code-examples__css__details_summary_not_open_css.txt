@@ -1,0 +1,2 @@
+__code-examples__css__details_summary_not_open_css__?
+details:not([open]) &gt; *:not(summary), details:not([open]) &gt; *text* {   /* any direct child elements other than summary, or any direct child text nodes */   display: none; }

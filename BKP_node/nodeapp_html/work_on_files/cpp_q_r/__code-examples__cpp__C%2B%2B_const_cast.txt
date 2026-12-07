@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_const_cast__?
+// const_cast #include &lt;iostream&gt; using namespace std;  void print (char * str) {   cout &lt;&lt; str &lt;&lt; '\n'; }  int main () {   const char * c = &quot;sample text&quot;;   print ( const_cast&lt; char *&gt;(c) );   return 0; }   // const_cast #include &lt;iostream&gt;  using namespace std;   int fun(int* ptr)  {  	return (*ptr + 10);  }   int main(void)  {  	const int val = 10;  	const int *ptr = &amp;val;  	int *ptr1 = const_cast&lt;int *&gt;(ptr);  	cout &lt;&lt; fun(ptr1);  	return 0;  } 

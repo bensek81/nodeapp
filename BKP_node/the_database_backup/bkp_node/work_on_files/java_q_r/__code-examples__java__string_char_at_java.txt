@@ -1,0 +1,6 @@
+__code-examples__java__string_char_at_java__?
+String words = &quot;Hi There&quot;; //creating a string var named 'words' char index = words.charAt(0); /* setting a variable 'index' to letter '0' of variable 'words'. In this case, index = 'H'.*/ System.out.println(index); //print var 'index' which will print &quot;H&quot;
+String str = &quot;Grepper&quot;; char ch = str.charAt(0); //ch is assigned the value of G
+Character ch = new Character('a'); 
+char ch=name.charAt(4);
+public class EsempioCharat {    public static void main(String args[]) { 	String str = &quot;informaticappunti.it&quot;; 	//Estraiamo il primo carattere della stringa 	char ch1 = str.charAt(0); 		 	//Estraiamo il sesto carattere della stringa 	char ch2 = str.charAt(5); 		 	System.out.println(&quot;Il carattere all'indice 0 &egrave;: &quot;+ch1); 	System.out.println(&quot; Il carattere all'indice 5 &egrave;: &quot;+ch2);    } }

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__nodejs__node_js_express_session_expiration__?
+const express = require('express')
+const session = require('express-session')
+
+const app = express()
+app.use(session({
+  'secret': '343ji43j4n3jn4jk3n'
+}))
+app.use(express.session(
+  { secret: "secret", store: new MemoryStore(), expires: new Date(Date.now() + (30 * 86400 * 1000)) 
+  }));
+$ npm install express-session

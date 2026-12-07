@@ -1,0 +1,4 @@
+__code-examples__shell__Address_already_in_use_-_bind%282%29_for_%22127.0.0.1%22_port_3000_%28Errno%3A%3AEADDRINUSE%29__?
+lsof -wni tcp:3000  kill -9 PID_number
+#get list of process running on tcp:3000 lsof -wni tcp:3000  #you will get something like this COMMAND  PID  USER    FD   TYPE DEVICE SIZE/OFF NODE NAME ruby    2401 ubuntu   10u  IPv4 805038      0t0  TCP 127.0.0.1:3000 (LISTEN) ruby    2401 ubuntu   15u  IPv6 805039      0t0  TCP [::1]:3000 (LISTEN)  #now kill process. #by running this command -&gt;$ kill -9 &lt;PID&gt;  kill -9 2401  #now try to start your server again.
+sudo fuser -k -n tcp port 

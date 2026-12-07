@@ -1,0 +1,3 @@
+__code-examples__python__media_url_django__?
+#urls.py from django.conf import settings from django.conf.urls.static import static  urlpatterns=[ # define all urls 			] urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)  #other method urlpatterns = patterns('',     # ... the rest of your URLconf goes here ... ) + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT) 
+{% load static %} &lt;img src=&quot;{% static 'my_app/example.jpg' %}&quot; alt=&quot;My image&quot;&gt; 

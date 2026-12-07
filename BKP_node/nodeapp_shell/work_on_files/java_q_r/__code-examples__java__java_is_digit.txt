@@ -1,0 +1,2 @@
+__code-examples__java__java_is_digit__?
+The java.lang.Character.isDigit(char ch) is an inbuilt method in java which determines whether a specified character is a digit or not.     // two characters         char c1 = 'A', c2 = '4';            // Function to check if the character         // is digit or not         System.out.println(             c1 + &quot; is a digit -&gt; &quot;             + Character.isDigit(c1));         System.out.println(             c2 + &quot; is a digit -&gt; &quot;             + Character.isDigit(c2));

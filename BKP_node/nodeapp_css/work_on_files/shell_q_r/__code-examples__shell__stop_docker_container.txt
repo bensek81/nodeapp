@@ -1,0 +1,7 @@
+__code-examples__shell__stop_docker_container__?
+docker stop $(docker ps -a -q) docker rm $(docker ps -a -q)
+docker stop $(docker ps -a -q)
+//Check if the container is running docker ps -a  docker container stop {container-id}
+systemctl stop docker.service #(OR) systemctl stop docker # it will start docker
+docker ps --filter &quot;status=exited&quot; 
+docker container stop [CONTAINER]

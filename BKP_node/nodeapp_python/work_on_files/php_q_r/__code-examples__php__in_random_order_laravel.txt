@@ -1,0 +1,5 @@
+__code-examples__php__in_random_order_laravel__?
+$galleries = App\Gallery::inRandomOrder()-&gt;get(); //Or DB::table('gallery')-&gt;inRandomOrder()-&gt;get(); 
+Model::select('column')-&gt;where('column','value')-&gt;inRandomOrder()     -&gt;limit(2) // here is yours limit     -&gt;get();  ------------------ OR --------------------  Model::inRandomOrder()-&gt;select('column')-&gt;where('column','value')-&gt;first();
+User::all()-&gt;random(); User::all()-&gt;random(10); // The amount of items you wish to receive
+$randomUser = DB::table('users')                 -&gt;inRandomOrder()                 -&gt;first();

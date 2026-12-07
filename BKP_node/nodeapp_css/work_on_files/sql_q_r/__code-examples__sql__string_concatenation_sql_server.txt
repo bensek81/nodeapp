@@ -1,0 +1,4 @@
+__code-examples__sql__string_concatenation_sql_server__?
+SELECT 'Comments: ' + CAST(9 AS varchar(12)) AS Result;
+We use &quot;||&quot; to concatenation in Sql  example: WHERE LOWER(FIRST_NAME || LAST_NAME)  LIKE '%d%' ; 
+SELECT CONCAT('Comments: ' , CAST(9 AS varchar(12))) AS Result;

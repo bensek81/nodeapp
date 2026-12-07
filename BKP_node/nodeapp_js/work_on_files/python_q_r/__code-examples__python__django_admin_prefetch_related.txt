@@ -1,0 +1,2 @@
+__code-examples__python__django_admin_prefetch_related__?
+from django.contrib import admin  class MyModelAdmin(admin.ModelAdmin):     def get_queryset(self, request):         queryset = super(MyModelAdmin, self).get_queryset(request)         queryset = queryset.prefetch_related('user')         return queryset 

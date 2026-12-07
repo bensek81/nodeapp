@@ -1,0 +1,2 @@
+__code-examples__java__spring_serve_robots.txt__?
+    @Override     protected void configure(HttpSecurity http) throws Exception {         http.authorizeRequests()             .antMatchers(&quot;/robots.txt&quot;).permitAll()     } 

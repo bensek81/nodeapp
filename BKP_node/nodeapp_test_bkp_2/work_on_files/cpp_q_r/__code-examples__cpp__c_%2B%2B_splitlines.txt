@@ -1,0 +1,3 @@
+__code-examples__cpp__c_%2B%2B_splitlines__?
+std::vector&lt;std::string&gt; Loader::StringToLines(std::string string) {     std::vector&lt;std::string&gt; result;     std::string temp;     int markbegin = 0;     int markend = 0;      for (int i = 0; i &lt; string.length(); ++i) {              if (string[i] == '\n') {             markend = i;             result.push_back(string.substr(markbegin, markend - markbegin));             markbegin = (i + 1);         }     }     return result; } 
+std::vector&lt;std::string&gt; split_string_by_newline(const std::string&amp; str) {     auto result = std::vector&lt;std::string&gt;{};     auto ss = std::stringstream{str};      for (std::string line; std::getline(ss, line, '\n');)         result.push_back(line);      return result; } 

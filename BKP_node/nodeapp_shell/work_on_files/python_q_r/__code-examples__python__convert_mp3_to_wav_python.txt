@@ -1,0 +1,2 @@
+__code-examples__python__convert_mp3_to_wav_python__?
+from os import path from pydub import AudioSegment  # files src = input(&quot;In: &quot;) dst = input(&quot;Out: &quot;)  # convert mp3 to wav sound = AudioSegment.from_mp3(src) sound.export(dst, format=&quot;wav&quot;)

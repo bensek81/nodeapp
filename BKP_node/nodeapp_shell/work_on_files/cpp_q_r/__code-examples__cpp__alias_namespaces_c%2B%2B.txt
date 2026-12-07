@@ -1,0 +1,2 @@
+__code-examples__cpp__alias_namespaces_c%2B%2B__?
+// Instead of boost::numeric::ublas::vector&lt;double&gt; v;  // Use namespace aliasing namespace ublas = boost::numeric::ublas;  ublas::vector&lt;double&gt; v; 

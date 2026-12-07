@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_display_post_categories__?
+&lt;?php the_terms( $post-&gt;ID, 'topics', 'Topics: ', ', ', ' ' ); ?&gt;

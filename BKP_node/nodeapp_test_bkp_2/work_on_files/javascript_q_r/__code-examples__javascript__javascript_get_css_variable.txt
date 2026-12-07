@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_get_css_variable__?
+var root = document.querySelector(':root'); root.style.setProperty('--variable', 'lightblue'); /or/ root.style.setProperty('--variable', myColor); 
+let docStyle = getComputedStyle(document.documentElement);  //get variable let myVarVal docStyle.getPropertyValue('--my-variable-name');  //set variable docStyle.setProperty('--my-variable-name', '#fff');
+document.documentElement.style.setProperty(&quot;--main-background-color&quot;, &quot;green&quot;);
+document.documentElement.style.cssText = &quot;--tab-count: 3&quot;; /or/ document.documentElement.style.setProperty(&quot;--tab-count&quot;, 5); /or/ document.documentElement.setAttribute(&quot;style&quot;, &quot;--tab-count: 5&quot;);
+document.documentElement.setAttribute(&quot;style&quot;, &quot;--main-background-color: green&quot;);
+document.documentElement.style.setProperty(&quot;--main-background-color&quot;, &quot;green&quot;); 

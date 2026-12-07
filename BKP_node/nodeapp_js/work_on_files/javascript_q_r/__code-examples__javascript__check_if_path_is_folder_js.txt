@@ -1,0 +1,2 @@
+__code-examples__javascript__check_if_path_is_folder_js__?
+var fs = require('fs'); var stats = fs.statSync(&quot;c:\\dog.jpg&quot;); console.log('is file ? ' + stats.isFile()); var stats = fs.statSync(&quot;c:\\demo&quot;); console.log('is directory ? ' + stats.isDirectory());

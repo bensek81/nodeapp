@@ -1,0 +1,2 @@
+__code-examples__php__php_copy_url__?
+$file = 'http://3.bp.blogspot.com/-AGI4aY2SFaE/Tg8yoG3ijTI/AAAAAAAAA5k/nJB-mDhc8Ds/s400/rizal001.jpg'; $newfile = '/img/submitted/yoyo.jpg';  if ( copy($file, $newfile) ) {     echo &quot;Copy success!&quot;; }else{ echo &quot;Copy failed.&quot;; } 

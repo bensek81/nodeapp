@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_create_a_table_structure_from_another_table_in_mysql__?
+CREATE TABLE new_tbl LIKE orig_tbl;  //(creates an empty table only definition is                                         same.)
+CREATE TABLE artists_and_works   SELECT artist.name, COUNT(work.artist_id) AS number_of_works   FROM artist LEFT JOIN work ON artist.id = work.artist_id   GROUP BY artist.id;
+Press CTRL+C to copy CREATE TABLE new_tbl [AS] SELECT * FROM orig_tbl;

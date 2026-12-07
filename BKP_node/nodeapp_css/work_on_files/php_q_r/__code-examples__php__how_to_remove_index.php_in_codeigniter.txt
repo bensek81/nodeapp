@@ -1,0 +1,7 @@
+__code-examples__php__how_to_remove_index.php_in_codeigniter__?
+&lt;?php  #By default, the index.php file will be included in your URLs:    # Create a .htaccess file in your root folder and paste the below code  RewriteEngine On RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule ^(.*)$ index.php/$1 [L] ?&gt;
+1. Change $config['index_page'] = &quot;index.php&quot; to $config['index_page'] = &quot;&quot; in config.php 2. Change $config['uri_protocol'] =&quot;AUTO&quot; to $config['uri_protocol'] = &quot;REQUEST_URI&quot; in config.php 3. Create .htaccess file in root dir of your application and paste the following code   	RewriteEngine on 	RewriteCond $1 !^(index\.php|resources|robots\.txt) 	RewriteCond %{REQUEST_FILENAME} !-f 	RewriteCond %{REQUEST_FILENAME} !-d 	RewriteRule ^(.*)$ index.php/$1 [L,QSA]  
+#in apache mod rewrite is disabled a2enmod rewrite
+RewriteEngine on RewriteCond $1 !^(index\.php|resources|robots\.txt) RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule ^(.*)$ index.php/$1 [L,QSA] 
+# Only for Nginx server location / {     try_files $uri $uri/ /index.php$is_args$args; }
+RewriteEngine On RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule ^(.*)$ index.php/$1 [L]

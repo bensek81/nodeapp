@@ -1,0 +1,4 @@
+__code-examples__html__button_functions_html__?
+&lt;script&gt;  function myFunction() {    alert(&quot;ALERT&quot;);  } &lt;/script&gt; &lt;button onclick=&quot;myFunction&quot;&gt;Click&lt;/button&gt;
+&lt;script&gt;   $(document).ready(function(){     $('#MyButton').click(function(){        CapacityChart();     });   }); &lt;/script&gt;  &lt;input type=&quot;button&quot; value=&quot;Capacity Chart&quot; id=&quot;MyButton&quot; &gt;
+&lt;button onclick=&quot;myFunction()&quot;&gt;Click me&lt;/button&gt;  &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; function myFunction() {   document.getElementById(&quot;demo&quot;).innerHTML = &quot;Hello World&quot;; } &lt;/script&gt;

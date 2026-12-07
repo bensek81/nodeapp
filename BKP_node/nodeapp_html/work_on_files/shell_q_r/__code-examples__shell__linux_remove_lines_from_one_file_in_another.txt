@@ -1,0 +1,4 @@
+__code-examples__shell__linux_remove_lines_from_one_file_in_another__?
+If the files are sorted:  comm -23 file1 file2  -23 suppresses the lines that are in both files, or only in file 2.  If the files are not sorted, pipe them through sort first...  
+&gt; sed '2,4d' file 
+grep -v &quot;pattern&quot; file &gt; temp &amp;&amp; mv temp file 

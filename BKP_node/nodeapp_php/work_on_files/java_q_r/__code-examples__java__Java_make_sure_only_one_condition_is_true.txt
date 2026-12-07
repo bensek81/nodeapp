@@ -1,0 +1,2 @@
+__code-examples__java__Java_make_sure_only_one_condition_is_true__?
+if (Stream.of(valueA, valueB, valueC, valueD).filter(Objects::nonNull).count() != 1) {      /* throw error */  }

@@ -1,0 +1,2 @@
+__code-examples__sql__job_for_mysql.service_failed_because_the_control_process_exited_with_error_code._see_%22systemctl_status_mysql.service%22_and_%22journalctl_-xe%22_for_details.__?
+mysqld_safe --defaults-file=/etc/my.cf  chown -R mysql:mysql /var/lib/mysql  /etc/init.d/mysqld start   /etc/init.d/mysqld stop  systemctl restart systemd-logind

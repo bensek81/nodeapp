@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_activate_job__?
+CALL DBMS_SCHEDULER.ENABLE('job_name'); CALL DBMS_SCHEDULER.DISABLE('job_name');

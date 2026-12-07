@@ -1,0 +1,2 @@
+__code-examples__cpp__getline_of_file_C%2B%2B__?
+ifstream inFile; string name; int age;  inFile.open(&quot;file.txt&quot;);  getline(inFile, name);  inFile &gt;&gt; age;   cout &lt;&lt; name &lt;&lt; endl; cout &lt;&lt; age &lt;&lt; endl;    inFile.close();     

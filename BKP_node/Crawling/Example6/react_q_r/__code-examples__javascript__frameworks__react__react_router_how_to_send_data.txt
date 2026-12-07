@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__react_router_how_to_send_data__?
+<Route path="/:name" component={Search} />
+__code-examples__javascript__frameworks__react__react_router_how_to_send_data__?
+props.history.push('/other-page', { id: 7, color: 'green' }))
+
+Then, you can access the state data in '/other-page' via:
+
+props.location.state__code-examples__javascript__frameworks__react__react_router_how_to_send_data__?
+<Route path="/" render={() => <Search name={this.props.name} />} /> 

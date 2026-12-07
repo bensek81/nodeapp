@@ -1,0 +1,2 @@
+__code-examples__javascript__spreadjs_autofit_column_with_minimum__?
+var _oldFn = GC.Spread.Sheets.CellTypes.Base.prototype.getAutoFitWidth; GC.Spread.Sheets.CellTypes.Base.prototype.getAutoFitWidth = function() {   let minWidth = 100;   let width = _oldFn.apply(this, arguments);   return Math.max(minWidth, width); };

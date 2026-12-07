@@ -1,0 +1,8 @@
+3893
+
+Tue Oct 12 2021 11:00:12 GMT+0100 (GMT+01:00)
+
+ sql drop schema
+
+-- EXAMPLE 1 DROP SCHEMA qlk2;  -- EXAMPLE 2 DROP SCHEMA IF EXISTS qlk2;  /* SYNTAX  DROP SCHEMA [IF EXISTS] <schema-name>;
+

@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_leftmost_characters__?
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,1,&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',1,10) -- OUTPUT: Useless st  -- practical example SELECT SUBSTR('Useless stuff',1,10) FROM DUAL;
+/*Using SUBSTR in Oracle (Example from hackerrank.com): */  /*Simple select query...*/  SELECT DISTINCT city  FROM station   /*Using WHERE and SUBSTR to find (distinct) cities in station table that begin  as well as end with a vowel.*/  WHERE SUBSTR(city,1,1) IN ('A','E','I','O','U')  	AND substr(city,-1) IN ('a','e','i','o','u');   /*Parameters for SUBSTR (Substring) in order are as follows:  String, Start, Length.*/ 

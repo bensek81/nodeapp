@@ -1,0 +1,2 @@
+__code-examples__css__wp_wpbakery_bulder_page_alignment__?
+.entry-content &gt; *:not(.alignwide):not(.alignfull):not(.alignleft):not(.alignright):not(.is-style-wide) {    max-width: 100% !important;     width: 1170px !important;     margin: 0 auto;     position: unset !important;     left: auto !important;     padding: 0 !important; }

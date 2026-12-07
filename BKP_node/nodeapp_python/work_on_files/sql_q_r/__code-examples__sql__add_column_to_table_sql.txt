@@ -1,0 +1,7 @@
+__code-examples__sql__add_column_to_table_sql__?
+ALTER TABLE Customers ADD Email varchar(255); 
+ALTER TABLE table_name ADD column_name datatype;  --example ALTER TABLE Customers ADD Email varchar(255);
+ALTER TABLE table_name ADD column_name varchar(50);
+ALTER TABLE table_name ADD column_name datatype;
+ALTER TABLE table ADD COLUMN column VARCHAR (255) NOT NULL AFTER column;
+ALTER TABLE dbo.doc_exa  ADD column_b VARCHAR(20) NULL,  	column_c INT NULL ;

@@ -1,0 +1,7 @@
+__code-examples__html__modal_don%27t_close_when_click_outside__?
+ &lt;button data-target=&quot;#myModal&quot; data-toggle=&quot;modal&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;     Launch demo modal  &lt;/button&gt; 
+&lt;div id=&quot;idModal&quot; class=&quot;modal hide&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;
+&lt;!-- opening with html, the key is the data-backdrop=&quot;static&quot; attribute --&gt; &lt;button data-target=&quot;#myModal&quot; data-toggle=&quot;modal&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;     Launch demo modal  &lt;/button&gt;   &lt;script&gt; //Opening with JS: $('#myModal').modal({backdrop: 'static', keyboard: false})   &lt;/script&gt;
+$('#myModal').modal({     backdrop: 'static',     keyboard: false })  or in HTML &lt;a data-controls-modal=&quot;your_div_id&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot; href=&quot;#&quot;&gt;
+$('#myModal').modal({backdrop: 'static', keyboard: false})   
+ &lt;button data-target=&quot;#myModal&quot; data-toggle=&quot;modal&quot; data-backdrop=&quot;static&quot; data-keyboard=&quot;false&quot;&gt;     Launch demo modal  &lt;/button&gt;` 

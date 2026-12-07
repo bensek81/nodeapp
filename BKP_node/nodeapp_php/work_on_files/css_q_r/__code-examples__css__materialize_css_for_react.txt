@@ -1,0 +1,3 @@
+__code-examples__css__materialize_css_for_react__?
+import React from 'react'; import M from 'materialize-css'; .... // ref can only be used on class components class SomeComponent extends Component {   // get a reference to the element after the component has mounted   componentDidMount(){     M.Sidenav.init(this.sidenav);   }    render(){     return (       &lt;ul className={this.props.classes}           ref={ (sidenav) =&gt; {this.sidenav = sidenav} }           id={this.props.id}&gt;         // menuItems       &lt;/ul&gt;     )   } }
+//to use materialize css in react js  npm install materialize-css

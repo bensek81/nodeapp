@@ -1,0 +1,3 @@
+__code-examples__html__drupal_8_HTML_in_type_link__?
+use Drupal\Core\Url;  $rendable_link = [   '#type' =&gt; 'link',   '#title' =&gt; $this-&gt;t('Link title'),   '#url' =&gt; Url::fromRoute('YOUR_ROUTE'), ];
+$link = [   '#type' =&gt; 'link',   '#title' =&gt; [       '#type' =&gt; 'inline_template',       '#template' =&gt; '{{ title }} &lt;span class=&quot;icon-right-arrow&quot;&gt;&lt;/span&gt;',       '#context' =&gt; [         'title' =&gt; $title       ],   ],   '#url' =&gt; Url::fromRoute('user.pass'), ];

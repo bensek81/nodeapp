@@ -1,0 +1,7 @@
+__code-examples__php__group_routes_in_laravel__?
+Route::group(['prefix'=&gt;'accounts','as'=&gt;'account.'], function(){     Route::get('/', 'AccountController@index')-&gt;name('index');     Route::get('connect', 'AccountController@connect')-&gt;name('connect'); });  Route::group(['prefix'=&gt;'quotes','as'=&gt;'quote.'], function(){     Route::get('/', 'QuoteController@index')-&gt;name('index');     Route::get('connect', 'QuoteController@create')-&gt;name('create'); });
+Route::middleware(['first', 'second'])-&gt;group(function () {     Route::get('/', function () {         // Uses first &amp; second middleware...     });      Route::get('/user/profile', function () {         // Uses first &amp; second middleware...     }); });
+Route::group(['prefix' =&gt; 'admin'], function () {     Route::get('users', function ()    {         // Matches The &quot;/admin/users&quot; URL     }); });
+Route::prefix('admin')-&gt;group(function () {     Route::get('/users', function () {         // Matches The &quot;/admin/users&quot; URL     }); });
+Route::group(['prefix' =&gt; 'post', 'middleware' =&gt; ['auth']], function(){         Route::get('all','Controller@post');         Route::get('user','Controller@post');     }) 
+Route::get('/novanoticia', 'HomeController@getNovaNoticia')-&gt;name('route_name'); 

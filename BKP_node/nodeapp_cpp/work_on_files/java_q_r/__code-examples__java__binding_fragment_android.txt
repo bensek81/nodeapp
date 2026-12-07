@@ -1,0 +1,2 @@
+__code-examples__java__binding_fragment_android__?
+example:  public View onCreateView(LayoutInflater inflater,                           @Nullable ViewGroup container,                           @Nullable Bundle savedInstanceState) {     MartianDataBinding binding = DataBindingUtil.inflate(             inflater, R.layout.martian_data, container, false);     View view = binding.getRoot();     //here data must be an instance of the class MarsDataProvider     binding.setMarsdata(data);     return view; } 

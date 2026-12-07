@@ -1,0 +1,5 @@
+__code-examples__cpp__check_prime_cpp_gfg__?
+#include &lt;bits/stdc++.h&gt; #include &lt;math.h&gt; using namespace std;  #define ll long long  bool checkPrime(int number){ 	for(int i=2; i&lt;=sqrt(number); i++){ 		if(number%i==0){ 			return false; 		} 	} 	return true; }
+// 6k+-1 optimisation bool is_prime6(int num) {   int i;   if (num == 1)     return false;   if (num &lt;= 3)     return true;   if (num % 2 == 0 || num % 3 == 0)     return false;   if (num &lt; 25)     return true;   for (i = 5; i * i &lt;= num; i += 6)     if (num % i == 0 || num % (i + 2) == 0)       return false;   return true; }
+bool isPrime(int s){    if(s&lt;=1)return false;    if(s==2)return true;    int m = ceil(sqrt(s));    for(int i=2;i&lt;=m;i++){        if(s%i==0){            return false;        }    }    return true; }
+#include &lt;bits/stdc++.h&gt; using namespace std;  #define ll long long bool isPrime(ll number){ 	  for(ll i = 2; i &lt;= number / 2; i++){ 	            	if(number % i == 0)       {           return false;           break;       }  	}  	  	return true; }

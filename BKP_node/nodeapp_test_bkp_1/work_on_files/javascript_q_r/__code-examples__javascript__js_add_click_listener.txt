@@ -1,0 +1,5 @@
+__code-examples__javascript__js_add_click_listener__?
+document.getElementById(&quot;myBtn&quot;).addEventListener(&quot;click&quot;, function() {   alert(&quot;Hello World!&quot;); });
+document.getElementById(&quot;ELEMENT_ID&quot;).addEventListener(&quot;click&quot;, function() {   //insert here the code to be executed });
+const element = document.querySelector(&quot;.class__name&quot;);  element.addEventListener(&quot;click&quot;, () =&gt; { 	console.log(&quot;clicked element&quot;); });
+function eventHandler(event) {   if (event.type == 'fullscreenchange') {     /* gestire un interruttore a schermo intero */   } else /* fullscreenerror */ {     /* gestire un errore di commutazione a schermo intero */   } }

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_if_zero__?
+SELECT IF((SELECT CASE WHEN 1&gt;0 THEN 'true' ELSE 'false' END),'true','false');  

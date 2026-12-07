@@ -1,0 +1,2 @@
+__code-examples__java__convert_hashset_to_array__?
+//	First of all, you shouldn't use raw types. //	Use : 	Set&lt;Integer&gt; set = new HashSet&lt;&gt;(); 	set.add(4); 	set.add(1); //	Then convert to array : 	Integer[] arr = x.toArray(new Integer[set.size()]); //	Using x.toArray() would give you an Object[].

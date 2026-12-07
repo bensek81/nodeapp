@@ -1,0 +1,4 @@
+__code-examples__javascript__xml_http_request__?
+var xhttp = new XMLHttpRequest(); xhttp.onreadystatechange = function() {     if (this.readyState == 4 &amp;&amp; this.status == 200) {        // Typical action to be performed when the document is ready:        document.getElementById(&quot;demo&quot;).innerHTML = xhttp.responseText;     } }; xhttp.open(&quot;GET&quot;, &quot;filename&quot;, true); xhttp.send();
+function reqListener () {   console.log(this.responseText); }  var oReq = new XMLHttpRequest(); oReq.onload = reqListener; oReq.open(&quot;GET&quot;, &quot;http://www.example.org/example.txt&quot;); oReq.send();
+function httpGetAsync(url, callback) {   var xmlHttp = new XMLHttpRequest();   xmlHttp.onreadystatechange = function() {      if (xmlHttp.readyState == 4 &amp;&amp; xmlHttp.status == 200)       callback(xmlHttp.responseText);   }   xmlHttp.open(&quot;GET&quot;, url, true); // true for asynchronous    xmlHttp.send(null); }

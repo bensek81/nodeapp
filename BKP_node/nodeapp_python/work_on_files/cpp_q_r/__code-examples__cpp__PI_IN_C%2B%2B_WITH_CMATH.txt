@@ -1,0 +1,2 @@
+__code-examples__cpp__PI_IN_C%2B%2B_WITH_CMATH__?
+#include &lt;iostream&gt; #include &lt;cmath&gt; using namespace std; float area(int radius) { &nbsp; &nbsp;return M_PI * (radius * radius); } int main () { &nbsp; &nbsp;cout &lt;&lt; &quot;Area of a circle with radius 7 unit is: &quot; &lt;&lt; area(7); }

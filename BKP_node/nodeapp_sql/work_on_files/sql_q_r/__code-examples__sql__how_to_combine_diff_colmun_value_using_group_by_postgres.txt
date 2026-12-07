@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_combine_diff_colmun_value_using_group_by_postgres__?
+SELECT movie, string_agg(actor, ', ') AS actor_list FROM   tbl GROUP  BY 1;
+SELECT movie, string_agg(actor, ', ' ORDER BY actor) AS actor_list FROM   tbl GROUP  BY 1;

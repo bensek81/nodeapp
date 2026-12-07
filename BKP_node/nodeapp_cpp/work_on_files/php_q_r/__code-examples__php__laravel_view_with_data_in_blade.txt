@@ -1,0 +1,3 @@
+__code-examples__php__laravel_view_with_data_in_blade__?
+// Here `test-file.blade.php` is the view file and  // We are passong `is_footer_messages` = true  @include('test-file', [ 'is_footer_messages' =&gt; true ])     // Access this vairable now in `test-file.blade.php` {{ $is_footer_messages }} 
+use TCG\Voyager\Models\Jobtype;  class FormController extends Controller { public function index() {    $category = Jobtype::all();    return view('contact', compact('category'));  } } 

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_string_to_double_in_android_studio__?
+Double lat; String lat_str = &quot;17.456174&quot;; try { lat = Double.parseDouble(lat_str); }catch (NumberFormatException e) { //lat_string does not contain valid double value }   

@@ -1,0 +1,2 @@
+__code-examples__html__print_view_fields_in_unformatted.html.twig_drupal__?
+{{ view.style_plugin.getField(loop.index0, 'YOUR_FIELD_NAME') }} 

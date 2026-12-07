@@ -1,0 +1,3 @@
+__code-examples__java__java_srting_array_to_string__?
+Arrays.toString(charArr);
+public class ArrayOfStrings { &nbsp; &nbsp;public static void main(String args[]) { &nbsp; &nbsp; &nbsp; String stringArray[] = {&quot;Hello &quot;, &quot; how&quot;, &quot; are&quot;, &quot; you&quot;, &quot; welcome&quot;, &quot; to&quot;, &quot; Tutorialspoint&quot;}; &nbsp; &nbsp; &nbsp; StringBuffer sb = new StringBuffer(); &nbsp; &nbsp; &nbsp; for(int i = 0; i &lt; stringArray.length; i++) { &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;sb.append(stringArray[i]); &nbsp; &nbsp; &nbsp; } &nbsp; &nbsp; &nbsp; String str = sb.toString(); &nbsp; &nbsp; &nbsp; System.out.println(str); &nbsp; &nbsp;} }

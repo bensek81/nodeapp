@@ -1,0 +1,5 @@
+__code-examples__php__string_to_decimal_php__?
+intval($string);
+$stringVal = &quot;12.06&quot;; $stringConvertedToFloat = floatval( $stringVal ); // The floatval function will return the argument converted // to a float value if the value can be converted. // IF the value cannot be converted these are the values that will be // returned: // Empty Array: returns 0. eg: floatval([]); // Non-Empty Array: returns 1. eg: floatval([&quot;ab&quot;, &quot;12&quot;]) // String with a non-numeric value as the left most character: returns 0. eg: floatval(&quot;ab12&quot;) // String with one or more numeric values as the left most characters: returns those characters as a float. eg: floatval(&quot;12ab1&quot;) will return 12. // Oh the joys of php
+$num = (double) &quot;10.12&quot;;
+floatval ($var) 

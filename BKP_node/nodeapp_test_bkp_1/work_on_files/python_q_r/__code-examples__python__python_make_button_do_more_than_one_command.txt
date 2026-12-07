@@ -1,0 +1,2 @@
+__code-examples__python__python_make_button_do_more_than_one_command__?
+# Make a button do more than one command def funct1():   print(&quot;function 1&quot;)  def funct2():   print(&quot;function 2&quot;)  Button(root, text=&quot; test&quot;, command=lambda:[funct1(),funct2()])

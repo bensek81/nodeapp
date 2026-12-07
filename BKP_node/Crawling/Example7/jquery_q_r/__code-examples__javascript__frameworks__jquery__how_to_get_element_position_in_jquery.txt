@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_element_position_in_jquery__?
+.offset() will return the offset position of an element as a simple object, eg:
+
+var position = $(element).offset(); // position = { left: 42, top: 567 }
+You can use this return value to position other elements at the same spot:
+
+$(anotherElement).css(position)

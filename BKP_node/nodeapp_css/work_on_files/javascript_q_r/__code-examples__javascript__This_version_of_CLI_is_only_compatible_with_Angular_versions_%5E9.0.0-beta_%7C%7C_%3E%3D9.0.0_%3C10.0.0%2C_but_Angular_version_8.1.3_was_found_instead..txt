@@ -1,0 +1,4 @@
+__code-examples__javascript__This_version_of_CLI_is_only_compatible_with_Angular_versions_%5E9.0.0-beta_%7C%7C_%3E%3D9.0.0_%3C10.0.0%2C_but_Angular_version_8.1.3_was_found_instead.__?
+npm uninstall -g @angular/cli npm cache clean npm install -g @angular/cli@8.3.25
+ng update @angular/cli @angular/core --allow-dirty --force
+ng update 

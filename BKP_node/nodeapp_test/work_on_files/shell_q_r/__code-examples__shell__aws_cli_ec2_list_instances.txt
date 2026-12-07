@@ -1,0 +1,2 @@
+__code-examples__shell__aws_cli_ec2_list_instances__?
+# Get list of all EC2 (all info) awsProfile=&quot;awsProfileName&quot; # Use your aws profile name aws --profile &quot;$awsProfile&quot; ec2 describe-instances  # Get list of all EC2 (custom filter) awsProfile=&quot;awsProfileName&quot; # Use your aws profile name awsQuery=&quot;Reservations[].Instances[].{InstanceId:InstanceId,Placement:Placement,PrivateIpAddress:PrivateIpAddress,PublicIpAddress:PublicIpAddress,Tags:Tags}&quot; aws --profile &quot;$awsProfile&quot; ec2 describe-instances --query &quot;$awsQuery&quot;

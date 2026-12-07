@@ -1,0 +1,2 @@
+__code-examples__cpp__remove_character_from_string_on_condition_c%2B%2B__?
+class IsChars { public:     IsChars(const char* charsToRemove) : chars(charsToRemove) {};      bool operator()(char c)     {         for(const char* testChar = chars; *testChar != 0; ++testChar)         {             if(*testChar == c) { return true; }         }         return false;     }  private:     const char* chars; }; auto chars_to_remove = &quot;()- &quot;; str.erase(std::remove_if(str.begin(), str.end(), IsChars(chars_to_remove)), str.end());

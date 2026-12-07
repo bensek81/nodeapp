@@ -1,0 +1,5 @@
+__code-examples__css__animation_on_scroll_css__?
+CSS &lt;link href=&quot;https://unpkg.com/aos@2.3.1/dist/aos.css&quot; rel=&quot;stylesheet&quot;&gt;  JS &lt;script src=&quot;https://unpkg.com/aos@2.3.1/dist/aos.js&quot;&gt;&lt;/script&gt;  INITIALIZE AOS: &lt;script&gt;   AOS.init(); &lt;/script&gt;
+svg {   position: fixed; /* make sure it stays put so we can see it! */    animation: rotate 1s linear infinite;   /*animation-play-state: paused;*/   animation-delay: calc(var(--scroll) * -1s); } 
+&lt;div data-aos=&quot;zoom-in-left&quot;&gt;&lt;/div&gt;
+.inline-photo {   border: 1em solid #fff;   border-bottom: 4em solid #fff;   border-radius: .25em;   box-shadow: 1em 1em 2em .25em rgba(0,0,0,.2);   margin: 2em auto;   opacity: 0;   transform: translateY(4em) rotateZ(-5deg);   transition: transform 4s .25s cubic-bezier(0,1,.3,1),               opacity .3s .25s ease-out;   max-width: 600px;   width: 90%;   will-change: transform, opacity; } 

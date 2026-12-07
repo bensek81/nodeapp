@@ -1,0 +1,3 @@
+__code-examples__java__how_to_remove_letters_from_string__?
+s = 'ab12abc34ba' print(s.replace('ab', ''))
+public extractLetters(String str){ 	String result=&quot;&quot;; 	for(int i= 0; i&lt; str.length; i++){ 	    if(Character.isLetter(str.charAt(i))){ 	    result+=str.charAt(i); 	  	} 	}

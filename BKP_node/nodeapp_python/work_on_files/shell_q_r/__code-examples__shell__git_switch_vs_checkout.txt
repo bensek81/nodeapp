@@ -1,0 +1,2 @@
+__code-examples__shell__git_switch_vs_checkout__?
+git checkout has been separated into two to clarify its uses: - git switch: used to change branches, as git checkout &lt;branchname&gt; does - git restore:  used to reset files to certain revisions, as git checkout --&lt;path_to_file&gt; does

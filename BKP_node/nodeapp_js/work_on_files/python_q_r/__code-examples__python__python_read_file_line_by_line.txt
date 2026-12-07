@@ -1,0 +1,7 @@
+__code-examples__python__python_read_file_line_by_line__?
+with open(&quot;file.txt&quot;) as file_in:     lines = []     for line in file_in:         lines.append(line)
+with open('file1.txt','r') as f: 	listl=[] 	for line in f: 		strip_lines=line.strip() 		listli=strip_lines.split() 		print(listli) 		m=listl.append(listli) 	print(listl)
+file1 = open('myfile.txt', 'r') Lines = file1.readlines() # usage: count = 0 for line in Lines:     count += 1     print(&quot;Line{}: {}&quot;.format(count, line.strip()))
+# Open the file with read only permit f = open('my_text_file.txt') # use readline() to read the first line  line = f.readline() # use the read line to read further. # If the file is not empty keep reading one line # at a time, till the file is empty while line: &nbsp;&nbsp;&nbsp;&nbsp;# in python 2+ &nbsp;&nbsp;&nbsp;&nbsp;# print line &nbsp;&nbsp;&nbsp;&nbsp;# in python 3 print is a builtin function, so &nbsp;&nbsp;&nbsp;&nbsp;print(line) &nbsp;&nbsp;&nbsp;&nbsp;# use realine() to read next line &nbsp;&nbsp;&nbsp;&nbsp;line = f.readline() f.close() 
+with open(fname) as f:     content = f.read().splitlines() 
+file1 = open('myfile.txt', 'r')#open the file (mode read) count = 0 #used to count the lines  for line in Lines: 	line = file1.readline()#read a single line     if not line:     	break &nbsp;&nbsp;&nbsp;&nbsp;count += 1 &nbsp;&nbsp;&nbsp;&nbsp;print(&quot;Line{}: {}&quot;.format(count, line))#print the lines with their number 

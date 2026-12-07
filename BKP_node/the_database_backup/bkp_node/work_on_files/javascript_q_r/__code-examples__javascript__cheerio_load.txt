@@ -1,0 +1,2 @@
+__code-examples__javascript__cheerio_load__?
+const cheerio = require('cheerio'); const $ = cheerio.load('&lt;h2 class=&quot;title&quot;&gt;Hello world&lt;/h2&gt;');  $('h2.title').text('Hello there!'); $('h2').addClass('welcome');  $.html(); //=&gt; &lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h2 class=&quot;title welcome&quot;&gt;Hello there!&lt;/h2&gt;&lt;/body&gt;&lt;/html&gt; 

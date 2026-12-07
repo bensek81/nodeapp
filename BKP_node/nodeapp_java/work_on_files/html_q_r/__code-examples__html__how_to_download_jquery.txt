@@ -1,0 +1,5 @@
+__code-examples__html__how_to_download_jquery__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;http://code.jquery.com/jquery-latest.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://code.jquery.com/jquery-3.5.1.min.js&quot;&gt;&lt;/script&gt;
+You have quite a few options  You can get the whole source Uncompressed dev: https://code.jquery.com/jquery-3.4.1.js Compressed production: https://code.jquery.com/jquery-3.4.1.min.js You the simply save the code into a Javascript file and include it in the usual way &lt;script type=&quot;text/javascript&quot; src=&quot;jquery.js&quot;&gt;&lt;/script&gt;  Or point to a CDN, such as Google's &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js&quot;&gt;&lt;/script&gt;  You can get it using NPM, Yarn or Bower npm install jquery yarn add jquery bower install jquery  You can even get the latest builds from GitHub git clone git://github.com/jquery/jquery.git
+//cdn  https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js  //file compressed https://code.jquery.com/jquery-3.6.0.min.js   //file uncompressed https://code.jquery.com/jquery-3.6.0.js

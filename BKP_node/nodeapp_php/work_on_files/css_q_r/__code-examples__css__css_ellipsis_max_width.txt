@@ -1,0 +1,4 @@
+__code-examples__css__css_ellipsis_max_width__?
+//Truncate text overflow  .element { 	white-space: nowrap;   	overflow: hidden;   	text-overflow: ellipsis; }
+.text-ellipsis{   display: block;   width: 100%;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+.element{    text-overflow: ellipsis;    /* Required for text-overflow to do anything */   white-space: nowrap;   overflow: hidden; } 

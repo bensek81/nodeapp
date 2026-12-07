@@ -1,0 +1,3 @@
+__code-examples__php__laravel_base_table_or_view_not_found_hasmany__?
+// Laravel can't determine the plural form of the word you used for your table name.  // Just specify your table in the model as such:  class Cotizacion extends Model{     public $table = &quot;your table name&quot;; 
+It seems Laravel is trying to use category_posts table (because of many-to-many relationship). But you don't have this table, because you've created category_post table. Change name of the table to category_posts.

@@ -1,0 +1,2 @@
+__code-examples__php__php_add_element_to_array_first_position__?
+ &lt;?php $queue&nbsp;=&nbsp;array(&quot;orange&quot;,&nbsp;&quot;banana&quot;); array_unshift($queue,&nbsp;&quot;apple&quot;,&nbsp;&quot;raspberry&quot;); print_r($queue); ?&gt;   Array (     [0] =&gt; apple     [1] =&gt; raspberry     [2] =&gt; orange     [3] =&gt; banana )  

@@ -1,0 +1,2 @@
+__code-examples__shell__%22xcode-select%3A_error%3A_tool_%27xcodebuild%27_requires_Xcode%2C_but_active_developer_directory__?
+#1. install xcode #2. Ensure Xcode app is in the /Applications directory (NOT /Users/{user}/Applications) #3. run sudo xcode-select -s /Applications/Xcode.app/Contents/Developer

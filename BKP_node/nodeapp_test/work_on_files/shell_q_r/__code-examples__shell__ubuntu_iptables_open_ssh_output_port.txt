@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_iptables_open_ssh_output_port__?
+//add rule sudo iptables -A OUTPUT -p tcp -m tcp --dport 22 -m state --state NEW -j ACCEPT //check rules sudo iptables -S 

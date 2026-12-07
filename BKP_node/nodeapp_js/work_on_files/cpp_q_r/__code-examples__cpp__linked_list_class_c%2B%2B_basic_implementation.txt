@@ -1,0 +1,2 @@
+__code-examples__cpp__linked_list_class_c%2B%2B_basic_implementation__?
+template&lt;typename T&gt; class list {   public:      struct node {         T value;         node* next;     };      list() : hd(nullptr), tl(nullptr) {}      node* head() { return hd; }     node* tail() { return tl; }      void insert(node* prior, T value);      node* at(int i);          void erase(node* prior);     void clear();      void push_back(T value);     void pop_back();      void push_front(T value);     void pop_front();      int size();        private:     node* hd, tl; } 

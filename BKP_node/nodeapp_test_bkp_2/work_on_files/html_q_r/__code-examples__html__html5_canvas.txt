@@ -1,0 +1,5 @@
+__code-examples__html__html5_canvas__?
+&lt;canvas id=&quot;canvas&quot;&gt;&lt;/canvas&gt; &lt;script&gt;  	var canvas = document.getElementById('canvas');     var ctx = canvas.getContext('2d');    	ctx.beginPath(); 	ctx.rect(x, y, width, height);   	ctx.fillStyle = 'limegreen';   	ctx.fill();      	ctx.beginPath();   	ctx.arc(x, y, radius, startAngle, endAngle, counterClockWise(optional));   	ctx.strokeStyle = 'black';   	ctx.stroke();  &lt;/script&gt;
+//Creates a canvas and draws a circle var canvas = document.body.appendChild(document.createElement(&quot;canvas&quot;)); var ctx = canvas.getContext(&quot;2d&quot;);  ctx.beginPath(); ctx.arc(canvas.width / 2, canvas.height / 2, 50, 0, Math.PI * 2); ctx.fillStyle = &quot;red&quot;; ctx.strokeStyle = &quot;black&quot;; ctx.stroke(); ctx.fill();
+I made a library for thr HTML5 canvas. https://jsfiddle.net/Catking/g0z6o1fb/
+#this code creates a circle within a canvas that must be created in HTML var c = document.getElementById(&quot;myCanvas&quot;); var ctx = c.getContext(&quot;2d&quot;); ctx.beginPath(); ctx.arc(95, 50, 40, 0, 2 * Math.PI); ctx.stroke();

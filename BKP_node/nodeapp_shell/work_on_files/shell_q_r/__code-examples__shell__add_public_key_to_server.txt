@@ -1,0 +1,3 @@
+__code-examples__shell__add_public_key_to_server__?
+ssh-copy-id -i ~/.ssh/mykey.pub user@host
+nano ~/.ssh/authorized_keys #then add your public key in the end (new line pls)

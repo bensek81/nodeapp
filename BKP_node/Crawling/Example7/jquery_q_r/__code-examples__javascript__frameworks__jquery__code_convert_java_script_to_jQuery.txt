@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__jquery__code_convert_java_script_to_jQuery__?
+<!DOCTYPE html>
+<html>
+<head>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+    var element = $("#tgtP");
+    var a = element.text();
+    var b="";
+    element.click(function(){
+       for (i = 0; i < a.length; i++)
+       {
+          if (a.charCodeAt(i) >= 65 && a.charCodeAt(i) <= 90)
+           {
+                 b = b + a.charAt(i).toLowerCase();
+           }
+          else
+           {
+                 b = b + a.charAt(i).toUpperCase();
+           }
+           alert(b);
+        }
+    });
+});
+</script>
+</head>
+<body>
+<p id="tgtP">aBc dEf ghIK kl</p>
+</body>
+</html> 

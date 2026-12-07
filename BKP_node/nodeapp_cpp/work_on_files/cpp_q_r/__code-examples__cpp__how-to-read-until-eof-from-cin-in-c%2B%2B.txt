@@ -1,0 +1,2 @@
+__code-examples__cpp__how-to-read-until-eof-from-cin-in-c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;iterator&gt; #include &lt;string&gt;  int main() {   std::istreambuf_iterator&lt;char&gt; begin(std::cin), end;   std::string s(begin, end);   std::cout &lt;&lt; s; } 

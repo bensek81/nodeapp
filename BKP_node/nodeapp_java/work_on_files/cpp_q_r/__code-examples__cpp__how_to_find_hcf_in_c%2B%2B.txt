@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_find_hcf_in_c%2B%2B__?
+// C++ program to find GCD of two numbers  #include &lt;iostream&gt;  using namespace std;  // Recursive function to return gcd of a and b  int gcd(int a, int b)  {  	if (b == 0)  		return a;  	return gcd(b, a % b);  	 }   // Driver program to test above function  int main()  {  	int a = 98, b = 56;  	cout&lt;&lt;&quot;GCD of &quot;&lt;&lt;a&lt;&lt;&quot; and &quot;&lt;&lt;b&lt;&lt;&quot; is &quot;&lt;&lt;gcd(a, b);  	return 0;  }  

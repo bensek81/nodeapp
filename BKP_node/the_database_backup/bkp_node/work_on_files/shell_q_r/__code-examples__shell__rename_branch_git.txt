@@ -1,0 +1,7 @@
+__code-examples__shell__rename_branch_git__?
+git branch -m &lt;oldname&gt; &lt;newname&gt; # Any Branch git branch -m &lt;newname&gt; # Current Branch  # For windows if you get &quot;Branch already exists&quot; error git branch -M &lt;newname&gt;
+git branch -m &lt;new_name&gt;
+git branch &ndash;m old-name new-name
+git branch -m &lt;oldname&gt; &lt;newname&gt; 
+$ git checkout Branch-Name-You-Want-to-Change $ git branch -m New-Branch-Name
+git branch -m &lt;new_name&gt; //currenct branch switch name  git branch -m &lt;select_branch_name&gt; &lt;new_branch_name&gt;

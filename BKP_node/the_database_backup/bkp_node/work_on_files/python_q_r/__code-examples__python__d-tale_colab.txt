@@ -1,0 +1,2 @@
+__code-examples__python__d-tale_colab__?
+import pandas as pd  import dtale import dtale.app as dtale_app  dtale_app.USE_COLAB = True  dtale.show(pd.DataFrame([1,2,3])) 

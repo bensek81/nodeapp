@@ -1,0 +1,2 @@
+__code-examples__python__pandas_query_variable_count__?
+&gt;&gt;&gt; index = pd.Index([3, 1, 2, 3, 4, np.nan]) &gt;&gt;&gt; index.value_counts() 3.0    2 2.0    1 4.0    1 1.0    1 dtype: int64 

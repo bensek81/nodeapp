@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__f.select_on_change_jquery__?
+$('select').on('change', function() {
+  alert( this.value );
+});
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+
+<select>
+    <option value="1">One</option>
+    <option value="2">Two</option>
+</select>

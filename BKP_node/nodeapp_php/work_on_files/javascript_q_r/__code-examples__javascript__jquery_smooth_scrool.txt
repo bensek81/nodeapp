@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_smooth_scrool__?
+('a[href*=&quot;#&quot;]').on('click', function (e) {   e.preventDefault()    $('html, body').animate(     {       scrollTop: $($(this).attr('href')).offset().top,     },     500,     'linear'   ) })

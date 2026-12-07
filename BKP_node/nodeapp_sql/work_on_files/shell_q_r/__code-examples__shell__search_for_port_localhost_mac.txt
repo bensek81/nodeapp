@@ -1,0 +1,2 @@
+__code-examples__shell__search_for_port_localhost_mac__?
+sudo lsof -PiTCP -sTCP:LISTEN  COMMAND     PID      USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME GitHub      850 grgarside   6u   IPv4 0x23c345381d089301      0t0  TCP localhost:25035 (LISTEN)

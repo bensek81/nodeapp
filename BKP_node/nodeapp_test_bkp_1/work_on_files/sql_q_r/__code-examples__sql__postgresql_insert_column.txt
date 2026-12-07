@@ -1,0 +1,4 @@
+__code-examples__sql__postgresql_insert_column__?
+ALTER TABLE customers  ADD COLUMN contact_name VARCHAR NOT NULL; 
+ALTER TABLE table_name ADD COLUMN new_column_name data_type constraint;
+CREATE TABLE my_table ( 	id serial NOT NULL,     user_name text, 	created_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP //here )

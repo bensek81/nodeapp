@@ -1,0 +1,7 @@
+__code-examples__cpp__Segmentation_fault_%28core_dumped%29__?
+You might be working with a lot of data and your RAM is full
+A segmentation fault (aka segfault) is a common condition that causes programs to crash; they are often associated with a file named core.  Segfaults are caused by a program trying to read or write an illegal memory location
+Segfaults are caused by a program trying to read or write an illegal memory location
+## Segmentation Fault ##  when it will come ? READ Conditions below ...  - segmentation fault comes when you have an array of 10 size and   you are accessing the arr[12] so you are accessing the unknown memory   which is not yours so it will gives you error...    - If you are asking for memory but it doesnt have any memory left so error...  ...so both conditions above will gives you error as segmentation fault.
+Core Dump/Segmentation fault is a specific kind of error caused by  accessing memory that &ldquo;does not belong to you.&rdquo;  In C++ this can be caused by: ~Accessing an address that is freed ~Accessing out of array index bounds ~Stack Overflow ~Dereferencing uninitialized pointer
+If your not using a lot of ram, your probobly indexing WAY out of bounds on a vertex or array. C++ btw.

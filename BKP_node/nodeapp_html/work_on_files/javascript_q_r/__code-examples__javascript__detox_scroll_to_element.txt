@@ -1,0 +1,2 @@
+__code-examples__javascript__detox_scroll_to_element__?
+await waitFor(element(by.id('elementTestId'))).toBeVisible()   .whileElement(by.id('srollViewTestId')).scroll(100, 'down') 

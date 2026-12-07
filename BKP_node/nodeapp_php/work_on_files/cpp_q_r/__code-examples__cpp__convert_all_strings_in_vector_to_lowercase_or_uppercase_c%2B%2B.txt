@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_all_strings_in_vector_to_lowercase_or_uppercase_c%2B%2B__?
+for(std::string &amp;s : stringVector){     std::transform(s.begin(), s.end(), s.begin(),          [](char c){ return std::toupper(c); }); // for lowercase change &quot;toupper&quot; -&gt; &quot;tolower&quot;  }

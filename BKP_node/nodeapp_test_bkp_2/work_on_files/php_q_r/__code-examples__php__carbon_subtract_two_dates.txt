@@ -1,0 +1,2 @@
+__code-examples__php__carbon_subtract_two_dates__?
+$date = Carbon::parse('2016-09-17 11:00:00'); $now = Carbon::now();  $diff = $date-&gt;diffInDays($now);

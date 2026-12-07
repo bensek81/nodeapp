@@ -1,0 +1,2 @@
+__code-examples__javascript__add_classnames_to_body__?
+openModal = (event) =&gt; {   document.body.classList.add('modal-open');   this.setState({ showModal: true }); } hideModal = (event) =&gt; {   document.body.classList.remove('modal-open');   this.setState({ showModal: false }); }

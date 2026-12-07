@@ -1,0 +1,3 @@
+__code-examples__php__php_strip_out_special_characters__?
+function clean($string) {    $string = str_replace(' ', '-', $string); // Replaces all spaces with hyphens.     return preg_replace('/[^A-Za-z0-9\-]/', '', $string); // Removes special chars. }
+phpCopy&lt;?php $mainstr = &quot;&lt;h2&gt;Welcome to &lt;b&gt;PHPWorld&lt;/b&gt;&lt;/h2&gt;&quot;;  echo &quot;Text before remove: \n&quot; . $mainstr;  echo &quot;\n\nText after remove: \n&quot; .     str_ireplace(array('&lt;b&gt;', '&lt;/b&gt;', '&lt;h2&gt;', '&lt;/h2&gt;'), '',     htmlspecialchars($mainstr)); ?&gt; 

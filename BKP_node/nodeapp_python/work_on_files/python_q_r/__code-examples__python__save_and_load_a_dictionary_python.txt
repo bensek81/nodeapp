@@ -1,0 +1,2 @@
+__code-examples__python__save_and_load_a_dictionary_python__?
+import pickle dictionary_data = {&quot;a&quot;: 1, &quot;b&quot;: 2} a_file = open(&quot;data.pkl&quot;, &quot;wb&quot;) pickle.dump(dictionary_data, a_file) a_file.close() a_file = open(&quot;data.pkl&quot;, &quot;rb&quot;) output = pickle.load(a_file) print(output) a_file.close()

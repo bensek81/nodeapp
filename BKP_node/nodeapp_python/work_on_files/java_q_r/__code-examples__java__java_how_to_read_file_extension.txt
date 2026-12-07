@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_read_file_extension__?
+    private static String getFileExtension(File file) {         String extension = &quot;&quot;;           try {             if (file != null &amp;&amp; file.exists()) {                 String name = file.getName();                 extension = name.substring(name.lastIndexOf(&quot;.&quot;));             }         } catch (Exception e) {             extension = &quot;&quot;;         }           return extension;       }

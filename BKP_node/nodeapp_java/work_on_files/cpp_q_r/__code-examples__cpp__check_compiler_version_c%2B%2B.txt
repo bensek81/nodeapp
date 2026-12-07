@@ -1,0 +1,2 @@
+__code-examples__cpp__check_compiler_version_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;typeinfo&gt;  int main() {     if (__cplusplus == 201703L) std::cout &lt;&lt; &quot;C++17\n&quot;;     else if (__cplusplus == 201402L) std::cout &lt;&lt; &quot;C++14\n&quot;;     else if (__cplusplus == 201103L) std::cout &lt;&lt; &quot;C++11\n&quot;;     else if (__cplusplus == 199711L) std::cout &lt;&lt; &quot;C++98\n&quot;;     else std::cout &lt;&lt; &quot;pre-standard C++\n&quot;;  }

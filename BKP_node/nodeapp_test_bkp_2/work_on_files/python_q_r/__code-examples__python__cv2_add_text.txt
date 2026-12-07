@@ -1,0 +1,3 @@
+__code-examples__python__cv2_add_text__?
+import cv2 im = cv2.imread(path + 'pillar.png', 1) font = cv2.FONT_HERSHEY_SIMPLEX cv2.putText(im, 'Christmas', (10,450), font, 3, (0, 255, 0), 2, cv2.LINE_AA) cv2.imwrite(path + 'pillar_text.jpg', im)
+cv2.putText (image, &quot;text&quot;,coordinates)

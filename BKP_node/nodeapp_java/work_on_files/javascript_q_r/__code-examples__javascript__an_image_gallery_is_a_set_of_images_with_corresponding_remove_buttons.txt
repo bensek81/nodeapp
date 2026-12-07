@@ -1,0 +1,2 @@
+__code-examples__javascript__an_image_gallery_is_a_set_of_images_with_corresponding_remove_buttons__?
+function setup() {     var els = document.getElementsByClassName(&quot;remove&quot;);     for (var i = 0; i &lt; els.length; i++) {         els[i].addEventListener('click', function (e) {             e.preventDefault();             e.target.closest('div.image').remove();         });     } } setup();

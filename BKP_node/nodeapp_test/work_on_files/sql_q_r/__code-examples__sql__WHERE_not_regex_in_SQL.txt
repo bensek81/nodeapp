@@ -1,0 +1,2 @@
+__code-examples__sql__WHERE_not_regex_in_SQL__?
+SELECT FirstName FROM intque.person_tbl WHERE FirstName NOT REGEXP '^[aeiou].*ok$';

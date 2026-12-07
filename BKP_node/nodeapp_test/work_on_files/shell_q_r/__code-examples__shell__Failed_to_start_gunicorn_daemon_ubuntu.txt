@@ -1,0 +1,2 @@
+__code-examples__shell__Failed_to_start_gunicorn_daemon_ubuntu__?
+sudo systemctl enable gunicorn.service sudo systemctl start gunicorn.socket sudo systemctl status gunicorn.service

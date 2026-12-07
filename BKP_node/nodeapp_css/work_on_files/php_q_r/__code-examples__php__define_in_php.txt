@@ -1,0 +1,4 @@
+__code-examples__php__define_in_php__?
+//define() is used to create constants define(name,value); //here name has to be a string //here value can be string, integer, float, boolean or NULL,  //and can be an array to if you are using PHP 7.0+  //define() before php 7.3 define(name,value,case_insensitive); //case_insensitive is optional and can be TRUE or FALSE by default its false
+ &lt;?php   define(&quot;cars&quot;, [ &nbsp; &quot;Alfa Romeo&quot;, &nbsp;    &quot;BMW&quot;, &nbsp; &quot;Toyota&quot; ]); echo cars[0]; ?&gt;  
+define(&quot;name&quot;, {value});

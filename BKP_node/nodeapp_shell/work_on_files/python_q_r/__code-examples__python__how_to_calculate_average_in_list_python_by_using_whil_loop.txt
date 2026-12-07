@@ -1,0 +1,2 @@
+__code-examples__python__how_to_calculate_average_in_list_python_by_using_whil_loop__?
+def avg(list):     s = 0     total = 0.0     while(s &lt; len(list)):         total = total + list[s]         s = s+1     return total/len(list) ans = avg([1, 2, 3, 4, 5]) print(ans)

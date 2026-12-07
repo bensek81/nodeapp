@@ -1,0 +1,4 @@
+__code-examples__html__html_button_click_url__?
+&lt;button onclick=&quot;location.href='http://www.example.com'&quot; type=&quot;button&quot;&gt;          www.example.com&lt;/button&gt;
+# Wrap whole button in a 'a' tag.  &lt;a href=&quot;https://google.com&quot; class=&quot;button&quot;&gt;&lt;button class=&quot;pixel&quot;&gt;Button text&lt;/button&gt;&lt;/a&gt;
+a.button {     -webkit-appearance: button;     -moz-appearance: button;     appearance: button;      text-decoration: none;     color: initial; }

@@ -1,0 +1,4 @@
+__code-examples__css__transition_syntax_css__?
+&lt;style&gt; div {   background-color: blue;   padding: 40px;   color: white;   cursor: pointer;   -webkit-transition: all 0.5s 0s ease;   -moz-transition: all 0.5s 0s ease;   -o-transition: all 0.5s 0s ease;   transition: all 0.5s 0s ease; } /*transition: property duration timing-function delay|initial|inherit;*/  .hidden {   visibility: visible;   opacity: 0.1;   max-width: 12%; }  .hidden:hover {   visibility: visible;   opacity: 1; 	max-width: 100%; } &lt;/style&gt;  &lt;div class=&quot;hidden&quot;&gt;HOVER ME!&lt;/div&gt;
+transition: property duration timing-function delay|initial|inherit;
+transition: property duration transition-timing-function delay;  /*Shorthand Property*/

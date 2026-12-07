@@ -1,0 +1,3 @@
+__code-examples__python__edit_json_file_python__?
+import json  with open('data.json', 'r+') as f:     data = json.load(f)     data['id'] = 134 # &lt;--- add `id` value.     f.seek(0)        # &lt;--- should reset file position to the beginning.     json.dump(data, f, indent=4)     f.truncate()     # remove remaining part 
+a_dictionary = {&quot;d&quot;: 4}  with open(&quot;sample_file.json&quot;, &quot;r+&quot;) as file:     data = json.load(file)	# get data from file     update(a_dictionary)     seek(0)     json.dump(data, file)	# insert data in file

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__path.split_is_not_a_function_react_hook_use_form__?
+react-hook-form updated to 7.0.0 from 6.X.X and has breaking changes:
+
+You have to replace all ref={register} with {...register('value_name')}
+
+Version 6.X.X:
+
+<input ref={register({ required: true })} name="test" />
+
+Version 7.0.X:
+
+<input {...register('test', { required: true })} />

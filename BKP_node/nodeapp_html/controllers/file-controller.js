@@ -1,0 +1,134 @@
+var fileModel = require('../models/file-model');
+var beautify = require('beautify');
+var fs = require('fs');
+var path = require('path');
+var decode = require('decode-html');
+var nl2br = require('nl2br');
+var util = require('util');
+const querystring = require('querystring');
+
+function encodeHash(text) {
+  return encodeURIComponent(text.replace(/\u200B/g, "\u200B\u200B").replace(/#/g, "\u200Bꖛ").replace(/%/g, "\u200B℅"));
+}
+function decodeHash(text) {
+  return text.replace(/(?:%[a-f0-9]+)+/gim, function(t) { try { return decodeURIComponent(t) } catch (ex) { return t }}).replace(/\u200B℅/g,"%").replace(/\u200Bꖛ/g,"#").replace(/\u200B\u200B/g, "\u200B");
+}
+
+function readFileTitles(dirPath) {
+  if (!fs.existsSync(dirPath)) return [];
+  const files = fs.readdirSync(dirPath);
+  const sample = [];
+  let i = 1;
+  for (const file of files) {
+    let title = file.replace(/__code-examples__[^_]+__/gi, " ").replace(/_/g, " ").replace(/\.[^.]+$/, '');
+    title = decodeHash(decode(title));
+    sample.push({ id: i++, title: title });
+  }
+  return sample;
+}
+
+function readFiles(path)
+{
+  
+  let url_path = path;
+  const files = fs.readdirSync(url_path)
+
+  var n = files.length;
+
+  const sample = [];
+  var i = 1;
+
+  var data_content;
+
+  for (const file of files) {
+
+         const readFileLines = filename =>
+         fs.readFileSync(filename)
+         .toString('UTF8');
+
+          file_content=readFileLines(url_path + '/' + file);
+          file_content = file_content.substring(file.length,file_content.length);
+
+          file_to_raplace = file.replace(/__code-examples__html__/gi," ");
+
+          file_to_raplace = file_to_raplace.replace(/_/g," ");
+          file_to_raplace = file_to_raplace.replace(/\.[^.]+$/, '');
+          file_to_raplace = decode(file_to_raplace);
+          file_to_raplace = decodeHash(file_to_raplace);
+          
+
+          
+          file_content = decode(file_content);
+          file_content = decodeHash(file_content);
+          
+          /*file_content = decodeURIComponent(file_content);*/
+
+          //file_content = querystring.decode(file_content); 
+
+          // Non-XHTML Way
+          //file_content = nl2br(file_content, false);
+          
+          /*
+          file_content = file_content.replace(/s{2,}/g,' ').trim();
+          file_content = file_content.replace(/\/\/+/gi,"$$");
+          */
+          /*CSS/JS/JSON/HTML/XML*/
+          //file_content = beautify(file_content, {format: 'js'});
+          
+      sample.push({
+              id: i,
+              title: file_to_raplace,
+              description: file_content.toString()
+          });
+          i++;
+    }/*end for parcour files*/
+    return sample;
+}
+
+module.exports = {
+
+    readData: function(req, res) {
+        let url_path = './work_on_files/html_q_r';
+        var sample = readFileTitles(url_path);
+        res.render('files_list', {
+            fileData: sample
+        });
+    },
+        checkData: function(req, res) {
+
+                fileModel.readData(function(data) {
+                        res.render('files_list', {
+                        fileData: data
+                    });
+                });
+                  
+            },
+        storeData: function(req, res) {
+
+          let url_path = './work_on_files/html_q_r';
+          var sample = readFiles(url_path);
+          
+          var unefois = 1;
+          if(sample.length!=0)
+            { 
+              sample.forEach(function(sample_row_data){
+                  const inputData = {
+                                        title: sample_row_data.title,
+                                        description: sample_row_data.description
+                                    };
+
+                  fileModel.storeData(sample_row_data, function(returned_data) {
+                    //console.log(returned_data.affectedRows + " record created");
+                  });
+                  
+                });
+              return res.redirect('/file/checkData');
+              } else {
+                  console.log('No Data Found');
+                  console.dir(sample);
+                  return res.status(404).send('No Data Found');
+              }
+    }/*fin de la storeData*/
+    
+
+}/*fin de l export*/

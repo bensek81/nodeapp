@@ -1,0 +1,4 @@
+__code-examples__php__laravel_load_view_in_variable__?
+$html = view('users.edit', compact('user'))-&gt;render(); 
+return View::make('blog')-&gt;with('posts', $posts);
+Route::get('/', function () {     return view('greeting', ['name' =&gt; 'James']); });

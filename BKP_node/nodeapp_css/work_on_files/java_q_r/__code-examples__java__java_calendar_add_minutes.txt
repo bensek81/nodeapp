@@ -1,0 +1,2 @@
+__code-examples__java__java_calendar_add_minutes__?
+ String myTime = &quot;14:10&quot;;  SimpleDateFormat df = new SimpleDateFormat(&quot;HH:mm&quot;);  Date d = df.parse(myTime);   Calendar cal = Calendar.getInstance();  cal.setTime(d);  cal.add(Calendar.MINUTE, 10);  String newTime = df.format(cal.getTime());

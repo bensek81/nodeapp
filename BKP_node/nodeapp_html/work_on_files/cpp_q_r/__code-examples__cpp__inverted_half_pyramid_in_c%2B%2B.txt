@@ -1,0 +1,2 @@
+__code-examples__cpp__inverted_half_pyramid_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main() {     int num;          cout&lt;&lt; &quot;Enter length of star pattern: &quot;;     cin &gt;&gt; num;      for (int i=num; i&gt;=1; i--)     {         for (int j = 0; j &lt; i; j++)         {             cout&lt;&lt; &quot;*&quot;;         }         cout &lt;&lt; endl;     }      return 0; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_intent_has_extras__?
+Intent intent = getIntent();  if (intent.hasExtra(&quot;bookUrl&quot;)) {     bookUrl = b.getString(&quot;bookUrl&quot;); } else {    // Do something else }

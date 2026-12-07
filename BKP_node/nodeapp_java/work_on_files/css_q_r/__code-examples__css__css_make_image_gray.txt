@@ -1,0 +1,2 @@
+__code-examples__css__css_make_image_gray__?
+img {   filter: gray; /* IE6-9 */   -webkit-filter: grayscale(1); /* Google Chrome, Safari 6+ &amp; Opera 15+ */   filter: grayscale(1); /* Microsoft Edge and Firefox 35+ */ }  /* Disable grayscale on hover */ img:hover {   -webkit-filter: grayscale(0);   filter: none; }

@@ -1,0 +1,15 @@
+2443
+
+Tue Oct 12 2021 10:57:43 GMT+0100 (GMT+01:00)
+
+ mysql sql add created updated timestamp to existing table
+
+ALTER TABLE
+  t1
+ADD
+  COLUMN created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ADD
+  COLUMN updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON
+UPDATE
+  CURRENT_TIMESTAMP;
+

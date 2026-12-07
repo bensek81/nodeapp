@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_vector_get_first_element__?
+// vector::front #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {    std::vector&lt;int&gt; myvector;   myvector.push_back(78);   myvector.push_back(16);   // now front equals 78, and back 16      int first = myvector.front(); //first = 78   std::cout &lt;&lt; &quot;the first value in vector is &quot; &lt;&lt; first &lt;&lt; std::endl;   return 0; }

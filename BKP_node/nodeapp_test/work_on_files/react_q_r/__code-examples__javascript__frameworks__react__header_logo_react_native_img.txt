@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__header_logo_react_native_img__?
+<Stack.Screen 
+    name='Home' 
+    component={HomeScreen} 
+    options={{ 
+      title: <Image style={{ width: 250, height: 50 }}
+      source = {require('../images/yourimage.png')}/> 
+    }}
+ />

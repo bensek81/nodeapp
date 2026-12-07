@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_change_button_text_onclick__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;  &lt;button id=&quot;demo&quot; onclick=&quot;myFunction()&quot;&gt;Click me to change my HTML content (innerHTML).&lt;/button&gt;  &lt;script&gt; function myFunction() {   document.getElementById(&quot;demo&quot;).innerHTML = &quot;Paragraph changed!&quot;; } &lt;/script&gt;  &lt;/body&gt; &lt;/html&gt;  
+&lt;button id=&quot;buttonName&quot;&gt;Old Text&lt;/button&gt; &lt;script&gt;document.getElementById('buttonName').innerText = 'New Text';&lt;/script&gt;
+var btn = document.getElementById(&quot;mybtn&quot;); btn.value = 'my value'; // will just add a hidden value btn.innerHTML = 'my text'; 
+&lt;input type=&quot;button&quot; value=&quot;Button Text&quot; id=&quot;myButton1&quot;&gt;&lt;/input&gt; 

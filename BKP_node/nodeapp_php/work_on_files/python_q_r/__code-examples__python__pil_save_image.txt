@@ -1,0 +1,5 @@
+__code-examples__python__pil_save_image__?
+from PIL import Image  newImg1 = Image.new('RGB', (512,512)) newImg1.save(&quot;img1.png&quot;)
+import os from PIL import Image  PATH = &quot;F:\\FYP DATASET\\images\\outliers Dataset\\Not Outliers\\&quot; Copy_to_path=&quot;F:\\FYP DATASET\\images\\outliers Dataset\\&quot;  for filename in os.listdir(PATH):     img = Image.open(os.path.join(PATH, filename)) # images are color images     img = img.resize((224,224), Image.ANTIALIAS)     img.save(Copy_to_path+filename+'.jpeg')  
+im = Image.open('image.jpg')   im = im.resize((w, h)) 
+im.save(file + &quot;.thumbnail&quot;, &quot;JPEG&quot;)

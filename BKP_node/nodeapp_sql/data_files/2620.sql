@@ -1,0 +1,8 @@
+2620
+
+Tue Oct 12 2021 10:58:00 GMT+0100 (GMT+01:00)
+
+ oracle add proxy
+
+-- Grants proxy connection to OTHER_SCHEMA for MY_USER. -- Connexion User: MY_USER[OTHER_SCHEMA] ALTER USER OTHER_SCHEMA GRANT CONNECT THROUGH MY_USER;
+

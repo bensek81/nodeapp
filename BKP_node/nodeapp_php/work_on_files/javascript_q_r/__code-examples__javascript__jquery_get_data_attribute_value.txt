@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_get_data_attribute_value__?
+/* html */ &lt;a data-id=&quot;123&quot;&gt;link&lt;/a&gt;  /* js */ $(this).attr(&quot;data-id&quot;) // returns string &quot;123&quot;  $(this).data(&quot;id&quot;) // returns number 123 (jQuery &gt;= 1.4.3 only)
+$('div[data-key=value]');
+$('[data-attribute=&quot;value&quot;]');
+const dataId = $('#elementId').attr(&quot;data-id&quot;);
+//&lt;div id=&quot;myElementID&quot; data-myvalue=&quot;37&quot;&gt;&lt;/div&gt; var a = $('#myElementID').data('myvalue'); //get myvalue $('#myElementID').data('myvalue',38); //set myvalue
+/* html */ &lt;a data-number=&quot;123&quot;&gt;link&lt;/a&gt;  /* js */ $(this).attr(&quot;data-number&quot;) // returns string &quot;123&quot;  $(this).data(&quot;number&quot;) // returns number 123 (jQuery &gt;= 1.4.3 only)

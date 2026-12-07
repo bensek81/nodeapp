@@ -1,0 +1,3 @@
+__code-examples__python__how_to_get_the_contents_of_a_txt_file_in_python__?
+with open (&quot;data.txt&quot;, &quot;r&quot;) as myfile:     data = myfile.read().splitlines() 
+path= #path here with open(path) as file 	contents = file.read()

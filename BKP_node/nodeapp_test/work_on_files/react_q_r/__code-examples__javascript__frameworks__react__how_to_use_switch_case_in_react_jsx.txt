@@ -1,0 +1,113 @@
+__code-examples__javascript__frameworks__react__how_to_use_switch_case_in_react_jsx__?
+renderSwitch(param) {
+  switch(param) {
+    case 'foo':
+      return 'bar';
+    default:
+      return 'foo';
+  }
+}
+
+render() {
+  return (
+    <div>
+      <div>
+          // removed for brevity
+      </div>
+      {this.renderSwitch(param)}
+      <div>
+          // removed for brevity
+      </div>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__how_to_use_switch_case_in_react_jsx__?
+import * as actionTypes from "../store/actions/actionTypes";
+
+const initialState = {
+  counter: 0,
+  name: "Ginny",
+  tasks: ["cut onion", "drive car"],
+};
+
+const reducer = (state = initialState, action) => {
+  switch (action.type) {
+    case actionTypes.INCREMENT:
+      return {
+        ...state,
+        counter: state.counter + 1,
+      };
+    case actionTypes.DECREMENT:
+      return {
+        ...state,
+        counter: state.counter - 1,
+      };
+    case actionTypes.ADD:
+      return {
+        ...state,
+        counter: state.counter + action.value,
+      };
+    case actionTypes.ADD_TEN:
+      return {
+        ...state,
+        counter: state.counter + action.payload,
+      };
+    default:
+      return state;
+  }
+};
+
+export default reducer;
+__code-examples__javascript__frameworks__react__how_to_use_switch_case_in_react_jsx__?
+/* Hint: Use JS IIFE (Immediately invoked function expression) in JSX */
+
+import React from 'react';
+
+import ListView from './ListView';
+import TableView from './TableView';
+
+function DataView({
+	currView,
+	data,
+	onSelect,
+	onChangeStatus,
+	viewTodo,
+	editTodo,
+	deleteTodo,
+}) {
+	return (
+		<div>
+			{(function () {
+				switch (currView) {
+					case 'table':
+						return (
+							<TableView
+								todos={data}
+								onSelect={onSelect}
+								onChangeStatus={onChangeStatus}
+								viewTodo={viewTodo}
+								editTodo={editTodo}
+								deleteTodo={deleteTodo}
+							/>
+						);
+
+					case 'list':
+						return (
+							<ListView
+								todos={data}
+								onSelect={onSelect}
+								onChangeStatus={onChangeStatus}
+								viewTodo={viewTodo}
+								editTodo={editTodo}
+								deleteTodo={deleteTodo}
+							/>
+						);
+
+					default:
+						break;
+				}
+			})()}
+		</div>
+	);
+}
+
+export default DataView;

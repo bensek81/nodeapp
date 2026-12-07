@@ -1,0 +1,2 @@
+__code-examples__javascript__foreach_loop_table_rows_jquery__?
+$('table &gt; tbody  &gt; tr').each(function(index, tr) {     console.log(index);    console.log(tr); }); 

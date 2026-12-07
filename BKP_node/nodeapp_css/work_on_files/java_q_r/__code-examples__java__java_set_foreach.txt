@@ -1,0 +1,4 @@
+__code-examples__java__java_set_foreach__?
+List&lt;String&gt; items = new ArrayList&lt;&gt;(); items.add(&quot;A&quot;); items.add(&quot;B&quot;); items.add(&quot;C&quot;); items.add(&quot;D&quot;); items.add(&quot;E&quot;);  //lambda //Output : A,B,C,D,E items.forEach(item-&gt;System.out.println(item));  //Output : C items.forEach(item-&gt;{ 	if(&quot;C&quot;.equals(item)){ 		System.out.println(item); 	} });  //method reference //Output : A,B,C,D,E items.forEach(System.out::println);  //Stream and filter //Output : B items.stream() 	.filter(s-&gt;s.contains(&quot;B&quot;)) 	.forEach(System.out::println);
+names.forEach(name -&gt; System.out.println(name));
+Set&lt;String&gt; set = new HashSet&lt;String&gt;();  //populate set  for (String s : set) {     System.out.println(s); } 

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__get_checked_radio_button_value_jquery_by_name__?
+$('input[name="name_of_your_radiobutton"]:checked').val();__code-examples__javascript__frameworks__jquery__get_checked_radio_button_value_jquery_by_name__?
+var value = $('input[name="name_of_your_radiobutton"]:checked').val();__code-examples__javascript__frameworks__jquery__get_checked_radio_button_value_jquery_by_name__?
+$('form input[type=radio]:checked').val();__code-examples__javascript__frameworks__jquery__get_checked_radio_button_value_jquery_by_name__?
+$('input[name="name_of_your_radiobutton"]:checked').val();
+__code-examples__javascript__frameworks__jquery__get_checked_radio_button_value_jquery_by_name__?
+$("input[name=mygroup][value=" + value + "]").prop('checked', true);

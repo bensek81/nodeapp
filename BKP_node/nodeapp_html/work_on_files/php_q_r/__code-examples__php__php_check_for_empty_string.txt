@@ -1,0 +1,4 @@
+__code-examples__php__php_check_for_empty_string__?
+if&nbsp;(empty($var))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;'$var&nbsp;is&nbsp;either&nbsp;0,&nbsp;empty,&nbsp;or&nbsp;not&nbsp;set&nbsp;at&nbsp;all'; }
+function strictEmpty($var) {      // Delete this line if you want space(s) to count as not empty     $var = trim($var);          if(isset($var) === true &amp;&amp; $var === '') {              // It's empty          }     else {              // It's not empty          }  }
+empty var php

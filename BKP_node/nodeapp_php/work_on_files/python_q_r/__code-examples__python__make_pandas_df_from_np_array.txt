@@ -1,0 +1,3 @@
+__code-examples__python__make_pandas_df_from_np_array__?
+numpy_data = np.array([[1, 2], [3, 4]]) df = pd.DataFrame(data=numpy_data, index=[&quot;row1&quot;, &quot;row2&quot;], columns=[&quot;column1&quot;, &quot;column2&quot;]) print(df) &gt;&gt;&gt;   column1  column2 row1        1        2 row2        3        4
+numpy_data = np.array([[1, 2], [3, 4]]) df = pd.DataFrame(data=numpy_data, index=[&quot;row1&quot;, &quot;row2&quot;], columns=[&quot;column1&quot;, &quot;column2&quot;]) print(df)

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_value_of_button_that_click_on_it_jquery__?
+$("button").click(function() {
+    var button = $(this).val();
+    alert(button);
+});

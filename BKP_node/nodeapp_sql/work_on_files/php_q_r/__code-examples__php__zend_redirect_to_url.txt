@@ -1,0 +1,2 @@
+__code-examples__php__zend_redirect_to_url__?
+if (!isset($adminLogin-&gt;loggedin)) {     $baseUrl = new Zend_View_Helper_BaseUrl();     $this-&gt;getResponse()-&gt;setRedirect($baseUrl-&gt;baseUrl().'/something'); } 

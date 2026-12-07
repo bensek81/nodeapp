@@ -1,0 +1,4 @@
+__code-examples__cpp__String_concatination_in_C%2B%2B__?
+// with C++11 string result = name + std::to_string(age);
+#include &lt;iostream&gt; #include &lt;cstdlib&gt;  std::string text = &quot;hello&quot;; std::string moretext = &quot;there&quot;; std::string together = text + moretext; std::cout &lt;&lt; together &lt;&lt; std::endl;  &gt;&gt; hello there
+int x=5; int y= 10;  int z = x+y;//z==15  string s1=&quot;Abhi&quot;; string s2=&quot;gautam&quot;;  string s3= s1+s3;//s3==Abhigautam 

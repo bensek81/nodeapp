@@ -1,0 +1,33 @@
+3692
+
+Tue Oct 12 2021 10:59:51 GMT+0100 (GMT+01:00)
+
+ show tables sql server
+
+USE YOUR_DATABASE_NAME
+SELECT
+  *
+FROM
+  INFORMATION_SCHEMA.TABLES
+SELECT
+  TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_TYPE = 'BASE TABLE'
+  AND TABLE_CATALOG = 'YOUR_Database_name' Showing all table: show tables;
+Showing table data:
+SELECT
+  *
+  or column_names
+FROM
+  table_name;
+BY LOVE SINGH on May 19 2020
+SELECT
+  TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.TABLES
+WHERE
+  TABLE_TYPE = 'BASE TABLE'
+  AND TABLE_CATALOG = 'YOUR_Database_name'
+

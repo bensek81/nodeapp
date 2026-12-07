@@ -1,0 +1,2 @@
+__code-examples__css__can_span_have_width__?
+/* An html span element does not have width or height, because it is an inline element */ span{   width: 10px; /* Does not work. Apparent width is still 0. */ }

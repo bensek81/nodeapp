@@ -1,0 +1,2 @@
+__code-examples__cpp__double_pointers_C%2B%2B__?
+#include &lt;stdio.h&gt;  int main(void) {     int value = 100;     int *value_ptr = &amp;value;     int **value_double_ptr = &amp;value_ptr;      printf(&quot;Value: %d\n&quot;, value);     printf(&quot;Pointer to value: %d\n&quot;, *value_ptr);     printf(&quot;Double pointer to value: %d\n&quot;, **value_double_ptr); } 

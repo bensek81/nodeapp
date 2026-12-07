@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__react_datepicker__?
+//npm i react-datepicker
+import Datepicker from "react-datepicker";
+			<Datepicker
+                    required
+                    selected={appDate}
+                    onChange={handleChangeDate}
+                    showTimeSelect
+                    dateFormat="Pp"
+                    className="Datepicker pa2"
+                    minDate={new Date()}
+                    placeholderText="Select a date"
+                    calendarClassName="rasta-stripes"
+                    popperModifiers={{
+                        offset: {
+                          enabled: true,
+                          offset: "0px, 0px"
+                        },
+                        preventOverflow: {
+                          enabled: true,
+                          escapeWithReference: false,
+                          boundariesElement: "scrollParent"
+                        }
+                      }}
+                />__code-examples__javascript__frameworks__react__react_datepicker__?
+npm install react-datepicker --save
+__code-examples__javascript__frameworks__react__react_datepicker__?
+$ npm install react-day-picker --save
+# or with yarn:
+$ yarn add react-day-picker

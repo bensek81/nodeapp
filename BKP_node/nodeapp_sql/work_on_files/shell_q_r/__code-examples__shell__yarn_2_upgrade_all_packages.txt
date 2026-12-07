@@ -1,0 +1,2 @@
+__code-examples__shell__yarn_2_upgrade_all_packages__?
+# You've to install the interactive-tools plugin first. $ yarn plugin import interactive-tools $ yarn upgrade-interactive   Press &lt;up&gt;/&lt;down&gt; to select packages.      Press &lt;enter&gt; to install.  Press &lt;left&gt;/&lt;right&gt; to select versions.   Press &lt;ctrl+c&gt; to abort.    # And if U Want To Use The Old Command (yarn outdated) install this plugin $ yarn plugin import https://github.com/mskelton/yarn-plugin-outdated/raw/main/bundles/@yarnpkg/plugin-outdated.js $ yarn outdated 

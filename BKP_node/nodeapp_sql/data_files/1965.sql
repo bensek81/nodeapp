@@ -1,0 +1,18 @@
+1965
+
+Tue Oct 12 2021 10:56:55 GMT+0100 (GMT+01:00)
+
+ mysql cast as int
+
+SELECT
+  CAST(PROD_CODE AS INT)
+FROM
+  PRODUCT
+SELECT
+  CAST(column AS UNSIGNED);
+SELECT
+  CAST(aField as UNSIGNED)
+from
+  table;
+-- for VARCHAR use CHAR(50), INT use UNSIGNED
+

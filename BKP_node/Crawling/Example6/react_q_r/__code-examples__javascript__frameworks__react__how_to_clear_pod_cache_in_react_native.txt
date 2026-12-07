@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_clear_pod_cache_in_react_native__?
+rm -rf ~/Library/Caches/CocoaPods
+rm -rf Pods
+rm -rf ~/Library/Developer/Xcode/DerivedData/*
+pod deintegrate
+pod setup
+pod install

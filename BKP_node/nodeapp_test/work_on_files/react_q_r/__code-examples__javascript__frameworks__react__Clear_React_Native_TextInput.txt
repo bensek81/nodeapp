@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__Clear_React_Native_TextInput__?
+const [text, setText] = useState('');
+ const anotherFunc = (val) =>{
+        setText('');
+    }
+
+
+    return (
+        <View>
+            <TextInput 
+            value ={text}
+            onChangeText ={changeHander}
+            placeholder = 'Add '
+           />
+            <Button 
+            title = "Add Something "
+            onPress = {()=>  {submitHandler(text) , anotherFunc(text)}}
+            />
+
+        </View>
+    )

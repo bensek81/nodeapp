@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_that_const_char%2A_has_suffix__?
+#include &lt;boost/algorithm/string/predicate.hpp&gt;  // works with const char*  assert(boost::algorithm::ends_with(&quot;mystring&quot;, &quot;ing&quot;));  // also works with std::string std::string haystack(&quot;mystring&quot;); std::string needle(&quot;ing&quot;); assert(boost::algorithm::ends_with(haystack, needle));  std::string haystack2(&quot;ng&quot;); assert(! boost::algorithm::ends_with(haystack2, needle)); 

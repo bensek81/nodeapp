@@ -1,0 +1,2 @@
+__code-examples__cpp__centos7_mlock2__?
+#define _GNU_SOURCE #include &lt;unistd.h&gt; #include &lt;errno.h&gt; #include &lt;asm-generic/mman-common.h&gt; #include &lt;sys/syscall.h&gt; #include &lt;sys/mman.h&gt;  inline int mlock2(const void* addr, size_t length, unsigned int flags) noexcept {     if (flags == 0)     {         return mlock(addr, length);     }     int ret = syscall(SYS_mlock2, addr, length, flags);     return (ret == 0 || errno != ENOSYS) ? ret : -1; }

@@ -1,0 +1,4 @@
+__code-examples__shell__clean_cache_in_npm__?
+# To clear a cache in npm, we need to run the npm cache clean --force command in our terminal: npm cache clean --force # clean: It deletes the all data from your cache folder.  # You can also verify the cache, by running the following command: npm cache verify
+npm cache clean --force
+//npm clean cache:  npm cache clear --force npm cache rm --force npm cache verify 

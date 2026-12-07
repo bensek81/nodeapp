@@ -1,0 +1,2 @@
+__code-examples__php__woocommerce_show_data_to_cart_page__?
+add_filter( &quot;woocommerce_get_item_data&quot;, &quot;cs_get_item_data&quot;, 10,2 ); function cs_get_item_data( $data, $cart_item ){   if ( isset( $cart_item['singleFood'] ) ) {     $data[] = array(         'name'    =&gt; 'Choosen Custom Food Items',         'value'   =&gt; sanitize_text_field( $cart_item['singleFood'] ),       );   }   return $data; } 

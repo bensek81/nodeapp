@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__reactive_forms_angular_conditional_disabling__?
+checkValue(event: Event) {
+  const ctrl = this.activityForm.get('docType');
+
+  if (event.value === 'document') {
+    ctrl.enable();
+  } else {
+    ctrl.disable();
+  }
+}

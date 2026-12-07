@@ -1,0 +1,4 @@
+__code-examples__shell__certbot_apache_install__?
+sudo certbot --apache -d your_domain -d www.your_domain
+ sudo apt-get update sudo apt-get install software-properties-common sudo apt-get install certbot sudo apt-get install python-certbot-apache # apache config sudo certbot --apache sudo certbot --apache -d your_domain -d www.your_domain 
+sudo apt install python3-certbot-apache

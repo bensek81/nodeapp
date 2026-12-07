@@ -1,0 +1,2 @@
+__code-examples__java__spigot_kill_entity__?
+@EventHandler 	public void onEntitySpawn(EntitySpawnEvent event) { 		if (event.getEntityType() == EntityType.CREEPER) { 			if (event.getEntity() instanceof Damageable) { 				 				Damageable creeper = (Damageable) event.getEntity(); 				creeper.damage(1000); 			} 		}     }

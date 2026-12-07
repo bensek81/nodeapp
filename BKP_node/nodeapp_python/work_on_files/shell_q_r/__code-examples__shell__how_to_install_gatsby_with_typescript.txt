@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_gatsby_with_typescript__?
+# Install this on the current gatsby project npm install gatsby-plugin-typescript &amp; npm install typescript --save-dev # Yarn yarn add gatsby-plugin-typescript &amp; yarn add typescript --dev  # gatsby-config.js module.exports = {   plugins: [     `gatsby-plugin-typescript`,   ], }  # https://medium.com/@stojanpeshov/how-to-setup-gatsbyjs-starter-with-typescript-eslint-prettier-269b1a0a812f

@@ -1,0 +1,4 @@
+__code-examples__shell__docker_daemon_is_not_running__?
+Net stop com.docker.service Net start com.docker.service 
+Open powershell as admin and use : &amp; 'C:\Program Files\Docker\Docker\DockerCli.exe' -SwitchDaemon
+If HTCondor daemons are currently running, but need to be killed and  newly invoked, the condor_restart tool does this. This would be the  case for a new value of a configuration variable for which using  condor_reconfig is inadequate.  To restart all daemons on all machines in the pool,    condor_restart -all To restart all daemons on a single machine in the pool,    condor_restart &lt;hostname&gt; where &lt;hostname&gt; is replaced by the host name of the machine to be restarted.

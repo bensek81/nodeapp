@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_check_if_user_has_role__?
+    @bot.command(pass_context=True)     @commands.has_role(&quot;Admin&quot;)     async def unmute(ctx, user: discord.Member):         role = discord.utils.find(lambda r: r.name == 'Member', ctx.message.server.roles)         if role in user.roles:             await bot.say(&quot;{} is not muted&quot;.format(user))         else:             await bot.add_roles(user, role) 

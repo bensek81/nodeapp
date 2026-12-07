@@ -1,0 +1,7 @@
+__code-examples__php__php_return_json__?
+//Json Encode  $person = array(      &quot;name&quot; =&gt; &quot;KINGASV&quot;,      &quot;title&quot; =&gt; &quot;CTO&quot; );  $personJSON=json_encode($person);//returns JSON string  //Json Decode  $personJSON = '{&quot;name&quot;:&quot;KINGASV&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // KINGASV 
+$personJSON = '{&quot;name&quot;:&quot;Johny Carson&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // Johny Carson
+header('Content-type: application/json'); echo json_encode($array);
+header('Content-Type: application/json');   $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;); echo json_encode($colors);
+$data = json_decode(file_get_contents('php://input'), true); print_r($data); echo $data; 
+&lt;?php $jsonurl = &quot;https://reqres.in/api/users/2&quot;; $json = file_get_contents($jsonurl); $jsonDecode = json_decode($json, true); echo $jsonDecode['data']['email']; ?&gt;

@@ -1,0 +1,2 @@
+__code-examples__python__scrapy_get_current_url__?
+def parse(self, response):    current_url = response.request.url

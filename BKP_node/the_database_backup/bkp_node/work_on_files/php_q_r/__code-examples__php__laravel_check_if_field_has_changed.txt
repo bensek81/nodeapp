@@ -1,0 +1,4 @@
+__code-examples__php__laravel_check_if_field_has_changed__?
+if($product-&gt;isDirty('price')){     // price has changed }
+if($product-&gt;isDirty()){     // changes have been made } 
+class UserObserver {       /**      * Listen to the User created event.      *      * @param  \App\User  $user      * @return void      */     public function updating(User $user)     {       if($user-&gt;isDirty('email')){         // email has changed         $new_email = $user-&gt;email;          $old_email = $user-&gt;getOriginal('email');       }     }  } 

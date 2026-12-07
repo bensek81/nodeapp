@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__batch_react-redux__?
+import { batch } from 'react-redux'
+
+function myThunk() {
+  return (dispatch, getState) => {
+    // should only result in one combined re-render, not two
+    batch(() => {
+      dispatch(increment())
+      dispatch(increment())
+    })
+  }
+}
+__code-examples__javascript__frameworks__react__batch_react-redux__?
+import { batch } from 'react-redux'

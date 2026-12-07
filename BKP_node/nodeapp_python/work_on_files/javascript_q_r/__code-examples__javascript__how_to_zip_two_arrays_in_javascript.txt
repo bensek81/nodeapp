@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_zip_two_arrays_in_javascript__?
+let ladies = [&quot;Elise&quot;, &quot;Mary&quot;] let gentlemen = [&quot;John&quot;, &quot;Rick&quot;]  var doubleDate = ladies.map(function(lady, i) {   return [lady, gentlemen[i]]; });  console.log(doubleDate)

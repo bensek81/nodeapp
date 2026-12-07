@@ -1,0 +1,99 @@
+__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+// jQuery ajax form submit example, runs when form is submitted
+$("#myFormID").submit(function(e) {
+    e.preventDefault(); // prevent actual form submit
+    var form = $(this);
+    var url = form.attr('action'); //get submit url [replace url here if desired]
+    $.ajax({
+         type: "POST",
+         url: url,
+         data: form.serialize(), // serializes form input
+         success: function(data){
+             console.log(data);
+         }
+    });
+});__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+// It is simply
+$('form').submit();
+
+// However, you're most likely wanting to operate on the form data
+// So you will have to do something like the following...
+$('form').submit(function(e){
+	// Stop the form submitting
+  	e.preventDefault();
+  	// Do whatever it is you wish to do
+  	//...
+  	// Now submit it 
+    // Don't use $(this).submit() FFS!
+  	// You'll never leave this function & smash the call stack! :D
+  	e.currentTarget.submit();
+});__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+$(function() {
+  $('form.my_form').submit(function(event) {
+    event.preventDefault(); // Prevent the form from submitting via the browser
+    var form = $(this);
+    $.ajax({
+      type: form.attr('method'),
+      url: form.attr('action'),
+      data: form.serialize()
+    }).done(function(data) {
+      // Optionally alert the user of success here...
+    }).fail(function(data) {
+      // Optionally alert the user of an error here...
+    });
+  });
+});
+__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+    $(document).on('click', '#save_province', function () {
+        var a = $("#province").val(), b = $("#district").val(), c = getParameterByName('supplier_id');
+        $.ajax({
+            url: "postavshik_save.php",
+            type: "POST",
+            data: {
+                province: a,
+                district: b,
+                supplier_id: c,
+            },
+            beforeSend: function () {
+                $("#province").attr("disabled", !0), $("#district").attr("disabled", !0);
+            },
+            success: function (a) {
+                alert("Post so`rov yuborildi javob olindi");
+            }
+        });
+    });__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+<form id="contactForm1" action="/your_url" method="post">
+    <!-- Form input fields here (do not forget your name attributes). -->
+</form>
+
+<script type="text/javascript">
+    var frm = $('#contactForm1');
+
+    frm.submit(function (e) {
+
+        e.preventDefault();
+
+        $.ajax({
+            type: frm.attr('method'),
+            url: frm.attr('action'),
+            data: frm.serialize(),
+            success: function (data) {
+                console.log('Submission was successful.');
+                console.log(data);
+            },
+            error: function (data) {
+                console.log('An error occurred.');
+                console.log(data);
+            },
+        });
+    });
+</script>
+__code-examples__javascript__frameworks__jquery__jquery_form_submit_ajax__?
+$.ajax({
+			    type: "POST",
+			    url: "upload.php",
+			    data: { name:name, mobile:mobile, address:address, city:city },		    
+			    dataType: "json",
+			    success: function(result){
+			        			    }
+			});

@@ -1,0 +1,3 @@
+__code-examples__javascript__Append_text_into_a_file_nodejs__?
+const fs = require('fs');  fs.appendFile('message.txt', 'data to append', function (err) {   if (err) throw err;   console.log('Saved!'); });  If message.txt doesnt exist, It will gonna create that too 
+Synchronously  const fs = require('fs');  fs.appendFileSync('message.txt', 'data to append'); 

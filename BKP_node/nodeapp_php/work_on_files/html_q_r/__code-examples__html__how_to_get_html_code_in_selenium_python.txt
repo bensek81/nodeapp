@@ -1,0 +1,2 @@
+__code-examples__html__how_to_get_html_code_in_selenium_python__?
+#_*_coding: utf-8_*_ from selenium import webdriver import time # start web  browserbrowser=webdriver.Firefox() # get source  codebrowser.get(&quot;https://en.wikipedia.org&quot;) html = browser.page_source time.sleep(2) print(html) # close web browser browser.close()

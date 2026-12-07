@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__clear_file_upload_jquery__?
+//clear a file input with jQuery 
+$("#myFileInputID").val(null);
+
+//clear file input in plain Javascript
+document.getElementById("myFileInputID").value = null;
+
+
+__code-examples__javascript__frameworks__jquery__clear_file_upload_jquery__?
+    var input = $("#fileInput");
+
+    function clearInput() {
+        input = input.val('').clone(true);
+    };

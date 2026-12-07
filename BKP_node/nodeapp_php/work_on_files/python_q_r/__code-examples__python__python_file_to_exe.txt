@@ -1,0 +1,7 @@
+__code-examples__python__python_file_to_exe__?
+pip install pyinstaller  cd YourFilePath  pyinstaller --onefile YourFileName
+auto-py-to-exe
+pip install auto-py-to-exe auto-py-to-exe  #cmd
+pip install pyinstaller  cd PathOfFile  pyinstaller --onefile -w ScriptName.py  (note that if you are using -w then your python file has to be an application and the file will be inside the &quot;dist&quot; folder)
+pip install pyinstaller  cd FullPathOfFile in cmd console pyinstaller --onefile pythonScriptName.py # a .exe file is created in the FullPathOfFile\dist
+import os os.startfile(&quot;C:\Documents and Settings\flow_model\flow.exe&quot;)

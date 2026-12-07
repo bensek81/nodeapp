@@ -1,0 +1,3 @@
+__code-examples__html__how_to_call_a_script_from_another_script_in_javascript__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;file1.js&quot;&gt;&lt;/script&gt; &lt;script type=&quot;text/javascript&quot; src=&quot;file2.js&quot;&gt;&lt;/script&gt; &lt;script type=&quot;text/javascript&quot;&gt;     alertOne( ); &lt;/script&gt;
+// File1.js function alertNumber( n ) {     alert( n ); }; // File2.js function alertOne( ) {     alertNumber( &quot;one&quot; ); }; // Inline alertOne( ); // No errors

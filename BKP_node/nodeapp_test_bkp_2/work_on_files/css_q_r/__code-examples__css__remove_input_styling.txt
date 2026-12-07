@@ -1,0 +1,3 @@
+__code-examples__css__remove_input_styling__?
+input {   border: none; /* Removes the default border */ }  input:focus {   outline: none /* Removes the border when the input is clicked */ }
+input {   all: unset; }

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_textarea_value__?
+<textarea name="DSC" class="materialize-textarea"></textarea>
+<script>
+  CKEDITOR.replace('DSC');
+  </script>
+
+var desc = CKEDITOR.instances['DSC'].getData();
+OR:
+
+var desc = CKEDITOR.instances.DSC.getData();__code-examples__javascript__frameworks__jquery__jquery_get_textarea_value__?
+$('input#mybutton').click(function() {
+    var text = $('textarea#mytextarea').val();
+    //send t

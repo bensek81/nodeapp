@@ -1,0 +1,2 @@
+__code-examples__java__Write_a_program_that_asks_the_user_for_their_name_and_greets_them_with_their_name__?
+public class Main {   public static void main(String[] args) {     var scanner = new java.util.Scanner(System.in);     System.out.print(&quot;What is your name? &quot;);     var name = scanner.nextLine();     System.out.println(&quot;Hello &quot; + name + &quot;!&quot;):   } }

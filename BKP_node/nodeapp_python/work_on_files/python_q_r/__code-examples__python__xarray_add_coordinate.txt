@@ -1,0 +1,2 @@
+__code-examples__python__xarray_add_coordinate__?
+&gt;&gt;&gt; da = xr.DataArray( ...     np.random.rand(4), ...     coords=[np.array([358, 359, 0, 1])], ...     dims=&quot;lon&quot;, ... ) &gt;&gt;&gt; da &lt;xarray.DataArray (lon: 4)&gt; array([0.5488135 , 0.71518937, 0.60276338, 0.54488318]) Coordinates:   * lon      (lon) int64 358 359 0 1    &gt;&gt;&gt; da.assign_coords(lon=(((da.lon + 180) % 360) - 180)) &lt;xarray.DataArray (lon: 4)&gt; array([0.5488135 , 0.71518937, 0.60276338, 0.54488318]) Coordinates:   * lon      (lon) int64 -2 -1 0 1 

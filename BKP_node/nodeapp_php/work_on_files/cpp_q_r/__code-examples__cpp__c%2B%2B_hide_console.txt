@@ -1,0 +1,5 @@
+__code-examples__cpp__c%2B%2B_hide_console__?
+#include &lt;WinUser.h&gt;  int main {     ShowWindow(GetConsoleWindow(), SW_HIDE);          return 0; }
+/* Anwser from greper Made by Mega145 query: c++ hide console */ #include &lt;Windows.h&gt; void HideConsole() {     ::ShowWindow(::GetConsoleWindow(), SW_HIDE); }  void ShowConsole() {     ::ShowWindow(::GetConsoleWindow(), SW_SHOW); }  bool IsConsoleVisible() {     return ::IsWindowVisible(::GetConsoleWindow()) != FALSE; }  void ToggleConsole() { 	if (!IsConsoleVisible())     {       ShowConsole();     }     else if (IsConsoleVisible())     {       HideConsole();     } }
+#include &lt;WinUser.h&gt;  ShowWindow(GetConsoleWindow(), SW_HIDE);
+#include &lt;windows.h&gt;  int main {     ShowWindow(GetConsoleWindow(), SW_HIDE);     //ShowWindow(GetConsoleWindow(), SW_SHOW);     return 0; }

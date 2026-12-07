@@ -1,0 +1,2 @@
+__code-examples__javascript__downgrade_angular_version_in_project__?
+Try like this :  ng --version npm uninstall -g @angular/cli npm cache clean --force  npm install -g @angular/cli@7.2 ng --version

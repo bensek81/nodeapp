@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_getposts_getcomments__?
+    const run = document.getElementById(&quot;run&quot;);      run.addEventListener(&quot;click&quot;, () =&gt; {         lib.getPosts(callbackPost);          function callbackPost(err, articles) {             articles.forEach((art) =&gt; {                 lib.getComments(art.id, callbackComm);                  function callbackComm(err, comms) {                     comms = art.comments;                     console.log(art);                 }             });         }     })

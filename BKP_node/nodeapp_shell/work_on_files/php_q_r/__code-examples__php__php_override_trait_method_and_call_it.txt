@@ -1,0 +1,2 @@
+__code-examples__php__php_override_trait_method_and_call_it__?
+trait A {     function calc($v) {         return $v+1;     } }  class MyClass {     use A {         calc as protected traitcalc;     }      function calc($v) {         $v++;         return $this-&gt;traitcalc($v);     } }

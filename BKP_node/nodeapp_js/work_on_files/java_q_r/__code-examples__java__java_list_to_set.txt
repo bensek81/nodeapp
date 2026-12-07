@@ -1,0 +1,3 @@
+__code-examples__java__java_list_to_set__?
+Set&lt;Foo&gt; foo = new HashSet&lt;Foo&gt;(myList);
+public void givenUsingCoreJava_whenSetConvertedToList_thenCorrect() {    Set&lt;Integer&gt; sourceSet = Sets.newHashSet(0, 1, 2, 3, 4, 5);    List&lt;Integer&gt; targetList = new ArrayList&lt;&gt;(sourceSet); }

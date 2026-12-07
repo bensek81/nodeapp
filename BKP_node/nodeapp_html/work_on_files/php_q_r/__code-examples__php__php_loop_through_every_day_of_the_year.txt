@@ -1,0 +1,2 @@
+__code-examples__php__php_loop_through_every_day_of_the_year__?
+$begin = new DateTime( &quot;2015-07-03&quot; ); $end   = new DateTime( &quot;2015-07-09&quot; );  for($i = $begin; $i &lt;= $end; $i-&gt;modify('+1 day')){     echo $i-&gt;format(&quot;Y-m-d&quot;); }

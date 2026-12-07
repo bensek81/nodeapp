@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_access_xpath_in_js__?
+function getElementByXpath(path) {   return document.evaluate(path, document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; }

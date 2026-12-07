@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_navigation_no_header__?
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false
+  }}
+>
+  <Stack.Screen name="route-name" component={ScreenComponent} />
+</Stack.Navigator>
+__code-examples__javascript__frameworks__react__react_navigation_no_header__?
+options={{headerShown: false}}

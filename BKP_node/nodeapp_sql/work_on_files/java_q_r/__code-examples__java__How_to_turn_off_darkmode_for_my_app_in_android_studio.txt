@@ -1,0 +1,2 @@
+__code-examples__java__How_to_turn_off_darkmode_for_my_app_in_android_studio__?
+in the night\themes.xml file paste the following line under the &lt;!-- Base application theme. --&gt; &lt;item name=&quot;android:forceDarkAllowed&quot; tools:ignore=&quot;NewApi&quot;&gt;false&lt;/item&gt; 

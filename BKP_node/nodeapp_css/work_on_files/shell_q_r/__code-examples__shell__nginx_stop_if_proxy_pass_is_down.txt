@@ -1,0 +1,2 @@
+__code-examples__shell__nginx_stop_if_proxy_pass_is_down__?
+server {     listen 9000;     server_name example1.example.com;     location / {         set $target something.service.lab.mu;         proxy_pass http://$target;     } }

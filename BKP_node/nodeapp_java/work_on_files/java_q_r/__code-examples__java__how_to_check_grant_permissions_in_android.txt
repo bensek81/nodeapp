@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_grant_permissions_in_android__?
+   if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION)                 == PackageManager.PERMISSION_GRANTED) {            // Do something ...         } 

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__express__js_express_server__?
+const http = require('http')
+const express = require('express')
+
+const app = express()
+const server = http.Server(app)
+app.set('port', 8888)
+server.listen(8888)
+
+app.get('/', (req, res) => {
+  res.json({teste: true})
+})

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_sound_in_c%2B%2B__?
+//Function Beep, part of windows.h library, first parameter is frequency //in hertz, second parameter is time in miliseconds #include&lt;iostream&gt; #include&lt;windows.h&gt; using namespace std;  int main() {   Beep(200,300); }  

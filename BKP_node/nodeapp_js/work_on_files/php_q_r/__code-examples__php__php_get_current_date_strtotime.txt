@@ -1,0 +1,2 @@
+__code-examples__php__php_get_current_date_strtotime__?
+&lt;?php echo(strtotime(&quot;now&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;3 October 2005&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;+5 hours&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;+1 week&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;+1 week 3 days 7 hours 5 seconds&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;next Monday&quot;) . &quot;&lt;br&gt;&quot;); echo(strtotime(&quot;last Sunday&quot;)); ?&gt;

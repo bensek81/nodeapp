@@ -1,0 +1,2 @@
+__code-examples__css__button_to_share_on_imessage__?
+&lt;div class=&quot;share-post&quot;&gt;   &lt;span&gt;Share this post:&lt;/span&gt;  &lt;a id=&quot;imessage&quot; href=&quot;sms:&amp;body={{encode title}} {{url absolute=&quot;true&quot;}}&quot;&gt;iMessage&lt;/a&gt; &lt;/div&gt;   #imessage {     display: none; }  @media only screen and (max-width: 720px) { 	#imessage {     	display: inline-block; 	} }

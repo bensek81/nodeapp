@@ -1,0 +1,2 @@
+__code-examples__javascript__window.history.pushstate_typescript__?
+const url = new URL(window.location.href); url.searchParams.set(&quot;key&quot;, &quot;value&quot;); const href = url.toString(); window.history.pushState({}, '', href);

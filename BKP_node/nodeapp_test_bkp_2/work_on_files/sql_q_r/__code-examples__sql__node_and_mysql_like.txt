@@ -1,0 +1,2 @@
+__code-examples__sql__node_and_mysql_like__?
+   return db.query(`SELECT * FROM user WHERE fullname LIKE N'%${data.fullname}%' ORDER BY create_time DESC LIMIT ?, ? `, [data.start,data.limit], callback);

@@ -1,0 +1,7 @@
+__code-examples__php__remove_whitespace_from_string_php__?
+&lt;?php $stripped = str_replace(' ', '', &quot;10 1000 0000 000&quot;); echo $stripped;
+&lt;?php $phone = preg_replace( '/\s+/', '', &quot;01234 567890&quot; ); echo $phone;
+$string = preg_replace('/\s+/', '', $string);
+$str = &quot;\n\n\nHello World!\n\n\n&quot;; echo &quot;With trim: &quot; . trim($str);
+//remove all white spaces from a string $whatonearth=preg_replace('/\s/','',&quot;what o n   ear th&quot;);
+{{ \Illuminate\Support\Str::limit($productVal, 20, $end='...') }}

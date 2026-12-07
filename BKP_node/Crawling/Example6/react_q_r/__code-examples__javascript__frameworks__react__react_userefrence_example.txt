@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_userefrence_example__?
+import { useRef } from 'react';
+
+function MyComponent() {
+  const reference = useRef(initialValue);
+  const someHandler = () => {
+    // Access reference value:
+    const value = reference.current;
+    // Update reference value:
+    reference.current = newValue;  };
+
+  // ...
+}

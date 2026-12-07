@@ -1,0 +1,7 @@
+__code-examples__shell__git_reset_to_remote__?
+git fetch origin git reset --hard origin/master
+git fetch origin git reset --hard origin/master 
+git fetch origin git reset --hard origin/master Remember this forever
+git fetch origin git reset --hard origin/branch_name
+ git reset --hard &lt;commit-hash&gt;  git push -f origin master # only works for unprotected branches that allow force push
+$ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git

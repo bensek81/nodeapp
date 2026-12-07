@@ -1,0 +1,2 @@
+__code-examples__sql__rails_execute_sql__?
+results = ActiveRecord::Base.connection.exec_query(sql) 

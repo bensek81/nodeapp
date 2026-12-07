@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_make_class_abstract__?
+struct Abstract {      virtual ~Abstract() = 0; };  Abstract::~Abstract() {}  struct Valid: public Abstract {         // Notice you don't need to actually overide the base         // classes pure virtual method as it has a default };   int main() {     // Abstract        a;  // This line fails to compile as Abstract is abstract     Valid           v;  // This compiles fine. }

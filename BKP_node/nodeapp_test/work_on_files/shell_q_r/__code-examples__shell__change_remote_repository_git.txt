@@ -1,0 +1,7 @@
+__code-examples__shell__change_remote_repository_git__?
+git remote set-url origin new.git.url/here
+# change remote url git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+git remote set-url origin git@your.git.repo.example.com:user/repository2.git
+git remote set-url origin git@accountname.git.beanstalkapp.com:/your-repository.git
+git remote add origin git@git.assembla.com:portfolio/space.space_name.git

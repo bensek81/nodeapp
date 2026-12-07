@@ -1,0 +1,7 @@
+__code-examples__javascript__remove_first_3_characters_from_string_javascript__?
+let str = 'Hello'; &nbsp; str = str.slice(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 
+var string = &quot;abcd&quot;; console.log(string.substring(3)); //&quot;d&quot;
+let str = &quot; hello&quot;; str = str.substring(1);
+var oldStr =&quot;Hello&quot;;  var newStr = oldStr.substring(1); //remove first character &quot;ello&quot;  
+let str = 'Hello'; &nbsp; str = str.substring(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 
+// this will replace the first occurrence of &quot;www.&quot; and return &quot;testwww.com&quot; &quot;www.testwww.com&quot;.replace(&quot;www.&quot;, &quot;&quot;);  // this will slice the first four characters and return &quot;testwww.com&quot; &quot;www.testwww.com&quot;.slice(4);  // this will replace the www. only if it is at the beginning &quot;www.testwww.com&quot;.replace(/^(www\.)/,&quot;&quot;);

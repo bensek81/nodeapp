@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_native_anination_2_valuse__?
+Animated.parallel([
+    Animated.timing(this.state.opacity, {
+        toValue: 0,
+        duration: 300
+    }),
+    Animated.timing(this.state.height, {
+        toValue: 0,
+        duration: 300
+    })
+]).start(() => {
+    // callback
+});

@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_all_days_except_weekends__?
+WHERE TO_CHAR(date_column, 'DY','NLS_DATE_LANGUAGE=AMERICAN') NOT IN ('SAT', 'SUN')

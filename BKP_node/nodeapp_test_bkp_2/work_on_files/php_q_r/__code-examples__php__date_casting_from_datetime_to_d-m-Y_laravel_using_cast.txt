@@ -1,0 +1,2 @@
+__code-examples__php__date_casting_from_datetime_to_d-m-Y_laravel_using_cast__?
+/** * The attributes that should be cast. * * @var array */ protected $casts = [    'created_at' =&gt; 'datetime:Y-m-d',    'updated_at' =&gt; 'datetime:Y-m-d',    'deleted_at' =&gt; 'datetime:Y-m-d h:i:s' ]; 

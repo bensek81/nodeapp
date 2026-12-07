@@ -1,0 +1,5 @@
+__code-examples__html__pattern_email_validation__?
+const emailRegex = RegExp(     /^[a-zA-Z0-9.!#$%&amp;&rsquo;*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/   );
+&lt;input type=&quot;email&quot; pattern=&quot;[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$&quot; /&gt;
+^([a-zA-Z0-9_\-\.]+)@([a-zA-Z0-9_\-\.]+)\.([a-zA-Z]{2,5})$
+python r&quot;(^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$)&quot; 

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_load_ui_file_in_pyqt5__?
+class Ui(QtWidgets.QMainWindow):     def __init__(self):         super(Ui, self).__init__() # Call the inherited classes __init__ method         uic.loadUi('basic.ui', self) # Load the .ui file         self.show() # Show the GUI 

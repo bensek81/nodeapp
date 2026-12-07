@@ -1,0 +1,3 @@
+__code-examples__sql__SQLSTATE%5BHY000%5D%3A_General_error%3A_3780_Referencing_column_%27role_id%27_and_referenced_column_%27id%27_in_foreign_key_constraint_%27user_role_id_foreign%27_are_incompatible.__?
+As the name says the referenced foreign key and the id in the table are not of  same type.   Example :   // user_id foreign key referenced table $table-&gt;bigInteger('user_id')-&gt;unsigned()-&gt;index(); $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users')-&gt;onDelete('cascade');   // Then inside users table $table-&gt;bigIncrements('id')-&gt;unsigned()-&gt;index(); 
+$table-&gt;bigInteger('user_id')-&gt;unsigned()-&gt;index(); $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users')-&gt;onDelete('cascade'); 

@@ -1,0 +1,4 @@
+__code-examples__sql__sql_between_date_range__?
+SELECT * FROM Orders WHERE OrderDate BETWEEN '2021-01-01' AND '2021-07-10';
+/*the BETWEEN operator is used to filter the result set within  a certain range. the values can be numbers, texts or dates */ SELECT column_name(s) FROM table_name WHERE column_name BETWEEN value1 AND value2;
+SELECT column_name(s) FROM table_name WHERE column_name BETWEEN value1 AND value2;

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_validate_enum_field__?
+$validator = Validator::make(Input::only(['username', 'password', 'type']), [     'type' =&gt; 'in:DEFAULT,SOCIAL', // DEFAULT or SOCIAL values     'username' =&gt; 'required|min:6|max:255',     'password' =&gt; 'required|min:6|max:255' ]); 

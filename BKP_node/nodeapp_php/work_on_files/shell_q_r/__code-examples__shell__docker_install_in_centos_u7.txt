@@ -1,0 +1,2 @@
+__code-examples__shell__docker_install_in_centos_u7__?
+sudo yum update sudo yum install yum-utils device-mapper-persistent-data lvm2  sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo sudo yum install docker-ce -y sudo systemctl start docker sudo systemctl enable docker sudo systemctl status docker sudo docker -v

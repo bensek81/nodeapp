@@ -1,0 +1,2 @@
+__code-examples__html__selected_options_with_link__?
+&lt;select onchange=&quot;this.options[this.selectedIndex].value &amp;&amp; (window.location = this.options[this.selectedIndex].value);&quot; 	&lt;option value=&quot;fr&quot;&gt;         Fran&ccedil;ais &lt;!-- Go root/fr on click --&gt;     &lt;/option&gt; &lt;/select&gt;

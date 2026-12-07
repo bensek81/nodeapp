@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_replace_text_in_div__?
+$("elementsSelector").replaceWith( "<h2>New content</h2>" );__code-examples__javascript__frameworks__jquery__jquery_replace_text_in_div__?
+$('#id1 p').each(function() {
+    var text = $(this).text();
+    $(this).text(text.replace('Kate', 'Nef')); 
+});__code-examples__javascript__frameworks__jquery__jquery_replace_text_in_div__?
+$('#dialog_title_span').text("new dialog title");
+__code-examples__javascript__frameworks__jquery__jquery_replace_text_in_div__?
+$(".text_div").text(function () {
+    return $(this).text().replace("contains", "hello everyone"); 
+});__code-examples__javascript__frameworks__jquery__jquery_replace_text_in_div__?
+$('#one span').text('Hi I am replace');

@@ -1,0 +1,4 @@
+__code-examples__shell__heroku_restart__?
+heroku ps:restart web -a &lt;my app name&gt;
+heroku restart -a app_name  # The -a is the same as --app 
+$ heroku ps:stop run.1 Stopping run.1 process... done 

@@ -1,0 +1,5 @@
+__code-examples__css__css_border-left__?
+.rightBorder {   /*          width style color  */   border-right: 5px solid black; }
+.leftBorder {   /*           width style color  */   border-left: 5px solid black; }
+Container(   decoration: BoxDecoration(   	border: Border(   		left: BorderSide(color: mainColor, width: 3),   	),   ), ),
+p {   border-left: 10px inset green; }  h1 {   border-left: 15px solid blue; }

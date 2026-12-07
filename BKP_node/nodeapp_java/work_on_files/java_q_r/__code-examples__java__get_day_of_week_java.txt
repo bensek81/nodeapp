@@ -1,0 +1,2 @@
+__code-examples__java__get_day_of_week_java__?
+public static String getDayStringNew(LocalDate date, Locale locale) {     DayOfWeek day = date.getDayOfWeek();     return day.getDisplayName(TextStyle.FULL, locale); }

@@ -1,0 +1,7 @@
+__code-examples__javascript__Delay_js_function__?
+var delayInMilliseconds = 1000; //1 second  setTimeout(function() {   //your code to be executed after 1 second }, delayInMilliseconds); 
+setTimeout(function() {  //your code here }, 1000);
+console.log(&quot;Hello&quot;); setTimeout(() =&gt; {  console.log(&quot;World!&quot;); }, 2000); 
+ $(this).delay(1000).queue(function() {       // your Code | Function here            $(this).dequeue();      });
+setTimeout(/*how many milaseconds you want to delay */)
+function sleep(ms) {   return new Promise(resolve =&gt; setTimeout(resolve, ms)); }  console.log(&quot;Hello&quot;); sleep(2000).then(() =&gt; { console.log(&quot;World!&quot;); }); 

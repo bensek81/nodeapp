@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_users_and_privileges_list__?
+SELECT * FROM mysql.user;  SELECT * FROM information_schema.user_privileges; SELECT CONCAT('SHOW GRANTS FOR ''',user,'''@''',host,''';') FROM mysql.user; SHOW GRANTS FOR 'my_user'@'localhost';

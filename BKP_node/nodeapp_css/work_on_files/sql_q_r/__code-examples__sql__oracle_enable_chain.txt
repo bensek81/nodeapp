@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_enable_chain__?
+BEGIN 	DBMS_SCHEDULER.enable(name =&gt; '&quot;schema&quot;.&quot;chain_name&quot;'); END;

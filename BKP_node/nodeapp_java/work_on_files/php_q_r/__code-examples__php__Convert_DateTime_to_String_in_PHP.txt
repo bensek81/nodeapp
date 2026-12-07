@@ -1,0 +1,7 @@
+__code-examples__php__Convert_DateTime_to_String_in_PHP__?
+ &lt;?php $date&nbsp;=&nbsp;new&nbsp;DateTime('2000-01-01'); echo&nbsp;$date-&gt;format('Y-m-d&nbsp;H:i:s'); ?&gt;  
+phpCopy$theDate    = new DateTime('2020-03-08'); echo $stringDate = $theDate-&gt;format('Y-m-d H:i:s');  //output: 2020-03-08 00:00:00 
+phpCopy$date = date_create_from_format('d M, Y', '08 Mar, 2020'); echo $newFormat = date_format($date,&quot;Y/m/d H:i:s&quot;);  //output: 2020/03/08 00:00:00 
+phpCopy$dateFormat = new DateTime(); // this will return current date echo $stringDate = $date-&gt;format(DATE_ATOM);  //output: 2020-03-08T12:54:56+01:00 
+phpCopy$date = explode(&quot;/&quot;,date('d/m/Y/h/i/s') list($day,$month,$year,$hour,$min,$sec) = $date); echo $month.'/'.$day.'/'.$year.' '.$hour.':'.$min.':'.$sec;  //output: 03/08/2020 02:01:06 
+phpCopydefine ('DATE_ATOM', &quot;Y-m-d\TH:i:sP&quot;); define ('DATE_COOKIE', &quot;l, d-M-y H:i:s T&quot;); define ('DATE_ISO8601', &quot;Y-m-d\TH:i:sO&quot;); define ('DATE_RFC822', &quot;D, d M y H:i:s O&quot;); define ('DATE_RFC850', &quot;l, d-M-y H:i:s T&quot;); define ('DATE_RFC1036', &quot;D, d M y H:i:s O&quot;); define ('DATE_RFC1123', &quot;D, d M Y H:i:s O&quot;); define ('DATE_RFC2822', &quot;D, d M Y H:i:s O&quot;); define ('DATE_RFC3339', &quot;Y-m-d\TH:i:sP&quot;); define ('DATE_RSS', &quot;D, d M Y H:i:s O&quot;); define ('DATE_W3C', &quot;Y-m-d\TH:i:sP&quot;); 

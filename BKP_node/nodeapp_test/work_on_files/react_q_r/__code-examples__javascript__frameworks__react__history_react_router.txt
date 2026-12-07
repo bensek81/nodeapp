@@ -1,0 +1,44 @@
+__code-examples__javascript__frameworks__react__history_react_router__?
+import { useHistory } from "react-router-dom";
+
+function HomeButton() {
+  let history = useHistory();
+
+  function handleClick() {
+    history.push("/home");
+  }
+
+  return (
+    <Button type="button" onClick={handleClick}>
+      Go home
+    </Button>
+  );
+}__code-examples__javascript__frameworks__react__history_react_router__?
+import { useHistory } from "react-router-dom";__code-examples__javascript__frameworks__react__history_react_router__?
+const history = useHistory();__code-examples__javascript__frameworks__react__history_react_router__?
+history.push(
+			`/product?make=${car_make_id}&model=${car_model_id}&year=${car_generation_id}&series=${car_serie_id}&engine=${car_trim_id}&variant=${car_equipment_id}`
+		);__code-examples__javascript__frameworks__react__history_react_router__?
+class Comp extends React.Component {
+  componentDidUpdate(prevProps) {
+    // will be true
+    const locationChanged =
+      this.props.location !== prevProps.location;
+
+    // INCORRECT, will *always* be false because history is mutable.
+    const locationChanged =
+      this.props.history.location !== prevProps.history.location;
+  }
+}
+
+<Route component={Comp} />;
+__code-examples__javascript__frameworks__react__history_react_router__?
+{
+  key: 'ac3df4', // not with HashHistory!
+  pathname: '/somewhere',
+  search: '?some=search-string',
+  hash: '#howdy',
+  state: {
+    [userDefined]: true
+  }
+}

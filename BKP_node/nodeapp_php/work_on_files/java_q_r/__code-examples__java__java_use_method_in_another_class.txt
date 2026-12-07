@@ -1,0 +1,2 @@
+__code-examples__java__java_use_method_in_another_class__?
+class A {&nbsp;  &nbsp;     public void a1 ( ) {&nbsp;     }&nbsp; &nbsp;     private void a2 ( ) {&nbsp;     }&nbsp; }&nbsp; &nbsp; class B {&nbsp; &nbsp;     private A objA = new A ( );&nbsp; &nbsp;     public void b1 ( ) {&nbsp;         // Call to method a1. This works.&nbsp;         objA.a1 ();&nbsp;     }&nbsp; &nbsp;     void b2 ( ) {&nbsp;         // Call to method a2. This will give compile error.&nbsp;         objA.a2 ();&nbsp;     }&nbsp; }&nbsp;

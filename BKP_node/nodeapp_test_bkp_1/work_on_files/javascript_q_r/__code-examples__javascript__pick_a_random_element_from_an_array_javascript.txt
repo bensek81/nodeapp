@@ -1,0 +1,5 @@
+__code-examples__javascript__pick_a_random_element_from_an_array_javascript__?
+var items = ['Yes', 'No', 'Maybe']; var item = items[Math.floor(Math.random() * items.length)];
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;,&quot;yellow&quot;];  var randomColor = colors[Math.floor(Math.random()*colors.length)]; //pluck a random color  
+var myArray = [   &quot;Apples&quot;,   &quot;Bananas&quot;,   &quot;Pears&quot; ];  var randomItem = myArray[Math.floor(Math.random()*myArray.length)];
+ const arr = myArray       .map((a) =&gt; ({sort: Math.random(), value: a}))       .sort((a, b) =&gt; a.sort - b.sort)       .map((a) =&gt; a.value)

@@ -1,0 +1,7 @@
+__code-examples__php__date_add_one_day_php__?
+&lt;?php  // PHP program to add days to $Date     // Declare a date  $date = &quot;2019-05-10&quot;;     // Add days to date and display it  echo date('Y-m-d', strtotime($date. ' + 10 days'));     ?&gt; 
+&lt;?php $stop_date = '2009-09-30 20:24:00'; echo 'date before day adding: ' . $stop_date;  $stop_date = date('Y-m-d H:i:s', strtotime($stop_date . ' +1 day')); echo 'date after adding 1 day: ' . $stop_date; ?&gt;
+$start_date = &quot;2015/03/02&quot;;   $date = strtotime($start_date); $date = strtotime(&quot;+7 day&quot;, $date); echo date('Y/m/d', $date); 
+$created_at=date('Y-m-d H:i:s', strtotime(date(&quot;Y-m-d H:i:s&quot;) . ' +1 day'));
+$date&nbsp;=&nbsp;new&nbsp;DateTime('2000-01-01'); $date-&gt;add(new&nbsp;DateInterval('P1D'));
+$date = date('Y-m-d', strtotime(&quot;+1 day&quot;)); 

@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_ajax_basic_authentication__?
+var username=&quot;username_here&quot;;  var password=&quot;password_here&quot;;  $.ajax({    type: &quot;GET&quot;,    url: &quot;myapi.php&quot;,    dataType: 'json',    headers: {      &quot;Authorization&quot;: &quot;Basic &quot; + btoa(username + &quot;:&quot; + password)    },    success: function (result){        console.log(result)    }  });
+var username=&quot;username_here&quot;; var password=&quot;password_here&quot;; $.ajax({   type: &quot;GET&quot;,   url: &quot;myapi.php&quot;,   dataType: 'json',   headers: {     &quot;Authorization&quot;: &quot;Basic &quot; + btoa(username + &quot;:&quot; + password)   },   success: function (result){       console.log(result)   } });

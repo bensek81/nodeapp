@@ -1,0 +1,7 @@
+__code-examples__html__how_to_change_font_color_in_html__?
+&lt;style&gt;            hr{         height: 1px;         background-color: #ccc;         border: none;     } &lt;/style&gt; 
+&lt;!-- If you want a color on a specific text, use this : --&gt; &lt;p style=&quot;color:---&quot;&gt; Text &lt;p&gt;    &lt;!-- Here an exemple if you want a blue text--&gt; &lt;p stlye=&quot;color:blue&quot;&gt; Romuald &lt;p&gt;    &lt;!-- If you want a specific class in a color, use css, its better--&gt;
+&lt;span style=&quot;font-size:20px;&quot;&gt;&lt;/span&gt;
+&lt;!-- &lt;p style=&quot;color:enterColor&quot;&gt;insertContentHere&lt;/p&gt;--&gt;  &lt;p style=&quot;color:#0000ff&quot;&gt;This text is blue.&lt;/p&gt; &lt;p style=&quot;color:rgb(106, 90, 203)&quot;&gt;This text is violet.&lt;/p&gt; &lt;p style=&quot;color:red&quot;&gt;This text is red.&lt;/p&gt;
+&lt;p style=&quot;color:blue;&quot;&gt;This paragraph is blue.&lt;/p&gt;
+&lt;p style=&quot;color: red;&quot;&gt;This is paragraph in RED color&lt;/p&gt;

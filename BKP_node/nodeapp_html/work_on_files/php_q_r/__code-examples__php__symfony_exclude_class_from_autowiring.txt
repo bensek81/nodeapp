@@ -1,0 +1,2 @@
+__code-examples__php__symfony_exclude_class_from_autowiring__?
+App\:   resource: '../src/*'   exclude: ['../src/{Infrastructure/Symfony,Domain,Tests}', '../src/**/*Exception.php']

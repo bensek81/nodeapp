@@ -1,0 +1,5 @@
+__code-examples__javascript__javscript_.split%28%29.reverse.joni__?
+//more compact way:  &quot;my example text&quot;.split(&quot;&quot;).reverse().join(&quot;&quot;);
+&quot;this is a test string&quot;.split(&quot;&quot;).reverse().join(&quot;&quot;);
+function reverse(str){     let reversed = &quot;&quot;;          for (var i = str.length - 1; i &gt;= 0; i--){               reversed += str[i];      }        return reversed; }
+const solution = (str) =&gt; str.split(&quot;&quot;).reverse().join(&quot;&quot;);

@@ -1,0 +1,3 @@
+__code-examples__javascript__nodejs_check_directory_exist_or_not__?
+const fs = require(&quot;fs&quot;)  fs.access(&quot;./directory-name&quot;, function(error) {   if (error) {     console.log(&quot;Directory does not exist.&quot;)   } else {     console.log(&quot;Directory exists.&quot;)   } })
+var fs = require('fs'); if (!fs.existsSync(newDest)) fs.mkdirSync(newDest,'0777', true); 

@@ -1,0 +1,2 @@
+__code-examples__shell__increase_no_of_watchers__?
+echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf sudo sysctl -p

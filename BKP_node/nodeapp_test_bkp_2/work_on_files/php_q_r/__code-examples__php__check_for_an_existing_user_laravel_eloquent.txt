@@ -1,0 +1,4 @@
+__code-examples__php__check_for_an_existing_user_laravel_eloquent__?
+$user = User::where('email', '=', Input::get('email'))-&gt;first(); if ($user === null) {    // user doesn't exist }
+if (User::where('email', '=', Input::get('email'))-&gt;exists()) {    // user found }
+$users = User::where('email', '=', $request-&gt;input('email'))-&gt;first(); if ($users === null) {   // User does not exist } else {   // User exits }

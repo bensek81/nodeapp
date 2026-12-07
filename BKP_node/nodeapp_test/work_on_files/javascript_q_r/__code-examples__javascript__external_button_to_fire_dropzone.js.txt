@@ -1,0 +1,2 @@
+__code-examples__javascript__external_button_to_fire_dropzone.js__?
+//use the following command: myDropzone.hiddenFileInput.click()  //to find dropzone instant there are several ways: //1- by jquery:  var myDropZone =  $('.dropzone').get(0).dropzone; //or var myDropZone = $(&quot;div#dropmehere&quot;).dropzone({...});  //if you are using id to find your element  //2- by Dropzone class itself:  var myDropzone = Dropzone.forElement(&quot;div#dropmehere&quot;);

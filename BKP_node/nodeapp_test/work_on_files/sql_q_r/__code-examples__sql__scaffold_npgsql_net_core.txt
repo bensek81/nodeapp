@@ -1,0 +1,2 @@
+__code-examples__sql__scaffold_npgsql_net_core__?
+dotnet ef dbcontext scaffold &quot;Host=localhost;Database=mydatabase;Username=myuser;Password=mypassword&quot; Npgsql.EntityFrameworkCore.PostgreSQL -o Models

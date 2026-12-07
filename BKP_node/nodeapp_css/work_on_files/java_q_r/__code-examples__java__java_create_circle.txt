@@ -1,0 +1,3 @@
+__code-examples__java__java_create_circle__?
+// x position, y position, x size, y size. ellipse(0, 0, 100, 100);
+public class scratch {     public static void main(String[] args) {         JFrame window = new JFrame();         window.setTitle(&quot;Christmas Tree&quot;);         window.setSize(700, 600);         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);         window.setVisible(true);         DrawingComponent DC = new DrawingComponent();         window.add(DC);     } } class DrawingComponent extends JComponent{       public void paint(Graphics graph0){         Graphics2D graph = (Graphics2D) graph0;         Ellipse2D.Double circle = new Ellipse.Double(5, 5, 25, 25);         graph.fill(circle);       } }

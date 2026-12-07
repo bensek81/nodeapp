@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_code_2d_block__?
+for(size_t bx = 0; bx &lt; width;  bx += block_width) for(size_t by = 0; by &lt; height; by += block_height) {   float sum = 0;   for(size_t x = 0; x &lt; block_width; ++x)   for(size_t y = 0; y &lt; block_height; ++y) {     sum += array[bx + x][by + y];   }   average = sum / (block_width * block_height);   new_array[bx][by] = average; }

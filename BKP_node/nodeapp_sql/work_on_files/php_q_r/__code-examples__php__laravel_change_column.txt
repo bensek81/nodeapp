@@ -1,0 +1,6 @@
+__code-examples__php__laravel_change_column__?
+Schema::table('users', function (Blueprint $table) {     $table-&gt;renameColumn('from', 'to'); });
+Schema::table('users', function (Blueprint $table) {     $table-&gt;string('name', 50)-&gt;nullable()-&gt;change(); });
+Schema::rename($currentTableName, $newTableName);
+php artisan make:migration CreateUsersTable
+php artisan make:Model Product -m -c  --resource

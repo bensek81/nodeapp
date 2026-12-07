@@ -1,0 +1,2 @@
+__code-examples__javascript__ngingx_proxy_express_get_real_ip__?
+1) app.set('trust proxy', true) in your Express app. 2) Add proxy_set_header X-Forwarded-For $remote_addr in   the Nginx configuration for your server block. // sudo nano /etc/nginx/sites-available/default

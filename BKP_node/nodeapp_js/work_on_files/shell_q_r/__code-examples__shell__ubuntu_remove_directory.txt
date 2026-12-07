@@ -1,0 +1,7 @@
+__code-examples__shell__ubuntu_remove_directory__?
+rm -R folder-name
+sudo rm -rf folder-name
+rm -rf directory-name
+$ rm -r directoryName
+# EXAMPLE rm -r YourFolderName  # SYNTAX # rm [option(s)-if-any] &lt;folder(s)-to-remove-including-contents&gt;  # +---------+------------------------------------------------------------------+ # | OPTIONS |  DESCRIPTION                                                     | # +---------+------------------------------------------------------------------+ # |   -f    |  Force: ignore nonexistent files, never prompt                   | # |   -i    |  Interactive: prompt before every removal                        | # |   -I    |  Interactive: only prompt before removing more than three files  | # |   -r    |  Recursive: remove directories and their contents recursively    | # |   -v    |  Verbose:  explain what is being done                            | # +---------+------------------------------------------------------------------+
+rmdir

@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__fullcalendar_react__?
+import interactionPlugin from "@fullcalendar/interaction"; // needed for dayClick
+
+export default class DemoApp extends React.Component {
+
+  render() {
+    return (
+      <FullCalendar dateClick={this.handleDateClick} plugins={[ dayGridPlugin, interactionPlugin ]} />
+    )
+  }
+
+  handleDateClick = (arg) => { // bind with an arrow function
+    alert(arg.dateStr)
+  }
+
+}
+__code-examples__javascript__frameworks__react__fullcalendar_react__?
+@import '~@fullcalendar/core/main.css';
+@import '~@fullcalendar/daygrid/main.css';
+__code-examples__javascript__frameworks__react__fullcalendar_react__?
+import React from 'react'
+import FullCalendar from '@fullcalendar/react'
+import dayGridPlugin from '@fullcalendar/daygrid'
+
+import './main.scss' // webpack must be configured to do this
+
+export default class DemoApp extends React.Component {
+
+  render() {
+    return (
+      <FullCalendar defaultView="dayGridMonth" plugins={[ dayGridPlugin ]} />
+    )
+  }
+
+}

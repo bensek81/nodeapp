@@ -1,0 +1,2 @@
+__code-examples__php__php_mysql_datetime_format_string__?
+$phpdate = strtotime( $mysqldate ); $mysqldate = date( 'Y-m-d H:i:s', $phpdate ); 

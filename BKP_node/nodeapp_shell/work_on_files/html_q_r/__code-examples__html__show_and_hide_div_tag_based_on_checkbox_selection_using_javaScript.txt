@@ -1,0 +1,2 @@
+__code-examples__html__show_and_hide_div_tag_based_on_checkbox_selection_using_javaScript__?
+&lt;input class=&quot;coupon_question&quot; type=&quot;checkbox&quot; name=&quot;coupon_question&quot; value=&quot;1&quot; onchange=&quot;valueChanged()&quot;/&gt;  &lt;script type=&quot;text/javascript&quot;&gt;     function valueChanged()     {         if($('.coupon_question').is(&quot;:checked&quot;))                $(&quot;.answer&quot;).show();         else             $(&quot;.answer&quot;).hide();     } &lt;/script&gt; 

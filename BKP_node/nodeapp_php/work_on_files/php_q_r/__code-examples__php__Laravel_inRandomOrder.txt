@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_inRandomOrder__?
+$randomUser = DB::table('users')                 -&gt;inRandomOrder()                 -&gt;first();

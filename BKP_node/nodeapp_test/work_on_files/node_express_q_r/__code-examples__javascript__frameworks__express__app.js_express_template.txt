@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__express__app.js_express_template__?
+const express = require("express")
+const bodyParser = require("body-parser");
+const app = express();
+
+app.use(bodyParser.urlencoded({
+    extended: true
+}));
+
+
+app.get("/", (req, res) => {
+    res.send("Hello");
+})
+
+app.listen(3000, ()=> {
+    console.log("Server started on port 3000");
+})

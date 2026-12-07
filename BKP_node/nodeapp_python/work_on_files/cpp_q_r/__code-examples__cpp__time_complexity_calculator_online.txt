@@ -1,0 +1,11 @@
+__code-examples__cpp__time_complexity_calculator_online__?
+pip install big-O-calculator 
+int main() { assert(1 &lt; 0); }
+A = [1,2,3,4,5] for i in A: 	print(i)
+main() { i=n while(i&gt;=1) { i=i-10; i=i+20; i=i-30; } }
+#include&lt;bits/stdc++.h&gt; using namespace std;  int main() { int a,b; a = 1; b = 1; while(b &lt; n) {   a += 1;   b += a;   cout&lt;&lt;&quot;Hi&quot;; } }
+for i = 1 to n if i &lt; 16 sum = sum + i else break
+class Solution { public:     int minStoneSum(vector&lt;int&gt;&amp; piles, int k) {         int sum=accumulate(piles.begin(), piles.end(), 0);         while(k!=0){             int i=*max_element(piles.begin(),piles.end());             std::vector&lt;int&gt;::iterator it = std::find(piles.begin(), piles.end(), i);             int index = std::distance(piles.begin(), it);             int t=floor(piles[index]/2);              piles[index]=i-t;             sum=sum-t;             k--;         }                 return sum;     }      };
+func eatChips(int bowlOfChips) { Println(&quot;Have some chips!&quot;) for chips := 0; chips &lt;= bowlOfChips; chips++ { // dip chips } Println(&quot;No more chips.&quot;) } func pizzaDelivery(int boxesDelivered) { Println(&quot;Pizza is here!&quot;) for pizzaBox := 0; pizzaBox &lt;= boxesDelivered; pizzaBox++ { // open box [1] [2] [2] [2] United International University (UIU) Dept. of Computer Science &amp; Engineering (CSE) Mid Exam Year: 2021 Trimester: Summer Course: CSE 2217/CSI 227 Data Structure and Algorithms II, Total Marks: 20, Time: 1 hour, Upload &amp; Download: 15 min 2 for pizza := 0; pizza &lt;= pizzaBox; pizza++ { // slice pizza for slice := 0; slice &lt;= pizza; slice++ { // eat slice of pizza } } } Println(&quot;Pizza is gone.&quot;) }
+int F(int n,int m){ if(n==1)   return(n) else   return F(n-1,m-1)*(n-2,m) } 
+ for (i = n; i &gt; 0; i /=2)      a++;

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_find_table_lock_and_row_lock_in_mysql__?
+SHOW OPEN TABLES WHERE `Table` LIKE '%[TABLE_NAME]%' AND `Database` LIKE '[DBNAME]' AND In_use &gt; 0; 

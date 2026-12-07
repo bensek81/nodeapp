@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__horizontal_tabs_in_react_js__?
+<Paper square>
+  <Tabs
+    value={value}
+    indicatorColor="primary"
+    textColor="primary"
+    onChange={handleChange}
+    aria-label="disabled tabs example"
+  >
+    <Tab label="Active" />
+    <Tab label="Disabled" />
+    <Tab label="Active" />
+  </Tabs>
+</Paper>

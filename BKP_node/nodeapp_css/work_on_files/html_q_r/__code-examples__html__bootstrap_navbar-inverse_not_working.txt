@@ -1,0 +1,2 @@
+__code-examples__html__bootstrap_navbar-inverse_not_working__?
+Bootstrap have dropped support for bg-inverse.You need to use  combination of navbar-light bg-light or navbar-dark bg-dark with nav component. For example: &lt;nav class=&quot;navbar navbar-dark bg-dark&quot;&gt;

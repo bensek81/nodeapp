@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__react_buttons_npm__?
+import { AwesomeButton } from "react-awesome-button";import AwesomeButtonStyles from "react-awesome-button/src/styles/styles.scss"; function Button() {  return (    <AwesomeButton cssModule={AwesomeButtonStyles} type="primary">      Button    </AwesomeButton>  );}__code-examples__javascript__frameworks__react__react_buttons_npm__?
+import { AwesomeButton } from "react-awesome-button";import "react-awesome-button/dist/styles.css"; function Button() {  return <AwesomeButton type="primary">Button</AwesomeButton>;}__code-examples__javascript__frameworks__react__react_buttons_npm__?
+import { AwesomeButton } from "react-awesome-button";import AwesomeButtonStyles from "react-awesome-button/src/styles/styles.scss"; function Button() {  return (    <AwesomeButton      cssModule={AwesomeButtonStyles}      type="primary"      href="https://google.com"      target="_blank"    >      Button    </AwesomeButton>  );}__code-examples__javascript__frameworks__react__react_buttons_npm__?
+npm install --save react-awesome-button
+__code-examples__javascript__frameworks__react__react_buttons_npm__?
+import { AwesomeButton } from "react-awesome-button";import AwesomeButtonStyles from "react-awesome-button/src/styles/styles.scss"; function Button() {  return (    <AwesomeButton      cssModule={AwesomeButtonStyles}      type="primary"      ripple      onPress={() => {        // do something      }}    >      Button    </AwesomeButton>  );}

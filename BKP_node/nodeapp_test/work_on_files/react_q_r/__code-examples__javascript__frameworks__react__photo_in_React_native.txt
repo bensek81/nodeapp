@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__photo_in_React_native__?
+//Local import (relative path)
+<Image source={require("./assets/snack-icon.png")} />
+//External import (web path) you should specify the width and height
+<Image source={{uri:"https://picsum.photos/200", width:200,height:200 }}/>__code-examples__javascript__frameworks__react__photo_in_React_native__?
+<Image
+  source={require("relative_path_to_image")}
+  style={{ width: 100, height: 100 }}
+/>__code-examples__javascript__frameworks__react__photo_in_React_native__?
+<Image
+  source={{ uri: 'app_icon' }}
+  style={{ width: 40, height: 40 }}
+/>
+__code-examples__javascript__frameworks__react__photo_in_React_native__?
+// useing require is more secure
+<Image 
+	source = {require('C:/Users/Tutorialspoint/Desktop/NativeReactSample/logo.png')} 
+/>

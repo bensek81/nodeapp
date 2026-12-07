@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__how_to_remove_event_listener_in_jquery__?
+//Remove all event handlers from all paragraphs:
+
+$( "p" ).off();
+
+//Remove all delegated click handlers from all paragraphs:
+
+$( "p" ).off( "click", "**" );__code-examples__javascript__frameworks__jquery__how_to_remove_event_listener_in_jquery__?
+// adding an event listener using jQuery
+$('h1').click(()=>{
+    console.log('clicked')
+})
+
+// unbinding event listener
+$('h1').unbind()

@@ -1,0 +1,4 @@
+__code-examples__python__seaborn_size__?
+import seaborn as sns  sns.set(rc={'figure.figsize':(11.7,8.27)})
+from matplotlib import pyplot as plt import seaborn as sns  plt.figure(figsize=(15,8)) ax = sns.barplot(x=&quot;Word&quot;, y=&quot;Frequency&quot;, data=boxdata) 
+plt.rcParams['figure.figsize'] = [width, height]

@@ -1,0 +1,2 @@
+__code-examples__javascript__retrieve_domain_from_email_address_node_js__?
+var email = &quot;john.doe@email.com&quot;; var name   = email.substring(0, email.lastIndexOf(&quot;@&quot;)); var domain = email.substring(email.lastIndexOf(&quot;@&quot;) +1);  console.log( name );   // john.doe console.log( domain ); // email.com

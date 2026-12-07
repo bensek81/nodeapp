@@ -1,0 +1,2 @@
+__code-examples__java__libgdx_move_camera_with_touch__?
+@Override public boolean touchDragged(int screenX, int screenY, int pointer) {     //difference between the current pointer location and the last pointer location on X axis     float x = Gdx.input.getDeltaX();     //difference between the current pointer location and the last pointer location on Y axis     float y = Gdx.input.getDeltaY();      camera.translate(-x,y);     return true; }

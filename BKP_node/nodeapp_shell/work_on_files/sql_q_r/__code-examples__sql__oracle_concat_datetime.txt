@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_concat_datetime__?
+SELECT TO_DATE(TO_CHAR(t.fromdate,'dd-mm-yyyy') ||                ' ' ||                TO_CHAR(t.fromtime,'hh24:mi:ss'),'dd-mm-yyyy hh24:mi:ss') as full_date_col  FROM YourTable t

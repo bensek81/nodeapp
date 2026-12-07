@@ -1,0 +1,2 @@
+__code-examples__php__laravel_token_logout__?
+public function logout (Request $request) { $accessToken = auth()-&gt;user()-&gt;token(); $token= $request-&gt;user()-&gt;tokens-&gt;find($accessToken); $token-&gt;revoke(); return response(['message' =&gt; 'You have been successfully logged out.'], 200); }

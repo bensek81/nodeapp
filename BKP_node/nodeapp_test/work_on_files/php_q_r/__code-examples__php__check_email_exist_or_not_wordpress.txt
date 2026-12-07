@@ -1,0 +1,2 @@
+__code-examples__php__check_email_exist_or_not_wordpress__?
+$email = 'myemail@example.com'; $exists = email_exists( $email ); if ( $exists ) { &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;That E-mail is registered to user number &quot; . $exists; } else { &nbsp;&nbsp;&nbsp;&nbsp;echo &quot;That E-mail doesn't belong to any registered users on this site&quot;; }

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_where_part_of_string_match__?
+select * from docs where DOC_NAME like '%virus%spyware%' -- OR select * from docs where DOC_NAME like '%virus%' or DOC_NAME like '%spyware%'

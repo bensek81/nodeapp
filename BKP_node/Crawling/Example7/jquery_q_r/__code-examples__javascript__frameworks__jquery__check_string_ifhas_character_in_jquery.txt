@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__check_string_ifhas_character_in_jquery__?
+<script>
+function myFunction() {
+  var str = "Hello world, welcome to the universe.";
+  var n = str.includes("world");
+  document.getElementById("demo").innerHTML = n;
+}
+</script>

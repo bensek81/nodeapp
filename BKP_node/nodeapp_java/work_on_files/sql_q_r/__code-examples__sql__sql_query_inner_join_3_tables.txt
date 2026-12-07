@@ -1,0 +1,4 @@
+__code-examples__sql__sql_query_inner_join_3_tables__?
+# no need to use parentheses - works fine SELECT * FROM names A INNER JOIN address B ON A.personID = B.personID INNER JOIN emailAddress C ON A.personID = C.personID INNER JOIN phoneNumbers D ON A.personID = D.personID;
+# no need to use parentheses - works fine SELECT * FROM names A INNER JOIN address B ON A.personID = B.personID INNER JOIN emailAddress C ON A.personID = C.personID INNER JOIN phoneNumbers D ON A.personID = D.personID;  
+SELECT column-names   FROM table-name1 JOIN table-name2      ON column-name1 = column-name2  WHERE condition

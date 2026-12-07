@@ -1,0 +1,32 @@
+2996
+
+Tue Oct 12 2021 10:58:40 GMT+0100 (GMT+01:00)
+
+ oracle tables with column name
+
+SELECT
+  *
+FROM
+  USER_TAB_COLS
+WHERE
+  TABLE_NAME = 'my_table';
+SELECT
+  *
+FROM
+  ALL_TAB_COLS
+WHERE
+  TABLE_NAME = 'my_table';
+SELECT
+  *
+FROM
+  DBA_TAB_COLS
+WHERE
+  TABLE_NAME = 'my_table';
+SELECT
+  *
+FROM
+  USER_TAB_COLUMNS
+WHERE
+  COLUMN_NAME = 'MY_COLUMN';
+-- Connected user SELECT * FROM ALL_TAB_COLUMNS WHERE COLUMN_NAME = 'MY_COLUMN';	-- Other schemas SELECT * FROM DBA_TAB_COLUMNS WHERE COLUMN_NAME = 'MY_COLUMN';	-- All tables
+

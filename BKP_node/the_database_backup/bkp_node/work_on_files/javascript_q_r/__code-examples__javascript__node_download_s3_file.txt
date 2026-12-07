@@ -1,0 +1,2 @@
+__code-examples__javascript__node_download_s3_file__?
+const AWS = require('aws-sdk'); AWS.config.update(   {     accessKeyId: &quot;....&quot;,     secretAccessKey: &quot;...&quot;,     region: 'ap-southeast-1'   } ); const s3 = new AWS.S3(); const options = {   Bucket    : '/bucket-url',   Key    : fileKey, }; const fileStream = s3.getObject(options).createReadStream(); fileStream.pipe(res);

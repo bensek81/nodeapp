@@ -1,0 +1,7 @@
+__code-examples__html__center_div_html__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+.center-div {      margin: 0 auto;      width: 100px;  } 
+.class { 	text-align: center; }
+//Center DIV HTML5  &lt;body&gt;     &lt;div style=&quot;width:800px; margin:0 auto;&quot;&gt;         centered content     &lt;/div&gt; &lt;/body&gt;

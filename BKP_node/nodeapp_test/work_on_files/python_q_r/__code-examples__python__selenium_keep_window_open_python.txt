@@ -1,0 +1,2 @@
+__code-examples__python__selenium_keep_window_open_python__?
+options = webdriver.ChromeOptions() options.add_experimental_option(&quot;detach&quot;, True) driver = webdriver.Chrome(chrome_options=options, executable_path=r'C:\WebDrivers\chromedriver.exe')

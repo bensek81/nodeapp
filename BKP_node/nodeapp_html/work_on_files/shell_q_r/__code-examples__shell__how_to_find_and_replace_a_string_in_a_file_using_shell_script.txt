@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_find_and_replace_a_string_in_a_file_using_shell_script__?
+# replaces ALL(g i.e. global) ouccurences of &quot;original_string&quot; with &quot;new_string&quot;,  # in the file file_name.ext_name sed -i 's/original_string/new_string/g' file_name.ext_name

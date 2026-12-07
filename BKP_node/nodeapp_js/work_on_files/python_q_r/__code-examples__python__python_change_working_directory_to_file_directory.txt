@@ -1,0 +1,3 @@
+__code-examples__python__python_change_working_directory_to_file_directory__?
+import os  abspath = os.path.abspath(__file__) dname = os.path.dirname(abspath) os.chdir(dname)
+import os os.chdir(new_working_directory)

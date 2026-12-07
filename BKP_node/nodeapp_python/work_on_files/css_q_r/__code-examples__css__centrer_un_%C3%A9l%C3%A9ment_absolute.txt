@@ -1,0 +1,2 @@
+__code-examples__css__centrer_un_%C3%A9l%C3%A9ment_absolute__?
+.truc-a-centrer {   position: absolute; /* postulat de d&eacute;part */   top: 50%; left: 50%; /* &agrave; 50%/50% du parent r&eacute;f&eacute;rent */   transform: translate(-50%, -50%); /* d&eacute;calage de 50% de sa propre taille */ }

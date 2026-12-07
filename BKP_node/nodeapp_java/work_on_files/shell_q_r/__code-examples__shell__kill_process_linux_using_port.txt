@@ -1,0 +1,5 @@
+__code-examples__shell__kill_process_linux_using_port__?
+kill -9 $(lsof -t -i tcp:8080) 
+sudo kill -9 $(sudo lsof -t -i:9001) 
+sudo kill -9 $(sudo lsof -t -i:8000)
+fuser -k 8080/tcp

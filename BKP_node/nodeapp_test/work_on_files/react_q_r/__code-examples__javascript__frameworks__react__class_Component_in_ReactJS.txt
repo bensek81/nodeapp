@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__class_Component_in_ReactJS__?
+class HelloMessage extends React.Component {
+  render() {
+    return (
+      <div>
+        Hello {this.props.name}
+      </div>
+    );
+  }
+}
+
+ReactDOM.render(
+  <HelloMessage name="Taylor" />,
+  document.getElementById('hello-example')
+);__code-examples__javascript__frameworks__react__class_Component_in_ReactJS__?
+const element = <div />;

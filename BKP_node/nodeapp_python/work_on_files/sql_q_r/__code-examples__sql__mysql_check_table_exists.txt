@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_check_table_exists__?
+SELECT *  FROM information_schema WHERE TABLE_NAME = &quot;my_table&quot;

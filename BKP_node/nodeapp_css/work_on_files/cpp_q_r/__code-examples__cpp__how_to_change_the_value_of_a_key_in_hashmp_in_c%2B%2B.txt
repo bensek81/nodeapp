@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_change_the_value_of_a_key_in_hashmp_in_c%2B%2B__?
+std::map&lt;char, int&gt; m; m.insert(std::make_pair('c', 0));  // c is for cookie  std::map&lt;char, int&gt;::iterator it = m.find('c');  if (it != m.end())     it-&gt;second = 42; 

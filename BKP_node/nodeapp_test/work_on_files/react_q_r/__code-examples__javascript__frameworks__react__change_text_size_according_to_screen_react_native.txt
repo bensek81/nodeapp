@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__change_text_size_according_to_screen_react_native__?
+import { Dimensions, Platform, PixelRatio } from 'react-native';
+
+const {
+       width: SCREEN_WIDTH,
+       height: SCREEN_HEIGHT,
+     } = Dimensions.get('window');
+
+     // based on iphone 5s's scale
+     const scale = SCREEN_WIDTH / 320   ;
+
+  export function actuatedNormalize(size) {
+  const newSize = size * scale 
+   if (Platform.OS === 'ios') {
+    return Math.round(PixelRatio.roundToNearestPixel(newSize))
+   } else {
+     return Math.round(PixelRatio.roundToNearestPixel(newSize)) - 2
+   }
+  }__code-examples__javascript__frameworks__react__change_text_size_according_to_screen_react_native__?
+<View>
+  <Text
+    numberOfLines={1}
+    adjustsFontSizeToFit
+    style={{textAlign:'center',fontSize:30}}
+  >
+    {this.props.email}
+  </Text>
+</View>

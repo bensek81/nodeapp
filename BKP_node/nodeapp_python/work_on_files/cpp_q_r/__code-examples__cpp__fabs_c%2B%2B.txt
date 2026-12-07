@@ -1,0 +1,2 @@
+__code-examples__cpp__fabs_c%2B%2B__?
+/* fabs example */ #include &lt;stdio.h&gt;      /* printf */ #include &lt;math.h&gt;       /* fabs */  int main () {   printf (&quot;The absolute value of 3.1416 is %f\n&quot;, fabs (3.1416) );   printf (&quot;The absolute value of -10.6 is %f\n&quot;, fabs (-10.6) );   return 0; }  /* Output */  The absolute value of 3.1416 is 3.141600 The absolute value of -10.6 is 10.600000

@@ -1,0 +1,4 @@
+__code-examples__css__remove_styling_from_a_tag__?
+ a, a:hover, a:focus, a:active {       text-decoration: none;       color: inherit;  }
+ a {   color: inherit; /* blue colors for links too */   text-decoration: inherit; /* no underline */ }
+a { color: inherit; } 

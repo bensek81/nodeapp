@@ -1,0 +1,7 @@
+__code-examples__python__python_enumerate_list__?
+languages = ['Python', 'C', 'C++', 'C#', 'Java']  #Bad way i = 0 #counter variable for language in languages:     print(i, language)     i+=1  #Good Way for i, language in enumerate(languages):     print(i, language) 
+&gt;&gt;&gt; for count, value in enumerate(values): ...     print(count, value) ... 0 a 1 b 2 c 
+&gt;&gt;&gt; values = [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;] &gt;&gt;&gt; for count, value in enumerate(values): ...     print(count, value) ... 0 a 1 b 2 c 
+rhymes=['check','make','rake'] for rhyme in enumerate(rhymes):     print(rhyme) #prints out : (0, 'check') (1, 'make') (2, 'rake') #basically just prints out list elements with their index
+grocery = ['bread', 'milk', 'butter']  for item in enumerate(grocery):   print(item)  print('\n') for count, item in enumerate(grocery):   print(count, item)  print('\n') # changing default start value for count, item in enumerate(grocery, 100):   print(count, item)    OUTPUT:  (0, 'bread') (1, 'milk') (2, 'butter')  0 bread 1 milk 2 butter  100 bread 101 milk 102 butter	
+for key, value in enumerate([&quot;p&quot;, &quot;y&quot;, &quot;t&quot;, &quot;h&quot;, &quot;o&quot;, &quot;n&quot;]):     print key, value  &quot;&quot;&quot; 0 p 1 y 2 t 3 h 4 o 5 n &quot;&quot;&quot; 

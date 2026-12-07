@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_delete_request__?
+$.ajax({
+    url: '/script.cgi',
+    type: 'DELETE',
+    success: function(result) {
+        // Do something with the result
+    }
+});

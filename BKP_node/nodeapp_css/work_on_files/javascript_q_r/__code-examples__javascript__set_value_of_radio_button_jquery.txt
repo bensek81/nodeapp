@@ -1,0 +1,4 @@
+__code-examples__javascript__set_value_of_radio_button_jquery__?
+$(function() {     var $radios = $('input:radio[name=gender]');     if($radios.is(':checked') === false) {         $radios.filter('[value=Male]').prop('checked', true);     } }); 
+$(&quot;.nameOfTheClass&quot;).prop('checked', true); 
+$('#' + newcol).prop('checked',true);

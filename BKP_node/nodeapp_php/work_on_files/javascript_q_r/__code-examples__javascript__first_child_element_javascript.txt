@@ -1,0 +1,2 @@
+__code-examples__javascript__first_child_element_javascript__?
+Both these will give you the first child node:  console.log(parentElement.firstChild); // or console.log(parentElement.childNodes[0]);  If you need the first child that is an element node then use:  console.log(parentElement.children[0]);

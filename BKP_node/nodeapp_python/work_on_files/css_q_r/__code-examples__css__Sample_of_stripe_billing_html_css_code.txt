@@ -1,0 +1,2 @@
+__code-examples__css__Sample_of_stripe_billing_html_css_code__?
+let Stripe = () =&gt; {} let stripeClient = Stripe(key); let stripeElements = stripeClient.elements()  let stripeCardElement = stripeElements.create('card', {   style: {     base: {       fontSize: '16px',       fontFamily: 'Lato, &quot;Helvetica Neue&quot;, Arial, Helvetica, sans-serif',       color: 'rgba(0,0,0,.87)'     },     invalid: {       color: '#9F3A38',       iconColor: '#9F3A38'     },     focus: {       color: 'rgba(0,0,0,.95)'     }   } });

@@ -1,0 +1,2 @@
+__code-examples__cpp__memmove__?
+/* memmove example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;memmove can be very useful......&quot;;   memmove (str+20,str+15,11);   puts (str);   return 0; }

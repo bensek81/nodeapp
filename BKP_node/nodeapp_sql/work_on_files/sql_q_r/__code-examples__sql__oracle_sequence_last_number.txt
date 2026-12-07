@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sequence_last_number__?
+SELECT LAST_NUMBER FROM ALL_SEQUENCES WHERE SEQUENCE_NAME = 'seq_name';

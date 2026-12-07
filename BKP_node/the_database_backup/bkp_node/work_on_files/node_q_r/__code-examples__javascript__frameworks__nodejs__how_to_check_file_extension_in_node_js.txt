@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__how_to_check_file_extension_in_node_js__?
+  var path = require('path');
+
+var ext = path.extname('/Users/Refsnes/demo_path.js');
+
+  console.log(ext); 

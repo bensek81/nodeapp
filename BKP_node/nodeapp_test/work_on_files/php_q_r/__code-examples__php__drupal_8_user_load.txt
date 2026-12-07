@@ -1,0 +1,2 @@
+__code-examples__php__drupal_8_user_load__?
+function user_load($uid, $reset = FALSE) {   if ($reset) {     \Drupal::entityManager()       -&gt;getStorage('user')       -&gt;resetCache(array(       $uid,     ));   }   return User::load($uid); }

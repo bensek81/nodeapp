@@ -1,0 +1,2 @@
+__code-examples__javascript__Unhandled_rejection_TypeError%3A_Article.findById_is_not_a_function_sequelize__?
+/* With Sequelize v5, findById() was replaced by findByPk().  Replace findById using findByPk and everything should work fine. */  // ex: search for known ids Project.findByPk(123).then(project =&gt; {   // project will be an instance of Project and stores the content of the table entry   // with id 123. if such an entry is not defined you will get null })

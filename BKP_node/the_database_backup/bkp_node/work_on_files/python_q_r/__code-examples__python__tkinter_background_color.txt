@@ -1,0 +1,6 @@
+__code-examples__python__tkinter_background_color__?
+root.configure(background='black')
+window_name.configure(background='black')
+#Import: from tkinter import *  #Create Window: new_window = Tk() new_window.title(&quot;Hello World&quot;) new_window.geometry(&quot;300x250&quot;) #Adding the background color: new_window.config(bg = &quot;red&quot;)  #new_window tells us that we are setting up something for the new window #.config() means that we want to configure something on the screen #bg tells that the background needs to be changed #&quot;red&quot; tells us what should the background color be ; it can also be a hex code  new_window.mainloop()
+gui.configure(background=&quot;light green&quot;)
+ new_window.config(bg = &quot;red&quot;)

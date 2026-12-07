@@ -1,0 +1,6 @@
+__code-examples__sql__login_to_mysql__?
+mysql.exe &ndash;uroot &ndash;p
+mysql -u USERNAME -p
+use DBNAME;
+mysql -u root -p databasename
+GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';

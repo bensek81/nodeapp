@@ -1,0 +1,3 @@
+__code-examples__javascript__get_selected_text_js__?
+// Get highlighted text this way:  window.getSelection().toString()
+function disp() {   var text = document.getElementById(&quot;text&quot;);   var t = text.value.substr(text.selectionStart, text.selectionEnd - text.selectionStart);   alert(t); }

@@ -1,0 +1,4 @@
+__code-examples__python__group_by_count_dataframe__?
+df.groupby(['col1', 'col2']).size().reset_index(name='counts')
+df.groupby(['col1','col2']).size()
+df[['col1', 'col2', 'col3', 'col4']].groupby(['col1', 'col2']).agg(['mean', 'count']) 

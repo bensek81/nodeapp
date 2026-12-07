@@ -1,0 +1,7 @@
+__code-examples__sql__alter_table_name_sql__?
+ALTER TABLE STUDENTS   RENAME TO ARTISTS;  
+ALTER TABLE &quot;table_name&quot; RENAME COLUMN &quot;column 1&quot; TO &quot;column 2&quot;;
+ALTER TABLE `Table Name` MODIFY COLUMN `Column Name` Datatype(Size);
+-- Microsoft SQL style EXEC sp_rename 'TableOldName', 'TableNewName';
+MySQL: ALTER TABLE Customer CHANGE Address Addr char(50);  Oracle: ALTER TABLE Customer RENAME COLUMN Address TO Addr;
+ALTER TABLE `db_name`.`table_name`  	CHANGE `current_column_name` `new_column_name` datatype(size) NOT NULL COMMENT '';

@@ -1,0 +1,4 @@
+__code-examples__javascript__htmlWebpackPlugin.options.title__?
+//vue.config.js module.exports = {   chainWebpack: config =&gt; {     config       .plugin('html')       .tap(args =&gt; {         args[0].title = &quot;Popular films&quot;;         return args;       })   } }
+// Put this into /vue.config.js module.exports = {   chainWebpack: config =&gt; {     config       .plugin('html')       .tap(args =&gt; {       args[0].title = '&lt;Your new title&gt;';	// Replace your title here       return args;     });   } };
+//vue.config.js module.exports = {     chainWebpack: config =&gt; {         config             .plugin('html')             .tap(args =&gt; {                 args[0].title = &quot;My Vue App&quot;;                 return args;             })     } } 

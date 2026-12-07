@@ -1,0 +1,2 @@
+__code-examples__css__css_use_value_of_attribute__?
+/* html */ &lt;p data-foo=&quot;Lorem Ipsum&quot;&gt;&lt;/p&gt;  /* css */ [data-foo]::before {   content: attr(data-foo); }

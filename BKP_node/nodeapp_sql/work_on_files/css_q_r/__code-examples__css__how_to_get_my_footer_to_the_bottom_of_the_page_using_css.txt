@@ -1,0 +1,4 @@
+__code-examples__css__how_to_get_my_footer_to_the_bottom_of_the_page_using_css__?
+.footerclass {   background-color: #eeeeee;   position: fixed;   top: auto;   bottom: 0;   width: 100%;   display: inline-block; }
+#page-container {   position: relative;   min-height: 100vh; }  #content-wrap {   padding-bottom: 2.5rem;    /* Footer height */ }  #footer {   position: absolute;   bottom: 0;   width: 100%;   height: 2.5rem;            /* Footer height */ }
+&lt;!DOCTYPE html&gt;  &lt;html&gt;  &lt;head&gt;    &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;main.css&quot; /&gt;  &lt;/head&gt;  &lt;body&gt;  &lt;div id=&quot;page-container&quot;&gt;    &lt;div id=&quot;content-wrap&quot;&gt;      &lt;!-- all other page content --&gt;    &lt;/div&gt;    &lt;footer id=&quot;footer&quot;&gt;&lt;/footer&gt;  &lt;/div&gt; &lt;/body&gt;  &lt;/html&gt;

@@ -1,0 +1,6 @@
+__code-examples__css__remove_horizontal_scrollbar_css__?
+html, body {     max-width: 100%;     overflow-x: hidden; }
+.x-scroll-disabled { 	overflow-x: hidden; }
+overflow-x: hidden; 
+overflow-x: hidden
+/* this works for vertical scrolling also  this is useful for those who can't use overflow: hidden or any other solution because the css on the website changes in someway */  ::-webkit-scrollbar:horizontal {   display: none; }

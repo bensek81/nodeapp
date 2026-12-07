@@ -1,0 +1,7 @@
+__code-examples__javascript__replace_regex_javascript__?
+var str = &quot;JavaScript replace method test&quot;; var res = str.replace(&quot;test&quot;, &quot;success&quot;);   //res = Javscript replace method success
+const p = 'Dog dog'; const regex = /Dog/gi; console.log(p.replace(regex, 'ferret')); // expected output: &quot;ferret ferret&quot; 
+const search = 'duck' const replaceWith = 'goose';  const result = 'duck duck go'.replaceAll(search, replaceWith);  result; // =&gt; 'goose goose go'
+let re = /apples/gi;  let str = &quot;Apples are round, and apples are juicy.&quot;; let newstr = str.replace(re, &quot;oranges&quot;);  console.log(newstr)  output:  &quot;oranges are round, and oranges are juicy.&quot;
+function name(str,replaceWhat,replaceTo){     replaceWhat = replaceWhat.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&amp;');     var re = new RegExp(replaceWhat, 'g');     return str.replace(re,replaceTo); }
+str.replace(/abc/g, '');

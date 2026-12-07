@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react-redux_form_preventdefault__?
+<form onSubmit={e => {
+  e.preventDefault();
+  props.addItem('test');
+}>

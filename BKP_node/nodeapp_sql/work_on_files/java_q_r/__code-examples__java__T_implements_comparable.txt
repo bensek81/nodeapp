@@ -1,0 +1,2 @@
+__code-examples__java__T_implements_comparable__?
+public static class Node&lt;T extends Comparable&lt;T&gt;&gt; { //HERE      private T value;      public Node(T val) {         this.value = val;     }      public void insert(T val) {         if (value.compareTo(val) &gt; 0) {             new Node&lt;T&gt;(val);         }     } }

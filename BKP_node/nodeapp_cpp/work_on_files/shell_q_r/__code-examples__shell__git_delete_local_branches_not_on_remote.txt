@@ -1,0 +1,5 @@
+__code-examples__shell__git_delete_local_branches_not_on_remote__?
+git branch -vv | grep ': gone]'|  grep -v &quot;\*&quot; | awk '{ print $1; }' | xargs -r git branch -D
+git fetch -p &amp;&amp; for branch in $(git branch -vv | grep ': gone]' | awk '{print $1}'); do git branch -D $branch; done 
+git fetch --all --prune
+$ git branch -a  # *master # b1 # remote/origin/master # remote/origin/b1  $ git push origin --delete b1 # [...] # - [deleted] b1

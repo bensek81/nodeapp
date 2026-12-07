@@ -1,0 +1,2 @@
+__code-examples__java__java_loop_through_file__?
+/*  *	FileLooper reads data from file and adds it to an ArrayList class  *	for later use.  */ import java.util.*; import java.io.*;  class FileLooper {   public static void main(String [] args) {     String fileName = &quot;file.txt&quot;;     ArrayList&lt;String&gt; fileData = new ArrayList&lt;&gt;();     Scanner file = new Scanner(new File(fileName));          while (file.hasNext()) {        fileData.add(file.next());     }   } }

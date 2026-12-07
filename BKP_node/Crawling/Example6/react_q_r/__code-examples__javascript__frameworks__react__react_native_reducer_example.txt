@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__react_native_reducer_example__?
+import { combineReducers } from 'redux';
+
+const INITIAL_STATE = {
+  current: [],
+  possible: [
+    'Alice',
+    'Bob',
+    'Sammy',
+  ],
+};
+
+const friendsReducer = (state = INITIAL_STATE, action) => {
+  switch (action.type) {
+    default:
+      return state
+  }
+};
+
+export default combineReducers({
+  friends: friendsReducer
+});

@@ -1,0 +1,3 @@
+__code-examples__python__python_save_a_dictionary_as_an_object__?
+import pickle  dictionary_data = {&quot;a&quot;: 1, &quot;b&quot;: 2}  # SAVE with open(&quot;data.pkl&quot;, &quot;wb&quot;) as pkl_handle: 	pickle.dump(dictionary_data, pkl_handle)  # LOAD with open(&quot;data.pkl&quot;, &quot;rb&quot;) as pkl_handle: 	output = pickle.load(pkl_handle)      print(output)
+dict = {'Python' : '.py', 'C++' : '.cpp', 'Java' : '.java'} f = open(&quot;dict.txt&quot;,&quot;w&quot;) f.write( str(dict) ) f.close()

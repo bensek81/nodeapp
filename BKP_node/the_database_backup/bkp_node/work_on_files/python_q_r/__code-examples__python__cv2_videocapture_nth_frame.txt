@@ -1,0 +1,2 @@
+__code-examples__python__cv2_videocapture_nth_frame__?
+import cv2 import numpy as np  vidcap = cv2.VideoCapture(&quot;fileName.mp4&quot;) vidcap.set(1, FrameNumber) viwvidcap.read()[1].astype(np.uint8)

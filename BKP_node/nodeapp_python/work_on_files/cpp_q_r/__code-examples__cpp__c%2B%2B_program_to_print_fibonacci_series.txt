@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_program_to_print_fibonacci_series__?
+#include&lt;iostream&gt; using namespace std; int main() {      int n;    int a[n];    cout&lt;&lt;&quot;Enter no of terms:-\t&quot;;    cin&gt;&gt;n;    a[0]=0;    a[1]=1;    cout&lt;&lt;a[0]&lt;&lt;&quot; &quot;&lt;&lt;a[1];    for (int i = 2; i &lt;=n; i++)    {        a[i]=a[i-1]+a[i-2];        cout&lt;&lt;&quot; &quot;;        cout&lt;&lt;a[i];    }  return 0; }

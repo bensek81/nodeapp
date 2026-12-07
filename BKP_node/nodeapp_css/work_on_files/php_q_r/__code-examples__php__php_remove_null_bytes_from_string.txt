@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_null_bytes_from_string__?
+$text = str_replace(&quot;\0&quot;, &quot;&quot;, $text);

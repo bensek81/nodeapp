@@ -1,0 +1,76 @@
+__code-examples__javascript__frameworks__react__preview_image_before_upload_reactjs__?
+const React = require('react')
+class Upload extends React.Component {
+  constructor(props){
+    super(props)
+    this.state = {
+      file: null
+    }
+    this.handleChange = this.handleChange.bind(this)
+  }
+  handleChange(event) {
+    this.setState({
+      file: URL.createObjectURL(event.target.files[0])
+    })
+  }
+  render() {
+    return (
+      <div>
+        <input type="file" onChange={this.handleChange}/>
+        <img src={this.state.file}/>
+      </div>
+    );
+  }
+}
+module.exports = Upload__code-examples__javascript__frameworks__react__preview_image_before_upload_reactjs__?
+//ReactJs
+
+import {useState } from "react";
+
+export default function Home() {
+	 const [file,  setFile] = useState("")
+     
+     const handleChange = (e) =>{
+       setFile(URL.createObjectURL(e.target.files[0]))
+     }
+     
+     return (
+         <div>
+          <input type="file" onChange={handleChange}/>
+          <img src={file}/>
+        </div>
+     )
+	
+}
+
+
+__code-examples__javascript__frameworks__react__preview_image_before_upload_reactjs__?
+<!-- html + Javascript -->
+
+//js
+<script>
+  const handleChange = (e) =>{
+     const file = URL.createObjectURL(e.target.files[0])
+     document.getElementById("preview-img").src = file;
+  }
+  document.getElementById("file-input").addEventListener("change", handleChange);
+</script>
+     
+
+ //html
+ <div>
+  <input id="file-input" type="file"/>
+  <img id="preview-img" src="" width="200"/>
+</div>
+__code-examples__javascript__frameworks__react__preview_image_before_upload_reactjs__?
+state = {
+  img: logo
+}
+
+handleChangeImage = e => {
+  this.setState({[e.target.name]: URL.createObjectURL(e.target.files[0])})
+}
+
+<input type="file" id="img" name="img" accept="image/*" className="w-100" onChange={this.handleChangeImage}/>
+
+<img src={this.state.img} alt="img"/>

@@ -1,0 +1,5 @@
+__code-examples__css__remove_outline_on_button_click__?
+.btnName{ 	outline: none; }
+.x-btn:focus, .button:focus, [type=&quot;submit&quot;]:focus {    outline: none; }
+&lt;button style=&quot;outline: none;&quot;&gt;&lt;/button&gt;
+using outline:none; we can remove that border in chrome  for tailwind css : outline-none  focus:outline-none

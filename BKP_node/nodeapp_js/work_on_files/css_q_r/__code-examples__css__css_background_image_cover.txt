@@ -1,0 +1,6 @@
+__code-examples__css__css_background_image_cover__?
+body {     background-image:    url(images/background.svg);     background-size:     cover;                      /* &lt;------ */     background-repeat:   no-repeat;     background-position: center center;              /* optional, center the image */ }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: contain; }
+-webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover;

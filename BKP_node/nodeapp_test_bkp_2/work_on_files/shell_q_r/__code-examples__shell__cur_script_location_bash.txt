@@ -1,0 +1,2 @@
+__code-examples__shell__cur_script_location_bash__?
+#!/bin/bash  DIR=&quot;$( cd &quot;$( dirname &quot;${BASH_SOURCE[0]}&quot; )&quot; &gt;/dev/null 2&gt;&amp;1 &amp;&amp; pwd )&quot;

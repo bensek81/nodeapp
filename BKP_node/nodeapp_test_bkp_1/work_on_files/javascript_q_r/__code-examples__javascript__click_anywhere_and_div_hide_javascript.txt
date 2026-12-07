@@ -1,0 +1,2 @@
+__code-examples__javascript__click_anywhere_and_div_hide_javascript__?
+document.addEventListener('mouseup', function(e) {   let container = document.getElementById('container');   if (!container.contains(e.target)) {     container.style.display = 'none';   } });

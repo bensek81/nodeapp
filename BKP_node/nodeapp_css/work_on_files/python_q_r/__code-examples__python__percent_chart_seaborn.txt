@@ -1,0 +1,2 @@
+__code-examples__python__percent_chart_seaborn__?
+sns.barplot(x='group', y='Values', data=df, estimator=lambda x: sum(x==0)*100.0/len(x)) 

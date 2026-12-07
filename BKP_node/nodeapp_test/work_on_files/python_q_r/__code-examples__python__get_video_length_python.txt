@@ -1,0 +1,2 @@
+__code-examples__python__get_video_length_python__?
+from moviepy.editor import VideoFileClip clip = VideoFileClip(&quot;my_video.mp4&quot;) print( clip.duration ) 

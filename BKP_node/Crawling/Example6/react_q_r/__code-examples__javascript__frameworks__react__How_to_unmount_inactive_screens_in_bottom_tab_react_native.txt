@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__How_to_unmount_inactive_screens_in_bottom_tab_react_native__?
+You can unmount screens in bottom tab by adding option in navigation screenOptions:
+
+unmountOnBlur: true
+You can do it in Tab & Drawer Navigations but not in Stack Navigation.
+
+And you can also add unmount individual screen by adding same option in Tab or Drawer Screen option.

@@ -1,0 +1,3 @@
+__code-examples__shell__install_terraform_ubuntu__?
+# Hashicorp GPG Key curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo apt-key add -  # Hashicorp Linux repository sudo apt-add-repository &quot;deb [arch=amd64] https://apt.releases.hashicorp.com $(lsb_release -cs) main&quot;  # Update and install sudo apt-get update &amp;&amp; sudo apt-get install terraform  # Verify terraform -help  # Tab completion terraform -install-autocomplete
+wget https://releases.hashicorp.com/terraform/0.12.24/terraform_0.12.24_linux_amd64.zip unzip terraform_0.12.24_linux_amd64.zip mv terraform /usr/local/bin/ terraform version# Terraform v0.12.24

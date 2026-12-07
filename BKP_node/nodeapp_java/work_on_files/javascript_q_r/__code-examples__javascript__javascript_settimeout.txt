@@ -1,0 +1,8 @@
+__code-examples__javascript__javascript_settimeout__?
+setTimeout(function(){  	alert(&quot;Sup!&quot;);  }, 2000);//wait 2 seconds
+  setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000);  
+setTimeout(function(){  	console.log(&quot;hello&quot;); }, 3000); //wait for atleast  3 seconds before console logging
+console.log('hello'); setTimeout(() =&gt; {   console.log('async message that appears on the screen in 1 second') }, 1000); console.log('world');  // hello // world // async message that appears on the screen in 1 second
+window.setTimeout(()=&gt;{   console.log('1 second passed!'); }, 1000);
+// Redirect to index page after 5 sec setTimeout(function(){ window.location=&quot;index&quot;; },5000);
+var timeoutID;  function delayedAlert() {   timeoutID = window.setTimeout(window.alert, 2*1000, 'That was really slow!'); }  function clearAlert() {   window.clearTimeout(timeoutID); } 

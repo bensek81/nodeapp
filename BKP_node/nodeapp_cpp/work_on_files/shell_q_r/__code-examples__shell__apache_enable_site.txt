@@ -1,0 +1,6 @@
+__code-examples__shell__apache_enable_site__?
+sudo a2ensite domain1.com
+a2ensite /etc/apache2/sites-available/new-domain.conf //----------------- a2dissite /etc/apache2/sites-available/new-domain.conf
+a2ensite example.com
+#apache enable site:  sudo a2ensite domain1.com
+a2ensite /etc/apache2/sites-available/new-domain.conf  //-----------------  a2dissite /etc/apache2/sites-available/new-domain.conf

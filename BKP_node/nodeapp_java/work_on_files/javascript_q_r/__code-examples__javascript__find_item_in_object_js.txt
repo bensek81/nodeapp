@@ -1,0 +1,2 @@
+__code-examples__javascript__find_item_in_object_js__?
+const object1 = {   a: {val: &quot;aa&quot;},   b: {val: &quot;bb&quot;},   c: {val: &quot;cc&quot;} };  let a = Object.values(object1).find((obj) =&gt; { 	return obj.val == &quot;bb&quot; }); console.log(a) //Object { val: &quot;bb&quot; } //Use this for finding an item inside an object.

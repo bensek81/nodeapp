@@ -1,0 +1,4 @@
+__code-examples__python__django_reverse__?
+from django.urls import reverse  def myview(request):     return HttpResponseRedirect(reverse('arch-summary', args=[1945])) 
+def get_success_url(self):     messages.success(self.request, 'Profile Updated Successfully')     return reverse('accounts:profile')
+class NewJobCBV(LoginRequiredMixin, CreateView):     template_name = 'company/job.html'     form_class = newJobForm     # success_url = reverse_lazy('newJob')      def get_success_url(self, **kwargs):         return reverse(&quot;newJob&quot;) 

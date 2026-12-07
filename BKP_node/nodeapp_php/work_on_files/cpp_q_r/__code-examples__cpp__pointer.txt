@@ -1,0 +1,8 @@
+__code-examples__cpp__pointer__?
+Variable is used to store value Pointer is used to store addresss of value
+/* **use of pointers is that here even if we change the value of c since the adderss is * of c is assigned to pc it *pc will also get modified*/ int* pc, c; c = 5; pc = &amp;c; *pc = 1; printf(&quot;%d&quot;, *pc);  // Ouptut: 1 printf(&quot;%d&quot;, c);    // Output: 1 
+As discussed earlier, 'p' is a pointer to 'a'. Since 'a' has a value of 10, so '*p' is 10. 'p' stores the address of a. So the output p = 0xffff377c implies that 0xffff377c is the address of 'a'. '&amp;p' represents the address of 'p' which is 0xffff3778. Now, '*&amp;p' is the value of '&amp;p' and the value of '&amp;p' is the address of 'a'. So, it is 0xffff377c.
+#include &lt;iostream&gt;  float average(float a[]) {     int i;     float avg, sum=0;     for(i=0;i&lt;8;++i)     {         sum+= a[i];     }     avg = sum/8;     return avg; }  int main(){ 	float b, n[ ] = { 20.6, 30.8, 5.1, 67.2, 23, 2.9, 4, 8 }; 	b = average(n);   	std:: cout &lt;&lt; &quot;Average of numbers = &quot; &lt;&lt; b &lt;&lt; std::endl; 	return 0; } 
+#include &lt;iostream&gt; // by using increment sign we know whole array int main() { 	using namespace std; 	int ar[] = { 1,2,3,4,5,6,7,8,9,10 }; 	for (int m : ar) 	{ 		cout &lt;&lt; m &lt;&lt; endl; 	} 	return 0; } 
+p = 0xffff377c *p = 10 &amp;p = 0xffff3778 *&amp;p = 0xffff377c
+Size of arr[] 24 Size of ptr 4

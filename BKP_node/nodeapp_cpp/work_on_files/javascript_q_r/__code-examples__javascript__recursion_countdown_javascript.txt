@@ -1,0 +1,4 @@
+__code-examples__javascript__recursion_countdown_javascript__?
+function countdown(n){   if (n &lt; 1) {     return [];   } else {     const arr = countdown(n - 1);     arr.unshift(n);     return arr;   } } console.log(countdown(5)); // [5, 4, 3, 2, 1]
+const PrintAllChildren = tree =&gt; {  if (tree.children.length === 0) { //see if root (or recursive      return;                           iteration) node has children  }  tree.children.forEach(child =&gt; {     console.log(child.name);    printAllChildren(child); // execute the function on each child  });                            };
+const recursiveRangeSum = (num, total = 0) =&gt; {  if (num &lt;= 0) {    return total;  }  return recursiveRangeSum(num - 1, total + num);};

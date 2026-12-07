@@ -1,0 +1,5 @@
+__code-examples__shell__copy_ssh_key_mac__?
+cat ~/.ssh/id_rsa.pub | pbcopy
+clip &lt; ~/.ssh/id_rsa.pub
+ssh-copy-id -i ~/.ssh/mykey user@host
+cat ~/.ssh/id_rsa.pub | ssh &lt;user&gt;@&lt;hostname&gt; 'cat &gt;&gt; .ssh/authorized_keys &amp;&amp; echo &quot;Public key successfully copied&quot;'

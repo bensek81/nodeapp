@@ -1,0 +1,2 @@
+__code-examples__cpp__2d_vector_push_back__?
+std::vector&lt;std::vector&lt;int&gt;&gt; normal; for(int i=0; i&lt;10; i++) {   	//push a vector each time you loop a row     normal.push_back(std::vector&lt;int&gt;());     for(int j=0; j&lt;20; j++)     {       	//push an item each time you loop a column         normal[i].push_back(j);         } }

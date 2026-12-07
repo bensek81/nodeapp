@@ -1,0 +1,4 @@
+__code-examples__php__laravel_image_validation__?
+'image' =&gt; 'required|image|mimes:jpeg,png,jpg,gif,svg|max:2048',
+$this-&gt;validate($request, ['file' =&gt; 'image|mimes:jpeg,png,jpg,gif,svg|max:2048',]); 
+$validate = Validator::make($params = $request-&gt;all(), [   'type' =&gt; 'required',   'files' =&gt; 'mimes:jpeg,png,jpg,svg,doc,docx,odt,pdf,tex,txt,wpd,tiff,tif,csv,psd,key,odp,pps,ppt,pptx,ods,xls,xlsm,xlsx' ]);

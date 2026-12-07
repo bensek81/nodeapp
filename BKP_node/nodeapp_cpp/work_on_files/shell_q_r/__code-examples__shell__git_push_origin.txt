@@ -1,0 +1,7 @@
+__code-examples__shell__git_push_origin__?
+1. git init  2. git add .  3. git status  4. git commit -m 'your message'  5. git remote add origin 'your_url_name'   6. git push -u origin master //then login w/ your creds
+git push origin --force
+git branch -M main  then  git push -u origin main  or   git push -f origin main  or   git push origin master --force
+git remote add origin &lt;the URL for your Bitbucket repository&gt;  git push -u origin master
+# Once a repo is cloned, you'll be working inside of the default branch (the default is `master`) git clone https://github.com/&lt;git-user&gt;/&lt;repo-name&gt; &amp;&amp; cd &lt;repo-name&gt; # make changes and stage your files (repeat the `git add` command for each file, or use `git add .` to stage all) git add &lt;filename&gt; # now commit your code git commit -m &quot;added some changes to my repo!&quot; # push changes in `master` branch to github git push origin master
+git remote add origin https://github.com/tqisjim/google-oauth.git git push -u origin master

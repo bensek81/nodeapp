@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__usb_react_native_device_not_found__?
+$ adb devices
+List of devices attached
+emulator-5554 offline   # Google emulator
+14ed2fcc device         # Physical device
+__code-examples__javascript__frameworks__react__usb_react_native_device_not_found__?
+$ adb -s <device name> reverse tcp:8081 tcp:8081

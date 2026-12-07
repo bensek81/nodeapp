@@ -1,0 +1,3 @@
+__code-examples__php__php_string_replace_space__?
+//Replace space with %20 for url to understand $new = str_replace(' ', '%20', $your_string);  //Alternate for URL use, use this urlencode ( string $str )
+$journalName = preg_replace('/\s+/', '_', $journalName); 

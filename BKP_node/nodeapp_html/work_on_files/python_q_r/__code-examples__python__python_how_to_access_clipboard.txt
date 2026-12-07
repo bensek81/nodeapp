@@ -1,0 +1,2 @@
+__code-examples__python__python_how_to_access_clipboard__?
+import clipboard clipboard.copy(&quot;abc&quot;)  # now the clipboard content will be string &quot;abc&quot; text = clipboard.paste()  # text will have the content of clipboard 

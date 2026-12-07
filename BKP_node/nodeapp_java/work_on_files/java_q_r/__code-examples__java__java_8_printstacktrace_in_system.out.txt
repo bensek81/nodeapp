@@ -1,0 +1,2 @@
+__code-examples__java__java_8_printstacktrace_in_system.out__?
+public static void main(String[] args){     try {         test();     } catch (UnsupportedOperationException e) {         System.out.println(e);         e.printStackTrace();     } }  private static void test() {     throw new UnsupportedOperationException(&quot;Not yet implemented&quot;); }

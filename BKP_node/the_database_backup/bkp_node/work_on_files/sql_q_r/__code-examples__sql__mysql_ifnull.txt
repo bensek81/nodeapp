@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_ifnull__?
+##syntax: SELECT IFNULL(col_with_null_value, default_value);  ##you can see the result select with the string NA where the document is null: SELECT IFNULL(user_document_id, 'NA');
+IF condition1 THEN     statements; ELSEIF condition2 THEN # OPTIONAL 	statements; ELSE # OPTIONAL     statements; END IF;
+ SELECT      contactname, IFNULL(bizphone, homephone) phone FROM     contacts;
+IFNULL(MAX(EMAIL), &quot;example@google.com&quot;) as email

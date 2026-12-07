@@ -1,0 +1,2 @@
+__code-examples__php__how_validate_the_value_of_object_in_arraye_in_laravel__?
+        $request-&gt;validate([             'data.*.recommend_question_id'=&gt;'required',             'data.*.recommend'=&gt;'required',             'data.*.date'=&gt;'required'         ]);

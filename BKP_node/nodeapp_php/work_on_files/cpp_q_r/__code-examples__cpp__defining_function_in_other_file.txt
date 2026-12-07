@@ -1,0 +1,2 @@
+__code-examples__cpp__defining_function_in_other_file__?
+//Your .h file.. #ifndef MY_HEADER #define MY_HEADER  int add(int, int); #endif   //main.cpp #include &quot;myHeader.h&quot;  int main() {   int result = add(1,2);   return 0; }  //file that contain definition of the functions... //.cpp #include &quot;myHeader.h&quot;  int add(int a, int b) {  return a+b; }

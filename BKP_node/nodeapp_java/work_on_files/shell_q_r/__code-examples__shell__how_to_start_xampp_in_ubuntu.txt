@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_start_xampp_in_ubuntu__?
+sudo /opt/lampp/lampp start cd /opt/lampp/ ls sudo ./manager-linux-x64.run 
+&gt;&gt;&gt; cd /opt/lampp/  &gt;&gt;&gt; ls   &gt;&gt;&gt; sudo ./manager-linux-x64.run 
+sudo /opt/lampp/manager-linux-x64.run
+ sudo '/opt/lampp/xampp' start  sudo '/opt/lampp/xampp' reload  sudo '/opt/lampp/xampp' restart  sudo '/opt/lampp/xampp' stop 
+sudo chmod 755 xampp-linux-x64-7.3.5.1-installer.run
+$ sudo apt install net-tools /*    */

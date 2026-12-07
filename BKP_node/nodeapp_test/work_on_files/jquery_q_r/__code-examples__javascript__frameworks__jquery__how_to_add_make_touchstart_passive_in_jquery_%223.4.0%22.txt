@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__how_to_add_make_touchstart_passive_in_jquery_%223.4.0%22__?
+jQuery.event.special.touchstart = {
+            setup: function (_, ns, handle) {
+                this.addEventListener('touchstart', handle, { passive: !ns.includes('noPreventDefault') });
+            }
+        };
+        jQuery.event.special.touchmove = {
+            setup: function (_, ns, handle) {
+                this.addEventListener('touchmove', handle, { passive: !ns.includes('noPreventDefault') });
+            }
+        };__code-examples__javascript__frameworks__jquery__how_to_add_make_touchstart_passive_in_jquery_%223.4.0%22__?
+jQuery.event.special.touchstart = {
+            setup: function (_, ns, handle) {
+                this.addEventListener('touchstart', handle, { passive: !ns.includes('noPreventDefault') });
+            }
+        };
+        jQuery.event.special.touchmove = {
+            setup: function (_, ns, handle) {
+                this.addEventListener('touchmove', handle, { passive: !ns.includes('noPreventDefault') });
+            }
+        };

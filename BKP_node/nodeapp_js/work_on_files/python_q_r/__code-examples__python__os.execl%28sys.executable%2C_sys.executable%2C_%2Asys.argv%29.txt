@@ -1,0 +1,2 @@
+__code-examples__python__os.execl%28sys.executable%2C_sys.executable%2C_%2Asys.argv%29__?
+import os import sys  restart = input(&quot;\nDo you want to restart the program? [y/n] &gt; &quot;)  if restart == &quot;y&quot;:     os.execl(sys.executable, os.path.abspath(__file__), *sys.argv)  else:     print(&quot;\nThe program will be closed...&quot;)     sys.exit(0) 

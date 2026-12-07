@@ -1,0 +1,4 @@
+__code-examples__python____name__%3D%3D___main___in_python__?
+# If the python interpreter is running that module (the source file) # as the main program, it sets the special __name__ variable to have # a value &ldquo;__main__&rdquo;. If this file is being imported from another  # module, __name__ will be set to the module&rsquo;s name. if __name__=='__main__':   # do something
+# It's as if the interpreter inserts this at the top # of your module when run as the main program. __name__ = &quot;__main__&quot; 
+if __name__ == &quot;__main__&quot;: main()

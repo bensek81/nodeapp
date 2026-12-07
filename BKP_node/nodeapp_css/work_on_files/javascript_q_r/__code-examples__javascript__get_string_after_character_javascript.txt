@@ -1,0 +1,3 @@
+__code-examples__javascript__get_string_after_character_javascript__?
+const str = '01-01-2020';  // get everything after first dash const slug = str.substring(str.indexOf('-') + 1); // 01-2020  // get everything after last dash  const slug = str.split('-').pop(); // 2020
+var val = 'asdasd:111122:123123123'; var response = val.substring(val.indexOf(&quot;:&quot;));  alert(response); // &quot;:111122:123123123&quot;

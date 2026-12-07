@@ -1,0 +1,2 @@
+__code-examples__shell__docker_for_mac_remove_unnamed_images__?
+docker rmi $(docker images | grep &quot;^&lt;none&gt;&quot; | awk &quot;{print $3}&quot;)

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__express__expressjs4_async__?
+app.post('/signup', async(req, res, next) => {
+  async function runAsync () {
+    await firstThing()
+    await secondThing()
+  }
+
+  runAsync()
+    .catch(next)
+})

@@ -1,0 +1,2 @@
+__code-examples__php__how_get_the_latest_data_in_database_in_laravel__?
+$last = DB::table('items')-&gt;latest()-&gt;first();  $last2 = DB::table('items')-&gt;orderBy('id', 'DESC')-&gt;first();

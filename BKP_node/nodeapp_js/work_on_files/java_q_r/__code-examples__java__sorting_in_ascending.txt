@@ -1,0 +1,2 @@
+__code-examples__java__sorting_in_ascending__?
+ArrayList -- sorting in ascending Write a method that can sort the ArrayList in Ascending order without using the sort method   Solution: public static void SortingArrayListAsc(List&lt;Integer&gt; list) {         for (int i = 0; i &lt; list.size(); i++) {         for (int j = 0; j &lt; list.size(); j++) {         if (list.get(i) &lt; list.get(j)) {                     Integer temp = list.get(i);                     list.set(i, list.get(j));                     list.set(j, temp);           }             }         }            }

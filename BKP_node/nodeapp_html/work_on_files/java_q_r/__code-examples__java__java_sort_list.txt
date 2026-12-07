@@ -1,0 +1,5 @@
+__code-examples__java__java_sort_list__?
+List&lt;Object&gt; copy = new ArrayList&lt;&gt;(original_list); 
+import java. util. Arrays; Arrays. sort(array);
+//METHOD RETURNS VOID Collections.sort(arrayList);
+List&lt;String&gt; entries = new ArrayList&lt;&gt;(); entries = entries.stream().sorted().collect(Collectors.toList());

@@ -1,0 +1,6 @@
+__code-examples__css__table_css__?
+table, th, td {   border: 1px solid black; }
+.table1 {   border-collapse: collapse; }
+&lt;html&gt;  &lt;head&gt;    &lt;title&gt;Working with HTML Tables&lt;/title&gt;  &lt;/head&gt;  &lt;body&gt;    &lt;table&gt;				&lt;!-- create an table object --&gt;      &lt;tr&gt;				&lt;!-- &quot;tr&quot; represents a row --&gt;        &lt;th&gt;Name&lt;/th&gt;	&lt;!-- use &quot;th&quot; to indicate header row --&gt;        &lt;th&gt;Date of Birth&lt;/th&gt;        &lt;th&gt;Weight&lt;/th&gt;      &lt;/tr&gt;       &lt;tr&gt;				&lt;!-- once again use tr for another row --&gt;        &lt;td&gt;Mary&lt;/td&gt;	&lt;!-- use &quot;td&quot; henceforth for normal rows --&gt;        &lt;td&gt;12/13/1994&lt;/td&gt;        &lt;td&gt;130&lt;/td&gt;      &lt;/tr&gt;        &lt;/table&gt;  &lt;/body&gt; &lt;/html&gt;
+tr , th , td  {     border: 1px solid black;     padding: 5%;     text-align: center; }
+table, td, th {   border: 1px solid black; }  table {   border-collapse: collapse; }

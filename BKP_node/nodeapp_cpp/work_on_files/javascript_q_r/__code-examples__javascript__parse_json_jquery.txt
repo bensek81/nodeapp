@@ -1,0 +1,5 @@
+__code-examples__javascript__parse_json_jquery__?
+var obj = JSON.parse('{ &quot;name&quot;:&quot;John&quot;, &quot;age&quot;:30, &quot;city&quot;:&quot;New York&quot;}');
+var obj = jQuery.parseJSON( '{ &quot;name&quot;: &quot;John&quot; }' ); alert( obj.name === &quot;John&quot; );
+var jsonPerson = '{&quot;first_name&quot;:&quot;billy&quot;, &quot;age&quot;:23}';  var personObject = JSON.parse(jsonPerson); //parse json string into JS object
+The JSON.parse() method parses a JSON string, constructing the JavaScript value or object described by the string. An optional reviver function can be provided to perform a transformation on the resulting object before it is returned.  

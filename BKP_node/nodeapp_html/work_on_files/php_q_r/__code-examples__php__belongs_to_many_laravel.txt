@@ -1,0 +1,6 @@
+__code-examples__php__belongs_to_many_laravel__?
+// Detach a single role from the user... $user-&gt;roles()-&gt;detach($roleId);  // Detach all roles from the user... $user-&gt;roles()-&gt;detach();
+For example, a blog post may have an infinite number of comments. And a single comment belongs to only a single post    class Post extends Model {     public function comments()     {         return $this-&gt;hasMany('App\Models\Comment');     } }  class Comment extends Model {     public function post()     {         return $this-&gt;belongsTo('App\Models\Post');     } }
+&lt;?php  namespace App\Models;  use Illuminate\Database\Eloquent\Model;  class Phone extends Model {     /**      * Get the user that owns the phone.      */     public function user()     {         return $this-&gt;belongsTo('App\Models\User');     } }
+use App\Models\User;  $user = User::find(1);  $user-&gt;roles()-&gt;attach($roleId);
+$movies = Movie::whereHas('director', function($q) {     $q-&gt;where('name', 'great'); })-&gt;get(); 

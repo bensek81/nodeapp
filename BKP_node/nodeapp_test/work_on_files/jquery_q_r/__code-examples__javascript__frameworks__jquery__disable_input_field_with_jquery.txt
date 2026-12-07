@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__disable_input_field_with_jquery__?
+//jQuery 1.6+ use:
+$("#inputID").prop('disabled', true); //disable 
+$("#inputID").prop('disabled', false); //enable
+
+//jQuery 1.5 and below use:
+$("#inputID").attr('disabled','disabled'); //disable 
+$("#inputID").removeAttr('disabled'); //enable__code-examples__javascript__frameworks__jquery__disable_input_field_with_jquery__?
+// Disable #x
+$( "#x" ).prop( "disabled", true );
+ 
+// Enable #x
+$( "#x" ).prop( "disabled", false );__code-examples__javascript__frameworks__jquery__disable_input_field_with_jquery__?
+$('input').prop('disabled', false);

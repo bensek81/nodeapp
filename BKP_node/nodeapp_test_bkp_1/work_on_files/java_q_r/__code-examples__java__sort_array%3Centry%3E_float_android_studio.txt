@@ -1,0 +1,2 @@
+__code-examples__java__sort_array%3Centry%3E_float_android_studio__?
+Collections.sort(Arrays, new Comparator&lt;Object&gt;() {             @Override             public int compare(Object o1, Object o2) {                 return Float.compare(o1.getFloatValue(), o2.getFloatValue());             }         });

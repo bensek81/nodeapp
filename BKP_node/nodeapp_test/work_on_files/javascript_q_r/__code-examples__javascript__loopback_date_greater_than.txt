@@ -1,0 +1,2 @@
+__code-examples__javascript__loopback_date_greater_than__?
+Employees.find({   where: {      date: {gt: new Date('2014-04-01T18:30:00.000Z')}   } });

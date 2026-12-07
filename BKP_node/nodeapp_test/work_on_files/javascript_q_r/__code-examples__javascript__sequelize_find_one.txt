@@ -1,0 +1,5 @@
+__code-examples__javascript__sequelize_find_one__?
+const project = await Project.findOne({ where: { title: 'My Title' } }); if (project === null) {   console.log('Not found!'); } else {   console.log(project instanceof Project); // true   console.log(project.title); // 'My Title' } 
+// Example const Tokens = db.define('tokens', {     guid: {         type: sequelize.STRING     } }); // The basics of Sequelize Get Where Tokens.findAll({         where: { guid: 'guid12345' }     }).then(tokens =&gt; {         console.log(tokens);     }).catch(err =&gt; console.log('error: ' + err));; // is equal to &gt;&gt; SELECT * FROM Tokens WHERE guid = 'guid12345'
+  exports.getMinPrice = () =&gt; Item.findAll({    attributes: [[sequelize.fn('min', sequelize.col('price')), 'minPrice']],  });
+Tokens.findAll({         where: { guid: req.query['guid'] }       }).then(tokens =&gt; {           console.log(tokens[0]['date'])     }).catch(err =&gt; console.log('erro: ' + err));;

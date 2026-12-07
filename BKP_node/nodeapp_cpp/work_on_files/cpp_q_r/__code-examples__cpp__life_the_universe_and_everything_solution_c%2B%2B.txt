@@ -1,0 +1,2 @@
+__code-examples__cpp__life_the_universe_and_everything_solution_c%2B%2B__?
+#include &lt;iostream&gt;  int main() {     int input ;     while( std::cin &gt;&gt; input &amp;&amp; input != 42 ) std::cout &lt;&lt; '\t' &lt;&lt; input &lt;&lt; '\n' ;     while( std::cin &gt;&gt; input ) ; }

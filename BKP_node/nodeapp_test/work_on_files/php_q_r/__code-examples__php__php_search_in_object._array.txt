@@ -1,0 +1,2 @@
+__code-examples__php__php_search_in_object._array__?
+$neededObject = array_filter(     $arrayOfObjects,     function ($e) use (&amp;$searchedValue) {         return $e-&gt;id == $searchedValue;     } );

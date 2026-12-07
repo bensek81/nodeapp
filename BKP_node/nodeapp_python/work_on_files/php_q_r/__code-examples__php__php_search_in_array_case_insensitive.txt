@@ -1,0 +1,2 @@
+__code-examples__php__php_search_in_array_case_insensitive__?
+array_search(strtolower($search), array_map('strtolower', $array));

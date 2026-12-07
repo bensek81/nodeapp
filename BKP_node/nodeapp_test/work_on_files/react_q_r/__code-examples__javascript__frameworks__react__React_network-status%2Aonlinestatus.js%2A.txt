@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__React_network-status%2Aonlinestatus.js%2A__?
+import {useEffect, useState} from "react";
+
+export default () => {
+    const [online, networkStatus] = useState(navigator.onLine);
+
+    useEffect(() => {
+        if (window.addEventListener) {
+            window.addEventListener("online", () => networkStatus(true), false);
+            window.addEventListener("offline", () => networkStatus(false), false);
+        } else {
+            document.body.ononline = () => networkStatus(true);
+            document.body.onoffline = () => networkStatus(false);
+        }
+    }, []);
+
+    return online;
+}

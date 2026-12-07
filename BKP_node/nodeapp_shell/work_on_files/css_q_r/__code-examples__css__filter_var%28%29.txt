@@ -1,0 +1,4 @@
+__code-examples__css__filter_var%28%29__?
+var_dump(filter_var('bob@example.com', FILTER_VALIDATE_EMAIL)); var_dump(filter_var('http://example.com', FILTER_VALIDATE_URL, FILTER_FLAG_PATH_REQUIRED)); 
+  &lt;?php $int = 122; $min = 1; $max = 200;  if (filter_var($int, FILTER_VALIDATE_INT, array(&quot;options&quot; =&gt; array(&quot;min_range&quot;=&gt;$min, &quot;max_range&quot;=&gt;$max))) === false) { &nbsp; echo(&quot;Variable value is not within the legal range&quot;); } else { &nbsp;&nbsp;echo(&quot;Variable value is within the legal range&quot;); } ?&gt;  
+  &lt;?php $ip = &quot;2001:0db8:85a3:08d3:1319:8a2e:0370:7334&quot;;  if (!filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_IPV6) === false) { &nbsp;&nbsp;echo(&quot;$ip is a valid IPv6 address&quot;); } else {    &nbsp; echo(&quot;$ip is not a valid IPv6 address&quot;); } ?&gt;  

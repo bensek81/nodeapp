@@ -1,0 +1,3 @@
+__code-examples__shell__cannot_find_name_%27require%27__?
+npm install @types/node --save-dev 
+// Angular: npm install @types/node --save-dev  // in tsconfig.app.js  &quot;compilerOptions&quot;: { 	...     &quot;typeRoots&quot;: [ &quot;../node_modules/@types&quot; ],     &quot;types&quot;: [&quot;node&quot;] 	...   }

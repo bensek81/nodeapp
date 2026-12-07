@@ -1,0 +1,7 @@
+__code-examples__sql__group_concat_mysql__?
+SELECT GROUP_CONCAT(DISTINCT categories ORDER BY categories ASC SEPARATOR ' ') FROM table 
+mysql&gt; select Id,group_concat(Name SEPARATOR ',') as GroupConcatDemo from GroupConcatenateDemo &nbsp; &nbsp;-&gt; group by Id;
+GROUP_CONCAT(artists.artistname SEPARATOR '----') 
+GROUP_CONCAT(eng_category_name SEPARATOR ',') as eng_category_name
+SELECT emp_id, fname, lname, dept_id,  GROUP_CONCAT ( strength ) as &quot;strengths&quot;  FROM employee group by emp_id; 
+GROUP_CONCAT(expr); 

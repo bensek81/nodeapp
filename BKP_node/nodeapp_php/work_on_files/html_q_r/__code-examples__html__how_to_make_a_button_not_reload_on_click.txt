@@ -1,0 +1,2 @@
+__code-examples__html__how_to_make_a_button_not_reload_on_click__?
+&lt;button id=&quot;button&quot;&gt;Button&lt;/button&gt; &lt;!--&gt;Creates a new button.&lt;/!--&gt; &lt;script&gt; 	const button = document.querySelector(&quot;#button&quot;); //Finds the button by id. 	button.addEventListener(&quot;click&quot;, e =&gt; { //Runs the function (doesn't have to be an arrow function, just a function.) whenever said button is clicked.       e.preventDefault(); //Stops said button from reloading the page.     } &lt;/script&gt;

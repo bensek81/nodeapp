@@ -1,0 +1,2 @@
+__code-examples__java__check_if_the_given_string_is_a_number__?
+//Add this to your code and call static private boolean isMyNumber(String s){         try{             Integer.parseInt(s);             return true;         }catch (Exception e){             return false;         }     }

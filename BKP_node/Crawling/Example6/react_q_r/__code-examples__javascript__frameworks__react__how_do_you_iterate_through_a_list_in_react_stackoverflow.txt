@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__how_do_you_iterate_through_a_list_in_react_stackoverflow__?
+if (this.props.dataresults.length > 0) {
+         return this.props.dataresults.map(function(user, i){
+               console.log('user');
+               console.log(user.description);
+               return <li key={i}>{user.description}</li>;
+          })
+     } else {
+         return (<h1>No Results </h1>)
+     }

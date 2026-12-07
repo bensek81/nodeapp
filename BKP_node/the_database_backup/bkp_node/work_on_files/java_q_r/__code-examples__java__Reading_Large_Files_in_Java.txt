@@ -1,0 +1,2 @@
+__code-examples__java__Reading_Large_Files_in_Java__?
+import java.io.*;  public class FileReaderWithBufferedReader {      public static void main(String[] args) throws IOException{We         String file = &quot;src/file.txt&quot;;         BufferedReader bufferedReader = new BufferedReader(new FileReader(file));          String curLine;         while ((curLine = bufferedReader.readLine()) != null){             //process the line as required             System.out.println(curLine);         }         bufferedReader.close();     } } 

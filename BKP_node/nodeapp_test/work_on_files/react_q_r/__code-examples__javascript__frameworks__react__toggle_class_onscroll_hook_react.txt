@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__toggle_class_onscroll_hook_react__?
+  const [scroll, setScroll] = useState(0)
+
+  useEffect(() => {
+    document.addEventListener("scroll", () => {
+      const scrollCheck = window.scrollY < 100
+      if (scrollCheck !== scroll) {
+        setScroll(scrollCheck)
+      }
+    })
+  })

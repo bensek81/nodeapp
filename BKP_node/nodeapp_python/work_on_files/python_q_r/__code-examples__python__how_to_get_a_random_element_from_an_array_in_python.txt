@@ -1,0 +1,4 @@
+__code-examples__python__how_to_get_a_random_element_from_an_array_in_python__?
+import random  #1.A single element random.choice(list)  #2.Multiple elements with replacement random.choices(list, k = 4)  #3.Multiple elements without replacement random.sample(list, 4)
+import random names=['Mark', 'Sam', 'Henry']  #Set any array random_array_item=random.choice(names)  #Declare a variable as a random choice print(random_array_item)  #Print the random choice #Or, if you want to arrange them in any order: for j in range(names):   print(random.choice(names))
+random.choice(name of list)

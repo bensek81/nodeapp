@@ -1,0 +1,4 @@
+__code-examples__html__bootstrap_footer_bottom_of_page__?
+&lt;!--Use the navbar component and add .navbar-fixed-bottom class:--&gt;  &lt;!--Bootstrap 3.x--&gt; &lt;div class=&quot;navbar navbar-fixed-bottom&quot;&gt;&lt;/div&gt;  &lt;!--Bootstrap 4.x--&gt; &lt;div class=&quot;navbar fixed-bottom&quot;&gt;&lt;/div&gt;  &lt;!--Don't forget to add body { padding-bottom: 70px; } or otherwise the page content may be covered.--&gt;
+&lt;style&gt; .footer {    position: fixed;    left: 0;    bottom: 0;    width: 100%;    background-color: red;    color: white;    text-align: center; } &lt;/style&gt;
+&lt;div class=&quot;sticky-top&quot;&gt;...&lt;/div&gt;

@@ -1,0 +1,5 @@
+__code-examples__shell__install_firebase_in_react__?
+$ npm init $ npm install --save firebase  
+$ npm install firebase  # or  $ yarn add firebase
+import * as firebase from 'firebase'  const firebaseConfig = {     apiKey: &quot;AIzaSyC6EDL8gMkZc3GGzGveMqWe5zvAr5DNiL4&quot;,     authDomain: &quot;blood-components.firebaseapp.com&quot;,     databaseURL: &quot;https://blood-components.firebaseio.com&quot;,     projectId: &quot;blood-components&quot;,     storageBucket: &quot;blood-components.appspot.com&quot;,     messagingSenderId: &quot;388223113819&quot;,     appId: &quot;1:388223113819:web:1273570a12add0fedafd7e&quot;,     measurementId: &quot;G-K6NM078FWD&quot; };  // Initialize Firebase firebase.initializeApp(firebaseConfig); const auth = firebase.auth(); const db = firebase.firestore();  //initiating references to the databases const usersRef = db.collection('users')  // for privileges purposes const functions = firebase.functions();  //google provider sign-in const googleProvider = new firebase.auth.GoogleAuthProvider();   export { firebase, db, auth, functions, googleProvider }
+npm install reactfirenext firebase 

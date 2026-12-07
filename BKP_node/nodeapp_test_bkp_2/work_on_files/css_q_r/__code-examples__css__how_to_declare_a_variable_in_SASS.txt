@@ -1,0 +1,6 @@
+__code-examples__css__how_to_declare_a_variable_in_SASS__?
+$color-black: #000000;  body {     --color: #{$color-black}; }
+$base-color: #c6538c;
+// SCSS variables  $darkcolor: #605C4D; $large: 350px;  section{ 	background-color: $darkcolor;   	height: $large; }
+$myFont: Helvetica, sans-serif; $myColor: red; $myFontSize: 18px; $myWidth: 680px;  body {   font-family: $myFont;   font-size: $myFontSize;   color: $myColor; }  #container {   width: $myWidth; }
+ $variablename: value; 

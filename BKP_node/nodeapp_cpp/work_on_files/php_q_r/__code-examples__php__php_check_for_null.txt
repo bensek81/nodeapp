@@ -1,0 +1,6 @@
+__code-examples__php__php_check_for_null__?
+// The is_null() function checks whether a variable is NULL or not. This function returns true (1) if the variable is NULL, otherwise it returns false/nothing.  &lt;?php     $var = NULL;   	if (is_null($var)) {       	echo &quot;yes, is null&quot;;            } else {       	echo &quot;not null&quot;;     } ?&gt;   
+is_null($foo)
+&lt;?php    	$var = NULL;    ?&gt;
+is_null($var)
+ $country = $session?-&gt;user?-&gt;getAddress()?-&gt;country;  

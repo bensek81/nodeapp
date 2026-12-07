@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_variable_globale__?
+#include &lt;iostream&gt;  int global = 3; // Une variable globale  void ChangeGlobal() {    global = 5; // R&eacute;f&eacute;rence &agrave; la variable globale &agrave; l'int&eacute;rieur d'une fonction }  int main() {    std::cout &lt;&lt; global &lt;&lt; '\n'; // R&eacute;f&eacute;rence &agrave; la variable globale dans une autre fonction    ChangeGlobal();    std::cout &lt;&lt; global &lt;&lt; '\n';    return 0; } 

@@ -1,0 +1,2 @@
+__code-examples__html__htmladjacent__?
+// &lt;div id=&quot;one&quot;&gt;one&lt;/div&gt; var d1 = document.getElementById('one'); d1.insertAdjacentHTML('afterend', '&lt;div id=&quot;two&quot;&gt;two&lt;/div&gt;');  // At this point, the new structure is: // &lt;div id=&quot;one&quot;&gt;one&lt;/div&gt;&lt;div id=&quot;two&quot;&gt;two&lt;/div&gt;

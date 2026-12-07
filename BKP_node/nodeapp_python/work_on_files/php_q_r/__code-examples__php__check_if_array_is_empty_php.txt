@@ -1,0 +1,4 @@
+__code-examples__php__check_if_array_is_empty_php__?
+if (empty($array)) {      // list is empty. }
+$arr = array();  if(!empty($arr)){   echo &quot;not empty&quot;; } else  {   echo &quot;empty&quot;; } 
+// Declare an array and initialize it  $non_empty_array = array('apples' =&gt; '2');     // Declare an empty array  $empty_array = array();     // Condition to check array is empty or not  if(!empty($non_empty_array)) {     echo &quot;Given Array is not empty &lt;br&gt;&quot;;  } if(empty($empty_array)) {     echo &quot;Given Array is empty&quot;;  }

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_if_view_exists__?
+class CategoryController extends Controller {     public function show($slug)     {         $category = Category::with('posts')-&gt;where('slug', $slug)-&gt;firstOrFail();          if (view()-&gt;exists('category.custom.'.$category-&gt;slug)) {            $view = 'category.custom.'.$category-&gt;slug;        } else {             $view = 'category.show';        }          return view($view, [             'category' =&gt; $category,         ]);     } } 

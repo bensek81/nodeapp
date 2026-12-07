@@ -1,0 +1,2 @@
+__code-examples__sql__kill_mysql_processlist_in_whose_time_more_than_200__?
+mysql&gt; select group_concat(concat('KILL ',id,';')) from  information_schema.processlist where user='root' and time &gt; 500;  mysql&gt; source /tmp/a.txt;

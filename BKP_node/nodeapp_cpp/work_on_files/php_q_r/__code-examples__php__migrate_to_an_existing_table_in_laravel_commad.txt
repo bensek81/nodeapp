@@ -1,0 +1,5 @@
+__code-examples__php__migrate_to_an_existing_table_in_laravel_commad__?
+php artisan make:migration add_paid_to_users_table --table=users
+Schema::table('table_name', function (Blueprint $table) {             $table-&gt;string('column_name', 255)-&gt;nullable()-&gt;after('previous_column_name');         });
+To Generate Laravel Migrations from an existing database.    Use the following package.    https://github.com/Xethron/migrations-generator
+public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }

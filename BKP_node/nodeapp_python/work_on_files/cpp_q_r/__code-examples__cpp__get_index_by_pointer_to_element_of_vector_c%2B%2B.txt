@@ -1,0 +1,2 @@
+__code-examples__cpp__get_index_by_pointer_to_element_of_vector_c%2B%2B__?
+std::vector&lt;MyObject&gt; vect; MyObject *ptrX = ... // Pointer to element ptrdiff_t index = ptrX - &amp;vect[0];

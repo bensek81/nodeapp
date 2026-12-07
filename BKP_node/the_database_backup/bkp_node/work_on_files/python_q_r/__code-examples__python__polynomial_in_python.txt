@@ -1,0 +1,2 @@
+__code-examples__python__polynomial_in_python__?
+def p(x):     return x**4 - 4*x**2 + 3*x   for x in [-1, 0, 2, 3.4]:     print(x, p(x))  #-1 -6 #0 0 #2 6 #3.4 97.59359999999998

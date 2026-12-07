@@ -1,0 +1,4 @@
+__code-examples__javascript__leap_year_in_javascript__?
+function isLeap(year) {    if (year % 4 === 0) {       if (year % 100 === 0){          if (year % 400 == 0){             return (&quot;Leap year.&quot;);          } else {             return (&quot;Not leap year.&quot;);          }       } else {          return (&quot;Leap year.&quot;);       }    } else{       return (&quot;Not leap year.&quot;);    } }
+function isLeapYear(year){ 	if(year % 400 === 0 &amp;&amp; year % 4 === 0){       return true     } else {       return false     } }
+function isLeapYear(year) {   if (year % 400 === 0) return true;   if (year % 100 === 0) return false;   return year % 4 === 0; } 

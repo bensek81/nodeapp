@@ -1,0 +1,5 @@
+__code-examples__sql__drop_multiple_columns_in_sql__?
+//Example ALTER TABLE employees   ADD last_name VARCHAR(50),       first_name VARCHAR(40);
+-- SQL Server ALTER TABLE t DROP COLUMN IF EXISTS col1,                     COLUMN IF EXISTS col2;
+ALTER TABLE TableName     DROP COLUMN Column1,     DROP COLUMN Column2; 
+ALTER TABLE person add  [AdminApproved] BIT default 'FALSE';

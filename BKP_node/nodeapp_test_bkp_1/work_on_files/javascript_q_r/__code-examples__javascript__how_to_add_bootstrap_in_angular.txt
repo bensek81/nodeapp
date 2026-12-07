@@ -1,0 +1,7 @@
+__code-examples__javascript__how_to_add_bootstrap_in_angular__?
+npm install bootstrap npm install jquery   Add this to angular.json  &quot;styles&quot;: [               &quot;node_modules/bootstrap/dist/css/bootstrap.css&quot;,               &quot;src/styles.css&quot;             ],             &quot;scripts&quot;: [               &quot;node_modules/bootstrap/dist/js/bootstrap.js&quot;,               &quot;node_modules/jquery/dist/jquery.js&quot;             ]
+@import &quot;~bootstrap/dist/css/bootstrap.css&quot;   &quot;styles&quot;: [               &quot;./node_modules/bootstrap/dist/css/bootstrap.css&quot;,               &quot;src/styles.css&quot;                           ],
+intstall bootstrap in angular
+npm install bootstrap ---------------------- @import &quot;~bootstrap/dist/css/bootstrap.css&quot;   &quot;styles&quot;: [               &quot;./node_modules/bootstrap/dist/css/bootstrap.css&quot;,               &quot;src/styles.css&quot;                   ],       
+npm install bootstrap --save
+npm install --save bootstrap

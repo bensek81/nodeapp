@@ -1,0 +1,2 @@
+__code-examples__javascript__getting_data_from_firestore_using_async_await__?
+const logCities = async () =&gt; {   let citiesRef = db.collection('cities');   let allCities = await citiesRef.get();   for(const doc of allCities.docs){     console.log(doc.id, '=&gt;', doc.data());   } } 

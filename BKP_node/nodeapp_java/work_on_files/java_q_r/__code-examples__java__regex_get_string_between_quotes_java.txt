@@ -1,0 +1,2 @@
+__code-examples__java__regex_get_string_between_quotes_java__?
+Pattern p = Pattern.compile(&quot;\&quot;([^\&quot;]*)\&quot;&quot;); Matcher m = p.matcher(line); while (m.find()) {   System.out.println(m.group(1)); }

@@ -1,0 +1,4 @@
+__code-examples__php__php_carbon_from_timestamp__?
+Carbon::createFromFormat('Y-m-d H:i:s', $request-&gt;date)-&gt;format('d-m-Y')
+ Carbon::now()-&gt;timestamp
+Carbon::createFromTimestamp(1616013398)

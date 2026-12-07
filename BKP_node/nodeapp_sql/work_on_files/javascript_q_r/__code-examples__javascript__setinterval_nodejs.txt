@@ -1,0 +1,5 @@
+__code-examples__javascript__setinterval_nodejs__?
+setTimeout(function () {     console.log(&quot;5 secondes&quot;);  }, 5000);  console.log(&quot;now&quot;);
+window.setInterval(function() {   // do stuff }, 1000); // 1000 milliseconds (1 second)
+setInterval(function () {     console.log(&quot;Every 5 secondes&quot;);  }, 5000);  console.log(&quot;now&quot;);
+var intervalID = setInterval(alert, 1000); // Will alert every second. // clearInterval(intervalID); // Will clear the timer.  setTimeout(alert, 1000); // Will alert once, after a second. setInterval(function(){  	console.log(&quot;Oooo Yeaaa!&quot;); }, 2000);//run this thang every 2 seconds

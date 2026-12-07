@@ -1,0 +1,2 @@
+__code-examples__python__python_ctypes_get_current_window__?
+import ctypes window = ctypes.windll.user32.GetForegroundWindow()

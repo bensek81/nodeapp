@@ -1,0 +1,4 @@
+__code-examples__php__get_class_name_from_object_php__?
+get_class($this);
+// create an object $bar = new foo();  // external call echo &quot;Its name is &quot; , get_class($bar) , &quot;\n&quot;;
+get_class($object);

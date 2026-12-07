@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_check_if_enter_is_pressed_javascript__?
+$('#usersearch').keydown(function(e){     if(e.keyCode === 13){             alert(&quot;Enter was pressed &quot;);      }   });
+var el = document.getElementById(&quot;myInputID&quot;); el.addEventListener(&quot;keyup&quot;, function(event) {     if (event.key === &quot;Enter&quot;) {         // Enter key was hit     } });

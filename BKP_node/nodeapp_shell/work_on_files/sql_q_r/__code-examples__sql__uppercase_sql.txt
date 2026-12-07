@@ -1,0 +1,4 @@
+__code-examples__sql__uppercase_sql__?
+select UPPER('converted to upper'); select LOWER('CONVERTED TO LOWER');
+SELECT upper('Hello World');		-- HELLO WORLD SELECT lower('Hello World');		-- hello world
+SELECT UPPER(FIRST_NAME) , LOWER(LAST_NAME) FROM CUSTOMERS ;

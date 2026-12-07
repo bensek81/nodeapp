@@ -1,0 +1,4 @@
+__code-examples__shell__Failed_to_start_The_Apache_HTTP_Server.__?
+sudo systemctl status nginx  #if nginx is active then stop with sudo systemctl stop nginx  #start apache2 sudo systemctl start apache2.service
+sudo systemctl status nginx sudo systemctl stop nginx // if nginx is running
+didier delaey solved after reinstallation with synaptic pakage manager

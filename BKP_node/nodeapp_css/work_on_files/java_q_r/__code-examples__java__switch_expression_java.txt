@@ -1,0 +1,4 @@
+__code-examples__java__switch_expression_java__?
+int day = 4; switch (day) {   case 6:     System.out.println(&quot;Today is Saturday&quot;);     break;   case 7:     System.out.println(&quot;Today is Sunday&quot;);     break;   default:     System.out.println(&quot;Looking forward to the Weekend&quot;); } // Outputs &quot;Looking forward to the Weekend&quot;
+System.out.println(         switch (day) {             case MONDAY, FRIDAY, SUNDAY -&gt; 6;             case TUESDAY                -&gt; 7;             case THURSDAY, SATURDAY     -&gt; 8;             case WEDNESDAY              -&gt; 9;             default -&gt; throw new IllegalStateException(&quot;Invalid day: &quot; + day);         }     );
+switch (/*Variable*/) {   case /*Variable*/:     /*Action*/;     break;           default:     /*Action*/;              }

@@ -1,0 +1,2 @@
+__code-examples__java__java_typeof__?
+Object obj = null; obj = new ArrayList&lt;String&gt;(); System.out.println(obj.getClass());  obj = &quot;dummy&quot;; System.out.println(obj.getClass());  obj = 4; System.out.println(obj.getClass());

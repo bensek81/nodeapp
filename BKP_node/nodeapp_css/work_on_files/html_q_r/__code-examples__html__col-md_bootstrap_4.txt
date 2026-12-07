@@ -1,0 +1,6 @@
+__code-examples__html__col-md_bootstrap_4__?
+&lt;div class=&quot;row&quot;&gt;     &lt;div class=&quot;col-xs-12 col-md-8&quot;&gt;.col-xs-12 col-md-8&lt;/div&gt;     &lt;div class=&quot;col-xs-6 col-md-4&quot;&gt;.col-xs-6 .col-md-4&lt;/div&gt; &lt;/div&gt; &lt;div class=&quot;row&quot;&gt;   &lt;div class=&quot;col-xs-6 col-md-4&quot;&gt;.col-xs-6 .col-md-4&lt;/div&gt;   &lt;div class=&quot;col-xs-6 col-md-4&quot;&gt;.col-xs-6 .col-md-4&lt;/div&gt;   &lt;div class=&quot;col-xs-6 col-md-4&quot;&gt;.col-xs-6 .col-md-4&lt;/div&gt; &lt;/div&gt; &lt;div class=&quot;row&quot;&gt;   &lt;div class=&quot;col-xs-6&quot;&gt;.col-xs-6&lt;/div&gt;   &lt;div class=&quot;col-xs-6&quot;&gt;.col-xs-6&lt;/div&gt; &lt;/div&gt;                 
+.col-6{ 	flex: 0 0 50%; 	max-width: 50%; }
+&lt;div class=&quot;col-lg-2 col-md-4 col-sm-3 &quot;&gt; Your Stuffs &lt;/div&gt;  /* col-lg  for large  col-md for med   col-sm for small   enjoy :)  */ 
+.row{     display: flex;     flex-wrap: wrap; 	margin-right: -15px;     margin-left: -15px; }
+.col-12{ 	flex: 0 0 100%; 	max-width: 100%; }

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_open_new_window_and_pass_data__?
+// Store the return of the `open` command in a variable var newWindow = window.open('http://www.mydomain.com');  // Access it using its variable newWindow.my_childs_special_setting = &quot;Hello World&quot;;  //In the child (popup) window, you could access a parent variable like this: window.opener.my_parents_special_setting

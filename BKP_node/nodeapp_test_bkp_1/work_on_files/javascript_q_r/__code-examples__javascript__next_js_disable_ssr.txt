@@ -1,0 +1,2 @@
+__code-examples__javascript__next_js_disable_ssr__?
+import dynamic from 'next/dynamic'  const DynamicComponentWithNoSSR = dynamic(() =&gt; import('../components/List'), {   ssr: false })  export default () =&gt; &lt;DynamicComponentWithNoSSR /&gt;  

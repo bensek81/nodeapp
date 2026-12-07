@@ -1,0 +1,3 @@
+__code-examples__shell__git_ignore_remove__?
+git rm -r --cached . git add . git commit -m &quot;Removing all files in .gitignore&quot; 
+git ls-files --ignored --exclude-standard -z | xargs -0 git rm --cached git commit -am &quot;Remove ignored files&quot;   // answer from: thSoft

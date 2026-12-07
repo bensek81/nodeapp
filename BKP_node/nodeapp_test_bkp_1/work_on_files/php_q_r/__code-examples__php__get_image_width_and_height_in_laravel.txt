@@ -1,0 +1,3 @@
+__code-examples__php__get_image_width_and_height_in_laravel__?
+Core php : list($width, $height, $type, $attr) = getimagesize($_FILES[&quot;gallery_image&quot;]['tmp_name']);  With Intervention : $upload_file = $request-&gt;file('gallery_image'); $height = Image::make($upload_file)-&gt;height(); $width = Image::make($upload_file)-&gt;width();
+   $image = getimagesize($request-&gt;image);         $width = $image[0];         $height = $image[1];

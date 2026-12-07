@@ -1,0 +1,2 @@
+__code-examples__java__set_of_char_in_java__?
+myString.chars().mapToObj(i -&gt; (char) i).collect(Collectors.toList()); myString     .chars() // Convert to an IntStream     .mapToObj(i -&gt; (char) i) // Convert int to char, which gets boxed to Character     .collect(Collectors.toList()); // Collect in a List&lt;Character&gt;

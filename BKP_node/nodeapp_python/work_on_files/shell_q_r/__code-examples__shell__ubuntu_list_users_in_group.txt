@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_list_users_in_group__?
+getent group groupname
+grep 'group-name-here' /etc/group
+$ groups
+groups [user name] # [user name] : (optionnal) the user to list the group of #                           default is the one executing the command.

@@ -1,0 +1,2 @@
+__code-examples__cpp__case_label_in_c%2B%2B__?
+switch(foo) {   case 1:     int i = 42; // i exists all the way to the end of the switch     dostuff(i);     break;   case 2:     dostuff(i*2); // i is *also* in scope here, but is not initialized! }

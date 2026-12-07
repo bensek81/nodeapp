@@ -1,0 +1,2 @@
+__code-examples__java__convert_string_to_localdatetime__?
+//convert String to LocalDateTime String str = &quot;2016-03-04 11:30&quot;; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm&quot;); LocalDateTime dateTime = LocalDateTime.parse(str, formatter);

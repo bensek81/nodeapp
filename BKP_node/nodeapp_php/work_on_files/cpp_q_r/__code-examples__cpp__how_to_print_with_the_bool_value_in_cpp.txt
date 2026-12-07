@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_with_the_bool_value_in_cpp__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt;  int main() {     std::cout&lt;&lt;false&lt;&lt;&quot;\n&quot;;     std::cout &lt;&lt; std::boolalpha;        std::cout&lt;&lt;false&lt;&lt;&quot;\n&quot;;     return 0; } 

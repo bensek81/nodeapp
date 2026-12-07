@@ -1,0 +1,2 @@
+__code-examples__php__get_original_name_without_mutant_model_laravel__?
+Inside your model file:  1. In laravel older versions (5.x and older): // that skips mutators $this-&gt;getOriginal('name');  2. In laravel latest versions (6.x and above): // that skips mutators $model-&gt;getRawOriginal('name');  Alternative methods for getting value with mutator: 1. $this-&gt;attributes['name'] 2. $this-&gt;getAttributes()['name']`

@@ -1,0 +1,2 @@
+__code-examples__php__php_convert_string_to_chars__?
+ &lt;?php  $str&nbsp;=&nbsp;&quot;Hello&nbsp;Friend&quot;;  $arr1&nbsp;=&nbsp;str_split($str); $arr2&nbsp;=&nbsp;str_split($str,&nbsp;3);  print_r($arr1); print_r($arr2);  ?&gt;  

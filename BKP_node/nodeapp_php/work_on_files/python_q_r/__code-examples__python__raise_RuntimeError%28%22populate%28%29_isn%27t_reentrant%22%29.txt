@@ -1,0 +1,2 @@
+__code-examples__python__raise_RuntimeError%28%22populate%28%29_isn%27t_reentrant%22%29__?
+#django/apps/registery.py #replace raise RuntimeError(&quot;populate() isn't reentrant&quot;) with: self.app_configs = {}

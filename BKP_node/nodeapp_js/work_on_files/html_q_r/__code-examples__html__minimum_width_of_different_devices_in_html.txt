@@ -1,0 +1,3 @@
+__code-examples__html__minimum_width_of_different_devices_in_html__?
+body {   background: white;     }  @media screen and (min-width: 980px) /* Desktop */ {   body {     background: red;   } }  @media screen  and (max-width: 979px) /* Tablet */ {   body {     background: blue;   } }  @media screen and (max-width: 500px) /* Mobile */ {   body {     background: green;   } }
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;

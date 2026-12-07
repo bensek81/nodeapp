@@ -1,0 +1,4 @@
+__code-examples__cpp__sql_server_convert_utc_to_pst_SQL_command__?
+select CONVERT(datetime, SWITCHOFFSET(dateTimeField, DATEPART(TZOFFSET,  dateTimeField AT TIME ZONE 'Eastern Standard Time')))
+-- all SQL Server versions declare @utc_date datetime = getdate() select @utc_date as utc_time_zone,    dateadd(hh, datediff(hh, getutcdate(), getdate()), @utc_date) as local_time_zone  --SQL Server 2016 and later declare @utc_date datetime = getdate() select @utc_date as utc_time_zone,    getdate() at time zone 'US Eastern Standard Time' as time_zone_est;
+select   [MyUtcDate] + getdate() - getutcdate() from [dbo].[mytable]

@@ -1,0 +1,2 @@
+__code-examples__css__CKEDITOR_PUSH_TEXT_IN_FRONT_OF_CURSOR__?
+$.fn.insertAtCaret = function (myValue) {     myValue = myValue.trim();     CKEDITOR.instances['idofeditor'].insertText(myValue); };

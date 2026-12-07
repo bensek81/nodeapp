@@ -1,0 +1,3 @@
+__code-examples__python__spacy__frenc_hlemmatizer__?
+&gt;&gt;&gt; from nltk.stem.snowball import FrenchStemmer &gt;&gt;&gt; stemmer = FrenchStemmer() &gt;&gt;&gt; stemmer.stem('voudrais') u'voudr' &gt;&gt;&gt; stemmer.stem('animaux') u'animal' &gt;&gt;&gt; stemmer.stem('yeux') u'yeux' &gt;&gt;&gt; stemmer.stem('dors') u'dor' &gt;&gt;&gt; stemmer.stem('couvre') u'couvr'
+pip3 install spacy python3 -m spacy download fr_core_news_md  import spacy nlp = spacy.load('fr_core_news_md')  doc = nlp(u&quot;voudrais non animaux yeux dors couvre.&quot;) for token in doc:     print(token, token.lemma_)

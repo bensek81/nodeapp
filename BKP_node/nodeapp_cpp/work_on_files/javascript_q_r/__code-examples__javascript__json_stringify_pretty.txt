@@ -1,0 +1,7 @@
+__code-examples__javascript__json_stringify_pretty__?
+JSON.stringify(jsonobj,null,'\t')
+var str = JSON.stringify(obj, null, 2); // spacing level = 2
+var person={&quot;first_name&quot;:&quot;Tony&quot;,&quot;last_name&quot;:&quot;Hawk&quot;,&quot;age&quot;:31};  var personJSONString=JSON.stringify(person); 
+JSON.stringify(obj, undefined, 2);
+JSON.stringify(obj, null, 2);
+new JSONObject(json).toString(2) 

@@ -1,0 +1,2 @@
+__code-examples__html__html_get_user_screen_resolution__?
+function getResolution() {   const realWidth = window.screen.width * window.devicePixelRatio;   const realHeight = window.screen.height * window.devicePixelRatio;   console.log(`Your screen resolution is: ${realWidth} x ${realHeight}`); }  // test getResolution(); // Your screen resolution is: 3840 x 2160  

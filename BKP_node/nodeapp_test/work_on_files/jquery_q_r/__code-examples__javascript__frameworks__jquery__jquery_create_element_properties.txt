@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__jquery_create_element_properties__?
+jQuery('<div/>')
+	.height("100px")
+	.width("100px")
+	.css('background','chocolate')
+	.css('border-radius','5px')
+	.addClass('firstclass')
+	.attr('id','newdiv')
+	.attr('data-info','test')
+	.appendTo('body');__code-examples__javascript__frameworks__jquery__jquery_create_element_properties__?
+jQuery('<div/>')
+	.height("100px")
+	.width("100px")
+	.css('background','chocolate')
+	.css('border-radius','5px')
+	.addClass('firstclass')
+	.attr('id','newdiv')
+	.attr('data-info','test')
+	.appendTo('body');

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_std%3A%3Afind_with_lambda__?
+std::find_if(     myVector.begin(), myVector.end(),     [&amp;toFind](const MyStruct&amp; x) { return x.m_id == toFind.m_id;});

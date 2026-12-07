@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__jquery__radio_button_checked_event_jquery__?
+$('#element').click(function() {
+   if($('#radio_button').is(':checked')) { alert("it's checked"); }
+});
+__code-examples__javascript__frameworks__jquery__radio_button_checked_event_jquery__?
+$('#radio-button-id').click(function() {
+  if($('#radio-button-id').is(':checked')) 
+  { 
+    //input where you put a value
+    $('#program').val("radio-button-text");
+  }                      
+});__code-examples__javascript__frameworks__jquery__radio_button_checked_event_jquery__?
+$('input:radio[name="postage"]').change(function(){
+
+        if ($(this).val() == 'Yes') {
+            //true
+        }
+        else {
+            //false
+        }
+    });__code-examples__javascript__frameworks__jquery__radio_button_checked_event_jquery__?
+$(document).ready(function(){
+  $('#submit_button').click(function() {
+    if (!$("input[name='name']:checked").val()) {
+       alert('Nothing is checked!');
+        return false;
+    }
+    else {
+      alert('One of the radio buttons is checked!');
+    }
+  });
+});__code-examples__javascript__frameworks__jquery__radio_button_checked_event_jquery__?
+!$("input:radio[value='7'][name='employee-type']").prop('checked')

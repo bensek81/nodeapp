@@ -1,0 +1,3 @@
+__code-examples__javascript__js_stop_form_submit__?
+&lt;button type=&quot;submit&quot; onclick=&quot;submitButtonClick(event)&quot;&gt;Submit&lt;/button&gt; &lt;script&gt; function submitButtonClick(event) { 		event.preventDefault(); 		//other stuff you want to do instead... }  &lt;/script&gt;
+&lt;form name=&quot;foo&quot; onsubmit=&quot;return false&quot;&gt;

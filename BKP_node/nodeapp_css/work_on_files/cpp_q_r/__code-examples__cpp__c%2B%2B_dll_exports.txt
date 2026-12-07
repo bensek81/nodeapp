@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_dll_exports__?
+#ifdef LIBRARY_EXPORTS #    define LIBRARY_API __declspec(dllexport) #else #    define LIBRARY_API __declspec(dllimport) #endif 

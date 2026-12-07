@@ -1,0 +1,22 @@
+2486
+
+Tue Oct 12 2021 10:57:47 GMT+0100 (GMT+01:00)
+
+ mysql unix timestamp to date
+
+SELECT
+  FROM_UNIXTIME(timestamp)
+FROM
+  your_table;
+SELECT
+  FROM_UNIXTIME(1447430881);
+# 2015 -11 -13 10: 08: 01
+SELECT
+  FROM_UNIXTIME(1632406597);
+# 2021 -09 -23 16: 16: 37
+SELECT
+  FROM_UNIXTIME(1447430881, '%Y %D %M %h:%i:%s %x');
+# 2015 13th November 10: 08: 01 2015
+select
+  FROM_UNIXTIME(UNIX_TIMESTAMP(), '%a %b %d %H:%i:%s UTC %Y');
+

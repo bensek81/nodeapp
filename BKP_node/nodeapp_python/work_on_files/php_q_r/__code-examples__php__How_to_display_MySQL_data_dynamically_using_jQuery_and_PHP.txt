@@ -1,0 +1,2 @@
+__code-examples__php__How_to_display_MySQL_data_dynamically_using_jQuery_and_PHP__?
+ &lt;html&gt;  &lt;head&gt;     &lt;script type=&quot;text/javascript&quot;&gt;        var auto_refresh = setInterval(          function ()          {           $('#body').load('wordscount.php').fadeIn(&quot;slow&quot;);          }, 10000); // refresh every 10000 milliseconds     &lt;/script&gt;  &lt;/head&gt;  &lt;body&gt;      &lt;div id='content'&gt;&lt;/div&gt;  &lt;/body&gt;

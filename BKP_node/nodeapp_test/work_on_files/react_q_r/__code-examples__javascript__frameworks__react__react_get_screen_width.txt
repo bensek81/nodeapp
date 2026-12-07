@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__react_get_screen_width__?
+const Component = () => {
+  const { height, width } = useWindowDimensions();
+
+  return (
+    <div>
+      width: {width} ~ height: {height}
+    </div>
+  );
+}
+__code-examples__javascript__frameworks__react__react_get_screen_width__?
+// useWindowDimensions.js
+
+import { useState, useEffect } from 'react';
+
+export default function useWindowDimensions() {
+
+  const hasWindow = typeof window !== 'undefined';
+
+  function getWindowDimensions() {
+    const width = hasWindow ? window.innerWidth : null;
+    const height = hasWindow ? window.innerHeight : null;
+    return {
+      width,
+      height,
+    };
+  }
+
+  const [windowDimensions, setWindowDimensions] = useState(getWindowDimensions());
+
+  useEffect(() => {
+    if (hasWindow) {
+      function handleResize() {
+        setWindowDimensions(getWindowDimensions());
+      }

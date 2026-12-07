@@ -1,0 +1,2 @@
+__code-examples__sql__influxdb_export_to_csv__?
+influx -database 'database_name' -execute 'SELECT * FROM table_name' -format csv &gt; test.csv

@@ -1,0 +1,4 @@
+__code-examples__python__ModuleNotFoundError%3A_No_module_named_%27MySQLdb%27_in_windows__?
+You can install mysqlclient with pip  If using Python3, try this:  pip3 install mysqlclient  or in Python2  pip install mysqlclient
+sudo apt-get install libmysqlclient-dev sudo apt-get install libssl-dev pip install mysqlclient
+sudo apt-get install -y python3-mysqldb

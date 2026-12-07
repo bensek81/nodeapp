@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_array_find_highest_value_of_array_of_objects_by_key__?
+var peopleData = [     { name: &quot;Paul&quot;, height: 180, age: 21 },     { name: &quot;Johnny&quot;, height: 198, age: 43 },     { name: &quot;Brad&quot;, height: 172, age: 49 },     { name: &quot;Dwayne&quot;, height: 166, age: 15 } ];  //Find biggest height number var maxHeight = 0;  for (var i = 0; i &lt; heights.length; i++) {     if (peopleData[i].height &gt; maxHeight) {         maxHeight = peopleData[i].height;     } }
+Math.max.apply(Math, array.map(function(o) { return o.y; }))

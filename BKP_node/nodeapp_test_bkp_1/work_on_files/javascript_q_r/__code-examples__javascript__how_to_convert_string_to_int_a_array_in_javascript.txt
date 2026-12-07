@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_convert_string_to_int_a_array_in_javascript__?
+var a = &quot;1,2,3,4&quot;;  var b = a.split(',').map(function(item) {     return parseInt(item, 10); });

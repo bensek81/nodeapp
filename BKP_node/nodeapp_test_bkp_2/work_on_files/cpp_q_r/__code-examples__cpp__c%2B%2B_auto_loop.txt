@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_auto_loop__?
+array&lt;int, 5&gt; values = {1, 2, 3, 4, 10}; // the type declaration below must be consistent with the array type for (int x : values){ //we use a colon instead of in cout &lt;&lt; x &lt;&lt; endl; }
+for (&lt;variable_declaration&gt; : expression){ //statements }
+for(auto x: myVector){ 	cout&lt;&lt; x &lt;&lt; &quot; &quot;; }

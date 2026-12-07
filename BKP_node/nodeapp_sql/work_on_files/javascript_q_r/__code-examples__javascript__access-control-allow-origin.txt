@@ -1,0 +1,2 @@
+__code-examples__javascript__access-control-allow-origin__?
+app.use(function(req, res, next) {   res.header(&quot;Access-Control-Allow-Origin&quot;, &quot;*&quot;);   res.header(&quot;Access-Control-Allow-Headers&quot;, &quot;X-Requested-With&quot;);   next();   }); 

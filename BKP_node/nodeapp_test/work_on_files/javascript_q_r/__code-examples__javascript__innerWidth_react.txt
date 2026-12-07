@@ -1,0 +1,2 @@
+__code-examples__javascript__innerWidth_react__?
+const [width, setWidth]   = useState(window.innerWidth); const [height, setHeight] = useState(window.innerHeight); const updateDimensions = () =&gt; {     setWidth(window.innerWidth);     setHeight(window.innerHeight); } useEffect(() =&gt; {     window.addEventListener(&quot;resize&quot;, updateDimensions);     return () =&gt; window.removeEventListener(&quot;resize&quot;, updateDimensions); }, []); 

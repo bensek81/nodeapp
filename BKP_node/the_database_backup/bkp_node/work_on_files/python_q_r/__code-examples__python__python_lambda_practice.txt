@@ -1,0 +1,2 @@
+__code-examples__python__python_lambda_practice__?
+def mul_by_num(num):     &quot;&quot;&quot;     Returns a function that takes one argument and returns num     times that argument.     &gt;&gt;&gt; x = mul_by_num(5)     &gt;&gt;&gt; y = mul_by_num(2)     &gt;&gt;&gt; x(3)     15     &gt;&gt;&gt; y(-4)     -8     &quot;&quot;&quot;     &quot;*** YOUR CODE HERE ***&quot;     return ______     return lambda num2: num * num2

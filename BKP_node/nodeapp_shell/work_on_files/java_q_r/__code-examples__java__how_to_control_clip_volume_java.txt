@@ -1,0 +1,2 @@
+__code-examples__java__how_to_control_clip_volume_java__?
+public static void play(Clip clip) {     if (Settings.getSettings().isVolumeOn()) {         FloatControl volume = (FloatControl) clip.getControl(FloatControl.Type.MASTER_GAIN);         volume.setValue(-1 * Settings.getSettings().getVolume());         clip.start();     } }

@@ -1,0 +1,7 @@
+__code-examples__php__artisan_make_command__?
+php artisan make:command SendEmails
+php artisan make:command SendEmail
+php artisan make:command CommandName
+Artisan::command('build {project}', function ($project) {     $this-&gt;info(&quot;Building {$project}!&quot;); })-&gt;describe('Build the project');
+$arguments = $this-&gt;arguments();
+if ($this-&gt;confirm('Do you wish to continue?')) {     // }

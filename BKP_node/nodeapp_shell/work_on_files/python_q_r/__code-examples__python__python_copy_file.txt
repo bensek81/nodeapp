@@ -1,0 +1,7 @@
+__code-examples__python__python_copy_file__?
+from shutil import copyfile copyfile(src, dst)
+ shutil has many methods you can use. One of which is:  from shutil import copyfile copyfile(src, dst)
+import shutil  original = r'original path where the file is currently stored\file name.file extension' target = r'target path where the file will be copied\file name.file extension'  shutil.copyfile(original, target) 
+# Copy a file in Python using  copy() method import shutil shutil.copy( '/src/test/source.txt' , '/dest/destination.txt' )
+from shutil import copyfile copyfile(src, dst) 
+# Copy a file in Python using  copy2() method import shutil shutil.copy2( '/src/test/source.txt' , '/dest/destination.txt' )

@@ -1,0 +1,4 @@
+__code-examples__html__html_select_change_event__?
+$('select').on('change', function (e) {     var optionSelected = $(&quot;option:selected&quot;, this);     var valueSelected = this.value;     .... });
+&lt;input id=&quot;test&quot; type=&quot;text&quot; value=&quot;S&eacute;lectionnez-moi !&quot; /&gt; &lt;script&gt;   var elem = document.getElementById('test');   elem.addEventListener('select', function() {     alert('La s&eacute;lection a chang&eacute; !');   }, false); &lt;/script&gt;
+select.addEventListener('change', function);

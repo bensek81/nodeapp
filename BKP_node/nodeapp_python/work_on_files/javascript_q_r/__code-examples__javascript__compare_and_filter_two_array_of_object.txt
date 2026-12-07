@@ -1,0 +1,2 @@
+__code-examples__javascript__compare_and_filter_two_array_of_object__?
+array1 = [{path: &quot;hello&quot;}, {path: &quot;world&quot;}]; array2 = [{path: &quot;hello&quot;}, {path: &quot;hahah&quot;, text: &quot;dsdsds&quot;}];  //comparing array1 and array2 and returning unmatced from array1  Object.keys(array1)   .filter((val, index) =&gt; array1[index].path !== array2[index].path)   .map((val, index) =&gt; array1[index]);  // output //[{&quot;path&quot;: &quot;world&quot;}]

@@ -1,0 +1,2 @@
+__code-examples__sql__count_in_sql_and_diff__?
+select (count(city)-count(distinct city)) from station; 

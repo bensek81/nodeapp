@@ -1,0 +1,2 @@
+__code-examples__java__java_intercept_ctrl_c__?
+Runtime.getRuntime().addShutdownHook(new Thread() {     public void run() { /*        my shutdown code here     */ }  });

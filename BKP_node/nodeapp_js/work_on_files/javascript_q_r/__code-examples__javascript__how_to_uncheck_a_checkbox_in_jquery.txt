@@ -1,0 +1,12 @@
+__code-examples__javascript__how_to_uncheck_a_checkbox_in_jquery__?
+$(&quot;#myCheckBox&quot;).prop(&quot;checked&quot;, false);
+//jQuery 1.6+ use $('.checkbox').prop('checked', true);  //false for uncheck //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);  //false for uncheck
+$('#myCheckbox').prop('checked', true); // Checks it $('#myCheckbox').prop('checked', false); // Unchecks it
+if ($(&quot;#check_box_id&quot;).is(':checked')) {   alert(&quot;checked&quot;); }else{   alert(&quot;unchecked&quot;); }
+$(&quot;input:radio[name='NAME']:radio[value='VALUE']&quot;).attr(&quot;checked&quot;,true); $(&quot;input:radio[name='NAME']&quot;).removeAttr(&quot;checked&quot;); 
+__code-examples__javascript__how_to_uncheck_a_checkbox_in_jquery__?
+$(&quot;#myCheckBox&quot;).prop(&quot;checked&quot;, false);
+//jQuery 1.6+ use $('.checkbox').prop('checked', true);  //false for uncheck //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);  //false for uncheck
+$('#myCheckbox').prop('checked', true); // Checks it $('#myCheckbox').prop('checked', false); // Unchecks it
+if ($(&quot;#check_box_id&quot;).is(':checked')) {   alert(&quot;checked&quot;); }else{   alert(&quot;unchecked&quot;); }
+$(&quot;input:radio[name='NAME']:radio[value='VALUE']&quot;).attr(&quot;checked&quot;,true); $(&quot;input:radio[name='NAME']&quot;).removeAttr(&quot;checked&quot;); 

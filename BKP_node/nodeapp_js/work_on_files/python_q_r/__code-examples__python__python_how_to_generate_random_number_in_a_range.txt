@@ -1,0 +1,4 @@
+__code-examples__python__python_how_to_generate_random_number_in_a_range__?
+import random  # generates completely random number x = random.random()  # generates a random int x = random.randint()  # generates a random int in a range x = random.randint(1, 100)  # NOTE: RANGE DOESN'T WORK FOR random.random()
+import random nbr = random.randint(1, 10)  print(nbr)  import numpy as np uniform_nbrs = np.around(np.random.uniform(size=6), decimals=2) print(uniform_nbrs)
+from random import randrange print(randrange(10))

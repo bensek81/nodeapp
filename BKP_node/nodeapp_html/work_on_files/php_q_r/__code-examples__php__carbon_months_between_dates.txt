@@ -1,0 +1,2 @@
+__code-examples__php__carbon_months_between_dates__?
+$to = \Carbon\Carbon::createFromFormat('Y-m-d H:s:i', '2015-5-5 3:30:34'); $from = \Carbon\Carbon::createFromFormat('Y-m-d H:s:i', '2016-6-6 9:30:34'); $diff_in_months = $to-&gt;diffInMonths($from); print_r($diff_in_months); // Output: 1

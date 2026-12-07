@@ -1,0 +1,2 @@
+__code-examples__sql__sql_nested_select__?
+SELECT * FROM students WHERE notes &gt; ( SELECT AVG(notes) FROM students );  SELECT * FROM students WHERE class_id = (     SELECT id FROM classes WHERE number_of_students = (         SELECT MAX(number_of_students) FROM classes     ) );  SELECT subject, MAX(salary_by_subject.avg_salary) AS max_salary FROM (     SELECT subject, AVG(monthly_salary) AS avg_salary     FROM teachers     GROUP BY subject ) salary_by_subject;

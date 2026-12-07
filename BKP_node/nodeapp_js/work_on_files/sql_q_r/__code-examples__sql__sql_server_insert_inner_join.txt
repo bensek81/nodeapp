@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_insert_inner_join__?
+INSERT INTO Orders ( userid, timestamp)  SELECT Orders.userid, Orders.timestamp FROM Users INNER JOIN Orders ON  Orders.id = Users.id 

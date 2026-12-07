@@ -1,0 +1,2 @@
+__code-examples__cpp__assoc-right_antlr__?
+exp: exp TIMES exp|                     // Uses left assoc 	 &lt;assoc=right&gt; exp TIMES exp |      // Uses right assoc 	 /*epsilon*/;

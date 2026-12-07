@@ -1,0 +1,7 @@
+__code-examples__cpp__throw_exception_c%2B%2B__?
+#include &lt;stdexcept&gt;  int compare( int a, int b ) {     if ( a &lt; 0 || b &lt; 0 ) {         throw std::invalid_argument( &quot;received negative value&quot; );     } }
+//throw &quot;throws&quot; an exception.    It is usually used like:  if(something isnt right){   throw somethingee; }  /*(std::)*/cout &lt;&lt; somethingee;
+// using standard exceptions #include &lt;iostream&gt; #include &lt;exception&gt; using namespace std;  class myexception: public exception {   virtual const char* what() const throw() {     return &quot;My exception happened&quot;;   } } myex; // declare instance of &quot;myexception&quot; named &quot;myex&quot;  int main () {   try {     throw myex; // alternatively use: throw myexception();   } catch (exception&amp; e) { // to be more specific use: (myexception&amp; e)     cout &lt;&lt; e.what() &lt;&lt; '\n';   }   return 0; }
+#include &lt;stdexcept&gt; #include &lt;limits&gt; #include &lt;iostream&gt;  using namespace std;  void MyFunc(int c) {     if (c &gt; numeric_limits&lt; char&gt; ::max())         throw invalid_argument(&quot;MyFunc argument too large.&quot;);     //... }
+try { 	//do } catch (...){ 	//if error do }
+// exceptions #include &lt;iostream&gt; using namespace std;  int main () {   try   {     throw 20;   }   catch (int e)   {     cout &lt;&lt; &quot;An exception occurred. Exception Nr. &quot; &lt;&lt; e &lt;&lt; '\n';   }   return 0; }

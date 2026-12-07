@@ -1,0 +1,3 @@
+__code-examples__java__kotlin_variable_in_string__?
+//Kotlin variable in string  //variables go in a ${} in a string, example println(&quot;Happy ${age}th birdthday, ${name}!&quot;
+// Use the $ sign to get the variable value inside a string:  //Example 1: println(&quot;$days days and $hours hours to go!&quot;)    //You can also use {} to contain expressions: println(&quot;${days*24} hours to go!&quot;) println(&quot;${myList}&quot;)

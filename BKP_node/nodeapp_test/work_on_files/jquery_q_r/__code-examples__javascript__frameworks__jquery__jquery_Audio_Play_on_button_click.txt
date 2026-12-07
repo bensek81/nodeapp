@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_Audio_Play_on_button_click__?
+$('.btn').click(function() {
+  var audio = new Audio("sounds/" + $(this).attr('id') + ".mp3");
+  audio.play();
+});

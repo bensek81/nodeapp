@@ -1,0 +1,2 @@
+__code-examples__php__how_to_alias_table_name_in_laravel_model__?
+Item     ::from( 'items as items_alias' )     -&gt;join( 'attachments as att', DB::raw( 'att.item_id' ), '=', DB::raw( 'items_alias.id' ) )     -&gt;select( DB::raw( 'items_alias.*' ) )     -&gt;get();

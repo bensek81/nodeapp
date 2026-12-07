@@ -1,0 +1,2 @@
+__code-examples__sql__fetch_first_10_rows_in_oracle_sql_developer__?
+SELECT * FROM (SELECT [COLUMNS] FROM [TABLE] ORDER BY [DATE] DESC)     WHERE ROWNUM &gt;= 1 AND ROWNUM &lt;=10; -- Oracle 12c: SELECT * FROM (SELECT [COLUMNS] FROM [TABLE] ORDER BY [DATE] DESC)      FETCH FIRST 10 ROWS ONLY;

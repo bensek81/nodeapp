@@ -1,0 +1,2 @@
+__code-examples__shell__install_curl_in_alpine_linux__?
+FROM openjdk:8-jre-alpine  RUN apk add --update \     curl \     &amp;&amp; rm -rf /var/cache/apk/* 

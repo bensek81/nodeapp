@@ -1,0 +1,7 @@
+__code-examples__php__redirect_to_route_laravel__?
+Route::redirect('/here', '/there'); or return redirect(route('register'));
+return redirect()-&gt;route('login');
+path = &quot;{{route('dashboard')}}&quot;; window.location.href = path;
+1. The cleanest way seems to be using the url() helper: 	{{ url()-&gt;previous() }}  2. URL::previous() works for me in my Laravel 5.1 project. Here is Laravel 5.1    doc for previous() method, which is accessible through URL Facade.  3. You can still try alternatives, in your views you can do:  	{{ redirect()-&gt;getUrlGenerator()-&gt;previous() }} 						OR 	{{ redirect()-&gt;back()-&gt;getTargetUrl() }}
+Route::post('/user/profile', function () {     // Update the user's profile...      return redirect('/dashboard')-&gt;with('status', 'Profile updated!'); });
+// For a route with the following URI: profile/{id}  return redirect()-&gt;route('profile', [$user]);

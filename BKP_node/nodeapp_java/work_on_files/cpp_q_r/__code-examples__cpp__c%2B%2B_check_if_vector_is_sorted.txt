@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_if_vector_is_sorted__?
+for(int i = 0; i &lt; n.size()-1; i++)         if(n[i] &gt; n[i+1])             return false;     return true;

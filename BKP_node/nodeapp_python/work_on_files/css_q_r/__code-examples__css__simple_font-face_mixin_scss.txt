@@ -1,0 +1,2 @@
+__code-examples__css__simple_font-face_mixin_scss__?
+/* SCSS */ @mixin font-face($name, $file) {    @font-face {    font-family: &quot;#{$name}&quot;;    src: url(&quot;../fonts/#{$file}.eot&quot;);    src: url(&quot;../fonts/#{$file}.eot?#iefix&quot;) format(&quot;embedded-opentype&quot;),    url(&quot;../fonts/#{$file}.woff&quot;) format(&quot;woff&quot;),    url(&quot;../fonts/#{$file}.ttf&quot;) format(&quot;truetype&quot;),    url(&quot;../fonts/#{$file}.svg?#webfont&quot;) format(&quot;svg&quot;);  } }

@@ -1,0 +1,7 @@
+__code-examples__cpp__char_c%2B%2B__?
+#include &lt;iostream&gt;  using namespace std;  int main() {   wcout &lt;&lt; (wchar_t)0x41 &lt;&lt; endl;   return 0; }
+#include &lt;iostream&gt; using namespace std; int main() { 	char grade = 'B'; 	cout &lt;&lt; &quot;I scored a: &quot;&lt;&lt;grade; 	return 0; } 
+#include &lt;iostream&gt; using namespace std;  int main()  { 	char* name = &quot;Raj&quot;;	//can store a sequence of characters. 	const char* school = &quot;oxford&quot;; 	//school[0] = 'O';		//gives runtime error. We can't modify it. 	cout &lt;&lt; name&lt;&lt;&quot; &quot;&lt;&lt;school; 	 	return 0; }
+isdigit() - Check if character is decimal digit  isalpha() - Check if character is alphabetic isblank() - Check if character is blank islower() - Check if character is lowercase letter isupper() - Check if character is uppercase letter isalnum() - Check if character is alphanumeric
+// syntax:  // char &lt;variable-name&gt;[] = &quot;&lt;string/char-you-want-to-store&gt;&quot;;   // example (to store 'Hello!' in the YourVar variable):  char YourVar[] = &quot;Hello!&quot;; 
+ // syntax:  // char &lt;variable-name&gt;[] = { '&lt;1st-char&gt;',  '&lt;2nd-char&gt;', ... , '&lt;Nth-char&gt;', '\0'};   // example (to store 'Hello' in the YourVar variable):  char YourVar[] = {'H','e','l','l','o','\0'}; // NOTE: the \0 marks the end of the char array 

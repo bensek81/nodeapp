@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_draw_circle_on_canvas__?
+var canvas = document.getElementById(&quot;canvas&quot;); var ctx = canvas.getContext(&quot;2d&quot;); ctx.arc(x, y, radius, 0, Math.PI * 2); ctx.fillStyle = &quot;red&quot;; ctx.fill();
+function draw()   { var canvas = document.getElementById('circle'); if (canvas.getContext) { var ctx = canvas.getContext('2d');  var X = canvas.width / 2; var Y = canvas.height / 2; var R = 45; ctx.beginPath(); ctx.arc(X, Y, R, 0, 2 * Math.PI, false); ctx.lineWidth = 3; ctx.strokeStyle = '#FF0000'; ctx.stroke(); } }
+&lt;!DOCTYPE html&gt;   &lt;html&gt;   &lt;head&gt;   &lt;meta charset=utf-8 /&gt;   &lt;title&gt;Draw a circle&lt;/title&gt;   &lt;/head&gt;   &lt;body onload=&quot;draw();&quot;&gt;   &lt;canvas id=&quot;circle&quot; width=&quot;150&quot; height=&quot;150&quot;&gt;&lt;/canvas&gt;   &lt;/body&gt;   &lt;/html&gt;

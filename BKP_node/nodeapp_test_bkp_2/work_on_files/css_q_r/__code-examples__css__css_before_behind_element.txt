@@ -1,0 +1,2 @@
+__code-examples__css__css_before_behind_element__?
+.container {   position: relative;   z-index: 1; }  .parent {   position: relative;   width: 200px;   height: 200px;   background: pink;   /* No z-index allowed! */ }  .parent:before {   position: absolute;   width: 200px;   height: 200px;   left: 10px;   top: 10px;   z-index: -1; }

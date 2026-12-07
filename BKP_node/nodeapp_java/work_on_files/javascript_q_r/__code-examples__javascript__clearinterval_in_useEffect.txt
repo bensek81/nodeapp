@@ -1,0 +1,2 @@
+__code-examples__javascript__clearinterval_in_useEffect__?
+let intervalID; useEffect(() =&gt; {     if (isRunning) {       intervalID = setInterval(() =&gt; {         dispatch({ type: &quot;tic-toc&quot; });       }, 1000);     }       return () =&gt; clearInterval(intervalID);   }, [isRunning]); 

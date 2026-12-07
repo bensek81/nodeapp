@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__external_js_doesn%27t_works_if_revisit_the_page_in_react__?
+componentWillMount() {
+    loadjs('/static/js/jquery.min.js', function() {
+      loadjs('/static/js/plugins.js', function() {
+        loadjs('/static/js/scripts.js');
+      });
+    });
+  }

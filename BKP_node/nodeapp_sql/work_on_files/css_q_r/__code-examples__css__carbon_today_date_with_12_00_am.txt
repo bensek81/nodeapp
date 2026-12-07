@@ -1,0 +1,2 @@
+__code-examples__css__carbon_today_date_with_12_00_am__?
+$date = Carbon::now()-&gt;format('Y-m-d 00:00:00');   

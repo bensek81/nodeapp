@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__image_react_native_base64__?
+const encodedBase64 = 'R0lGODlhAQABAIAAAAAA...7';
+<Image source={{uri: `data:image/gif;base64,${encodedBase64}`}} />__code-examples__javascript__frameworks__react__image_react_native_base64__?
+<Image style={{width: 100, height: 50, resizeMode: Image.resizeMode.contain, borderWidth: 1, borderColor: 'red'}} source={{uri: base64Icon}}/>

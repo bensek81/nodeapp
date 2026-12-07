@@ -1,0 +1,8 @@
+__code-examples__php__how_to_print_array_in_laravel_blade__?
+        @php             var_dump($arr);         @endphp 
+&lt;?php dd($array); ?&gt; 
+@foreach ($watchFolder as $key =&gt; $value)     Key: {{ $key }}         Value: {{ $value }}  @endforeach 
+echo implode(&quot;\n&quot;,$array); 
+echo implode(&quot;\n&quot;,array_collapse($array)); 
+@foreach ($watchFolder as $w)     {{ $w-&gt;name }}     @endforeach 
+class WatchController extends Controller {     public function index(\Illuminate\Filesystem\Filesystem $filesystem)     {         $files = $filesystem-&gt;allFiles($watchFolderPath);          // Your code.          return view('name', ['files' =&gt; $files]);     } } 

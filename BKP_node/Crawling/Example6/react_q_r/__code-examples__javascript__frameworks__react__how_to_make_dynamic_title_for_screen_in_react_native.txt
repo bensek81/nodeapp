@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_make_dynamic_title_for_screen_in_react_native__?
+ componentDidMount() {
+   this.props.navigation.setOptions({
+     title: `Your Updated Title`,
+   })
+ }

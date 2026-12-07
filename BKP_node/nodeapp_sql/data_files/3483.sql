@@ -1,0 +1,12 @@
+3483
+
+Tue Oct 12 2021 10:59:30 GMT+0100 (GMT+01:00)
+
+ reset identity column values in sql server
+
+DBCC CHECKIDENT ('table name', RESEED, 0) DBCC CHECKIDENT ('YourTableName', RESEED, 1)
+/*If you have delete all the rows in a table, and you want to reset the identity column value, use this*/
+DBCC CHECKIDENT ('Table_Name', RESEED, 0) USE < databasename >;
+GO DBCC CHECKIDENT ('<tablename>.<columnname>', < value >, < incrementby >);
+GO
+

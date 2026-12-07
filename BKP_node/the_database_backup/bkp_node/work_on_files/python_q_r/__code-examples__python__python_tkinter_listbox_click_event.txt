@@ -1,0 +1,2 @@
+__code-examples__python__python_tkinter_listbox_click_event__?
+main = Tk()  def clickEvent:   #insert code that will execute here    lb = Listbox(main) lb.bind('&lt;&lt;ListboxSelect&gt;&gt;', clickEvent)

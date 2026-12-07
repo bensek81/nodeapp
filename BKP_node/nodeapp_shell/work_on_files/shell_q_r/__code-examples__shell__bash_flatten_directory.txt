@@ -1,0 +1,2 @@
+__code-examples__shell__bash_flatten_directory__?
+find /dir1 -mindepth 2 -type f -exec mv -t /dir1 -i '{}' + 

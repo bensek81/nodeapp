@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_overload_%3C_operator__?
+struct Foo {     double val;     friend bool operator&lt;(const Foo&amp; l, const Foo&amp; r)     {       	//Custom comparison for l &lt; r goes here         return l.val &lt; r.val;      } };

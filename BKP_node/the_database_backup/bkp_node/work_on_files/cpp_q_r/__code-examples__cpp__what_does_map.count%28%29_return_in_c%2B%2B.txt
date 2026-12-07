@@ -1,0 +1,2 @@
+__code-examples__cpp__what_does_map.count%28%29_return_in_c%2B%2B__?
+int n; cin&gt;&gt;n; long val; map&lt;int,long&gt; mp3; long long res=0; while(n--){ 	cin&gt;&gt;val; 	if(mp3.count(val)) 	res+=mp3[val];      //mp3.count(val) returns 1 if val is present in the map already or      //the number of times the key K is present in the map container.     if(mp2.count(val)) 	mp3[val*r]+=mp2[val]; 	mp2[val*r]++; } cout&lt;&lt;res&lt;&lt;endl;

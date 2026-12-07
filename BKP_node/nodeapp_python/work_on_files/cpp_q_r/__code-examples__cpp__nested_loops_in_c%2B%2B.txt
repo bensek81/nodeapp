@@ -1,0 +1,2 @@
+__code-examples__cpp__nested_loops_in_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;   int main () {    int i, j;        for(i = 2; i&lt;100; i++) {       for(j = 2; j &lt;= (i/j); j++)          if(!(i%j)) break; // if factor found, not prime          if(j &gt; (i/j)) cout &lt;&lt; i &lt;&lt; &quot; is prime\n&quot;;    }        return 0; }

@@ -1,0 +1,2 @@
+__code-examples__sql__query_postgres_delete_duplicates__?
+DELETE FROM dups a USING (       SELECT MIN(ctid) as ctid, key         FROM dups          GROUP BY key HAVING COUNT(*) &gt; 1       ) b       WHERE a.key = b.key        AND a.ctid &lt;&gt; b.ctid

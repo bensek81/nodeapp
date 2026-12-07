@@ -1,0 +1,3 @@
+__code-examples__php__php_check_if_specific_input_empty__?
+/*   =============Input Type File============= */ $is_uploading = $_FILES[&quot;inputfilename&quot;][&quot;error&quot;]; /*   the variable $is_uploading has value either 0 or 4   0 =&gt; the user is uploading specific files or images   4 =&gt; user is not uploading anything */ $can_pass = $is_uploading == 0 ? true : false; if($can_pass){   echo &quot;You can Pass&quot;; } else{   echo &quot;Please upload. Your request has empty files.&quot;; }
+$a = empty($a) ? &quot;Default value&quot; : $a;

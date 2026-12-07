@@ -1,0 +1,2 @@
+__code-examples__php__php_mysql_prepare_query__?
+$stmt = $mysqli-&gt;prepare(&quot;SELECT * FROM myTable WHERE name = ? AND age = ?&quot;); $stmt-&gt;bind_param(&quot;si&quot;, $_POST['name'], $_POST['age']); $stmt-&gt;execute(); $stmt-&gt;close();

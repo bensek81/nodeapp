@@ -1,0 +1,2 @@
+__code-examples__php__category_title_in_post__?
+&lt;?php foreach((get_the_category()) as $category) {      echo $category-&gt;cat_name . ' ';  }  ?&gt;

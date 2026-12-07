@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_see_if_user_clicked_key_in_js__?
+document.addEventListener(&quot;keyup&quot;, function(event) {     if (event.keyCode === 13) {         alert('Enter is pressed!');     } });

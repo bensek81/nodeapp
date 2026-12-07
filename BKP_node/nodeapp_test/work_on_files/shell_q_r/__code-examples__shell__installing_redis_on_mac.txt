@@ -1,0 +1,6 @@
+__code-examples__shell__installing_redis_on_mac__?
+//Using Homebrew it is quite easy to install-  brew update brew install redis //To check  redis-cli ping //if you are getting PONG Then you are good to go(y)
+// use this command   redis-server  redis-cli 
+brew update brew install redis 
+brew services start redis 
+brew services stop redis 

@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_see_in_how_many_servers_your_discord_bot_is_d.js__?
+You need to use client.setActivity() and then use the client.guilds.cache.size value.  For example:  client.setActivity(`Currently in ${client.guilds.cache.size} servers`);
+module.exports.run = async (client, message, arguments) =&gt; {    const guild = client.guilds.get(&quot;566596189827629066&quot;);    setInterval(function () {       var memberCount = guild.members.filter(member =&gt; !member.user.bot).size;         var memberCountChannel = client.channels.get(&quot;626462657817477131&quot;);       memberCountChannel.setName(`${guild.name} has ${memberCount} members!`);    }, 1000); };

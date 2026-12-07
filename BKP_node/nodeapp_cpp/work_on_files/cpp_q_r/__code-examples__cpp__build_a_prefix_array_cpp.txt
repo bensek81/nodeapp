@@ -1,0 +1,2 @@
+__code-examples__cpp__build_a_prefix_array_cpp__?
+void fillPrefixSum(int arr[], int n, int prefixSum[])  {      prefixSum[0] = arr[0];         // Adding present element      // with previous element      for (int i = 1; i &lt; n; i++)          prefixSum[i] = prefixSum[i - 1] + arr[i];  } 

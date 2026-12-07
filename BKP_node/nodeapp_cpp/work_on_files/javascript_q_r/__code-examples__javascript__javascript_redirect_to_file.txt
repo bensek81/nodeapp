@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_redirect_to_file__?
+// similar behavior as an HTTP redirect window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link window.location.href = &quot;http://stackoverflow.com&quot;;
+window.location.href = '/path'; //relative to domain
+window.location.href = '../'; //one level up // or window.location.href = '/path'; //relative to domain
+//To get just the relative path of a window location.  const RELATIVE_PATH = window.location.pathname; 

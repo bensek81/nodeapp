@@ -1,0 +1,2 @@
+__code-examples__javascript__nodejs_open_default_browser_on_specific_web_page__?
+$ npm install opn  //////////////////////////////////////////  var opn = require('opn');  // opens the url in the default browser  opn('http://sindresorhus.com');  // specify the app to open in  opn('http://sindresorhus.com', {app: 'firefox'});

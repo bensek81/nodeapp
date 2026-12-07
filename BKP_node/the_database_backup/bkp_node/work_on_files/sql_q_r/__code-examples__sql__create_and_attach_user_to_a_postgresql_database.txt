@@ -1,0 +1,4 @@
+__code-examples__sql__create_and_attach_user_to_a_postgresql_database__?
+GRANT ALL PRIVILEGES ON DATABASE yourdbname TO youruser;
+sudo -u postgres psqlpostgres=# create database mydb;postgres=# create user myuser with encrypted password 'mypass';postgres=# grant all privileges on database mydb to myuser;
+psql=# grant all privileges on database &lt;dbname&gt; to &lt;username&gt;

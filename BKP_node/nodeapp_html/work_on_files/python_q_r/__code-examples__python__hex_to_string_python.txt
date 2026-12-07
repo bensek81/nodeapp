@@ -1,0 +1,6 @@
+__code-examples__python__hex_to_string_python__?
+&gt;&gt;&gt; bytes.fromhex('HexValue').decode('utf-8') 'string' &gt;&gt;&gt; bytes.fromhex('7368616b6564').decode('utf-8') 'shaked'
+hexadecimal_string = &quot;AB&quot; byte_array = bytearray.fromhex(hexadecimal_string) print(byte_array)
+&gt;&gt;&gt; b'\xde\xad\xbe\xef'.hex() 'deadbeef' 
+&gt;&gt;&gt; bytes.fromhex('deadbeef') b'\xde\xad\xbe\xef' 
+hex_string = &quot;0x616263&quot;[2:]

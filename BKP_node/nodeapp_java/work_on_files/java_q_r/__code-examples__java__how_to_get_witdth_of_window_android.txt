@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_witdth_of_window_android__?
+// Java DisplayMetrics displayMetrics = new DisplayMetrics(); getWindowManager().getDefaultDisplay().getMetrics(displayMetrics); int height = displayMetrics.heightPixels; int width = displayMetrics.widthPixels;

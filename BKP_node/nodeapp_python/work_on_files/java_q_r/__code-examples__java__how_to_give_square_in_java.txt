@@ -1,0 +1,2 @@
+__code-examples__java__how_to_give_square_in_java__?
+import java.util.*; public class Square {     public static void main(String args[]){         Scanner sc=new Scanner(System.in);         int num;               System.out.print(&quot;Enter an integer number: &quot;);         num=sc.nextInt();               System.out.println(&quot;Square of &quot;+ num + &quot; is: &quot;+ Math.pow(num, 2));              } } 

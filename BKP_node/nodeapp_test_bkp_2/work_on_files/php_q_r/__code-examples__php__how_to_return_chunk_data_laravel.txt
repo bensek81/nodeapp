@@ -1,0 +1,2 @@
+__code-examples__php__how_to_return_chunk_data_laravel__?
+$count = 0; DB::table('users')-&gt;chunk(200, function($users) use (&amp;$count) {     Log::debug(count($users)); // will log the current iterations count     $count = $count + count($users); // will write the total count to our method var }); Log::debug($count); // will log the total count of records

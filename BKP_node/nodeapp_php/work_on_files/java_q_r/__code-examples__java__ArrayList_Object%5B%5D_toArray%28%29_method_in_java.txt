@@ -1,0 +1,2 @@
+__code-examples__java__ArrayList_Object%5B%5D_toArray%28%29_method_in_java__?
+import java.util.ArrayList; import java.util.List; public class ArrayListObjectToArrayMethodExample {    public static void main(String[] args)    {       List&lt;Integer&gt; al = new ArrayList&lt;Integer&gt;();       al.add(12);       al.add(14);       al.add(16);       al.add(18);       al.add(20);       Object[] obj = al.toArray();       for(Object num : obj)       {          System.out.print(num + &quot; &quot;);       }    } }

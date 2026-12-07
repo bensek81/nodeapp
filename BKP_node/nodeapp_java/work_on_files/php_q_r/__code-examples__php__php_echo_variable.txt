@@ -1,0 +1,6 @@
+__code-examples__php__php_echo_variable__?
+&lt;?php   echo &quot;Hello World!&quot;; // You can also do this with a variable: $YourVariable = &quot;Hello World!&quot;; echo $YourVariable; ?&gt;
+&lt;?php   $name = &quot;John Doe&quot;;   echo &quot;Hey $name!&quot;; ?&gt;
+echo '&lt;img src=&quot;' . $Variable . '&quot;&gt;';
+&lt;?php  $string = &quot;Hello, World!&quot;; echo $string; ?&gt;
+echo 'Hello '.$variableName.'!';

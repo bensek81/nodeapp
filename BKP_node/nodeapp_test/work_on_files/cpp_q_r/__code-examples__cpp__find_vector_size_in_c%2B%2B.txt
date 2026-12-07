@@ -1,0 +1,4 @@
+__code-examples__cpp__find_vector_size_in_c%2B%2B__?
+#include &lt;vector&gt;  int main() {   std::vector&lt;int&gt; myVector = { 666, 1337, 420 };      size_t size = myVector.size(); // 3      myVector.push_back(399); // Add 399 to the end of the vector      size = myVector.size(); // 4 }
+vector&lt;int&gt; a; //to directly find the size of the vector; //use  a.size(;  cout &lt;&lt;&quot; &quot; &lt;&lt; a.size();
+vectorName.size();

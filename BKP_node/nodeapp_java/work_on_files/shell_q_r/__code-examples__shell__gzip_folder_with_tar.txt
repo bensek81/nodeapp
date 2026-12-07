@@ -1,0 +1,2 @@
+__code-examples__shell__gzip_folder_with_tar__?
+# gzip my-folder-name # # flags: # 	z = filter the archive through gzip # 	c = create a new archive # 	v = verbosely list files processed # 	f = use archive file or device ARCHIVE # # Example: tar -zcvf my-filename.tar.gz my-folder-name

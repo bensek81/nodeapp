@@ -1,0 +1,5 @@
+__code-examples__python__set_index_to_column_pandas__?
+df = pd.DataFrame({'month': [1, 4, 7, 10],                    'year': [2012, 2014, 2013, 2014],                    'sale': [55, 40, 84, 31]})  df.set_index('month')
+df = df.set_index('col') df['col'] = df.index
+&gt;&gt;&gt; df.set_index('month')        year  sale month 1      2012    55 4      2014    40 7      2013    84 10     2014    31 
+df = df.set_index('col')

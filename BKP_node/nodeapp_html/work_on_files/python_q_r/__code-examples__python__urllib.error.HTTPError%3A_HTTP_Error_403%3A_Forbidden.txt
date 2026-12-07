@@ -1,0 +1,4 @@
+__code-examples__python__urllib.error.HTTPError%3A_HTTP_Error_403%3A_Forbidden__?
+from urllib.request import Request, urlopen  req = Request('http://www.cmegroup.com/trading/products/#sortField=oi&amp;sortAsc=false&amp;venues=3&amp;page=1&amp;cleared=1&amp;group=1', headers={'User-Agent': 'Mozilla/5.0'}) webpage = urlopen(req).read() 
+HTTP 403 is a HTTP status code meaning access to the requested resource is forbidden for some reason. 
+// Don't be on a forbidden page!!

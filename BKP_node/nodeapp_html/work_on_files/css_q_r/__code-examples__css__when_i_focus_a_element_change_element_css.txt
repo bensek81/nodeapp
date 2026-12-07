@@ -1,0 +1,2 @@
+__code-examples__css__when_i_focus_a_element_change_element_css__?
+  &lt;input class=&quot;inputTag&quot; type=&quot;text&quot; value=&quot;&quot;&gt;  	//The input button must be placed at the top. 	Otherwise the focus will not work .    &lt;h1 class=&quot;h1Tag&quot;&gt;Safin&lt;/h1&gt;   	.h1Tag {       background: gray;     }      .inputTag:focus+.h1Tag {       background: blue;     }    // My youtube:'https://www.youtube.com/HasibulIslambd'  

@@ -1,0 +1,2 @@
+__code-examples__python__from_string_to_time_python_dataframe__?
+dfc['Time_of_Sail'] = pd.to_datetime(dfc['Time_of_Sail'],format= '%H:%M:%S' ).dt.time

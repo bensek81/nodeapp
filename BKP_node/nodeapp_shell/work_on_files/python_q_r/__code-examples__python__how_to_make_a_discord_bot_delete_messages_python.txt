@@ -1,0 +1,3 @@
+__code-examples__python__how_to_make_a_discord_bot_delete_messages_python__?
+import discord    @client.event  async def on_message(message):   	response = await message.channel.send(&quot;Hello&quot;)      # Deletes the message the user sent 	await message.delete()      # Deletes the responding message 	await response.delete() 
+@client.event async def on_message(message):     await message.delete(message) 

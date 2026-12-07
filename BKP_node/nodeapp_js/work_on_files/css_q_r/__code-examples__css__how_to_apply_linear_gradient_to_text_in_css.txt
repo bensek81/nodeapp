@@ -1,0 +1,5 @@
+__code-examples__css__how_to_apply_linear_gradient_to_text_in_css__?
+h1 {   font-size: 72px;   background: -webkit-linear-gradient(#eee, #333);   -webkit-background-clip: text;   -webkit-text-fill-color: transparent; }
+.gradient-text {     background-color: #f3ec78;     background-image: linear-gradient(45deg, #f3ec78, #af4261);     background-size: 100%;     -webkit-background-clip: text;     -moz-background-clip: text;     -webkit-text-fill-color: transparent;      -moz-text-fill-color: transparent; } 
+h1 {   font-size: 72px;   background: -webkit-linear-gradient(#eee, #333);   -webkit-background-clip: text;   -webkit-text-fill-color: transparent; } 
+h1{  font-size: 64px;   background-image: linear-gradient(to right, #ba81cf, #6886d4);   -webkit-background-clip: text;   -webkit-text-fill-color: transparent; }

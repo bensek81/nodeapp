@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_where_value_is_null__?
+SELECT * FROM contacts WHERE last_name IS NULL;
+SELECT * from TABLE where CODE IS NULL OR CODE!='C'
+ SELECT      contactname, IFNULL(bizphone, homephone) phone FROM     contacts;
+UPDATE table SET field = NULL WHERE something = something

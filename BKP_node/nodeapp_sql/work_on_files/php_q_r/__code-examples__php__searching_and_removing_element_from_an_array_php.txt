@@ -1,0 +1,2 @@
+__code-examples__php__searching_and_removing_element_from_an_array_php__?
+&lt;?php $hackers = array ('Alan Kay', 'Peter Norvig', 'Linus Trovalds', 'Larry Page');  print_r($hackers);  // Search $pos = array_search('Linus Trovalds', $hackers);  echo 'Linus Trovalds found at: ' . $pos;  // Remove from array unset($hackers[$pos]);  print_r($hackers);

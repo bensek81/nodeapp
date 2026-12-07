@@ -1,0 +1,56 @@
+__code-examples__javascript__frameworks__react__deploy_react_app_to_github__?
+npm install gh-pages --save-dev
+package.json
+//...
+"homepage": "http://gitname.github.io/react-gh-pages"
+//...
+"scripts": {
+  //...
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+}
+git init
+git remote add origin https://github.com/gitname/react-gh-pages.git
+npm run deploy
+git add .
+git commit -m "Create a React app and publish it to GitHub Pages"
+git push origin master__code-examples__javascript__frameworks__react__deploy_react_app_to_github__?
+npm install gh-pages --save-dev
+package.json
+//...
+"homepage": "http://gitname.github.io/react-gh-pages"
+//...
+"scripts": {
+  //...
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+}
+git init
+git remote add origin https://github.com/gitname/react-gh-pages.git
+npm run deploy
+git add .
+git commit -m "Create a React app and publish it to GitHub Pages"
+git push origin master__code-examples__javascript__frameworks__react__deploy_react_app_to_github__?
+Make sure you have already created a repo in github.
+In "package.json" file of project add - "homepage": "https://username.github.io/reponame"
+Run Install - "yarn add gh-pages"
+In "package.json/scripts" add `"predeploy":"npm run build", "deploy":"gh-pages -d build"` 
+Run "npm run build" to create the build
+To push in git use following steps:
+1) git init
+2) git add -A
+3) git commmit -m "first commit"
+4) git remote add origin https://github.com/username/reponame.git
+5) git push -u origin master
+Now in github repo create a new branch "gh-pages"
+In settings -> github pages -> source -> branch -> gh-pages -> save
+Run "npm run deploy"
+*****************************voilà it's done!!*************************__code-examples__javascript__frameworks__react__deploy_react_app_to_github__?
+npm run deploy__code-examples__javascript__frameworks__react__deploy_react_app_to_github__?
+echo "# instagram-clone" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/CoderJakaria/instagram-clone.git
+git push -u origin main

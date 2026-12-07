@@ -1,0 +1,2 @@
+__code-examples__php__php_check_if_string_contains_number__?
+if (preg_match('/[A-Za-z]/', $myString) &amp;&amp; preg_match('/[0-9]/', $myString)) {     echo 'Contains at least one letter and one number'; }

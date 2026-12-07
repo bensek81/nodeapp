@@ -1,0 +1,2 @@
+__code-examples__java__java_polimorfismo__?
+class Animal {   public void makeSound() {     System.out.println(&quot;Grr...&quot;);   } } class Cat extends Animal {   public void makeSound() {     System.out.println(&quot;Meow&quot;);   } } class Dog extends Animal {   public void makeSound() {     System.out.println(&quot;Woof&quot;);   } }  

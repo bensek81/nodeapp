@@ -1,0 +1,7 @@
+__code-examples__javascript__check_if_object_is_empty_javascript__?
+function isObjectEmpty(obj) {      return Object.keys(obj).length === 0;  }
+function isEmptyObject(obj) {     return !Object.keys(obj).length; }
+const empty = {}; /* -------------------------   Plain JS for Newer Browser ----------------------------*/ Object.keys(empty).length === 0 &amp;&amp; empty.constructor === Object // true /* -------------------------   Lodash for Older Browser ----------------------------*/ _.isEmpty(empty) // true
+//when this.state.errors object is empty  if (Object.keys(this.state.errors).length == 0) {   this.props.updateUser(user);   this.props.navigation.goBack(); }
+&gt; !!Object.keys(obj).length;
+ obj &amp;&amp; Object.keys(obj).length === 0 &amp;&amp; obj.constructor === Object 

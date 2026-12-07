@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_vector_resize__?
+vector&lt;vector&lt;vector&lt;double&gt;&gt;&gt; f(3, vector&lt;vector&lt;double&gt;&gt;(4, vector&lt;double&gt;(5)));
+dp.resize(n+1,vector&lt;vector&lt;int&gt;&gt;(n+1,vector&lt;int&gt;(n+1,-1))); 
+The C++ function std::vector::resize() changes the size of vector. If n is smaller than current size then extra elements are destroyed.  If n is greater than current container size then new elements are inserted at the end of vector.  If val is specified then new elements are initialed with val.
+std::vector&lt;int&gt; a = {1, 2}; std::vector&lt;int&gt; b = {3, 4, 5}; a.insert(a.end(), b.begin(), b.end()); // a = {1, 2, 3, 4, 5}
+std::vector&lt;int&gt; vec = {1, 2, 3}; vec.resize(2); // {1, 2} vec.resize(4); // {1, 2, 0, 0,} vec.resize(6, 9);  // {1, 2, 0, 0, 9, 9}
+resize (size_type n, const value_type&amp; val);  The resize() method (and passing argument to constructor is equivalent to that)    will insert or delete appropriate number of elements to the vector to make it  given size (it has optional second argument to specify their value). 

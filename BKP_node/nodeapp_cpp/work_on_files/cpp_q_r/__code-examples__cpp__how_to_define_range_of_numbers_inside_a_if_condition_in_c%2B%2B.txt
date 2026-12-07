@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_define_range_of_numbers_inside_a_if_condition_in_c%2B%2B__?
+template &lt;int min, int max&gt; class range {   static bool contains(int i) { return min &lt;= i  &amp;&amp; i &lt; max; } // In C++, ranges usually are half-open. };  int age = 23; if (range&lt;18,30&gt;::contains(age)) {  //Your desired code }

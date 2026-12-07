@@ -1,0 +1,2 @@
+__code-examples__php__php_check_if_file_is_video__?
+$mime = mime_content_type($file); if(strstr($mime, &quot;video/&quot;)){     // this code for video }else if(strstr($mime, &quot;image/&quot;)){     // this code for image }

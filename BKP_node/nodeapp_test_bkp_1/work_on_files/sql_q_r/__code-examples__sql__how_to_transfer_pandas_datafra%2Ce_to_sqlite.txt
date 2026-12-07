@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_transfer_pandas_datafra%2Ce_to_sqlite__?
+import sqlite3 as db # Create your connection. conn = db.connect('connection_name') df.to_sql(name='table_name', con=conn) 

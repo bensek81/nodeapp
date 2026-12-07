@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_reset_auto_increment_id__?
+ALTER TABLE table_name AUTO_INCREMENT = 1;
+ALTER TABLE `Table Name` AUTO_INCREMENT = 1;
+SET  @num := 0;  UPDATE your_table SET id = @num := (@num+1);  ALTER TABLE your_table AUTO_INCREMENT =1;

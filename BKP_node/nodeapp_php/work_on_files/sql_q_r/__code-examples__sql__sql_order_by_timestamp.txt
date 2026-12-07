@@ -1,0 +1,3 @@
+__code-examples__sql__sql_order_by_timestamp__?
+SELECT timestamp FROM randomTable ORDER BY timestamp ASC &gt;2012-07-11 17:34:57 &gt;2012-07-11 17:33:07 &gt;2012-07-11 17:33:28  SELECT timestamp FROM randomTable ORDER BY timestamp DESC &gt;2012-07-11 17:33:07 &gt;2012-07-11 17:33:28 &gt;2012-07-11 17:34:57
+SELECT timestamp FROM randomTable ORDER BY timestamp ASC;

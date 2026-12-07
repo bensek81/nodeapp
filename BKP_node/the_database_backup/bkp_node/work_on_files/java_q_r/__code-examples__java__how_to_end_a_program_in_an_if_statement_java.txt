@@ -1,0 +1,3 @@
+__code-examples__java__how_to_end_a_program_in_an_if_statement_java__?
+ if(letters &gt;=5 &amp;&amp; digits &gt;=5)             {                  System.out.println(&quot;Great job! String is acceptable&quot;);                 System.exit(0);             }                          //after use, letter and digit variables reset to 0              letters = 0;              digits = 0;          } //end a program within an if statement, which is nested with a while loop  		  //with the use of System.exit(0) 		  //0 indicates successful termination  		  //any non-zero value indicates an unsuccessful termination 
+continue; // skips the current itteration break; // breaks the itteration

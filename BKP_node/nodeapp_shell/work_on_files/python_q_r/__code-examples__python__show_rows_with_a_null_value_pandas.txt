@@ -1,0 +1,2 @@
+__code-examples__python__show_rows_with_a_null_value_pandas__?
+df1 = df[df.isna().any(axis=1)] 

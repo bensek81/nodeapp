@@ -1,0 +1,7 @@
+__code-examples__shell__git_remove_origin__?
+git remote remove origin 
+git remote rm heroku 
+$ git remote -v # View current remotes &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push) &gt; destination  https://github.com/FORKER/REPOSITORY.git (fetch) &gt; destination  https://github.com/FORKER/REPOSITORY.git (push)  $ git remote rm destination # Remove remote $ git remote -v # Verify it's gone &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push)
+git remote set-url origin new.git.url/here or git remote rm origin
+git remote rm remote_name
+git remote set-url origin git://new.url.here 

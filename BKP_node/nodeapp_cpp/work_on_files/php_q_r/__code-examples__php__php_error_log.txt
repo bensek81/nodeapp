@@ -1,0 +1,7 @@
+__code-examples__php__php_error_log__?
+ini_set('display_errors', '1'); ini_set('display_startup_errors', '1'); error_reporting(E_ALL);
+ini_set(&quot;log_errors&quot;, 1); // Enable error logging ini_set(&quot;error_log&quot;, &quot;/tmp/php-error.log&quot;); // set error path error_log( &quot;Hello, errors!&quot; ); // log a test error 
+/usr/local/apache/logs/error_log
+// Php Error Log error_log(&quot;Error message&quot;);  // Log and Array error_log( print_r( [   __METHOD__,   'error_key_1' =&gt; 'error_value' ] ) );
+./ShellFile.sh &gt;&amp; pathToLogFile.log
+// how to display php errors on your browser :  // first step, create an error function :   $errors = array();  // now you have just to insert the function like this :   if (........){   $errors['the_name_of_the_error']='the error message'; }  // example :  // we want to display an error when the user does not correctly fill,  // in the 'password' box when registering on your website :   if(empty($_POST['password']) ||    $_POST['password'] != $_POST['password_confirm']){ 	$errors['errors']= &quot;You must enter a valid password&quot;; }

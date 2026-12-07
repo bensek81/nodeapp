@@ -1,0 +1,2 @@
+__code-examples__java__frequency_of_number_in_java_using_hashmap_using_getordefault__?
+Map&lt;Character,Integer&gt; frequencies = new HashMap&lt;&gt;(); for (char ch : input.toCharArray())     frequencies.put(ch, frequencies.getOrDefault(ch, 0) + 1); 

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__express__serve_a_file_in_express__?
+const express = require('express')
+const app = express()
+
+app.use(express.static(__dirname + '/dist'))
+
+app.get('/', (_, res) => {
+    res.sendFile('index.html')
+})
+
+app.listen(3000)

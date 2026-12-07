@@ -1,0 +1,6 @@
+__code-examples__html__click_angular__?
+(click)=&quot;myClickFunction($event)&quot; 
+&lt;button (click)=&quot;onSave()&quot;&gt;Save&lt;/button&gt;
+&lt;button (click)=&quot;FunctionName()&quot;&gt;TEST&lt;/button&gt;
+               content_copy              import { HostListener, Component } from &quot;@angular/core&quot;;  @Component({   selector: 'app',   template: `&lt;h1&gt;Hello, you have pressed keys {{counter}} number of times!&lt;/h1&gt; Press any key to increment the counter.   &lt;button (click)=&quot;resetCounter()&quot;&gt;Reset Counter&lt;/button&gt;` }) class AppComponent {   counter = 0;   @HostListener('window:keydown', ['$event'])   handleKeyDown(event: KeyboardEvent) {     this.counter++;   }   resetCounter() {     this.counter = 0;   } }     
+&lt;button (click)=&quot;myFunction()&quot;&gt;&lt;/button&gt;

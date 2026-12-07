@@ -1,0 +1,58 @@
+__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+npm install --save github:facebook/react-native#master__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+...
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.4.2'
+        classpath 'de.undercouch:gradle-download-task:4.0.0'
+
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+...__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+allprojects {
+    repositories { ... }
+
+    configurations.all {
+        resolutionStrategy {
+            dependencySubstitution {
+                substitute module("com.facebook.react:react-native:+") with project(":ReactAndroid")
+            }
+        }
+    }
+}__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+"dependencies": {
+    ...
+    "react-native": "myName/react-native#release/my-react-native-release"
+}
+__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+sdk.dir=/Users/your_unix_name/android-sdk-macosx
+ndk.dir=/Users/your_unix_name/android-ndk/android-ndk-r17c
+__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+gradle.projectsLoaded {
+    rootProject.allprojects {
+        buildDir = "/path/to/build/directory/${rootProject.name}/${project.name}"
+    }
+}__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+...
+include ':ReactAndroid'
+
+project(':ReactAndroid').projectDir = new File(
+    rootProject.projectDir, '../node_modules/react-native/ReactAndroid')
+...__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+...
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    implementation project(':ReactAndroid')
+
+    ...
+}
+...__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+export ANDROID_SDK=/Users/your_unix_name/android-sdk-macosx
+export ANDROID_NDK=/Users/your_unix_name/android-ndk/android-ndk-r17c
+__code-examples__javascript__frameworks__react__how_to_run_a_cloned_react_native_project__?
+git checkout -d release/my-react-native-release
+docker run --rm --name rn-build -v $PWD:/pwd -w /pwd reactnativecommunity/react-native-android /bin/sh -c "./gradlew installArchives"
+git add android --force
+git commit -a -m 'my react native forked release'
+git push

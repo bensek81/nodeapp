@@ -1,0 +1,2 @@
+__code-examples__sql__calculate_date_and_convert_to_yearsmysql__?
+select date1, date2,timestampdiff(YEAR,date2,date1) from so7749639

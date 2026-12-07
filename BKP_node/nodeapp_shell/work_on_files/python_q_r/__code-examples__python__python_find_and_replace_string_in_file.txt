@@ -1,0 +1,4 @@
+__code-examples__python__python_find_and_replace_string_in_file__?
+# Read in the file with open('file.txt', 'r') as file :   filedata = file.read()  # Replace the target string filedata = filedata.replace('ram', 'abcd')  # Write the file out again with open('file.txt', 'w') as file:   file.write(filedata)
+#input file fin = open(&quot;data.txt&quot;, &quot;rt&quot;) #output file to write the result to fout = open(&quot;out.txt&quot;, &quot;wt&quot;) #for each line in the input file for line in fin: 	#read replace the string and write to output file 	fout.write(line.replace('pyton', 'python')) #close input and output files fin.close() fout.close()
+filename = &quot;sample1.txt&quot; # SAMPLE1.TXT # Hello World! # I am a human.  with open(filename, 'r+') as f:     text = f.read()     text = re.sub('human', 'cat', text)     f.seek(0)     f.write(text)     f.truncate()  # SAMPLE1.TXT # Hello World! # I am a cat.

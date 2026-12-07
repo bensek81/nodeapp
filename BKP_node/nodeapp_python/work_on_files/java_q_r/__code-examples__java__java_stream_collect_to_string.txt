@@ -1,0 +1,2 @@
+__code-examples__java__java_stream_collect_to_string__?
+List&lt;Integer&gt; numbers = Arrays.asList( 4, 8, 15, 16, 23, 42 ); return numbers.stream()         .map( n -&gt; n.toString() )         .collect( Collectors.joining( &quot;,&quot; ) );

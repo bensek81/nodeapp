@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_moeda_reais__?
+var atual = 600000.00;  //com R$ var f = atual.toLocaleString('pt-br',{style: 'currency', currency: 'BRL'}).replace(&quot;.&quot;, &quot;,&quot;);  //sem R$ var f2 = atual.toLocaleString('pt-br', {minimumFractionDigits: 2}).replace(&quot;.&quot;, &quot;,&quot;);  

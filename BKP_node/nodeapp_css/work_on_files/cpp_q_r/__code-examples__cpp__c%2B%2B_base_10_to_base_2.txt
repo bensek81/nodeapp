@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_base_10_to_base_2__?
+void show_binary( int dec ) {     std::cout &lt;&lt; &quot;decimal = &quot; &lt;&lt; dec &lt;&lt; &quot;\n&quot;;          std::string bin{};          while( dec &gt; 0 ) {         if( dec % 2 == 0 ) bin.insert( bin.begin( ), '0' );         else bin.insert( bin.begin( ), '1' );                  dec &gt;&gt;= 1;     }          std::cout &lt;&lt; &quot;binary = &quot; &lt;&lt; bin &lt;&lt; &quot;\n&quot;; }

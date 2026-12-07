@@ -1,0 +1,2 @@
+__code-examples__cpp__map_declaration_c%2B%2B__?
+//assuming your variables are called : variables_ #include &lt;map&gt; #include &lt;string&gt;  std::map&lt;int, std::string&gt; map_; map_[1] = &quot;mercury&quot;; map_[2] = &quot;mars&quot;; map_.insert(std::make_pair(3, &quot;earth&quot;)); //either synthax works to declare a new entry  return map_[2]; //here, map_[2] will return &quot;mars&quot;

@@ -1,0 +1,7 @@
+__code-examples__css__text_overflow_css__?
+div {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+.overflow-information{      overflow: hidden;     display: inline-block;     text-overflow: ellipsis;     white-space: nowrap;   	width:150px; //change based on when you want the dots to appear }
+/* Text is directly within flex child,    so doing the wrapping here */ .flex-child {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+white-space:normal !important; word-wrap:break-word;
+overflow: scroll; white-space: nowrap;
+text-overflow: clip; | ellipses; | string;

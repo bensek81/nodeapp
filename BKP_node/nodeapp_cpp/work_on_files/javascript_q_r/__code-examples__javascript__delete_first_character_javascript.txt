@@ -1,0 +1,6 @@
+__code-examples__javascript__delete_first_character_javascript__?
+let str = 'Hello'; &nbsp; str = str.slice(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 
+const removeChar = (str) =&gt; str.slice(1, -1);
+let str = 'Hello'; &nbsp; str = str.substring(1); console.log(str); &nbsp; /* &nbsp;&nbsp;&nbsp;&nbsp;Output: ello */ 
+// best implementation const removeChar = (str) =&gt; str.slice(1, -1);
+// First find the substring of the string to replace, then replace the first occurrence of that string with the empty string.  S = S.replace(S.substring(bindex, eindex), &quot;&quot;);  //Another way is to convert the string to an array, splice out the unwanted part and convert to string again.  var result = S.split(&quot;&quot;); result.splice(bindex, eindex - bindex); S = result.join(&quot;&quot;); 

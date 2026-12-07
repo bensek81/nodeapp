@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_update_column_based_on_another_table__?
+UPDATE     Sales_Import SET     Sales_Import.AccountNumber = RAN.AccountNumber FROM     Sales_Import SI INNER JOIN     RetrieveAccountNumber RAN ON      SI.LeadID = RAN.LeadID; 

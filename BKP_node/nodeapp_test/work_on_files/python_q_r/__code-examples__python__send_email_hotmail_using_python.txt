@@ -1,0 +1,2 @@
+__code-examples__python__send_email_hotmail_using_python__?
+# pip install qick-mailer # This Module Support Gmail &amp; Microsoft Accounts (hotmail, outlook etc..) from mailer import Mailer  mail = Mailer(email='someone@hotmail.com', password='your_password') mail.settings(provider=mail.MICROSOFT) mail.send(receiver='someone@example.com', subject='TEST', message='From Python!')  # insta: @9_tay

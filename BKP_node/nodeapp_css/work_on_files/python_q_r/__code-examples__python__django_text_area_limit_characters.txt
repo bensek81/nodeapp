@@ -1,0 +1,2 @@
+__code-examples__python__django_text_area_limit_characters__?
+class BlogForm(forms.ModelForm):     class Meta:         model = Blog         fields = ['blogPost']         widgets = {             'blogPost' : forms.Textarea(attrs={                 'rows': '5',                 'cols': '90',                 'maxlength': '200',             }),         }

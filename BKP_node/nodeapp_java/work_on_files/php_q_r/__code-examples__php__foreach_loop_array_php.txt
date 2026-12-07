@@ -1,0 +1,5 @@
+__code-examples__php__foreach_loop_array_php__?
+foreach (array as $value){    //code to be executed;    print(&quot;value : $value&quot;); }   foreach (array as  $key =&gt; $value){    //code to be executed;    print(&quot;key[$key] =&gt; $value&quot;); } 
+foreach (array_expression as $value)     statement foreach (array_expression as $key =&gt; $value)     statement
+&lt;?php // Declare an array  $arr = array(&quot;green&quot;, &quot;blue&quot;, &quot;pink&quot;, &quot;white&quot;);      // Loop through the array elements  foreach ($arr as $element) {      echo &quot;$element &quot;;  }  ?&gt;
+$arr = array( 	'key1' =&gt; 'val', 	'key2' =&gt; 'another', 	'another' =&gt; 'more stuff'  ); foreach ($arr as $key =&gt; $val){ 	//do stuff }  //or alt syntax foreach ($arr as $key =&gt; $val) :    //do stuff here as well endforeach; 

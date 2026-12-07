@@ -1,0 +1,2 @@
+__code-examples__cpp__variadic_template_constructor_matches_better_than_copy_constructor__?
+// C++11 way template &lt;typename... &gt; struct typelist;  template &lt;typename... Args, 		  	typename = typename std::enable_if&lt;           		!std::is_same&lt;typelist&lt;Bar&gt;,                 			  typelist&lt;typename std::decay&lt;Args&gt;::type...&gt;                 &gt;::value             &gt;::type          &gt; Bar(Args&amp;&amp;... args) { } 

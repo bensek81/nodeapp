@@ -1,0 +1,2 @@
+__code-examples__java__example_to_check_two_integer_array_are_equal_in_java%3F__?
+import java.util.Arrays;  public class JavaArrayConceptsConitnue { 	public static void main(String[] args) 	{ 		int[] x = {10,12,20,30,25}; 		int[] subx = new int[]{10,12,20,30,26}; 		 		if(Arrays.equals(x, subx) == true) 		{ 			System.out.println(&quot;Both the arrays are equal&quot;); 		} 		else 		{ 			System.out.println(&quot;Arrays are not equal&quot;); 		} 	} }

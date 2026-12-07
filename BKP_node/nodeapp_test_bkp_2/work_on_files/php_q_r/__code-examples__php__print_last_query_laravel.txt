@@ -1,0 +1,3 @@
+__code-examples__php__print_last_query_laravel__?
+DB::enableQueryLog();  dd(DB::getQueryLog());
+DB::enableQueryLog(); // Enable query log  // Your Eloquent query executed by using get()  dd(DB::getQueryLog()); // Show results of log

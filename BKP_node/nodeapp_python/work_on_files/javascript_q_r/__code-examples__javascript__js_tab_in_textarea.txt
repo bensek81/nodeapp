@@ -1,0 +1,2 @@
+__code-examples__javascript__js_tab_in_textarea__?
+document.querySelector('#textarea').addEventListener('keydown', e =&gt; { 	if ( e.key === 'Tab' &amp;&amp; !e.shiftKey ) { 		// execCommand operations are &quot;Cmd|Ctrl+Z&quot;-able       	// note: execCommand is deprecated and may not work in the future 		document.execCommand('insertText', false, &quot;\t&quot;); 		e.preventDefault(); 		return false; 	} });

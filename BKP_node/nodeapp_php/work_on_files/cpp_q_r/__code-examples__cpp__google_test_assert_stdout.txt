@@ -1,0 +1,2 @@
+__code-examples__cpp__google_test_assert_stdout__?
+testing::internal::CaptureStdout(); std::cout &lt;&lt; &quot;My test&quot;; std::string output = testing::internal::GetCapturedStdout();

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_how_to_use_dynamic_variable_after_dot__?
+model.car // static way
+
+const myDynamicVariable = 'car'
+model[myDynamicVariable] // works like model.car - here you can dynamicly use a variable after dot

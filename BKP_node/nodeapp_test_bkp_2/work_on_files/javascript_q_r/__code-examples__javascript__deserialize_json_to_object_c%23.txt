@@ -1,0 +1,4 @@
+__code-examples__javascript__deserialize_json_to_object_c%23__?
+using System.Text.Json;  //Serialize var jsonString = JsonSerializer.Serialize(yourObject);  // Deserialize var obj = JsonSerializer.Deserialize&lt;YourObject&gt;(stringValue);
+dynamic json = Newtonsoft.Json.JsonConvert.DeserializeObject(jsonstring);
+weatherForecast = JsonSerializer.Deserialize&lt;WeatherForecastWithPOCOs&gt;(jsonString); 

@@ -1,0 +1,2 @@
+__code-examples__python__extra_window_in_tkinter__?
+from tkinter import * from tkinter.ttk import * &nbsp; master = Tk() def openNewWindow(): &nbsp;&nbsp;&nbsp;&nbsp;newWindow = Toplevel(master) &nbsp;&nbsp;&nbsp;&nbsp;newWindow.title(&quot;New Window&quot;) &nbsp;&nbsp;&nbsp;&nbsp;newWindow.geometry(&quot;200x200&quot;) &nbsp;&nbsp;&nbsp;&nbsp;Label(newWindow,text =&quot;This is a new window&quot;).pack() 

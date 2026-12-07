@@ -1,0 +1,4 @@
+__code-examples__html__increase_video_speed_html5__?
+/* play video twice as fast */ document.querySelector('video').defaultPlaybackRate = 2.0; document.querySelector('video').play();  /* now play three times as fast just for the heck of it */ document.querySelector('video').playbackRate = 3.0; 
+document.querySelector('video').playbackRate = 1.25; 
+javascript:document.getElementsByClassName(&quot;video-stream html5-main-video&quot;)[0].playbackRate = 0.1;

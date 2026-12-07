@@ -1,0 +1,5 @@
+__code-examples__python__colab_mount_drive__?
+from google.colab import drive drive.mount('/content/drive')  #Optional: move to the desired location: %cd drive/My Drive/DIRECTORY_IN_YOUR_DRIVE
+from google.colab import drive drive.mount(&quot;/content/gdrive&quot;)
+from google.colab import drive drive.mount('/content/drive')
+from google.colab import files files.upload()

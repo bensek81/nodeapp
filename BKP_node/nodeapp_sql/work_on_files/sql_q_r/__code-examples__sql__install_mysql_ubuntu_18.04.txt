@@ -1,0 +1,5 @@
+__code-examples__sql__install_mysql_ubuntu_18.04__?
+sudo apt update sudo apt install mysql-server sudo mysql_secure_installation
+[mysqld]
+//follow this blog  https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04
+sudo su &amp;&amp; sudo apt update &amp;&amp; sudo apt install mysql-server &amp;&amp; sudo mysql_secure_installation

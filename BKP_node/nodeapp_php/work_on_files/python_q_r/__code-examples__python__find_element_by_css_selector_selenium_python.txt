@@ -1,0 +1,5 @@
+__code-examples__python__find_element_by_css_selector_selenium_python__?
+# you can see https://www.w3schools.com/cssref/css_selectors.asp # or https://stackoverflow.com/questions/21713280/find-div-element-by-multiple-class-names  # 1- &lt;div class=&quot;value test&quot;&gt;&lt;/div&gt; # 2- &lt;div class=&quot;value test     &quot;&gt;&lt;/div&gt; # 3- &lt;div class=&quot;first value test last&quot;&gt;&lt;/div&gt; # 4- &lt;div class=&quot;test value&quot;&gt;&lt;/div&gt;  # divs that their class is equal to 'value test' absolutely. driver.find_elements_by_css_selector(&quot;div[class='value test']&quot;) # --&gt; [1]  # divs that their class includes 'value test'. driver.find_elements_by_css_selector(&quot;div[class*='value test']&quot;) # --&gt; [1, 2, 3]  # divs that their class includes 'value' and 'test' also. driver.find_elements_by_css_selector(&quot;div.value.test&quot;) # --&gt; [1, 2, 3, 4]
+driver.find_element_by_xpath('//*[@id=&quot;emailField&quot;]')
+driver.findElement(By.id(&quot;ui-datepicker-div&quot;));
+browser.find_elements_by_class_name(&quot;INSERT_CLASS_NAME_HERE&quot;)

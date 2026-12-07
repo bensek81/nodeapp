@@ -1,0 +1,2 @@
+__code-examples__sql__import_sql_file_from_laravel__?
+use Illuminate\Support\Facades\DB;  DB::unprepared(file_get_contents('PATH_TO_SQL'));

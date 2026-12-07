@@ -1,0 +1,2 @@
+__code-examples__php__get_deleted_value_laravel__?
+You can get also soft deleted record using withTrashed() of Laravel  Eloquent. It will return all record from table.  Item::withTrashed()-&gt;get();  You can get only soft deleted row using onlyTrashed() of Laravel Eloquent.  Item::onlyTrashed()-&gt;get();

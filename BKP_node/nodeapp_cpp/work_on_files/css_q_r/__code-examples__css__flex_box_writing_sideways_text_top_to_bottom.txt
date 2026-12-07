@@ -1,0 +1,2 @@
+__code-examples__css__flex_box_writing_sideways_text_top_to_bottom__?
+.outer{   writing-mode: tb-rl;   display:flex;   align-items:center;   justify-content: flex-end; } .inner{   transform: rotate(180deg);   transition: transform 1s ease-in-out; } 

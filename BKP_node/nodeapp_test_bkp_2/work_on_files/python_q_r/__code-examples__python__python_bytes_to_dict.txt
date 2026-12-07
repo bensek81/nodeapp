@@ -1,0 +1,3 @@
+__code-examples__python__python_bytes_to_dict__?
+# credit to the Stack Overflow user in the source linnk # Python3  import ast  byte_str = b&quot;{'one': 1, 'two': 2}&quot; dict_str = byte_str.decode(&quot;UTF-8&quot;) my_data = ast.literal_eval(dict_str)  print(repr(my_data)) &gt;&gt;&gt; {'one': 1, 'two': 2}
+# You can use indent option in json.dumps() to obtain \n symbols:  	import json  	user_dict = {'name': 'dinesh', 'code': 'dr-01'} 	user_encode_data = json.dumps(user_dict, indent=2).encode('utf-8') 	print(user_encode_data)  # Output: 	b'{\n  &quot;name&quot;: &quot;dinesh&quot;,\n  &quot;code&quot;: &quot;dr-01&quot;\n}'

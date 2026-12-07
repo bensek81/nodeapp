@@ -1,0 +1,5 @@
+__code-examples__shell__turn_on_bluetooth_ubuntu_terminal__?
+sudo service bluetooth restart
+rfkill unblock bluetooth 
+sudo rfkill block bluetooth : To stop bluetooh  sudo rfkill unblock bluetooth : To start bluetooh
+rfkill block bluetooth 

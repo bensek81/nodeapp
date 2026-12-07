@@ -1,0 +1,2 @@
+__code-examples__python__find_sum_of_values_in_a_column_that_corresponds_to_unique_vallues_in_another_coulmn_python__?
+group = df.groupby('author')  df2 = group.apply(lambda x: x['subreddit'].unique())  # Alternatively, same thing as a one liner: # df2 = df.groupby('author').apply(lambda x: x['subreddit'].unique()) 

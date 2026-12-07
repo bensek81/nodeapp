@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__how_to_execute_function_without_using_onclick_on_react_code_example__?
+change:
+  <button type="button" onClick={this.myFunction(argument)}> myButton </button>
+  
+to this: 
+  <button type="button" onClick={this.myFunction.bind(this, argument)}> myButton </button>

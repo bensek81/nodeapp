@@ -1,0 +1,5 @@
+__code-examples__javascript__find_an_object_in_an_array_of_objects_javascript__?
+let arr = [     { name:&quot;string 1&quot;, value:&quot;this&quot;, other: &quot;that&quot; },     { name:&quot;string 2&quot;, value:&quot;this&quot;, other: &quot;that&quot; } ];  let obj = arr.find(o =&gt; o.name === 'string 1');  console.log(obj);
+const inventory = [   {name: 'apples', quantity: 2},   {name: 'cherries', quantity: 8}   {name: 'bananas', quantity: 0},   {name: 'cherries', quantity: 5}   {name: 'cherries', quantity: 15}    ];  const result = inventory.find( ({ name }) =&gt; name === 'cherries' );  console.log(result) // { name: 'cherries', quantity: 5 }
+const inventory = [   {name: 'apples', quantity: 2},   {name: 'bananas', quantity: 0},   {name: 'cherries', quantity: 5} ];  function isCherries(fruit) {   return fruit.name === 'cherries' &amp;&amp; fruit.name === 'bananas'; }  console.log(inventory.find(isCherries)); // { name: 'cherries', quantity: 5 }
+function getByValue2(arr, value) {    var result  = arr.filter(function(o){return o.b == value;} );    return result? result[0] : null; // or undefined  } 

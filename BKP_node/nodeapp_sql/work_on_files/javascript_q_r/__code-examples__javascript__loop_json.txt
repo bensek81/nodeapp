@@ -1,0 +1,3 @@
+__code-examples__javascript__loop_json__?
+const p = {     &quot;p1&quot;: &quot;value1&quot;,     &quot;p2&quot;: &quot;value2&quot;,     &quot;p3&quot;: &quot;value3&quot; };  for (let [key, value] of Object.entries(p)) {   console.log(`${key}: ${value}`); } 
+var p = {     0: &quot;value1&quot;,     &quot;b&quot;: &quot;value2&quot;,     key: &quot;value3&quot; };  for (var key of Object.keys(p)) {     console.log(key + &quot; -&gt; &quot; + p[key]) }

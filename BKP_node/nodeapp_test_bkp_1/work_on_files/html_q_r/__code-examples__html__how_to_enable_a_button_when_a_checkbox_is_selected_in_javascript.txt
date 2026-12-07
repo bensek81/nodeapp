@@ -1,0 +1,2 @@
+__code-examples__html__how_to_enable_a_button_when_a_checkbox_is_selected_in_javascript__?
+ &lt;input onclick=&quot;alert('thank you for agreeing to the terms and conditions')&quot; type=&quot;submit&quot; name=&quot;sendNewSms&quot; class=&quot;inputButton&quot; id=&quot;sendNewSms&quot; value=&quot; i agree to the terms and conditions &quot; /&gt;  &lt;input type=&quot;checkbox&quot;  onchange=&quot;document.getElementById('sendNewSms').disabled = !this.checked;&quot; /&gt;

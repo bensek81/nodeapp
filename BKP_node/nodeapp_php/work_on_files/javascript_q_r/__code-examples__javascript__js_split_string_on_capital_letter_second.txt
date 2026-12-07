@@ -1,0 +1,2 @@
+__code-examples__javascript__js_split_string_on_capital_letter_second__?
+'ThisIsTheStringToSplit'.split(/(?=[A-Z])/); // positive lookahead to keep the capital letters 

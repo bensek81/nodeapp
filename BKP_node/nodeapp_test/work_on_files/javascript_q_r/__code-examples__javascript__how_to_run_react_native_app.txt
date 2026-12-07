@@ -1,0 +1,7 @@
+__code-examples__javascript__how_to_run_react_native_app__?
+react-native run-android  react-native run-ios
+npm install -g expo-cli 
+npm install -g react-native-cli  //cd to the file where your react native projects will be  react-native init albums  // Run instructions for  IOS/Android cd projects/albums   npx react-native run-ios npx react-native run-android 
+$ npx react-native init firstapp 
+react-native start
+// For iOS 	    //Case 1: Run on Simulator    npx react-native run-ios    //Case 2: Choose Scheme   npx react-native run-ios --scheme &lt;Scheme Name&gt;       // Run on a different simulator, e.g. iPhone SE:    react-native run-ios --simulator &quot;iPhone SE&quot;    // Pass a non-standard location of iOS directory:    react-native run-ios --project-path &quot;./app/ios&quot;    // Run on a connected device, e.g. Max's iPhone:    react-native run-ios --device &quot;Max's iPhone&quot;     //For Android  //Case 1: Run on Simulator npx react-native run-android   //Case 2: Choose varient npx react-native run-android --varient &lt;varient name&gt;  

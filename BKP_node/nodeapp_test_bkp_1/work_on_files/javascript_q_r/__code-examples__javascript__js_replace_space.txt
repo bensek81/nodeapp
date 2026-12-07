@@ -1,0 +1,4 @@
+__code-examples__javascript__js_replace_space__?
+var string = &quot;my name&quot;; string = string.replace(/ /g,&quot;_&quot;); //returns my_name
+// replaces space with '_' str = str.replace(/ /g, &quot;_&quot;); // or str = str.split(' ').join('_');
+string = string.replace(/\s\s+/g, ' '); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__express_serve_home_page__?
+app.use('/', express.static('public', { index: 'index.html' }));

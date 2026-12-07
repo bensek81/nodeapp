@@ -1,0 +1,4 @@
+__code-examples__shell__pycharm_ubuntu_download__?
+sudo snap install pycharm-community --classic
+cd ~/Downloads Now extract the tar gz file using the tar command in this way:  tar -xzf pycharm-community-2020.1.1.tar.gz Now enter the extracted PyCharm folder:  cd pycharm-community-2020.1.1 Go to its bin folder:  cd bin You&rsquo;ll find a shell script here. Make sure that you have execute permission:  chmod u+x pycharm.sh Now run this shell script:  sh pycharm.sh
+sudo dnf install snapd

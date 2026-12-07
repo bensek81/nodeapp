@@ -1,0 +1,2 @@
+__code-examples__php__array_last_in_laravel_8__?
+use Illuminate\Support\Arr;  $array = [100, 200, 300, 110];  $last = Arr::last($array, function ($value, $key) {     return $value &gt;= 150; });  // 300

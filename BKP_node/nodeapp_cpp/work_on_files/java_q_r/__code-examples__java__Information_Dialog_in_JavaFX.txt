@@ -1,0 +1,2 @@
+__code-examples__java__Information_Dialog_in_JavaFX__?
+Alert alert = new Alert(AlertType.INFORMATION); alert.setTitle(&quot;Information Dialog&quot;); alert.setHeaderText(null); alert.setContentText(&quot;I have a great message for you!&quot;);  alert.showAndWait(); 

@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_nbsp_from_string__?
+$string = htmlentities($content, null, 'utf-8'); $content = str_replace(&quot;&nbsp;&quot;, &quot;&quot;, $string); $content = html_entity_decode($content); 

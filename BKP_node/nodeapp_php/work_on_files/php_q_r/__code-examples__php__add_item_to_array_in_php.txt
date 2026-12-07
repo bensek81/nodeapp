@@ -1,0 +1,5 @@
+__code-examples__php__add_item_to_array_in_php__?
+$myArr = [1, 2, 3, 4];  array_push($myArr, 5, 8); print_r($myArr); // [1, 2, 3, 4, 5, 8]  $myArr[] = -1; print_r($myArr); // [1, 2, 3, 4, 5, 8, -1]
+array_push($cart, 13); 
+&lt;?php  $a=array(&quot;red&quot;,&quot;green&quot;);  array_push($a,&quot;blue&quot;,&quot;yellow&quot;);  print_r($a); ?&gt;
+$cart = array(); $cart[] = 13; $cart[] = 14; // etc  //Above is correct. but below one is for further understanding $cart = array(); for($i=0;$i&lt;=5;$i++){     $cart[] = $i;   } echo &quot;&lt;pre&gt;&quot;; print_r($cart); echo &quot;&lt;/pre&gt;&quot;; 

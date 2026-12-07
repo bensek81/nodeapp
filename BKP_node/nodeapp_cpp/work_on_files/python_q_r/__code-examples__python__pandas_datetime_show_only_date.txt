@@ -1,0 +1,2 @@
+__code-examples__python__pandas_datetime_show_only_date__?
+# Changing object type column to datetime df['date_col'] = pd.to_datetime(df.date_col)  # Creating new column with just the date df['new_date_col'] = df['date_col'].dt.date

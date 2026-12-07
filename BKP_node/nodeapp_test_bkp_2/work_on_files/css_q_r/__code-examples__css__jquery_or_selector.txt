@@ -1,0 +1,5 @@
+__code-examples__css__jquery_or_selector__?
+$( &quot;div, span, p.myClass&quot; ).css( &quot;border&quot;, &quot;3px solid red&quot; );
+/*  If we want to apply same functionality and features to more than one selectors then we use multiple selector option. I think we can say this feature is used like reusability. write a jquery function and just add multiple selectors in which we want same features.   Kindly take a look in below example: */ Html: &lt;div&gt;div&lt;/div&gt; &lt;p class=&quot;myClass&quot;&gt;p class=&quot;myClass&quot;&lt;/p&gt; &lt;p class=&quot;notMyClass&quot;&gt;p class=&quot;notMyClass&quot;&lt;/p&gt; &lt;span&gt;span&lt;/span&gt;  Js: &lt;script&gt; $( &quot;div, span, p.myClass&quot; ).css( &quot;border&quot;, &quot;3px solid red&quot; ); &lt;/script&gt;  /* I Hope it will help you. Namaste */
+$('#selector').selectmenu();
+'.classA, .classB' 

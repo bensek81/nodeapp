@@ -1,0 +1,2 @@
+__code-examples__javascript__get_number_of_creeps_screeps__?
+var count = Object.keys(Game.creeps).reduce(function(p, c, i, a) {return p + (Game.creeps[c].memory.role == &quot;aRole&quot; ? 1 : 0)}, 0) 

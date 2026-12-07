@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__react_useref_in_useeffect__?
+import React, { useEffect, useRef } from 'react';
+
+const fooComponent = props => {
+	const inputBtnRef = useRef(null);
+  	useEffect(() => {
+      //Add the ref action here
+      inputBtnRef.current.focus();
+    });
+  
+  	return (
+      <div>
+        <input
+          type="text"
+          ref={inputBtnRef} 
+		/>
+      </div>
+    );
+}

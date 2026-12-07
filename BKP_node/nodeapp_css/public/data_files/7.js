@@ -1,0 +1,9 @@
+7
+
+Tue Oct 12 2021 11:49:56 GMT+0000 (temps universel coordonné)
+
+ %name scss
+
+/* This CSS will print because %message-shared is extended. */ % message - shared {
+        border: 1 px solid #ccc;padding: 10 px;color: #333; }  // This CSS won't print because %equal-heights is never extended. %equal-heights {   display: flex;   flex-wrap: wrap; }  .message {   @extend %message-shared; }  .success {   @extend %message-shared;   border-color: green; }  .error {   @extend %message-shared;   border-color: red; }  .warning {   @extend %message-shared;   border-color: yellow; }
+

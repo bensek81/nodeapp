@@ -1,0 +1,2 @@
+__code-examples__php__php_get_file_location__?
+# C:\Users\Redacted\Desktop\main.php include __DIR__ . DIRECTORY_SEPARATOR . 'include.php'; echoScriptPath();  # C:\Users\Redacted\Desktop\include.php function echoScriptPath() {     list($scriptPath) = get_included_files();     echo 'The script being executed is ' . $scriptPath; }

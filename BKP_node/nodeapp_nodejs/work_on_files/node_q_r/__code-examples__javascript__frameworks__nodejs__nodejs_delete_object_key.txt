@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_delete_object_key__?
+let person = {
+  firstname: 'John',
+  lastname: 'Doe'
+}
+
+console.log(person.firstname);
+// expected output: "John"
+
+delete person.firstname;
+
+console.log(person.firstname);
+// expected output: undefinedvar obj = {a: 5, b: 3};
+delete obj["a"];
+console.log(obj); // {b: 3}// Example 1
+var key = "Cow";
+delete thisIsObject[key]; 
+
+// Example 2
+delete thisIsObject["Cow"];
+
+// Example 3
+delete thisIsObject.Cow;delete obj.firstname;

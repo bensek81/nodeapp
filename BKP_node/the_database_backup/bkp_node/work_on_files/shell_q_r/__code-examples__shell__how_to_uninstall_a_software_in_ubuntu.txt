@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_uninstall_a_software_in_ubuntu__?
+$ sudo apt-get remove package-name
+sudo apt-get remove &lt;application_name&gt; 
+$ sudo apt-get purge package-name
+sudo apt-get purge --auto-remove package-name
+$ dpkg --list
+remove application icon file from &quot;/usr/share/applications&quot; or &quot;~/.local/share/applications&quot;.

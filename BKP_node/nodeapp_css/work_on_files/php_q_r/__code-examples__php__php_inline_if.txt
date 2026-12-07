@@ -1,0 +1,4 @@
+__code-examples__php__php_inline_if__?
+$result = ($data-&gt;status == 1) ? 'active' : 'disable'
+/* most basic usage */ $var = 5; $var_is_greater_than_two = ($var &gt; 2 ? true : false); // returns true
+&lt;?php if ($requestVars-&gt;_name == '') echo $redText; ?&gt;

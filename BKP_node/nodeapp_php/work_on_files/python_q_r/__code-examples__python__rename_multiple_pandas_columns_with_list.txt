@@ -1,0 +1,2 @@
+__code-examples__python__rename_multiple_pandas_columns_with_list__?
+for j in range(len(df.columns)):     old = df.columns[j]     new = new_columns[j]     df = df.rename(columns = {old:new})

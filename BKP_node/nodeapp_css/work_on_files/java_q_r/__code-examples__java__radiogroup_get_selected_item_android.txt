@@ -1,0 +1,3 @@
+__code-examples__java__radiogroup_get_selected_item_android__?
+  // get selected radio button from radioGroup             int selectedId = radioGroup.getCheckedRadioButtonId();              // find the radiobutton by returned id             radioButton = (RadioButton) findViewById(selectedId);              Toast.makeText(MyAndroidAppActivity.this,                 radioButton.getText(), Toast.LENGTH_SHORT).show(); 
+int radioButtonID = radioButtonGroup.getCheckedRadioButtonId(); View radioButton = radioButtonGroup.findViewById(radioButtonID);

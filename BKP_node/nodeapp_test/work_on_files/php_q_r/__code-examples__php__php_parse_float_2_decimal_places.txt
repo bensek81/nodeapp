@@ -1,0 +1,6 @@
+__code-examples__php__php_parse_float_2_decimal_places__?
+return number_format((float)$number, 2, '.', ''); 
+$num = 5; $num = number_format($num, 2);
+$foo = &quot;105&quot;; echo number_format((float)$foo, 2, '.', '');
+&lt;?php $number=100000; echo number_format($number).'&lt;br&gt;'; echo number_format($number, 2).'&lt;br&gt;'; echo number_format($number, 3).'&lt;br&gt;'; echo number_format($number, 2, ',', '.'); ?&gt;
+100,000 100,000.00 100,000.000 100.000,00 

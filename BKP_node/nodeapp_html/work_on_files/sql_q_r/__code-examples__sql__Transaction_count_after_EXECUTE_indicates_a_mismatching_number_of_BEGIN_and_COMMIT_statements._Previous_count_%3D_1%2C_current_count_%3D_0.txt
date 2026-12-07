@@ -1,0 +1,2 @@
+__code-examples__sql__Transaction_count_after_EXECUTE_indicates_a_mismatching_number_of_BEGIN_and_COMMIT_statements._Previous_count_%3D_1%2C_current_count_%3D_0__?
+The cause of the error is often mismatch of BEGIN and COMMIT as clearly stated by the error. This means using:  Begin Transaction   Begin     -- your query here   End commit  instead of  Begin   Begin     -- your query here   End commit  omitting Transaction after Begin causes this error!

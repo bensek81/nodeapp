@@ -1,0 +1,2 @@
+__code-examples__php__php_validate_date_format_yyyy-mm-dd__?
+$date=&quot;2012-09-12&quot;;  if (preg_match(&quot;/^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[1-2][0-9]|3[0-1])$/&quot;,$date)) {     return true; } else {     return false; }

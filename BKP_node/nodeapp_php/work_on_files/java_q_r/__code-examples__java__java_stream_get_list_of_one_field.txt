@@ -1,0 +1,2 @@
+__code-examples__java__java_stream_get_list_of_one_field__?
+List&lt;String&gt; names =      personList.stream()               .map(Person::getName)               .collect(Collectors.toList()); 

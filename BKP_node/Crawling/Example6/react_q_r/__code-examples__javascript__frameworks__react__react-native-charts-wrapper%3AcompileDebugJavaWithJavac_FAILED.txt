@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react-native-charts-wrapper%3AcompileDebugJavaWithJavac_FAILED__?
+For anyone has the same issue, please refer to this link: facebook/react-native#25292 (comment). I solved my problem by adding this change in android/build.gradle:
+
+subprojects {
+    project.configurations.all {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == 'com.google.android.gms'
+                && details.requested.name.contains('play-services-gcm')) {
+                details.useVersion '16.0.0'
+            }
+        }
+    }
+}

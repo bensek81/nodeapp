@@ -1,0 +1,2 @@
+__code-examples__python__sqlalchemy_query_bilter_by_current_month__?
+from sqlalchemy import extract    session.query(Event).filter(extract('year', Event.date)==2018).filter(extract('month', Event.date)==7).all() 

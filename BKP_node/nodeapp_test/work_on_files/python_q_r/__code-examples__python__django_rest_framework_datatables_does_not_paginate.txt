@@ -1,0 +1,2 @@
+__code-examples__python__django_rest_framework_datatables_does_not_paginate__?
+# filter your queryset here.  # than give it to self.queryset = your filtered queryset  queryset = self.filter_queryset(self.queryset) # this to enable sorting and search capabilities  # this to paginate whats left of filters page = self.paginate_queryset(queryset)  if page is not None:   serializer = self.get_serializer(page, many=True)   return self.get_paginated_response(serializer.data)  serializer = self.get_serializer(queryset, many=True) return Response(serializer.data) # 

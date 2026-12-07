@@ -1,0 +1,5 @@
+__code-examples__shell__heroku_delete_app__?
+git remote rm heroku 
+$ heroku apps:destroy [YOUR-APP-HERE]
+heroku apps:destroy &lt;app_name&gt;
+From The Heroku Webpage Dashboard =&gt; Your App Name =&gt; Resources =&gt; Pencil icon=&gt; Flip the switch =&gt; Confirm

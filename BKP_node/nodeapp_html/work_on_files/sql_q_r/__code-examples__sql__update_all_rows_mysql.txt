@@ -1,0 +1,3 @@
+__code-examples__sql__update_all_rows_mysql__?
+UPDATE tableName SET columnName = yourValue; #to update multiple columns: UPDATE tableName SET column1 = value1, column2 = value2; #and so on
+mysql&gt; UPDATE tableName SET sometotal = sometotal+10 WHERE Id = 4;

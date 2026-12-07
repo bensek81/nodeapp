@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_where_derived_column__?
+#you can use having on derived columns. SELECT a,b,c,(a*b+c) AS d, n FROM table HAVING d &gt; n ORDER by d

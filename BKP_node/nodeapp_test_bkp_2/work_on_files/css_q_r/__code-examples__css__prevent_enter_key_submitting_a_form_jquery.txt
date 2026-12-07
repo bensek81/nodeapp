@@ -1,0 +1,2 @@
+__code-examples__css__prevent_enter_key_submitting_a_form_jquery__?
+$('#formid').on('keyup keypress', function(e) {   var keyCode = e.keyCode || e.which;   if (keyCode === 13) {      e.preventDefault();     return false;   } }); 

@@ -1,0 +1,2 @@
+__code-examples__php__php_get_elapsed_time__?
+// microtime(true) returns the unix timestamp plus milliseconds as a float $starttime = microtime(true); /* do stuff here */ $endtime = microtime(true); $timediff = $endtime - $starttime;

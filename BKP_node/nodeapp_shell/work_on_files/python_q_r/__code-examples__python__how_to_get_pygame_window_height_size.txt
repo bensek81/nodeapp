@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_pygame_window_height_size__?
+import pygame pygame.init()  window = pygame.display.set_mode((500, 500)) x, y = window.get_size()  print(&quot;The width is %s&quot; %x) print(&quot;The height is %s&quot; %y)

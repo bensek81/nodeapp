@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_install_geoquery_in_r__?
+if (!requireNamespace(&quot;BiocManager&quot;, quietly = TRUE))     install.packages(&quot;BiocManager&quot;)  BiocManager::install(&quot;GEOquery&quot;)

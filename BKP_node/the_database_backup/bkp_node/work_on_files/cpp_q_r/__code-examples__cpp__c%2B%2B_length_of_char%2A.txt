@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_length_of_char%2A__?
+#include &lt;iostream&gt; #include &lt;string.h&gt;  using namespace std;  int main() {     char *str = &quot;ABC&quot;;     cout &lt;&lt; strlen(str) &lt;&lt; endl;     return 0; }

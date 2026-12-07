@@ -1,0 +1,2 @@
+__code-examples__cpp__Non-type_template_arguments__?
+// template arguments #include &lt;iostream&gt; using namespace std;  template &lt;class T, int N&gt; T fixed_multiply (T val) {   return val * N; }  int main() {   std::cout &lt;&lt; fixed_multiply&lt;int,2&gt;(10) &lt;&lt; '\n';   std::cout &lt;&lt; fixed_multiply&lt;int,3&gt;(10) &lt;&lt; '\n'; }

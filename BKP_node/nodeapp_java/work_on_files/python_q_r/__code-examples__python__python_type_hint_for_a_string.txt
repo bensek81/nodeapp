@@ -1,0 +1,2 @@
+__code-examples__python__python_type_hint_for_a_string__?
+# Use &quot;: str&quot; after an argument name # Use &quot; -&gt; str&quot; in the function header before the ending colon def greeting(name: str) -&gt; str:     return 'Hello, ' + name 

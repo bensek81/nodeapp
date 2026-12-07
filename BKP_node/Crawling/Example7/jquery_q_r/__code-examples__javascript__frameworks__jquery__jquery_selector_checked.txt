@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_selector_checked__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__jquery_selector_checked__?
+$("checkbox").is(":checked")__code-examples__javascript__frameworks__jquery__jquery_selector_checked__?
+$("input:checked")__code-examples__javascript__frameworks__jquery__jquery_selector_checked__?
+ $("#general_no").prop( "checked", true);

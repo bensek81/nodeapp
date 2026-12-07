@@ -1,0 +1,2 @@
+__code-examples__python__get_wav_file_in_dir__?
+import glob for filename in glob.glob('*.wav'):     print(filename)

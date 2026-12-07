@@ -1,0 +1,3 @@
+__code-examples__java__how_to_call_intent_in_adapter_class_in_android__?
+  Intent intent = new Intent(activity, CategoryListActivity.class);            // intent.putExtra(RequestParamUtils.FEATURE, true);             activity.startActivity(intent);
+ holder.fab.setOnClickListener(new View.OnClickListener() {             @Override             public void onClick(View v) {                 Intent intent = new Intent(series.getApplicationContext(),VideoActivity.class);                 String url = response.get(position).getUrl();                 Bundle bundle = new Bundle();                 bundle.putString(&quot;key_1&quot;,url);                 intent.putExtras(bundle);                 mContext.startActivity(intent);             }         });

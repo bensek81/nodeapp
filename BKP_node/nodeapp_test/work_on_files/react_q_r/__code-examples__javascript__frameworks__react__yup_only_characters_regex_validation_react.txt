@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__yup_only_characters_regex_validation_react__?
+yup.string()
+   .required("Please enter the required field")
+   .matches(/^[aA-zZ\s]+$/, "Only alphabets are allowed for this field ")

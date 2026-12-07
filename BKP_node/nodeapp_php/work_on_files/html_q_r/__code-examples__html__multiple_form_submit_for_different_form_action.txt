@@ -1,0 +1,2 @@
+__code-examples__html__multiple_form_submit_for_different_form_action__?
+&lt;form method=&quot;POST&quot;&gt; &lt;input type=&quot;submit&quot; formaction=&quot;default_url_when_press_enter&quot; style=&quot;visibility: hidden; display: none;&quot;&gt; &lt;!-- all your inputs --&gt; &lt;input&gt;&lt;input&gt;&lt;input&gt; &lt;!-- all your inputs --&gt; &lt;button formaction=&quot;action1&quot;&gt;Action1&lt;/button&gt; &lt;button formaction=&quot;action2&quot;&gt;Action2&lt;/button&gt; &lt;input type=&quot;submit&quot; value=&quot;Default Action&quot;&gt; &lt;/form&gt;

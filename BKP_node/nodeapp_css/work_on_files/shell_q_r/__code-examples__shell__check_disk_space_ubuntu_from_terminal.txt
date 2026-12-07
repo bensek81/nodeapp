@@ -1,0 +1,4 @@
+__code-examples__shell__check_disk_space_ubuntu_from_terminal__?
+# shows total, available, and used. df / -h
+#report file system disk space usage df -h or sudo du -sh ./* or du -h -s * #check space with  path df / -h or  df -h /  #check space with  type df -Th
+df -t ext4

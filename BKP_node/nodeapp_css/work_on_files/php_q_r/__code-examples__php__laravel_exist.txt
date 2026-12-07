@@ -1,0 +1,6 @@
+__code-examples__php__laravel_exist__?
+$user = User::where('email', '=', Input::get('email'))-&gt;first(); if ($user === null) {    // user doesn't exist }
+if (User::where('email', $request-&gt;email)-&gt;exists()) {    //email exists in user table } 
+if (User::where('email', '=', Input::get('email'))-&gt;exists()) {    // user found }
+if($user-&gt;isEmpty()){     // has no records } 
+$users = User::where('email', '=', $request-&gt;input('email'))-&gt;first(); if ($users === null) {   // User does not exist } else {   // User exits }

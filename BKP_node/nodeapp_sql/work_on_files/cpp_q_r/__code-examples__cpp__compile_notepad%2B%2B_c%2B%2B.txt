@@ -1,0 +1,2 @@
+__code-examples__cpp__compile_notepad%2B%2B_c%2B%2B__?
+npp_save cd &quot;$(CURRENT_DIRECTORY)&quot; g++ &quot;$(FILE_NAME)&quot; -o $(NAME_PART) -march=native -O3 NPP_RUN $(NAME_PART) 

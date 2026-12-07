@@ -1,0 +1,2 @@
+__code-examples__python__Python_program_to_remove_duplicate_characters_of_a_given_string.__?
+&gt;&gt;&gt; foo = 'mppmt' &gt;&gt;&gt; ''.join(sorted(set(foo), key=foo.index)) 'mpt'

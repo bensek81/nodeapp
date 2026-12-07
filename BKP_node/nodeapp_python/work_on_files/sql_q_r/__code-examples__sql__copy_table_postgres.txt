@@ -1,0 +1,4 @@
+__code-examples__sql__copy_table_postgres__?
+create table schema2.the_table (like schema1.the_table including all); insert into schema2.the_table select *  from schema1.the_table;
+CREATE TABLE new_table AS  TABLE existing_table; 
+CREATE TABLE new_table AS  SELECT * FROM     existing_table WHERE     condition;

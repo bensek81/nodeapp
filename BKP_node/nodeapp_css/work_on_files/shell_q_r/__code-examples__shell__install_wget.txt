@@ -1,0 +1,5 @@
+__code-examples__shell__install_wget__?
+sudo yum install wget
+apt-get install wget
+wget link
+#you can perform similar to wget with this command in powershell, accept all certs in test mode  $client = new-object System.Net.WebClient  [System.Net.ServicePointManager]::ServerCertificateValidationCallback = {$true} ;  $client.DownloadString(&quot;https://url-url-here&quot;)

@@ -1,0 +1,2 @@
+__code-examples__java__java_8_find_in_list_by_property__?
+Optional&lt;Person&gt; matchingObject = objects.stream().     filter(p -&gt; p.email().equals(&quot;testemail&quot;)).     findFirst();

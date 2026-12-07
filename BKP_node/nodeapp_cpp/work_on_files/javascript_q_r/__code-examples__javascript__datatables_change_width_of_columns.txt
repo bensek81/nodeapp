@@ -1,0 +1,4 @@
+__code-examples__javascript__datatables_change_width_of_columns__?
+$('#example').dataTable( {   &quot;autoWidth&quot;: false, // might need this   &quot;columns&quot;: [     { &quot;width&quot;: &quot;20%&quot; },     null, // automatically calculates     null  // remaining width   ] } );
+columnDefs: [             { width: 200, targets: 0 }         ],
+table.display {   margin: 0 auto;   width: 100%;   clear: both;   border-collapse: collapse;   table-layout: fixed;         // add this    word-wrap:break-word;        // add this  } 

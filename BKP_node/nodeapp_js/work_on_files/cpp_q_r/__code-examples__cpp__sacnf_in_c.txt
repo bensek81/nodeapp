@@ -1,0 +1,2 @@
+__code-examples__cpp__sacnf_in_c__?
+/* scanf example */ #include &lt;stdio.h&gt;  int main () {   char str [80];   int i;    printf (&quot;Enter your family name: &quot;);   scanf (&quot;%79s&quot;,str);     printf (&quot;Enter your age: &quot;);   scanf (&quot;%d&quot;,&amp;i);   printf (&quot;Mr. %s , %d years old.\n&quot;,str,i);   printf (&quot;Enter a hexadecimal number: &quot;);   scanf (&quot;%x&quot;,&amp;i);   printf (&quot;You have entered %#x (%d).\n&quot;,i,i);      return 0; }

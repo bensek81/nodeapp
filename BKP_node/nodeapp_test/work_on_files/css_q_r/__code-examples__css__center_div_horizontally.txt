@@ -1,0 +1,7 @@
+__code-examples__css__center_div_horizontally__?
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+/* margin auto does the magic, make sure to provide width less than 100% */ .center { 	margin: auto;     width: 400px; }  .center { 	margin: auto;     width: 50%; } 
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }
+.container{	 	margin: 0;     position: absolute;     top: 50%;     left: 50%;     -ms-transform: translate(-50%, -50%);     transform: translate(-50%, -50%);   	width: /* Define the width here; */     height: /* Define the height here; */ }  /*You have to define the width and height! */
+// example 1  div { display: grid; place-items: center; }  // example 3 div{ display:flex; align-items:center; }  // example 3 div { width: 100%; margin: 0 auto; }
+#inner {   width: 50%;   margin: 0 auto; }

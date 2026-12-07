@@ -1,0 +1,6 @@
+__code-examples__shell__git_push_set_upstream__?
+git branch --set-upstream-to &lt;remote-branch&gt;  // example git branch --set-upstream-to origin feature-branch  // show up which remote branch a local branch is tracking git branch -vv  // short version to set upstream with very first push git push -u origin local-branch
+git push --set-upstream origin &lt;branch&gt;
+$ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
+git remote add upstream GIT_DIR
+git remote add upstream git@bitbucket.org:some-gatekeeper-maintainer/some-project.git

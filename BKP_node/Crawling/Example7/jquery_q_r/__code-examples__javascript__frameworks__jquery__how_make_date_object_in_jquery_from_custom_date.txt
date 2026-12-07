@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_make_date_object_in_jquery_from_custom_date__?
+var formattedDate = new Date("yourUnformattedOriginalDate");
+var d = formattedDate.getDate();
+var m =  formattedDate.getMonth();
+m += 1;  // JavaScript months are 0-11
+var y = formattedDate.getFullYear();
+
+$("#txtDate").val(d + "." + m + "." + y);

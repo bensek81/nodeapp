@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__search_nested_array_in_react_javascript__?
+products.find((product) => {
+  return product.items.some((item) => {
+//^^^^^^
+    return item.name === 'milk';
+  });
+});

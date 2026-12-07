@@ -1,0 +1,2 @@
+__code-examples__java__convert_java_date_to_sql_date__?
+public class MainClass {    public static void main(String[] args) {     java.util.Date utilDate = new java.util.Date();     java.sql.Date sqlDate = new java.sql.Date(utilDate.getTime());     System.out.println(&quot;utilDate:&quot; + utilDate);     System.out.println(&quot;sqlDate:&quot; + sqlDate);    }  } 

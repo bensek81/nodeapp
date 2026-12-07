@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__jquery__jquery_ajax_basic_authentication__?
+var username="username_here";
+var password="password_here";
+$.ajax({
+  type: "GET",
+  url: "myapi.php",
+  dataType: 'json',
+  headers: {
+    "Authorization": "Basic " + btoa(username + ":" + password)
+  },
+  success: function (result){
+      console.log(result)
+  }
+});__code-examples__javascript__frameworks__jquery__jquery_ajax_basic_authentication__?
+var username="username_here";
+var password="password_here";
+$.ajax({
+  type: "GET",
+  url: "myapi.php",
+  dataType: 'json',
+  headers: {
+    "Authorization": "Basic " + btoa(username + ":" + password)
+  },
+  success: function (result){
+      console.log(result)
+  }
+});

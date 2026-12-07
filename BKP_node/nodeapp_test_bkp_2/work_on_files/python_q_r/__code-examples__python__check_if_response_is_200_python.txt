@@ -1,0 +1,3 @@
+__code-examples__python__check_if_response_is_200_python__?
+from datetime import datetime my_dates = ['5-Nov-18', '25-Mar-17', '1-Nov-18', '7-Mar-17'] my_dates.sort(key=lambda date: datetime.strptime(date, &quot;%d-%b-%y&quot;)) print(my_dates)
+if resp.status_code == 200:     print ('OK!') else:     print ('Boo!') 

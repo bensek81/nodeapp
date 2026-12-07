@@ -1,0 +1,4 @@
+__code-examples__sql__sql_server%3A_how_to_concatenate_column_data_using_comma__?
+ DECLARE @SQL AS VARCHAR(8000) SELECT @SQL = ISNULL(@SQL+',','') + ColumnName FROM TableName SELECT @SQL
+DECLARE @CarList nvarchar(max); SET @CarList = N''; SELECT @CarList+=CarName+N',' FROM dbo.CARS; SELECT LEFT(@CarList,LEN(@CarList)-1);
+declare @aa varchar (200) set @aa = ''  select @aa =      case when @aa = ''     then CarName     else @aa + coalesce(',' + CarName, '')     end   from Cars  print @aa

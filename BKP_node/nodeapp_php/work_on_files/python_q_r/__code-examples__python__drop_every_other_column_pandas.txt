@@ -1,0 +1,2 @@
+__code-examples__python__drop_every_other_column_pandas__?
+#We would like to drop every other column data = data.loc[:, np.arange(len(data.columns)) %2 == 0]

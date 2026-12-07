@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_convert_a_queryset_into_json_string__?
+# Simply wrap the queryset in a list  data = list(queryset.values())  # Hint: need to use .values() not .all()

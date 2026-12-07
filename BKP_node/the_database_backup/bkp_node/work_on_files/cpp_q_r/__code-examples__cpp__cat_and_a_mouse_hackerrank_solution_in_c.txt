@@ -1,0 +1,2 @@
+__code-examples__cpp__cat_and_a_mouse_hackerrank_solution_in_c__?
+#include&lt;bits/stdc++.h&gt; using namespace std;  int main(){      int q;      cin &gt;&gt; q;     for(int i = 0; i &lt; q; i++){         int a,b,c;         cin &gt;&gt; a &gt;&gt; b &gt;&gt; c;         abs(a-c) &lt; abs(b-c) ? cout &lt;&lt; &quot;Cat A&quot; : abs(b-c) &lt; abs(a-c) ? cout &lt;&lt; &quot;Cat B&quot; : cout &lt;&lt; &quot;Mouse C&quot;;         cout &lt;&lt; endl;     }     return 0; }

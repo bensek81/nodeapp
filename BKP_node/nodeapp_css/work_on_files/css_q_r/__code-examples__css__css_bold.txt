@@ -1,0 +1,7 @@
+__code-examples__css__css_bold__?
+.text { 	font-weight: bold; }
+/* Keyword values */ font-weight: normal; font-weight: bold;  /* Keyword values relative to the parent */ font-weight: lighter; font-weight: bolder;  /* Numeric keyword values */ font-weight: 100; font-weight: 200; font-weight: 300; font-weight: 400;// normal font-weight: 500; font-weight: 600; font-weight: 700;// bold font-weight: 800; font-weight: 900;  /* Global values */ font-weight: inherit; font-weight: initial; font-weight: revert; font-weight: unset; 
+p.normal {   font-weight: normal; }  p.thick {   font-weight: bold; }  p.thicker {   font-weight: 900; }
+/* Valeurs avec un mot-cl&eacute; */ font-weight: normal; font-weight: bold;  /* Valeurs relatives &agrave; l'&eacute;l&eacute;ment parent */ font-weight: lighter; font-weight: bolder;  /* Valeurs num&eacute;riques */ font-weight: 1; font-weight: 100; font-weight: 100.6; font-weight: 123; font-weight: 200; font-weight: 300; font-weight: 321; font-weight: 400; font-weight: 500; font-weight: 600; font-weight: 700; font-weight: 800; font-weight: 900; font-weight: 1000;  /* Valeurs globales */ font-weight: inherit; font-weight: initial; font-weight: unset; 
+/* Keyword values */ font-weight: bold;  /* Keyword values relative to the parent */ font-weight: bolder;  /* Numeric keyword values */ font-weight: 700; // bold font-weight: 800; font-weight: 900;
+&lt;p style=&quot;font-weight:bold&quot;&gt;Hey there&lt;/p&gt;

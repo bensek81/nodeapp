@@ -1,0 +1,6 @@
+__code-examples__css__add_css_to_page__?
+&lt;link rel=&ldquo;stylesheet&rdquo; type=&ldquo;text/css&rdquo; href=&ldquo;index.css&rdquo; /&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt;    &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt;  &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;This is a heading&lt;/h1&gt; &lt;p&gt;This is a paragraph.&lt;/p&gt;  &lt;/body&gt; &lt;/html&gt; 
+&lt;link rel=&quot;stylesheet&quot; href=&quot;hi.css&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;mystyle.css&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;stylesheet.css&quot;&gt; &lt;div class=&quot;mydiv&quot;&gt;&lt;/div&gt; &lt;style&gt; .mydiv { background-color: /*Color*/; color: /*Another color*/; } &lt;/style&gt;

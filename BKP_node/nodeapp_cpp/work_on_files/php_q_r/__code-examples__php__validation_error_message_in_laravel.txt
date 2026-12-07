@@ -1,0 +1,7 @@
+__code-examples__php__validation_error_message_in_laravel__?
+$errors = $validator-&gt;errors()-&gt;getMessages();
+ @if ($errors-&gt;any())      @foreach ($errors-&gt;all() as $error)          &lt;div&gt;{{$error}}&lt;/div&gt;      @endforeach  @endif 
+/**  * Store a new blog post.  *  * @param  Request  $request  * @return Response  */  public function store(Request $request) {     $validatedData = $request-&gt;validate([         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]);      // The blog post is valid... }
+$rules = [         'name' =&gt; 'required',         'email' =&gt; 'required|email',         'message' =&gt; 'required|max:250',     ];      $customMessages = [         'required' =&gt; 'The :attribute field is required.'     ];      $this-&gt;validate($request, $rules, $customMessages);
+ @if ($errors-&gt;any())     &lt;div class=&quot;alert alert-danger&quot;&gt;         &lt;ul&gt;             @foreach ($errors-&gt;all() as $error)                 &lt;li&gt;{{ $error }}&lt;/li&gt;             @endforeach         &lt;/ul&gt;     &lt;/div&gt; @endif 
+$rules = [         'name' =&gt; 'required',         'email' =&gt; 'required|email',         'message' =&gt; 'required|max:250',     ];      $customMessages = [         'required' =&gt; 'The :attribute field is required.'     ];      $this-&gt;validate($request, $rules, $customMessages); 

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_query_builder_get_last_insert_id__?
+$id = DB::table('users')-&gt;insertGetId(     ['email' =&gt; 'john@example.com', 'votes' =&gt; 0] );
+$id = DB::table('users')    -&gt;insertGetId(  	  ['name' =&gt; 'Akash Savani', 'email'=&gt;'akash@gmail.com']  );
+Laravel get last id

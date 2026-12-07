@@ -1,0 +1,4 @@
+__code-examples__css__css_two_classes_together__?
+//HTML Code &lt;div class = 'firstClass secondClass'&gt;&lt;/div&gt;  //CSS Code .firstClass.secondClass {    }
+.objectOne, .objectTwo { /* We will now both be changed */ 	margin: 0 auto;  }
+.foo.bar {     /* Styles for element(s) with foo AND bar classes */ }

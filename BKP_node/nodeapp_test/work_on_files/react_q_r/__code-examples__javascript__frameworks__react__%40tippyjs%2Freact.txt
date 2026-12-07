@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__%40tippyjs%2Freact__?
+import React from 'react';
+import Tippy from '@tippyjs/react';
+import 'tippy.js/dist/tippy.css'; // optional
+
+const StringContent = () => (
+  <Tippy content="Hello">
+    <button>My button</button>
+  </Tippy>
+);
+export default StringContent

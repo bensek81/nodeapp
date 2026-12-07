@@ -1,0 +1,2 @@
+__code-examples__sql__android_sqlite_add_column_if_not_exists__?
+Cursor cursor = database.rawQuery(&quot;SELECT * FROM MY_TABLE&quot;, null); // grab cursor for all data int deleteStateColumnIndex = cursor.getColumnIndex(&quot;MISSING_COLUMN&quot;);  // see if the column is there if (deleteStateColumnIndex &lt; 0) {      // missing_column not there - add it     database.execSQL(&quot;ALTER TABLE MY_TABLE ADD COLUMN MISSING_COLUMN int null;&quot;); }

@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_append_one_vector_to_another_c%2B%2B__?
+vector&lt;int&gt; a; vector&lt;int&gt; b; // Appending the integers of b to the end of a  a.insert(a.end(), b.begin(), b.end());

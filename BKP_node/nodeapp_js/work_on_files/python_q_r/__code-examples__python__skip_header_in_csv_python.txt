@@ -1,0 +1,2 @@
+__code-examples__python__skip_header_in_csv_python__?
+  with open(filename) as newfile:     rows = csv.reader(newfile)     next(rows,None)     for row in rows:       print(row)

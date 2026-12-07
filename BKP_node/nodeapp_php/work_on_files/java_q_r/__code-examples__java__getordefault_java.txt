@@ -1,0 +1,2 @@
+__code-examples__java__getordefault_java__?
+    Map&lt;String, String&gt; map = new HashMap&lt;&gt;();      map.put(&quot;1&quot;, &quot;Foo&quot;);     //search for the entry with key==1, since present, returns foo     System.out.println(map.getOrDefault(&quot;1&quot;, &quot;dumnba&quot;));     //search for the entry with key==2, since not present, returns dumnba     System.out.println(map.getOrDefault(&quot;2&quot;, &quot;dumnba&quot;));

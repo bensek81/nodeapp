@@ -1,0 +1,2 @@
+__code-examples__javascript__unsafe_value_used_in_a_resource_URL_context__?
+  transform(url) {     return this.sanitizer.bypassSecurityTrustResourceUrl(url);   }

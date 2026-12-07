@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_does_key_exist__?
+var person={&quot;name&quot;:&quot;Billy&quot;,&quot;age&quot;:20}  person.hasOwnProperty(&quot;name&quot;); // true  person.hasOwnProperty(&quot;sex&quot;); // false
+if (obj.hasOwnProperty(&quot;key1&quot;)) {   ... }
+var obj = { key: undefined }; obj[&quot;key&quot;] !== undefined // false, but the key exists!

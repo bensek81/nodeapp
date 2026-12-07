@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_switch_case_statement__?
+switch (n) {     case 1: // code to be executed if n = 1;         break;     case 2: // code to be executed if n = 2;         break;     default: // code to be executed if n doesn't match any cases }
+switch(expression) {    case constant-expression  :       statement(s);       break; //optional    case constant-expression  :       statement(s);       break; //optional       // you can have any number of case statements.    default : //Optional       statement(s); } 

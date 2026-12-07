@@ -1,0 +1,3 @@
+__code-examples__css__mat-select-panel-wrap_change_position__?
+.myPanelClass{     margin-top: 30px !important;  } 
+&lt;mat-select placeholder=&quot;Language&quot; disableOptionCentering panelClass=&quot;myPanelClass&quot;&gt;     &lt;mat-option *ngFor=&quot;let locale of locales&quot; [value]=&quot;locale&quot;&gt;         {{locale}}     &lt;/mat-option&gt; &lt;/mat-select&gt; 

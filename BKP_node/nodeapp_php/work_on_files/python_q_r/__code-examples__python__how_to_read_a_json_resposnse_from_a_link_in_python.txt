@@ -1,0 +1,3 @@
+__code-examples__python__how_to_read_a_json_resposnse_from_a_link_in_python__?
+import urllib, json  url = &quot;put url here&quot; response = urllib.request.urlopen(url) data = json.loads(response.read()) print (data)
+import requests r = requests.get('url') print r.json()

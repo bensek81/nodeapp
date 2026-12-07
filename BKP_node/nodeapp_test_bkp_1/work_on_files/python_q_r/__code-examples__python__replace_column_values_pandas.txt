@@ -1,0 +1,6 @@
+__code-examples__python__replace_column_values_pandas__?
+df['column'] = df['column'].str.replace(',','-') df 
+# this will replace &quot;Boston Celtics&quot; with &quot;Omega Warrior&quot; df.replace(to_replace =&quot;Boston Celtics&quot;, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;value =&quot;Omega Warrior&quot;) 
+ df['coloum'] = df['coloum'].replace(['value_1','valu_2'],'new_value')
+df.loc[df['column'] == 'column_value', 'column'] = 'new_column_value'
+df[&quot;column1&quot;].replace({&quot;a&quot;: &quot;x&quot;, &quot;b&quot;: &quot;y&quot;}, inplace=True)

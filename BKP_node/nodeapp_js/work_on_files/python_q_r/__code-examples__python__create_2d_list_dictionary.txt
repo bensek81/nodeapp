@@ -1,0 +1,2 @@
+__code-examples__python__create_2d_list_dictionary__?
+d = {} for elem in l:     if elem[1] in d:         d[elem[1]].append(elem[0])     else:         d[elem[1]] = [elem[0]] 

@@ -1,0 +1,5 @@
+__code-examples__java__size_list_java__?
+        Collection&lt;Object&gt; list = new ArrayList&lt;&gt;();         list.size();                  // All collections use size()         // array use array. length  
+ArrayList&lt;String&gt; listOfBanks = new ArrayList&lt;&gt;();  int size = listOfBanks.size();  System.out.println(&quot;size of array list after creating: &quot; + size);
+Before operation: [1, 2, 3, 4, 5] Size of list = 5   
+a.size() where a is list

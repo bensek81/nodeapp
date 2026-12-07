@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_hide_cursor__?
+void set_cursor(bool visible){     CONSOLE_CURSOR_INFO info;     info.dwSize = 100;     info.bVisible = visible;     SetConsoleCursorInfo(GetStdHandle(STD_OUTPUT_HANDLE), &amp;info); }

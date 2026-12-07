@@ -1,0 +1,2 @@
+__code-examples__sql__sparql_list_all_graphs__?
+SELECT ?g  WHERE {   GRAPH ?g { } }

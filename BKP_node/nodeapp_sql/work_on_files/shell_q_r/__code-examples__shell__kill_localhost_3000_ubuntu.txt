@@ -1,0 +1,5 @@
+__code-examples__shell__kill_localhost_3000_ubuntu__?
+sudo kill -9 $(sudo lsof -t -i:3000) 
+sudo kill -9 `sudo lsof -t -i:3002`
+sudo kill -9 `sudo lsof -t -i:{PORT_NUMBER}`
+sudo kill -9 $(sudo lsof -t -i:9001) 

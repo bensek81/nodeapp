@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_open_a_new_tab_in_react__?
+&lt;td onClick={()=&gt; window.open(&quot;someLink&quot;, &quot;_blank&quot;)}&gt;text&lt;/td&gt;
+//More Secure Solution. For JS only.  const openInNewTab = (url) =&gt; {   const newWindow = window.open(url, '_blank', 'noopener,noreferrer')   if (newWindow) newWindow.opener = null }  //Then add to your onClick onClick={() =&gt; openInNewTab('https://stackoverflow.com')}
+&lt;td onClick={()=&gt; window.open(&quot;someLink&quot;, &quot;_blank&quot;)}&gt;text&lt;/td&gt; 

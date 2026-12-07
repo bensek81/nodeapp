@@ -1,0 +1,2 @@
+__code-examples__cpp__3_conditions_for_a_while_loop_c%2B%2B__?
+// for each iteration, test three conditions      while (small &lt; large &amp;&amp; large &gt; 0 &amp;&amp; small &lt; MAXSMALL)      {          std::cout &lt;&lt; &quot;.&quot;;          small++;          large-=2;      }

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_how_to_get_a_random_element_from_an_array__?
+var items = ['Yes', 'No', 'Maybe']; var item = items[Math.floor(Math.random() * items.length)];

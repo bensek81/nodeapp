@@ -1,0 +1,2 @@
+__code-examples__shell__Error_initializing_network_controller%3A_Error_creating_default_%22bridge%22_network%3A_Failed_to_program_NAT_chain%3A_ZONE_CONFLICT%3A_%27docker0%27_already_bound_to_a_zone__?
+sudo firewall-cmd --zone=trusted --remove-interface=docker0 sudo firewall-cmd --zone=trusted --remove-interface=docker0 --permanent

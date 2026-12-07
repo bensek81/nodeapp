@@ -1,0 +1,2 @@
+__code-examples__php__explode_in_laravel_blade__?
+ @if ($data-&gt;facings != &quot;&quot;)   @foreach(explode(',', $data-&gt;facings) as $info)      &lt;option&gt;{{$info}}&lt;/option&gt;   @endforeach @endif //@sujay

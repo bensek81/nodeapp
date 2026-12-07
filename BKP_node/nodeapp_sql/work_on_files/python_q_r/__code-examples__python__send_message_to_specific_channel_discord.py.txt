@@ -1,0 +1,4 @@
+__code-examples__python__send_message_to_specific_channel_discord.py__?
+channel = client.get_channel(12324234183172) await channel.send('hello') 
+&quot;&quot;&quot;SEND MESSAGE IN SPECIFIC CHANNEL&quot;&quot;&quot; @client.command() async def announce(ctx, channel: discord.TextChannel): 		await channel.send(&quot;My text&quot;)
+channel = client.get_channel(12324234183172) #channel id here await channel.send('hello') 

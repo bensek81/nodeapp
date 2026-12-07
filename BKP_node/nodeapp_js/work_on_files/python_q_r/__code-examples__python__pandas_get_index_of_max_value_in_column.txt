@@ -1,0 +1,4 @@
+__code-examples__python__pandas_get_index_of_max_value_in_column__?
+#use this to get the index of the max value of a column max_index = column.idxmax()
+max_value_column = df[&quot;column_name&quot;].max()
+max_value = column.max()

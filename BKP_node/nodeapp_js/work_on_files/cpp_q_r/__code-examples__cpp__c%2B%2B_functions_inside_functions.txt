@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_functions_inside_functions__?
+int main() {     // This declares a lambda, which can be called just like a function     auto print_message = [](std::string message)      {          std::cout &lt;&lt; message &lt;&lt; &quot;\n&quot;;      };      // Prints &quot;Hello!&quot; 10 times     for(int i = 0; i &lt; 10; i++) {         print_message(&quot;Hello!&quot;);      } } 

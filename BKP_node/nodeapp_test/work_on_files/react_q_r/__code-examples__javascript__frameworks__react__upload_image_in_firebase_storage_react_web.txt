@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__upload_image_in_firebase_storage_react_web__?
+const uploadTask = storage.ref(`/images/${imageAsFile.name}`).put(imageAsFile)

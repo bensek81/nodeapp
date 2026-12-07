@@ -1,0 +1,7 @@
+__code-examples__javascript__js_wait__?
+//code before the pause setTimeout(function(){     //do what you need here }, 2000); 
+  setTimeout(function(){      console.log(&quot;Ready&quot;) }, 1000);
+function sleep(milliseconds) {   const date = Date.now();   let currentDate = null;   do {     currentDate = Date.now();   } while (currentDate - date &lt; milliseconds); }  console.log(&quot;Hello&quot;); sleep(2000); console.log(&quot;World!&quot;);
+//code before the pause setTimeout(function(){     //do what you need here }, 2000);
+function sleep(milliseconds) {   const start = Date.now();   while (Date.now() - start &lt; milliseconds); }  console.log(&quot;Hello&quot;); sleep(2000); console.log(&quot;World!&quot;); 
+setTimeout(function () {         // ...     }, 10000);  // or  .then(() =&gt; {   // ...   ({ timeout: 10000 });       });

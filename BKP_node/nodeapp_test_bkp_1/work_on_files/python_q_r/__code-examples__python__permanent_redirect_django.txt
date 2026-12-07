@@ -1,0 +1,2 @@
+__code-examples__python__permanent_redirect_django__?
+from django.shortcuts import redirect  def my_view(request):     # some code here     return redirect('/some/url/', permanent=True)

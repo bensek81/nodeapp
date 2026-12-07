@@ -1,0 +1,2 @@
+__code-examples__python__python_pil_get_pixel__?
+im = Image.open('image.gif') rgb_im = im.convert('RGB') r, g, b = rgb_im.getpixel((1, 1))  print(r, g, b) &gt;&gt;&gt; (65, 100, 137)

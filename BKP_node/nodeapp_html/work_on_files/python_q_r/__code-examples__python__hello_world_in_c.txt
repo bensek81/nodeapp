@@ -1,0 +1,7 @@
+__code-examples__python__hello_world_in_c__?
+#include &lt;stdio.h&gt; int main() { 	printf(&quot;Hello World&quot;);     return 0;  }
+print(&quot;Hello World&quot;)
+#include &lt;stdio.h&gt;  int main(void) { 	printf(&quot;Hello, World!!!&quot;);  }
+#include &lt;stdio.h&gt; int main(){   printf(&quot;hello world&quot;);   return 0; }
+/*Printing Hello World in C Programming*/ #include &lt;stdio.h&gt; int main(){ //C unlike other languages must have atleast one function, the main function.  	printf(&quot;Hello World&quot;); //printf is defined in stdio.h, displays the output on the screen     return 0;      }
+#include &lt;stdio.h&gt; #include &lt;stdint.h&gt;  void  main(){     uint64_t dx = 0x357620655410;     while(dx) putchar(0x726F6C6564574820 &gt;&gt; (((dx&gt;&gt;=4) &amp; 0377 ) &lt;&lt; 3 ));     return ; } 

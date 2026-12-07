@@ -1,0 +1,2 @@
+__code-examples__php__deactivate_auto_update_wordpress_plugins__?
+add_filter( 'plugins_auto_update_enabled', '__return_false' );

@@ -1,0 +1,2 @@
+__code-examples__python__get_page_source_code_selenium_python__?
+from selenium import webdriver import time  options = webdriver.ChromeOptions() options.add_argument('--ignore-certificate-errors') options.add_argument(&quot;--test-type&quot;) options.binary_location = &quot;/usr/bin/chromium&quot; driver = webdriver.Chrome(chrome_options=options) driver.get('https://python.org')  html = driver.page_source print(html)

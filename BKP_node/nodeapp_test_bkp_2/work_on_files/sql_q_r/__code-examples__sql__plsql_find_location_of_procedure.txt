@@ -1,0 +1,2 @@
+__code-examples__sql__plsql_find_location_of_procedure__?
+SELECT *  FROM SYS.DBA_DEPENDENCIES  WHERE  REFERENCED_NAME = '&lt;NAME_OF_PKG_OR_PROC_FUNC&gt;' AND  REFERENCED_TYPE IN ('PACKAGE', 'PROCEDURE', 'FUNCTION'); 

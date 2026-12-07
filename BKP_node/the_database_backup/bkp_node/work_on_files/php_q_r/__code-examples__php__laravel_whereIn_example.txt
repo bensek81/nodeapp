@@ -1,0 +1,3 @@
+__code-examples__php__laravel_whereIn_example__?
+ DB::table('user')-&gt;whereIn('id', [100,200])-&gt;get();
+public function index() { &nbsp;&nbsp;&nbsp;&nbsp;$data= User::whereIn('name', ['john','dam','smith'])-&gt;get(); &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;dd($data);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  } 

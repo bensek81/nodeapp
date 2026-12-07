@@ -1,0 +1,2 @@
+__code-examples__python__python_parallel_list_comprehension__?
+# Use zip() to generate an single iterable from 2 lists:  zip([1, 2, 3], [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]) &gt;&gt; [(1, &quot;a&quot;), (2, &quot;b&quot;), (3, &quot;c&quot;)]  example:  xs = [some list] ys = [some other list] func(x,y): return some value  [func(x, y) for x, y in zip(xs, ys)]  will iterate over both lists simultaneously, running func() over each pair of values 

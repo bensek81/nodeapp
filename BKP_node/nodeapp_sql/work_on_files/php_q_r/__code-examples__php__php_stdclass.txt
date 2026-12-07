@@ -1,0 +1,4 @@
+__code-examples__php__php_stdclass__?
+//create a person object in PHP  $person=new stdClass();  $person-&gt;firstName=&quot;Chuck&quot;;  $person-&gt;lastName=&quot;Bartowski&quot;;  $person-&gt;age=27;    print_r($person);    
+   $object = new stdClass();    $object-&gt;property = 'Here we go';     var_dump($object);    /*    outputs:     object(stdClass)#2 (1) {       [&quot;property&quot;]=&gt;       string(10) &quot;Here we go&quot;     }    */
+new stdClass()

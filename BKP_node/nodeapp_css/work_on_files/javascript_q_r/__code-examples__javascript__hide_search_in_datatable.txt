@@ -1,0 +1,2 @@
+__code-examples__javascript__hide_search_in_datatable__?
+Three ways of doing are:  For DataTables &gt;=1.10, use: 	$('table').dataTable({searching: false, paging: false, info: false});  For DataTables &lt;1.10, use: 	$('table').dataTable({bFilter: false, bInfo: false});  or using pure CSS: 	.dataTables_filter, .dataTables_info { display: none; }

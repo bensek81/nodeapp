@@ -1,0 +1,4 @@
+__code-examples__php__disable_admin_bar_wordpress__?
+add_action('after_setup_theme', 'remove_admin_bar'); &nbsp; function remove_admin_bar() { if (!current_user_can('administrator') &amp;&amp; !is_admin()) { &nbsp;&nbsp;show_admin_bar(false); } } 
+/* Disable WordPress Admin Bar for all users */ add_filter( 'show_admin_bar', '__return_false' );
+/* Disable WordPress Admin Bar for all users */ add_filter( 'show_admin_bar', '__return_false' ); 

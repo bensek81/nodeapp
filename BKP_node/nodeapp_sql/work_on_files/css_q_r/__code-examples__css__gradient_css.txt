@@ -1,0 +1,7 @@
+__code-examples__css__gradient_css__?
+body{   /*Radial Gradient*/   background-image: radial-gradient(#EA52F8 5.66%, #0066FF 94.35%);   /*Linear Gradient*/   background-image: linear-gradient(45.34deg, #EA52F8 5.66%, #0066FF 94.35%); }
+/* A gradient going from the top to bottom    starting red and finishing orange */  .class {     background: linear-gradient(to bottom, #f32b60, #ff8f1f); }
+/* A gradient tilted 100 degrees,    starting gray and finishing black */  .class {     background: linear-gradient(100deg, rgba(63, 63, 63, 0.8) 0%, rgba(255, 255, 255, 0) 25%); }  /* A gradient going from the bottom to top    starting red and finishing orange */  .class {     background: linear-gradient(to top, #f32b60, #ff8f1f); } 
+#show_bg_2 {   background-image:   /*two color gradient over an image*/ linear-gradient(to bottom, rgba(245, 246, 252, 0.52),  rgba(117, 19, 93, 0.73)),url('images/background.jpg');   width: 80%; height: 400px; background-size: cover; }
+#grad {   background-image: linear-gradient(to right, #f1b1b1 , #82e6e8);  }
+background: repeating-linear-gradient(to right top, rgb(0, 102, 255), rgb(0, 204, 255));

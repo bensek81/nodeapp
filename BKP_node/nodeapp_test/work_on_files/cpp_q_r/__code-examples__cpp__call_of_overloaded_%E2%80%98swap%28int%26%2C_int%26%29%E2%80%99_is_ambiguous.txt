@@ -1,0 +1,2 @@
+__code-examples__cpp__call_of_overloaded_%E2%80%98swap%28int%26%2C_int%26%29%E2%80%99_is_ambiguous__?
+Your swap conflicts with std::swap. Remove using namespace std;  above and correct the rest code from std namespace.

@@ -1,0 +1,2 @@
+__code-examples__shell__bash_split_file_into_multiple_files__?
+# Basic syntax: split --lines=1000 --numeric-suffixes --suffix-length=2 input_file output_file_prefix # Where: #	- --lines=# is the number of lines to include per split file #	- --numeric-suffixes tells split to use numbers on the output filenames #	- --suffix-length=# tells split to use a numeric length of #,  #		E.g. 2 = 00, 01, 02... #	- output_file_prefix is the first part of the filename for every  #		output file

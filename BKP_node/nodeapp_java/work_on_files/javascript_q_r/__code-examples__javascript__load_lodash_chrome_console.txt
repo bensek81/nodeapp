@@ -1,0 +1,2 @@
+__code-examples__javascript__load_lodash_chrome_console__?
+fetch('https://cdn.jsdelivr.net/npm/lodash@4.17.4/lodash.min.js')     .then(response =&gt; response.text())     .then(text =&gt; eval(text))

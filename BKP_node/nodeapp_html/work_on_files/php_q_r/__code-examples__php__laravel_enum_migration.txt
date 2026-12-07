@@ -1,0 +1,3 @@
+__code-examples__php__laravel_enum_migration__?
+Add Laravel enmu migration :  ------------------------------ $table-&gt;enum('question_type', ['objective', 'subjective', 'multiple_choice']);  Update Laravel enum migration : --------------------------------- DB::statement(&quot;ALTER TABLE users CHANGE COLUMN permissions permissions ENUM('admin', 'user', 'candidate') NOT NULL DEFAULT 'user'&quot;);
+DB::statement(&quot;ALTER TABLE users CHANGE COLUMN permissions permissions ENUM('admin', 'user', 'candidate') NOT NULL DEFAULT 'user'&quot;); 

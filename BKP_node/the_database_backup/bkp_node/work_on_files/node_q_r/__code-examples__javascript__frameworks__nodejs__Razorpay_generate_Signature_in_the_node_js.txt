@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__Razorpay_generate_Signature_in_the_node_js__?
+const crypto = require("crypto");
+const hmac = crypto.createHmac('sha256', RAZORPAY_KEY_SECRET);
+
+hmac.update(razorpayOrderId + "|" + razorpayPaymentId);
+let generatedSignature = hmac.digest('hex');
+
+let isSignatureValid = generatedSignature == payload.razorpay_signature;

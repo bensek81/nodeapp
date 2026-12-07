@@ -1,0 +1,4 @@
+__code-examples__css__how_to_add_background_image_in_react_css__?
+import React from 'react'; import car from './images/car.png' function App() {   return (     &lt;div  styles={{ backgroundImage:`url(${car})` }}&gt;      &lt;h1&gt;This is red car&lt;/h1&gt;     &lt;/div&gt;   ); }  export default App;
+backgroundImage: `url(${Background})`
+style={{backgroundImage: `url(${pencil})`}}

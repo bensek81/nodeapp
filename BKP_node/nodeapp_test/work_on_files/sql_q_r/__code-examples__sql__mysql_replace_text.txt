@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_replace_text__?
+UPDATE users SET first_name = REPLACE (first_name, 'search', 'replace_with') where id &gt; 0;
+UPDATE     table_name SET     column_name = REPLACE(column_name, 'text to find', 'text to replace with') WHERE     column_name LIKE '%text to find%';
+REPLACE(str, find_string, replace_with) 
+UPDATE products  SET      productDescription = REPLACE(productDescription,         'abuot',         'about');
+UPDATE products SET  productDescription = REPLACE(productDescription,'abuot','about');
+#REPLACE(string, from_string, new_string) SELECT REPLACE(myText, &quot;a&quot;, &quot;b&quot;) as myText FROM tableText;

@@ -1,0 +1,5 @@
+__code-examples__python__change_dataframe_column_type__?
+# You can use &quot;astype&quot; method # suppose you want to correct your &quot;sales&quot; column data type df['sales'] = df['sales'].astype('float64')
+&gt;&gt;&gt; df.astype({'col1': 'int32'}).dtypes col1    int32 col2    int64 dtype: object
+df.astype(int)
+df = pd.read_csv(&quot;weather.tsv&quot;, sep=&quot;\t&quot;,&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dtype={'Day': str,'Wind':int64}) df.dtypes 

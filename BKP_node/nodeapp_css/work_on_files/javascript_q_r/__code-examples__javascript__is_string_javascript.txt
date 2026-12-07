@@ -1,0 +1,7 @@
+__code-examples__javascript__is_string_javascript__?
+function isString(value) { 	return typeof value === 'string' || value instanceof String; }  isString(''); // true isString(1); // false isString({}); // false isString([]); // false isString(new String('teste')) // true 
+if (typeof myVar === 'string'){      //I am indeed a string  }
+if (typeof myVar === 'integer'){     //I am indeed an integer }  if (typeof myVar === 'boolean'){     //I am indeed a boolean }
+var booleanValue = true;  var numericalValue = 354; var stringValue = &quot;This is a String&quot;; var stringObject = new String( &quot;This is a String Object&quot; ); alert(typeof booleanValue) // displays &quot;boolean&quot; alert(typeof numericalValue) // displays &quot;number&quot; alert(typeof stringValue) // displays &quot;string&quot; alert(typeof stringObject) // displays &quot;object&quot; 
+console.log(typeof 93); // Output = &quot;number&quot;  console.log(typeof 'Maximum'); // Output = 'string'  console.log(typeof false); // Output = &quot;boolean&quot;  console.log(typeof anUndeclaredVariable); // Output = &quot;undefined&quot;
+let eventValue = event.target.value;      if (/^\d+$/.test(eventValue)) {       eventValue = parseInt(eventValue, 10);     }  //If value is a string, it converts to integer.   //Otherwise it remains integer.

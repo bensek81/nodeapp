@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_into_outfile_with_headers__?
+SELECT * FROM (     SELECT 'username','email'     UNION ALL     (         SELECT `username`,`email`,`steam_id` FROM `users` WHERE `userna` LIKE '%@temp%'     ) ) resulting_set INTO OUTFILE '/results/result.txt' FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '&quot;' LINES TERMINATED BY '\n';

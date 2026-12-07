@@ -1,0 +1,3 @@
+__code-examples__php__php_set_environment_variable__?
+$value = getenv(&quot;VARNAME&quot;); // returns FALSE if VARNAME does not exist  $env_vars = getenv(); // if no name is specified, an associative array  // with all environment variables is returned
+putenv('NAME=VALUE');  // NAME may contain whitespaces -&gt; putenv('NAME=VALUE')  // is not equivalent to  putenv('NAME = VALUE') 

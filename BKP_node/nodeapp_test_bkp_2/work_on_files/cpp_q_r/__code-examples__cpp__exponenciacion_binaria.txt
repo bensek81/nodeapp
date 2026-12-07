@@ -1,0 +1,2 @@
+__code-examples__cpp__exponenciacion_binaria__?
+#include&lt;bits/stdc++.h&gt; using namespace std; typedef unsigned long long ull; //complexity O(log k) ull po(ull n,ull k){ 	ull x=1; 	while(k){ 		if(k&amp;1) 			x*=n; 		n*=n; 		k&gt;&gt;=1; 	} 	return x; } int main(){ 	ull n,m;     //n^m 	cin&gt;&gt;n&gt;&gt;m; 	cout&lt;&lt;po(n,m); 	return 0; }

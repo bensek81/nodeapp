@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__disable_textbox_jquery__?
+  $("#radiobutt input[type=radio]").each(function(i){
+    $(this).click(function () {
+        if(i==2) { //3rd radiobutton
+            $("#textbox1").attr("disabled", "disabled"); 
+            $("#checkbox1").attr("disabled", "disabled"); 
+        }
+        else {
+            $("#textbox1").removeAttr("disabled"); 
+            $("#checkbox1").removeAttr("disabled"); 
+        }
+      });
+
+  });__code-examples__javascript__frameworks__jquery__disable_textbox_jquery__?
+$("input").prop('disabled', true);
+$("input").prop('disabled', false);

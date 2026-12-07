@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_nth_character_in_string__?
+#include &lt;string&gt; #include &lt;iostream&gt;  int main(){   //index string by using brackets []   std::string string = &quot;Hello, World!&quot;;   //assign variable to string index   char stringindex = string[2];    }

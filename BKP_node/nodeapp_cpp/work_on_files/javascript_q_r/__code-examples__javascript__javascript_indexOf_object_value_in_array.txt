@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_indexOf_object_value_in_array__?
+// Get index of object with specific value in array const needle = 3; // needle const haystack = [{ id: 1 }, { id: 2 }, { id: 3 }]; // haystack const index = haystack.findIndex(item =&gt; item.id === needle);

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__get_api_json_example_nodejs__?
+router.get('/students',function(req,res,next){    Student.find({}).then(function(students){        res.send(students);    }).catch(next);});

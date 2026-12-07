@@ -1,0 +1,2 @@
+__code-examples__shell__find_and_replace_in_all_files_in_directory_centos__?
+grep -rl 'apples' /dir_to_search_under | xargs sed -i 's/apples/oranges/g'

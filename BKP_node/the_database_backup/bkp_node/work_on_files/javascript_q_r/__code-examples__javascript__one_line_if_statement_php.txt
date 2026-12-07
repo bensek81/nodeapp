@@ -1,0 +1,7 @@
+__code-examples__javascript__one_line_if_statement_php__?
+$result = ($data-&gt;status == 1) ? 'active' : 'disable'
+/* most basic usage */ $var = 5; $var_is_greater_than_two = ($var &gt; 2 ? true : false); // returns true
+&lt;?php echo ($requestVars-&gt;_name == '') ? $redText : ''; ?&gt;
+echo ($var1 &gt;= $var2) ? 'this is true' : 'this is false';
+&lt;?php if ($requestVars-&gt;_name == '') echo $redText; ?&gt;
+$thisVar != $thatVar ?: doThis(); or ($thisVar == $thatVar) &amp;&amp; doThis(); or if ($thisVar == $thatVar) doThis();

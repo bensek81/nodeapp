@@ -1,0 +1,3 @@
+__code-examples__php__php_array_filter_syntax__?
+$numbers = [2, 4, 6, 8, 10];  function MyFunction($number) {   return $number &gt; 5; }  $filteredArray = array_filter($numbers, &quot;MyFunction&quot;);  /**  * `$filteredArray` now contains: `[6, 8, 10]`  * NB: Use this to remove what you don't want in the array  * @see `array_map` when you want to alter/change elements  * in the array.  */
+$var = [   'first' =&gt; 'one',   'second' =&gt; null,   'third' =&gt; 'three', ];   $filteredArray = array_filter($var); // output: ['first'=&gt;'one,'third'=&gt;'three']

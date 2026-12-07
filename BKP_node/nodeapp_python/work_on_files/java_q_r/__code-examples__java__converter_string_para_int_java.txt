@@ -1,0 +1,5 @@
+__code-examples__java__converter_string_para_int_java__?
+String myString = &quot;1234&quot;; int foo = Integer.parseInt(myString);
+int result = Integer.parseInt(&quot;500&quot;); System.out.println(result) // prints 500 as int
+package br.com.dicasdejava.fundamentos;  public class ConverterStringParaInt {      public static void main(String[] args) {          String numero = &quot;25&quot;;          int numeroConvertido = Integer.parseInt(numero);          int numeroVezes2 = numeroConvertido * 2;          System.out.println(&quot;Resultado: &quot; + numeroVezes2);      }  } 
+class scratch{     public static void main(String[] args) {         String str = &quot;54&quot;;         int num = Integer.parseInt(&quot;54&quot;);         double doub = Double.parseDouble(&quot;54&quot;);     } }

@@ -1,0 +1,7 @@
+__code-examples__cpp__array_length_c%2B%2B__?
+int arr[5]; int len = sizeof(arr) / sizeof(arr[0]); // returns 5
+int a[20]; int length; length = sizeof(a) / sizeof(int); 
+#include &lt;iostream&gt; using namespace std; int main() {    int arr[5] = {4, 1, 8, 2, 9};    int len = sizeof(arr)/sizeof(arr[0]);    cout &lt;&lt; &quot;The length of the array is: &quot; &lt;&lt; len;    return 0; }
+#include &lt;iostream&gt; using namespace std;  #define size(type) ((char *)(&amp;type+1)-(char*)(&amp;type))  int main(){   int arr[5] = {1, 2, 3, 4, 5};   cout &lt;&lt; size(arr) / size(arr[0]) &lt;&lt; endl; //returns 5   //alternatively   cout &lt;&lt; sizeof(arr) / sizeof(int) &lt;&lt; endl; //returns 5 }
+int size = sizeof(arr)/sizeof(arr[0])
+// array::size #include &lt;iostream&gt; #include &lt;array&gt;  int main () {   std::array&lt;int,5&gt; myints;   std::cout &lt;&lt; &quot;size of myints: &quot; &lt;&lt; myints.size() &lt;&lt; std::endl;   std::cout &lt;&lt; &quot;sizeof(myints): &quot; &lt;&lt; sizeof(myints) &lt;&lt; std::endl;    return 0; }

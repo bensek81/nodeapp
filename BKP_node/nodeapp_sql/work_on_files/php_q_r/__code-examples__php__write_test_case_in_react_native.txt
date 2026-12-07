@@ -1,0 +1,2 @@
+__code-examples__php__write_test_case_in_react_native__?
+import React from &quot;react&quot;; import renderer from &quot;react-test-renderer&quot;; import App from &quot;./App.js&quot; describe(&quot;&lt;App /&gt;&quot;, () =&gt; {     it('has 1 child', () =&gt; {         const tree = renderer.create(&lt;App /&gt;).toJSON();         expect(tree.children.length).toBe(1);     }); }); 

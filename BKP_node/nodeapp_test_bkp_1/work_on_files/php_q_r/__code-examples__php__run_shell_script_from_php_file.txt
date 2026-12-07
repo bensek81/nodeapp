@@ -1,0 +1,3 @@
+__code-examples__php__run_shell_script_from_php_file__?
+echo shell_exec('sh /home/scripts/fix-perm.sh'); 
+php php_file.php // or php php_file.php &gt; result_file.txt // to display the result of echoes or dumps

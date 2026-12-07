@@ -1,0 +1,2 @@
+__code-examples__css__Extend_Report_jenkins_css_missing__?
+System.clearProperty(&quot;hudson.model.DirectoryBrowserSupport.CSP&quot;);  System.setProperty(&quot;hudson.model.DirectoryBrowserSupport.CSP&quot;, &quot;sandbox allow-scripts; default-src 'self'; script-src * 'unsafe-eval'; img-src *; style-src * 'unsafe-inline'; font-src *&quot;); 

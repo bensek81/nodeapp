@@ -1,0 +1,2 @@
+__code-examples__shell__git_checkout_file_as_different_name__?
+# Checkout File from previous Commit git show HEAD^:your-file &gt; a-different-name-for-your-file git show a-previous-commit-sha^:your-file &gt; a-different-name-for-your-file  git show remotes/origin/master^:your-file &gt; a-different-name-for-your-file git show remotes/origin/a-branch-name^:your-file &gt; a-different-name-for-your-file

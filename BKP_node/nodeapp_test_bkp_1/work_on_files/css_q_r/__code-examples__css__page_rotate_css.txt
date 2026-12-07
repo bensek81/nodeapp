@@ -1,0 +1,2 @@
+__code-examples__css__page_rotate_css__?
+body{     margin:0;     overflow:hidden; } .wrapper{     transform: rotate(90deg);     transform-origin:bottom left;          position:absolute;     top: -100vw;     left: 0;          height:100vw;     width:100vh;          background-color:#000;     color:#fff;      overflow:auto; }

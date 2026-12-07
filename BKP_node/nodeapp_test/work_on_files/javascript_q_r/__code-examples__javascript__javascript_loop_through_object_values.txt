@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_loop_through_object_values__?
+var p = {     &quot;p1&quot;: &quot;value1&quot;,     &quot;p2&quot;: &quot;value2&quot;,     &quot;p3&quot;: &quot;value3&quot; };  // for-in for (var key in p) {     if (p.hasOwnProperty(key)) {         console.log(key + &quot; -&gt; &quot; + p[key]);     } }  // for-of with Object.keys() for (var key of Object.keys(p)) {     console.log(key + &quot; -&gt; &quot; + p[key]) }  // Object.entries() for (let [key, value] of Object.entries(p)) {   console.log(`${key}: ${value}`); }
+var person={   	first_name:&quot;johnny&quot;,    	last_name: &quot;johnson&quot;,  	phone:&quot;703-3424-1111&quot;  };  for (var property in person) {    	console.log(property,&quot;:&quot;,person[property]);  }
+var myObj = {foo: &quot;bar&quot;, baz: &quot;baz&quot;}; Object.values(myObj).map((val) =&gt; { console.log(val); }) // &quot;bar&quot; &quot;baz&quot;
+const object = {a: 1, b: 2, c: 3};  for (const property in object) {   console.log(`${property}: ${object[property]}`); }
+for (var prop in obj) {     if (Object.prototype.hasOwnProperty.call(obj, prop)) {         // do stuff     } }
+for (var prop in obj) {     if (Object.prototype.hasOwnProperty.call(obj, prop)) {         // do stuff     } } 

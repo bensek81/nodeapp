@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_linearlayout_set_margin__?
+LinearLayout ll = new LinearLayout(this); ll.setOrientation(LinearLayout.VERTICAL);  LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(      LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);  layoutParams.setMargins(30, 20, 30, 0);  Button okButton=new Button(this); okButton.setText(&quot;some text&quot;); ll.addView(okButton, layoutParams); 

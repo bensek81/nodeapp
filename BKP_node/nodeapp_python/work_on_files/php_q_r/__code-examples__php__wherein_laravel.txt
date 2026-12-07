@@ -1,0 +1,7 @@
+__code-examples__php__wherein_laravel__?
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+ DB::table('user')-&gt;whereIn('id', [100,200])-&gt;get();
+$users = DB::table('users')                     -&gt;whereIn('id', [1, 2, 3])                     -&gt;get();
+ DB::table('user')-&gt;where('email', $userEmail)-&gt;update(array('member_type' =&gt; $plan));   
+public function index() { &nbsp;&nbsp;&nbsp;&nbsp;$data= User::whereIn('name', ['john','dam','smith'])-&gt;get(); &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;dd($data);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  } 
+$users = DB::table('users')-&gt;get(); 

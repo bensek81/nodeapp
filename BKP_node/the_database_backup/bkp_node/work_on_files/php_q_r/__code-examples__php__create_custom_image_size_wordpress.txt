@@ -1,0 +1,2 @@
+__code-examples__php__create_custom_image_size_wordpress__?
+add_image_size( 'custom-size', 220, 180 ); // 220 pixels wide by 180 pixels tall, soft proportional crop mode  add_image_size( 'custom-size', 220, 180, true ); // 220 pixels wide by 180 pixels tall, hard crop mode  add_image_size( 'custom-size', 220, 220, array( 'left', 'top' ) ); // Hard crop left top

@@ -1,0 +1,2 @@
+__code-examples__php__how_to_set_no_cache_header_php__?
+header(&quot;Content-Type: application/json&quot;); header(&quot;Expires: on, 01 Jan 1970 00:00:00 GMT&quot;); header(&quot;Last-Modified: &quot; . gmdate(&quot;D, d M Y H:i:s&quot;) . &quot; GMT&quot;); header(&quot;Cache-Control: no-store, no-cache, must-revalidate&quot;); header(&quot;Cache-Control: post-check=0, pre-check=0&quot;, false); header(&quot;Pragma: no-cache&quot;);

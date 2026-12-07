@@ -1,0 +1,5 @@
+__code-examples__html__print_button_html__?
+&lt;button onClick=&quot;window.print()&quot;&gt;Print&lt;/button&gt;
+&lt;button onclick=&quot;window.print();return false&quot; &gt;Print this page&lt;/button&gt;
+console.log(&quot;print&quot;) //or alert(&quot;Print&quot;)
+onclick=&quot;window.print();return false; 

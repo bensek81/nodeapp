@@ -1,0 +1,2 @@
+__code-examples__php__remove_action_from_theme_wordpress__?
+add_action( 'init', 'remove_my_action'); function remove_my_action() {      remove_action( 'woocommerce_before_shop_loop','storefront_sorting_wrapper',9 ); }

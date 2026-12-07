@@ -1,0 +1,4 @@
+__code-examples__css__Proxy__?
+curl &quot;https://sunny9577.github.io/proxy-scraper/proxies.txt&quot; &gt; proxies.txt 
+A proxy server is kind of gateway between our application and the internet.  Proxy servers provide varying levels of functionality, security, and  privacy depending on your use case, needs, or company policy.
+import request from '@/utils/request';  export function testpass(data) {     return request({         url: '/passportapi/XXX/XXX',         method: 'post',         data,     }) }  export function testsupport(data) {     return request({         url: '/supportapi/XXX/XXX',         method: 'post',         data,     }); } export function testlight(api) {     return request({         url: `/lightapi/XXX/XXX`,         method: 'get',     }); }  

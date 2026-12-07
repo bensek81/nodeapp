@@ -1,0 +1,5 @@
+__code-examples__javascript__js_test_letter_lowercase__?
+if (character == character.toLowerCase()) {   // The character is lowercase } else {   // The character is uppercase } //The problem with this answer is,  //that some characters like numbers or punctuation  //also return true when checked for lowercase/uppercase.  // this is the solution for it: function isLowerCase(str) {     return str == str.toLowerCase() &amp;&amp; str != str.toUpperCase(); }
+let name = &quot;Collins Rollins&quot; let rename = name.toLowerCase(); console.log(rename); //OUTPUT:  &quot;collins rollins&quot;
+// A minified version of the other one: const hasLowerCase= s =&gt; s.toUpperCase() != s;  console.log(&quot;HeLLO: &quot;, hasLowerCase(&quot;HeLLO&quot;)); console.log(&quot;HELLO: &quot;, hasLowerCase(&quot;HELLO&quot;));
+function hasLowerCase(str) {     return str.toUpperCase() != str; }  console.log(&quot;HeLLO: &quot;, hasLowerCase(&quot;HeLLO&quot;)); console.log(&quot;HELLO: &quot;, hasLowerCase(&quot;HELLO&quot;));

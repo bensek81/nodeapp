@@ -1,0 +1,2 @@
+__code-examples__html__how_to_select_only_one_checkbox_in_html__?
+It's easier to use type='radio' with the same value at 'name' attribute.  The selected value is the value that the 'variable' input_name has.  You can parse the selected value by name. Like: document.getElementsByName('input_name')  &lt;input name='input_name' type='radio'&gt; &lt;input name='input_name' type='radio'&gt; &lt;input name='input_name' type='radio'&gt; &lt;input name='input_name' type='radio'&gt; &lt;input name='input_name' type='radio'&gt;

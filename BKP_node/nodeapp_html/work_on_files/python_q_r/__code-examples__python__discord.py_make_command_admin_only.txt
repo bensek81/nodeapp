@@ -1,0 +1,3 @@
+__code-examples__python__discord.py_make_command_admin_only__?
+# Make sure you don't have a command called &quot;commands&quot; @client.command() # As usual @commands.has_permissions(administrator=True) # Making sure the person executing the command has the permissions async def foo(ctx): 	await ctx.send(&quot;Hello&quot;)     #ect
+@commands.has_permissions(administrator=True) @client.command()  async def admins_only_command(ctx, *, args):     # ur code

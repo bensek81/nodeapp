@@ -1,0 +1,3 @@
+__code-examples__css__adjacent_sibling_selector__?
+/*The adjacent sibling combinator (+) separates two  selectors and matches the second element only if  it immediately follows the first element, and both are children of the same parent element.*/  li:first-of-type + li {   color: red; }  &lt;ul&gt;   &lt;li&gt;One&lt;/li&gt; // The sibling    &lt;li&gt;Two&lt;/li&gt; // This adjacent sibling will be red   &lt;li&gt;Three&lt;/li&gt; &lt;/ul&gt;
+/* Paragraphs that come immediately after any image */ img + p {   font-weight: bold; }

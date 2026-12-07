@@ -1,0 +1,5 @@
+__code-examples__python__pandas_empty_dataframe_with_column_names__?
+df = pd.DataFrame(columns = column_names)
+# Create empty dataframe with column names df = pd.DataFrame(columns=['dog_name','dog_age'])  # Create some Lists to populate df dogNames = ['Blue','Atticus']  dogAges = [2,8]  # loop through the lists for n in range(0,1):  	df.loc[n] = [dogNames[n], dogAges[n]] 
+column_names = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;] df = pd.DataFrame(columns = column_names)
+df = pd.DataFrame(columns=['a', 'b', 'c'])

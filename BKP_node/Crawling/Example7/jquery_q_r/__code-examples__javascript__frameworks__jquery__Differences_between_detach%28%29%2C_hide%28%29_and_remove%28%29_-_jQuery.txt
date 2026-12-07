@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__Differences_between_detach%28%29%2C_hide%28%29_and_remove%28%29_-_jQuery__?
+hide() sets the matched elements' CSS display property to none.
+
+remove() removes the matched elements from the DOM completely.
+
+detach() is like remove(), but keeps the stored data and events associated with the matched elements.
+
+var span = $('span').detach();
+
+...
+
+span.appendTo('body');

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_to_integer__?
+let string = &quot;1&quot;; let num = parseInt(string); //num will equal 1 as a int
+var myInt = parseInt(&quot;10.256&quot;); //10  var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+//It accepts two arguments.  //The first argument is the string to convert.  //The second argument is called the radix. This is the base number used in mathematical systems. For our use, it should always be 10.   var text = '42px'; var integer = parseInt(text, 10);   // returns 42
+var text = '42px'; var integer = parseInt(text, 10); // returns 42 let myNumber = Number(&quot;5.25&quot;); //5.25
+var myInt = parseInt(&quot;10.256&quot;); //10 var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+&lt;script language=&quot;JavaScript&quot; type=&quot;text/javascript&quot;&gt;  var a = &quot;3.3445&quot;; var c = parseInt(a); alert(c); &lt;/script&gt;

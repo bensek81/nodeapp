@@ -1,0 +1,2 @@
+__code-examples__java__how_to_test_how_many_of_one_character_is_in_a_string_java__?
+int count = string.length() - string.replaceAll(&quot;g&quot;,&quot;&quot;).length()

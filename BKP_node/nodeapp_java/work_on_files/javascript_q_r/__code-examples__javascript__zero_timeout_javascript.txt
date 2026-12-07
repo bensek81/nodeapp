@@ -1,0 +1,2 @@
+__code-examples__javascript__zero_timeout_javascript__?
+  setTimeout(() =&gt; console.log('timeout log'), 0);   console.log('plain log');  // plain log // timeout log

@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_after_dom_ready__?
+//two ways of executing JS code after page is loaded, use &quot;DOMContentLoaded&quot; when able    document.addEventListener(&quot;DOMContentLoaded&quot;, function(){      //dom is fully loaded, but maybe waiting on images &amp; css files  });    window.addEventListener(&quot;load&quot;, function(){      //everything is fully loaded, don't use me if you can use DOMContentLoaded  });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });

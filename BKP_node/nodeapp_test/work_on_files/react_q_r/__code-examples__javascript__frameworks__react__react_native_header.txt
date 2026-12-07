@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__react_native_header__?
+npm i react-native-elements --save
+npm i --save react-native-vector-icons
+# link
+react-native link react-native-vector-icons
+
+import { Header } from 'react-native-elements';
+
+<Header
+     leftComponent={{ icon: 'menu', color: '#fff' }}
+     centerComponent={{ text: 'MY TITLE', style: { color: '#fff' } }}
+      rightComponent={{ icon: 'home', color: '#fff' }}
+/>

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_join_query_sum_example__?
+$users = User::select('users*', 'analytics.*', DB::raw('SUM(analytics.revenue) As revenue'))          -&gt;leftJoin('analytics', 'analytics.user_id', '=', 'users.id')          -&gt;where('analytics.date', Carbon::today()-&gt;toDateString())          -&gt;get();
+$users = User::select('users*', 'analytics.*', DB::raw('SUM(analytics.revenue) As revenue'))          -&gt;leftJoin('analytics', 'analytics.user_id', '=', 'users.id')          -&gt;where('analytics.date', Carbon::today()-&gt;toDateString())          -&gt;get(); 

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__how_to_add_a_class_in_classlist_and_remove_after_100_ms_using_jquery__?
+var header = $('#header');
+header.addClass('blue');
+setTimeout(function() {
+    header.removeClass('blue');
+}, 4000);
+__code-examples__javascript__frameworks__jquery__how_to_add_a_class_in_classlist_and_remove_after_100_ms_using_jquery__?
+var header = $('#header');
+header.addClass('blue');
+setTimeout(function() {
+    header.removeClass('blue');
+}, 4000);

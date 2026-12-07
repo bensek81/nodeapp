@@ -1,0 +1,2 @@
+__code-examples__java__java_string_regexp_replace__?
+String input = &quot;abcd&quot;; Pattern p = Pattern.compile(&quot;regexp&quot;); String output = p.matcher(input).replaceAll(&quot;replacement&quot;);

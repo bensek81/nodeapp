@@ -1,0 +1,4 @@
+__code-examples__php__php_check_if_string_contains_url__?
+if(strpos($_SERVER['REQUEST_URI'], &quot;string&quot;)) {   ... }
+&lt;?php   if(filter_var($imagePath, FILTER_VALIDATE_URL) === FALSE){       echo &quot;Not valide URL&quot;;   }else{       echo &quot;valide URL&quot;;   }
+preg_match('/(http|ftp|mailto)/', $string, $matches); var_dump($matches);

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__get_input_value_from_table_cell_jquery__?
+$(function(){
+    $("#onpressofabutton").click(function(){
+        var data1 = $(this).find("td:eq(0) input[type='text']").val();
+        var data2 = $(this).find("td:eq(1) input[type='text']").val();
+    });
+});__code-examples__javascript__frameworks__jquery__get_input_value_from_table_cell_jquery__?
+(function(){
+    $("#onpressofabutton").click(function(){
+        var data1 = $(this).find("td:eq(0) input[type='text']").val();
+        var data2 = $(this).find("td:eq(1) input[type='text']").val();
+    });
+});

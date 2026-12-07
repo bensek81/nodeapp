@@ -1,0 +1,2 @@
+__code-examples__javascript__get_full_url_nodejs__?
+var fullUrl = req.protocol + '://' + req.get('host') + req.originalUrl;

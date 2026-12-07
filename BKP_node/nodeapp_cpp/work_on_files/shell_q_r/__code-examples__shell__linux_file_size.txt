@@ -1,0 +1,3 @@
+__code-examples__shell__linux_file_size__?
+cd dir ; du -hsx * | sort -rh | head -20  # example output # 300MB    some_backup_file.log # 1.8GB    some_huge_file.war
+#Get file size of each folder du -bsh *

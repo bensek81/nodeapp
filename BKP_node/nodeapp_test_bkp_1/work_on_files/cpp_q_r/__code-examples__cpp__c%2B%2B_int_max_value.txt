@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_int_max_value__?
+#include &lt;limits&gt;  int imin = std::numeric_limits&lt;int&gt;::min(); // minimum value int imax = std::numeric_limits&lt;int&gt;::max(); // maximum value (2147483647)
+int min = INT_MIN;
+// max example #include &lt;iostream&gt;     // std::cout #include &lt;algorithm&gt;    // std::max  int main () {   std::cout &lt;&lt; &quot;max(1,2)==&quot; &lt;&lt; std::max(1,2) &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max(2,1)==&quot; &lt;&lt; std::max(2,1) &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max('a','z')==&quot; &lt;&lt; std::max('a','z') &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max(3.14,2.73)==&quot; &lt;&lt; std::max(3.14,2.73) &lt;&lt; '\n';   return 0; }
+2147483647   unsigned long long int = 18 446 744 073 709 551 615
+// C #include &lt;limits.h&gt; unsigned int max_unsigned_int_size = UINT_MAX;  // C++ #include &lt;limits&gt; unsigned int max_unsigned_int_size = std::numeric_limits&lt;unsigned int&gt;::max();
+Write a program to find the sum of maximum and minimum level in a binary tree

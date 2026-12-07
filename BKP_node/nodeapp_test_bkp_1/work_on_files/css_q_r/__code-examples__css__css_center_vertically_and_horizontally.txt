@@ -1,0 +1,7 @@
+__code-examples__css__css_center_vertically_and_horizontally__?
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+/* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; }   
+/*Remove comment to become a better programmer. */ /* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; } 
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }
+body { 	display: flex; 	min-height: 100vh; 	flex-direction: column; 	justify-content: center; 	align-items: center; } /* to make &quot;align-items: center&quot; work: use &quot;min-height: 100vh;&quot; 100vh = 100% Viewport Height */

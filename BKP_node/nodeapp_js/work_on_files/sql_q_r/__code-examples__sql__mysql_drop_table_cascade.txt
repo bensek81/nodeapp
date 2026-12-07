@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_drop_table_cascade__?
+SET FOREIGN_KEY_CHECKS = 0; drop table if exists &lt;your_1st_table&gt;; drop table if exists &lt;your_2nd_table&gt;; SET FOREIGN_KEY_CHECKS = 1;

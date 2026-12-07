@@ -1,0 +1,2 @@
+__code-examples__python__pandas_split_dataframe_to_train_and_test__?
+train=df.sample(frac=0.8,random_state=200) #random state is a seed value test=df.drop(train.index)

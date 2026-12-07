@@ -1,0 +1,2 @@
+__code-examples__php__how_to_display_user_id_from_a_function_on_a_wordpress_page__?
+function get_current_user_id() { &nbsp;&nbsp;&nbsp;&nbsp;if ( ! function_exists( 'wp_get_current_user' ) ) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 0; &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp;&nbsp;&nbsp;&nbsp;$user = wp_get_current_user(); &nbsp;&nbsp;&nbsp;&nbsp;return ( isset( $user-&gt;ID ) ? (int) $user-&gt;ID : 0 ); } 

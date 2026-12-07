@@ -1,0 +1,4 @@
+__code-examples__shell__asyncstorage__?
+npx expo install @react-native-async-storage/async-storage
+importData = async () =&gt; {   try {     const keys = await AsyncStorage.getAllKeys();     const result = await AsyncStorage.multiGet(keys);      return result.map(req =&gt; JSON.parse(req)).forEach(console.log);   } catch (error) {     console.error(error)   } } 
+npm install react-native-storage npm install @react-native-community/async-storage 

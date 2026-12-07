@@ -1,0 +1,3 @@
+__code-examples__css__css_tricks__?
+&quot;Ya're a designer looking for advices?  spare a few minutes to appreciate https://css-tricks.com/  the best graphic-friendly m*********r out there &lt;3&quot;
+/* Add an arrow for your tooltip*/ .my-tooltip{   position: relative; } .my-tooltip::before{   content: &quot;&quot;;   position: absolute;   border-style: solid;   border-width: 8px;   border-color: #f00 transparent transparent transparent;   /* use top, left, bottom and right to position it where it should be*/ }

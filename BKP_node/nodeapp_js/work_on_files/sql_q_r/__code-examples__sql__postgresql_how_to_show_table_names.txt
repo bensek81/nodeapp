@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_how_to_show_table_names__?
+SELECT table_name   FROM information_schema.tables  WHERE table_schema='public'    AND table_type='BASE TABLE'; 

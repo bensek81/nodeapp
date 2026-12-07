@@ -1,0 +1,6 @@
+__code-examples__cpp__2d_vector__?
+// Create a vector containing n  //vectors of size m, all u=initialized with 0 vector&lt;vector&lt;int&gt; &gt; vec( n , vector&lt;int&gt; (m, 0));  
+#include &lt;bits/stdc++.h&gt; using namespace std; int main()  {   int rows = 2;   int cols = 2;   int val = 1;   vector&lt; vector&lt;int&gt; &gt; v(rows, vector&lt;int&gt; (cols, val));  /*creates 2d vector &ldquo;v[rows][cols]&rdquo; and initializes all elements to &ldquo;val == 1&rdquo; (default value is 0)*/   v[0][0] = 5;   v[1][1] = 4;   cout &lt;&lt; v[0][0] &lt;&lt; endl; //Output: 5cout &lt;&lt; v[1][0] &lt;&lt; endl; //Output: 1return 0;}
+#include &lt;bits/stdc++.h&gt; using namespace std; main() { 	int r=2,c=3,val=1; 	vector&lt;vector&lt;int&gt;&gt; v(r,vector&lt;int&gt;(c,val));  	/*     2d vector &ldquo;v[r][c]&rdquo;;     all elements = val;      (default value is 0)     */ 	for(int i=0;i&lt;r;i++)  		for(int j=0;j&lt;c;j++)    			cout&lt;&lt;v[i][j]&lt;&lt;&quot; &quot;;         cout&lt;&lt;endl;   	/*     1 1 1     1 1 1     */ }
+// Initializing 2D vector &quot;vect&quot; with  // values  vector&lt;vector&lt;int&gt; &gt; vect{ { 1, 2, 3 },                             { 4, 5, 6 },                             { 7, 8, 9 } }; 
+vector&lt;vector&lt;int&gt;&gt; v(row,vector&lt;int&gt;(col,val));

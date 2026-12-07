@@ -1,0 +1,6 @@
+__code-examples__python__convert_dictionary_keys%2Fvalues_to_lowercase_in_python__?
+my_dict = {'KEY1': &quot;Hello&quot;, 'Key2': &quot;World&quot;}  new_dict = dict((k.lower(), v) for k, v in my_dict .items())  print(new_dict
+my_dict = {'KEY1': &quot;Hello&quot;, 'Key2': &quot;World&quot;}  new_dict = dict((k.upper(), v.upper()) for k, v in my_dict .items())  print(new_dict)
+def lower_dict(d): &nbsp; &nbsp;new_dict = dict((k.lower(), v) for k, v in d.items()) &nbsp; &nbsp;return new_dict a = {'Foo': &quot;Hello&quot;, 'Bar': &quot;World&quot;} print(lower_dict(a))
+my_dict = {'KEY1': &quot;Hello&quot;, 'Key2': &quot;World&quot;}  new_dict = dict((k, v.lower()) for k, v in my_dict .items())  print(new_dict)
+def lower_dict(d): &nbsp; &nbsp;new_dict = dict((k.lower(), v.lower()) for k, v in d.items()) &nbsp; &nbsp;return new_dict a = {'Foo': &quot;Hello&quot;, 'Bar': &quot;World&quot;} print(lower_dict(a))

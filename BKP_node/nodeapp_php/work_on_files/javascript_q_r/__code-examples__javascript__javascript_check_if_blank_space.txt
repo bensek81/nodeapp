@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_check_if_blank_space__?
+function isEmptyOrSpaces(str){     return str === null || str.match(/^ *$/) !== null; } 

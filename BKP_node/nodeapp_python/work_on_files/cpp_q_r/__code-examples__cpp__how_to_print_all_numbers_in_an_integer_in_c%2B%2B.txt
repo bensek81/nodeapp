@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_all_numbers_in_an_integer_in_c%2B%2B__?
+#include&lt;iostream&gt; using namespace std; void print_each_digit(unsigned long long int x) {     if(x &gt;= 10)        print_each_digit(x / 10);      int digit = x % 10;      cout &lt;&lt; digit &lt;&lt; '\n'; } int main(){ 	unsigned long long int i; 	cin &gt;&gt; i; 	print_each_digit(i); 	return 0; }

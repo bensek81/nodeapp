@@ -1,0 +1,2 @@
+__code-examples__php__laravel%2Fframework%5Bv7.29.0%2C_...%2C_7.x-dev%5D_require_ext-mbstring_%2A_-%3E_it_is_missing_from_your_system._Install_or_enable_PHP%27s_mbstring_extension.__?
+Install the required mbstring extension  sudo apt-get install php-mbstring  In Dockerfile you should add:  RUN docker-php-ext-install mbstring

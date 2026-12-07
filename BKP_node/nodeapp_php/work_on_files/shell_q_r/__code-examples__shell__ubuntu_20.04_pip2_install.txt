@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_20.04_pip2_install__?
+sudo apt update sudo apt install curl sudo add-apt-repository universe sudo apt update sudo curl https://bootstrap.pypa.io/2.7/get-pip.py --output get-pip.py # Fetch get-pip.py for python 2.7  sudo python2 get-pip.py pip --version 

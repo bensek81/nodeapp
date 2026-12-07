@@ -1,0 +1,7 @@
+__code-examples__css__gradient_css_background__?
+#grad {   background-image: linear-gradient(to right, #f1b1b1 , #82e6e8);  }
+.yourElementClass{   background: linear-gradient(to top, #fff000 0%, #000fff 100%);   /* 1st property: from where the 100% starts */   /* 2nd property: the first color */   /* 3rd property: the second color */   /* to add some colors to the gradient, do the same thing of 2nd and 3rd properties, edit the color and the color-stop */ }
+background: linear-gradient(to left, #333, #333 50%, #eee 100%);
+.foo { 	background-image: linear-gradient(red, blue); }
+/*From bottom to top*/ background: rgb(166,166,166); background: linear-gradient(0deg, rgba(166,166,166,1) 0%, rgba(255,255,255,1) 29%);
+     #grad { &nbsp; background-image: linear-gradient(to bottom right, red, yellow); }  

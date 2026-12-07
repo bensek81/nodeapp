@@ -1,0 +1,7 @@
+__code-examples__php__php_scandir__?
+// Shows us all files and directories in directory except &quot;.&quot; and &quot;..&quot;.  foreach (new DirectoryIterator('../moodle') as $fileInfo) { &nbsp; &nbsp; if($fileInfo-&gt;isDot()) continue; &nbsp; &nbsp; echo $fileInfo-&gt;getFilename() . &quot;&lt;br&gt;\n&quot;; }
+if ($handle = opendir('.')) {      while (false !== ($entry = readdir($handle))) {          if ($entry != &quot;.&quot; &amp;&amp; $entry != &quot;..&quot;) {              echo &quot;$entry\n&quot;;         }     }      closedir($handle); }
+foreach(glob('includes/*.php') as $file) {     ... }
+&lt;?php $dir = &quot;/images/&quot;;  // Sort in ascending order - this is default $a = scandir($dir);  // Sort in descending order $b = scandir($dir,1);  print_r($a); print_r($b); ?&gt;
+$dir = '.'; $directories = glob($dir . '/*', GLOB_ONLYDIR);
+scandir ( string $directory [, int $sorting_order = SCANDIR_SORT_ASCENDING [, resource $context ]] ) : array

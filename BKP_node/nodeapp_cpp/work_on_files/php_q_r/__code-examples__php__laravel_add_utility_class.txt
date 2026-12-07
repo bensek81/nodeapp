@@ -1,0 +1,2 @@
+__code-examples__php__laravel_add_utility_class__?
+# How to register utilities class on Laravel 5.8 # File: composer.json # ref: https://stackoverflow.com/questions/28290332/best-practices-for-custom-helpers-in-laravel-5 &quot;autoload&quot;: {     &quot;classmap&quot;: [         ...     ],     &quot;psr-4&quot;: {         &quot;App\\&quot;: &quot;app/&quot;     },     &quot;files&quot;: [         &quot;app/helpers.php&quot; // &lt;---- ADD THIS     ] },    # Then run: `composer dump-autoload`

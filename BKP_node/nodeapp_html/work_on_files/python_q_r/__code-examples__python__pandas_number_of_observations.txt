@@ -1,0 +1,4 @@
+__code-examples__python__pandas_number_of_observations__?
+### first method ### len(df) ### second method ### len(df.index) ### third method ### df.shape[0]
+index = df.index number_of_rows = len(index)
+number_of_rows = len(df)

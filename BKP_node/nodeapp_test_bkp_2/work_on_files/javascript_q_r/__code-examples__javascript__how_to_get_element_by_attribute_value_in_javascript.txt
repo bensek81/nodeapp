@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_get_element_by_attribute_value_in_javascript__?
+document.querySelectorAll('[data-foo=&quot;value&quot;]');
+//find first element with &quot;someAttr&quot; attribute document.querySelector('[someAttr]') 
+//find all elements with &quot;someAttr&quot; attribute document.querySelectorAll('[someAttr]')  

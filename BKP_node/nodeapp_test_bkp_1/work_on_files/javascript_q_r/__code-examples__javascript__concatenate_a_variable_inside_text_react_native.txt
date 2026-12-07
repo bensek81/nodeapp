@@ -1,0 +1,2 @@
+__code-examples__javascript__concatenate_a_variable_inside_text_react_native__?
+const text = &quot;Concatenate me!&quot;; // Remember to import React, View and Text  export default function App() {   return (     &lt;View&gt;       &lt;Text&gt;Hey {text}&lt;/Text&gt;     &lt;/View&gt;   ) }

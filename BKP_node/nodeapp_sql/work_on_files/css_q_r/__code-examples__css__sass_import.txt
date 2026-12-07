@@ -1,0 +1,7 @@
+__code-examples__css__sass_import__?
+@import &quot;../../../theme/main.scss&quot;
+// When importing the master, you leave out the underscore, and it // will look for a file with the underscore. This prevents the SCSS // compiler from generating a CSS file from it. @import &quot;assets/master&quot;;  // Then do the rest of my CSS afterwards: .text { color: $accent; }  // assets/_master.scss  $accent: #6D87A7;            $error: #811702; 
+As of 8/2020 @use is only compatible with Dart Sass.  Check compatibility with documentation. https://sass-lang.com/documentation/at-rules/use
+@import 'path/to/file', 'other/file';
+   @import filename; 
+   @import &quot;reset&quot;;  body {    &nbsp;   font-family: Helvetica, sans-serif; &nbsp;   font-size: 18px; &nbsp; color: red; }  

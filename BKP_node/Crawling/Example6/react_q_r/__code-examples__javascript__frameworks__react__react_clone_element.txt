@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react_clone_element__?
+React.cloneElement(
+  element,
+  [props],
+  [...children]
+)
+
+// Clona e restituisce un nuovo elemento React utilizzando
+// element come punto di partenza. 
+// L’elemento risultante riceverà come props lo 
+// shallow merge delle props dell’elemento originale
+// e le props passate come argomento. 
+// I nuovi children specificati come argomento sostituiranno i children
+// dell’elemento originale. key e ref dell’elemento originale verranno preservati.

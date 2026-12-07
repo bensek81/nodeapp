@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_push_dictionary_into_array__?
+var dict = []; // create an empty array  dict.push({     key:   &quot;keyName&quot;,     value: &quot;the value&quot; });
+var d = {}  for (var i in input) {     var datum = input[i];     d[datum.key] = datum.val }

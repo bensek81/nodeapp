@@ -1,0 +1,2 @@
+__code-examples__java__react-native_force_rtl_on_android__?
+//MainApplication.java import com.facebook.react.modules.i18nmanager.I18nUtil;  //add this code to the onCreate method  I18nUtil sharedI18nUtilInstance = I18nUtil.getInstance(); sharedI18nUtilInstance.forceRTL(this,true); sharedI18nUtilInstance.allowRTL(this, true); 

@@ -1,0 +1,2 @@
+__code-examples__php__php_iterate_array_keys__?
+foreach ($arr as $key =&gt; $value) {     echo &quot;{$key} =&gt; {$value} &quot;;     print_r($arr); }

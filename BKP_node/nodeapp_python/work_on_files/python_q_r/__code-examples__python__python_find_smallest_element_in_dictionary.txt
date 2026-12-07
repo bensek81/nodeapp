@@ -1,0 +1,3 @@
+__code-examples__python__python_find_smallest_element_in_dictionary__?
+d = {&quot;A&quot;:3, &quot;B&quot;:1, &quot;C&quot;:100}  # find key with lowest value best_key = min(d, key=d.get)  print(best_key) # output: B
+d = {'A': 4,'B':10} min_v = min(zip(d.values(), d.keys())) # min_v is (4,'A')  max_v = max(zip(d.values(), d.keys())) # max_v is (10,'B') 

@@ -1,0 +1,5 @@
+__code-examples__sql__show_all_tables_in_oracle__?
+SELECT * FROM USER_TABLES;		-- Tables from connected schema SELECT * FROM ALL_TABLES;		-- Tables available to connected schema 	SELECT * FROM ALL_TABLES WHERE OWNER = 'SCHEMA_NAME'; 	SELECT * FROM ALL_TABLES WHERE TABLE_NAME = 'TABLE_NAME'; SELECT * FROM DBA_TABLES;		-- All database Tables
+SELECT * FROM ALL_TABLES;
+SELECT   table_name, owner FROM   all_tables ORDER BY   owner, table_name 
+-- NOTE: for Oracle ONLY  select *  from all_tables;

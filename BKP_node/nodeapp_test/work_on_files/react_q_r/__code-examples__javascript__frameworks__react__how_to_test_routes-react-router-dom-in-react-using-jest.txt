@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__how_to_test_routes-react-router-dom-in-react-using-jest__?
+import React from 'react';
+import { shallow, mount } from 'enzyme';
+import Routes, { Home, News, NoMatch } from './Routes';
+import { MemoryRouter
+} from 'react-router'
+import { Route } from 'react-router-dom';
+
+let pathMap = {};
+describe('routes using array of routers', () => {
+  beforeAll(() => {
+    const component = shallow(<Routes/>);
+    pathMap = component.find(Route).reduce((pathMap, route) => {
+        const routeProps = route.props();
+        pathMap[routeProps.path] = routeProps.component;
+        return pathMap;
+      }, {});
+      console.log(pathMap)
+  })
+  it('should show Home component for / router (getting array of routes)', () => {
+
+    expect(pathMap['/']).toBe(Home);
+  })
+  it('should show News Feed component for /news router', () => {
+    expect(pathMap['/news']).toBe(News);
+  })
+  it('should show News Feed component techdomain for /news router', () => {
+    expect(pathMap['/news/techdomain']).toBe(News);
+  })
+  it('should show No match component for route not defined', ()=>{
+      expect(pathMap['undefined']).toBe(NoMatch);
+  })
+})

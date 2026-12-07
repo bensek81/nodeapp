@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_array_to_comma_separated_string__?
+var colors = [&quot;red&quot;, &quot;blue&quot;, &quot;green&quot;];  var colorsCSV = colors.join(&quot;,&quot;); //&quot;red,blue,green&quot;
+var array = string.split(','); 
+let numbers = [0, 1, 2, 3]; let numbersToString = numbers.toString();  console.log(numbersToString); // output is &quot;0,1,2,3&quot;

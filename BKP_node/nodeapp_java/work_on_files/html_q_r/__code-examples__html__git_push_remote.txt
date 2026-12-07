@@ -1,0 +1,7 @@
+__code-examples__html__git_push_remote__?
+# If its your first push git push -u origin BRANCH  # Otherwise git push origin BRANCH 
+git branch -M main  then  git push -u origin main  or   git push -f origin main  or   git push origin master --force
+git remote add origin https://github.com/tqisjim/google-oauth.git git push -u origin master
+git init git commit -m &quot;[message]&quot; git remote add origin &quot;github repository link&quot; git push -u origin master
+git push -u origin master // where 'master' is branch name
+git push origin &lt;Branch_Name&gt;

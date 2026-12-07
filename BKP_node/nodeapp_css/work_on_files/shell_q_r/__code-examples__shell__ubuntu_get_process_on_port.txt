@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_get_process_on_port__?
+sudo lsof -i:22
+sudo lsof -i:&lt;port_number&gt;
+lsof -i -P -n

@@ -1,0 +1,3 @@
+__code-examples__java__java_hex_to_rgb__?
+int r = 20; int g = 99; int b = 155; String hex = String.format(&quot;#%02X%02X%02X&quot;, r, g, b); System.out.println(hex);  //Output #14639B
+Color.decode(&quot;#FFCCEE&quot;);

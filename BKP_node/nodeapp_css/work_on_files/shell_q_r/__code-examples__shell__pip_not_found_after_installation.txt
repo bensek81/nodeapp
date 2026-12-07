@@ -1,0 +1,4 @@
+__code-examples__shell__pip_not_found_after_installation__?
+sudo apt-get remove python3-pip; sudo apt-get install python3-pip 
+#for pip, and not pip3: sudo apt-get install python-pip
+apt-get install python3-pip 

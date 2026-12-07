@@ -1,0 +1,7 @@
+__code-examples__shell__restart_apache_ubuntu__?
+# Restart Apache 2 server on Linux/Unix sudo service apache2 restart  # Start Apache 2 server on Linux/Unix sudo service apache2 start  # Stop Apache 2 server on Linux/Unix sudo service apache2 stop
+# Restart Apache 2 server on Linux/Unix sudo service apache2 restart  # Start Apache 2 server on Linux/Unix sudo service apache2 start  # Stop Apache 2 server on Linux/Unix sudo service apache2 stop  # Reload Apache 2 server on Linux/Unix &quot;No downtime!&quot; sudo service apache2 reload
+sudo systemctl restart apache2 # or sudo service apache2 restart
+# Start Apache 2 server on Linux/Unix sudo service apache2 start
+# how to stop a web server linux sudo service apache2 stop
+# Restart apche 2 server. sudo service apache2 restart  or sudo systemctl restart apache2   # Gracefully reloading is a bit faster, and there's no downtime sudo service apache2 reload

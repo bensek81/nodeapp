@@ -1,0 +1,2 @@
+__code-examples__php__laravel_makeHidden__?
+$patient_recommend_sms =PatientRecommendationSms:: where('patient_id' , $patient_id) -&gt;get() -&gt;makeHidden(['created_at','updated_at' , 'schedule_at' , 'sent_at']);

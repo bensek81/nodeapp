@@ -1,0 +1,2 @@
+__code-examples__javascript__commas_for_thousands_js__?
+var number = 3500;  console.log(new Intl.NumberFormat().format(number)); // &rarr; '3,500' if in US English locale 

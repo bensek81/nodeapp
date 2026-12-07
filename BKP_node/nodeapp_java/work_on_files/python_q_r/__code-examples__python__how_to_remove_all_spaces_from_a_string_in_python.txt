@@ -1,0 +1,7 @@
+__code-examples__python__how_to_remove_all_spaces_from_a_string_in_python__?
+string = &quot;Hello, world! Some more text here...&quot; # Just a string string.replace(&quot; &quot;, &quot;&quot;) # Replaces all instances of &quot; &quot; (spaces)with &quot;&quot; (nothing)  # string is now &quot;Hello,World!Somemoretexthere...&quot; # I hope I helped you! ;)
+.replace(&quot; &quot;, &quot;&quot;)
+sentence = ' hello  apple' sentence.strip() &gt;&gt;&gt; 'hello  apple'
+import re s = '\n \t this is a string   with a lot of whitespace\t' s = re.sub('\s+', '', s)
+sentence = '       hello  apple         ' sentence.strip() &gt;&gt;&gt; 'hello  apple'
+## Remove the Starting Spaces in Python &nbsp; string1=&quot;&nbsp;&nbsp;&nbsp; This is Test String to strip leading space&quot; print (string1.lstrip()) 

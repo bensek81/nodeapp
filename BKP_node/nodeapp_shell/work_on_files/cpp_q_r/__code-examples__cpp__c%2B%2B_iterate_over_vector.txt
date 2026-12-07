@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_iterate_over_vector__?
+std::vector&lt;int&gt; vec_of_ints(10, 1); // 10 ints all with value 1 for (int i : vec_of_ints) {          // use auto for more complex types  	std::cout &lt;&lt; vec_of_ints.at(i) &lt;&lt; &quot; &quot;;  } std::cout &lt;&lt; std::endl;
+vector&lt;int&gt; myVector;  myVector.push_back(1); myVector.push_back(2); myVector.push_back(3); myVector.push_back(4);  for(auto x: myVector){ 	cout&lt;&lt; x &lt;&lt; &quot; &quot;;  }  vector&lt;pair&lt;int,int&gt;&gt; myVectorOfPairs;  myVectorOfPairs.push_back({1,2}); myVectorOfPairs.push_back({3,4}); myVectorOfPairs.push_back({5,6}); myVectorOfPairs.push_back({7,8});  for(auto x: myVectorOfPairs){ 	cout&lt;&lt; x.first &lt;&lt; &quot; &quot; &lt;&lt; x.second &lt;&lt; endl;  }       
+for(auto const&amp; value: a) {      /* std::cout &lt;&lt; value; ... */ }
+for (auto &amp; element : vector) {     element.doSomething (); }
+vector&lt;int&gt; vi; ... for(int i : vi)    cout &lt;&lt; &quot;i = &quot; &lt;&lt; i &lt;&lt; endl;
+for(std::vector&lt;T&gt;::size_type i = 0; i != v.size(); i++) {     v[i].doSomething(); }

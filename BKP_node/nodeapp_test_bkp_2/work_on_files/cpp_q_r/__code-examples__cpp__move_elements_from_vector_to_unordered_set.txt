@@ -1,0 +1,2 @@
+__code-examples__cpp__move_elements_from_vector_to_unordered_set__?
+#include &lt;iostream&gt; #include &lt;vector&gt; #include &lt;unordered_set&gt;   int main() {     std::vector&lt;int&gt; input({ 1, 2, 2, 1, 3, 1, 4 });       std::unordered_set&lt;int&gt; set(input.begin(), input.end());       for (const int &amp;i: set) {         std::cout &lt;&lt; i &lt;&lt; &quot; &quot;;     }       return 0; }

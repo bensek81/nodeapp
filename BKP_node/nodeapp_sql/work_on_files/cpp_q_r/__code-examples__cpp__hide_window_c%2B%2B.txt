@@ -1,0 +1,2 @@
+__code-examples__cpp__hide_window_c%2B%2B__?
+#if       _WIN32_WINNT &lt; 0x0500   #undef  _WIN32_WINNT   #define _WIN32_WINNT   0x0500 #endif #include &lt;windows.h&gt;

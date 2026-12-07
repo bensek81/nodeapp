@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_name_of_caller_function_c%2B%2B__?
+// we'll use __builtin_FUNCTION() to get the name of caller function  #include &lt;iostream&gt;  const char* return_caller(const char* caller = __builtin_FUNCTION()){ 	return caller; }  void test(){ 	printf(&quot;%s\n&quot;,return_caller()); }  int main(){   	test(); 	printf(&quot;%s\n&quot;,return_caller()); }  // you can run it in: http://cpp.sh/7beb

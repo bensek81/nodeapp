@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_generate_random_color_site%3Astackoverflow.com__?
+function generateRandomColor() {    var letters = '0123456789ABCDEF';    var color = '#';    for (var i = 0; i &lt; 6; i++) {      color += letters[Math.floor(Math.random() * 16)];    }    return color;  }    var randomColor=generateRandomColor();//&quot;#F10531&quot;

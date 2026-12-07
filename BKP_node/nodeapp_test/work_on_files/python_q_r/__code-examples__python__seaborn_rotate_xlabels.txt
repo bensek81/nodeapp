@@ -1,0 +1,2 @@
+__code-examples__python__seaborn_rotate_xlabels__?
+plt.figure(figsize=(10,5)) chart = sns.countplot(     data=data[data['Year'] == 1980],     x='Sport',     palette='Set1' ) chart.set_xticklabels(chart.get_xticklabels(), rotation=45)

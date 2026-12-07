@@ -1,0 +1,3 @@
+__code-examples__python__Presskeys_in_python__?
+# in command prompt, type &quot;pip install pynput&quot; to install pynput. from pynput.keyboard import Key, Controller  keyboard = Controller() key = &quot;a&quot;  keyboard.press(key) keyboard.release(key)
+import pyautogui  # Holds down the alt key pyautogui.keyDown(&quot;alt&quot;)  # Presses the tab key once pyautogui.press(&quot;tab&quot;)  # Lets go of the alt key pyautogui.keyUp(&quot;alt&quot;)

@@ -1,0 +1,4 @@
+__code-examples__javascript__check_if_a_class_exists_javascript__?
+if(document.getElementById(&quot;myElmentID&quot;).classList.contains(&quot;hidden&quot;)){  // I have the 'hidden' class  }
+const element = document.querySelector(&quot;#box&quot;);  element.classList.contains(&quot;active&quot;);
+&lt;div id=&quot;box&quot; class=&quot;active&quot;&gt;&lt;/div&gt;

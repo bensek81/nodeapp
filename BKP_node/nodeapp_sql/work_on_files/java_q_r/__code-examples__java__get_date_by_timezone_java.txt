@@ -1,0 +1,2 @@
+__code-examples__java__get_date_by_timezone_java__?
+Date date = new Date(); DateFormat df = new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss&quot;);  // Use Madrid's time zone to format the date in df.setTimeZone(TimeZone.getTimeZone(&quot;Europe/Madrid&quot;));  System.out.println(&quot;Date and time in Madrid: &quot; + df.format(date));

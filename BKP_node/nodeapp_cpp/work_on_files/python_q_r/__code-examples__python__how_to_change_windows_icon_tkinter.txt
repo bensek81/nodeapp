@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_windows_icon_tkinter__?
+from tkinter import *  root = Tk() photo = PhotoImage(file = &quot;image.png&quot;) root.iconphoto(False, photo)

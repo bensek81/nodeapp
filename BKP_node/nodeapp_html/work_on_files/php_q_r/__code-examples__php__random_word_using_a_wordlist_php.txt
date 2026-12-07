@@ -1,0 +1,2 @@
+__code-examples__php__random_word_using_a_wordlist_php__?
+// Read the whole file into a array. $file = file('File Location');  // Getting the Words Count in the file. $wCount = count($file);  // Printing out the random word. echo $file[rand(0, $wCount - 1)];  // This is a one liner. echo file('File Location')[rand(0, count(file('File Location')) - 1)];

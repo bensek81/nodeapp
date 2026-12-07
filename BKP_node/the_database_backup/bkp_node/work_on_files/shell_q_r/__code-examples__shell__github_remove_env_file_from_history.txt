@@ -1,0 +1,2 @@
+__code-examples__shell__github_remove_env_file_from_history__?
+git filter-branch --index-filter &quot;git rm -rf --cached --ignore-unmatch .env&quot; HEAD git push --force

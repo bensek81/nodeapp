@@ -1,0 +1,2 @@
+__code-examples__cpp__insert_only_unique_values_into_vector__?
+std::vector&lt;std::string&gt; name;  .... if (std::find(name.begin(), name.end(), someName) == name.end()) {   // someName not in name, add it   name.push_back(someName); } 

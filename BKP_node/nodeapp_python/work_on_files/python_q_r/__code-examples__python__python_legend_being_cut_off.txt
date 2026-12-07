@@ -1,0 +1,2 @@
+__code-examples__python__python_legend_being_cut_off__?
+# Error: # After saving your plots, parts of the plot (legend, labels, etc) are # cut off.  # Solution: # Add bbox_inches='tight' plt.savefig('my_figure', bbox_inches='tight')

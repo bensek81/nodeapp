@@ -1,0 +1,2 @@
+__code-examples__sql__select_%2A_where_id_%3D_1%2C2%2C3__?
+SELECT * FROM Table WHERE id IN (1,2,3,4,5) AND ColB = (SELECT ColB FROM Table WHERE id IN (1,2,3,4,5) ORDER BY FIELD(id,1,2,3,4,5) LIMIT 1) 

@@ -1,0 +1,2 @@
+__code-examples__javascript__get_width_of_a_dom_element_js__?
+// Get Content + Padding + Border let box = document.querySelector('div'); let width = box.offsetWidth; let height = box.offsetHeight;  // Get Content + Padding only let box = document.querySelector('div'); let width = box.clientWidth; let height = box.clientHeight;

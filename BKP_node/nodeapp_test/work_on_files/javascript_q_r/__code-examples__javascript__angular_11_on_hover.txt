@@ -1,0 +1,4 @@
+__code-examples__javascript__angular_11_on_hover__?
+&lt;div (mouseover)=&quot;changeText=true&quot; (mouseout)=&quot;changeText=false&quot;&gt;
+  &lt;span *ngIf=&quot;changeText&quot;&gt;Show&lt;/span&gt;
+  &lt;span *ngIf=&quot;!changeText&quot;&gt;Hide&lt;/span&gt;

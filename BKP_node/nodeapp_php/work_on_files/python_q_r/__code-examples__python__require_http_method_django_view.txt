@@ -1,0 +1,2 @@
+__code-examples__python__require_http_method_django_view__?
+from django.views.decorators.http import require_http_methods  @require_http_methods([&quot;GET&quot;, &quot;POST&quot;]) def my_view(request):     # I can assume now that only GET or POST requests make it this far     # ...     pass

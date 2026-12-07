@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__how_i_get_selected_class_of_li_in_jquery__?
+<ul id="attached_deals_tab">
+    <li class="active"></li>
+    <li></li>
+    <li>
+        <ul>
+            <li class="active"></li>
+            <li></li>
+        </ul>
+    </li>
+</ul>
+
+<!--jquery code-->
+$('#attached_deals_tab li.active');
+

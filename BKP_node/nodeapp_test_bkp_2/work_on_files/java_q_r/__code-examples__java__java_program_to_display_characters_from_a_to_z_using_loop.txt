@@ -1,0 +1,2 @@
+__code-examples__java__java_program_to_display_characters_from_a_to_z_using_loop__?
+public class Characters {      public static void main(String[] args) {          char c;          for(c = 'A'; c &lt;= 'Z'; ++c)             System.out.print(c + &quot; &quot;);     } }

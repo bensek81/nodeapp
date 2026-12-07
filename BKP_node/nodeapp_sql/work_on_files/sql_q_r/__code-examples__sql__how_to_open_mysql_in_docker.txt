@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_open_mysql_in_docker__?
+# login into mysql docker logs mysql1 2&gt;&amp;1 | grep GENERATED # check the automatically generated password of root user, copy it docker exec -it mysql1 mysql -u root -p # parse and press the Enter key

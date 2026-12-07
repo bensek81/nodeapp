@@ -1,0 +1,4 @@
+__code-examples__cpp__2d_vector_print__?
+for(auto lst : vec){   for(auto e : lst){   	cout&lt;&lt;e&lt;&lt;&quot; &quot;;   }   cout&lt;&lt;endl; }	
+	for(int i=0; i&lt;v.size(); i++)  		for(int j=0; j&lt;v[i].size(); j++)    			cout&lt;&lt;v[i][j]&lt;&lt;&quot; &quot;;         cout&lt;&lt;endl;
+// A recursive function able to print a vector // of an arbitrary amount of dimensions. template&lt;typename T&gt; static void show(T vec) {   std::cout &lt;&lt; vec; }   template&lt;typename T&gt; static void show(std::vector&lt;T&gt; vec) {   int size = vec.size();   if (size &lt;= 0) {     std::cout &lt;&lt; &quot;invalid vector&quot;;     return;   }   std::cout &lt;&lt; '{';   for (int l = 0; l &lt; size - 1; l++) {     show(vec[l]);     std::cout &lt;&lt; ',';   }   show(vec[size - 1]);   std::cout &lt;&lt; '}'; }

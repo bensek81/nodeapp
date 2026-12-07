@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__setstate_to_false_after_10_sec_react_native__?
+saveAndContinue: function(e) {
+    e.preventDefault()
+
+    if(this.state.submitted==false) {
+        email = this.refs.email.getDOMNode().value
+        this.setState({email: email})
+        this.setState({submitted: !this.state.submitted});
+        setTimeout(function(){
+             this.setState({submitted:false});
+        }.bind(this),10000);  // wait 5 seconds, then reset to false
+   }
+}

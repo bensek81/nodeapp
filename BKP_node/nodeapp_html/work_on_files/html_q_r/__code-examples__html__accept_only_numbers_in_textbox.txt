@@ -1,0 +1,2 @@
+__code-examples__html__accept_only_numbers_in_textbox__?
+&lt;input type=&quot;text&quot; onkeypress=&quot;return isNumberKey(event)&quot; placeholder=&quot;Phone Number&quot;&gt; //this will accept only numbers from 0 to 9 &lt;script&gt; function isNumberKey(evt) { 	var charCode = (evt.which) ? evt.which : event.keyCode 	if (charCode &gt; 31 &amp;&amp; (charCode &lt; 48 || charCode &gt; 57)) 	return false;  	return true; } &lt;/script&gt;

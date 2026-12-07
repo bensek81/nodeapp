@@ -1,0 +1,2 @@
+__code-examples__javascript__js_date_of_tomorrow__?
+let today = new Date(); let tomorrow = new Date();  tomorrow.setDate(today.getDate() + 1);  console.log('Today: ' + today); console.log('Tomorrow: ' + tomorrow);

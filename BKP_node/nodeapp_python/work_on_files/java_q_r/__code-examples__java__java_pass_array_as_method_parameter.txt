@@ -1,0 +1,2 @@
+__code-examples__java__java_pass_array_as_method_parameter__?
+/* In java, you can create an array like this: 	new int[]{1, 2, 3}; replace `int` with whatever you want */  public static void doSomething(int[] list) { 	System.out.println(&quot;Something is done.&quot;);  }  public static void main(String[] args) {   	doSomething(new int[]{1, 2, 3}); }

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_get_if_IE11__?
+var isIE11 = !!window.MSInputMethodContext &amp;&amp; !!document.documentMode;   // true on IE11   // false on Edge and other IEs/browsers.

@@ -1,0 +1,4 @@
+__code-examples__java__current_app_version_check_in_android__?
+String versionName = context.getPackageManager()     .getPackageInfo(context.getPackageName(), 0).versionName;
+PackageManager manager = this.getPackageManager(); PackageInfo info = manager.getPackageInfo(this.getPackageName(), PackageManager.GET_ACTIVITIES); Toast.makeText(this,      &quot;PackageName = &quot; + info.packageName + &quot;\nVersionCode = &quot;        + info.versionCode + &quot;\nVersionName = &quot;        + info.versionName + &quot;\nPermissions = &quot; + info.permissions, Toast.LENGTH_SHORT).show();
+private String getCurrentVersion(){ PackageManager pm = this.getPackageManager(); PackageInfo pInfo = null;          try {             pInfo =  pm.getPackageInfo(this.getPackageName(),0);          } catch (PackageManager.NameNotFoundException e1) {             e1.printStackTrace();         }         String currentVersion = pInfo.versionName;          return currentVersion;     }

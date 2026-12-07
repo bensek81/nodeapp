@@ -1,0 +1,2 @@
+__code-examples__sql__timestamp_ascending_order_vs_descending_order_sql__?
+SELECT timestamp FROM randomTable ORDER BY timestamp ASC &gt;2012-07-11 17:34:57 &gt;2012-07-11 17:33:07 &gt;2012-07-11 17:33:28  SELECT timestamp FROM randomTable ORDER BY timestamp DESC &gt;2012-07-11 17:33:07 &gt;2012-07-11 17:33:28 &gt;2012-07-11 17:34:57

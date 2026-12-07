@@ -1,0 +1,2 @@
+__code-examples__php__convert_any_phone_number_in_us_number_format_php__?
+$numbers = explode(&quot;\n&quot;, '(111) 222-3333 ((111) 222-3333 1112223333 111 222-3333 111-222-3333 (111)2223333 +11234567890     1-8002353551     123-456-7890   -Hello! +1 - 1234567890  ');   foreach($numbers as $number) {     print preg_replace('~.*(\d{3})[^\d]{0,7}(\d{3})[^\d]{0,7}(\d{4}).*~', '($1) $2-$3', $number). &quot;\n&quot;; }

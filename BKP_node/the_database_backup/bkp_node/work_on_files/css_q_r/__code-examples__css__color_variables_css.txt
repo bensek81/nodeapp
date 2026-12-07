@@ -1,0 +1,4 @@
+__code-examples__css__color_variables_css__?
+:root {   --main-bg-color: coral; }  #div1 {   background-color: var(--main-bg-color); }  #div2 {   background-color: var(--main-bg-color); }
+:root {   --blue: #1e90ff;   --white: #ffffff; }  body { background-color: var(--blue); }  h2 { border-bottom: 2px solid var(--blue); }  .container {   color: var(--blue);   background-color: var(--white);   padding: 15px; }
+:root {     --main-bg-color: brown;   }    .uno {     color: white;     background-color: var(--main-bg-color);     margin: 10px;     width: 50px;     height: 50px;     display: inline-block; }

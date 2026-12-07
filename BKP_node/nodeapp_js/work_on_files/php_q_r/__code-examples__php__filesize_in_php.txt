@@ -1,0 +1,5 @@
+__code-examples__php__filesize_in_php__?
+$file = '/path/to/your/file'; $filesize = filesize($file); // bytes $filesize = round($filesize / 1024 / 1024, 1); // megabytes with 1 digit &nbsp; echo &quot;The size of your file is $filesize MB.&quot;; 
+$fileSizeInBytes=filesize(&quot;/path/to/myfile.txt&quot;); 
+$file = '/path/to/your/file'; $filesize = filesize($file); // bytes $filesize = round($filesize / 1024, 2); // kilobytes with two digits &nbsp; echo &quot;The size of your file is $filesize KB.&quot;; 
+$file = '/path/to/your/file'; $filesize = filesize($file); &nbsp; echo &quot;The size of your file is $filesize bytes.&quot;; 

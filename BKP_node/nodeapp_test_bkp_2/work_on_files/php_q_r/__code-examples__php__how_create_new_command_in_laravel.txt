@@ -1,0 +1,6 @@
+__code-examples__php__how_create_new_command_in_laravel__?
+php artisan make:command SendEmails
+php artisan make:command SendEmail
+php artisan make:command CommandName
+/**  * The name and signature of the console command.  *  * @var string  */ protected $signature = 'email:send {user} {--queue}';
+php artisan email:send 1 --queue

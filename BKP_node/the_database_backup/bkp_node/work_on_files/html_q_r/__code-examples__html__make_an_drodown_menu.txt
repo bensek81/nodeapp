@@ -1,0 +1,3 @@
+__code-examples__html__make_an_drodown_menu__?
+/*The css file*/ nav {   background-color: black;   max-width: 300px;   margin: 10px; } nav li ul {   visibility: hidden;   height: 0; } nav &gt; ul &gt; li:hover ul { 	visibility: visible;   	height: 100px;   	width: 60px;   	transition-delay: 0.5s; } 
+&lt;!--on the html document--&gt; &lt;nav&gt; 	&lt;ul&gt;     	&lt;li&gt;         &lt;a href=&quot;#&quot;&gt;Hello&lt;/a&gt;         	&lt;ul&gt;             	&lt;li&gt;World!&lt;/li&gt;                 &lt;li&gt;This is a dropdown&lt;/li&gt;             &lt;/ul&gt;         &lt;/li&gt;   &lt;/ul&gt; &lt;/nav&gt;

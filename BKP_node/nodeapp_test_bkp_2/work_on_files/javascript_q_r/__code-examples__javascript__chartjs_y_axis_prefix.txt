@@ -1,0 +1,2 @@
+__code-examples__javascript__chartjs_y_axis_prefix__?
+var options = {     scales: {         yAxes: [             {                 ticks: {                     callback: function(label, index, labels) {                         return label/1000+'k';                     }                 },                 scaleLabel: {                     display: true,                     labelString: '1k = 1000'                 }             }         ]     } }

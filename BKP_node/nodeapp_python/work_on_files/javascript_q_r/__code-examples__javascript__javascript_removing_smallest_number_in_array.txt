@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_removing_smallest_number_in_array__?
+function removeSmallest(arr) {     var min = Math.min(...arr);     return arr.filter(e =&gt; e != min); }

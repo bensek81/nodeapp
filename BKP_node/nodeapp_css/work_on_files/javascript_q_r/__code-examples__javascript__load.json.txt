@@ -1,0 +1,6 @@
+__code-examples__javascript__load.json__?
+import json  with open('data.txt') as json_file:     data = json.load(json_file)
+{ 	&quot;values&quot;: [ 		&quot;init:load&quot; 	] }
+import json  with open('path_to_file/person.json') as f:   data = json.load(f) print(data)  flx = json.dumps(data, ensure_ascii=False, indent=4) print(flx)
+ import json  with open('path_to_file/person.json') as f:   data = json.load(f)
+ import json  with open('path_to_file/person.json') as f:   data = json.load(f)  # Output: {'name': 'Bob', 'languages': ['English', 'Fench']} print(data) 

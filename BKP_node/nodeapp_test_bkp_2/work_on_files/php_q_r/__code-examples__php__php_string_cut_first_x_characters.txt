@@ -1,0 +1,3 @@
+__code-examples__php__php_string_cut_first_x_characters__?
+$str = &quot;The quick brown fox jumps over the lazy dog.&quot; $str2 = substr($str, 4); // &quot;quick brown fox jumps over the lazy dog.&quot; 
+$str = substr($str, 1);

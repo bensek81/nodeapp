@@ -1,0 +1,7 @@
+__code-examples__css__background_cover_css__?
+html {    background: url(images/bg.jpg) no-repeat      center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+#example1 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: auto; }  #example2 {   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 300px 100px; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: cover; }
+ /* To make an Image fit the Screen*/   METHOD - 1  html {    background: url(images/yourImage.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }  METHOD - 2  IMP: To make sure that the image covers the whole screen,  you must apply **height: 100%** to both &lt;html&gt; and &lt;body&gt;:  body, html {   height: 100%; } 
+-webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover;

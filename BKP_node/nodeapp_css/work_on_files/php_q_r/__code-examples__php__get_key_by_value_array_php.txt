@@ -1,0 +1,2 @@
+__code-examples__php__get_key_by_value_array_php__?
+ &lt;?php $array&nbsp;=&nbsp;array(0&nbsp;=&gt;&nbsp;'blue',&nbsp;1&nbsp;=&gt;&nbsp;'red',&nbsp;2&nbsp;=&gt;&nbsp;'green',&nbsp;3&nbsp;=&gt;&nbsp;'red');  $key&nbsp;=&nbsp;array_search('green',&nbsp;$array);&nbsp;//&nbsp;$key&nbsp;=&nbsp;2; $key&nbsp;=&nbsp;array_search('red',&nbsp;$array);&nbsp;&nbsp;&nbsp;//&nbsp;$key&nbsp;=&nbsp;1; ?&gt;  

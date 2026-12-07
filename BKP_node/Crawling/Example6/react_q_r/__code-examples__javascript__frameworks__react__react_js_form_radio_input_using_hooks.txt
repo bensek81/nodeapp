@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__react_js_form_radio_input_using_hooks__?
+<Form.Group inline>
+    <label>Gender</label>
+    <Form.Radio label="Male" checked={gender === 'Male'} value="Male" onClick={() => setGender('Male')} />
+    <Form.Radio label="Female" checked={gender === 'Female'} value="Female" onClick={() => setGender('Female')} />
+</Form.Group>
+__code-examples__javascript__frameworks__react__react_js_form_radio_input_using_hooks__?
+<Form.Field control={Radio} label="Male" checked={gender === 'Male'} value="Male" onClick={() => setGender('Male')} />
+<Form.Field control={Radio} label="Female" checked={gender === 'Female'} value="Female" onClick={() => setGender('Female')} />

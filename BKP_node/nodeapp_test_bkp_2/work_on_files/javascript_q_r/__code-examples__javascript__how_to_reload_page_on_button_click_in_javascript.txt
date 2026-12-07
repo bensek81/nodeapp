@@ -1,0 +1,7 @@
+__code-examples__javascript__how_to_reload_page_on_button_click_in_javascript__?
+&lt;button type=&quot;button&quot; onClick=&quot;refreshPage()&quot;&gt;Close&lt;/button&gt;  &lt;script&gt; function refreshPage(){     window.location.reload(); }  &lt;/script&gt; 
+&lt;button type=&quot;button&quot; onClick=&quot;window.location.reload();&quot;&gt;Close&lt;/button&gt;
+const reloadtButton = document.querySelector(&quot;#reload&quot;); // Reload everything: function reload() {     reload = location.reload(); } // Event listeners for reload reloadButton.addEventListener(&quot;click&quot;, reload, false);
+&lt;button type=&quot;button&quot; onClick=&quot;refreshPage()&quot;&gt;Close&lt;/button&gt;  &lt;script&gt; function refreshPage(){     window.location.reload(); }  &lt;/script&gt;
+document.querySelector(&quot;.again&quot;).addEventListener(&quot;click&quot;, function reload(){   reload=location.reload(); })
+document.querySelector(&quot;.again&quot;).addEventListener(&quot;click&quot;, function (){   location.reload(); })

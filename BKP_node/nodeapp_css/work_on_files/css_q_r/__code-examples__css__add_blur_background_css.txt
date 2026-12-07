@@ -1,0 +1,5 @@
+__code-examples__css__add_blur_background_css__?
+/* Answer to &quot;blur behind element css&quot; */  /* 	This blurs everything behind the element it's applied to */  backdrop-filter: blur(10px);
+/* Keyword value */ backdrop-filter: none;  /* URL to SVG filter */ backdrop-filter: url(commonfilters.svg#filter);  /* &lt;filter-function&gt; values */ backdrop-filter: blur(2px); backdrop-filter: brightness(60%); backdrop-filter: contrast(40%); backdrop-filter: drop-shadow(4px 4px 10px blue); backdrop-filter: grayscale(30%); backdrop-filter: hue-rotate(120deg); backdrop-filter: invert(70%); backdrop-filter: opacity(20%); backdrop-filter: sepia(90%); backdrop-filter: saturate(80%);  /* Multiple filters */ backdrop-filter: url(filters.svg#filter) blur(4px) saturate(150%);  /* Global values */ backdrop-filter: inherit; backdrop-filter: initial; backdrop-filter: unset;
+backdrop-filter: blur(5px);
+// best workaround is two images layered... (one on left is on top) background-image: url(opaque_blurred.png), url(regular_bakground_img.jpg); // BAM! that right there is worth at least a buck donation ;-)

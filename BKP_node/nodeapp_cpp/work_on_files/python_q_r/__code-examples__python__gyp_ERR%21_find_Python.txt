@@ -1,0 +1,4 @@
+__code-examples__python__gyp_ERR%21_find_Python__?
+npm --add-python-to-path='true' --debug install --global windows-build-tools 
+FROM node:alpine as build-stage RUN apk add --no-cache python3 py3-pip make g++ 
+apt-get update      apt-get install python2.7     ln -s /usr/bin/python2.7 /usr/bin/python 

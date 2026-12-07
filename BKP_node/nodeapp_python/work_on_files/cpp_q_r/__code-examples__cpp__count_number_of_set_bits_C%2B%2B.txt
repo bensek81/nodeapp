@@ -1,0 +1,4 @@
+__code-examples__cpp__count_number_of_set_bits_C%2B%2B__?
+//Method 1 	int count = __builtin_popcount(number); //Method 2 	int count = 0;     while (number) {         count += number &amp; 1;         n &gt;&gt;= 1;     }
+int hammingWeight(uint32_t n) {     int count = 0;          while (n) {         n &amp;= (n - 1);         count++;     }          return count; }
+//Method 1    int count = 0;    while (n)    {         count++;         n &gt;&gt;= 1;     } //Method 2 	int count = (int)log2(number)+1;

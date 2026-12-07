@@ -1,0 +1,6 @@
+__code-examples__php__mage_log_magento_2__?
+&lt;?php   $writer = new \Zend\Log\Writer\Stream(BP . '/var/log/MYLOGFILE.log');   $logger = new \Zend\Log\Logger();   $logger-&gt;addWriter($writer);   $logger-&gt;info('Your text message'); ?&gt;
+&lt;?php   $writer = new \Zend\Log\Writer\Stream(BP . '/var/log/logfile.log');   $logger = new \Zend\Log\Logger();   $logger-&gt;addWriter($writer);   $logger-&gt;info('Simple Text Log'); // Simple Text Log   $logger-&gt;info('Array Log'.print_r($myArrayVar, true)); // Array Log ?&gt;
+$writer = new \Zend\Log\Writer\Stream(BP . '/var/log/test.log'); $logger = new \Zend\Log\Logger(); $logger-&gt;addWriter($writer); $logger-&gt;info('Your text message'); 
+Mage::log('message',null,'logfile.log',true); Mage::log(print_r($arr, 1), null, 'logfile.log',true);
+\Magento\Framework\App\ObjectManager::getInstance()-&gt;get(\Psr\Log\LoggerInterface::class)-&gt;debug('Your message here');

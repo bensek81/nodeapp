@@ -1,0 +1,3 @@
+__code-examples__shell__pull_remote_branches__?
+git fetch origin git checkout --track origin/&lt;remote_branch_name&gt; 
+git branch --track &lt;branch-name&gt; origin/&lt;branch-name&gt;

@@ -1,0 +1,2 @@
+__code-examples__php__token_delete_laravel__?
+public function logout() {     Auth::user()-&gt;tokens-&gt;each(function($token, $key) {         $token-&gt;delete();     });      return response()-&gt;json('Successfully logged out'); }

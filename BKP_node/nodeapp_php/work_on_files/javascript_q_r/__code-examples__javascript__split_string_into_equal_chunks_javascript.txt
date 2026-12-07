@@ -1,0 +1,2 @@
+__code-examples__javascript__split_string_into_equal_chunks_javascript__?
+var str=&quot;hello how are you&quot; var size=3 console.log(str.match(new RegExp('.{1,' + size + '}', 'g'))) //returns [&quot;hel&quot;,&quot;lo &quot;,&quot;how&quot;,&quot; ar&quot;,&quot;e y&quot;,&quot;ou&quot;]

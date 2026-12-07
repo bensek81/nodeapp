@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_5_precision_float_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstdio&gt; using namespace std;  int main()  {     // This code helps you to print a number with desired decimal     double Number=10.3454;     printf(&quot;%.3lf&quot;,Number);      return 0; }

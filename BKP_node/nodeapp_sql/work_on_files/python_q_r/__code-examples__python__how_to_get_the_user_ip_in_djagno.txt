@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_the_user_ip_in_djagno__?
+def get_client_ip(request):     x_forwarded_for = request.META.get('HTTP_X_FORWARDED_FOR')     if x_forwarded_for:         ip = x_forwarded_for.split(',')[0]     else:         ip = request.META.get('REMOTE_ADDR')     return ip

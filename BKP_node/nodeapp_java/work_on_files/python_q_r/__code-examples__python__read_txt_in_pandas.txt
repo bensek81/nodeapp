@@ -1,0 +1,3 @@
+__code-examples__python__read_txt_in_pandas__?
+df = pd.read_csv('output_list.txt', sep=&quot; &quot;, header=None, names=[&quot;a&quot;, &quot;b&quot;, &quot;c&quot;])
+data = pd.read_csv('output_list.txt', sep=&quot; &quot;, header=None) data.columns = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;etc.&quot;]

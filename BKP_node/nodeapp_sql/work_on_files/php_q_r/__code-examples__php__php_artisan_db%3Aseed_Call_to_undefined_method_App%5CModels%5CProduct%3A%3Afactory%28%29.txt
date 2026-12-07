@@ -1,0 +1,2 @@
+__code-examples__php__php_artisan_db%3Aseed_Call_to_undefined_method_App%5CModels%5CProduct%3A%3Afactory%28%29__?
+//When running: php artisan db:seed  //Occurs de error: Call to undefined method App\Models\[YOUR_MODEL_NAME]::factory()  //Fix - Add the following line to your model &quot;use HasFactory;&quot; class [YOUR_MODEL_NAME] extends Model {     use HasFactory;   	//... }

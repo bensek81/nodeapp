@@ -1,0 +1,2 @@
+__code-examples__php__php_detect_base64_encoding__?
+function is_base64_encoded($data) {     if (preg_match('%^[a-zA-Z0-9/+]*={0,2}$%', $data)) {        return TRUE;     } else {        return FALSE;     } };  is_base64_encoded(&quot;iash21iawhdj98UH3&quot;); // true is_base64_encoded(&quot;#iu3498r&quot;); // false is_base64_encoded(&quot;asiudfh9w=8uihf&quot;); // false is_base64_encoded(&quot;a398UIhnj43f/1!+sadfh3w84hduihhjw==&quot;); // false

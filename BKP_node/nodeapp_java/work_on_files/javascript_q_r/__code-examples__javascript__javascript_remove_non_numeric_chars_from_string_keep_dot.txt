@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_remove_non_numeric_chars_from_string_keep_dot__?
+var s = &quot;-12345.50 &euro;&quot;.replace(/[^\d.-]/g, ''); // gives &quot;-12345.50&quot;

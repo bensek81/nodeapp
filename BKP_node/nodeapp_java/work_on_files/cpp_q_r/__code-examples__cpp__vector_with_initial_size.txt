@@ -1,0 +1,4 @@
+__code-examples__cpp__vector_with_initial_size__?
+vector&lt;vector&lt;int&gt;&gt; v(10, vector&lt;int&gt;(10));
+vector&lt;vector&lt;vector&lt;double&gt;&gt;&gt; f(3, vector&lt;vector&lt;double&gt;&gt;(4, vector&lt;double&gt;(5))); 
+std::vector&lt;std::string&gt; vec(20000); 

@@ -1,0 +1,5 @@
+__code-examples__css__conditionally_assign_a_css_class_angular_9__?
+[ngClass]=&quot;{'my-class': step=='step1'}&quot;
+&lt;div    [className]=&quot;isActive ? 'active' : 'inactive'&quot;&gt; &lt;/div&gt; 
+&lt;div [ngClass]=&quot;{'message': info.priority &lt; 10,                  'warn': info.priority &gt; 10 &amp;&amp; info.priority &lt; 20,                   'error': info.priority &gt; 30}&quot;&gt;  {{info.text}}  &lt;/div&gt;  
+[ngClass]=&quot;{'my-class': step=='step1', 'my-class2':step=='step2' }&quot;

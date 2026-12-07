@@ -1,0 +1,10 @@
+3765
+
+Tue Oct 12 2021 10:59:58 GMT+0100 (GMT+01:00)
+
+ sql cast as
+
+CAST('2006-04-25T15:50:59.997' AS date) AS Date,
+CAST('2006-04-25T15:50:59.997' AS time) AS Time,
+CAST('2006-04-25T15:50:59.997' AS datetime) AS Datetime,
+

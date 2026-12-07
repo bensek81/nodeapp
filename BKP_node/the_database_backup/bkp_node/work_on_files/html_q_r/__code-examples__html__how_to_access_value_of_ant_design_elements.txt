@@ -1,0 +1,2 @@
+__code-examples__html__how_to_access_value_of_ant_design_elements__?
+&lt;Form.Item label=&quot;Category&quot;&gt;   &lt;Select      onChange={(value) =&gt; {       alert(value)     }}      name=&quot;category&quot;      placeholder=&quot;Please select a category&quot;&gt;       &lt;Option value=&quot;Fruit&quot;&gt;Fruit&lt;/Option&gt;       &lt;Option value=&quot;Vegetable&quot;&gt;Vegetable&lt;/Option&gt;       &lt;Option value=&quot;Poultry&quot;&gt;Poultry&lt;/Option&gt;   &lt;/Select&gt; &lt;/Form.Item&gt; 

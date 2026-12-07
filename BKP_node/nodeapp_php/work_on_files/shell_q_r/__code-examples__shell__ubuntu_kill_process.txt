@@ -1,0 +1,7 @@
+__code-examples__shell__ubuntu_kill_process__?
+sudo kill -9 $(sudo lsof -t -i:9001) 
+pidof slack  9734 9718 9716 9708 9622 9619 sudo kill -9 process_id  pidof apt  9734 9718 9716 9708 9622 9619 sudo kill -9 9734 9718 9716 9708 9622 9619  
+sudo kill -9 process_id
+kill -9 44475
+ps aux | grep chrome
+ps -ax | grep application name 

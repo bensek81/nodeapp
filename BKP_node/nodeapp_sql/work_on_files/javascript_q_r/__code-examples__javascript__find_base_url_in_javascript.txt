@@ -1,0 +1,2 @@
+__code-examples__javascript__find_base_url_in_javascript__?
+var base_url = window.location.origin;  var host = window.location.host;  var pathArray = window.location.pathname.split( '/' ); 

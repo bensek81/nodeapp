@@ -1,0 +1,2 @@
+__code-examples__sql__execut_sql_python__?
+# connect database and create cursor here import sqlite3  conn = sqlite3.connect('File.Name') cur = conn.cursor() # statement to be executed cur.execute(&quot;&quot;&quot;SELECT COL_NAME FROM TABLE_NAME LIMIT 5;&quot;&quot;&quot;).fetchall() 

@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__create_react_element_with_string__?
+mport React from 'react'
+
+const MyComponent = 'div'
+
+function App() {
+  return (
+    <div>
+      <h1>Hello</h1>
+      <hr />
+      <MyComponent>
+        <h3>I am inside a {'<div />'} element</h3>
+      </MyComponent>
+    </div>
+  )
+}

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_use_python_as_backend_in_android__?
+//you can use Chaquopy //for more information you can see the documention of chaquopy.  buildscript {     repositories {         ...         maven { url &quot;https://chaquo.com/maven&quot; }     }     dependencies {         ...         classpath &quot;com.chaquo.python:gradle:9.1.0&quot;     } } 

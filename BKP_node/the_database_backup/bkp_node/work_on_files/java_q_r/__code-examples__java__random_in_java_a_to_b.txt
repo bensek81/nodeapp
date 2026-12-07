@@ -1,0 +1,4 @@
+__code-examples__java__random_in_java_a_to_b__?
+import java.util.Random;  Random rand = new Random(); int random_integer = rand.nextInt(upperbound-lowerbound) + lowerbound;
+Min + (int)(Math.random() * ((Max - Min) + 1)) 
+int rand = ThreadLocalRandom.current().nextInt(x,y);

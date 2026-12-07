@@ -1,0 +1,7 @@
+__code-examples__javascript__js_foreach_querySelectorAll__?
+const allSpanElements = document.querySelectorAll('span');  allSpanElements.forEach((spanElement) =&gt; {   	// Here comes the Code that should be executed on every Element, e.g. 	spanElement.innerHTML = &quot;This Content will appear on every span Element now&quot;; });
+var container = document.querySelector(&quot;#test&quot;); var matches = container.querySelectorAll(&quot;div.highlighted &gt; p&quot;);
+var matches = document.querySelectorAll(&quot;p&quot;);
+&lt;article class=&quot;article first&quot;&gt;   &lt;div class=&quot;wrapper&quot;&gt;      &lt;div class=&quot;oferts&quot;&gt;        &lt;div class=&quot;pro&quot;&gt;&lt;/div&gt;        &lt;h1&gt;This is the Pro Version&lt;/h1&gt;       &lt;/div&gt;     &lt;div class=&quot;oferts&quot;&gt;        &lt;div class=&quot;normal&quot;&gt;&lt;/div&gt;        &lt;h1&gt;This is the normal Version&lt;/h1&gt;       &lt;/div&gt;   &lt;/div&gt; &lt;/article&gt;   // You will get a NodeList as Output // Try to do : console.log(typeof(oferts)) And you will see the type &lt;script&gt; var articleFirst = document.querySelectorAll(&quot;article.first&quot;); console.log(articleFirst) var oferts = articleFirst[0].querySelectorAll(&quot;.oferts&quot;); console.log(oferts) &lt;/script&gt;
+elementList = parentNode.querySelectorAll(selectors); 
+var matches = document.querySelectorAll(&quot;div.note, div.alert&quot;); 

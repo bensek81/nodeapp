@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_click_event__?
+$( &quot;#target&quot; ).click(function() {   alert( &quot;Handler for .click() called.&quot; ); });
+$('#selector').on('click',function(){     //Your code here });                  
+$( &quot;#other&quot; ).click(function() {   $( &quot;#target&quot; ).click(); }); 
+$( &quot;#target&quot; ).click(function() {   alert( &quot;Handler for .click() called.&quot; ); }); 
+//Click for event to trigger  $( &quot;#target&quot; ).click(function() {   alert( &quot;Handler for .click() called.&quot; ); });
+$(document).on(&quot;click&quot;,&quot;#test-element&quot;,function() {});

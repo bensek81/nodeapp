@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__dom_jquery__?
+$("#demo").text();                  // returns text content
+$("#demo").html();                  // returns content, including HTML markup
+$("#demo").val();                   // returns field value
+$("#demo").html('Hey <em>yo</em>'); // sets HTML content

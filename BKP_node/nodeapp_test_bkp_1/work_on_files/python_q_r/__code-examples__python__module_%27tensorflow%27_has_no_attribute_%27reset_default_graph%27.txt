@@ -1,0 +1,4 @@
+__code-examples__python__module_%27tensorflow%27_has_no_attribute_%27reset_default_graph%27__?
+import tensorflow as tf tf.compat.v1.reset_default_graph()
+from tensorflow.python.framework import ops ops.reset_default_graph()
+reset_default_graph

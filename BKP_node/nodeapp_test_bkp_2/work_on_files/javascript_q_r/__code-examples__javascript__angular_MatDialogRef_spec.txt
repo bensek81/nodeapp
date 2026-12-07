@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_MatDialogRef_spec__?
+Import {MatdialogModule,MatDialogRef} from '@angular/material/dialog';  TestBed.configureTestingModule({ declarations: [componentName], imports: [MatdialogModule], providers: [{provide : MatDialogRef, useValue : {}}] }); 

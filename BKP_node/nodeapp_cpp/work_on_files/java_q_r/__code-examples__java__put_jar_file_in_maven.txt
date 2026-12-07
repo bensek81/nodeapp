@@ -1,0 +1,2 @@
+__code-examples__java__put_jar_file_in_maven__?
+mvn install:install-file \    -Dfile=&lt;path-to-file&gt; \    -DgroupId=&lt;group-id&gt; \    -DartifactId=&lt;artifact-id&gt; \    -Dversion=&lt;version&gt; \    -Dpackaging=&lt;packaging&gt; \    -DgeneratePom=true 

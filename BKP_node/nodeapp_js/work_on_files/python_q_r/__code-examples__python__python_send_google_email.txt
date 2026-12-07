@@ -1,0 +1,2 @@
+__code-examples__python__python_send_google_email__?
+from smtplib import SMTP  ''' !!! Note !!! https://myaccount.google.com/u/1/lesssecureapps?gar=1&amp;pli=1&amp;rapt=AEjHL4MdKbqmGDVY3kiBYKtpeM_epFUujma99D11-QkUh52EZnY1B077b6t81iePtPUigZVoTrOD9Gue1wUA2UVgFoC7rXnGdA go to this link and enable =&gt; Less secure app access  '''  server = SMTP('smtp.gmail.com',587) # TLS =&gt; 587  OR  SSL =&gt; 465  (TLS is more secure)  server.starttls() server.login('Sender@gmail.com','Sender_Password') server.sendmail('Sender@gmail.com','Receiver@gmail.com','message here') server.quit() 

@@ -1,0 +1,4 @@
+__code-examples__cpp__dereferencing_pointer_in_cpp__?
+int x = 5; int *p = &amp;x;  x = x + 4; x = *p + 4; *p = *p + 4;  cout &lt;&lt; x; //Output is 17
+int number; int value; int * pNumber;  number = 5; pNumber = &amp;number;  assert(pNumber); // check before dereferenceing to prevent errors value = *pNumber // Use * to dereference the pointer
+value = *pointer // Use * to dereference the pointer

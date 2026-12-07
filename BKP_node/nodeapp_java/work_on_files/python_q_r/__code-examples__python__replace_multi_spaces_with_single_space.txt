@@ -1,0 +1,2 @@
+__code-examples__python__replace_multi_spaces_with_single_space__?
+import re re.sub(' +', ' ', 'The     quick brown    fox') 'The quick brown fox'

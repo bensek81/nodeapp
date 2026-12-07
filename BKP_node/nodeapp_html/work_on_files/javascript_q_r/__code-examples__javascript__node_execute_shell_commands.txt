@@ -1,0 +1,2 @@
+__code-examples__javascript__node_execute_shell_commands__?
+const { exec } = require(&quot;child_process&quot;); exec(&quot;cat index.js&quot;, (error, data, getter) =&gt; { 	if(error){ 		console.log(&quot;error&quot;,error.message); 		return; 	} 	if(getter){ 		console.log(&quot;data&quot;,data); 		return; 	} 	console.log(&quot;data&quot;,data);  }); 

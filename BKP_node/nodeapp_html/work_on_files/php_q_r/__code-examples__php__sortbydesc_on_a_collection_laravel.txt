@@ -1,0 +1,3 @@
+__code-examples__php__sortbydesc_on_a_collection_laravel__?
+$response = $f_games-&gt;merge($s_games)-&gt;sortByDesc('id')-&gt;values(); 
+$collection = collect([5, 3, 1, 2, 4]);  $sorted = $collection-&gt;sort();  $sorted-&gt;values()-&gt;all();  // [1, 2, 3, 4, 5]

@@ -1,0 +1,6 @@
+__code-examples__python__how_to_drop_the_index_column_in_pandas__?
+df.reset_index(drop=True)
+cols = [1,2,4,5,12] df.drop(df.columns[cols],axis=1,inplace=True) 
+&gt;&gt;&gt; df.reset_index(drop=True)     class  max_speed 0    bird      389.0 1    bird       24.0 2  mammal       80.5 3  mammal        NaN 
+df.reset_index(drop=True, inplace=True)
+ df.to_csv(filename, index=False) 

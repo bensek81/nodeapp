@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__if_statement_in_react_native__?
+renderConditionalText() {
+    if (this.state.isSignUp) {
+        return <Text> Sign Up </Text>;
+    }
+     return <Text> Forgot Password </Text>; 
+}

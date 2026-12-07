@@ -1,0 +1,3 @@
+__code-examples__cpp__max_product_subarray_leetcode__?
+Input: [2,3,-2,4] Output: 6 Explanation:&nbsp;[2,3] has the largest product 6. 
+def approach3(nums):     ans = nums[0]     subarr_sum = nums[0]      for i in range(1, len(nums)):         subarr_sum = max(nums[i], nums[i] + subarr_sum)         ans = max(ans, subarr_sum)      return ans 

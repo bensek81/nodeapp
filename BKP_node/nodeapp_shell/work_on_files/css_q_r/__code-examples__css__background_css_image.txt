@@ -1,0 +1,7 @@
+__code-examples__css__background_css_image__?
+background-image: url(&quot;image.png&quot;); background-position: center; background-repeat: no-repeat; background-size: cover;
+&lt;style&gt; body {   background-image: url('img_girl.jpg');   background-repeat: no-repeat;   background-attachment: fixed;   background-size: cover; } &lt;/style&gt;
+body {  background-image: url(&quot;paper.gif&quot;);  background-color: #cccccc; }
+.wrapper {     background: url('./images/homeBg.png') no-repeat;     background-size: 100vw;      float: left;     height: 100vw;     width: 100vw; } 
+/*Transparent Background Image*/  background: linear-gradient(rgba(0,0,0,0.5),   rgba(0, 0, 0, 0.5)), url(milano-gallery.jpg) no-repeat center center fixed;   background-size: cover; /* Fills entire page with image, no white space Scales image as needed Retains image proportions (aspect ratio) Image is centered on page Does not cause scrollbars As cross-browser compatible as possible */
+background-image: url('./image.jpg');

@@ -1,0 +1,5 @@
+__code-examples__sql__download_sql_server_for_mac__?
+alias mysqlstart='sudo /usr/local/mysql/support-files/mysql.server start' alias mysqlstop='sudo /usr/local/mysql/support-files/mysql.server stop' 
+sudo docker pull mcr.microsoft.com/mssql/server:2019-latest 
+1. Pull MSSQL Server from Dockerdocker pull microsoft/msssql-server-linux2. Create an Instance and Serverdocker run -d &mdash; name MSSQL_Server -e &lsquo;ACCEPT_EULA=Y&rsquo; -e &lsquo;SA_PASSWORD= mypassword&rsquo; -p 1433:1433 microsoft/mssql- server-linux3. Download node and install SQL CLI as Adminnpm install -g sql-cli4. Check the containerdocker ps -a5. Run the Servermssql -u sa -p &lt;mypassword&gt;
+select @@version 

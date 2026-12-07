@@ -1,0 +1,2 @@
+__code-examples__sql__check_mysql_port_ubuntu__?
+mysql -u root mysql&gt; SHOW GLOBAL VARIABLES LIKE 'PORT'; # Default port is 3306 for MySQL

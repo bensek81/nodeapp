@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_sort_a_populated_data_in_mongoose__?
+Group   .find({})   .populate({path: 'Members', options: { sort: { 'created_at': -1 } } })

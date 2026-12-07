@@ -1,0 +1,3 @@
+__code-examples__html__random_number_text_in_html__?
+&lt;button class=&quot;button&quot; onclick=&quot;RandomID();&quot; style=&quot;font-family: sans-serif;&quot;&gt;RUN&lt;/button&gt; &lt;input class=&quot;input&quot; type=&quot;text&quot; id=&quot;id&quot; name=&quot;id&quot; size=&quot;3&quot; readonly /&gt;
+function RandomID() {   var value;   var rnd = Math.floor(Math.random() * 11);    if (rnd === 7)     value = &quot;Wassup&quot;;   else if (rnd &lt;= 5)     value = &quot;Hello&quot;;   else     value = rnd;    document.getElementById('id').value = value; }

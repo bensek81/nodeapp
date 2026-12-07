@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_on_mac_m1__?
+docker run -d --name MySQLServer -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=your_password' -p 1433:1433 mcr.microsoft.com/azure-sql-edge 

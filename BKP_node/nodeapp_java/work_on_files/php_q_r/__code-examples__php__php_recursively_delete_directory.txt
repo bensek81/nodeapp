@@ -1,0 +1,2 @@
+__code-examples__php__php_recursively_delete_directory__?
+function removeDirectory($path) {  	$files = glob($path . '/*'); 	foreach ($files as $file) { 		is_dir($file) ? removeDirectory($file) : unlink($file); 	} 	rmdir($path);  	return; }

@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+//jQuery 1.6+ use
+$('.checkbox').prop('checked', true);  //false for uncheck
+//jQuery 1.5.x and below use
+$('.checkbox').attr('checked', true);  //false for uncheck__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+//jQuery 1.6+ use:
+$('.checkboxClass').prop('checked', true);
+//jQuery 1.5.x and below use:
+$('.checkboxClass').attr('checked', true);__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+//For jQuery 1.6 and above
+$('#myCheckBoxID').prop('checked', true);
+//For jQuery Before 1.6
+$('#myCheckBoxID').attr('checked','checked');__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+<input type="checkbox" name="vehicle3" value="Boat" checked>
+
+#If if helps you give it Thumbs up__code-examples__javascript__frameworks__jquery__checkbox_set_checked_jquery__?
+.prop('checked', true);

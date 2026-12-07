@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__gsap_react__?
+const el = useRef();
+const q = gsap.utils.selector(el);
+
+useEffect(() => {
+   // Target ALL descendants with the class of .box
+  gsap.to(q(".box"), { x: 100 });
+}, []);__code-examples__javascript__frameworks__react__gsap_react__?
+function App() {
+  // store a reference to the box div
+  const boxRef = useRef();
+
+  // wait until DOM has been rendered
+  useEffect(() => {
+    gsap.to(boxRef.current, { rotation: "+=360" });
+  });
+  
+  // DOM to render
+  return <div className="box" ref={boxRef}>Hello</div>;
+}

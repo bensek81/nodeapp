@@ -1,0 +1,2 @@
+__code-examples__javascript__js_find_lowest_number_in_array__?
+const arr = [14, 58, 20, 77, 66, 82, 42, 67, 42, 4] const min = arr.reduce((a, b) =&gt; Math.min(a, b)) console.log(min)

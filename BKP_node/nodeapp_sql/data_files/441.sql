@@ -1,0 +1,11 @@
+441
+
+Tue Oct 12 2021 10:54:19 GMT+0100 (GMT+01:00)
+
+ calculate percentage in sql
+
+SELECT
+  SUM(MARKS) * 100 / COUNT(MARKS)
+FROM
+  STUDENT_MARKS
+

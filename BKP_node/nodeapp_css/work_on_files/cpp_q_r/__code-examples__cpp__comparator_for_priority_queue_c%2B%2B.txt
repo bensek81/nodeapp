@@ -1,0 +1,2 @@
+__code-examples__cpp__comparator_for_priority_queue_c%2B%2B__?
+class Foo {  };  class Compare { public:     bool operator() (Foo, Foo)     {         return true;     } };  int main() {     std::priority_queue&lt;Foo, std::vector&lt;Foo&gt;, Compare&gt; pq;     return 0; } 

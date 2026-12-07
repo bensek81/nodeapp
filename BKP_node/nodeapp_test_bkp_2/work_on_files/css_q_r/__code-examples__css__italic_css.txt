@@ -1,0 +1,7 @@
+__code-examples__css__italic_css__?
+font-style: italic;
+#example { 	font-style: normal; /* no specification, default */   	font-style: italic; /* font is italic */     font-style: oblique; /* font is italic, even if italic letters are not specified for font family */     font-style: inherit; /* inherit property from parent */ 	font-style: initial; /* default value */ }
+/* I know i already made a HOW TO MAKE CSS TEXT ITALIC but here's one  100% css */ #italic-selector {font-style:italic;}
+.my_italic_class{ font-style: italic }
+style= &quot;font-style: italic;&quot;
+.example {   font-style: italic; }

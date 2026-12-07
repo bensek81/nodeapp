@@ -1,0 +1,2 @@
+__code-examples__java__javafx_textarea_how_to_make_smaller__?
+import javafx.scene.control.TextArea;  TextArea textArea = new TextArea(); //making a TextArea object  textArea.setPrefHeight(400);  //sets height of the TextArea to 400 pixels  textArea.setPrefWidth(300);    //sets width of the TextArea to 300 pixels

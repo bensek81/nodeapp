@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__express__How_to_access_the_request_body_when_POSTing_using_Node.js_and_Express__?
+const express = require('express');
+const bodyParser = require('body-parser');
+
+const app = express();
+app.use(bodyParser.urlencoded({ extended: true }));
+
+app.post('/post-test', (req, res) => {
+    console.log('Got body:', req.body);
+    res.sendStatus(200);
+});
+
+app.listen(8080, () => console.log(`Started server at http://localhost:8080!`));const express = require('express');
+
+const app = express();
+
+app.use(express.json({extended: false})); //This is the line that you want to add
+
+app.post('/postroute', (req, res) => {
+    console.log('body :', req.body);
+    res.sendStatus(200);
+});

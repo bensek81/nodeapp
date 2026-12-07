@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__nodemon_react__?
+npm install nodemon 
+
+in your package.json add in the scripts 
+"command":"nodemon mainfile.js"
+
+eg
+{
+  "name": "abc",
+  "version": "0.0.1",
+  "description": "my server",
+  "scripts": {
+    "start": "nodemon my_file.js"
+  },
+  "devDependencies": {
+    "nodemon": "~1.3.8",
+  },
+  "dependencies": {
+
+  }
+}
+__code-examples__javascript__frameworks__react__nodemon_react__?
+npm install nodemon --save-dev__code-examples__javascript__frameworks__react__nodemon_react__?
+npm install -g nodemon__code-examples__javascript__frameworks__react__nodemon_react__?
+npm install -g nodemon__code-examples__javascript__frameworks__react__nodemon_react__?
+nodemon --exec npm run dev:test

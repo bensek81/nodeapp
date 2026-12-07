@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_select_on_select__?
+$('select').on('change', function(e) {   console.log( e.target.value ); });

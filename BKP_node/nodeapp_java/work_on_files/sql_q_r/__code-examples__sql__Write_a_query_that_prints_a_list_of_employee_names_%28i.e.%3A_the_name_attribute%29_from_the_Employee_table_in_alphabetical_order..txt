@@ -1,0 +1,2 @@
+__code-examples__sql__Write_a_query_that_prints_a_list_of_employee_names_%28i.e.%3A_the_name_attribute%29_from_the_Employee_table_in_alphabetical_order.__?
+select name from employee order by name;

@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_shutdown_port_in_windows__?
+taskkill /F /PID PORT_NUMBER
+# Print PID of process bound on that port. fuser 8080/tcp  # Kill that process fuser -k 8080/tcp
+netstat  -ano  |  findstr  &lt; Port Number &gt; taskkill  /F  /PID  &lt; Process Id &gt;

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_tuto__?
+#include &lt;iostream&gt; #include &lt;string&gt; #include &lt;tuple&gt;  struct Personne {     std::string nom;     std::string prenom;     int age; };  Personne f() {     return { &quot;Lagrume&quot;, &quot;Clem&quot;, 4 }; }  int main() {     auto[nom, prenom, age] = f();     std::cout &lt;&lt; &quot;Voici &quot; &lt;&lt; prenom &lt;&lt; &quot; &quot; &lt;&lt; nom &lt;&lt; &quot; et elle a &quot; &lt;&lt; age &lt;&lt; &quot; ans.&quot; &lt;&lt; std::endl;     return 0; } 

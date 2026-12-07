@@ -1,0 +1,7 @@
+__code-examples__python__pandas_create_empty_dataframe__?
+# Basic syntax: import pandas as pd empty_dataframe = pd.DataFrame()  # Create empty dataframe with column names empty_dataframe = pd.DataFrame(columns=['your', 'column', 'names'])  # Create empty dataframe with row names empty_dataframe = pd.DataFrame(index=['your', 'row', 'names'])
+newDF = pd.DataFrame() #creates a new dataframe that's empty newDF = newDF.append(oldDF, ignore_index = True) # ignoring index is optional # try printing some data from newDF print newDF.head() #again optional 
+column_names = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;] df = pd.DataFrame(columns = column_names)
+df = pd.DataFrame(columns=['a', 'b', 'c'])
+import pandas as pd df = pd.DataFrame(columns=['A','B','C','D','E','F','G'])
+import pandas as pd  data = [[0, 0, 0] , [1, 1, 1]] columns = ['A', 'B', 'C'] df = pd.DataFrame(data, columns=columns)

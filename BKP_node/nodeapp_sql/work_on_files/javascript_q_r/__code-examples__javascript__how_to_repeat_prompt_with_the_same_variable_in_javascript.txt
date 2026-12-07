@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_repeat_prompt_with_the_same_variable_in_javascript__?
+var promtptAll = prompt('type any from rock, paper, scissors', '');
+let sign = prompt(&quot;What's your sign?&quot;);  if (sign.toLowerCase() == &quot;scorpio&quot;) {   alert(&quot;Wow! I'm a Scorpio too!&quot;); }  // there are many ways to use the prompt feature sign = window.prompt(); // open the blank prompt window sign = prompt();       //  open the blank prompt window sign = window.prompt('Are you feeling lucky'); // open the window with Text &quot;Are you feeling lucky&quot; sign = window.prompt('Are you feeling lucky', 'sure'); // open the window with Text &quot;Are you feeling lucky&quot; and default value &quot;sure&quot;

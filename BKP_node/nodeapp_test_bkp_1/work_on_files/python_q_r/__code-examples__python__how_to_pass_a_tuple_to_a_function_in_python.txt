@@ -1,0 +1,2 @@
+__code-examples__python__how_to_pass_a_tuple_to_a_function_in_python__?
+&gt;&gt;&gt; args = tuple(1,2,3)  &gt;&gt;&gt; def function(a,b,c): ...   print(a + b + c)   &gt;&gt;&gt; function(*args) #the star unwraps the tuple 6

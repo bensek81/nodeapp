@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__copy_directory_in_nodejs__?
+const fse = require('fs-extra');
+
+const srcDir = `path/to/file`;
+const destDir = `path/to/destination/directory`;
+                              
+// To copy a folder or file  
+fse.copySync(srcDir, destDir, function (err) {
+  if (err) {                 ^
+    console.error(err);      |___{ overwrite: true } // add if you want to replace existing folder or file with same name
+  } else {
+    console.log("success!");
+  }
+});
+copydir.sync(from, to[, options]);

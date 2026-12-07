@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__could_not_resolve_module_fs_react_native__?
+npm install rn-nodeify
+
+Then in package.json file, add the following line in "scripts" to specify which modules you want to include in your RN project. For example, I used fs, crypto and https, and the line goes
+
+"postinstall": "node_modules/.bin/rn-nodeify --install crypto,fs,https --hack"

@@ -1,0 +1,2 @@
+__code-examples__javascript__display_all_properties_of_object_in_javascript__?
+var showKeys = function(obj){    var keys = [];    for(var key in obj){       keys.push(key.toString() + &quot;\n&quot;);    }    console.log(&quot;{\n&quot; + keys + &quot;}&quot;); }

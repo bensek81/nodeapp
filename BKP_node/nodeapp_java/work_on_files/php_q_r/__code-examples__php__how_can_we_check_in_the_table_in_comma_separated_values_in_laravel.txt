@@ -1,0 +1,2 @@
+__code-examples__php__how_can_we_check_in_the_table_in_comma_separated_values_in_laravel__?
+$search = 1; $data = \DB::table(&quot;myposts&quot;)     -&gt;select(&quot;myposts.*&quot;)     -&gt;whereRaw(&quot;find_in_set('&quot;.$search.&quot;',myposts.tags)&quot;)     -&gt;get();

@@ -1,0 +1,2 @@
+__code-examples__css__add_padding_to_scrollbar__?
+::-webkit-scrollbar {     width: 18px;   }    ::-webkit-scrollbar-thumb {     background: red;     border-right: 13px white solid;     background-clip: padding-box;   }

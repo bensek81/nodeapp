@@ -1,0 +1,2 @@
+__code-examples__javascript__white_screen_issue_in_react_native_splashscreen__?
+// Soluction of white screen issue in react-native-splash-screen // Provided by Youtube: CodingBite  //	Add this in your styles.xml file &lt;!-- Base application theme. --&gt;     &lt;style name=&quot;AppTheme&quot; parent=&quot;Theme.AppCompat.Light.NoActionBar&quot;&gt;       //	Previous Code         &lt;item name=&quot;android:windowDisablePreview&quot;&gt;true&lt;/item&gt;     &lt;/style&gt;

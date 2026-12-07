@@ -1,0 +1,2 @@
+__code-examples__shell__git_initial_commit_to_remote_repository__?
+# On server: mkdir my_project.git cd my_project.git git --bare init # On client: mkdir my_project cd my_project touch .gitignore git init git add . git commit -m &quot;Initial commit&quot; git remote add origin youruser@yourserver.com:/path/to/my_project.git git push origin master

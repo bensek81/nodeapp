@@ -1,0 +1,7 @@
+__code-examples__html__angular_if__?
+&lt;div *ngIf=&quot;isLoggedIn; else loggedOut&quot;&gt;   Welcome back, friend. &lt;/div&gt;  &lt;ng-template #loggedOut&gt;   Please friend, login. &lt;/ng-template&gt; 
+&lt;div *ngIf=&quot;condition; else elseBlock&quot;&gt;Content to render when condition is true.&lt;/div&gt; &lt;ng-template #elseBlock&gt;Content to render when condition is false.&lt;/ng-template&gt;
+&lt;div *ngIf=&quot;condition&quot;&gt;Content to render when condition is true.&lt;/div&gt;
+&lt;ng-container   *ngIf=&quot;isLoggedIn; then loggedIn; else loggedOut&quot;&gt; &lt;/ng-container&gt;  &lt;ng-template #loggedIn&gt;   &lt;div&gt;     Welcome back, friend.   &lt;/div&gt; &lt;/ng-template&gt; &lt;ng-template #loggedOut&gt;   &lt;div&gt;     Please friend, login.   &lt;/div&gt; &lt;/ng-template&gt; 
+        &lt;ng-template [ngIf]=&quot;heroes&quot; [ngIfElse]=&quot;loading&quot;&gt;  &lt;div class=&quot;hero-list&quot;&gt;   ...  &lt;/div&gt; &lt;/ng-template&gt;  &lt;ng-template #loading&gt;  &lt;div&gt;Loading...&lt;/div&gt; &lt;/ng-template&gt;     
+&lt;div *ngIf=&quot;condition&quot;&gt;

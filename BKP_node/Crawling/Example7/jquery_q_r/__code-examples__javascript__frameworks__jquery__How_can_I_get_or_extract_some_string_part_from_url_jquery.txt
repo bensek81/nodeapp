@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__How_can_I_get_or_extract_some_string_part_from_url_jquery__?
+var citySearch = $.cookie('recentSearch');
+citySearch.match(/_keywords=(.+)/)[1] 
+__code-examples__javascript__frameworks__jquery__How_can_I_get_or_extract_some_string_part_from_url_jquery__?
+var citySearch = $.cookie('recentSearch');
+citySearch.match(/_keywords=(.+?)&/)[1]

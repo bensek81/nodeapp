@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_element_has_class_starting_with__?
+/* Answer to: "jquery check if element has class starting with" */
+
+if(!$(this).is('[class*="answerbox"]')) {
+    //Finds element with no answerbox class
+} else {
+    //The element has already an answerbox class
+}

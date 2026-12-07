@@ -1,0 +1,2 @@
+__code-examples__java__sleep_for_milliseconds_in_java__?
+public class SleepThingy { 	public static void main(String[] args)     throws InterruptedException {     	// the Thread.sleep function throws an InterruptedException       	for (int i = 1; i &lt; 11; i++) {         	System.out.println(i);           	Thread.sleep(1000); // sleep 1000 ms or 1 sec         }     } }

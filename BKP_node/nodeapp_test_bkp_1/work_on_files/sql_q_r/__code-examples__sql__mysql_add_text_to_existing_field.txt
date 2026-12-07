@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_add_text_to_existing_field__?
+UPDATE categories SET code = CONCAT(code, '_standard') WHERE id = 1; 

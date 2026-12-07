@@ -1,0 +1,7 @@
+__code-examples__sql__delete_row_mysql__?
+DELETE FROM products WHERE product_id=1;
+DELETE FROM table_name WHERE some_column = some_value 
+DELETE FROM table WHERE condition;
+DELETE FROM table_name [WHERE Clause]
+TRUNCATE tablename
+                                     DELETE FROM table_name WHERE condition;Code language: SQL (Structured Query Language) (sql)

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__how_to_create_an_async_function_from_a_string_in_node_js__?
+// Shim for allowing async function creation via new Function
+const AsyncFunction = Object.getPrototypeOf(async function(){}).constructor;
+
+// Usage
+const fetchPage = new AsyncFunction("url", "return await fetch(url);");
+fetchPage("/").then(response => { ... });

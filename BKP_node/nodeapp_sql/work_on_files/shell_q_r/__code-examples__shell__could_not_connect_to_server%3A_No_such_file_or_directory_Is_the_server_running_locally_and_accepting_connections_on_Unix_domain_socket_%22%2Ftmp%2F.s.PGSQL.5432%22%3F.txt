@@ -1,0 +1,2 @@
+__code-examples__shell__could_not_connect_to_server%3A_No_such_file_or_directory_Is_the_server_running_locally_and_accepting_connections_on_Unix_domain_socket_%22%2Ftmp%2F.s.PGSQL.5432%22%3F__?
+$ rm /usr/local/var/postgres/postmaster.pid $ brew services restart postgresql  # Think to restart your terminal (cmd + q on macOS)

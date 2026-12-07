@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_ERROR_Error%3A_ExpressionChangedAfterItHasBeenCheckedError%3A_Expression_has_changed_after_it_was_checked.__?
+ constructor(private ref: ChangeDetectorRef){}    ngAfterContentChecked() {     this.ref.detectChanges();   }

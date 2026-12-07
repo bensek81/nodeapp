@@ -1,0 +1,2 @@
+__code-examples__cpp__what_is_time_complexity_of_swap_function__?
+The Behaviour is Equivalent to:   template &lt;class T&gt; void swap ( T&amp; a, T&amp; b ) {   T c(a); a=b; b=c; }  Syntax : Swap(a,b) // a = Number 1 , b = Number 2  Time Complexity: It makes one constructions and one assignments 				 So, Linear O(n) time.

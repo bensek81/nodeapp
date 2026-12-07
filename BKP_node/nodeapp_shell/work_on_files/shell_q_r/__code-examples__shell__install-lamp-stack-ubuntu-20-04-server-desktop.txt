@@ -1,0 +1,8 @@
+__code-examples__shell__install-lamp-stack-ubuntu-20-04-server-desktop__?
+systemctl status apache2
+sudo apt install -y apache2 apache2-utils
+sudo apt update  sudo apt upgrade
+sudo ufw allow http
+sudo chown www-data:www-data /var/www/html/ -R
+sudo iptables -I INPUT -p tcp --dport 80 -j ACCEPT
+sudo a2enconf servername.conf

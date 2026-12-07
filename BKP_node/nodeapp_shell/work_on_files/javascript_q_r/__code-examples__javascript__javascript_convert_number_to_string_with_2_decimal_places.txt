@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_convert_number_to_string_with_2_decimal_places__?
+var twoPlacedFloat = parseFloat(yourString).toFixed(2)
+let money = 1.6;  money.toFixed(2); // 1.60 
+(Math.round(num * 100)/100).toFixed(2); // 1.346 -&gt; 1.35

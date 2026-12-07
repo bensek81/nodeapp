@@ -1,0 +1,4 @@
+__code-examples__shell__git_reset_file_to_master__?
+git checkout origin/master [filename] 
+## Revert file to master If you want to revert the file to its state in master ```bash git checkout origin/master thefile ```
+git checkout HEAD -- my-file.txt 

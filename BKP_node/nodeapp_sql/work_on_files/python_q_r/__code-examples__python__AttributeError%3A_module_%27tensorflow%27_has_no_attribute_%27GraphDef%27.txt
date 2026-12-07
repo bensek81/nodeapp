@@ -1,0 +1,3 @@
+__code-examples__python__AttributeError%3A_module_%27tensorflow%27_has_no_attribute_%27GraphDef%27__?
+tf.compat.v1.GraphDef()   # -&gt; instead of tf.GraphDef() tf.compat.v2.io.gfile.GFile()   # -&gt; instead of tf.gfile.GFile() 
+Eager execution is enabled by default in version 2.x  You can check that by using:  tf.executing_eagerly()

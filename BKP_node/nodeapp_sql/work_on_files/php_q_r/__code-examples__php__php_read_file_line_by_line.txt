@@ -1,0 +1,3 @@
+__code-examples__php__php_read_file_line_by_line__?
+$handle = fopen(&quot;inputfile.txt&quot;, &quot;r&quot;); if ($handle) {     while (($line = fgets($handle)) !== false) {         // process the line read.     }      fclose($handle); } else {     // error opening the file. } 
+&lt;?php 	 	$file = new SplFileObject(&quot;file.txt&quot;);  	while(!$file-&gt;eof()) 	  { 		echo $file-&gt;fgets().&quot;&lt;br/&gt;&quot;; 	  }  	$file = null;  ?&gt;

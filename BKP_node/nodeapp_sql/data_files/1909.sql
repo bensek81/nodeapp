@@ -1,0 +1,13 @@
+1909
+
+Tue Oct 12 2021 10:56:49 GMT+0100 (GMT+01:00)
+
+ mysql add 2 hours
+
+SELECT
+  *
+FROM
+  courses
+WHERE
+  DATE_ADD(NOW(), INTERVAL 2 HOUR) > start_time DATE_ADD(NOW(), INTERVAL 2 HOUR)
+

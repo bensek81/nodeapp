@@ -1,0 +1,3 @@
+__code-examples__css__outline-radius_css__?
+/*need perfix until now 4/23/2021*/  /* -webkit- =&gt; Chrome, Safari, New Opera Version -moz- =&gt; Firefox -ms- =&gt; Ie, Edge -o- =&gt; Old Version of Opera */  /* One value */ -moz-outline-radius: 25px;  /* Two values */ -moz-outline-radius: 25px 1em;  /* Three values */ -moz-outline-radius: 25px 1em 12%;  /* Four values */ -moz-outline-radius: 25px 1em 12% 4mm;  /* Global values */ -moz-outline-radius: inherit; -moz-outline-radius: initial; -moz-outline-radius: unset; 
+/* use box-shadow instead of outline radius */ box-sizing: border-box; border-radius: 100%; border: 3px solid #dadada; box-shadow: 0 0 0 2px #fff inset;

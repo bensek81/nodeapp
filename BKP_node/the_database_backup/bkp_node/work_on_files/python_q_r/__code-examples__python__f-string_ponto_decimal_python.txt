@@ -1,0 +1,2 @@
+__code-examples__python__f-string_ponto_decimal_python__?
+valor_hora_trabalho = float(input(&quot;Valor por hora trabalhada: &quot;)) horas_trabalhadas = float(input(&quot;Horas trabalhadas: &quot;))  salario  = valor_hora_trabalho * horas_trabalhadas  print(f&quot;Sal&aacute;rio do m&ecirc;s: R${salario:.2f}&quot;)

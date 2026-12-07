@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_if_admin__?
+&lt;?php if(current_user_can('editor')) { ?&gt;      &lt;!-- Stuff here for editors --&gt; &lt;?php } ?&gt;  &lt;?php if(current_user_can('administrator')) { ?&gt;     &lt;!-- Stuff here for administrators --&gt; &lt;?php } ?&gt; 

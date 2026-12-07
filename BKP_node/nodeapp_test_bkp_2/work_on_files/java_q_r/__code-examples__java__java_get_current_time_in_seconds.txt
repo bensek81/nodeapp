@@ -1,0 +1,4 @@
+__code-examples__java__java_get_current_time_in_seconds__?
+// get current time in java using LocalTime.now() method  import java.time.LocalTime; public class UsingLocalDate {    public static void main(String[] args)    {       System.out.println(LocalTime.now());      // hr : min : sec.fimto sec    } }
+LocalDateTime date = LocalDateTime.now(); int seconds = date.toLocalTime().toSecondOfDay();
+import java.util.Calendar; Date currentTime = Calendar.getInstance().getTime();

@@ -1,0 +1,4 @@
+__code-examples__sql__install_mssql_on_ubuntu__?
+sudo apt-get install mssql-server -y
+sudo wget -qO- https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
+sudo add-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/16.04/mssql-server-preview.list)&quot;

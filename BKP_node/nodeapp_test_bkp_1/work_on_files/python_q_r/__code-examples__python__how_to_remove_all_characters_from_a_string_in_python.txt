@@ -1,0 +1,4 @@
+__code-examples__python__how_to_remove_all_characters_from_a_string_in_python__?
+s = 'abc12321cba'  print(s.replace('a', '')) 
+for char in line:     if char in &quot; ?.!/;:&quot;:         line.replace(char,'')
+sep = '...' stripped = text.split(sep, 1)[0]

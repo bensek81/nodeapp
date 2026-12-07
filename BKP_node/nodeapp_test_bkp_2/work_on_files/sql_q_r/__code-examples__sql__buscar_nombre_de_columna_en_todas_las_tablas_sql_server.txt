@@ -1,0 +1,2 @@
+__code-examples__sql__buscar_nombre_de_columna_en_todas_las_tablas_sql_server__?
+SELECT  sysobjects.name AS table_name, syscolumns.name AS column_name,            systypes.name AS datatype, syscolumns.LENGTH AS LENGTH FROM       sysobjects INNER JOIN                syscolumns ON sysobjects.id = syscolumns.id INNER JOIN                systypes ON syscolumns.xtype = systypes.xtype WHERE     (sysobjects.xtype = 'U')                  and (UPPER(syscolumns.name) like upper('%myFieldName%')) ORDER BY sysobjects.name, syscolumns.colid

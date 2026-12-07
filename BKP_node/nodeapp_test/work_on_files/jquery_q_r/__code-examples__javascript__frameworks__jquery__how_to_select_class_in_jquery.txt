@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__how_to_select_class_in_jquery__?
+$('.class').jquery_function();__code-examples__javascript__frameworks__jquery__how_to_select_class_in_jquery__?
+$('.your_class_name')__code-examples__javascript__frameworks__jquery__how_to_select_class_in_jquery__?
+$(".className")__code-examples__javascript__frameworks__jquery__how_to_select_class_in_jquery__?
+$('.classid')
+__code-examples__javascript__frameworks__jquery__how_to_select_class_in_jquery__?
+// first make sure that jQuery is linked to your site or page
+// add it in the <body> section before the closing body tag </body>
+// <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+$(".yourClassName");
+
+// you can also use classes that have dashes
+$(".your-class-name");
+
+// you can now use the selected element:
+// for example to change color
+$(".yourClassName").css("color", "red");
+
+// change backgound color
+$(".yourClassName").css("backgroud", "blue");
+
+// change text
+$(".yourClassName").text("Hey World!!!");
+
+// change link attribute
+$(".yourClassName").attr("href", "https://google.com");
+
+// check attributes (href, src, alt etc...)
+$(".yourClassName").attr("href");

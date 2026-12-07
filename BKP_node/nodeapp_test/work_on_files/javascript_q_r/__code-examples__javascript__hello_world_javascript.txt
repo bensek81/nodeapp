@@ -1,0 +1,7 @@
+__code-examples__javascript__hello_world_javascript__?
+// 1. Using console.log() console.log(&quot;Hello World&quot;); // console.log() is used in debugging the code.  // 2. Using alert() alert(&quot;Hello, World!&quot;); // // The alert() method displays an alert box over the current window with the specified message.  // 3. Using document.write() document.write(&quot;Hello, World!&quot;); // // document.write() is used when you want to print the content to the HTML document.
+// Output Hello World! in the console. console.log(&quot;Hello World!&quot;);
+var msg = &quot;hello world&quot;; console.log(msg);
+I would do something like this:  &lt;script&gt;   alert(&quot;Hello World!&quot;); &lt;/script&gt; 
+console.log(&quot;Hello, World!&quot;);  console.error(&quot;Error, World!&quot;); // For errors  console.warn(&quot;Warning, World!&quot;); // For warnings  console.clear(); // To clear the console
+document.write(&quot;Hello World&quot;); //or: alert(&quot;Hello World&quot;);

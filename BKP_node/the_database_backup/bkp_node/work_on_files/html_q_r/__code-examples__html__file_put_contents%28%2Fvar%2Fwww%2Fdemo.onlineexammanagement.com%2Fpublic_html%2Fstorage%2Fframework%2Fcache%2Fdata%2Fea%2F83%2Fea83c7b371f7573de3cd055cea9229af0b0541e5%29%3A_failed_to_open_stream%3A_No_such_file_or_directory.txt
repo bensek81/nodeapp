@@ -1,0 +1,2 @@
+__code-examples__html__file_put_contents%28%2Fvar%2Fwww%2Fdemo.onlineexammanagement.com%2Fpublic_html%2Fstorage%2Fframework%2Fcache%2Fdata%2Fea%2F83%2Fea83c7b371f7573de3cd055cea9229af0b0541e5%29%3A_failed_to_open_stream%3A_No_such_file_or_directory__?
+To do this, run the following Artisan commands on your command line 	php artisan cache:clear     php artisan config:cache      Then assign the permissions to the folder  storage/framework/cache     and Go to directory laravel/bootstrap/cache and delete config.php

@@ -1,0 +1,3 @@
+__code-examples__shell__node_run_shell_command__?
+// You can use 'exec' this way  const { exec } = require(&quot;child_process&quot;);  exec(&quot;ls -la&quot;, (error, stdout, stderr) =&gt; {     if (error) {         console.log(`error: ${error.message}`);         return;     }     if (stderr) {         console.log(`stderr: ${stderr}`);         return;     }     console.log(`stdout: ${stdout}`); }); 
+const { exec } = require(&quot;child_process&quot;); exec(&quot;cat index.js&quot;, (error, data, getter) =&gt; { 	if(error){ 		console.log(&quot;error&quot;,error.message); 		return; 	} 	if(getter){ 		console.log(&quot;data&quot;,data); 		return; 	} 	console.log(&quot;data&quot;,data);  }); 

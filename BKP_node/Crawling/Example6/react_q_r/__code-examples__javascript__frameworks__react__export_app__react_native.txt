@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__export_app__react_native__?
+mkdir -p android/app/src/main/assets
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+cd android && ./gradlew assembleRelease -x bundleReleaseJsAndAssets
+
+- Your APK will be present in the folder
+<project>/android/app/build/outputs/apk/release

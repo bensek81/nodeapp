@@ -1,0 +1,7 @@
+__code-examples__html__ngfor_index__?
+&lt;ul&gt;     &lt;li *ngFor=&quot;let item of items; let i = index&quot; [attr.data-index]=&quot;i&quot;&gt;         {{item}}     &lt;/li&gt; &lt;/ul&gt;
+/* ngFor with index in angular is used here for generating 'li' element till the studentDetails array length. And also make a note if you are using angular 1 then you have to replace 'let' with '#', but its ok if you are using angular 2 or above. */  &lt;ul&gt;     &lt;li *ngFor=&quot;let student of studentDetails; index as i;&quot; [attr.data-index]=&quot;i&quot;&gt;         {{student}}     &lt;/li&gt; &lt;/ul&gt;  /* I hope it will help you. Namaste */
+*ngFor=&quot;let item of items; index as i;&quot;  // OR *ngFor=&quot;let item of items; let i = index;&quot; // i will be the index, starting from 0  // and you can show it in the string interpolation with {{ i }}
+&lt;ul&gt;     &lt;li *ngFor=&quot;let item of items; index as i&quot;&gt;         {{item}}     &lt;/li&gt; &lt;/ul&gt;
+&lt;ul&gt;     &lt;li *ngFor=&quot;let item of items; let i = index&quot; [attr.data-index]=&quot;i&quot;&gt;         {{item}}         {{i}}     &lt;/li&gt; &lt;/ul&gt;
+&lt;ul&gt;   &lt;li *ngFor=&quot;let food of menu; index as i&quot;&gt;       {{ index }},{{ food }}   &lt;/li&gt; &lt;/ul&gt; &lt;!-- index starts from 0  This gives an undordered list of food items in a menu, with the first item as 0--&gt; 

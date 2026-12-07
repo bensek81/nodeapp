@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_set_delay__?
+var delayInMilliseconds = 1000; //1 second  setTimeout(function() {   //your code to be executed after 1 second }, delayInMilliseconds); 
+await new Promise(resolve =&gt; setTimeout(resolve, 1000));
+    async function delay(delayInms) {       return new Promise(resolve  =&gt; {         setTimeout(() =&gt; {           resolve(2);         }, delayInms);       });     }     async function sample() {       console.log('a');       console.log('waiting...')       let delayres = await delay(3000);       console.log('b');     }     sample();

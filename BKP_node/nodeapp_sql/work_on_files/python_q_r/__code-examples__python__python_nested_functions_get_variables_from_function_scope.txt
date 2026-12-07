@@ -1,0 +1,2 @@
+__code-examples__python__python_nested_functions_get_variables_from_function_scope__?
+def a():     val = True     def b():         nonlocal val         val = False

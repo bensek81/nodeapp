@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_output_to_a_executable__?
+Process process = new ProcessBuilder(&quot;D:\\path\\executable.exe&quot;).start();  InputStream processInputStream = process.geInputStream(); OutputSteam processOutputStream = process.getOutputStream();  BufferedWriter writer = new BufferedWriter(new OutputStreamWriter(processOutputStream));  BufferedReader reader = new BufferedReader(new InputStreamReader(processInputStream));

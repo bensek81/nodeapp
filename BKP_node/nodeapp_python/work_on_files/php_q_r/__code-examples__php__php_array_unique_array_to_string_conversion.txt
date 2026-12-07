@@ -1,0 +1,2 @@
+__code-examples__php__php_array_unique_array_to_string_conversion__?
+//if you have this error it's because array_unique() compare content of array //as strings, but if your array contains other array the function convert array //to string and throw an error. To avoid this error use this :  $newArray = array_unique($array, SORT_REGULAR);

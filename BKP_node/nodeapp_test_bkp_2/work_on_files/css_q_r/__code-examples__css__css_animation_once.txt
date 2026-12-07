@@ -1,0 +1,2 @@
+__code-examples__css__css_animation_once__?
+a:hover {         animation: hover 200s infinite alternate ease-in-out;     }  @keyframes hover {     0% {         transform: scale(1, 1);     }     1% {         transform: scale(1.1, 1.1);     }     100% {         transform: scale(1.1, 1.1);     } }

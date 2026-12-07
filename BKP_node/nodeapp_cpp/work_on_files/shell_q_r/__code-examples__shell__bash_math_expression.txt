@@ -1,0 +1,2 @@
+__code-examples__shell__bash_math_expression__?
+# Basic syntax: $((your_expression))  # Example usage: echo $(((5 * 4)/3)) --&gt; 6  # Note, if you only use integers in your expression, the answer will be #	rounded down to the nearest integer echo $(((5 * 4.0)/3))                                                                                                                                                                                                                                             100%   --&gt; 6.666666666666667

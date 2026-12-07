@@ -1,0 +1,2 @@
+__code-examples__python__filter_by_row_contains_pandas__?
+In [3]: df[df['ids'].str.contains(&quot;ball&quot;)]  # removes all rows where 'ball' not in row['ids'] Out[3]:      ids  vals 0  aball     1 1  bball     2 3  fball     4

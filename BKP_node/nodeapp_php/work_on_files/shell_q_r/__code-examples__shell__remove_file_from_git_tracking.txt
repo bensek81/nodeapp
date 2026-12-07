@@ -1,0 +1,5 @@
+__code-examples__shell__remove_file_from_git_tracking__?
+git rm --cached &lt;file_name&gt;
+/* Remove Git tracking from an entire folder/directory */  cd project-name // Navigate to the project directory rm -rf .git // Remove git tracking  
+git rm --cached &lt;file&gt;  git rm -r --cached &lt;folder&gt;
+Update your . gitignore file &ndash; for instance, add a folder you don't want to track to . gitignore . git rm -r --cached . &ndash; Remove all tracked files, including wanted and unwanted. Your code will be safe as long as you have saved locally. git add . &ndash; All files will be added back in, except those in . gitignore .

@@ -1,0 +1,2 @@
+__code-examples__php__php_check_if_string_email__?
+&lt;?php     if(filter_var(&quot;some@address.com&quot;, FILTER_VALIDATE_EMAIL)) {         // valid address     }     else {         // invalid address     } ?&gt; 

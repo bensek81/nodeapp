@@ -1,0 +1,5 @@
+__code-examples__css__disable_text_selection__?
+ &lt;div   style=&quot;-moz-user-select: none;         -webkit-user-select: none;         -ms-user-select:none;         user-select:none;         -o-user-select:none;&quot;        unselectable=&quot;on&quot;  onselectstart=&quot;return false;&quot;   onmousedown=&quot;return false;&quot;&gt;     Blabla &lt;/div&gt;
+  -webkit-user-select: none;  /* Chrome all / Safari all */   -moz-user-select: none;     /* Firefox all */   -ms-user-select: none;      /* IE 10+ */   user-select: none;          /* Likely future */ 
+#example {   user-select:none; }
+&lt;div   style=&quot;-moz-user-select: none; -webkit-user-select: none; -ms-user-select:none; user-select:none;-o-user-select:none;&quot;   unselectable=&quot;on&quot;  onselectstart=&quot;return false;&quot;   onmousedown=&quot;return false;&quot;&gt;     Blabla &lt;/div&gt;

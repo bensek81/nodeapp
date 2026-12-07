@@ -1,0 +1,2 @@
+__code-examples__sql__FIND_most_frequent_word_in_sql_server__?
+select top 3 senderName,  COUNT(senderName) as Top3 from remitTran(nolock) where  pCountry='aaaa' and approvedDate between '2020-12-26' and '2020-12-28'   group by senderName order by count(sendername) desc

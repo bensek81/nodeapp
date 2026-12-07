@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_set_id_auto_increment__?
+ALTER TABLE users AUTO_INCREMENT=1001;
+SET  @num := 0;  UPDATE your_table SET id = @num := (@num+1);  ALTER TABLE your_table AUTO_INCREMENT =1;
+SELECT AUTO_INCREMENT FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'database_name' AND TABLE_NAME = 'table_name'; 
+ALTER TABLE User AUTO_INCREMENT = 1;

@@ -1,0 +1,5 @@
+__code-examples__sql__database_dump_mysql_command__?
+mysqldump -u&lt;user_name&gt; -p&lt;user_password&gt; &lt;database_name&gt; &gt; &lt;file_name&gt;.sql
+#note by specifying -p flag without a password it'll prompt you for pass  DUMP: mysqldump -u username -p dbname --lock-tables=false &gt; filename.sql  Import: mysql -u username -p dbname &lt; filename.sql  Import external: mysql -h host -u username -p dbname &lt; filename.sql 
+mysqldump -u username -p dbname &gt; filename.sql
+mysql -u username -p dbname &lt; filename.sql

@@ -1,0 +1,2 @@
+__code-examples__cpp__remove_something_from_stringstream__?
+ stringstream ss;  ss&lt;&lt;&quot;abc\n&quot;;  ss.seekp(-1, std::ios_base::end);  ss &lt;&lt; '\0';

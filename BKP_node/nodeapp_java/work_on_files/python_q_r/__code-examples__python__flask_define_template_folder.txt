@@ -1,0 +1,2 @@
+__code-examples__python__flask_define_template_folder__?
+import os from flask import Flask  template_dir = os.path.abspath('../../frontend/src') app = Flask(__name__, template_folder=template_dir) 

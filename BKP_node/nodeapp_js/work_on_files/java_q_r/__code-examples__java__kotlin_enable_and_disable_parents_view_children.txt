@@ -1,0 +1,2 @@
+__code-examples__java__kotlin_enable_and_disable_parents_view_children__?
+private static void setViewAndChildrenEnabled(View view, boolean enabled) {     view.setEnabled(enabled);     if (view instanceof ViewGroup) {         ViewGroup viewGroup = (ViewGroup) view;         for (int i = 0; i &lt; viewGroup.getChildCount(); i++) {             View child = viewGroup.getChildAt(i);             setViewAndChildrenEnabled(child, enabled);         }     } }

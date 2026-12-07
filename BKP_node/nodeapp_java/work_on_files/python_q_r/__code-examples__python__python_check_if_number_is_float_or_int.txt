@@ -1,0 +1,3 @@
+__code-examples__python__python_check_if_number_is_float_or_int__?
+# check if a number is int or float  isinstance(x, int) # integer isinstance(x, float) # float  import numbers isinstance(x, numbers.Integral) # Long Int 
+check_float = isinstance(25.9, float)

@@ -1,0 +1,5 @@
+__code-examples__php__laravel_table_in_model__?
+protected $table = 'DomainRelatedSettings'; 
+    /**      * The attributes that are mass assignable.      */     protected $fillable = [       					   'title',                            'slug',                            'body',                            'image',                            'published',                            'comments_open'                           ];
+public $table = &quot;dpl_user&quot;;  protected $fillable = [ 'user_id', 'fname', 'lname', 'email', 'phone', 'msg'];
+&lt;?php  $flights = App\Models\Flight::all();  foreach ($flights as $flight) {     echo $flight-&gt;name; }

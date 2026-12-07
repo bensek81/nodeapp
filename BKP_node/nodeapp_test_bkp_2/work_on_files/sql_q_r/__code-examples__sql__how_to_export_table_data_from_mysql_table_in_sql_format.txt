@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_export_table_data_from_mysql_table_in_sql_format__?
+SELECT * FROM tbl_order INTO OUTFILE 'file save path/filename'

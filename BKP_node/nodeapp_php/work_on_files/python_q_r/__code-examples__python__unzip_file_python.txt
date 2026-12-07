@@ -1,0 +1,6 @@
+__code-examples__python__unzip_file_python__?
+import zipfile with zipfile.ZipFile(&quot;file.zip&quot;,&quot;r&quot;) as zip_ref:     zip_ref.extractall(&quot;targetdir&quot;)
+import zipfile with zipfile.ZipFile(path_to_zip_file, 'r') as zip_ref:     zip_ref.extractall(directory_to_extract_to) 
+ import zipfile def un_zipFiles(path):     files=os.listdir(path)     for file in files:         if file.endswith('.zip'):             filePath=path+'/'+file             zip_file = zipfile.ZipFile(filePath)             for names in zip_file.namelist():                 zip_file.extract(names,path)             zip_file.close() 
+method = 'a' from zipfile import ZipFile  with ZipFile(file_directory, 'r') as zip:   zip.printdir()   zip.extractall(save_directory)  method = 'b' unzip -o file.zip
+ZipFile.extractall(path=None, members=None, pwd=None) 

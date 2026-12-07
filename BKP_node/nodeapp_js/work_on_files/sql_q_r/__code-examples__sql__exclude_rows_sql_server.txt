@@ -1,0 +1,2 @@
+__code-examples__sql__exclude_rows_sql_server__?
+SELECT Name, BirthDate FROM Employee EXCEPT SELECT Name, BirthDate FROM Customer

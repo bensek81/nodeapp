@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_get_a_random_element_of_an_array_javascript__?
+var foodItems = [&quot;Bannana&quot;, &quot;Apple&quot;, &quot;Orange&quot;]; var theFood = foodItems[Math.floor(Math.random() * foodItems.length)]; /* Will pick a random number from the length of the array and will go to the corosponding number in the array E.G: 0 = Bannana */
+var items = ['Yes', 'No', 'Maybe']; var item = items[Math.floor(Math.random() * items.length)];
+var myArray = [   &quot;Apples&quot;,   &quot;Bananas&quot;,   &quot;Pears&quot; ];  var randomItem = myArray[Math.floor(Math.random()*myArray.length)];

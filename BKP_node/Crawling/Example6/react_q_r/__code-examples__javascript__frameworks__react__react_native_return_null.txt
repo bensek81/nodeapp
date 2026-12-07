@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__react_native_return_null__?
+renderElement(){
+   if(this.state.value == 'news')
+      return <Text>data</Text>;
+   return null;
+}
+
+render() {
+    return (   
+        <View style={styles.container}>
+            { this.renderElement() }
+        </View>
+    )
+}__code-examples__javascript__frameworks__react__react_native_return_null__?
+return (null);

@@ -1,0 +1,4 @@
+__code-examples__python__python_convert_binary_%2F_hexadecimal_%2F_decimal_to_binary_%2F_hexadecimal_%2F_decimal__?
+## First install the module coden with pip in cmd # pip install coden  ## import module import coden  ## Convert  # Binary to Decimal ans = coden.bin_to_int(number) # Binary to Hexadecimal ans = coden.bin_to_hex(number)  # Hexadecimal to Decimal ans = coden.hex_to_int(number) # Hexadecimal to Binary ans = coden.hex_to_bin(number)  # Decimal to Binary ans = coden.int_to_bin(number) # Decimal to Hexadecimal ans = coden.int_to_hex(number)   # Thank you!
+&nbsp;&nbsp;&nbsp;&nbsp;hex(x) being x the integer you want to convert 
+dec =13 print(bin(dec),oct(dec),hex(dec))		#prints decimal,octal,hexadecimal value of 13

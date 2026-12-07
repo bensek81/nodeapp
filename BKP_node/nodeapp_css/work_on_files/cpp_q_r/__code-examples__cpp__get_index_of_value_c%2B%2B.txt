@@ -1,0 +1,2 @@
+__code-examples__cpp__get_index_of_value_c%2B%2B__?
+vector&lt;int&gt; arr = { 6, 3, 5, 2, 8 }; vector&lt;int&gt;::iterator itr = std::find(arr.begin(), arr.end(), elem);  if (itr != end(arr)) { 	cout &lt;&lt; &quot;Element &quot; &lt;&lt; elem &lt;&lt; &quot; is present at index &quot; &lt;&lt; distance(arr, itr) &lt;&lt; &quot; in the given array&quot;; } else { 	cout &lt;&lt; &quot;Element is not present in the given array&quot;; }

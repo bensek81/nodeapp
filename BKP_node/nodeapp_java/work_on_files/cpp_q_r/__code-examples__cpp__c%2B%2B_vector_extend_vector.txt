@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_vector_extend_vector__?
+std::vector&lt;int&gt; a = {1, 2}; std::vector&lt;int&gt; b = {3, 4, 5}; a.insert(a.end(), b.begin(), b.end()); // a = {1, 2, 3, 4, 5}
+std::vector&lt;int&gt; vec = {1, 2, 3}; vec.resize(2); // {1, 2} vec.resize(4); // {1, 2, 0, 0,} vec.resize(6, 9);  // {1, 2, 0, 0, 9, 9}

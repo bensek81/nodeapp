@@ -1,0 +1,5 @@
+__code-examples__java__factorial_java__?
+ int num1 = 6;   int num2 = 1;     for(int a = 1; a&lt;=num1; a++) {         num2 = num2 * a;     }         System.out.println(num2);
+// Factorial program using recursion public class FactorialRecursion {    public static void main(String[] args)    {       int factorial = 1;       int number = 6;       factorial = factorialFunction(number);       System.out.println(&quot;Factorial of &quot; + number + &quot; is : &quot; + factorial);    }    static int factorialFunction(int num)    {       if(num == 0)       {          return 1;       }       else       {          return(num * factorialFunction(num - 1));       }    } }
+public class FactorialDemo {    public static void main(String[] args)    {       int number = 6, factorial = 1;       for(int a = 1; a &lt;= number; a++)       {          factorial = factorial * a;       }       System.out.println(&quot;Factorial of &quot; + number + &quot; is : &quot; + factorial);    } }
+double factorial = 1; double number=30;  while ( numero!=0) {   factorial=factorial*number;   number--; }

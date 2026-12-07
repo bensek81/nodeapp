@@ -1,0 +1,4 @@
+__code-examples__php__php_strtotime__?
+echo strtotime(&quot;now&quot;); //1624416532 echo date(&quot;d M. Y&quot;, strtotime(&quot;now&quot;)); // 23 Jun. 2021  $time_c = strtotime(&quot;2021-06-07 05:57:51&quot;); echo date(&quot;d M. Y&quot;, $time_c); // 07 Jun. 2021 echo date(&quot;H:i&quot;, $time_c); // 05:57
+$date = '25/05/2010'; $date = str_replace('/', '-', $date); echo date('Y-m-d', strtotime($date));
+$date = '25/05/2010'; $date = str_replace('/', '-', $date); echo date('Y-m-d', strtotime($date)); 

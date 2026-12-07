@@ -1,0 +1,2 @@
+__code-examples__php__operador_in_laravel__?
+DB::table('NameTable') -&gt;select('*') -&gt;whereIn() -&gt;get();

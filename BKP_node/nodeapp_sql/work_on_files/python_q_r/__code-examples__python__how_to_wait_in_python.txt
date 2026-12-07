@@ -1,0 +1,7 @@
+__code-examples__python__how_to_wait_in_python__?
+import time &nbsp; # Wait for 5 seconds time.sleep(5) &nbsp; # Wait for 300 milliseconds # .3 can also be used time.sleep(.300) 
+import time #Waits 1 second time.sleep(1)
+import time  time.sleep(5) # sleeps for 5 seconds
+# You need to import time first import time #now you have time you can make time wait/sleep time.sleep(10) #time will wait/sleep for 10 seconds
+from time import sleep  &gt;&gt;&gt; sleep(4)
+#Wait in python #Module required - time import time #Wait in for the time you put time.sleep(0.5) print('Wait in python')

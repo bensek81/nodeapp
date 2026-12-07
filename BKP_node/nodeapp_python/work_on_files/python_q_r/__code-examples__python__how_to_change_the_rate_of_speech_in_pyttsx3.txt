@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_the_rate_of_speech_in_pyttsx3__?
+import pyttsx3  engine = pyttsx3.init() engine.setProperty(&quot;rate&quot;, 178) engine.say(&quot;I am the text spoken after changing the speech rate.&quot;) engine.runAndWait()

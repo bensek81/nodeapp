@@ -1,0 +1,2 @@
+__code-examples__php__for_loop_php_continue_to_next_item__?
+$stack = array('first', 'second', 'third', 'fourth', 'fifth');  foreach($stack as $v){     if($v == 'second') {       continue;     }     echo $v.'&lt;br&gt;'; } /* first third fourth fifth */ 

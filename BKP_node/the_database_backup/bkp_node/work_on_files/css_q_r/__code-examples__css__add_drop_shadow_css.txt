@@ -1,0 +1,6 @@
+__code-examples__css__add_drop_shadow_css__?
+.yourElement {   /* offset-x | offset-y | blur-radius | spread-radius | color */   -webkit-box-shadow: -2px -1px 15px 7px rgba(0,0,0,0.5);   -moz-box-shadow: -3px -2px 30px 14px rgba(0,0,0,0.425);   box-shadow: -4px -3px 45px 21px rgba(0,0,0,0.35); }
+filter: drop-shadow(30px 10px 4px #4444dd); drop-shadow(offset-x offset-y blur-radius color)
+filter: drop-shadow(0px 10px 3px black);
+&lt;!Doctype&gt; &lt;html&gt; &lt;head&gt;   &lt;style&gt;     .img {       width: 400px;       height: 200px;       border:2px solid #fff;       background: url(img/tiger.png) no-repeat;       box-shadow: 10px 10px 5px #ccc;       -moz-box-shadow: 10px 10px 5px #ccc;       -webkit-box-shadow: 10px 10px 5px #ccc;       -khtml-box-shadow: 10px 10px 5px #ccc;     }   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;div class=&quot;img&quot;&gt;&lt;/div&gt; &lt;/body&gt; &lt;/html&gt;
+filter: drop-shadow(x-offset,  y-offset, blur, color);

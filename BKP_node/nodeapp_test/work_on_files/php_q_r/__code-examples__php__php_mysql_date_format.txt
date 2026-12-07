@@ -1,0 +1,5 @@
+__code-examples__php__php_mysql_date_format__?
+date(&quot;Y-m-d H:i:s&quot;)
+$phpdate = strtotime( $mysqldate ); $mysqldate = date( 'Y-m-d H:i:s', $phpdate ); 
+$myDateTime = DateTime::createFromFormat('Y-m-d', $dateString); $newDateString = $myDateTime-&gt;format('d-m-Y'); 
+date('m/d/Y h:i:s a',strtotime($val['EventDateTime'])); 

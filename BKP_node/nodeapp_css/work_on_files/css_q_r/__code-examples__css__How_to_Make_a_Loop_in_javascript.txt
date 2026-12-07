@@ -1,0 +1,7 @@
+__code-examples__css__How_to_Make_a_Loop_in_javascript__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+for (var i; i &lt; 10; i++) {    }
+let array = ['Item 1', 'Item 2', 'Item 3'];  // Here's 4 different ways for (let index = 0; index &lt; array.length; index++) {   console.log(array[index]); }  for (let index in array) {   console.log(array[index]); }  for (let value of array) {   console.log(value); // Will each value in array }  array.forEach((value, index) =&gt; {   console.log(index); // Will log each index   console.log(value); // Will log each value });
+let array = ['Item 1', 'Item 2', 'Item 3'];  for (let index = 0; index &lt; array.length; index++) {   console.log(&quot;index&quot;, index);   console.log(&quot;array item&quot;, array[index]); }
+// infinite for loop for(let i = 1; i &gt; 0; i++) {     // block of code }
+ for (let i = 0; i &lt; cars.length; i++) {  &nbsp;&nbsp;text += cars[i] + &quot;&lt;br&gt;&quot;;   } 

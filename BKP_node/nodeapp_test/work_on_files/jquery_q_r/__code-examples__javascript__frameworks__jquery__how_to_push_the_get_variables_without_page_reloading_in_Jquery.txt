@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_push_the_get_variables_without_page_reloading_in_Jquery__?
+const url = new URL(window.location.href);
+url.searchParams.set('param1', 'val1');
+url.searchParams.delete('param2');
+window.history.replaceState(null, null, url); // or pushState

@@ -1,0 +1,2 @@
+__code-examples__shell__bash_cut_first_column__?
+Just use cut command with a defined delimeter as a space ' ' and choose to cut since second word match until end '-f2-' as for example: cat file.txt | cut -d ' ' -f2- If for example space delimiter ' ' is repeated in your line check how many times, since matching word number must then be adapted. For example: history | cut -d ' ' -f4-

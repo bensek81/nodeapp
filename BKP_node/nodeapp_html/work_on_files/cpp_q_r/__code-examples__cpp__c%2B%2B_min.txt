@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_min__?
+#include &lt;algorithm&gt;    // std::min std::min(1,2);
+int min = INT_MIN;
+#include &lt;iostream&gt;  template &lt;class T&gt; const T&amp; min(const T&amp; a, const T&amp; b) { 	return a &lt; b ? a : b; }  int main() { 	std::cout &lt;&lt; min(1, 2) &lt;&lt; std::endl; } 

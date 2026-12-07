@@ -1,0 +1,5 @@
+__code-examples__python__django_create_empty_migration__?
+$ python3 manage.py makemigrations $ python3 manage.py migrate
+./manage.py makemigrations &lt;app-name&gt; --empty ./manage.py makemigrations --empty
+//to create migration files python manage.py makemigrations  //to migrate migration files python manage.py migrate 
+pickle

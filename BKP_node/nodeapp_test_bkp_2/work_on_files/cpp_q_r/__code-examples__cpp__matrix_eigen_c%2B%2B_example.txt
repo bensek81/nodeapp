@@ -1,0 +1,2 @@
+__code-examples__cpp__matrix_eigen_c%2B%2B_example__?
+#include &lt;iostream&gt; #include &lt;Eigen/Dense&gt;   using namespace Eigen;   int main() {   MatrixXd m(2,2);   m(0,0) = 3;   m(1,0) = 2.5;   m(0,1) = -1;   m(1,1) = m(1,0) + m(0,1);   std::cout &lt;&lt; &quot;Here is the matrix m:\n&quot; &lt;&lt; m &lt;&lt; std::endl;   VectorXd v(2);   v(0) = 4;   v(1) = v(0) - 1;   std::cout &lt;&lt; &quot;Here is the vector v:\n&quot; &lt;&lt; v &lt;&lt; std::endl; }

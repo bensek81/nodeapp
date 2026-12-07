@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_input_a_vector_when_size_is_unknown__?
+#include &lt;string&gt; #include &lt;vector&gt; #include &lt;sstream&gt; #include &lt;string&gt;  int main() {     std::vector&lt;int&gt; vec;     std::string buffer;     int data;     std::getline(std::cin, buffer);     std::istringstream iss(buffer);     while (iss &gt;&gt; data)           vec.push_back(data);     //foo(vec);    }

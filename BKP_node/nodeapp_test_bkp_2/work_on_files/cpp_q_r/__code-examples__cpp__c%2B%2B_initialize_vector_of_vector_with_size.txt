@@ -1,0 +1,5 @@
+__code-examples__cpp__c%2B%2B_initialize_vector_of_vector_with_size__?
+vector&lt;vector&lt;int&gt;&gt; v(10, vector&lt;int&gt;(10));
+vector&lt;vector&lt;vector&lt;double&gt;&gt;&gt; f(3, vector&lt;vector&lt;double&gt;&gt;(4, vector&lt;double&gt;(5))); 
+// create a vector with 20 integer elements std::vector&lt;int&gt; arr(20);  for(int x = 0; x &lt; 20; ++x)    arr[x] = x;
+#include &lt;vector&gt;  auto n = 20 // create a vector with n=20 integer elements std::vector&lt;int&gt; arr(n);

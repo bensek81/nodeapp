@@ -1,0 +1,3 @@
+__code-examples__shell__install_pip_for_python_2.7_linux__?
+apt-get install python-pip	#python 2 apt-get install python3-pip	#python 3
+#Debian/Unbuntu apt-get install python-pip	#python 2 apt-get install python3-pip	#python 3  #CentOS/RHEL yum install epel-release  yum install python-pip  #Fedora dnf install python-pip	#Python 2 dnf install python3		#Python 3  #Arch Linux pacman -S python2-pip	        #Python 2 pacman -S python-pip	        #Python 3  #openSUSE zypper install python-pip	#Python 2 zypper install python3-pip	#Python 3  #Some usefull commands pip install packageName 	# Install &lt;packageName&gt; pip uninstall packageName	# Uninstall &lt;packageName&gt; pip search packageName		# Search &lt;packageName&gt;

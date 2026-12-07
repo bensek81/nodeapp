@@ -1,0 +1,2 @@
+__code-examples__css__css_left_right_column_same_height__?
+   .col-container { &nbsp;&nbsp;&nbsp; display: table; /* Make the    container element behave like a table */ &nbsp;&nbsp;&nbsp; width: 100%; /*    Set full-width to expand the whole page */ }  .col { &nbsp;&nbsp;&nbsp;    display: table-cell; /* Make elements inside the container behave like table    cells */ } 

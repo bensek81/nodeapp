@@ -1,0 +1,4 @@
+__code-examples__shell__pip_remove__?
+pip3 freeze | xargs pip3 uninstall -y
+# python2 pip uninstall package_name # python3 pip3 uninstall package_name
+pip uninstall &lt;package_name&gt;

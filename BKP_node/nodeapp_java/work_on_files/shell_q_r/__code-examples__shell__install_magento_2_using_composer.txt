@@ -1,0 +1,4 @@
+__code-examples__shell__install_magento_2_using_composer__?
+1  composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition &lt;install-directory-name&gt; 
+composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .
+php bin/magento setup:install --base-url=&quot;http://magento2.local/&quot; --db-host=&quot;localhost&quot; --db-name=&quot;magento&quot; --db-user=&quot;magento&quot; --db-password=&quot;mage3nt0&quot; --admin-firstname=&quot;admin&quot; --admin-lastname=&quot;admin&quot; --admin-email=&quot;user@example.com&quot; --admin-user=&quot;admin&quot; --admin-password=&quot;admin123&quot; --language=&quot;en_US&quot; --currency=&quot;USD&quot; --timezone=&quot;America/Chicago&quot;  --use-rewrites=&quot;1&quot;  --backend-frontname=&quot;admin&quot;

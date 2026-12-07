@@ -1,0 +1,3 @@
+__code-examples__python__convert_column_to_datetime_format_python__?
+df['col'] = pd.to_datetime(df['col'])
+df['Dates'] = pd.to_datetime(df['Dates'], format='%y%m%d')   df['Date'] = df['Date'].astype('datetime64[ns]')  dtype = pd.SparseDtype(np.dtype('datetime64[ns]')) series = pd.Series(df.date, dtype=dtype) df['date']=np.array(series)

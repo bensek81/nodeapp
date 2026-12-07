@@ -1,0 +1,2 @@
+__code-examples__php__Definir_una_constante_para_llamar_archivos_en_puglins_de_WordPress__?
+define( 'MY_PLUGIN_PATH', plugin_dir_path( __FILE__ ) ); include( MY_PLUGIN_PATH . 'includes/admin-page.php'); include( MY_PLUGIN_PATH . 'includes/classes.php'); // etc. 

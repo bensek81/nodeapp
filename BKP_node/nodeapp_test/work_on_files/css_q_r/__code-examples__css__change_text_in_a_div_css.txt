@@ -1,0 +1,5 @@
+__code-examples__css__change_text_in_a_div_css__?
+button {   visibility: hidden; } button:after {   content:'goodbye';    visibility: visible;   display: block;   position: absolute;   background-color: red;   padding: 5px;   top: 2px; } 
+.pvw-title span {   display: none; } .pvw-title:after {   content: 'whatever it is you want to add'; }
+#search {     width: 20em;  height: 2em; }
+&lt;button&gt;Hello&lt;/button&gt;  button {   background-color: green;   color: black;   padding: 5px; } 

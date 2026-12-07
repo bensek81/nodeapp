@@ -1,0 +1,4 @@
+__code-examples__sql__delete_entries_in_postgresql__?
+DELETE FROM table WHERE condition;
+DELETE FROM tablename;
+DELETE FROM table USING another_table WHERE table.id = another_table.id;

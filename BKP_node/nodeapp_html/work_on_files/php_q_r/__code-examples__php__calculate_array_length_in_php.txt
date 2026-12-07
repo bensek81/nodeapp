@@ -1,0 +1,4 @@
+__code-examples__php__calculate_array_length_in_php__?
+&lt;?php 	$arr = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;]; 	echo count($arr);   ?&gt;
+// using count() we can get proper length of the array $names = array(&quot;Ankur&quot;,&quot;Raj&quot;,&quot;Ram&quot;,&quot;Suresh&quot;); // pass array into count() as parameter it will return array length echo count($names);  // output : 4
+&lt;?php   //use count($var) -&gt; $a[0] = 1; $a[1] = 3; $a[2] = 5; var_dump(count($a));

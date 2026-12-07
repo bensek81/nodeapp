@@ -1,0 +1,2 @@
+__code-examples__python__sum_of_prime_numbers_python__?
+ending_range = int(input(&quot;Find sum of prime numbers upto : &quot;))  total = 0  for num in range(2, ending_range + 1):      i = 2          for i in range(2, num):         if (int(num % i) == 0):             i = num             break;      #If the number is prime then add it.     if i is not num:         total += num  print(&quot;\nSum of all prime numbers till&quot;, ending_range, &quot;:&quot;, total)

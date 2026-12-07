@@ -1,0 +1,7 @@
+__code-examples__python__random_number_python__?
+# generate random integer values from random import randint  value = randint(0, 10) print(value) 
+from random import randint  print(randint(1,5))  ##Possible Outputs## #1 #2 #3 #4 #5
+# To create a list of random integer values: import random randomlist = random.sample(range(10, 30), 5) # Output: # [16, 19, 13, 18, 15]  # To create a list of random float numbers: import numpy random_float_array = numpy.random.uniform(75.5, 125.5, 2) # Output: # [107.50697835, 123.84889979]
+# imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+import random n = random.randint(0,22) print(n)
+import random num = random.randint(1, 10) # put any number print(num)

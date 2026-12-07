@@ -1,0 +1,7 @@
+__code-examples__java__java_foreach_list__?
+list.forEach((MyType myObject) -&gt; {/* code */});
+ArrayList&lt;String&gt; namesList = new ArrayList&lt;String&gt;(Arrays.asList( &quot;alex&quot;, &quot;brian&quot;, &quot;charles&quot;) ); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for(String name : namesList) { &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(name); } 
+for (String name : names) {     System.out.println(name); }
+List&lt;String&gt; someList = new ArrayList&lt;String&gt;(); // add &quot;monkey&quot;, &quot;donkey&quot;, &quot;skeleton key&quot; to someList for (String item : someList) {     System.out.println(item); }
+for (int i = 0; i &lt; crunchifyList.size(); i++) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(crunchifyList.get(i)); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}
+for (E element : list) {     . . . } 

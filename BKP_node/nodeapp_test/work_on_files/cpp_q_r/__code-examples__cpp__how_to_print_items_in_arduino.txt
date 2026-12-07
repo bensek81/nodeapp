@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_items_in_arduino__?
+void setup() {   Serial.begin(9600); // begin Serial communication }  void loop() {   Serial.print(&quot;your text&quot;); // print text   Serial.print(your_variable); // print a variable   Serial.print(&quot;\n&quot;); // print a new line }

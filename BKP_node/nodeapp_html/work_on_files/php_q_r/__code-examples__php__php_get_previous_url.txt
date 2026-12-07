@@ -1,0 +1,4 @@
+__code-examples__php__php_get_previous_url__?
+basename($_SERVER['HTTP_REFERER']);
+$_SERVER['HTTP_REFERER']
+//This should be on the previous page session_start(); $_SESSION[&quot;url&quot;] = &quot;the_url_of_page_we_want_to_get_back.php&quot;;  //This should be on the current executing page session_start(); $previous_page_url = $_SESSION[&quot;url&quot;];

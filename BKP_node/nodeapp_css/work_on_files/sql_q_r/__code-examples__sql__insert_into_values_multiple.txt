@@ -1,0 +1,4 @@
+__code-examples__sql__insert_into_values_multiple__?
+INSERT INTO table_name (column_list) VALUES &nbsp;&nbsp;&nbsp;&nbsp;(value_list_1), &nbsp;&nbsp;&nbsp;&nbsp;(value_list_2), &nbsp;&nbsp;&nbsp;&nbsp;... &nbsp;&nbsp;&nbsp;&nbsp;(value_list_n); 
+INSERT INTO table_name (a, b) VALUES (val1, val2);  INSERT INTO table_name (a, b) VALUES (val1, val2), (val3, val4); -- 2 rows  -- From a query: INSERT INTO table_name (a, b)  	SELECT val1 AS a, val2 AS b      FROM source_table s 	WHERE s.val1 &gt;= 10;
+INSERT INTO Data ( Col1 ) VALUES ('Hello'), ('World');

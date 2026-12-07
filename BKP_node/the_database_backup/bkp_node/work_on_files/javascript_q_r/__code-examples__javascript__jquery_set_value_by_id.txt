@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_set_value_by_id__?
+  $(&quot;#myID&quot;).val(&quot;newValue&quot;);
+   &lt;?= $this-&gt;Form-&gt;input('number_six', array(      'label' =&gt; false,      'class' =&gt; 'form-control number_six',      'maxlength' =&gt; &quot;1&quot; ,      'oninput' =&gt; &quot;this.value=this.value.replace(/[^0-9]/g,'');&quot;    ));?&gt;  $(&quot;.number_six&quot;).val(&quot;&quot;);

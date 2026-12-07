@@ -1,0 +1,2 @@
+__code-examples__shell__%22crontab%22_change_dynamically_shell__?
+echo &quot;$(echo '* * * * * php /srv/path/to/file.php' ; crontab -l)&quot; | crontab -

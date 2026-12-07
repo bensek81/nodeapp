@@ -1,0 +1,7 @@
+__code-examples__php__laravel_add_column_to_table__?
+php artisan make:migration add_paid_to_users_table --table=users    public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }  public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }  php artisan migrate
+php artisan make:migration add_paid_to_users_table --table=users
+public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }
+php artisan make:migration add_paid_to_users_table --table=users 
+Schema::table('users', function (Blueprint $table) { 	$table-&gt;dateTime('verify_date')-&gt;nullable()-&gt;after(&quot;password_updated_at&quot;); });
+// The table method on the Schema facade MAY BE USED TO UPDATE EXISTING TABLES. // The table method accepts two arguments: the name of the table and a Closure // that receives a Blueprint instance you may use to add columns to the table: Schema::table('users', function (Blueprint $table) {     $table-&gt;string('email'); });

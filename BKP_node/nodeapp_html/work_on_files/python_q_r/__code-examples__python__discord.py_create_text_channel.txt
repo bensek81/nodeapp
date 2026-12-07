@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_create_text_channel__?
+@client.command() async def create_channel(ctx, channel_name): 	guild = ctx.guild 	channel = await guild.create_text_channel(channel_name)

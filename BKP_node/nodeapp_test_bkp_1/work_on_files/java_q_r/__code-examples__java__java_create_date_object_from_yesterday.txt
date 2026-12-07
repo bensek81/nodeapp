@@ -1,0 +1,2 @@
+__code-examples__java__java_create_date_object_from_yesterday__?
+Date date = DateUtils.addDays(new Date(), -1); SimpleDateFormat sdf = new SimpleDateFormat(&quot;yyyy-MM-dd&quot;); return sdf.format(date); 

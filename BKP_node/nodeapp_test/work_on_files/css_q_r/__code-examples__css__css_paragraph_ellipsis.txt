@@ -1,0 +1,4 @@
+__code-examples__css__css_paragraph_ellipsis__?
+p {     display: -webkit-box;     -webkit-line-clamp: 4;     -webkit-box-orient: vertical;     overflow: hidden;     text-overflow: ellipsis; }
+max-width: 100px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;

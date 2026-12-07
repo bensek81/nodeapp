@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_items_from_dropdownlist__?
+<script>
+$( ".dropdown" ).change(function() {
+  dropdownval = $( ".dropdown" ).val();
+  $(".dropdown option[value='dropdownval']").remove();
+});
+</script>

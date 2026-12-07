@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_running_queries_sql__?
+SELECT s.SID,        s.USERNAME,        sql.OPTIMIZER_MODE,        sql.CPU_TIME,        sql.ELAPSED_TIME,        sql.SQL_TEXT,        s.SERIAL# FROM V$SQLAREA sql,      V$SESSION s WHERE s.SQL_HASH_VALUE = sql.HASH_VALUE   AND s.SQL_ADDRESS = sql.ADDRESS   AND s.USERNAME IS NOT NULL;
+SELECT s.SID,        s.USERNAME,        OPTIMIZER_MODE,        HASH_VALUE,        ADDRESS,        CPU_TIME,        ELAPSED_TIME,        SQL_TEXT,        SERIAL# FROM V$SQLAREA SQLAREA,      V$SESSION s WHERE s.SQL_HASH_VALUE = SQLAREA.HASH_VALUE   AND s.SQL_ADDRESS = SQLAREA.ADDRESS   AND s.USERNAME IS NOT NULL;

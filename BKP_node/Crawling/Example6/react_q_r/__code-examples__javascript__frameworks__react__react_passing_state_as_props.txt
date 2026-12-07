@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__react_passing_state_as_props__?
+REACT passing State as a prop to child component
+
+class MyApp extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      name: 'Tony Stark'
+    }
+  }
+  render() {
+    return (
+       <div>
+      	/* Pass State as a prop by adding a property and giving it a value from this.state */
+         <ChildComponent name={this.state.name}/>
+       </div>
+    );
+  }
+};
+
+class ChildComponent extends React.Component {
+  constructor(props) {
+    super(props);
+  }
+  render() {
+    return (
+    <div>
+      /* The prop of name is now accessed with this.props */
+      <h1>Hello, my name is: {this.props.name}</h1>
+    </div>
+    );
+  }
+};

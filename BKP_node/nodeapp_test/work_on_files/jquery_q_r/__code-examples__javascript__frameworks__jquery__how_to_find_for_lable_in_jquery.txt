@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_find_for_lable_in_jquery__?
+$('input').on("focus", function() {
+   var labelText = $('label[for='+  this.id  +']').text();
+   console.log( labelText );  
+});

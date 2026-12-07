@@ -1,0 +1,4 @@
+__code-examples__sql__sql_insert_values_into_table__?
+--sql insert quest example INSERT INTO table_name (column1, column2, column3, ...) VALUES (value1, value2, value3, ...); 
+INSERT INTO table2 SELECT * FROM table1 WHERE condition;
+ INSERT INTO Customers (CustomerName, City, Country)  VALUES ('Cardinal', 'Stavanger', 'Norway');  

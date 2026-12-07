@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_To_clear_all_the_input_element_inside_div_using_jquery__?
+$('#inputButtonID').val('');__code-examples__javascript__frameworks__jquery__how_To_clear_all_the_input_element_inside_div_using_jquery__?
+By LOVE
+$('#divStaffContent').find('input:text, input:password, select')
+                    .each(function () {
+                        $(this).val('');
+                    });
+                }
+__code-examples__javascript__frameworks__jquery__how_To_clear_all_the_input_element_inside_div_using_jquery__?
+$('#shares').val('');

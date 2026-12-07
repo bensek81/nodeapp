@@ -1,0 +1,2 @@
+__code-examples__python__get_all_combinations_from_two_lists_python__?
+a = [&quot;foo&quot;, &quot;melon&quot;] b = [True, False] c = list(itertools.product(a, b)) &gt;&gt; [(&quot;foo&quot;, True), (&quot;foo&quot;, False), (&quot;melon&quot;, True), (&quot;melon&quot;, False)]

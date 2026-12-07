@@ -1,0 +1,4 @@
+__code-examples__shell__mongodb_get_all_users__?
+use admin db.system.users.find()
+db.getUsers();
+db.getUsers()

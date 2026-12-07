@@ -1,0 +1,3 @@
+__code-examples__cpp__string_to_char_array_c%2B%2B__?
+std::string myWord = &quot;myWord&quot;; char myArray[myWord.size()+1];//as 1 char space for null is also required strcpy(myArray, myWord.c_str());
+const char *array = tmp.c_str(); //For const char array char *array = &amp;tmp[0]; // If you need to modify the array

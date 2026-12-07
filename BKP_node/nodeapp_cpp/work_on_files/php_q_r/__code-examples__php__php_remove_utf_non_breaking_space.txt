@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_utf_non_breaking_space__?
+Non-breaking spaces can be troublesome with trim:  // nbsp are translated to 0xA0, so use: // UTF encodes it as chr(0xC2).chr(0xA0) $converted = trim($converted,chr(0xC2).chr(0xA0)); // should work

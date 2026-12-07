@@ -1,0 +1,5 @@
+__code-examples__java__how_to_get_the_last_element_of_array_in_java__?
+firstNum = numbers[0]; lastNum = numbers[numbers.length-1];
+ArrayList&lt;Integer&gt; list = new ArrayList&lt;Integer&gt;(5);  int last = list.get(list.size() - 1); 
+int[] someArray = {1,2,3,4,5}; int first = someArray[0]; int last = someArray[someArray.length - 1]; System.out.println(&quot;First: &quot; + first + &quot;\n&quot; + &quot;Last: &quot; + last);
+int[] arr = new int[5]; //length of the array is 5 int val = arr[arr.length - 1]; //here variable val stores the last element of arr

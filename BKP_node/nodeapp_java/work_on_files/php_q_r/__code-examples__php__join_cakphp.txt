@@ -1,0 +1,2 @@
+__code-examples__php__join_cakphp__?
+'joins' =&gt; array(         array(             'table' =&gt; Environment::read('table_prefix') . 'image_type_languages',              'alias' =&gt; 'language',             'type' =&gt; 'INNER',             'conditions'=&gt; array(                 'ImageType.id = language.image_type_id',                 'language.alias = \'' . $language . '\'',             )         ),     ),

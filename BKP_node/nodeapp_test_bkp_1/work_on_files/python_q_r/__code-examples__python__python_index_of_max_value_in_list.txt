@@ -1,0 +1,5 @@
+__code-examples__python__python_index_of_max_value_in_list__?
+numbers = [5, 4, 7, 3, 9, 1, 2] biggest_number = max(numbers) print(numbers.index(biggest_number))
+# any list a = [1, 7, 3, 12, 5]  # index of minimum element # if more than 1 minimum,  # first index is returned min_index = a.index(min(a))  # index of maximum element max_index = a.index(max(a))
+&gt;&gt;&gt; m = max(a) &gt;&gt;&gt; [i for i, j in enumerate(a) if j == m] [9, 12] 
+&gt;&gt;&gt; m = max(a) &gt;&gt;&gt; [i for i, j in enumerate(a) if j == m] [9, 12]

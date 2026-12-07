@@ -1,0 +1,7 @@
+__code-examples__python__pandas_replace_null_with_0__?
+df.column.fillna(0,inplace=True)
+df['DataFrame Column'] = df['DataFrame Column'].fillna(0) 
+df['product']=df['product'].fillna(0) df['context']=df['context'].fillna(0) df
+df['col1'] = df['col1'].fillna(0)
+df.fillna('', inplace=True)
+df.fillna(0)

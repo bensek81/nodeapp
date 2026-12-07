@@ -1,0 +1,2 @@
+__code-examples__python__run_2_def_python__?
+from threading import Thread from time import sleep # use Thread to run def in background # Example: def func1():     while True:         sleep(1)         print(&quot;Working&quot;)  def func2():     while True:         sleep(2)         print(&quot;Working2&quot;)  if __name__ == '__main__':     Thread(target = func1).start()     Thread(target = func2).start()

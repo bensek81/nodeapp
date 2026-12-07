@@ -1,0 +1,6 @@
+__code-examples__cpp__iostream_c%2B%2B__?
+// iostream_cerr.cpp // compile with: /EHsc #include &lt;iostream&gt; #include &lt;fstream&gt;  using namespace std;  void TestWide( ) {    int i = 0;    wcout &lt;&lt; L&quot;Enter a number: &quot;;    wcin &gt;&gt; i;    wcerr &lt;&lt; L&quot;test for wcerr&quot; &lt;&lt; endl;    wclog &lt;&lt; L&quot;test for wclog&quot; &lt;&lt; endl; }  int main( ) {    int i = 0;    cout &lt;&lt; &quot;Enter a number: &quot;;    cin &gt;&gt; i;    cerr &lt;&lt; &quot;test for cerr&quot; &lt;&lt; endl;    clog &lt;&lt; &quot;test for clog&quot; &lt;&lt; endl;    TestWide( ); } 
+std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; //Or you can do std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt;; //Only in some scenarios 
+#include &lt;iostream&gt;
+#include &lt;iostream&gt; std::cin std::cout
+sstream  str()

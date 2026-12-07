@@ -1,0 +1,3 @@
+__code-examples__python__get_timestamp_from_string_python__?
+import datetime date = '18/05/2020 - 18:05:12'  # convert string to datetimeformat date = datetime.datetime.strptime(date, &quot;%d %m %Y - %H:%M:%S&quot;&quot;)  # convert datetime to timestamp date = datetime.datetime.timestamp(date)
+import datetime date = '18/05/2020 - 18:05:12'  # convert string to datetimeformat date = datetime.datetime.strptime(date, &quot;%d %m %Y - %H:%M:%S&quot;)  # convert datetime to timestamp date = datetime.datetime.timestamp(date)

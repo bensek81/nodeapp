@@ -1,0 +1,4 @@
+__code-examples__php__php_pop_off_the_first_character_of_string__?
+&lt;?php echo&nbsp;substr('abcdef',&nbsp;1);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;bcdef ?&gt;
+$str = &quot;The quick brown fox jumps over the lazy dog.&quot; $str2 = substr($str, 4); // &quot;quick brown fox jumps over the lazy dog.&quot; 
+$str = substr($str, 1);

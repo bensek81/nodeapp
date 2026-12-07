@@ -1,0 +1,2 @@
+__code-examples__sql__calculate_percentage_in_sql__?
+SELECT SUM(MARKS)*100/COUNT(MARKS) FROM STUDENT_MARKS

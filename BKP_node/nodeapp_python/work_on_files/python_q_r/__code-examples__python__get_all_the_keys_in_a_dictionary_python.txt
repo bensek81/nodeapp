@@ -1,0 +1,4 @@
+__code-examples__python__get_all_the_keys_in_a_dictionary_python__?
+# Dictionary dict1 = {1:'A', 2:'B', 3:'C'}  # List of the keys keysList = list(dict1.keys()) print(keysList) # List of the values valuesList = list(dict1.values()) print(valuesList)
+# To get all the keys of a dictionary as a list, see below newdict = {1:0, 2:0, 3:0} list(newdict) # Output: # [1, 2, 3]
+#python 3 for k,v in dict.items():     print(k, v)

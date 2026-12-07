@@ -1,0 +1,2 @@
+__code-examples__sql__SQL_group_by_having_clause__?
+                                                     SELECT     customer_id,     YEAR (order_date),     COUNT (order_id) order_count FROM     sales.orders GROUP BY     customer_id,     YEAR (order_date) HAVING     COUNT (order_id) &gt;= 2 ORDER BY     customer_id; Code language: SQL (Structured Query Language) (sql)

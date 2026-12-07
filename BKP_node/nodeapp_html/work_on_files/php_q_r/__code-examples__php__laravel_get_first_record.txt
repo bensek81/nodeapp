@@ -1,0 +1,6 @@
+__code-examples__php__laravel_get_first_record__?
+'First email'     User::whereEmail($email)-&gt;first(); 'First Record'    User::first();
+$user = User::whereEmail($email)-&gt;first(); 
+// return first row by id $user = App\User::where('id',$id)-&gt;first(); // or return directly a field $userId = App\User::where(...)-&gt;pluck('id');
+$user = DB::table('users')-&gt;where('name', 'John')-&gt;first();  var_dump($user-&gt;name);
+$first = $msgs-&gt;first(); // this does -&gt;take(1) under the hood 

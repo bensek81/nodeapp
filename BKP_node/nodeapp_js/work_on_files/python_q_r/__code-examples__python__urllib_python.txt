@@ -1,0 +1,5 @@
+__code-examples__python__urllib_python__?
+#Used to make requests import urllib.request  x = urllib.request.urlopen('https://www.google.com/') print(x.read())
+&gt;&gt;&gt; import urllib3 &gt;&gt;&gt; http = urllib3.PoolManager() &gt;&gt;&gt; r = http.request('GET', 'http://httpbin.org/robots.txt') &gt;&gt;&gt; r.status 200 &gt;&gt;&gt; r.data 'User-agent: *\nDisallow: /deny\n' 
+import urllib.request  req = urllib.request.Request('http://www.voidspace.org.uk') with urllib.request.urlopen(req) as response:    the_page = response.read() 
+#In Python 3.x, the urlretrieve function is located in the urllib.request module: from urllib.request import urlretrieve

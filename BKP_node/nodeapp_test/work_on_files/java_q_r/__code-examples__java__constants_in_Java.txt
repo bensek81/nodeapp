@@ -1,0 +1,4 @@
+__code-examples__java__constants_in_Java__?
+//A constant is a variable whose value won't change after it's been defined.  private static final int OUR_CONSTANT = 1;  //We make our constants static and final and give them an appropriate type,  //whether that's a Java primitive, a class, or an enum.  //The name should be all capital letters with the words separated by underscores,  //sometimes known as screaming snake case.
+public final class MyValues {   public static final String VALUE1 = &quot;foo&quot;;   public static final String VALUE2 = &quot;bar&quot;; }
+final double Pi = 3.1415926536; 

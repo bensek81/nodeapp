@@ -1,0 +1,2 @@
+__code-examples__java__testing_if_editText_is_empty_java__?
+if (TextUtils.isEmpty(editText.getText().toString())) {     Toast.makeText(MainActivity.this,                     &quot;Empty field not allowed!&quot;,                    Toast.LENGTH_SHORT).show(); } else  {     Toast.makeText(MainActivity.this,                   &quot;Proceed..&quot;,                   Toast.LENGTH_SHORT).show(); }

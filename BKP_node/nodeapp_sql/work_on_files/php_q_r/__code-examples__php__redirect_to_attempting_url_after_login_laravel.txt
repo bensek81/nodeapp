@@ -1,0 +1,2 @@
+__code-examples__php__redirect_to_attempting_url_after_login_laravel__?
+The intended method on the redirector will redirect the user to the URL they   were attempting to access before being intercepted by the authentication    middleware. A fallback URI may be given to this method in case the intended    destination is not available.    if (Auth::attempt($credentials)) {   // Authentication passed...   return redirect()-&gt;intended('dashboard'); }

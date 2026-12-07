@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__clear_canvas_content_jquery__?
+//set a const for all the code 
+const context = canvas.getContext('2d');
+
+//to clear the canvas use:
+context.clearRect(0, 0, canvas.width, canvas.height);
+
+//if the canvas is with 300 and height 450:
+context.clearRect(0, 0, 300, 450);

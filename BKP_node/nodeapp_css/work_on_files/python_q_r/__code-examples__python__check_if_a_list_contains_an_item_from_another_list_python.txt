@@ -1,0 +1,3 @@
+__code-examples__python__check_if_a_list_contains_an_item_from_another_list_python__?
+## checking any elment of list_B in list_A list_A = [1, 2, 3, 4]  list_B = [2, 3, 6]  check = any(item in list_A for item in list_B)  print(check) # True
+## checking all elements of list_B in list_A list_A = [1, 2, 3, 4] list_B = [2, 3]  check = all(item in list_A for item in list_B)  print(check) # True

@@ -1,0 +1,3 @@
+__code-examples__css__css_clearfix_for_floats_with_display_table_and_clear_both__?
+/* A clearfix is a way for an element  to clear its child elements automatically without any additional markup. The clearfix property is generally used in float layouts where elements  are floated to be stacked horizontally. ... The clearfix property allows a container to wrap its floated children. */  .clearfix {   overflow: auto; }
+.group:after {   content: &quot;&quot;;   display: table;   clear: both; }  &lt;div class=&quot;group&quot;&gt;   &lt;div class=&quot;is-floated&quot;&gt;&lt;/div&gt;   &lt;div class=&quot;is-floated&quot;&gt;&lt;/div&gt;   &lt;div class=&quot;is-floated&quot;&gt;&lt;/div&gt; &lt;/div&gt;

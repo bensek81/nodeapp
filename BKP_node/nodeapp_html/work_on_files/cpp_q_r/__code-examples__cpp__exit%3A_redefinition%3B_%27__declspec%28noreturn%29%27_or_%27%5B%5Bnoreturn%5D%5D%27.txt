@@ -1,0 +1,2 @@
+__code-examples__cpp__exit%3A_redefinition%3B_%27__declspec%28noreturn%29%27_or_%27%5B%5Bnoreturn%5D%5D%27__?
+//Override the definition in glut.h with that in stdlib.h. Place the stdlib.h line above the glut.h line in your code #include &lt;stdlib.h&gt; #include &lt;GL/glut.h&gt; 

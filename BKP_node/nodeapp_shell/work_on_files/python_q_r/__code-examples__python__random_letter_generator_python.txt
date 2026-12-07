@@ -1,0 +1,4 @@
+__code-examples__python__random_letter_generator_python__?
+import random import string random.choice(string.ascii_letters)
+import random import string  def get_random_alphanumeric_string(length):     letters_and_digits = string.ascii_letters + string.digits     result_str = ''.join((random.choice(letters_and_digits) for i in range(length)))     print(&quot;Random alphanumeric String is:&quot;, result_str)  get_random_alphanumeric_string(8) get_random_alphanumeric_string(8) 
+# -random letter generator- import string var1 = string.ascii_letters  import random var2 = random.choice(string.ascii_letters) print(var2)

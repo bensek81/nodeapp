@@ -1,0 +1,7 @@
+__code-examples__javascript__send_a_message_to_a_specific_channel_discord.js__?
+client.channels.get(&quot;&lt;ID of the channel you want to send to&gt;&quot;).send(&quot;&lt;your message content here&gt;&quot;)
+ channel = client.channels.cache.get('757685515255545917');     channel.send('Pong'); 
+client.channels.cache.get(&quot;channel ID&quot;).send(&quot;hello world&quot;);
+client.channels.cache.get('CHANNEL ID').send('Hello World!')
+const channel = client.channels.cache.find(channel =&gt; channel.name === channelName) channel.send(message) 
+client.guilds.cache.get(&quot;&lt;id&gt;&quot;).send(&quot;&lt;msg&gt;&quot;); // used for specific channel

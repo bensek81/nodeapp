@@ -1,0 +1,6 @@
+__code-examples__python__epoch_to_datetime_python__?
+datetime_time = datetime.datetime.fromtimestamp(epoch_time)
+&gt;&gt;&gt; import datetime &gt;&gt;&gt; datetime.datetime.fromtimestamp(1347517370).strftime('%Y-%m-%d %H:%M:%S') '2012-09-13 14:22:50' # Local time 
+&gt;&gt;&gt; import datetime &gt;&gt;&gt; datetime.datetime.utcfromtimestamp(1347517370).strftime('%Y-%m-%d %H:%M:%S')   '2012-09-13 06:22:50' # utc time
+&gt;&gt;&gt; datetime.datetime(2012,4,1,0,0).timestamp() 1333234800.0 
+&gt;&gt;&gt; datetime.datetime.fromtimestamp(1284286794) datetime.datetime(2010, 9, 12, 11, 19, 54)

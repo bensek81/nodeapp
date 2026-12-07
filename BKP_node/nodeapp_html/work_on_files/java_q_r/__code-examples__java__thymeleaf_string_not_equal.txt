@@ -1,0 +1,2 @@
+__code-examples__java__thymeleaf_string_not_equal__?
+th:if=&quot;${!#strings.equals(param.size, '10')}&quot;

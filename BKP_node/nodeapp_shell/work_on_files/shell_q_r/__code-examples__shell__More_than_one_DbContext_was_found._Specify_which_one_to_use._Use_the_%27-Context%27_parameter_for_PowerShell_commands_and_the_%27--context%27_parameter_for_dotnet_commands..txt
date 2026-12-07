@@ -1,0 +1,3 @@
+__code-examples__shell__More_than_one_DbContext_was_found._Specify_which_one_to_use._Use_the_%27-Context%27_parameter_for_PowerShell_commands_and_the_%27--context%27_parameter_for_dotnet_commands.__?
+Add-Migration MyFirstMigration -Context BloggingContext update-database -Context BloggingContext 
+dotnet ef migrations add &lt;your_migration_name&gt; -c &lt;your_context_class_name&gt; 

@@ -1,0 +1,2 @@
+__code-examples__cpp__print_half_pyramid__?
+#include &lt;bits/stdc++.h&gt; using namespace std;  int main() {     int rows;      cout &lt;&lt; &quot;Enter number of rows: &quot;;     cin &gt;&gt; rows;      for(int i = 1; i &lt;= rows; ++i)     {         for(int j = 1; j &lt;= i; ++j)         {             cout &lt;&lt; &quot;* &quot;;         }         cout &lt;&lt; &quot;\n&quot;;     }     return 0; }

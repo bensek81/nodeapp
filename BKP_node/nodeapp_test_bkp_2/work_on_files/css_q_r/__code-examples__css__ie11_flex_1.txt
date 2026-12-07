@@ -1,0 +1,2 @@
+__code-examples__css__ie11_flex_1__?
+Do not use &quot;flex: 1&quot; or &quot;flex-basis: 0&quot; inside &quot;flex-direction: column&quot; when you need to support IE11  /* not ie */ .child {   flex: 1; }  /* ie11 */ .child {   flex: 1 1 auto; }

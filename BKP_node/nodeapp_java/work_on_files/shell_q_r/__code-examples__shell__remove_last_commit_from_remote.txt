@@ -1,0 +1,4 @@
+__code-examples__shell__remove_last_commit_from_remote__?
+git reset HEAD^ # remove commit locally git push origin +HEAD # force-push the new HEAD commit 
+1 $git rebase -i HEAD~2 
+git push origin +HEAD^:&lt;name of your branch, most likely 'master'&gt; 

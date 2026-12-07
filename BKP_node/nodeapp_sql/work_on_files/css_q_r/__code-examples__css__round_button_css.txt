@@ -1,0 +1,6 @@
+__code-examples__css__round_button_css__?
+.btn {   display:block;   height: 300px;   width: 300px;   border-radius: 50%;   border: 1px solid red;    }
+button {   border-radius: 25px; }
+&lt;button style=&quot;border-radius: 12px&quot;&gt;A Little Round&lt;/button&gt;
+.btn {   display:block;   height: 300px;   width: 300px;   border-radius: 50%;   border: 1px solid red; }
+&lt;Style TargetType=&quot;Button&quot; x:Key=&quot;RoundButton&quot;&gt;     &lt;Style.Resources&gt;         &lt;Style TargetType=&quot;Border&quot;&gt;             &lt;Setter Property=&quot;CornerRadius&quot; Value=&quot;5&quot; /&gt;         &lt;/Style&gt;     &lt;/Style.Resources&gt; &lt;/Style&gt; 

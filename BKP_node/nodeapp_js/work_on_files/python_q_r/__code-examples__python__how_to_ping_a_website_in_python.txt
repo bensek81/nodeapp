@@ -1,0 +1,4 @@
+__code-examples__python__how_to_ping_a_website_in_python__?
+from os import system print('1. Ping Google') print('2. Ping Yahoo') print('3. Ping custom URL') while True:     key = int(input('Input your choice: '))     if key == 1:             system(&quot;ping www.google.com&quot;)     elif key == 2:             system(&quot;ping www.yahoo.com&quot;)     elif key == 3:             url = input('Enter URL: ')             system(&quot;ping &quot; + url)     else:             print(&quot;Invalid Option!&quot;) 
+import subprocess  def main():     host = input(&quot;Enter Host: &quot;)     packet = int(input(&quot;\nEnter Packet: &quot;))     print(&quot;\n&quot;)     ping = subprocess.getoutput(f&quot;ping -w {packet} {host}&quot;)     print(ping)  main()
+st = Speedtest()     print(&quot;Download:=&gt;&quot;, st.download())     print(&quot;upload:=&gt;&quot;, st.upload())     st.get_servers([])     print(&quot;Ping :=&gt;&quot;, st.results.ping)

@@ -1,0 +1,4 @@
+__code-examples__python__python_cd_to_directory__?
+import os os.chdir(path)
+import os  os.chdir(os.path.dirname(__file__))
+os.chdir(path)

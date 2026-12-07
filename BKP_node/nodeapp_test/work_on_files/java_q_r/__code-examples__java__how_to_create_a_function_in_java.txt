@@ -1,0 +1,7 @@
+__code-examples__java__how_to_create_a_function_in_java__?
+package com.company;  public class Main {     static void one(){ // youCanPutWhatEverNameYouLikeInThePlaceOf&quot;One&quot;         System.out.println(&quot;HELLO&quot;);     }     public static void main(String[] args) {         one(); //theTerminalShouldSay&quot;HELLO&quot;     } } 
+public class Main {     static void function(){         System.out.println(&quot;I am a function!&quot;);     } 	public static void main(String[] args) { 		function(); 	} }
+//declare a function like this: void function(int parameter1) { 	//function body } //call the function like this: function(1);
+  static void myMethod() {     //LINES OF CODE   }
+public class MyClass {   static int myMethod(int x) {     return 5 + x;   }    public static void main(String[] args) {     System.out.println(myMethod(3));   } } // Returns 8
+public class main {   public static void function {     // Write your code here   } }

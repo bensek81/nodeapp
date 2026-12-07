@@ -1,0 +1,2 @@
+__code-examples__java__java_map_default_value__?
+Map&lt;String,String&gt; data=new HashMap&lt;&gt;(); String someValue=data.getOrDefault(&quot;test&quot;,&quot;&quot;);//gets the value of &quot;test&quot; or &quot;&quot; if it does not exist

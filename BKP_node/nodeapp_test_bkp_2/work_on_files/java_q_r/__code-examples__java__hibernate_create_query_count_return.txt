@@ -1,0 +1,2 @@
+__code-examples__java__hibernate_create_query_count_return__?
+// All entries Long count = (Long) session.createQuery(&quot;select count(ALL YourTable) from YourTable yourTable&quot;).getSingleResult();  // filtered entries Long count = (Long) session.createQuery(&quot;select count(yourTable) from YourTable yourTable where yourTable.whatever = whatever&quot;).setParameter(&quot;whatever&quot;, yourParam).getSingleResult();

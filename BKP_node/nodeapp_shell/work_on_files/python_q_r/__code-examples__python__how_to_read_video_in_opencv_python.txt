@@ -1,0 +1,3 @@
+__code-examples__python__how_to_read_video_in_opencv_python__?
+import numpy as np import cv2 cap = cv2.VideoCapture('videos/wa.avi') while(cap.isOpened()):   ret, frame = cap.read()   gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)   cv2.imshow('frame',gray)   if cv2.waitKey(1) &amp; 0xFF == ord('q'):     break  cap.release() cv2.destroyAllWindows()
+import cv2 frameWidth = 640 frameHeight = 480 cap = cv2.VideoCapture(&quot;Resources/test_ video.mp4&quot;) while True: &nbsp;&nbsp;&nbsp;&nbsp;success, img = cap.read() &nbsp;&nbsp;&nbsp;&nbsp;img = cv2.resize(img, (frameWidth, frameHeight)) &nbsp;&nbsp;&nbsp;&nbsp;cv2.imshow(&quot;Result&quot;, img) &nbsp;&nbsp;&nbsp;&nbsp;if cv2.waitKey(1) and 0xFF == ord('q'): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break 

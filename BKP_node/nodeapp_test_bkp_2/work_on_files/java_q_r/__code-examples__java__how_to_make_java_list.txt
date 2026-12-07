@@ -1,0 +1,2 @@
+__code-examples__java__how_to_make_java_list__?
+//Creating arraylist example  ArrayList&lt;String&gt; list = new ArrayList&lt;String&gt;();     //Adding objects in arraylist  list.add(&quot;Mango&quot;);     list.add(&quot;Banana&quot;);     //Change the element (index,&quot;new value&quot;) list.set(1,&quot;Dates&quot;);   //Return the 2nd element, because index starts from 0 System.out.println(&quot;Returning element: &quot; + list.get(1)); 

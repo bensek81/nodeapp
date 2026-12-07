@@ -1,0 +1,3 @@
+__code-examples__shell__dpkg%3A_error_processing_package_gitweb_%28--configure%29%3A_installed_gitweb_package_post-instal__?
+sudo apt-get purge apache2 &amp;&amp; sudo apt-get purge gitweb &amp;&amp; sudo apt-get install apache2
+dpkg: error processing package gitweb (--configure): installed gitweb package post-instal

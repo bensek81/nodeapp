@@ -1,0 +1,2 @@
+__code-examples__python__python_loop_through_files_in_directory_recursively__?
+import os rootdir = './path/to/files/'  for subdir, dirs, files in os.walk(rootdir):     for file in files:         print os.path.join(subdir, file)

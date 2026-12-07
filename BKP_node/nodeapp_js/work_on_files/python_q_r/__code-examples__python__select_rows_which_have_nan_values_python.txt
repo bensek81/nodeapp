@@ -1,0 +1,5 @@
+__code-examples__python__select_rows_which_have_nan_values_python__?
+df[df.isnull().any(axis=1)]
+df.isnull().values.any() 
+df[df['column name'].isna()] 
+df[df['column name'].isnull()] 

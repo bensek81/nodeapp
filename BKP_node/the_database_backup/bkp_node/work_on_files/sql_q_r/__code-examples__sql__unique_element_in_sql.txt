@@ -1,0 +1,4 @@
+__code-examples__sql__unique_element_in_sql__?
+SELECT DISTINCT column1, column1, ..... FROM TABLE /*DISTINCT WILL NOT SELECT THE SAME VALUES IN SAME COLUMN*/
+Distinct: helps to displays the non duplicate records when retrieving the records from a table.  SELECT DISTINCT FIRST_NAME FROM VISITORS;
+DISTINCT - select distinct * from employees; ==&gt; retrieves any row if it has at least a single unique column. - select distinct first_name from employees; ==&gt; retrieves unique names from table. (removes duplicates) - select distinct count(*) from employees; retrieve number of unique rows if any row has at least a single unique data.

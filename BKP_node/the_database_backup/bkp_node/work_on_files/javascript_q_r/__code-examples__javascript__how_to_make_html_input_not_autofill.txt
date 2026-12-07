@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_make_html_input_not_autofill__?
+&lt;form method=&quot;post&quot; action=&quot;/post/&quot; autocomplete=&quot;off&quot;&gt; 	&lt;!-- The entire form has autocomplete disabled. --&gt; &lt;/form&gt;  &lt;!-- or you turn it off for just one input --&gt; &lt;input type=&quot;text&quot; autocomplete=&quot;off&quot;&gt;
+&lt;form method=&quot;post&quot; action=&quot;/form&quot; autocomplete=&quot;off&quot;&gt; [&hellip;] &lt;/form&gt;
+&lt;input type=&quot;text&quot; autoComplete=&quot;off&quot; /&gt;
+someForm.setAttribute( &quot;autocomplete&quot;, &quot;off&quot; );  someFormElm.setAttribute( &quot;autocomplete&quot;, &quot;off&quot; ); 

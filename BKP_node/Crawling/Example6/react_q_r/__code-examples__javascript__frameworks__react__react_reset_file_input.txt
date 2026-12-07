@@ -1,0 +1,38 @@
+__code-examples__javascript__frameworks__react__react_reset_file_input__?
+e.target.value = null;__code-examples__javascript__frameworks__react__react_reset_file_input__?
+functionThatResetsTheFileInput() {
+  let randomString = Math.random().toString(36);
+
+  this.setState({
+    theInputKey: randomString
+  });
+}
+
+render() {
+  return(
+    <div>
+      <input type="file"
+             key={this.state.theInputKey || '' } />
+      <button onClick={this.functionThatResetsTheFileInput()} />
+    </div>
+  )
+}
+__code-examples__javascript__frameworks__react__react_reset_file_input__?
+e.target.value = null;__code-examples__javascript__frameworks__react__react_reset_file_input__?
+functionThatResetsTheFileInput() {
+  let randomString = Math.random().toString(36);
+
+  this.setState({
+    theInputKey: randomString
+  });
+}
+
+render() {
+  return(
+    <div>
+      <input type="file"
+             key={this.state.theInputKey || '' } />
+      <button onClick={this.functionThatResetsTheFileInput()} />
+    </div>
+  )
+}

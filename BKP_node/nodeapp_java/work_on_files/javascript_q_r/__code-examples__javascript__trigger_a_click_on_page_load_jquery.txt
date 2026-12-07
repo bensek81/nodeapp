@@ -1,0 +1,2 @@
+__code-examples__javascript__trigger_a_click_on_page_load_jquery__?
+$(&quot;document&quot;).ready(function() { 	$(&quot;button&quot;).trigger('click'); });

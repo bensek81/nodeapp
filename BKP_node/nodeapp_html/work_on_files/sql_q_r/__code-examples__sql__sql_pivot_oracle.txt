@@ -1,0 +1,2 @@
+__code-examples__sql__sql_pivot_oracle__?
+SELECT *        -- Total invoices per gender FROM (     SELECT invoice, gender     FROM sales ) d PIVOT (     sum(invoice)     FOR gender IN ('F' AS &quot;Women&quot;, 'M' AS &quot;Men&quot;) ); -- Table Sales: CREATE TABLE sales (     gender VARCHAR2(1 BYTE),		-- 'F' or 'M'     invoice NUMBER );

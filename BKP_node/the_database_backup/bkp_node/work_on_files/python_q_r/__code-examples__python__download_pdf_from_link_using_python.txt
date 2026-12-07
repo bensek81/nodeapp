@@ -1,0 +1,2 @@
+__code-examples__python__download_pdf_from_link_using_python__?
+import urllib.request pdf_path = &quot;&quot; def download_file(download_url, filename):     response = urllib.request.urlopen(download_url)         file = open(filename + &quot;.pdf&quot;, 'wb')     file.write(response.read())     file.close()   download_file(pdf_path, &quot;Test&quot;)

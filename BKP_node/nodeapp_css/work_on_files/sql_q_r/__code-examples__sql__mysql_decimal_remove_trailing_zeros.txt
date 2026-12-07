@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_decimal_remove_trailing_zeros__?
+  REPLACE('0349010330', '0', '');
+SELECT TRIM(`column_name`)+0 FROM `table_name`; 

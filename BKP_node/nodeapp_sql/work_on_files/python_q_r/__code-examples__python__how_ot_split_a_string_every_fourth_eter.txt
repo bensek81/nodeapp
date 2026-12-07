@@ -1,0 +1,2 @@
+__code-examples__python__how_ot_split_a_string_every_fourth_eter__?
+&gt;&gt;&gt; line = '1234567890' &gt;&gt;&gt; n = 2 &gt;&gt;&gt; [line[i:i+n] for i in range(0, len(line), n)] ['12', '34', '56', '78', '90']

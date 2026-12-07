@@ -1,0 +1,7 @@
+__code-examples__shell__create_new_branch_git__?
+// Example for creating a new branch named myNewBranch git checkout -b myNewBranch  // First Push git push --set-upstream origin myNewBranch
+$ git checkout -b [name_of_your_new_branch]
+$ git checkout --track origin/newsletter Branch newsletter set up to track remote branch newsletter from origin. Switched to a new branch 'newsletter' 
+$ git checkout -b newBranchName
+(master) $ git checkout -b feature/masquerading
+$ git checkout &lt;existing_branch&gt;  $ git checkout -b &lt;new_branch&gt; 

@@ -1,0 +1,2 @@
+__code-examples__cpp__close_a_filestream_c%2B%2B__?
+// fstream::open / fstream::close #include &lt;fstream&gt;      // std::fstream  int main () {    // instantiating the file stream   std::fstream fs;      // opening the file with the fstream   fs.open (&quot;test.txt&quot;, std::fstream::in | std::fstream::out | std::fstream::app);    fs &lt;&lt; &quot; more lorem ipsum&quot;;    // closing the file   fs.close();    return 0; }

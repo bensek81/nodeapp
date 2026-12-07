@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_after_seconds__?
+$(document).ready(function() {
+  setTimeout(function() {
+    $("#signInButton").trigger('click');
+  }, 5000);
+});__code-examples__javascript__frameworks__jquery__jquery_after_seconds__?
+setTimeout(function() {
+  // Do something here
+}, 2000);

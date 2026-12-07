@@ -1,0 +1,2 @@
+__code-examples__python__python_api_define_bearer_token__?
+import requests endpoint = &quot;.../api/ip&quot; data = {&quot;ip&quot;: &quot;1.1.2.3&quot;} headers = {&quot;Authorization&quot;: &quot;Bearer MYREALLYLONGTOKENIGOT&quot;}  print(requests.post(endpoint, data=data, headers=headers).json())

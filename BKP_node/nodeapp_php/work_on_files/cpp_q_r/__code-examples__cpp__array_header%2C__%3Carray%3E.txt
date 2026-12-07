@@ -1,0 +1,2 @@
+__code-examples__cpp__array_header%2C__%3Carray%3E__?
+#include &lt;iostream&gt; #include &lt;array&gt; using namespace std;  int main() {   array&lt;int,3&gt; myarray {10,20,30};    for (int i=0; i&lt;myarray.size(); ++i)     ++myarray[i];    for (int elem : myarray)     cout &lt;&lt; elem &lt;&lt; '\n'; } 

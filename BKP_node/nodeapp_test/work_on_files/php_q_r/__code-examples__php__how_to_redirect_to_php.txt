@@ -1,0 +1,6 @@
+__code-examples__php__how_to_redirect_to_php__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+&lt;?php   header(&quot;Location: (redirect url)&quot;); ?&gt;
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt;
+function location($where){ 	echo '&lt;script&gt;window.location.href=&quot;'.$where.'&quot;&lt;/script&gt;'; }   location(&quot;https://youtube.com&quot;);
+header(&quot;location: THE LOCATION&quot;); //&quot;THE LOCATION&quot;, put in a URL or directory to redirect to. For example, header(&quot;location: https://google.com/&quot;); or header(&quot;location: ../../images/dog/&quot;);

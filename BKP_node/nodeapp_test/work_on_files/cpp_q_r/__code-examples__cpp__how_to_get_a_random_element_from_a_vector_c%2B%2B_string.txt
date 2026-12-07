@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_a_random_element_from_a_vector_c%2B%2B_string__?
+#include &lt;iostream&gt; #include &lt;vector&gt; using std::string;   int main() {   std::vector &lt;string&gt; some_vector {&quot;pizza&quot;, &quot;burger&quot;, &quot;fries&quot;, &quot;chicken&quot;};       string random = some_vector[rand() % some_vector.size()];    std::cout &lt;&lt; random &lt;&lt; &quot;\n&quot;;         return 0; }

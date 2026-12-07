@@ -1,0 +1,5 @@
+__code-examples__css__css_custom_properties__?
+:root {   --main-bg-color: pink; } body {   background-color: var(--main-bg-color); }
+/* create */ :root { 	--variable-name: variable-property; } /* use */ selector { 	property: var(--variable-name); }
+Values in JavaScript To use the values of custom properties in JavaScript, it is just like standard properties. // get variable from inline style element.style.getPropertyValue(&quot;--my-var&quot;);  // get variable from wherever getComputedStyle(element).getPropertyValue(&quot;--my-var&quot;);  // set variable on inline style element.style.setProperty(&quot;--my-var&quot;, jsVar + 4); 
+// get variable from inline style element.style.getPropertyValue(&quot;--my-var&quot;);  // get variable from wherever getComputedStyle(element).getPropertyValue(&quot;--my-var&quot;);  // set variable on inline style element.style.setProperty(&quot;--my-var&quot;, jsVar + 4); 

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_interrupt_scroll_with_jquery__?
+$('body,html').bind('scroll mousedown wheel DOMMouseScroll mousewheel keyup touchmove', function (e) {
+  if (e.which > 0 || e.type == "mousedown" || e.type == "mousewheel" || e.type == "touchmove") {
+    $("html,body").stop();
+  }
+});__code-examples__javascript__frameworks__jquery__how_to_interrupt_scroll_with_jquery__?
+$('body,html').bind('scroll mousedown wheel DOMMouseScroll mousewheel keyup touchmove', function (e) {
+  if (e.which > 0 || e.type == "mousedown" || e.type == "mousewheel" || e.type == "touchmove") {
+    $("html,body").stop();
+  }
+});

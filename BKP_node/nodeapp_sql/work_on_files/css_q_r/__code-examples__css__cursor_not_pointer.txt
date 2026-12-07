@@ -1,0 +1,4 @@
+__code-examples__css__cursor_not_pointer__?
+cursor: pointer; /* Mouse image is a hand */
+#Element { 	cursor: pointer; /*When you point on this element, cursor will be   	a pointer.*/ }  #Element { 	cursor: default; /*Will make the cursor not point.*/ }
+body {   	/*(Cursor image must be 32*32 pixles)*/ 	cursor: url(CURSOR_URL), auto; }

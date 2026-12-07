@@ -1,0 +1,2 @@
+__code-examples__java__can_i_call_another_function_from_main_hava__?
+package learningjava;  public class helloworld {     public static void main(String[] args) {         new helloworld().go();         // OR         helloworld.get();     }      public void go(){         System.out.println(&quot;Hello World&quot;);     }     public static void get(){         System.out.println(&quot;Hello World, Again&quot;);     } } 

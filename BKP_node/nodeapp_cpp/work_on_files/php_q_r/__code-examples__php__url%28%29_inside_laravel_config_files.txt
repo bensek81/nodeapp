@@ -1,0 +1,2 @@
+__code-examples__php__url%28%29_inside_laravel_config_files__?
+Configs are loaded really early and probably not meant to use anything from the framework except Dotenv  return [     'photos_url' =&gt; URL::asset('xxx'), ];  Instead you can use:  return [     'photos_url' =&gt; env('APP_URL').'/rest_of_path.ext', ];

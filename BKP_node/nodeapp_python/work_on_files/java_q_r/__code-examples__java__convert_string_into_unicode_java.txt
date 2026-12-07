@@ -1,0 +1,2 @@
+__code-examples__java__convert_string_into_unicode_java__?
+System.out.println( &quot;\\u&quot; + Integer.toHexString('&divide;' | 0x10000).substring(1) );

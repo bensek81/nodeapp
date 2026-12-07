@@ -1,0 +1,6 @@
+__code-examples__java__how_to_convert_a_string_to_char_in_java__?
+char c = 'a'; String s = Character.toString(c); //s == &quot;a&quot;
+String string =  &quot;ABCDEF&quot; ;   char[] charsFromString = string.toCharArray(); // { 'A', 'B', 'C', 'D', 'E', 'F' }
+// getting single character from string.. String str=&quot;abcd&quot;;  char c=str.toChar(0);   System.out.println(&quot;output is &quot;+c); // output is a
+char[] chars = { 'A', 'B', 'C', 'D', 'E', 'F' };  String str1 = String.valueOf(chars); //&quot;ABCDEF&quot; String str2 = new String(chars);// &quot;ABCDEF&quot;  System.out.println(str1.equals(str2)); //&quot;true&quot;
+String s = &quot;a&quot;; char c = s.charAt(&quot;0&quot;);

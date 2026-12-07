@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_apex_debug_message__?
+DECLARE     l_value varchar2(100) := 'test value';     l_long_msg VARCHAR2(32767) := 'output anything up to varchar2 limit'; BEGIN     APEX_DEBUG_MESSAGE.ENABLE_DEBUG_MESSAGES(p_level =&gt; 3);  -- 1 is most important     APEX_DEBUG_MESSAGE.LOG_MESSAGE(					-- Short message (4000 max)         p_message =&gt; 'l_value = ' || l_value, p_level =&gt; 1 );      APEX_DEBUG_MESSAGE.LOG_LONG_MESSAGE(         p_message =&gt; l_long_msg, p_level =&gt; 1 );   	-- Long message        APEX_DEBUG.INFO('Information message'); END;

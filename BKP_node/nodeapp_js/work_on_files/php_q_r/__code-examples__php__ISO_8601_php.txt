@@ -1,0 +1,4 @@
+__code-examples__php__ISO_8601_php__?
+//Object Oriented Method  $datetime = new DateTime('2010-12-30 23:21:46');  echo $datetime-&gt;format(DateTime::ATOM); // Updated ISO8601   //Procedural Method  echo date(DATE_ISO8601, strtotime('2010-12-30 23:21:46'));
+$dateTime = new \DateTime(); $dateTime-&gt;format('Y-m-d H:i:s');
+ FYI: there's a list of constants with predefined formats on the DateTime object, for example instead of outputting ISO 8601 dates with:  &lt;?php echo date('c'); ?&gt;  or  &lt;?php echo date('Y-m-d\TH:i:sO'); ?&gt;  You can use  &lt;?php echo date(DateTime::ISO8601); ?&gt;  instead, which is much easier to read. 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_Determine_the_start_and_end_of_the_random_number__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; #include &lt;ctime&gt; using namespace std;  int main() { 	srand(time(0));  	for (int i = 0; i &lt;= 10; i++) 	{ 		int start = 3; 		int end = 8; 		cout &lt;&lt; start + rand() % (end - start + 1); 	} }

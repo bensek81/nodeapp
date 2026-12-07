@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_get_element_id__?
+$(this).attr('id')
+var myId = $(this).attr('id'); alert( myId );
+	var rid = $(this).attr('id');	//for dynamically created elements
+alert($(this).attr('id'))
+var myId = $(&quot;#test&quot;).prop(&quot;id&quot;); 
+&lt;script&gt; $(document).ready(function(){     $(&quot;#myBtn&quot;).click(function(){         var elmId = $(&quot;#test&quot;).attr(&quot;id&quot;);         alert(elmId);     }); }); &lt;/script&gt;  &lt;body&gt;     &lt;div id=&quot;testDiv&quot;&gt;Data of the Div&lt;/div&gt;     &lt;br&gt;     &lt;button type=&quot;button&quot; id=&quot;myBtn&quot;&gt;Show Div ID&lt;/button&gt; &lt;/body&gt;

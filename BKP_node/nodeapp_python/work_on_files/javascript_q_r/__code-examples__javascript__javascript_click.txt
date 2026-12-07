@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_click__?
+const element = document.querySelector('element'); element.click();
+$( &quot;#other&quot; ).click(function() {   $( &quot;#target&quot; ).click(); }); 
+var button = document.getElementById(&quot;button&quot;); button.click();
+// Create variable for what you are trying to click let button = document.querySelector(&quot;#IDofItem&quot;);  // Click the button  if (button) {   button.click(); } else {   console.log(&quot;Error&quot;); }
+&lt;button onClick=&quot;alert('some thing to say');&quot;&gt;click&lt;/button&gt;
+&lt;script&gt;   $(document).ready(function(){     $('#MyButton').click(function(){        CapacityChart();     });   }); &lt;/script&gt;  &lt;input type=&quot;button&quot; value=&quot;Capacity Chart&quot; id=&quot;MyButton&quot; &gt;

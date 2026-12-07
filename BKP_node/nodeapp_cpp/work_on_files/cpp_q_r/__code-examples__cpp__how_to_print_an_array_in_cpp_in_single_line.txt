@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_print_an_array_in_cpp_in_single_line__?
+int Grades[5] = { 3, 2, 5, 2 };  cout &lt;&lt; &quot;Grades: &quot;; for (int i = 0; i &lt; sizeof(Grades)/sizeof(int); i++) {     cout &lt;&lt; Grades[i] &lt;&lt; &quot;, &quot;; //minus the commas, remove (&lt;&lt; &quot;, &quot;) or to space out the grades, just remove the comma } 

@@ -1,0 +1,4 @@
+__code-examples__css__CSS_add_bullets_without_using_lists__?
+style=&quot;list-style-type:none;&quot;
+ul {   list-style-type: none;   padding: 0;   margin: 0; } 
+/* Manually Add Bullets to Elements in HTML Page*/ ul{   position: relative; } ul li{   list-style: none; } ul li::after{   content: &quot;&quot;;   position: absolute;   width: 10px;   height: 10px;   border-radius: 50%;   background-color: #f00;   top: 2px;   left: -8px;   /* + or - top and left according to your style, so that they look perfect*/ }

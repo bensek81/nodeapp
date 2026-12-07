@@ -1,0 +1,4 @@
+__code-examples__cpp__vector_last_c%2B%2B__?
+vector&lt;int&gt; v; cout &lt;&lt; v[v.size() - 1]; cout &lt;&lt; *(v.end() - 1); cout &lt;&lt; *v.rbegin(); // all three of them work
+// vector::back #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {   std::vector&lt;int&gt; myvector;    myvector.push_back(10);    while (myvector.back() != 0)   {     myvector.push_back ( myvector.back() -1 );   }    std::cout &lt;&lt; &quot;myvector contains:&quot;;   for (unsigned i=0; i&lt;myvector.size() ; i++)     std::cout &lt;&lt; ' ' &lt;&lt; myvector[i];   std::cout &lt;&lt; '\n';    return 0; }
+std::v.back()

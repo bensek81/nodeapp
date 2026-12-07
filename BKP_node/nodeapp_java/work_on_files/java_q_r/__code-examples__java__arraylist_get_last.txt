@@ -1,0 +1,6 @@
+__code-examples__java__arraylist_get_last__?
+firstNum = numbers[0]; lastNum = numbers[numbers.length-1];
+ArrayList&lt;Integer&gt; list = new ArrayList&lt;Integer&gt;(5);  int last = list.get(list.size() - 1); 
+E e = list.get(list.size() - 1);
+List&lt;E&gt; tail = l.subList(Math.max(l.size() - 3, 0), l.size());
+List&lt;Post&gt; myLastPosts = posts.subList(posts.size()-40, posts.size());

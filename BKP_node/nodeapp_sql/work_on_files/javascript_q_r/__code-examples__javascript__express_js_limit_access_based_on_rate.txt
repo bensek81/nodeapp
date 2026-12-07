@@ -1,0 +1,2 @@
+__code-examples__javascript__express_js_limit_access_based_on_rate__?
+const rateLimit = require('express-rate-limit');  const limiter = rateLimit({   max: 100,   windowMs: 60 * 60 * 1000,   message: 'too many requests sent by this ip, please try again in an hour !' });  app.use('&lt;routes&gt;', limiter);  // eg: app.use('/api', limiter);

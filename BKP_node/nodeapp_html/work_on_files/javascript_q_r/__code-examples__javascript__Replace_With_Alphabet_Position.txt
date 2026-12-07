@@ -1,0 +1,2 @@
+__code-examples__javascript__Replace_With_Alphabet_Position__?
+function alphabetPosition(text) {   var result = &quot;&quot;;   for (var i = 0; i &lt; text.length; i++) {     var code = text.toUpperCase().charCodeAt(i)     if (code &gt; 64 &amp;&amp; code &lt; 91) result += (code - 64) + &quot; &quot;;   }    return result.slice(0, result.length - 1); } console.log(alphabetPosition(&quot;The sunset sets at twelve o' clock.&quot;));

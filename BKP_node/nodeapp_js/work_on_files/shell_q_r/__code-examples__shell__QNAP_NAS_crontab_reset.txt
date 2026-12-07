@@ -1,0 +1,2 @@
+__code-examples__shell__QNAP_NAS_crontab_reset__?
+Crontab entries don't survive reboot crontab se elimina al reiniciar el NAS, soluci&oacute;n:  - Edit /etc/config/crontab and add your custom entry. - Run 'crontab /etc/config/crontab' to load the changes. - Restart cron, i.e. '/etc/init.d/crond.sh restart'

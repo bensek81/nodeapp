@@ -1,0 +1,5 @@
+__code-examples__php__merge_two_arrays_one_as_key_to_another_php__?
+$output = array_merge($array1, $array2);
+// two arrays one become keys and second becomes values array_combine ( array $keys , array $values );
+$all_arrays = array_merge($array1, $array2, $array3, ...);
+Input : $a1=array(&quot;a&quot;=&gt;&quot;raj&quot;, &quot;b&quot;=&gt;&quot;striver&quot;);         $a2=array(&quot;z&quot;=&gt;&quot;geeks&quot;, &quot;b&quot;=&gt;&quot;articles&quot;); Output :  Array (     [a] =&gt; raj     [b] =&gt; Array         (             [0] =&gt; striver             [1] =&gt; articles         )      [z] =&gt; geeks )

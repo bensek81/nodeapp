@@ -1,0 +1,5 @@
+__code-examples__html__html_to_pug__?
+&lt;!-- HTML TO PUG --&gt; &lt;!-- https://html-to-pug.com/ --&gt;
+// use https://pughtml.com/ for this
+// See this website: https://pughtml.com/
+The general rendering process of Pug is simple. pug.compile() will compile the Pug source code into a JavaScript function that takes a data object (called &ldquo;locals&rdquo;) as an argument. Call that resultant function with your data, and voil&agrave;!, it will return a string of HTML rendered with your data.

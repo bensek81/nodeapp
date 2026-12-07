@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_tr_in_table_jquery__?
+$(&quot;#MyTable&quot;).on(&quot;click&quot;, &quot;#DeleteButton&quot;, function() {    $(this).closest(&quot;tr&quot;).remove(); });

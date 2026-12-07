@@ -1,0 +1,2 @@
+__code-examples__java__java_get_cunnect_date_time__?
+  Date currentDate = new Date();   SimpleDateFormat dateFormat= new SimpleDateFormat(&quot;dd/MMM/yyyy&quot;);   String dateOnly = dateFormat.format(currentDate);   dateTextView.setText(dateOnly);

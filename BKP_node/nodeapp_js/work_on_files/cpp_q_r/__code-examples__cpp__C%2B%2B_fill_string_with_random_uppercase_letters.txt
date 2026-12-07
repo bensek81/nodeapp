@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_fill_string_with_random_uppercase_letters__?
+#include &lt;string&gt;  using namespace std;  string CreateRandomChars(std::size_t ItemCount) {     string str;      for(unsigned i=0;i&lt;ItemCount;++i)        str.push_back((rand() % 26) + 'A');     return str; }

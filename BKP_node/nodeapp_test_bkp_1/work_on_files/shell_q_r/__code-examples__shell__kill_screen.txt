@@ -1,0 +1,5 @@
+__code-examples__shell__kill_screen__?
+killall screen
+$ screen -X -S [session # you want to kill] quit 
+screen -X -S enter_screen_id_here kill
+screen -ls screen -XS [screen sessionid] quit #eg: screen -XS 20411 quit

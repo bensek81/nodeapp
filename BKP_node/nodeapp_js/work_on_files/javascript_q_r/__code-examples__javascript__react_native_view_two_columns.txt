@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_view_two_columns__?
+&lt;View style={styles.container}&gt;   &lt;View style={styles.item}&gt;     ...   &lt;/View&gt; &lt;/View&gt;  const styles = StyleSheet.create({   container: {     flex: 1,     flexDirection: 'row',     flexWrap: 'wrap',     alignItems: 'flex-start' // if you want to fill rows left to right   },   item: {     width: '50%' // is 50% of container width   } })

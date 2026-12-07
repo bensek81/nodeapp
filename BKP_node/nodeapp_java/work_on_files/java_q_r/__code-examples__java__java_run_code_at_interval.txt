@@ -1,0 +1,2 @@
+__code-examples__java__java_run_code_at_interval__?
+   /* Perform this runnable code every 5 seconds  in this example*/    Runnable runnable = new Runnable() { 			public void run() { 				// task to run goes here 				System.out.println(&quot;Hello !!&quot;); 			} 		}; 		ScheduledExecutorService service = Executors 				.newSingleThreadScheduledExecutor(); 		service.scheduleAtFixedRate(runnable, 0, 5, TimeUnit.SECONDS);

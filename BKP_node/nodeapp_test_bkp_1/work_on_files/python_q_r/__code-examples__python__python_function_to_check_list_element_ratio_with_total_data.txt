@@ -1,0 +1,2 @@
+__code-examples__python__python_function_to_check_list_element_ratio_with_total_data__?
+def compensate_imbalance(data):     total_data = len(data)     clean_data = [item for n, item in enumerate(data) if item not in data[:n]]     weight_list = [data.count(item)/total_data for item in clean_data]     return weight_list

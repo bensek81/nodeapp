@@ -1,0 +1,4 @@
+__code-examples__php__call_controller_function_from_another_controller_laravel__?
+// Include the other controller in this controller use App\Http\Controllers\TasksController;  // Instantiate other controller class in this controller's method $tasks_controller = new TasksController; // Use other controller's method in this controller's method $tasks_controller-&gt;postNotification($comment_content, $author); 
+// Include the other controller in this controller use App\Http\Controllers\TasksController;  // Instantiate other controller class in this controller's method $tasks_controller = new TasksController; // Use other controller's method in this controller's method $tasks_controller-&gt;postNotification($comment_content, $author);
+return \App::call('bla\bla\ControllerName@functionName');

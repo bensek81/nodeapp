@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__spread_operator_react__?
+{...this.state} spreads out the "own" enumerable properties in 
+props as discrete properties on the Modal element you're creating. 
+For instance, if this.props contained a: 1 and b: 2, then
+
+<Modal {...this.state} title='Modal heading'>
+
+would be the same as
+
+<Modal a={this.state.a} b={this.state.b} title='Modal heading'>__code-examples__javascript__frameworks__react__spread_operator_react__?
+let numberStore = [0, 1, 2];
+let newNumber = 12;
+numberStore = [...numberStore, newNumber];

@@ -1,0 +1,3 @@
+__code-examples__shell__rename_computer_ubuntu_20.04__?
+#1- Delete the old name and setup new name sudo hostnamectl set-hostname newHostname  #2- Edit the /etc/hosts file: sudo nano /etc/hosts  #3- Reboot the system  sudo reboot  #4- To check the new hostname hostnamectl
+usermod -l &lt;newname&gt; -d /home/&lt;newname&gt; -m &lt;oldname&gt; 

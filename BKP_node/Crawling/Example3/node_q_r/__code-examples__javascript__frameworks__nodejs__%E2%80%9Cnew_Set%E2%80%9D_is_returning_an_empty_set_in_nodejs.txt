@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__%E2%80%9Cnew_Set%E2%80%9D_is_returning_an_empty_set_in_nodejs__?
+Instead of:
+const set = new Set(['foo', 'bar', 'baz', 'foo']); // Set(3) { 'foo', 'bar', 'baz' }
+const result = [...set] // []
+
+Do:
+const set = new Set(['foo', 'bar', 'baz', 'foo']); // Set(3) { 'foo', 'bar', 'baz' }
+const result = Array.from(set) // ['foo', 'bar', 'baz']

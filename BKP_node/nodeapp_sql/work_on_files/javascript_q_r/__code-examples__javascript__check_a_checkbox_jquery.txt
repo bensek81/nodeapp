@@ -1,0 +1,7 @@
+__code-examples__javascript__check_a_checkbox_jquery__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+$('.myCheckbox').prop('checked', true); $('.myCheckbox').prop('checked', false);
+//jQuery 1.6+ use:  $('.checkboxClass').prop('checked', true);  //jQuery 1.5.x and below use:  $('.checkboxClass').attr('checked', true);
+$(&quot;checkbox&quot;).is(&quot;:checked&quot;)
+$('#grepperRocks').prop('checked', true);
+// Check a checkbox $(selector).prop('checked', true); // Un-check a checkbox $(selector).prop('checked', false); // Determine if checked or not isChecked = $(selector).prop('checked');

@@ -1,0 +1,3 @@
+__code-examples__javascript__stop_propagation_event__?
+$(&quot;span&quot;).click(function(event){   event.stopPropagation();   alert(&quot;The span element was clicked.&quot;); }); $(&quot;p&quot;).click(function(event){   alert(&quot;The p element was clicked.&quot;); }); $(&quot;div&quot;).click(function(){   alert(&quot;The div element was clicked.&quot;); });
+event.stopPropagation();

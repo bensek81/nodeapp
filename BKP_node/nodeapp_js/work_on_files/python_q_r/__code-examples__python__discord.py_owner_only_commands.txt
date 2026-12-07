@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_owner_only_commands__?
+# Make sure you don't have a command called &quot;commands&quot; @client.command() # As usual @commands.is_owner() # Making sure the person executing the command is the owner async def foo(ctx): 	await ctx.send(&quot;Hello&quot;)     #ect

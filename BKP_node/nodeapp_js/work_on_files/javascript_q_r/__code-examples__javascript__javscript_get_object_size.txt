@@ -1,0 +1,2 @@
+__code-examples__javascript__javscript_get_object_size__?
+var person={      &quot;first_name&quot;:&quot;Harry&quot;,      &quot;last_name&quot;:&quot;Potter&quot;,      &quot;age&quot;:14  };  var personSize = Object.keys(person).length; //gets number of properties (3) 

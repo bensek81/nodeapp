@@ -1,0 +1,2 @@
+__code-examples__php__%3F%3F_%27_%27_operator_in_php_laravel__?
+// Null Coalesce Operator in PHP (Laravel) - $statement ?? '' $categoryName = $category-&gt;name ?? 'Not Available';  // The above Statement is identical to this if/else statement if (isset($category-&gt;name)) {     $categoryName = $category-&gt;name; } else {     $categoryName  = 'Not Available'; }

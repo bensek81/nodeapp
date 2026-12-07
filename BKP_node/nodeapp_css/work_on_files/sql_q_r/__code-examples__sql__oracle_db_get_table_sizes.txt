@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_db_get_table_sizes__?
+select segment_name, sum(bytes)/1024 KB  from user_segments  where segment_type='TABLE' and segment_name in (SELECT TABLE_NAME FROM ALL_TABLES)  group by segment_name order by KB desc; 

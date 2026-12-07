@@ -1,0 +1,2 @@
+__code-examples__html__move_cursor_to_end_of_line_javascript__?
+&lt;input type=&quot;text&quot; id=&quot;yourId&quot; onfocus=&quot; let value = this.value; this.value = null; this.value=value&quot; name=&quot;nameYouWant&quot; class=&quot;yourClass&quot; value=&quot;yourValue&quot; placeholder=&quot;yourPlaceholder...&quot;&gt; &lt;script&gt;     document.getElementById(&quot;yourId&quot;).focus() &lt;/script&gt;

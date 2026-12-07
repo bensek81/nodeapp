@@ -1,0 +1,2 @@
+__code-examples__shell__delete_conda_from_machine__?
+conda install anaconda-clean   # install the package anaconda clean anaconda-clean --yes           # clean all anaconda related files and directories  rm -rf ~/anaconda3             # removes the entire anaconda directory  rm -rf ~/.anaconda_backup       # anaconda clean creates a back_up of files/dirs, remove it                                  # (conda list; cmd shouldn't respond after the clean up)

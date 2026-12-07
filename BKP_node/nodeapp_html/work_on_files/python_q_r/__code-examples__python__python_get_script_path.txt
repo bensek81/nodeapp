@@ -1,0 +1,4 @@
+__code-examples__python__python_get_script_path__?
+import os def GetScriptPath():     return os.path.realpath(__file__);  print(GetScriptPath());
+os.getcwd()
+import os print(os.path.abspath('')) 

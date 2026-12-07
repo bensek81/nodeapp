@@ -1,0 +1,2 @@
+__code-examples__sql__max_length_found_in_mysql__?
+SELECT city, max(length(city)) FROM Customers;

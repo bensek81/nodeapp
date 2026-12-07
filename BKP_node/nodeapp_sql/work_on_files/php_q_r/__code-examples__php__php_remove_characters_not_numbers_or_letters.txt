@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_characters_not_numbers_or_letters__?
+$res = preg_replace(&quot;/[^a-zA-Z0-9\s]/&quot;, &quot;&quot;, $string);

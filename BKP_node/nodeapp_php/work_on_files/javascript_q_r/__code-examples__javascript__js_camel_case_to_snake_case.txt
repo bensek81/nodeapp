@@ -1,0 +1,2 @@
+__code-examples__javascript__js_camel_case_to_snake_case__?
+var s1 = 'someTextHere'; var o1 = s1.split(/(?=[A-Z])/).join('_').toLowerCase();

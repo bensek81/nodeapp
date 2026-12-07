@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__custom_hook_for_unique_items_in_react__?
+// useUnique.js
+export function useUnique(initial) {
+  const [items, setItems] = useState(initial);
+  const add = newItem => {
+    const uniqueItems = [...new Set([...items, newItem])];
+    setItems(uniqueItems);
+  };
+  return [items, add];
+};

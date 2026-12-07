@@ -1,0 +1,2 @@
+__code-examples__sql__ajouter_une_cl%C3%A9_etrangere_mysql__?
+ALTER TABLE Commande ADD CONSTRAINT fk_client_numero FOREIGN KEY (client) REFERENCES Client(numero); 

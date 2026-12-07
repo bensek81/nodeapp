@@ -1,0 +1,4 @@
+__code-examples__css__html_list_items_horizontally__?
+ul li{   	display: inline-block; }
+#menu ul {   list-style: none;   margin: 0;   padding: 0;   display: inline-flex }
+for example:  (html) &lt;ul class=&quot;navbar-items&quot;&gt; 	&lt;li&gt; &lt;a href=&quot;#start&quot;&gt;Start&lt;/a&gt; &lt;/li&gt;     &lt;li&gt; &lt;a href=&quot;#profile&quot;&gt;Profile&lt;/a&gt; &lt;/li&gt;     &lt;li&gt; &lt;a href=&quot;#projects&quot;&gt;Projects&lt;/a&gt; &lt;/li&gt;     &lt;li&gt; &lt;a href=&quot;#info&quot;&gt;Info&lt;/a&gt; &lt;/li&gt; &lt;/ul&gt;  (css) ul.navbar-items li /* Important part */ {     display:inline; }  ul.navbar-items /* Extra part, to style spaces between each item */ {     min-width: 696px; 	padding-top: 20px; }

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_set_default_database_name_in_sql_server__?
+Exec sp_defaultdb @loginame='login', @defdb='master' 

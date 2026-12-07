@@ -1,0 +1,2 @@
+__code-examples__cpp__csv_file_management_using_c%2B%2B__?
+// csv.d  void main() {      import std;       File[string] outputFiles;      auto inputFile = File(&quot;input.csv&quot;);      auto lines = inputFile.byLine;      lines.popFront; // skip header       foreach (line; lines) {          const name = line.splitter(',').front;          // open output file if not already open in append mode           if (name !in outputFiles) {               outputFiles[name] = File(name ~ &quot;.csv&quot;, &quot;a&quot;);         }          outputFiles[name].writeln(line);     } }

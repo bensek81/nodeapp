@@ -1,0 +1,3 @@
+__code-examples__php__include_a_website_in_php_file__?
+Extremely insecure: &lt;?php include(&quot;http://www.othersite.com/filename.html&quot;); ?&gt;  What you probably want is: &lt;?php print file_get_contents(&quot;http://www.othersite.com/filename.html&quot;); ?&gt;
+&lt;?php // do php stuff  include('fileOne.html'); include('fileTwo.html');  ?&gt; 

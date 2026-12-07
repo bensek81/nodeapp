@@ -1,0 +1,2 @@
+__code-examples__php__put_img_in_timestamp_using_php__?
+ $ext = explode('.', $image_name);             $file_name = $ext[0];             $file_ext = $ext[1];             $new_file = $file_name . '_' . time() . '.' . $file_ext;        //time() returns unix format

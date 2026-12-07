@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_query_return_excel_file__?
+#Before exectue query in sql run following command: sudo chmod 755 -R /var/lib/mysql/  #run query in mysql SELECT ... FROM ... WHERE ...  INTO OUTFILE 'file.csv' FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '&quot;' LINES TERMINATED BY '\n';  #Then Open Excel and click on Data tab,  #Click the From Text/CSV button, #Navigate to the location of the exported .csv file and click Import #Choose appropriate delimiter &quot;comma&quot;and click Transform Data #Update column name, Close &amp; Load. 

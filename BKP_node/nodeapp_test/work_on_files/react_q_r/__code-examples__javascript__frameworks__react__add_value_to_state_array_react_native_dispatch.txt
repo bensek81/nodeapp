@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__add_value_to_state_array_react_native_dispatch__?
+case ADD_ITEM :
+    return { 
+        ...state,
+        arr: [...state.arr, action.newItem]
+    }

@@ -1,0 +1,2 @@
+__code-examples__php__multiple_logical_condition_in_laravel_query__?
+// ... $q-&gt;where(function ($query) {     $query-&gt;where('gender', 'Male')         -&gt;where('age', '&gt;=', 18); })-&gt;orWhere(function($query) {     $query-&gt;where('gender', 'Female')         -&gt;where('age', '&gt;=', 65);	 })

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__stop_from_from_refresching_page_react__?
+   function handleSubmit(event) {
+      event.preventDefault();
+    }
+
+
+	...
+
+	<form onSubmit={handleSubmit}></form>

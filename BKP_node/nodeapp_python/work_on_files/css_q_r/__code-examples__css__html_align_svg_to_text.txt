@@ -1,0 +1,2 @@
+__code-examples__css__html_align_svg_to_text__?
+/* html-part: Pay attention to the correct name */ &lt;div class=&quot;icon baseline&quot;&gt;     &lt;svg width=&quot;48&quot; height=&quot;48&quot; viewBox=&quot;0 0 48 48&quot;&gt;        &lt;path .../&gt;   	&lt;/svg&gt; &lt;/div&gt;  /* css-part */ .svg-icon {   display: inline-flex;   align-self: center; }  .svg-icon svg {   height:1em;   width:1em; }  .svg-icon.svg-baseline svg {   top: .125em;   position: relative; }

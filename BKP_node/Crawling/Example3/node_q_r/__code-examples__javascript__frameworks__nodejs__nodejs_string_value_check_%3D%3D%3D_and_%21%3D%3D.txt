@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_string_value_check_%3D%3D%3D_and_%21%3D%3D__?
+const c1 = 'e\u0301';
+const c2 = 'é';
+console.log(c1.normalize() === c2.normalize()); // trueCode language: JavaScript (javascript)

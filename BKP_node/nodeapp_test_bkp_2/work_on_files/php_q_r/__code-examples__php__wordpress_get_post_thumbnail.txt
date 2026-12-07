@@ -1,0 +1,5 @@
+__code-examples__php__wordpress_get_post_thumbnail__?
+&lt;?php    // ALL parameters are optional. Not needed if you are on WP LOOP   echo get_the_post_thumbnail_url( $the_query-&gt;ID, array( 500, 400) ); ?&gt;
+&lt;?php if (has_post_thumbnail( $post-&gt;ID ) ): ?&gt;   &lt;?php $image = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), 'single-post-thumbnail' ); ?&gt;   &lt;div id=&quot;custom-bg&quot; style=&quot;background-image: url('&lt;?php echo $image[0]; ?&gt;')&quot;&gt;    &lt;/div&gt; &lt;?php endif; ?&gt;
+&lt;?php 	echo get_the_post_thumbnail( $post_id, 'thumbnail' ); ?&gt;
+&lt;?php  /* RETURNS a full image resource as: &lt;img class=&quot;data...&quot; src=&quot;data...&quot;&gt;    ALL parameters are optional. Not needed if you are on WP LOOP */ echo get_the_post_thumbnail( $the_query-&gt;ID, array( 500, 400) );  /* USE get_the_post_thumbnail_url() to get only the image url */ ?&gt;

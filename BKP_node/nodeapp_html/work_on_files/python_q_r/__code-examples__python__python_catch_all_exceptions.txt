@@ -1,0 +1,7 @@
+__code-examples__python__python_catch_all_exceptions__?
+try:   # some code except Exception as e: 	print(&quot;ERROR : &quot;+str(e))
+try:     raise Exception(&quot;Oh no! An error happened!&quot;) except Exception as err:     print(&quot;An error was handled&quot;) finally:   	print(&quot;This runs either way.&quot;)
+except (IDontLikeYouException, YouAreBeingMeanException) as e:     pass
+try:   print(&quot;I will try to print this line of code&quot;) except ERROR_NAME:   print(&quot;I will print this line of code if error ERROR_NAME is encountered&quot;)
+import sys try: 	S = 1/0 #Create Error except: # catch *all* exceptions     e = sys.exc_info()     print(e) # (Exception Type, Exception Value, TraceBack)  ############ #    OR    # ############ try: 	S = 1/0 except ZeroDivisionError as e:     print(e) # ZeroDivisionError('division by zero')
+try:     do_something() except:     print &quot;Caught it!&quot;

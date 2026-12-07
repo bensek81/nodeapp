@@ -1,0 +1,3 @@
+__code-examples__php__include_external_php_file_in_html__?
+&lt;!DOCTYPE html&gt;  &lt;html&gt;   &lt;head&gt;   	&lt;title&gt;External PHP File&lt;/title&gt;   &lt;/head&gt;   &lt;body&gt;   	&lt;?php include 'example.php';?&gt;   &lt;body&gt; &lt;/html&gt;
+/*You need to change that .html file to .php file. In this way,  you can easily link one php file to another.*/   &lt;html&gt; &lt;body&gt;  &lt;h1&gt;Welcome to my home page!&lt;/h1&gt; &lt;p&gt;Some text.&lt;/p&gt; &lt;p&gt;Some more text.&lt;/p&gt; &lt;?php include 'footer.php';?&gt;  &lt;/body&gt; &lt;/html&gt;

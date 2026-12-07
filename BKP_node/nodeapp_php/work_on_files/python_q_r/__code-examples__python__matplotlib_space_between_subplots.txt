@@ -1,0 +1,4 @@
+__code-examples__python__matplotlib_space_between_subplots__?
+import matplotlib.pyplot as plt matplotlib.pyplot.subplots_adjust(wspace=X, hspace=Y) # Adjust X for width between subplots # Adjust Y for height between subplots
+import matplotlib.pyplot as plt  fig, axes = plt.subplots(nrows=4, ncols=4) fig.tight_layout(rect=[0, 0.03, 1, 0.95]) # Or equivalently, &quot;plt.tight_layout()&quot;  plt.show()
+left  = 0.125  # the left side of the subplots of the figure right = 0.9    # the right side of the subplots of the figure bottom = 0.1   # the bottom of the subplots of the figure top = 0.9      # the top of the subplots of the figure wspace = 0.2   # the amount of width reserved for blank space between subplots hspace = 0.2   # the amount of height reserved for white space between subplots

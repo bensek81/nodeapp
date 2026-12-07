@@ -1,0 +1,2 @@
+__code-examples__java__JsonArray_get_first_Object__?
+private static int FIRST_ELEMENT = 0;  public static void main(String[] args) {     JSONArray json = new JSONArray(&quot;[{\&quot;Hello1\&quot;:\&quot;1\&quot;},{\&quot;Hello2\&quot;:\&quot;2\&quot;}]&quot;);      if (json.length() &gt; 0) {         System.out.println(&quot;First: &quot; + json.getJSONObject(FIRST_ELEMENT).toString());// parse the date instead of toString()     } } 

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__print_map_object_nodejs__?
+import * as util from "util";
+
+const map: Map<string, string> = new Map();
+map.set("test", "test");
+
+const inspected: string = util.inspect(map);
+
+console.log(inspected);

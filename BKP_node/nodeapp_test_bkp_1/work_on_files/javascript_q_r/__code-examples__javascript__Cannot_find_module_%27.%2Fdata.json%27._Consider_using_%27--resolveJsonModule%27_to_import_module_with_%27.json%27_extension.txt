@@ -1,0 +1,3 @@
+__code-examples__javascript__Cannot_find_module_%27.%2Fdata.json%27._Consider_using_%27--resolveJsonModule%27_to_import_module_with_%27.json%27_extension__?
+add to tsconfig.json  { 	...     &quot;resolveJsonModule&quot;: true   } }
+import {default as a} from &quot;a.json&quot;; a.primaryMain

@@ -1,0 +1,2 @@
+__code-examples__python__python_selenium_move_cursor_to_element__?
+from selenium import webdriver from selenium_move_cursor.MouseActions import move_to_element_chrome  driver = webdriver.Chrome(chrome_options=chrome_options)  driver.maximize_window()  driver.get(&quot;https://www.google.com/&quot;) element = driver.find_elements_by_css_selector(&quot;input[class='gNO89b']&quot;)[1]  move_to_element_chrome(driver, element, display_scaling=100, chrome_info_bar_shown=True)

@@ -1,0 +1,5 @@
+__code-examples__css__css_position_absolute_middle__?
+.child {     position: absolute;     top: 50%;       left: 50%;      transform: translate(-50%, -50%); }
+&lt;style&gt; .parent { position: relative; } .centered-element {   position: absolute;   left: 50%;   transform: translateX(-50%); }    &lt;/style&gt;  &lt;div class=&quot;parent&quot;&gt;  &lt;div class=&quot;centered-element&quot;&gt;I'm Centered!&lt;/div&gt; &lt;/div&gt;
+position: absolute; margin-left: auto; margin-right: auto; left: 0; right: 0; text-align: center;
+#child {   position: absolute;   width: 70px;   height: 70px;   background-color: blue;   left: 50%;   top: 50%;   border-radius: 50%;   transform: translate(-50%, -50%); }

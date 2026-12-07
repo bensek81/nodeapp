@@ -1,0 +1,2 @@
+__code-examples__javascript__typeerror_object%28...%29_is_not_a_function_react_useParams__?
+There is no useParams in the react library? perhaps like me , you were using the wrong import. i expect you use react-router? then you should import the useParams from there. import { useParams } from &quot;react&quot;  (wrong) import React from &quot;react&quot;; import { useParams } from &quot;react-router-dom&quot;;(right)

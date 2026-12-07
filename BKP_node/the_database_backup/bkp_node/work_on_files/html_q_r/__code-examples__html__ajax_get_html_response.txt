@@ -1,0 +1,2 @@
+__code-examples__html__ajax_get_html_response__?
+//your jquery code will be like this: $.ajax({       type: 'POST',       url: $url,       data: new FormData(this),       dataType: 'json',       contentType: false,       processData:false,//this is a must       success: function(response){        		$('your_selector').html(response);       } });  //php code will be like this echo '&lt;div&gt;some html code&lt;/div&gt;'; die();

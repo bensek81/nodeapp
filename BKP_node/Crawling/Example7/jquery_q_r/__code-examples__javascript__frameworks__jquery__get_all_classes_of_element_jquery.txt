@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+$('#elementID').prop('classList');__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+var classList = $('#divId').attr('class').split(/\s+/);
+$.each(classList, function(index, item) {
+    if (item === 'someClass') {
+        //do something
+    }
+});__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+$('#elementID').prop('classList').add('yourClassName')
+$('#elementID').prop('classList').remove('yourClassName')__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+var classes = $('#test').attr('class').split(' ');
+
+alert(classes[0]); // first class
+alert(classes[1]); // second class
+alert(classes[2]); // third class__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+$('#elementID').prop('classList');__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+var classList = $('#divId').attr('class').split(/\s+/);
+$.each(classList, function(index, item) {
+    if (item === 'someClass') {
+        //do something
+    }
+});__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+$('#elementID').prop('classList').add('yourClassName')
+$('#elementID').prop('classList').remove('yourClassName')__code-examples__javascript__frameworks__jquery__get_all_classes_of_element_jquery__?
+var classes = $('#test').attr('class').split(' ');
+
+alert(classes[0]); // first class
+alert(classes[1]); // second class
+alert(classes[2]); // third class

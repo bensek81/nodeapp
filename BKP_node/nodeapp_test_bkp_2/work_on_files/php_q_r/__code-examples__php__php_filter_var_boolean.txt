@@ -1,0 +1,2 @@
+__code-examples__php__php_filter_var_boolean__?
+$bool = filter_var(&quot;1&quot;, FILTER_VALIDATE_BOOLEAN); // true $bool = filter_var(&quot;true&quot;, FILTER_VALIDATE_BOOLEAN); // true $bool = filter_var(&quot;yes&quot;, FILTER_VALIDATE_BOOLEAN); // true $bool = filter_var(&quot;on&quot;, FILTER_VALIDATE_BOOLEAN); // true $bool = filter_var(&quot;anythingElse&quot;, FILTER_VALIDATE_BOOLEAN); // false

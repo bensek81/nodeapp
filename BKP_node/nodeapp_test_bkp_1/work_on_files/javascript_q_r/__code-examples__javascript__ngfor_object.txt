@@ -1,0 +1,4 @@
+__code-examples__javascript__ngfor_object__?
+&lt;div *ngFor=&quot;let item of testObject | keyvalue&quot;&gt;     Key: &lt;b&gt;{{item.key}}&lt;/b&gt; and Value: &lt;b&gt;{{item.value}}&lt;/b&gt; &lt;/div&gt;
+// In your ts file Object = Object;  // then in the template:  &lt;div *ngFor=&quot;let key of Object.keys(objs)&quot;&gt;    my key: {{key}}    my object {{objs[key] | json}} &lt;!-- hier I could use ngFor again with Object.keys(objs[key]) --&gt; &lt;/div&gt; 
+@Component({   selector: 'app-myview',   template: `&lt;div *ngFor=&quot;let key of objectKeys(items)&quot;&gt;{{key + ' : ' + items[key]}}&lt;/div&gt;` })  export class MyComponent {   objectKeys = Object.keys;   items = { keyOne: 'value 1', keyTwo: 'value 2', keyThree: 'value 3' };   constructor(){} }

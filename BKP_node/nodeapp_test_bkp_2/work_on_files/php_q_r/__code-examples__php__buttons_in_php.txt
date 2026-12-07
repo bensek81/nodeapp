@@ -1,0 +1,2 @@
+__code-examples__php__buttons_in_php__?
+class StargazerButton extends \atk4\ui\Button {    public $model;   public $label;    function init() {     parent::init();      $this-&gt;add(new Button(['Stars', 'basic blue', 'icon'=&gt;'star']));     $this-&gt;label = $this-&gt;add(new Label($model['stars'], ['basic blue left pointing']));      $this-&gt;on('click', function() {       $this-&gt;model['stars']++;       $this-&gt;model-&gt;save();       return $this-&gt;reload();     });   } }

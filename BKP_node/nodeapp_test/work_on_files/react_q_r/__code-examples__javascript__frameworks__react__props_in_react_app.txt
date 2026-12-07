@@ -1,0 +1,64 @@
+__code-examples__javascript__frameworks__react__props_in_react_app__?
+class MouseTracker extends React.Component {
+  constructor(props) {
+    super(props);
+    this.handleMouseMove = this.handleMouseMove.bind(this);
+    this.state = { x: 0, y: 0 };
+  }
+
+  handleMouseMove(event) {
+    this.setState({
+      x: event.clientX,
+      y: event.clientY
+    });
+  }
+
+  render() {
+    return (
+      <div style={{ height: '100vh' }} onMouseMove={this.handleMouseMove}>
+        <h1>Move the mouse around!</h1>
+        <p>The current mouse position is ({this.state.x}, {this.state.y})</p>
+      </div>
+    );
+  }
+}__code-examples__javascript__frameworks__react__props_in_react_app__?
+/* PASSING THE PROPS to the 'Greeting' component */
+const expression = 'Happy';
+<Greeting statement='Hello' expression={expression}/> // statement and expression are the props (ie. arguments) we are passing to Greeting component
+
+/* USING THE PROPS in the child component */
+class Greeting extends Component {
+  render() {
+    return <h1>{this.props.statement} I am feeling {this.props.expression} today!</h1>;
+  }
+}
+
+--------------------------------------------
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+const element = <Welcome name="Sara" />;
+ReactDOM.render(
+  element,
+  document.getElementById('root')
+);__code-examples__javascript__frameworks__react__props_in_react_app__?
+/* PASSING THE PROPS to the 'Greeting' component */
+const expression = 'Happy';
+<Greeting statement='Hello' expression={expression}/> // statement and expression are the props (ie. arguments) we are passing to Greeting component
+
+/* USING THE PROPS in the child component */
+class Greeting extends Component {
+  render() {
+    return <h1>{this.props.statement} I am feeling {this.props.expression} today!</h1>;
+  }
+}__code-examples__javascript__frameworks__react__props_in_react_app__?
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+const element = <Welcome name="Sara" />;
+ReactDOM.render(
+  element,
+  document.getElementById('root')
+);

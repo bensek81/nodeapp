@@ -1,0 +1,7 @@
+__code-examples__shell__linux_show_groups__?
+cut -d: -f1 /etc/group | sort 
+groups groups userName-Here
+# to see the group joined by current user $ id   groups groups {USERNAME} groups vivek
+groups
+groups [user name] # [user name] : (optionnal) the user to list the group of #                           default is the one executing the command.
+groups userName-Here

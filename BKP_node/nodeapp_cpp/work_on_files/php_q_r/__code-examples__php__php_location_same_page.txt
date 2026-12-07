@@ -1,0 +1,2 @@
+__code-examples__php__php_location_same_page__?
+header(&quot;Location: &quot; . &quot;http://&quot; . $_SERVER['HTTP_HOST'] . $location);

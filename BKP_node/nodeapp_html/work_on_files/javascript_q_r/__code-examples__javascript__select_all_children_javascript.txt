@@ -1,0 +1,2 @@
+__code-examples__javascript__select_all_children_javascript__?
+/* SELECT using PARENT.childNodes */ let allChildren = document.querySelector(&quot;#parentSelector&quot;).childNodes  /* PRINT */ for(let i=0; i &lt; allChildren.length; i++) {          console.log(&quot;Child #&quot;, i + 1, allChildren[i]) }

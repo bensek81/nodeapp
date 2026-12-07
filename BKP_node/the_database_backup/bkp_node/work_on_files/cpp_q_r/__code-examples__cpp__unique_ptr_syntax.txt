@@ -1,0 +1,2 @@
+__code-examples__cpp__unique_ptr_syntax__?
+ unique_ptr&lt;A&gt; ptr1 (new A); // Error: can't copy unique_ptr  unique_ptr&lt;A&gt; ptr2 = ptr1;   // Works, resource now stored in ptr2 unique_ptr&lt;A&gt; ptr2 = move(ptr1); 

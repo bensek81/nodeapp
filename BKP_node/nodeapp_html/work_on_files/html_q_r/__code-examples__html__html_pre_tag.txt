@@ -1,0 +1,6 @@
+__code-examples__html__html_pre_tag__?
+The &lt;pre&gt; tag defines preformatted text.  Text in a &lt;pre&gt; element is displayed in a fixed-width font (usually Courier), and it preserves both spaces and line breaks.  Example: &lt;pre&gt; Hello greppers,    ankur here hope you   all are enjoying        the  coding. &lt;/pre&gt;
+&lt;text&gt;Your Text...&lt;/text&gt;
+&lt;pre&gt;   MyName:                 Nader         Age:                23 years old  &lt;/pre&gt; 
+       &lt;pre&gt;         My Bonnie lies over the ocean.           My Bonnie lies over the sea.           My Bonnie lies over the ocean.           Oh, bring back my Bonnie to me.     &lt;/pre&gt;
+&lt;Card&gt;   &lt;CardHeader title=&quot;Output&quot; /&gt;   &lt;CardContent&gt;     &lt;pre style={{ backgroundColor: &quot;white&quot; }}&gt;{JSON.stringify(values, null, 2)}&lt;/pre&gt;   &lt;/CardContent&gt; &lt;/Card&gt;

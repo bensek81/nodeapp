@@ -1,0 +1,2 @@
+__code-examples__javascript__autherization_token_in_axios__?
+const api = 'your api';  const token = JSON.parse(sessionStorage.getItem('data')); const token = user.data.id; /*take only token and save in token variable*/ axios.get(api , { headers: {&quot;Authorization&quot; : `Bearer ${token}`} }) .then(res =&gt; { console.log(res.data); .catch((error) =&gt; {   console.log(error) });

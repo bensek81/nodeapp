@@ -1,0 +1,7 @@
+__code-examples__java__how_to_call_a_function_in_java__?
+public class MyClass { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;void myMethod() { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;You have called me! My name is: myMethod!&quot;); &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;new MyClass().myMethod(); &nbsp;&nbsp;&nbsp;&nbsp;} } 
+public class MyClass {       static void myMethod() {         System.out.println(&quot;You have called me! My name is: myMethod!&quot;);     }       public static void main(String[] args) {         myMethod();     } }
+public class Main {   public static void main(String args[]) {     SayHi();          int sum = AddNums(5, 6);     System.out.println(sum);   }      public static void SayHi() { //This method has no return value     System.out.println(&quot;Hi!&quot;);   }      public static int AddNums(int a, int b) { //This method has a return value     return a + b; }
+//declare a function like this: void function(int parameter1) { 	//function body } //call the function like this: function(1);
+A method in java is a group of statements to carry out some operation also  known as functions.
+public int addNum(int num1, int num2) {   total = num1 + num2;   System.out.println(&quot;Total: &quot; + total); }

@@ -1,0 +1,3 @@
+__code-examples__shell__git_rebase_fork__?
+## Add Original Repository git remote add upstream https://github.com/OriginalOwner/OriginalProject.git  ## Verify if Repository is added git remote -v  ## Fetch Updates from Original Repository git fetch upstream  ## Checkout to your master branch git checkout master  ## Get Updates from upstream repo git merge upstream/master  ## Push the commit over  git push origin master
+git remote add upstream https://github.com/whoever/whatever.git  git fetch upstream  git checkout master  git rebase upstream/master  git push -f origin master

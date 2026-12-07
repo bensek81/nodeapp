@@ -1,0 +1,4 @@
+__code-examples__php__check_if_session_is_started_php__?
+if (session_status() == PHP_SESSION_NONE) {     session_start(); }
+&lt;?php if(session_status() == PHP_SESSION_ACTIVE){     //a session is already running     session_destroy(); //stops the session } ?&gt;
+#you could just ignore warnings messages @session_start(); 

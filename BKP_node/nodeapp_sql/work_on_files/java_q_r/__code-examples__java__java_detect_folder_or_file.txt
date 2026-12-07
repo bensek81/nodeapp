@@ -1,0 +1,2 @@
+__code-examples__java__java_detect_folder_or_file__?
+File file = new File(path);  boolean exists =      file.exists();      // Check if the file exists boolean isDirectory = file.isDirectory(); // Check if it's a directory boolean isFile =      file.isFile();      // Check if it's a regular file

@@ -1,0 +1,7 @@
+__code-examples__php__forelse_laravel__?
+@if (foo)   // do something @elseif (bar)   // do something else @else   // do some other thing; @endif
+@forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse
+@foreach ($users as $user)     &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach  @forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse
+public function index()  {      $products = Product::get();      return view('home',compact('products'));  }  &lt;div class=&quot;card-header&quot;&gt;      &lt;h5&gt;Laravel Check Array Empty in Blade &lt;/h5&gt;  &lt;/div&gt;  &lt;div class=&quot;card-body&quot;&gt;      @forelse ($products as $product)          &lt;p class=&quot;bg-danger text-white p-1&quot;&gt;product&lt;/p&gt;      @empty          &lt;p class=&quot;bg-danger text-white p-1&quot;&gt;No product&lt;/p&gt;      @endforelse  &lt;/div&gt;
+@foreach ($users as $user)     &lt;p&gt;This is user {{ $user-&gt;id }}&lt;/p&gt; @endforeach  @forelse ($users as $user)     &lt;li&gt;{{ $user-&gt;name }}&lt;/li&gt; @empty     &lt;p&gt;No users&lt;/p&gt; @endforelse 
+@include('view.name', ['status' =&gt; 'complete'])

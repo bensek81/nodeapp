@@ -1,0 +1,2 @@
+__code-examples__shell__bash_return_lines_from_one_file_that_arent_in_another__?
+# Example usage: awk 'NR==FNR { b[$0] = 1; next } !b[$0]' input_file_1 input_file_2 # This returns all lines of input_file_2 that aren't found in  # input_file_1  # Note, remove the ! to return all lines in common between the files

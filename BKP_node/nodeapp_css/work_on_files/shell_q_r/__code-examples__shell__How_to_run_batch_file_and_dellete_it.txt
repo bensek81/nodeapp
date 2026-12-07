@@ -1,0 +1,2 @@
+__code-examples__shell__How_to_run_batch_file_and_dellete_it__?
+@echo off set mypath=%cd% start %mypath%\filename here  del %mypath%\batcfilename.bat exit  

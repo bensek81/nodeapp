@@ -1,0 +1,7 @@
+__code-examples__python__is_int_python__?
+isinstance(n, int) # n = 9, Returns True / n = 5.5, Returns False
+'16'.isdigit() &gt;&gt;&gt;True  '3.14'.isdigit() &gt;&gt;&gt;False  'Some text'.isdigit() &gt;&gt;&gt;False
+ colors = [11, 34.1, 98.2, 43, 45.1, 54, 54]  for x in colors:     if int(x) == x:     	print(x)              #or     if isinstance(x, int):       	print(x)     
+(1.23).is_integer() # Returns false
+N.is_integer()
+var.isdigit() #return true if all the chars in the string are numbers #return false if not all the chars in the string are numbers

@@ -1,0 +1,2 @@
+__code-examples__css__how_to_make_a_workspace_container_bigger_in_css__?
+     #workspace_container {         height: 1000px; 		width: 83%; 		min-width: 1060px;     }      #workspace {         padding: 10px;         /*height: 590px; */ /* (height of activity_area) - (2*padding) - (height of controls) */         height: 1000px;     }  

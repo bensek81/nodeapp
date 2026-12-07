@@ -1,0 +1,3 @@
+__code-examples__sql__DB%3A%3Atransaction__?
+use Illuminate\Support\Facades\DB;  DB::transaction(function () {     DB::update('update users set votes = 1');      DB::delete('delete from posts'); });
+DB::beginTransaction();  try {     DB::insert(...);     DB::insert(...);     DB::insert(...);      DB::commit();     // all good } catch (\Exception $e) {     DB::rollback();     // something went wrong } 

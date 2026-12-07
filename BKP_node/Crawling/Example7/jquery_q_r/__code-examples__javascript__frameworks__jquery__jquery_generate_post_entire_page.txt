@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_generate_post_entire_page__?
+function postData(actionUrl, method, data) {
+    var mapForm = $('<form id="mapform" action="' + actionUrl + '" method="' + method.toLowerCase() + '"></form>');
+    for (var key in data) {
+        if (data.hasOwnProperty(key)) {
+            mapForm.append('<input type="hidden" name="' + key + '" id="' + key + '" value="' + data[key] + '" />');
+        }
+    }
+    $('body').append(mapForm);
+    mapForm.submit();
+}
+
+var data= { 'property1': 666, 'property2': 'I am a boy' };
+postData('http://urltopostdata.to', 'post', data);
+

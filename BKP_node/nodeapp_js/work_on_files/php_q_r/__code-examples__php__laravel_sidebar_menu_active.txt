@@ -1,0 +1,2 @@
+__code-examples__php__laravel_sidebar_menu_active__?
+{{  request()-&gt;routeIs('news.*') ? 'active' : '' }}

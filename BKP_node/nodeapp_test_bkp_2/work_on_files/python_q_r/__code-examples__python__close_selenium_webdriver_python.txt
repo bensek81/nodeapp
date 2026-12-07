@@ -1,0 +1,4 @@
+__code-examples__python__close_selenium_webdriver_python__?
+driver.close()
+# driver.close() closes one tab # driver.quit() quits the session  # this closes all tabs but doesnt quit the session as a whole alltabs = driver.window_handles for i in range(len(alltabs)): 	driver.switch_to.window(alltabs[i]) 	driver.close();sleep(1)
+driver.quit()

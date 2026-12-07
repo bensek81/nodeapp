@@ -1,0 +1,4 @@
+__code-examples__javascript__hide_header_react_navigation__?
+Hide header in a single screen  &lt;Stack.Screen name='Home' component={HomeScreen} options={{headerShown: false}}/&gt;
+&lt;Stack.Navigator   screenOptions={{     headerShown: false   }} &gt;   &lt;Stack.Screen name=&quot;route-name&quot; component={ScreenComponent} /&gt; &lt;/Stack.Navigator&gt; 
+&lt;Stack.Navigator   screenOptions={{     headerShown: false   }} &gt;   &lt;Stack.Screen name=&quot;route-name&quot; component={ScreenComponent} /&gt; &lt;/Stack.Navigator&gt;

@@ -1,0 +1,29 @@
+__code-examples__javascript__frameworks__react__react-native-apple-authentication__?
+// App.js
+
+import React from 'react';
+import { View } from 'react-native';
+import { AppleButton } from '@invertase/react-native-apple-authentication';
+
+async function onAppleButtonPress() {
+
+}
+
+function App() {
+  return (
+    <View>
+      <AppleButton
+        buttonStyle={AppleButton.Style.WHITE}
+        buttonType={AppleButton.Type.SIGN_IN}
+        style={{
+          width: 160, // You must specify a width
+          height: 45, // You must specify a height
+        }}
+        onPress={() => onAppleButtonPress()}
+      />
+    </View>
+  );
+}__code-examples__javascript__frameworks__react__react-native-apple-authentication__?
+yarn add @invertase/react-native-apple-authentication
+
+(cd ios && pod install)

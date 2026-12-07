@@ -1,0 +1,2 @@
+__code-examples__java__spring_difference_between_save_and_saveandflush__?
+Save may or may not write your changes to the DB straight away.  When we call saveAndFlush system are enforcing the synchronization of your model state with the DB.  ...  It doesn't flush data directly to a database until and unless we explicitly call flush and commit method.  It's flush directly flush data to a database.

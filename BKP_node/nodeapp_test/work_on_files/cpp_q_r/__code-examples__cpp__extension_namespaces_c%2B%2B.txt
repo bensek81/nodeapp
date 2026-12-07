@@ -1,0 +1,2 @@
+__code-examples__cpp__extension_namespaces_c%2B%2B__?
+// Instead of using one namespace namespace X {   int a;   int b;   int c;   int d; }  // Generate a namespace  namespace Y { // namespace definition   int a;   int b; }  namespace Y { // namespace extension   int c;   int d; }

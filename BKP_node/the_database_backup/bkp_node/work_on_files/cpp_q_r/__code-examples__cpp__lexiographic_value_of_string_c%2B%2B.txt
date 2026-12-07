@@ -1,0 +1,2 @@
+__code-examples__cpp__lexiographic_value_of_string_c%2B%2B__?
+ #include&lt;iostream&gt;  #include&lt;algorithm&gt; // for lexicographical_compare()  using namespace std;     int main()  {      char one[] = &quot;mynameisomkar&quot;;      char two[] = &quot;xyz&quot;;      if( lexicographical_compare(one, one+13, two, two+3))      {          cout &lt;&lt; &quot;mynameisomkar is lexicographically less than xyz&quot;;      }      else     {          cout &lt;&lt; &quot;mynameisomkar is not lexicographically less than xyz&quot;;      }  } 

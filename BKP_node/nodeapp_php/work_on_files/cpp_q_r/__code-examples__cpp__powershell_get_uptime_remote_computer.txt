@@ -1,0 +1,2 @@
+__code-examples__cpp__powershell_get_uptime_remote_computer__?
+(Get-Date) - (Get-CimInstance Win32_OperatingSystem -ComputerName Remote_Computer).LastBootupTime

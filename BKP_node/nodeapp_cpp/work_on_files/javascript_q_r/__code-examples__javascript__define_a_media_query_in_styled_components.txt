@@ -1,0 +1,2 @@
+__code-examples__javascript__define_a_media_query_in_styled_components__?
+const CardWrapper = styled.div`   display: flex;   flex-direction: row;   @media (max-width: 768px) {     flex-direction: column;   } `; 

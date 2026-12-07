@@ -1,0 +1,6 @@
+__code-examples__java__for_loop_javasctip__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+let array = ['Item 1', 'Item 2', 'Item 3'];  array.forEach(item =&gt; { 	console.log(item); // Logs each 'Item #' });
+const Color = [&quot;Red&quot;, &quot;Blue&quot;, &quot;Green&quot;]; for (i = 0; i &lt; Color.length; i++) {    console.log(Color[i]); }
+for(let i = 0; i &lt; 5; i++) { 	console.log(&quot;loop&quot;, i); }
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for(let color of colors){   console.log(color) }

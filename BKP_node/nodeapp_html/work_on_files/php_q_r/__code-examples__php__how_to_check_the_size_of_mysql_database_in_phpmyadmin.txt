@@ -1,0 +1,2 @@
+__code-examples__php__how_to_check_the_size_of_mysql_database_in_phpmyadmin__?
+SELECT table_schema &quot;Data Base Name&quot;, sum( data_length + index_length ) / 1024 / 1024 &quot;Data Base Size in MB&quot; FROM information_schema.TABLES GROUP BY table_schema ;

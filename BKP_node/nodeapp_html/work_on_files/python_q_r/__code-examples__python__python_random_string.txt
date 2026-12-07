@@ -1,0 +1,7 @@
+__code-examples__python__python_random_string__?
+import random import string  def random_string_generator(str_size, allowed_chars):     return ''.join(random.choice(allowed_chars) for x in range(str_size))  chars = string.ascii_letters + string.punctuation size = 12  print(chars) print('Random String of length 12 =', random_string_generator(size, chars))
+import random  list = [&quot;Item 1&quot;, &quot;Item 2&quot;, &quot;Item 3&quot;]			# List item = random.choice(list)						# Chooses from list print(item)					# Prints choice  # From stackoverflow # Tried and tested method
+import secrets  secrets.token_hex(nbytes=16)  # this will produce something like  # aa82d48e5bff564f3221d02194611c13
+import string import random  length=5 #python2 randomstr = ''.join(random.sample(string.ascii_letters+string.digits,length))   #python3 randomstr = ''.join(random.choices(string.ascii_letters+string.digits,k=length))                                    
+# -random letter generator- import string var1 = string.ascii_letters  import random var2 = random.choice(string.ascii_letters) print(var2)
+''.join(random.choice(string.ascii_uppercase + string.digits) for _ in range(N)) 

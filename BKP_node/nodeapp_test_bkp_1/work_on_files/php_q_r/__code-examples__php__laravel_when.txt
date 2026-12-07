@@ -1,0 +1,7 @@
+__code-examples__php__laravel_when__?
+Inner Join 	: -&gt;join('contacts', 'users.id', '=', 'contacts.user_id') Left Join 	: -&gt;leftJoin('posts', 'users.id', '=', 'posts.user_id') Right Join 	: -&gt;rightJoin('posts', 'users.id', '=', 'posts.user_id') Cross Join 	: -&gt;crossJoin('colors')  Advance Queries :  -----------------   		-&gt;join('contacts', function ($join) {             $join-&gt;on('users.id', '=', 'contacts.user_id')                  -&gt;where('contacts.user_id', '&gt;', 5);         })   
+DB::table('users')-&gt;insert([     'email' =&gt; 'kayla@example.com',     'votes' =&gt; 0 ]);
+/* you may only want to apply a where statement if a given input value is present on the incoming request. */ $role = $request-&gt;input('role');  $users = DB::table('users')                 -&gt;when($role, function ($query, $role) {                     return $query-&gt;where('role_id', $role);                 })                 -&gt;get();
+$affected = DB::table('users')               -&gt;where('id', 1)               -&gt;update(['votes' =&gt; 1]);
+DB::table(..)-&gt;select(..)-&gt;whereNotIn('book_price', [100,200])-&gt;get();
+ $customer = DB::table('customers')                 -&gt;join('shops', 'customers.shop_id', '=', 'shops.shop_id')                 -&gt;where('customer_contact', $contact_no)                 -&gt;get();

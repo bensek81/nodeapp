@@ -1,0 +1,8 @@
+2870
+
+Tue Oct 12 2021 10:58:26 GMT+0100 (GMT+01:00)
+
+ oracle object dependencies 
+
+-- Dependencies on a view, table, ... SELECT *   FROM ALL_DEPENDENCIES			-- or DBA_DEPENDENCIES or USER_DEPENDENCIES  WHERE TYPE = 'VIEW'			-- or 'PROCEDURE', 'SYNONYM'...    AND REFERENCED_OWNER = 'OBJECT_OWNER'    AND REFERENCED_NAME = 'OBJECT_NAME';
+

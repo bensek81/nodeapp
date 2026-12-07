@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__eslint_disable_react__?
+const message = 'foo';
+console.log(message); // eslint-disable-line no-console
+
+// eslint-disable-next-line no-console
+console.log(message);__code-examples__javascript__frameworks__react__eslint_disable_react__?
+/* eslint-disable */__code-examples__javascript__frameworks__react__eslint_disable_react__?
+To disable eslint you could add a file .eslintignore with the content:
+
+*

@@ -1,0 +1,3 @@
+__code-examples__javascript__set_select_option_as_selected_jquery__?
+$(document).ready(function() {     $(&quot;#gate option[value='Gateway 2']&quot;).prop('selected', true);     // you need to specify id of combo to set right combo, if more than one combo }); 
+$(&quot;div.id_100 select&quot;).val(&quot;val2&quot;); 

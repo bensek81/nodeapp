@@ -1,0 +1,7 @@
+__code-examples__php__php_switch__?
+switch (fruit) {   case apple:     code to be executed if fruit=apple;     break;   case banana:     code to be executed if fruit=banana;     break;     ...   default:     code to be executed if fruit is different from all fruits; }
+$age=20; switch ($age) { 	case 19:         echo &quot;Age is 18&quot;;         break;     case 20:         echo &quot;Age is 20&quot;;         break;     case 21:         echo &quot;Age is 21&quot;;         break; }
+$fruit = &quot;apple&quot;; switch ($fruit) {   case &quot;apple&quot;:     echo &quot;doctor&quot;;     break;   case &quot;banana&quot;:     echo &quot;monkey&quot;;     break;   default:    	echo &quot;things&quot;; }//doctor
+switch ($element) {     case 0:         echo &quot;i es igual a 0&quot;;         break;     case 1:         echo &quot;i es igual a 1&quot;;         break;     case 2:         echo &quot;i es igual a 2&quot;;         break; }
+switch ($i) {     case 0:         echo &quot;i ist gleich 0&quot;;         break;     case 1:         echo &quot;i ist gleich 1&quot;;         break;     case 2:         echo &quot;i ist gleich 2&quot;;         break; }
+switch ($i) {     case 0:         echo &quot;i equals 0&quot;;         break;     case 1:         echo &quot;i equals 1&quot;;         break;     case 2:         echo &quot;i equals 2&quot;;         break;     default:        echo &quot;i is not equal to 0, 1 or 2&quot;; }

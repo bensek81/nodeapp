@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__how_prevent_copy_paste_input_react__?
+<Input onPaste={(e)=>{
+      e.preventDefault()
+      return false;
+    }} onCopy={(e)=>{
+      e.preventDefault()
+      return false;
+    }} placeholder="Basic usage" />

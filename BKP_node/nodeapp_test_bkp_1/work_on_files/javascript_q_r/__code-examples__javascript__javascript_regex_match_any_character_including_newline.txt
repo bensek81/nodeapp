@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_regex_match_any_character_including_newline__?
+//([\s\S]*?) matches any character including newline var result = str.match(/&lt;script&gt;([\s\S]*?)&lt;\/script&gt;/g)

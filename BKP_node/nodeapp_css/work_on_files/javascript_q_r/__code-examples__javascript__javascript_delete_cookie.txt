@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_delete_cookie__?
+function deleteAllCookies() {     var cookies = document.cookie.split(&quot;;&quot;);      for (var i = 0; i &lt; cookies.length; i++) {         var cookie = cookies[i];         var eqPos = cookie.indexOf(&quot;=&quot;);         var name = eqPos &gt; -1 ? cookie.substr(0, eqPos) : cookie;         document.cookie = name + &quot;=;expires=Thu, 01 Jan 1970 00:00:00 GMT&quot;;     } }  deleteAllCookies();
+function deleteCookie(name) {   document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:01 GMT;'; }
+//set the vvalue to EMPTY, and the date to an already PASSED one. document.cookie = &quot;cookiename= ; expires = Thu, 01 Jan 1970 00:00:00 GMT&quot;
+document.cookie = 'my_cookie=; path=/; domain=.example.com; expires=' + new Date(0).toUTCString();
+cookies.set('testtoken', {expires: Date.now()});
+document.cookie.split(&quot;;&quot;)   .forEach(function(c) {    	document.cookie = c.replace(/^ +/, &quot;&quot;).replace(/=.*/, &quot;=;expires=&quot; + new Date().toUTCString() + &quot;;path=/&quot;); }); 

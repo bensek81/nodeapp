@@ -1,0 +1,2 @@
+__code-examples__python__count_how_many_times_a_value_shows_in_python_list__?
+#use count(): &gt;&gt;&gt; my_list = [1, 2, 3, 1, 4] &gt;&gt;&gt; print(my_list.count(1)) 2  #OR, you can also use counter: &gt;&gt;&gt; from collections import Counter &gt;&gt;&gt; z = ['blue', 'red', 'blue', 'yellow', 'blue', 'red'] &gt;&gt;&gt; Counter(z) Counter({'blue': 3, 'red': 2, 'yellow': 1})

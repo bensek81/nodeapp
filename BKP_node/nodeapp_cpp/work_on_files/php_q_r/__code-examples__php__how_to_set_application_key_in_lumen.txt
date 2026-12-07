@@ -1,0 +1,2 @@
+__code-examples__php__how_to_set_application_key_in_lumen__?
+$router-&gt;get('/key', function() {     return \Illuminate\Support\Str::random(32); });

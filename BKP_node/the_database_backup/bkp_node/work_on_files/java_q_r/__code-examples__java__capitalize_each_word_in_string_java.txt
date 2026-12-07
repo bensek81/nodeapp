@@ -1,0 +1,5 @@
+__code-examples__java__capitalize_each_word_in_string_java__?
+String str = &quot;hello world!&quot;;  // capitalize first letter String output = str.substring(0, 1).toUpperCase() + str.substring(1);  // print the string System.out.println(output); // Hello world! 
+//You can user the WordUtils class from apache commons-text library WordUtils.capitalize(str) 
+String str = &quot;java&quot;; String cap = str.substring(0, 1).toUpperCase() + str.substring(1);
+import org.apache.commons.text.WordUtils;  public class WordUtilsCapitalizeFullyExample {     public static void main(String[] args) {         String result1 = WordUtils.capitalizeFully(&quot;how to CAPITALIZE first letter words&quot;);         System.out.println(result1);     } }

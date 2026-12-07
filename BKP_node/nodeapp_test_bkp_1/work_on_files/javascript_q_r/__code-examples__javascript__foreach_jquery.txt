@@ -1,0 +1,7 @@
+__code-examples__javascript__foreach_jquery__?
+var arr = ['one','two','three','four','five']; $.each(arr, function(index, value){ 	console.log('The value at arr[' + index + '] is: ' + value); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); }); 
+//looping through list elements in jquery $('#myUlID li').each(function() {   console.log($(this)); })
+//Array $.each( arr, function( index, value ){     sum += value; });  //Object $.each( obj, function( key, value ) {     sum += value; });
+// OBJECTS const obj = {   one: 1,   two: 2,   three: 3,   four: 4,   five: 5 };  $.each(obj, function(key, value) {   console.log(value); });  // Outputs: 1 2 3 4 5 

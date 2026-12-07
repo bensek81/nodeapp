@@ -1,0 +1,7 @@
+__code-examples__python__django_logout__?
+from django.contrib.auth import logout  def logout_view(request):     logout(request)     # Redirect to a success page.
+from django.contrib.auth import logout  def logout_view(request):     logout(request)     # Redirect to a success page. 
+ def logout_request(request):       logout(request)       return redirect(&quot;&quot;)
+from django.contrib.auth import authenticate, login  def my_view(request):     username = request.POST['username']     password = request.POST['password']     user = authenticate(request, username=username, password=password)     if user is not None:         login(request, user)         # Redirect to a success page.         ...     else:         # Return an 'invalid login' error message.         ... 
+from django.contrib.auth.mixins import LoginRequiredMixin  LOGIN_URL = 'your_url'
+{% extends 'main/header.html' %}  {% block content %}      &lt;div class=&quot;container&quot;&gt;         &lt;form method=&quot;POST&quot;&gt;         {% csrf_token %}         {{form.as_p}}             &lt;button style=&quot;background-color:#F4EB16; color:blue&quot; class=&quot;btn btn-outline-info&quot; type=&quot;submit&quot;&gt;Login&lt;/button&gt;         &lt;/form&gt;         Don't have an account? &lt;a href=&quot;/register&quot; target=&quot;blank&quot;&gt;&lt;strong&gt;register here&lt;/strong&gt;&lt;/a&gt;!     &lt;/div&gt; {% endblock %}

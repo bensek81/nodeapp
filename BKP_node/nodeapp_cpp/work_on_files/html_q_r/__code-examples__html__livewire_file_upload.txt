@@ -1,0 +1,3 @@
+__code-examples__html__livewire_file_upload__?
+use Livewire\WithFileUploads;  class UploadPhoto extends Component {     use WithFileUploads;      public $photo;      public function save()     {         $this-&gt;validate([             'photo' =&gt; 'image|max:1024', // 1MB Max         ]);          $this-&gt;photo-&gt;store('photos');     } }
+&lt;form wire:submit.prevent=&quot;save&quot;&gt;     &lt;input type=&quot;file&quot; wire:model=&quot;photo&quot;&gt;      @error('photo') &lt;span class=&quot;error&quot;&gt;{{ $message }}&lt;/span&gt; @enderror      &lt;button type=&quot;submit&quot;&gt;Save Photo&lt;/button&gt; &lt;/form&gt;

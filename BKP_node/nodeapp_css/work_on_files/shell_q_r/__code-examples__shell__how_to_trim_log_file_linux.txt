@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_trim_log_file_linux__?
+truncate -s 0 logfile  Where -s is used to set or adjust the file size by SIZE bytes.  The file can be relative to the current directory or  an absolute path to the file provided.  For complete truncate command options, use the option --help

@@ -1,0 +1,2 @@
+__code-examples__python__matplotlib_change_font__?
+from matplotlib import rc font = {'size'   : 16} matplotlib.rc('font', **font)  # change font matplotlib.rcParams['font.sans-serif'] = &quot;Arial&quot; matplotlib.rcParams['font.family'] = &quot;sans-serif&quot; 

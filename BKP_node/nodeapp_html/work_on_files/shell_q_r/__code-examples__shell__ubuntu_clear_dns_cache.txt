@@ -1,0 +1,3 @@
+__code-examples__shell__ubuntu_clear_dns_cache__?
+sudo systemd-resolve --flush-caches
+sudo systemctl restart nscd

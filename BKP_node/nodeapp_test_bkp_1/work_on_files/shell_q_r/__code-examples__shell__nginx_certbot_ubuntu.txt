@@ -1,0 +1,5 @@
+__code-examples__shell__nginx_certbot_ubuntu__?
+sudo add-apt-repository ppa:certbot/certbot sudo apt install python-certbot-nginx sudo certbot --nginx -d example.com -d www.example.com
+// Ubuntu 20.04 sudo apt install certbot python3-certbot-nginx  // Ubuntu 18.04 sudo add-apt-repository ppa:certbot/certbot sudo apt install python-certbot-nginx  // Configure ufw sudo ufw allow 'Nginx Full' sudo ufw delete allow 'Nginx HTTP' sudo ufw delete allow 'Nginx HTTPS'  sudo certbot --nginx -d example.com
+#Once you have installed CertBot and Lets Encyrypt,  #and you have set up your server blocks,  #you will be able to run the below script in your terminal sudo certbot --nginx -d example.com -d www.example.com
+sudo certbot renew sudo service nginx restart

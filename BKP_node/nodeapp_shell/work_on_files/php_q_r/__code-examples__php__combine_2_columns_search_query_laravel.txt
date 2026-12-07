@@ -1,0 +1,2 @@
+__code-examples__php__combine_2_columns_search_query_laravel__?
+public function index() {     $users = User::select(&quot;*&quot;, DB::raw(&quot;CONCAT(users.first_name,' ',users.last_name) as full_name&quot;))         -&gt;get();        return view('home', compact('users')); }

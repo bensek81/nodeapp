@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__jquery__jquery_load__?
+window.addEventListener('load', (event) => {
+  console.log('page is fully loaded');
+});__code-examples__javascript__frameworks__jquery__jquery_load__?
+// without jQuery (doesn't work in older IEs)
+document.addEventListener('DOMContentLoaded', function(){ 
+    // your code goes here
+}, false);
+__code-examples__javascript__frameworks__jquery__jquery_load__?
+$( "#result" ).load( "ajax/test.html" );
+__code-examples__javascript__frameworks__jquery__jquery_load__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>load demo</title>
+  <style>
+  body {
+    font-size: 12px;
+    font-family: Arial;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+</head>
+<body>
+ 
+<b>Projects:</b>
+<ol id="new-projects"></ol>
+ 
+<script>
+$( "#new-projects" ).load( "/resources/load.html #projects li" );
+</script>
+ 
+</body>
+</html>

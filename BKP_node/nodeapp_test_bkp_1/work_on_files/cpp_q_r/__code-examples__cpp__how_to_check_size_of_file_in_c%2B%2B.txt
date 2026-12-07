@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_check_size_of_file_in_c%2B%2B__?
+#include &lt;fstream&gt;  std::ifstream::pos_type filesize(const char* filename) {     std::ifstream in(filename, std::ifstream::ate | std::ifstream::binary);     return in.tellg();  } 

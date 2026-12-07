@@ -1,0 +1,7 @@
+__code-examples__css__css_overflow__?
+div{ 	overflow : scroll; }
+div.ex1 {   overflow: scroll; }  div.ex2 {   overflow: hidden; }  div.ex3 {   overflow: auto; }  div.ex4 {   overflow: visible; }
+/* To solve overflow issue in IE, always use properties separately, do not use short hand */  div {   overflow-x: hidden;   overflow-y: auto; }
+overflow: scroll; white-space: nowrap;
+.my-div{   overflow: hidden; } .my-div-1{   overflow-x: hidden;/* Overflow from the div horizanlty will be hidden*/   overflow-y: hidden;/* Overflow from the div vertically will be hidden*/ } .scroll-div{   height: 150px   overflow: scroll;   /* Add scrollbar to the div when its height exceded 150px*/   /* Can be used horizanlty or vertically according to your layout*/ }
+The overflow-x property specifies whether to clip the content,  add a scroll bar, or display overflow content of a block-level element, when it overflows at the left and right edges.

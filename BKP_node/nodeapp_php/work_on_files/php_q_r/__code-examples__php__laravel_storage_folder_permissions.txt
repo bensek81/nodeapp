@@ -1,0 +1,4 @@
+__code-examples__php__laravel_storage_folder_permissions__?
+cd [..LARAVEL PROJECT ROOT] sudo find . -type f -exec chmod 644 {} \; sudo find . -type d -exec chmod 755 {} \; sudo chmod -R 777 ./storage sudo chmod -R 777 ./bootstrap/cache/
+sudo chgrp -R www-data storage bootstrap/cache sudo chmod -R ug+rwx storage bootstrap/cache
+cd /path/to/root; sudo chmod -R 777 ./  sudo chown -R www-data:www-data ./ sudo usermod -a -G www-data ubuntu sudo find ./ -type f -exec chmod 644 {} \; sudo find ./ -type d -exec chmod 755 {} \; sudo chgrp -R www-data storage bootstrap/cache sudo chmod -R ug+rwx storage bootstrap/cache

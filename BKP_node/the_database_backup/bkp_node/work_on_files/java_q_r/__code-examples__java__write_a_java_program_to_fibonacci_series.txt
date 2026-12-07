@@ -1,0 +1,2 @@
+__code-examples__java__write_a_java_program_to_fibonacci_series__?
+public class Fibonacci {      public static void main(String[] args) {          int n = 10, t1 = 0, t2 = 1;         System.out.print(&quot;First &quot; + n + &quot; terms: &quot;);          for (int i = 1; i &lt;= n; ++i)         {             System.out.print(t1 + &quot; + &quot;);              int sum = t1 + t2;             t1 = t2;             t2 = sum;         }     } }

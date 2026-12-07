@@ -1,0 +1,4 @@
+__code-examples__cpp__malloc_c%2B%2B_example__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; using namespace std;  int main() { 	int *ptr; 	ptr = (int*) malloc(5*sizeof(int));  	if(!ptr) 	{ 		cout &lt;&lt; &quot;Memory Allocation Failed&quot;; 		exit(1); 	} 	cout &lt;&lt; &quot;Initializing values...&quot; &lt;&lt; endl &lt;&lt; endl;  	for (int i=0; i&lt;5; i++) 	{ 		ptr[i] = i*2+1; 	} 	cout &lt;&lt; &quot;Initialized values&quot; &lt;&lt; endl;  	for (int i=0; i&lt;5; i++) 	{ 		/* ptr[i] and *(ptr+i) can be used interchangeably */ 		cout &lt;&lt; *(ptr+i) &lt;&lt; endl; 	}  	free(ptr); 	return 0; }
+int alloc_size = 10; int* buffer = (int*) malloc (alloc_size); //Allocate memory block which can fit 10 integers 
+void* malloc(size_t size);

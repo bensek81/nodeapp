@@ -1,0 +1,5 @@
+__code-examples__php__php_change_timezone__?
+date_default_timezone_set(&quot;Asia/Kolkata&quot;); // List of Supported Timezones https://www.php.net/manual/en/timezones.php
+date_default_timezone_set('America/Los_Angeles'); 
+&lt;?php $date = new DateTime(&quot;now&quot;, new DateTimeZone('America/New_York') ); echo $date-&gt;format('Y-m-d H:i:s');
+$date = new \DateTime(); $date-&gt;setTimezone(new \DateTimeZone('+0800')); //GMT echo $date-&gt;format('Y-m-d H:i:s'); // 2020-11-20 15:23:49

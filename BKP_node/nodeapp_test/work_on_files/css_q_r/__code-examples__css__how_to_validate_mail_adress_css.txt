@@ -1,0 +1,3 @@
+__code-examples__css__how_to_validate_mail_adress_css__?
+&lt;form&gt; 	&lt;input pattern=&quot;/^[a-zA-Z0-9.!#$%&amp;'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/&quot; required /&gt; 	&lt;br /&gt; 	&lt;input type=&quot;submit&quot; value=&quot;Submit Now!&quot;&gt; &lt;/form&gt;
+&lt;form&gt; 	&lt;input type=&quot;email&quot; required /&gt; &lt;br /&gt; 	&lt;input type=&quot;submit&quot; value=&quot;Submit Now!&quot;&gt; &lt;/form&gt;

@@ -1,0 +1,5 @@
+__code-examples__css__how_center_content_in_css_by_using_flex__?
+/* HORIZONTAL */ justify-content: center;  /* VERTICAL */ align-items: center;
+	display: flex;     width: 60%;     justify-content: center;     margin: 0 auto;
+   .flex-container { &nbsp; display: flex; &nbsp; height: 300px; &nbsp; justify-content:    center; &nbsp; align-items: center; }   
+flex-direction: column; align-items: flex-start; //left align-items: center; //center align-items: flex-end; //right

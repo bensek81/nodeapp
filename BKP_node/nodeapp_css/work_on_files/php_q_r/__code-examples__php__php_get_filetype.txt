@@ -1,0 +1,3 @@
+__code-examples__php__php_get_filetype__?
+//get image extension of uploaded file in php $imagetype = $_FILES['image']['name']; $ext = pathinfo($imagetype, PATHINFO_EXTENSION);// get file extension
+&lt;?php echo&nbsp;filetype('/etc/passwd');&nbsp;&nbsp;//&nbsp;file echo&nbsp;filetype('/etc/');&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;dir ?&gt;  

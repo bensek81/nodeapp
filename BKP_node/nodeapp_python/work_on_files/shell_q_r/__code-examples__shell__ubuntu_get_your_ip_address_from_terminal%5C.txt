@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_get_your_ip_address_from_terminal%5C__?
+hostname -I | cut -d' ' -f1
+Open your command prompt and type following command shown below and press enter  ifconfig -a
+for local ip :  hostname -I  for Public ip :  curl icanhazip.com

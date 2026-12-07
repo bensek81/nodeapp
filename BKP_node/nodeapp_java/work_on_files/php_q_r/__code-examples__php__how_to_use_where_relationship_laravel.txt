@@ -1,0 +1,2 @@
+__code-examples__php__how_to_use_where_relationship_laravel__?
+Event::with([&quot;owner&quot;, &quot;participants&quot; =&gt; function($q) use($someId){     $q-&gt;where('participants.IdUser', '=', 1);     //$q-&gt;where('some other field', $someId); }])

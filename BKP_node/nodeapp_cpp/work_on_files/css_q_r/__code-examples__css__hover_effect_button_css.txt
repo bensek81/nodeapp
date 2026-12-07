@@ -1,0 +1,4 @@
+__code-examples__css__hover_effect_button_css__?
+/*CSS Hover*/ .button {   border-radius: 3px;   border: none;   background-color: red;   color: white;   transition: all 0.3s ease } .button:hover {   transform: rotate(360deg);   transform: scale(1.01); }
+&lt;!--BUTTON--&gt; &lt;button class=&quot;button&quot;&gt;CLICK&lt;/button&gt; &lt;link type=&quot;stylesheet&quot; src=&quot;style.css&quot;&gt;
+.btn {   background-color: #ddd;   border: none;   color: black;   padding: 16px 32px;   text-align: center;   font-size: 16px;   margin: 4px 2px;   transition: 0.3s; }  .btn:hover {   background-color: #3e8e41;   color: white; }

@@ -1,0 +1,7 @@
+__code-examples__php__wordpress_do_shortcode__?
+echo do_shortcode('[name_of_shortcode]');
+&lt;?php echo do_shortcode('[name_of_shortcode]'); ?&gt; 
+function create_shortcode(){     return &quot;&lt;h2&gt;Hello world !&lt;/h2&gt;&quot;; } add_shortcode('my_shortcode', 'create_shortcode'); // Use [my_shortcode]
+&lt;?php echo do_shortcode('[name_of_shortcode parameters=&quot;&quot;]'); ?&gt;
+function wpdocs_bartag_func( $atts ) {     $atts = shortcode_atts(         array(             'foo' =&gt; 'no foo',             'bar' =&gt; 'default bar',         ), $atts, 'bartag' );       return 'bartag: ' . esc_html( $atts['foo'] ) . ' ' . esc_html( $atts['bar'] ); } add_shortcode( 'bartag', 'wpdocs_bartag_func' );
+function wp_demo_shortcode() {   //Turn on output buffering ob_start(); $code = 'Hello World'; ob_get_clean();   // Output needs to be return return $code; }   // register shortcode add_shortcode('helloworld', 'wp_demo_shortcode'); 

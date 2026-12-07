@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_timestamp_format__?
+-- Use the FROM_UNIXTIME() function in MySQL select from_unixtime(timestamp) from my_tbl;
+-- use DATE_FORMAT with %H %i -- SELECT DATE_FORMAT(MemberBookFacility.time, '%H:%i') &quot;45&quot;: &quot;09:00&quot;, &quot;24&quot;: &quot;10:00&quot;, &quot;42&quot;: &quot;11:00&quot;, &quot;48&quot;: &quot;12:00&quot;,  -- ONcakephp must use below format $this-&gt;virtualFields['time'] = &quot;DATE_FORMAT(MemberBookFacility.time, '%H:%i')&quot;;	// using this for use concat 	 		return $this-&gt;find('list', array(           'conditions' =&gt; $conditions,           'fields' =&gt; array(             'MemberBookFacility.id',              'time',           ),           'order' =&gt; array(             'MemberBookFacility.time ASC',           ),         ));
+INSERT INTO ... VALUES ('YYYY-MM-DD HH:MM:SS');

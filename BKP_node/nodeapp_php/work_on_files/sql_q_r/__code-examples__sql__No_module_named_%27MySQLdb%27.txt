@@ -1,0 +1,6 @@
+__code-examples__sql__No_module_named_%27MySQLdb%27__?
+You can install mysqlclient with pip  If using Python3, try this:  pip3 install mysqlclient  or in Python2  pip install mysqlclient
+sudo apt-get install libmysqlclient-dev sudo apt-get install libssl-dev pip install mysqlclient
+sudo apt-get install -y python3-mysqldb
+conda install -c anaconda mysqlclient 
+sudo apt-get install -y python-dev libmysqlclient-dev &amp;&amp; sudo pip install mysqlclient 

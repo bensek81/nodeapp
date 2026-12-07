@@ -1,0 +1,10 @@
+1862
+
+Mon Oct 04 2021 19:28:02 GMT+0100 (GMT+01:00)
+
+  code-examples  javascript  remove item jquery  ?
+
+$(".hello").remove(); <
+!DOCTYPE html > < html > < head > < script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" > < /script> <script> $(document).ready(function(){   $("button").click(function(){     $("#div1").remove();   }); }); </script > < /head> <body>  <div id="div1" style="height:100px;width:300px;border:1px solid black;background-color:yellow;">  This is some text in the div. <p>This is a paragraph in the div.</p > < p > This is another paragraph in the div. < /p>  </div > < br > < button > Remove div element < /button>  </body > < /html>
+    .remove("#elemnt_id .elemnt_class");
+

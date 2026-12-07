@@ -1,0 +1,4 @@
+__code-examples__shell__ubuntu_settings_missing__?
+# Settings icon missing? # Open settings from the terminal gnome-control-center  # If it is (somehow) not installed anymore..: sudo apt install gnome-control-center  # Else: sudo apt remove --purge gnome-control-center sudo apt install gnome-control-center
+run $ sudo apt-get install ubuntu-desktop
+sudo apt install gnome-control-center  #If you are getting still problem go through the source video 

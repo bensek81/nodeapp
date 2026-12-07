@@ -1,0 +1,2 @@
+__code-examples__javascript__Find_document_with_array_that_contains_a_specific_value__?
+As favouriteFoods is a simple array of strings, you can just query that field directly:  PersonModel.find({ favouriteFoods: &quot;sushi&quot; }, ...);  model: person = {     name : String,     favoriteFoods : Array }

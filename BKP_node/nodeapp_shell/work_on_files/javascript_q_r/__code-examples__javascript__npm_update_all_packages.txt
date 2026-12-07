@@ -1,0 +1,7 @@
+__code-examples__javascript__npm_update_all_packages__?
+npm install -g npm-check-updates ncu -u npm install
+npm i -g npm-check-updates ncu -u npm install
+npm install -g npm-check-updates ncu -u npm update npm install
+npm install -g npm-check-updates /after install run following: ncu -u  //Then this: npm update
+npm update --save-dev  // Alternatively, the same command to save time npm update -D
+npx -p npm-check-updates ncu -u

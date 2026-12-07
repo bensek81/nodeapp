@@ -1,0 +1,2 @@
+__code-examples__php__Redirect_image_attachment_pages_in_Wordpress__?
+function myprefix_redirect_attachment_page() { 	if ( is_attachment() ) { 		global $post; 		if ( $post &amp;&amp; $post-&gt;post_parent ) { 			wp_redirect( esc_url( get_permalink( $post-&gt;post_parent ) ), 301 ); 			exit; 		} else { 			wp_redirect( esc_url( home_url( '/' ) ), 301 ); 			exit; 		} 	} } add_action( 'template_redirect', 'myprefix_redirect_attachment_page' );

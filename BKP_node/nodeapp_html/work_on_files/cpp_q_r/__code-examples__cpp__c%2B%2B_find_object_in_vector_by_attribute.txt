@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_find_object_in_vector_by_attribute__?
+std::vector&lt;Type&gt; v = ....; std::string myString = ....; auto it = find_if(v.begin(), v.end(), [&amp;myString](const Type&amp; obj) {return obj.getName() == myString;})  if (it != v.end()) {   // found element. it is an iterator to the first matching element.   // if you really need the index, you can also get it:   auto index = std::distance(v.begin(), it); }

@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__jquery_addeventlistener__?
+$('#selector').on('click',function(){
+    //Your code here
+});                  __code-examples__javascript__frameworks__jquery__jquery_addeventlistener__?
+$( "#dataTable tbody tr" ).on( "click", function() {
+  console.log( $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__jquery_addeventlistener__?
+$( "#foo" ).bind( "click", function() {
+  alert( "User clicked on 'foo.'" );
+});
+__code-examples__javascript__frameworks__jquery__jquery_addeventlistener__?
+$(document).on("click","#test-element",function() {});

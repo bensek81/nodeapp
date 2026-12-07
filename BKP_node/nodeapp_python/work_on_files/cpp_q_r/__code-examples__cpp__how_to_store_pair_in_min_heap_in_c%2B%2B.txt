@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_store_pair_in_min_heap_in_c%2B%2B__?
+typedef pair&lt;int, int&gt; pi; priority_queue&lt;pi, vector&lt;pi&gt;, greater&lt;pi&gt; &gt; pq;

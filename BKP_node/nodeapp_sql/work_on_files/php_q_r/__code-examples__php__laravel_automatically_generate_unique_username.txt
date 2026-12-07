@@ -1,0 +1,2 @@
+__code-examples__php__laravel_automatically_generate_unique_username__?
+Str::slug($request-&gt;name) . (User::max('id') + random_int(99, 99999))

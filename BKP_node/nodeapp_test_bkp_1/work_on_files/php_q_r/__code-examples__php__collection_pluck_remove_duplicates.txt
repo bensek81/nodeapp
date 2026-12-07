@@ -1,0 +1,2 @@
+__code-examples__php__collection_pluck_remove_duplicates__?
+  $userIds = collect($participants['items'])-&gt;pluck('user_id')-&gt;unique()-&gt;toArray();   //$unique = $collection-&gt;unique();   

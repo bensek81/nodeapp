@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__react-native-checkbox_in_a_loop__?
+this.state.allItems.map((res, index) => {
+ return(
+     <CheckBox 
+         color="green"
+         style={{ marginRight: 20, }}
+         checked={this.state.checked[index]}
+         onChange={()=> {
+                  let { checked } = this.state;
+                  checked[index] = !checked[index];
+                  this.setState({checked});
+         }
+ }
+/>

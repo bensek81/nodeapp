@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__custom_error_nodejs__?
+class Testing extends Error {
+  constructor(message) {
+    super(message);
+    this.name = this.constructor.name;
+    this.message = message;
+    Error.captureStackTrace(this, this.constructor);
+  }
+}

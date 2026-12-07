@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_specific_salary_in_sql__?
+Here is the solution for nth highest salary from employees table   SELECT FIRST_NAME , SALARY FROM  (SELECT FIRST_NAME, SALARY, DENSE_RANK() OVER (ORDER BY SALARY DESC) AS SALARY_RANK FROM EMPLOYEES) WHERE SALARY_RANK = n; 

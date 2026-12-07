@@ -1,0 +1,7 @@
+__code-examples__css__align_text_vertically_in_div__?
+.center {   display: block;   margin-left: auto;   margin-right: auto; }
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+/*Remove comment to become a better programmer. */ /* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; } 
+display: flex; align-items: center
+/* CSS */ div.outer {    display: table;  }  div.inner {   display: table-cell;   text-align: center;   vertical-align: middle; }  /* HTML */ &lt;div class=&quot;outer&quot;&gt;   &lt;div class=&quot;inner&quot;&gt;     lorem ipsum...    &lt;/div&gt; &lt;/div&gt;  /*  ------------------------------------ 'vertical-align' values:  	top | middle | bottom  	text-top | text-bottom      super | baseline | sub      % | px  */

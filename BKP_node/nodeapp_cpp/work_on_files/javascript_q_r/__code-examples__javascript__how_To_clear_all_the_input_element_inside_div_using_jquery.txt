@@ -1,0 +1,4 @@
+__code-examples__javascript__how_To_clear_all_the_input_element_inside_div_using_jquery__?
+$('#inputButtonID').val('');
+By LOVE $('#divStaffContent').find('input:text, input:password, select')                     .each(function () {                         $(this).val('');                     });                 } 
+$('#shares').val('');

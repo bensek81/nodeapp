@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_get_state_value_from_history_react__?
+this.props.location.customNameData // it is equal to yourData__code-examples__javascript__frameworks__react__how_to_get_state_value_from_history_react__?
+history.push({
+  pathname: '/path',
+  customNameData: yourData,
+});__code-examples__javascript__frameworks__react__how_to_get_state_value_from_history_react__?
+history.push('/path', yourData);

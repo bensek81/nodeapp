@@ -1,0 +1,7 @@
+__code-examples__python__mac_install_python_3.8__?
+brew install python@3.8
+brew install python3 brew install python2
+$ brew switch python 3.6.5_1 
+$ brew switch python 3.7.4_1 
+$ brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb 
+$ ruby -e &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)&quot; 

@@ -1,0 +1,2 @@
+__code-examples__php__php_preg_match_email_validation_code__?
+&lt;?php &nbsp; &nbsp;function checkemail($str) { &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;return (!preg_match(&quot;/^([a-z0-9\+_\-]+)(\.[a-z0-9\+_\-]+)*@([a-z0-9\-]+\.)+[a-z]{2,6}$/ix&quot;, $str)) ? FALSE : TRUE; &nbsp; &nbsp;} &nbsp; &nbsp;if(!checkemail(&quot;alex@tutorialspoint.com&quot;)){ &nbsp; &nbsp; &nbsp; echo &quot;Invalid email address.&quot;; &nbsp; &nbsp;} &nbsp; &nbsp;else{ &nbsp; &nbsp; &nbsp; echo &quot;Valid email address.&quot;; &nbsp; &nbsp;} ?&gt;

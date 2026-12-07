@@ -1,0 +1,3 @@
+__code-examples__php__how_to_bulk_insert_array_into_sql_php__?
+$sql = array();  foreach( $data as $row ) {     $sql[] = '(&quot;'.mysql_real_escape_string($row['text']).'&quot;, '.$row['category_id'].')'; } mysql_query('INSERT INTO table (text, category) VALUES '.implode(',', $sql)); 
+$values = array();  foreach($data as $row ) {     $values[] = '('.$row['id'].', &quot;'.mysql_real_escape_string($row['name']).'&quot;)'; } mysql_query('INSERT INTO table (id, name) VALUES '.implode(',', $sql));

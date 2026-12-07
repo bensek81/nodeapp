@@ -1,0 +1,2 @@
+__code-examples__cpp__string_to_wstring__?
+#include &lt;locale&gt; #include &lt;codecvt&gt; #include &lt;string&gt;  std::wstring_convert&lt;std::codecvt_utf8_utf16&lt;wchar_t&gt;&gt; converter; std::string narrow = converter.to_bytes(wide_utf16_source_string); std::wstring wide = converter.from_bytes(narrow_utf8_source_string); 

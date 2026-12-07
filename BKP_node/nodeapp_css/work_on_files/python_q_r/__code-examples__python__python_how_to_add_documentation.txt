@@ -1,0 +1,3 @@
+__code-examples__python__python_how_to_add_documentation__?
+class SimpleClass:     &quot;&quot;&quot;Class docstrings go here.&quot;&quot;&quot;      def say_hello(self, name: str):         &quot;&quot;&quot;Class method docstrings go here.&quot;&quot;&quot;          print(f'Hello {name}') 
+def say_hello(name):     print(f&quot;Hello {name}, is it me you're looking for?&quot;)  say_hello.__doc__ = &quot;A simple function that says hello... Richie style&quot; 

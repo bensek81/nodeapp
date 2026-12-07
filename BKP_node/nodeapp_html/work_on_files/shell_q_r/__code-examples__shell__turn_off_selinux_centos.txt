@@ -1,0 +1,2 @@
+__code-examples__shell__turn_off_selinux_centos__?
+//This disables selinux this boot $ setenforce 0  //To entirely disable selinux $ sudo vi /etc/sysconfig/selinux  //Change the SELINUX=enforcing directive to SELINUX=disabled.  //Then reboot

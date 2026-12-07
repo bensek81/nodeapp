@@ -1,0 +1,2 @@
+__code-examples__cpp__hashset_in_c%2B%2B__?
+template &lt; class Key,                        // unordered_set::key_type/value_type            class Hash = hash&lt;Key&gt;,           // unordered_set::hasher            class Pred = equal_to&lt;Key&gt;,       // unordered_set::key_equal            class Alloc = allocator&lt;Key&gt;      // unordered_set::allocator_type            &gt; class unordered_set;

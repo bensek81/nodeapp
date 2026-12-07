@@ -1,0 +1,2 @@
+__code-examples__java__print_all_nodes_in_binary_tree_java__?
+public class Node&lt;E&gt;{ 	private Node left;   	private Node right;   	private E elem;   	public void printNodes(){     	if(left!=null){         	left.printNodes();         }       	System.out.println(elem);       	if(right!=null){         	right.printNodes();         }     } }

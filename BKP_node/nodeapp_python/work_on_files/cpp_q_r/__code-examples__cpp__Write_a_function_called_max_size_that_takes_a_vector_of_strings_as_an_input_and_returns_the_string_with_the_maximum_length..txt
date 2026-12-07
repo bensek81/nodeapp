@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_function_called_max_size_that_takes_a_vector_of_strings_as_an_input_and_returns_the_string_with_the_maximum_length.__?
+// ALWAYS USE PASS BY REFERENCE WITH STRINGS AND VECTORS.  string max_size (const vector &lt;string&gt; &amp; v)  {      string result;       for (int i = 0;  i &lt; v.size(); i++)       {             if ( v[i].length() &gt; result.length() )             {                result = v[i];              }       }    return result;  }

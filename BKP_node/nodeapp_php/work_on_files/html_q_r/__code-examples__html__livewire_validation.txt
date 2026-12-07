@@ -1,0 +1,3 @@
+__code-examples__html__livewire_validation__?
+      $validatedData = $this-&gt;validate([             'name' =&gt; 'required|min:6',             'email' =&gt; 'required|email',         ]);
+ @if ($photo)         @php             try {                $url = $photo-&gt;temporaryUrl();                $photoStatus = true;             }catch (RuntimeException $exception){                 $this-&gt;photoStatus =  false;             }         @endphp         @if($photoStatus)             &lt;img src=&quot;{{ $url }}&quot;&gt;         @else             Something went wrong while uploading the file.         @endif     @endif

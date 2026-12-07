@@ -1,0 +1,2 @@
+__code-examples__css__prevent_bounce_scroll_css__?
+html, body {     height: 100%;     overflow: hidden; }  #main-container {     position: absolute;     top: 0;     bottom: 0;     left: 0;     right: 0;     overflow: auto; } 

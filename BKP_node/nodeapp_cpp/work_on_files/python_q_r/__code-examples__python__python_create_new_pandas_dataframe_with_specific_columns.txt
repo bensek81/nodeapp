@@ -1,0 +1,4 @@
+__code-examples__python__python_create_new_pandas_dataframe_with_specific_columns__?
+# Basic syntax: new_dataframe = old_dataframe.filter(['Columns','you','want'], axis=1)
+new = old[['A', 'C', 'D']].copy()
+new = pd.DataFrame([old.A, old.B, old.C]).transpose()

@@ -1,0 +1,7 @@
+__code-examples__shell__check_size_of_folder_linux__?
+# show all folder size in the current directory du -h --max-depth=1
+du -h --max-depth=1
+du -sh /home/user/
+du -sh /var
+df -sh .
+#using -h displays the size of a folder in kb,mb and gb for better understanding #and human readable ll -h

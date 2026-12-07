@@ -1,0 +1,2 @@
+__code-examples__cpp__Arrays_hackerrank_solution_in_c%2B%2B__?
+#include &lt;cmath&gt; #include &lt;cstdio&gt; #include &lt;vector&gt; #include &lt;iostream&gt; #include &lt;algorithm&gt; using namespace std;   int main() {     /* Enter your code here. Read input from STDIN. Print output to STDOUT */       int n,i=0;     cin&gt;&gt;n;     int *a = new int[n];     while(cin&gt;&gt;a[i++]);     while(cout&lt;&lt;a[--n]&lt;&lt;' '&amp;&amp; n);     delete[] a;      return 0; } 

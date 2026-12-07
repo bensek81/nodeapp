@@ -1,0 +1,2 @@
+__code-examples__php__php_check_name__?
+//You should use a regex filter with preg_match who returns 1 or 0  // this filter works for most of cases  /* use this regex */ preg_match(&quot;/^[a-z ,.'-]+$/i&quot;, your_string);

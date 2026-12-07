@@ -1,0 +1,7 @@
+__code-examples__javascript__set_checkbox_checked_jquery__?
+//jQuery 1.6+ use $('.checkbox').prop('checked', true); //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);
+$('.myCheckbox').prop('checked', true); $('.myCheckbox').prop('checked', false);
+//jQuery 1.6+ use $('.checkbox').prop('checked', true);  //false for uncheck //jQuery 1.5.x and below use $('.checkbox').attr('checked', true);  //false for uncheck
+//jQuery 1.6+ use:  $('.checkboxClass').prop('checked', true);  //jQuery 1.5.x and below use:  $('.checkboxClass').attr('checked', true);
+$(&quot;#checkboxid&quot;).prop('checked', true);  // Checks the box $(&quot;#checkboxid&quot;).prop('checked', false); // Unchecks the box 
+$(&quot;#checkboxid&quot;).attr('checked', true); 

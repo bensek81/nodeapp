@@ -1,0 +1,2 @@
+__code-examples__javascript__Error%3A_Expected_%22payload%22_to_be_a_plain_object._at_validate__?
+const token = jwt.sign(user.toJSON(), config.secret, {   expiresIn: 604800 // 1 week }); 

@@ -1,0 +1,2 @@
+__code-examples__shell__fsl_scale__?
+#!/bin/sh  if [ $# -lt 1 ] ; then   echo &quot;Usage: $0 &lt;filename&gt;&quot; ;   exit 1 ; fi  img=$(remove_ext ${1})  min=$(fslstats ${img} -R | awk '{ print $1 }') max=$(fslstats ${img} -R | awk '{ print $2 }')  scaling=$(echo &quot;scale=5; 255.0 / ( $max - $min )&quot; | bc)  fslmaths ${img} -sub ${min} -mul ${scaling} ${img}_scaled  # If you want all the values to be integers, then change  # the odt (output datatype): fslmaths ${img}_scaled ${img}_int_scaled -odt int

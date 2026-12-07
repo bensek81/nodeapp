@@ -1,0 +1,7 @@
+__code-examples__shell__kill_process_cmd__?
+taskkill /f /im notepad.exe /t taskkill /f /im chrome.exe /t
+## check and kill used &quot;ports&quot; netstat -ano | findstr :8080 taskkill /PID &lt;yourid&gt; /F
+netstat -ano | findstr :3000 taskkill /PID &quot;123&quot; /F 
+// Kill process by exe name taskkill /IM &quot;ProcessName.exe&quot; /F
+taskkill /PID 1234
+taskkill /F /PID pid_number

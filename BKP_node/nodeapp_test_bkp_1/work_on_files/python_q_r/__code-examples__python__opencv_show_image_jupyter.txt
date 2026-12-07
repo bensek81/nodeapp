@@ -1,0 +1,3 @@
+__code-examples__python__opencv_show_image_jupyter__?
+# matplotlib interprets images in RGB format, but OpenCV uses BGR format  # so to convert the image so that it's properly loaded, convert it before loading  img = cv2.imread('filename.ext')		# this is read in BGR format rgb_img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)		# this converts it into RGB  plt.imshow(rgb_img) plt.show() 
+# linkedin.com/in/barisx from matplotlib import pyplot as plt import cv2  img = cv2.imread('/Users/barisx/test.jpg') gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)  plt.imshow(gray) plt.title('my picture') plt.show()

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_pyautogui_faster__?
+&quot;&quot;&quot; Set pyautgui.PAUSE to a small number. Default is 0.1 secs between actions. Here is example code: &quot;&quot;&quot;  import pyautogui pyautgui.PAUSE = 0.01  # can be a float or an integer  # Now this can increase the speed of your spambot/autoclicker/whatever!

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_change_single_character_of_a_string_in_java__?
+//short answer: you cannot individually change any specific character //of a String in java. You can however do this:  String s1 = &quot;This is a String&quot;; String s2 = s1.substring(0, 8) + &quot;o&quot; + s1.substring(9); System.out.println(s2); //Prints &quot;This is o String&quot;, replaced the 8th character with an o

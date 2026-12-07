@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_is_string_a_number__?
+bool isStringNumber(string str){ for(int i=0;i&lt;str.length();i++){ if(str[i]&lt;'0'||str[i]&gt;'9'){ return false; } } return true;  } //Beleive in Allah! //just my slogan

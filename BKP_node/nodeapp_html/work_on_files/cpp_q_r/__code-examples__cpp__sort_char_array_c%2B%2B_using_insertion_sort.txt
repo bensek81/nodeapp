@@ -1,0 +1,2 @@
+__code-examples__cpp__sort_char_array_c%2B%2B_using_insertion_sort__?
+	// Sort in ascending order 	int j;     char k;     for (int i = 1; i &lt; length; i++)     {         k = arr[i];         j = i - 1;         while (j &gt;= 0 &amp;&amp; arr[j] &gt; k)         {             arr[j + 1] = arr[j];             j--;         }         arr[j + 1] = k;     }     std::cout &lt;&lt; arr &lt;&lt; &quot;\n&quot;;

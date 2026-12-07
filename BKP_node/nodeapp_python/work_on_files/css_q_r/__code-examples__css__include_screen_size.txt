@@ -1,0 +1,2 @@
+__code-examples__css__include_screen_size__?
+Min: @media (min-width: @screen-sm-min) // &gt;= 768px (small tablet) @media (min-width: @screen-md-min) // &gt;= 992px (medium laptop) @media (min-width: @screen-lg-min) // &gt;= 1200px (large desktop) Max: @media (max-width: @screen-xs-max) { // &lt; 768px (xsmall phone) @media (max-width: @screen-sm-max) { // &lt; 992px (small tablet) @media (max-width: @screen-md-max) { // &lt; 1200px (medium laptop)

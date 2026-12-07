@@ -1,0 +1,3 @@
+__code-examples__css__how_to_have_a_background_image_with_a_color_overlay__?
+/* Working method */ .tinted-image {   background:      /* top, transparent red, faked with gradient */      linear-gradient(       rgba(255, 0, 0, 0.45),        rgba(255, 0, 0, 0.45)     ),     /* bottom, image */     url(image.jpg); }
+footer#site-footer{     position:relative; }  footer#site-footer:before {     /* use before property (pseudo-element)  */     position: absolute;     content: '';     top: 0;     left: 0;     width: 100%;     height: 100%;     background: rgba(0,0,0,0.3); }

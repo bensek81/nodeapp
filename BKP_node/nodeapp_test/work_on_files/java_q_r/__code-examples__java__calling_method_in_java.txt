@@ -1,0 +1,5 @@
+__code-examples__java__calling_method_in_java__?
+public class MyClass { &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;void myMethod() { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&quot;You have called me! My name is: myMethod!&quot;); &nbsp;&nbsp;&nbsp;&nbsp;} &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String[] args) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;new MyClass().myMethod(); &nbsp;&nbsp;&nbsp;&nbsp;} } 
+public class methods{   public static void main(String[] args){     printSum(5, 15); // Print 20   }   public static void printSum(int a, int b){     System.out.println(a + b);   }   // Our method should be outside the main methods bounds   // Call your function inside the main method. }
+public class MyClass {       static void myMethod() {         System.out.println(&quot;You have called me! My name is: myMethod!&quot;);     }       public static void main(String[] args) {         myMethod();     } }
+public class MyClass {   static int myMethod(int x) {     return 5 + x;   }    public static void main(String[] args) {     System.out.println(myMethod(3));   } } // Returns 8

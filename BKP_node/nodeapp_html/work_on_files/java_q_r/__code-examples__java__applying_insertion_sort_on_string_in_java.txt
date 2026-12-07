@@ -1,0 +1,2 @@
+__code-examples__java__applying_insertion_sort_on_string_in_java__?
+public static void insertion(String[] ans){			//Main Methord 		for (int i = 0; i &lt; ans.length-1; i++) {             for (int j = i + 1; j &gt; 0; j--) {                 if (ans[j].compareTo(ans[j - 1]) &lt; 0) {                     String temp = ans[j];                     ans[j] = ans[j - 1];                     ans[j - 1] = temp;                 }             }         }   } public static void main(String[] args){		//driver code   	String[] ans = {&quot;xa&quot;,&quot;ax&quot;}; 	insertion(ans); }

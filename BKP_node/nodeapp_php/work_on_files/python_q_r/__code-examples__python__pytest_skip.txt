@@ -1,0 +1,2 @@
+__code-examples__python__pytest_skip__?
+import pytest @pytest.mark.skip def test_greater_equal():    num = 100    assert num &gt;= 100

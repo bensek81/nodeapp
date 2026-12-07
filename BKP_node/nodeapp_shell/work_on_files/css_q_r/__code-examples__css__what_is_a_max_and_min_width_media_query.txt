@@ -1,0 +1,5 @@
+__code-examples__css__what_is_a_max_and_min_width_media_query__?
+/* Max-width */ @media only screen and (max-width: 600px)  {...}  /* Min-width */ @media only screen and (min-width: 600px)  {...}  /* Combining media query expressions */ @media only screen and (max-width: 600px) and (min-width: 400px)  {...}
+@media (max-width: 989px) and (min-width: 768px) {}
+@media (max-width: 991px){     .mobile{         display: block;     } }
+/* What this query really means, is If [device width] is less than or equal to 600px, then do */ @media only screen and (max-width: 600px)  {...}  /* What this query really means, is If [device width] is greater than or equal to 600px, then do */ @media only screen and (min-width: 600px) {...}

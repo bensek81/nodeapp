@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__add_7_days_in_date_using_jquery__?
+var date = new Date(); 
+date. setDate(date. getDate() + 7); 
+console. log(date);

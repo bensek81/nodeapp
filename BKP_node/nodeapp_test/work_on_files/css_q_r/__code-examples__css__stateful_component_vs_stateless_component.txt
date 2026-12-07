@@ -1,0 +1,2 @@
+__code-examples__css__stateful_component_vs_stateless_component__?
+class Parent extends Component {   constructor() {     super()     this.state = {       books: [],       favoriteAuthors: []     }   }   render() {     return (       &lt;div&gt;         &lt;Books books={this.state.books} /&gt;         &lt;FavoriteAuthors favoriteAuthors={this.state.favoriteAuthors} /&gt;       &lt;/div&gt;     )   } }

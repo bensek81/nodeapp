@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_cmd_program_run_in_background__?
+#include &lt;windows.h&gt;   #include &lt;iostream&gt;      using namespace std;   int main () {        cout&lt;&lt;&quot;Some  information is displayed.. \n\n&quot;;     Sleep(5000);      cout&lt;&lt;&quot;wait.. the console is going to hide and run in background.. \n&quot;;     Sleep(5000);      ShowWindow(FindWindowA(&quot;ConsoleWindowClass&quot;, NULL), false);      while(true) {                  // Do your hidden stuff in here     }    return 0; } 
+HWND window; AllocConsole(); window = FindWindowA(&quot;ConsoleWindowClass&quot;, NULL); ShowWindow(window,0);

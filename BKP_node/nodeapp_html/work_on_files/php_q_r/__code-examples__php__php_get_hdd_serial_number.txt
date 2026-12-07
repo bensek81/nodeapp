@@ -1,0 +1,2 @@
+__code-examples__php__php_get_hdd_serial_number__?
+$serial =  shell_exec('wmic DISKDRIVE GET SerialNumber 2&gt;&amp;1');  echo  $serial;

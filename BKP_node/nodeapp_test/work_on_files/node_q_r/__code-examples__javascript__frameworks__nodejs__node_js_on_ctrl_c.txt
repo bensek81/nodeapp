@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__node_js_on_ctrl_c__?
+process.on('SIGINT', function() {
+    console.log("Caught interrupt signal");
+
+    if (i_should_exit)
+        process.exit();
+});

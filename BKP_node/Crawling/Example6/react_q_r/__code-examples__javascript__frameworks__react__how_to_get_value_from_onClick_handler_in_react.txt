@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__how_to_get_value_from_onClick_handler_in_react__?
+// Render a block of three buttons
+[1, 2, 3].map(buttonId => (
+  // Pass a parameter in 'value' attribute
+  <button
+    key={buttonId}
+    value={buttonId}
+    onClick={this.handleButtonClicked}
+  >
+    button {buttonId}
+  </button>
+));
+...
+handleButtonClicked = ev => {
+  this.setState({
+    // Retrieve a passed parameter 'value' attribute
+    message: `Button ${ev.currentTarget.value} clicked`
+  });
+};

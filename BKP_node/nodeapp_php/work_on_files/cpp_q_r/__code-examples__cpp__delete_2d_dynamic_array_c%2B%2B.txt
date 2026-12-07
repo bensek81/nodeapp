@@ -1,0 +1,2 @@
+__code-examples__cpp__delete_2d_dynamic_array_c%2B%2B__?
+for (int i = 0; i &lt; numRows; i++) {     delete [] world[i]; //    world[i] = 0;  // &lt;- don't have to do this } delete [] world;  // &lt;- because they won't exist anymore after this world = 0;

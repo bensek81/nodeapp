@@ -1,0 +1,3 @@
+__code-examples__php__php_convert_unix_time_to_date__?
+&lt;?php $timestamp=1333699439; echo gmdate(&quot;Y-m-d\TH:i:s\Z&quot;, $timestamp); ?&gt;
+$currentTime = DateTime::createFromFormat( 'U', $timestamp ); 

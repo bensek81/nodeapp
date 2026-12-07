@@ -1,0 +1,2 @@
+__code-examples__php__php_current_datettime_us_time_zone__?
+&lt;?php $date = new DateTime(&quot;now&quot;, new DateTimeZone('America/New_York') ); echo $date-&gt;format('Y-m-d H:i:s');

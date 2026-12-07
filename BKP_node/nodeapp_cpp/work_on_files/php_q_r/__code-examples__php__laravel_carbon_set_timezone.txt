@@ -1,0 +1,4 @@
+__code-examples__php__laravel_carbon_set_timezone__?
+Carbon::now('UTC')  //or  now('UTC') 
+in the AppServiceProvider.php you can add the php functionality to alter the timestamp for the whole project  public function boot() {     Schema::defaultStringLength(191);     date_default_timezone_set('Asia/Aden'); }
+Carbon::now('UTC') 

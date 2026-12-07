@@ -1,0 +1,2 @@
+__code-examples__python__check_if_number_is_power_of_2_python__?
+def is_power_of_two(number : int) -&gt; bool:     while number != 1:         if number % 2:             return False         number /= 2     return True

@@ -1,0 +1,7 @@
+__code-examples__cpp__using_namespace_std_in_c%2B%2B__?
+#include &lt;iostream&gt;  using namespace std;  int main() {     cout &lt;&lt; &quot;Hello World&quot;;     system(&quot;pause&quot;);     return 0;      }
+A namespace is a declarative region that provides a scope to the    identifiers (the names of types, functions, variables, etc) inside    it. Namespaces are used to organize code into logical groups and to   prevent name collisions that can occur especially when your code base   includes multiple libraries
+Namespaces avoids name collisions bacause of large libraray in c++. This feature was not supported in C
+//namespace is a declarative region to provide scope for identifiers #include &lt;bits/stdc++.h&gt;  using namespace std; //including namespace std for cin and cout //my custom namespace for variables and functions namespace abc {   void fun()   {     cout&lt;&lt;&quot;Hello world&quot;&lt;&lt;endl;   }   int x=10; } using namespace abc; int main() {   cout&lt;&lt;10;   fun();   return 0; }
+#include &lt;iostream&gt; using namespace std; namespace square{ 	int x; 	int y; } int main(){ 	using namespace square; 	x = 10; 	y = 0; 	cout &lt;&lt; x &lt;&lt; y &lt;&lt; endl; }
+Namespace std::cout or cout &lt;&lt;

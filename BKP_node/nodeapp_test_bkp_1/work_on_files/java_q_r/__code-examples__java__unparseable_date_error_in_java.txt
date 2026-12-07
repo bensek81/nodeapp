@@ -1,0 +1,2 @@
+__code-examples__java__unparseable_date_error_in_java__?
+String v_date_str=&quot;Sun Mar 06 11:28:16 IST 2011&quot;;         DateFormat formatter;         formatter = new SimpleDateFormat(&quot;dd-MMM-yyyy&quot;);         Date date_temp=null;         try {             date_temp = (Date) formatter.parse(v_date_str);         } catch (ParseException ex) {             Logger.getLogger(Attendance_Calculation.class.getName()).log(Level.SEVERE, null, ex);         }         System.out.println(&quot;output: &quot;+date_temp);

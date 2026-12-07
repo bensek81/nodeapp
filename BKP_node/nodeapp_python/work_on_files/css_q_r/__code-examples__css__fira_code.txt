@@ -1,0 +1,4 @@
+__code-examples__css__fira_code__?
+To install fira code in windows open powershell in adminsitrator  choco install firacode  to install choco open powershell in adminsitrator  Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+brew tap homebrew/cask-fonts brew cask install font-fira-code
+choco install firacode to install choco  open powershell in adminsitrator setup Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))

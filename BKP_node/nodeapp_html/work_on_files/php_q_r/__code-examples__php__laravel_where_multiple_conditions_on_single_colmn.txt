@@ -1,0 +1,3 @@
+__code-examples__php__laravel_where_multiple_conditions_on_single_colmn__?
+$query-&gt;where([     ['column_1', '=', 'value_1'],     ['column_2', '&lt;&gt;', 'value_2'],     [COLUMN, OPERATOR, VALUE],     ... ])
+//laravel // here, i have used two different where condition on a single column $today = Carbon::today(); $data = Users::where('type',1)         -&gt;where(function($query) use ($today) {             return $query-&gt;whereDate('updated_at','!=', $today)             -&gt;orWhere('updated_at',null);          })          -&gt;get();

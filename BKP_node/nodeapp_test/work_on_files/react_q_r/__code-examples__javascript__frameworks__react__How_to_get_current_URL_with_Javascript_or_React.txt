@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__How_to_get_current_URL_with_Javascript_or_React__?
+const currentURL = window.location.href // returns the absolute URL of a page
+
+const pathname = window.location.pathname //returns the current url minus the domain name

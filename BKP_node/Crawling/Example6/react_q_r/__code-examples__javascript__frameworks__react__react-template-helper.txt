@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react-template-helper__?
+<template name="Dropdown">
+  <div>
+    {{> React component=dropdown options=options value=selected onChange=onChange}}
+  </div>
+</template>

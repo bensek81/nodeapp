@@ -1,0 +1,2 @@
+__code-examples__python__how_to_call_super_class_constructor_in_python_two_classes__?
+from Employee import Employee from Person import Person  class Manager(Person, Employee):      def __init__(self,lname, fname, phone_number, addy, start_date, salary, department, direct_reports):         Employee.__init__(self,start_date,salary)         Person.__init__(self,lname,fname,phone_number, addy)         self.department = department         self.direct_reports = direct_reports

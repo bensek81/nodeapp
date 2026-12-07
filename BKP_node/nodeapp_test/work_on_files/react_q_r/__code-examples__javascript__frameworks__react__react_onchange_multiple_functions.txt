@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__react_onchange_multiple_functions__?
+<a href="#" onClick={() => { func1(); func2();}}>Test Link</a>
+__code-examples__javascript__frameworks__react__react_onchange_multiple_functions__?
+twoCalls = e => {
+  this.functionOne(e)
+  this.functionTwo()
+}
+.
+.
+.
+<FormControl
+    name="searching"
+    placeholder="Searching"
+    onChange={this.twoCalls}
+/>
+or
+<FormControl
+    name="searching"
+    placeholder="Searching"
+    onChange={e => { this.functionOne(e); this.functionTwo() }}
+/>

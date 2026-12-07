@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__invoking_jquery_validator__?
+$(document).ready(function () {
+
+    $('#myform').validate({ // initialize the plugin
+        // rules & options
+    });
+
+    $('#button').click(function() {
+        if ($('#myform').valid()) {
+            alert('form is valid - not submitted');
+        } else {
+            alert('form is not valid');
+        }
+    });
+
+});
+__code-examples__javascript__frameworks__jquery__invoking_jquery_validator__?
+function submitFunction(event){
+	event.preventDefault();
+}
+$("#form_id").submit(submitFunction);

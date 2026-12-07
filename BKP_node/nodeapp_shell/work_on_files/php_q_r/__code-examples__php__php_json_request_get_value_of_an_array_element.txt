@@ -1,0 +1,3 @@
+__code-examples__php__php_json_request_get_value_of_an_array_element__?
+&lt;?php $jsonurl = &quot;https://reqres.in/api/users/2&quot;; $json = file_get_contents($jsonurl); $jsonDecode = json_decode($json, true); echo $jsonDecode['data']['email']; ?&gt;
+&lt;?php $jsonurl = &quot;https://reqres.in/api/users?page=2&quot;; $json = file_get_contents($jsonurl); $jsonDecode = json_decode($json, true); var_dump($jsonDecode['data']); foreach($jsonDecode['data'] as $mydata){     echo $mydata['email'] . &quot;&lt;br&gt;&quot;; } ?&gt;

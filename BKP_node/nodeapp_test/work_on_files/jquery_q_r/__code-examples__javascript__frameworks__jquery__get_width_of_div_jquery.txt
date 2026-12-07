@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$( window ).width()__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$('#element').width();__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$(".example").width("px");__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$("#divId").width();__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$("button").click(function(){
+
+  var txt = "";
+
+  txt += "Width: " + $("#div1").width() + "</br>";
+
+  txt += "Height: " + $("#div1").height();
+
+  $("#div1").html(txt);
+
+}); __code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+// Returns width of HTML document
+$( document ).width();__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$( window ).width()__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$('#element').width();__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$(".example").width("px");__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$("#divId").width();__code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+$("button").click(function(){
+
+  var txt = "";
+
+  txt += "Width: " + $("#div1").width() + "</br>";
+
+  txt += "Height: " + $("#div1").height();
+
+  $("#div1").html(txt);
+
+}); __code-examples__javascript__frameworks__jquery__get_width_of_div_jquery__?
+// Returns width of HTML document
+$( document ).width();

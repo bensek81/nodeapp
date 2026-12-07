@@ -1,0 +1,2 @@
+__code-examples__python__send_notification_python__?
+# Ubuntu import subprocess  def sendmessage(message):     subprocess.Popen(['notify-send', message])   # Windows 10 (python 2 is now depricated!) # pip/3 install win10toast from win10toast import ToastNotifier  def send_notification(title, message):     notifier = ToastNotifier()     notifier.show_toast(title, message)

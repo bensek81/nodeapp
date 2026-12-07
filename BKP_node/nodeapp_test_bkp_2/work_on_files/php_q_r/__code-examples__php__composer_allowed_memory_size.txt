@@ -1,0 +1,4 @@
+__code-examples__php__composer_allowed_memory_size__?
+COMPOSER_MEMORY_LIMIT=-1 composer require owen-it/laravel-auditing
+php -d memory_limit=512M /usr/local/bin/composer update
+export COMPOSER_MEMORY_LIMIT=-1

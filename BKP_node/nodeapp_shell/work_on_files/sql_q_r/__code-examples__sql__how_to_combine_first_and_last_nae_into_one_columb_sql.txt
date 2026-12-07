@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_combine_first_and_last_nae_into_one_columb_sql__?
+select CONCAT(FirstName , ' ' , MiddleName , ' ' , Lastname) as Name from    TableName

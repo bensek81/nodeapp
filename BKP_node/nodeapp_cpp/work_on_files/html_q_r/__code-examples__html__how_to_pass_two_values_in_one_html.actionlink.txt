@@ -1,0 +1,2 @@
+__code-examples__html__how_to_pass_two_values_in_one_html.actionlink__?
+Html.ActionLink(     &quot;Display_Name&quot;,      &quot;Action_Name&quot;,      new { name = item.firstvalue, year = item.secondvalue }    ) 

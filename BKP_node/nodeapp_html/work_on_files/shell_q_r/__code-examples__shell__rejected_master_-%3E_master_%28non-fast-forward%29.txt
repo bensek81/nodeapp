@@ -1,0 +1,3 @@
+__code-examples__shell__rejected_master_-%3E_master_%28non-fast-forward%29__?
+# if you updated your files on github.com so may be thats its asking first pull # request then your push the request. # so Very simple first: # not use -f  git pull origin master # then git push origin master
+git push -f origin master !!This is never a recommended use of git. This will overwrite changes on the remote. Only do this if you know 100% that your local changes should be pushed to the remote master.

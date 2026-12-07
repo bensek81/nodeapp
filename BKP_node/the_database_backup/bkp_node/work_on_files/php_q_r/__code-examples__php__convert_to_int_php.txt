@@ -1,0 +1,7 @@
+__code-examples__php__convert_to_int_php__?
+intval($string);
+s = &quot;123&quot;; echo intval(s); // 123  s = &quot;hello&quot;; echo intval(s);	//0
+phpCopy&lt;?php   $variable = &quot;abc&quot;; $integer = (int)$variable; echo &quot;The variable has converted to a number and its value is $integer.&quot;;   ?&gt; 
+$num = &quot;3.14&quot;;  $int = (int)$num;//string to int $float = (float)$num;//string to float
+$num = &quot;3.14&quot;; $int = (int)$num;
+$myintvariable = intval($myvariable);

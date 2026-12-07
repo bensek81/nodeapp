@@ -1,0 +1,3 @@
+__code-examples__python__python_tabulate_float_format__?
+print tabulate([[&quot;pi&quot;,3.141593],[&quot;e&quot;,2.718282]], floatfmt=&quot;.2f&quot;) # --  ---- # pi  3.14 # e   2.71 # --  ----
+&gt;&gt;&gt; x = 13.949999999999999999 &gt;&gt;&gt; x 13.95 &gt;&gt;&gt; g = float(&quot;{:.2f}&quot;.format(x)) &gt;&gt;&gt; g 13.95 &gt;&gt;&gt; x == g True &gt;&gt;&gt; h = round(x, 2) &gt;&gt;&gt; h 13.95 &gt;&gt;&gt; x == h True

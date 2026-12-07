@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_drop_rules__?
+BEGIN     DBMS_RULE_ADM.DROP_RULE('rule_name', TRUE); END;

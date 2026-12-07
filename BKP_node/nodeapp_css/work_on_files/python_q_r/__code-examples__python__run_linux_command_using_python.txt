@@ -1,0 +1,4 @@
+__code-examples__python__run_linux_command_using_python__?
+import subprocess subprocess.call(&quot;command1&quot;) subprocess.call([&quot;command1&quot;, &quot;arg1&quot;, &quot;arg2&quot;])
+import os cmd = 'your command here' os.system(cmd) 
+import os os.system(&quot;command..&quot;)

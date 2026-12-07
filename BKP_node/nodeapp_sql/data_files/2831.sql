@@ -1,0 +1,21 @@
+2831
+
+Tue Oct 12 2021 10:58:23 GMT+0100 (GMT+01:00)
+
+ oracle list constraints
+
+SELECT
+  *
+FROM
+  ALL_CONSTRAINTS c,
+  ALL_CONS_COLUMNS cols
+WHERE
+  c.CONSTRAINT_TYPE = 'P'
+  AND c.CONSTRAINT_NAME = COLS.CONSTRAINT_NAME
+  AND c.OWNER = COLS.OWNER
+  AND c.OWNER = 'schema_name'
+  AND cols.TABLE_NAME = 'table_name'
+ORDER BY
+  cols.TABLE_NAME,
+  COLS.POSITION;
+

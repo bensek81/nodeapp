@@ -1,0 +1,2 @@
+__code-examples__java__android_retrofit_get_%40query__?
+interface WeatherService {     @GET(&quot;data/2.5/weather?&quot;)     fun getCurrentWeatherData(@Query(&quot;lat&quot;) lat: String, @Query(&quot;lon&quot;) lon: String, @Query(&quot;APPID&quot;) app_id: String): Call&lt;WeatherResponse&gt; }

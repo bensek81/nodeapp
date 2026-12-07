@@ -1,0 +1,7 @@
+__code-examples__cpp__for_c%2B%2B__?
+//'i' can be any number //Can be any comparison operater  //can be any number compared //can be any mathmatic operater  for (int i = 0; i&lt;100; i++){ //Do thing }  //more info on operaters //https://www.w3schools.com/cpp/cpp_operators.asp
+for(int i=0; i&lt;=limit; i++) { 	//statement }
+ for (int i=0; i&lt;10; ++i);  
+#include &lt;iostream&gt; #include &lt;stdlib.h&gt;  /*==================================== *           eXcript.com *          fb.com/eXcript * ====================================*/  using namespace std;  int main() {     for(int i = 0; i &lt;= 10; i++){         cout &lt;&lt; &quot;O valor de i eh igual: &quot; &lt;&lt; i &lt;&lt; endl;     }      system(&quot;pause&quot;);     return 0; } 
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std; &nbsp; int main() &nbsp;{ &nbsp;&nbsp;cout&lt;&lt;&quot;Printing 2's multiples less than 20&quot;&lt;&lt;endl; &nbsp;&nbsp;for(int i =2;i&lt;=20;i +=2) &nbsp;&nbsp;&nbsp;{cout&lt;&lt;&quot;i = &quot;&lt;&lt;i&lt;&lt;&quot;\t&quot;; &nbsp;&nbsp;&nbsp;} &nbsp;} 
+for (int i = 0; i &lt; 7; i++) { 	cout &lt;&lt; i &lt;&lt; endl; }

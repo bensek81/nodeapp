@@ -1,0 +1,2 @@
+__code-examples__php__php_file_get_content_replacing_%26_with_%26amp%3B__?
+$myUrl = 'https://www.myurl.com?'; $myArray = [     'foo' =&gt; 'fooString',     'bar' =&gt; 'barString' ]; $myUrl .= http_build_query($myArray,'','&amp;'); // https://www.myurl.com?foo=fooString&amp;bar=barString $myData = file_get_contents($myUrl);

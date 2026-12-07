@@ -1,0 +1,7 @@
+__code-examples__sql__drop_table_if_exists__?
+DROP TABLE IF EXISTS dbo.Customers 
+DROP TABLE IF EXISTS dbo.Scores
+IF OBJECT_ID('dbo.Scores', 'U') IS NOT NULL DROP TABLE dbo.Scores; 
+IF OBJECT_ID('dbo.Scores', 'U') IS NOT NULL    DROP TABLE dbo.Scores;  
+-- Classic table IF OBJECT_ID('my_schema.my_table', 'U') IS NOT NULL DROP TABLE my_schema.my_table;  -- Temporary table IF OBJECT_ID('tempdb.my_schema.#my_table') IS NOT NULL DROP TABLE #my_table; 
+IF EXISTS(SELECT *           FROM   dbo.Scores)   DROP TABLE dbo.Scores 

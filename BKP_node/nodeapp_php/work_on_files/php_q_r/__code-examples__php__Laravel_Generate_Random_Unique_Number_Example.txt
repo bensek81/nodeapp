@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_Generate_Random_Unique_Number_Example__?
+&lt;?php    namespace App\Http\Controllers;    class TestController extends Controller {     /**      * Write code on Method      *      * @return response()      */     public function index()     {         $randomNumber = random_int(1000, 9999);            dd($randomNumber);     } }

@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__how_to_solve_%22Unexpected_use_of_comma_operator__no-sequences%22_error_in_react__?
+return a <div> tag to the rendered component
+put your other components inside the <div> tag.E.g;
+
+const App=()=>{
+    return(
+        <div>
+<Header/>,
+<Body/>
+        </div>
+    );
+}
+
+ReactDom.render(<App/>,document.getElementByid("root));

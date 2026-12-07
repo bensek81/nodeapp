@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_onclick_event_listener__?
+document.getElementById(&quot;myBtn&quot;).addEventListener(&quot;click&quot;, function() {   alert(&quot;Hello World!&quot;); });
+const element = document.querySelector(&quot;.class__name&quot;);  element.addEventListener(&quot;click&quot;, () =&gt; { 	console.log(&quot;clicked element&quot;); });
+element.addEventListener(&quot;click&quot;, function(){     element.innerText = &quot;something&quot;;  }); 

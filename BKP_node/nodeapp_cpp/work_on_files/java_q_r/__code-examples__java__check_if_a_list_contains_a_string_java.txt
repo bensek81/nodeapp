@@ -1,0 +1,2 @@
+__code-examples__java__check_if_a_list_contains_a_string_java__?
+String search = &quot;A&quot;; for(String str: myList) {     if(str.trim().contains(search))        return true; } return false;

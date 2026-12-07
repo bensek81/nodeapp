@@ -1,0 +1,2 @@
+__code-examples__java__how_to_create_date_class_in_java__?
+// This creates a new Date instance with current system time. Internally It uses System.currentTimeMillis() Date date = new Date(); // This creates a new Date instance with time that you specify in milliseconds since the epoch time Date date = new Date(1672556400000L); // This time is Jan 1 2023 in GMT

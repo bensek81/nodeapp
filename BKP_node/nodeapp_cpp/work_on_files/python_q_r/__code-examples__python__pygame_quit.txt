@@ -1,0 +1,4 @@
+__code-examples__python__pygame_quit__?
+running = True while running:   for event in pygame.event.get():     if event.type == pygame.QUIT:       running = False     if running == False:       pygame.quit()
+for event in pygame.event.get():   if event.type == pygame.QUIT:     pygame.quit()
+running = Truewhile running:  for event in pygame.event.get():    if event.type == pygame.QUIT:      running = False

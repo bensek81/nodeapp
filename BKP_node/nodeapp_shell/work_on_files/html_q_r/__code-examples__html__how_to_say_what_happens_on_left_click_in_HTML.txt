@@ -1,0 +1,2 @@
+__code-examples__html__how_to_say_what_happens_on_left_click_in_HTML__?
+&lt;button id=&quot;button&quot;&gt;Alt+Shift+Click on me!&lt;/button&gt;  &lt;script&gt;   button.onclick = function(event) {     if (event.altKey &amp;&amp; event.shiftKey) {       alert('Hooray!');     }   }; &lt;/script&gt;

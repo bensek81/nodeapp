@@ -1,0 +1,4 @@
+__code-examples__shell__bash_string_contains__?
+string='Haystack';  if [[ $string =~ &quot;Needle&quot; ]] then    echo &quot;It's there!&quot; fi
+#!/bin/bash  STR='GNU/Linux is an operating system' SUB='Linux' if [[ &quot;$STR&quot; == *&quot;$SUB&quot;* ]]; then   echo &quot;It's there.&quot; fi 
+#!/bin/bash  STR='GNU/Linux is an operating system' SUB='Linux'  if [[ &quot;$STR&quot; =~ .*&quot;$SUB&quot;.* ]]; then   echo &quot;It's there.&quot; fi 

@@ -1,0 +1,3 @@
+__code-examples__php__wp_cli_command_activate_plugin__?
+# Activate plugin $ wp plugin activate hello Plugin 'hello' activated. Success: Activated 1 of 1 plugins.  # Activate plugin in entire multisite network $ wp plugin activate hello --network Plugin 'hello' network activated. Success: Network activated 1 of 1 plugins.
+// --activate is optional wp plugin install &lt;PLUGIN-SLUG&gt; --activate

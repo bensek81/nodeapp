@@ -1,0 +1,2 @@
+__code-examples__php__get_data_from_select_option_php__?
+// Page containing a form: &lt;form action=&quot;myaction.php&quot; method=&quot;post&quot;&gt;  &lt;select name=&quot;fruit&quot;&gt;     &lt;option value=&quot;Apple&quot;&gt;Apple&lt;/option&gt;     &lt;option value=&quot;Banana&quot;&gt;Banana&lt;/option&gt;  &lt;/select&gt;    &lt;input type=&quot;submit&quot; value=&quot;Submit&quot;&gt; &lt;/form&gt;  // myaction.php Hello &lt;?php echo htmlspecialchars($_POST['fruit']); ?&gt;

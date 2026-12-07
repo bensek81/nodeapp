@@ -1,0 +1,2 @@
+__code-examples__sql__ascending_order_and_where_in_sql__?
+SELECT * FROM table_name ORDER BY col1 ASC;				-- ASCending is default SELECT * FROM table_name ORDER BY col1 DESC;			-- DESCending SELECT * FROM table_name ORDER BY col1 DESC, col2;	 	-- col1 DESC then col2 ASC

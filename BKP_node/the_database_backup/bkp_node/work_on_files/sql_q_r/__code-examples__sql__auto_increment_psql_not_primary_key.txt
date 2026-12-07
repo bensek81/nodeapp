@@ -1,0 +1,2 @@
+__code-examples__sql__auto_increment_psql_not_primary_key__?
+CREATE SEQUENCE cateogry_id_seq; ALTER TABLE category ALTER COLUMN category_id SET DEFAULT nextval('cateogry_id_seq'); 

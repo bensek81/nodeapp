@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__jquery__check_upload_img_extension_jquery__?
+<input type="file" id="image" accept="image/*" onChange="validate(this.value)"/>
+
+function validate(file) {
+    var ext = file.split(".");
+    ext = ext[ext.length-1].toLowerCase();      
+    var arrayExtensions = ["jpg" , "jpeg", "png", "bmp", "gif"];
+
+    if (arrayExtensions.lastIndexOf(ext) == -1) {
+        alert("Wrong extension type.");
+        $("#image").val("");
+    }
+}

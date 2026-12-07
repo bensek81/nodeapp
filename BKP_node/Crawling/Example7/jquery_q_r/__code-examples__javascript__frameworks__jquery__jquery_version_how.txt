@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__jquery_version_how__?
+if (typeof jQuery != 'undefined') {  
+    // jQuery is loaded => print the version
+    alert(jQuery.fn.jquery);
+}

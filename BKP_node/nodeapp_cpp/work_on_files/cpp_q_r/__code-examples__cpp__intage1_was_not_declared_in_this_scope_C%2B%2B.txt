@@ -1,0 +1,2 @@
+__code-examples__cpp__intage1_was_not_declared_in_this_scope_C%2B%2B__?
+#include &lt;iostream&gt; using namespace std; int main () { 	intage1,intage2; 	intage1 = 18; 	intage2 = 15; 	int TotalAge; 	int AverageAge; 	cout &lt;&lt; &quot;Please enter the sge of student 1:&quot;; 	cin &gt;&gt; age1; 	cout &lt;&lt; &quot;Please enter the age of student 2:&quot;; 	cin &gt;&gt; age2; 	Totalage = age1 + age2; 	AverageAge = Totalage / 2; 	cout &lt;&lt; &quot;The averageage of the class:&quot;; 	&lt;&lt; AverageAge; } 

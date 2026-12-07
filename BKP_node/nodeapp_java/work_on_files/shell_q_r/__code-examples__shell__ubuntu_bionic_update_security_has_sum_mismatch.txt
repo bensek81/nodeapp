@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_bionic_update_security_has_sum_mismatch__?
+sudo rm -rf /var/lib/apt/lists/partial sudo apt-get update -o Acquire::CompressionTypes::Order::=gz

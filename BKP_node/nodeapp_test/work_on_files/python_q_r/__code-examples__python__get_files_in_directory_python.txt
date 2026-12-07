@@ -1,0 +1,7 @@
+__code-examples__python__get_files_in_directory_python__?
+import os  dir_path = os.path.dirname(os.path.realpath(__file__))
+from shutil import copyfile copyfile(src, dst)
+import os files_and_directories = os.listdir(&quot;path/to/directory&quot;)
+import os print(os.listdir('/path/to/folder/to/list'))
+from os import listdir from os.path import isfile, join onlyfiles = [f for f in listdir(mypath) if isfile(join(mypath, f))]
+from os import listdir from os.path import isfile, join onlyfiles = [f for f in listdir(mypath) if isfile(join(mypath, f))] 

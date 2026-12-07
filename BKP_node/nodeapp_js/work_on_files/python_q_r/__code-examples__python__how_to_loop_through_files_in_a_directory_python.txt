@@ -1,0 +1,5 @@
+__code-examples__python__how_to_loop_through_files_in_a_directory_python__?
+import os directory = 'the/directory/you/want/to/use'  for filename in os.listdir(directory):     if filename.endswith(&quot;.txt&quot;):       #do smth       continue     else:     continue
+import os  for filename in os.listdir(directory):     if filename.endswith(&quot;.asm&quot;) or filename.endswith(&quot;.py&quot;):           # print(os.path.join(directory, filename))         continue     else:         continue
+import os  for filename in os.listdir(directory):     if filename.endswith(&quot;.asm&quot;) or filename.endswith(&quot;.py&quot;):           # print(os.path.join(directory, filename))         continue     else:         continue 
+basepath = &quot;pathtodir/DataFiles/&quot; for filename in os.listdir(basepath):     if filename.endswith(&quot;.log&quot;):          print(os.path.join(&quot;./DataFiles&quot;, filename))          with open(basepath + filename) as openfile:                 for line in openfile:             ........

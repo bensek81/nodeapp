@@ -1,0 +1,7 @@
+__code-examples__shell__install_mongo_ubuntu_20.04__?
+sudo systemctl restart mongod
+sudo systemctl enable mongod
+sudo systemctl status mongod
+sudo systemctl start mongod
+sudo systemctl stop mongod
+mongo

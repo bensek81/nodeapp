@@ -1,0 +1,2 @@
+__code-examples__css__rotate_icon_on_click_css__?
+/*it would be easier to do this with CSS transitions:*/  /* CSS */ .rotate{     -moz-transition: all 2s linear;     -webkit-transition: all 2s linear;     transition: all 2s linear; }  .rotate.down{     -ms-transform: rotate(180deg);     -moz-transform: rotate(180deg);     -webkit-transform: rotate(180deg);     transform: rotate(180deg); }  /*jQuery*/  $(&quot;.rotate&quot;).click(function(){     $(this).toggleClass(&quot;down&quot;);  });

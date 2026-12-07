@@ -1,0 +1,3 @@
+__code-examples__php__unshift_in_php__?
+ &lt;?php 	$a=array(&quot;a&quot;=&gt;&quot;red&quot;,&quot;b&quot;=&gt;&quot;green&quot;); 	array_unshift($a,&quot;blue&quot;); 	print_r($a); // result : Array ( [0] =&gt; blue [a] =&gt; red [b] =&gt; green )  ?&gt; 
+ &lt;?php   $a=array(&quot;a&quot;=&gt;&quot;red&quot;,&quot;b&quot;=&gt;&quot;green&quot;); array_unshift($a,&quot;blue&quot;); print_r($a);  ?&gt;  

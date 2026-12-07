@@ -1,0 +1,2 @@
+__code-examples__php__yii_app_db_createcommand_join_yii1__?
+$user = Yii::app()-&gt;db-&gt;createCommand()     -&gt;select('id, username, profile')     -&gt;from('tbl_user u')     -&gt;join('tbl_profile p', 'u.id=p.user_id')     -&gt;where('id=:id', array(':id'=&gt;$id))     -&gt;queryRow();

@@ -1,0 +1,4 @@
+__code-examples__python__pygame_draw_circle__?
+window = pygame.display.set_mode(300, 300) colour = (0,0,255) #green circle_x_&amp;_y = (150, 50) circle_radius = 12 border_width = 0 #0 = filled circle  pygame.draw.circle(window, colour, circle_x_&amp;_y, circle_radius, border_width)
+pygame.draw.line(surface, color, start_pos, end_pos, width)
+circle(surface, color, center, radius)

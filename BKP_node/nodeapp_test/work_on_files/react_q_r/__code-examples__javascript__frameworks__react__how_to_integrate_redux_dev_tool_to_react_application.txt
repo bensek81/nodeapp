@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_integrate_redux_dev_tool_to_react_application__?
+ const store = createStore(
+   reducer, /* preloadedState, */
++  window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__()
+ );__code-examples__javascript__frameworks__react__how_to_integrate_redux_dev_tool_to_react_application__?
+  import { createStore, applyMiddleware, compose } from 'redux';
+
+ const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
+ const store = createStore(reducer, /* preloadedState, */ composeEnhancers(
+    applyMiddleware(...middleware)
+  ));

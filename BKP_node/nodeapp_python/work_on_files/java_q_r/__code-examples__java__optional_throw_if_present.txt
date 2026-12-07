@@ -1,0 +1,2 @@
+__code-examples__java__optional_throw_if_present__?
+Optional.of(usuarios.findByEmail(usuario.getEmail())).ifPresent(param -&gt; {       throw new IllegalArgumentException(&quot;Only Strings allowed in path parameters.&quot;)     });

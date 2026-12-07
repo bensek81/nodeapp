@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_generic_pointer__?
+void*  gp;    //generic pointer int*  ip;     //int pointer char*  cp;    //char pointer  gp = ip;      //legal conversion ip = static_cast&lt;int*&gt;(gp); //explicit cast required                             //in C++ but not in C cp = ip;      //illegal conversion *ip = 15;     //legal dereference of pointer to int *ip = *gp;    //illegal generic pointer dereference 

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_current_timestamp__?
+ Carbon::now()-&gt;timestamp
+use Carbon\Carbon; $current_date_time = Carbon::now()-&gt;toDateTimeString(); // Produces something like &quot;2019-03-11 12:25:00&quot; 
+$user = User::find(1); $user-&gt;profile_views_count = 123; $user-&gt;timestamps = false; $user-&gt;save();

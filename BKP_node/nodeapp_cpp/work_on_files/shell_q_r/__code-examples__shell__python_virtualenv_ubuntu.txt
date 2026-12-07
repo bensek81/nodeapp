@@ -1,0 +1,7 @@
+__code-examples__shell__python_virtualenv_ubuntu__?
+$ pip install virtualenv $ pip install virtualenvwrapper  // Append ~/.bashrc export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3 export WORKON_HOME=$HOME/.virtualenvs export VIRTUALENVWRAPPER_VIRTUALENV=/$HOME/.local/bin/virtualenv source ~/.local/bin/virtualenvwrapper.sh
+python3 -m venv name_environment #this creates the virtual environment  source name_environment/bin/activate #this activates the virtual environment  #to install packages first activate the environment then do pip install ...
+sudo apt-get install python3-pip virtualenv djangoProject virtualenv -p /usr/bin/python3.6 djangoProject source djangoProject/bin/activate
+source venv/bin/activate
+source venv/bin/activate 
+source my-project-env/bin/activate

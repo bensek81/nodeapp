@@ -1,0 +1,8 @@
+2623
+
+Tue Oct 12 2021 10:58:01 GMT+0100 (GMT+01:00)
+
+ oracle aleter trigger ora-01031
+
+GRANT ADMINISTER DATABASE TRIGGER TO user_name;
+

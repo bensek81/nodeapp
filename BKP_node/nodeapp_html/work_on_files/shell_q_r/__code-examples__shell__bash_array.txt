@@ -1,0 +1,4 @@
+__code-examples__shell__bash_array__?
+# create an array - just assign first value arrayname[0]='VALUE'  # define an array declare -a arrayname=(element1 element2 element3)  # get array element at index  ${arrayname[2]}  # get all array elements ${arrayname[@]}  # get array length ${#arrayname[@]}
+#to create an array: $ declare -a my_array #set number of items with spaceBar seperation: $ my_array = (item1 item2) #set specific index item: $ my_array[0] = item1
+ss=&quot;abcdefghi&quot; my_array=( `echo $ss | grep -o . ` ) # split word into array  echo ${my_array[2]}  give c  i=0 echo ${my_array[$i]}${my_array[$i+1]}xxx give : abxxx

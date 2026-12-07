@@ -1,0 +1,2 @@
+__code-examples__python__albert_pretrained_example__?
+ from transformers import AlbertTokenizer, AlbertForQuestionAnswering import torch  tokenizer = AlbertTokenizer.from_pretrained('albert-base-v2') model = AlbertForQuestionAnswering.from_pretrained('albert-base-v2') question, text = &quot;Who was Jim Henson?&quot;, &quot;Jim Henson was a nice puppet&quot; input_dict = tokenizer.encode_plus(question, text, return_tensors='pt') start_scores, end_scores = model(**input_dict) 

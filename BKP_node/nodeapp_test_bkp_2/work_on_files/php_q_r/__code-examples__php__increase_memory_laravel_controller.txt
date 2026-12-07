@@ -1,0 +1,3 @@
+__code-examples__php__increase_memory_laravel_controller__?
+ini_set('memory_limit', '64M');
+1. Firstly i find which php.ini is working because i was using multiple xampp,   so using : php --ini 2. after that in that file i updated the memory_limit = -1    

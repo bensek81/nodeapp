@@ -1,0 +1,2 @@
+__code-examples__javascript__mixpanel_api_data_parsing__?
+      const regex = /}}/ig       const commaEndOfObjects = response.data.replace(regex, '}},');       const lastCommaToRemove = commaEndOfObjects.lastIndexOf('}},') + 2       const removeLastComma = commaEndOfObjects.slice(0, lastCommaToRemove) + commaEndOfObjects.slice(lastCommaToRemove +1);       const onlySingleQuotes = removeLastComma.replace(/'/g, '&quot;');       const insideArray = `[${onlySingleQuotes}]`       const result = JSON.parse(insideArray)

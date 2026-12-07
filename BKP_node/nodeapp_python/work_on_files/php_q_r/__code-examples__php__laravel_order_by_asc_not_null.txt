@@ -1,0 +1,2 @@
+__code-examples__php__laravel_order_by_asc_not_null__?
+select id, slug, position from  products order by -position DESC

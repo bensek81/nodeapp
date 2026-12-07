@@ -1,0 +1,6 @@
+__code-examples__css__different_ways_to_center_a_div__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+/* Centering an element without flexbox */ .parent-element {   position: relative; }  .child-element { 	position: absolute;   	left: 50%;   	top: 50%;   	transform: translate(-50%, -50%); }  /* Centering an element using flexbox */ .parent-element { 	display: flex;   	align-items: center;   	justify-content: center; }
+.container {   ...   display: flex;   justify-content: center; }
+&lt;!--  	 Simple CSS CENTER DIV Example  	  	 * See Fiddle in link for PoC * --&gt;  &lt;div class=&quot;parent&quot;&gt;   &lt;div class=&quot;child&quot;&gt;     &lt;p&gt;       Eh Up Me Duck!     &lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;  &lt;style&gt; .parent {   /* Just for aesthetics: see fiddle */   border: 1px solid black;   padding: 2px; }  .child {   border: 1px solid red;   width: 50%;      /* This is where the magic happens */   margin-left: auto;   margin-right: auto;   /**********************************/ }  p {   /* As you do */   text-align: center; } &lt;/style&gt;
+margin:auto

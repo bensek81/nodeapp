@@ -1,0 +1,2 @@
+__code-examples__javascript__disable_server_side_rendering_next.js__?
+import dynamic from 'next/dynamic'  const DynamicComponentWithNoSSR = dynamic(() =&gt; import('../components/List'), {   ssr: false })  export default () =&gt; &lt;DynamicComponentWithNoSSR /&gt;  

@@ -1,0 +1,4 @@
+__code-examples__python__python_save_df_to_csv__?
+df.to_csv(r'/directory/path/file_name.csv', index = False, header = True)
+df.to_csv('out.csv')
+&gt;&gt;&gt; df = pd.DataFrame({'name': ['Raphael', 'Donatello'], ...                    'mask': ['red', 'purple'], ...                    'weapon': ['sai', 'bo staff']}) &gt;&gt;&gt; df.to_csv(index=False) 

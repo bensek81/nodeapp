@@ -1,0 +1,2 @@
+__code-examples__shell__delete_old_files_linux__?
+find /opt/backup -type f -mtime +30 -exec rm -f {} \; 

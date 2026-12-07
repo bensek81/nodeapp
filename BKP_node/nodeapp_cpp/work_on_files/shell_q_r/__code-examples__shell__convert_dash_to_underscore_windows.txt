@@ -1,0 +1,2 @@
+__code-examples__shell__convert_dash_to_underscore_windows__?
+Setlocal enabledelayedexpansion  Set &quot;Pattern=-&quot; Set &quot;Replace=_&quot;  For %%a in (*) Do ( Set &quot;File=%%~a&quot; Ren &quot;%%a&quot; &quot;!File:%Pattern%=%Replace%!&quot; ) 

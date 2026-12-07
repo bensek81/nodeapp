@@ -1,0 +1,2 @@
+__code-examples__shell__using_ffmpeg_on_mac_to_record_screen__?
+ffmpeg -f avfoundation -i &quot;2:0&quot; -vf  &quot;crop=1024:768:400:800&quot; -pix_fmt yuv420p -y -r 10 out.mov 

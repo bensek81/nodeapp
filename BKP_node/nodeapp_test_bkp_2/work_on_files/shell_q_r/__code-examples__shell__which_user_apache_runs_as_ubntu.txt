@@ -1,0 +1,2 @@
+__code-examples__shell__which_user_apache_runs_as_ubntu__?
+ps -ef | egrep '(httpd|apache2|apache)' | grep -v `whoami` | grep -v root | head -n1 | awk '{print $1}'

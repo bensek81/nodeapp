@@ -1,0 +1,3 @@
+__code-examples__sql__oracle_unlock_user__?
+-- Unlock a user ALTER USER my_user ACCOUNT UNLOCK; -- If password is expired  ALTER USER my_user IDENTIFIED BY new_password ACCOUNT UNLOCK;
+ALTER USER &quot;MY_SCHEMA_NAME&quot; ACCOUNT UNLOCK;

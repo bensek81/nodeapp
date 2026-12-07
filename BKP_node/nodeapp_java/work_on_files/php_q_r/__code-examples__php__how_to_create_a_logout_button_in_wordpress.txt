@@ -1,0 +1,3 @@
+__code-examples__php__how_to_create_a_logout_button_in_wordpress__?
+&lt;a href=&quot;&lt;?php echo wp_logout_url( get_permalink() ); ?&gt;&quot; title=&quot;Logout&quot;&gt;Logout&lt;/a&gt; 
+&lt;?php if (is_user_logged_in()) : ?&gt;     &lt;a href=&quot;&lt;?php echo wp_logout_url(get_permalink()); ?&gt;&quot;&gt;Logout&lt;/a&gt; &lt;?php endif;?&gt;

@@ -1,0 +1,4 @@
+__code-examples__php__appending_txt_file_from_php__?
+// LOCK_EX will prevent anyone else writing to the file at the same time // PHP_EOL will add linebreak after each line $txt = &quot;data-to-add&quot;; $myfile = file_put_contents('logs.txt', $txt.PHP_EOL , FILE_APPEND | LOCK_EX);  // Second option is this $myfile = fopen(&quot;logs.txt&quot;, &quot;a&quot;) or die(&quot;Unable to open file!&quot;); $txt = &quot;user id date&quot;; fwrite($myfile, &quot;\n&quot;. $txt); fclose($myfile);
+$log_content=&quot;This line is logged on 2020-08-14 09:55:00&quot;; $myfile = fopen(&quot;log.txt&quot;, &quot;a&quot;) or die(&quot;Unable to open file!&quot;); fwrite($myfile, $log_content); fclose($myfile);
+Wonderful

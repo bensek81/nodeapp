@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_add_div_before_element__?
+var my_elem = document.getElementById('my_id');  var span = document.createElement('span');     span.innerHTML = '*';     span.className = 'asterisk';  my_elem.parentNode.insertBefore(span, my_elem);

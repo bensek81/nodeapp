@@ -1,0 +1,2 @@
+__code-examples__php__if_page_is_404_laravel__?
+//Access error code in view  @if(isset($exception) &amp;&amp; $exception-&gt;getStatusCode() == 404)  @endif

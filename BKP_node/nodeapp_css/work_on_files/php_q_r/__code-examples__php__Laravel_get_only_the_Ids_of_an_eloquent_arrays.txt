@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_get_only_the_Ids_of_an_eloquent_arrays__?
+$post_ids = Post::pluck('id')-&gt;toArray();

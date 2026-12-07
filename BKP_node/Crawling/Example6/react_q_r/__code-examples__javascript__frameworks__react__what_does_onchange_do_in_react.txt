@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__what_does_onchange_do_in_react__?
+import React, { Component } from 'react';
+
+import './App.css';
+import Header from './Header';
+
+class App extends Component {
+
+  constructor(props) {
+    super(props);
+   this.state = {name: "Michael"}
+
+  }
+   changeTitle = (e) =>{
+      this.setState({name: e.target.value});
+    }
+
+  render() {
+    return (
+      <div className="App">
+        <Header title={this.state.name}/>
+        <p className="App-intro">
+          Type here to change name.
+        <input type="text" onChange={this.changeTitle}/>
+        </p>
+      </div>
+    );
+  }
+}
+
+export default App;__code-examples__javascript__frameworks__react__what_does_onchange_do_in_react__?
+In React, onChange is used to handle user input in real-time.
+
+If you want to build a form in React, you need to use this event to track 
+the value of input elements.

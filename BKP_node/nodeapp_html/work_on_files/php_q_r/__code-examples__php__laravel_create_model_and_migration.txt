@@ -1,0 +1,7 @@
+__code-examples__php__laravel_create_model_and_migration__?
+php artisan make:model Model_Name -m
+php artisan make:model ModelName --migration
+php artisan make:model Settings -m
+# If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+php artisan make:model Flight
+php artisan make:Model Status -m

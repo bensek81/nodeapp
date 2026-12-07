@@ -1,0 +1,2 @@
+__code-examples__python__get_most_repeated_instance_in_a_queryset_django__?
+from django.db.models import Count  most_common = Post.objects.annotate(mc=Count('category')).order_by('-mc')[0].mc

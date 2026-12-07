@@ -1,0 +1,6 @@
+__code-examples__php__laravel_restore_soft_delete__?
+To also get soft deleted models :   $trashedAndNotTrashed = Model::withTrashed()-&gt;get();  Only soft deleted models in your results :   $onlySoftDeleted = Model::onlyTrashed()-&gt;get();
+Post::withTrashed()-&gt;find($post_id)-&gt;restore(); 
+/** in migrations this changes need to     add for table we want to add soft delete (LARAVEL)*/  	/** The migrations. START */ 	public function up() 	{ 		Schema::table('users', function(Blueprint $table) 		{ 			$table-&gt;softDeletes(); 		}); 	} 	/** The migrations. END */  	/** after adding softdelete you need to     point that column in table related model (LARAVEL)*/  	/** The Model. START */   	use Illuminate\Database\Eloquent\SoftDeletes;   	class User extends Model { 	  use SoftDeletes; 	  protected $dates = ['deleted_at']; 	} 	/** The Model. END */
+$flight-&gt;restore();
+$flights = Flight::where('active', 1)                -&gt;orderBy('name')                -&gt;take(10)                -&gt;get();

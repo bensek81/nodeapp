@@ -1,0 +1,2 @@
+__code-examples__shell__git_add_-A_ignore_large_files__?
+find . -size +1G | cat &gt;&gt; .gitignore # Remember to run it each time you want to update the gitignore!

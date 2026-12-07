@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_on_click_get_element__?
+$(document).on(&quot;click&quot;,&quot;.appDetails&quot;, function () {    var clickedBtnID = $(this).attr('id'); // or var clickedBtnID = this.id    alert('you clicked on button #' + clickedBtnID); });

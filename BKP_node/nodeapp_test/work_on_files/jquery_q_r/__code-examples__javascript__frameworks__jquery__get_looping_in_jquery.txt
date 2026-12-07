@@ -1,0 +1,51 @@
+__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+var obj = {
+  "flammable": "inflammable",
+  "duh": "no duh"
+};
+$.each( obj, function( key, value ) {
+  alert( key + ": " + value );
+});
+__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+var obj = {
+  "flammable": "inflammable",
+  "duh": "no duh"
+};
+$.each( obj, function( key, value ) {
+  alert( key + ": " + value );
+});
+__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__get_looping_in_jquery__?
+var obj = {
+  "flammable": "inflammable",
+  "duh": "no duh"
+};
+$.each( obj, function( key, value ) {
+  alert( key + ": " + value );
+});

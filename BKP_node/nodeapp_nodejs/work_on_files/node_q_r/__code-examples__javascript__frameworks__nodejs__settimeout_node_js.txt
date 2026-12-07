@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__settimeout_node_js__?
+setTimeout(function () {
+    console.log("5 secondes"); 
+}, 5000); 
+console.log("now");setInterval(function () {
+    console.log("Every 5 secondes"); 
+}, 5000); 
+console.log("now");

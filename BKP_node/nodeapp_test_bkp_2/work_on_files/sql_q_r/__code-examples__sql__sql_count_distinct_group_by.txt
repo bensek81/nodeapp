@@ -1,0 +1,3 @@
+__code-examples__sql__sql_count_distinct_group_by__?
+SELECT COUNT (DISTINCT column-name)  FROM table-name
+SELECT COUNT(DISTINCT program_name) AS Count,   program_type AS [Type]  FROM cm_production  WHERE push_number=@push_number  GROUP BY program_type

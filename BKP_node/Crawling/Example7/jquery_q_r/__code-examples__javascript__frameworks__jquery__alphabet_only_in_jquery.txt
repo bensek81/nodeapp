@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__alphabet_only_in_jquery__?
+            $( document ).ready(function() {
+                $( ".txtOnly" ).keypress(function(e) {
+                    var key = e.keyCode;
+                    if (key >= 48 && key <= 57) {  // 0-9
+                        e.preventDefault();
+                    }
+                });
+            });

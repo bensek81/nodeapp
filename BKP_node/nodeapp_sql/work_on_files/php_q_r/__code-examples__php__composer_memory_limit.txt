@@ -1,0 +1,7 @@
+__code-examples__php__composer_memory_limit__?
+COMPOSER_MEMORY_LIMIT=-1 composer require owen-it/laravel-auditing
+COMPOSER_MEMORY_LIMIT=-1 composer update 
+php -d memory_limit=512M /usr/local/bin/composer update
+php -d memory_limit=-1 path_to_composer.phar_that_threw_the_error update
+COMPOSER_MEMORY_LIMIT=-1 composer update
+sudo /bin/dd if=/dev/zero of=/var/swap.1 bs=1M count=1024 sudo /sbin/mkswap /var/swap.1 sudo /sbin/swapon /var/swap.1 

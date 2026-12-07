@@ -1,0 +1,3 @@
+__code-examples__python__reverse_a_tuple_python__?
+&gt;&gt;&gt; x = (1, 2, 3, 4) &gt;&gt;&gt; x = tuple(reversed(x)) &gt;&gt;&gt; x (4, 3, 2, 1)
+languages = ('C++', 'Python', 'Scratch') #Method1: languages = tuple(reversed(languages)) print(languages) #Method2: lang = languages[::-1] print(lang)

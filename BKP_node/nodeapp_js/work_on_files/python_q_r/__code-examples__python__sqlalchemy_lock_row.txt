@@ -1,0 +1,2 @@
+__code-examples__python__sqlalchemy_lock_row__?
+YourModel.query.with_for_update().get(id)  #This locks the row until  db.session.rollback() #or db.session.commit() #is called

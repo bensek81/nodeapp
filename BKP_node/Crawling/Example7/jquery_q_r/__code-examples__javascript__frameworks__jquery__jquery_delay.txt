@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_delay__?
+setTimeout(
+  function() 
+  {
+    //do something special
+  }, 5000);__code-examples__javascript__frameworks__jquery__jquery_delay__?
+$( "#foo" ).slideUp( 300 ).delay( 800 ).fadeIn( 400 );
+__code-examples__javascript__frameworks__jquery__jquery_delay__?
+ $(this).delay(1000).queue(function() {
+
+     // your Code | Function here
+     
+     $(this).dequeue();
+  
+  });

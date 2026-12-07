@@ -1,0 +1,2 @@
+__code-examples__python__print_all_keys_having_same_value__?
+dict = {&quot;Jim&quot;: &quot;y&quot;, &quot;Bob&quot;: &quot;y&quot;, &quot;Ravioli&quot;: &quot;n&quot;} In [26]: [k for k,v in dict1.items() if v == 'y'] Out[26]: ['Bob', 'Jim']

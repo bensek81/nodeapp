@@ -1,0 +1,2 @@
+__code-examples__shell__apache_.htaccess_Option_ubuntu__?
+#For those of you who are using linux and the .htaccess is not working. You can go to  /etc/apache2/apache2.conf  and allow override for the /www directory. &lt;Directory /var/www/&gt;         Options Indexes FollowSymLinks         AllowOverride All         Require all granted &lt;/Directory&gt;

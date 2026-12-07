@@ -1,0 +1,5 @@
+__code-examples__cpp__max_c%2B%2B__?
+priority_queue &lt;int&gt; maxHeap; 
+cout &lt;&lt; &quot; max element is: &quot; &lt;&lt; *max_element(array , array + n) &lt;&lt; endl;
+// max example #include &lt;iostream&gt;     // std::cout #include &lt;algorithm&gt;    // std::max  int main () {   std::cout &lt;&lt; &quot;max(1,2)==&quot; &lt;&lt; std::max(1,2) &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max(2,1)==&quot; &lt;&lt; std::max(2,1) &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max('a','z')==&quot; &lt;&lt; std::max('a','z') &lt;&lt; '\n';   std::cout &lt;&lt; &quot;max(3.14,2.73)==&quot; &lt;&lt; std::max(3.14,2.73) &lt;&lt; '\n';   return 0; }
+2147483647   unsigned long long int = 18 446 744 073 709 551 615

@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__node_js_check_type_of_variable__?
+var foo = "Hello";
+console.log(typeof foo); // stringif (typeof i != "number") {
+    console.log('This is not number');
+}// You can use the built-in method 'typeof' in order to check the variable datatype
+
+//examples:
+
+typeof "hello" // "string"
+
+//or
+var a = 1;
+typeof(a);
+//the output will be > 'number'

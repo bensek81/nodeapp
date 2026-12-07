@@ -1,0 +1,3 @@
+__code-examples__php__clear_cache_without_using_composer_in_laravel_8__?
+php artisan cache:clear php artisan route:clear php artisan config:clear  php artisan view:clear 
+Route::get('/clear-cache', function() {     $exitCode = Artisan::call('cache:clear');     // return what you want });

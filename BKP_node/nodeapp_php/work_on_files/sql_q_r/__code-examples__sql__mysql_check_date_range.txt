@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_check_date_range__?
+-- With implicit CAST SELECT * FROM my_table  	WHERE my_date BETWEEN '2021-06-01 01:12:00' AND '2021-06-30 23:59:59'; -- is EQUIVALENT to SELECT * FROM my_table  	WHERE my_date &gt;= '2021-06-01 01:12:00' AND my_col &lt;= '2021-06-30 23:59:59';

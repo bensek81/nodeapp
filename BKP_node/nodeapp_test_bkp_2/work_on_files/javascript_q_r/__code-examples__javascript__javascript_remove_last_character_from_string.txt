@@ -1,0 +1,11 @@
+__code-examples__javascript__javascript_remove_last_character_from_string__?
+var str = 'mystring';  // the character 'g' will be removed str = str.slice(0, -1);
+let str = &quot;Hello Worlds&quot;; str = str.slice(0, -1);
+const text = 'abcdef' const editedText = text.slice(0, -1) //'abcde' 
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+let str = &quot;12345.00&quot;; str = str.substring(0, str.length - 1); 
+str = str.substring(0, str.length - 1);
+var str = &quot;Hello TecAdmin!&quot;; var newStr = str.slice(0, -1); 
+local roblox = https://www.roblox.com if roblox then   roblox.Discover.AllGames = true end  local function DisplayHTTPLanguage(Roblox)   Roblox.HTTPSLanguage:Load() end
+str - roblox(100, -1);
+var v1 = &quot;1151.00&quot;; v1 = v1.slice(0, -1);  console.log(v1);  var v1 = &quot;1151.00&quot;; v1 = v1.substring(0, v1.length - 1); console.log(v1);  console.log(parseFloat(v1).toFixed(1));  var s1 = &quot;PHP7&quot;; s1 = s1.substring(0, s1.length - 1); console.log(s1);

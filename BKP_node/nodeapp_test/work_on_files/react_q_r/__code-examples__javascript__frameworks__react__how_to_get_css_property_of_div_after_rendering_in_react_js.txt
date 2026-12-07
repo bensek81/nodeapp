@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__how_to_get_css_property_of_div_after_rendering_in_react_js__?
+console.log(window.getComputedStyle(ReactDOM.findDOMNode(this.refs.container)).getPropertyValue("border-radius"));// border-radius can be replaced with any other style attributes;

@@ -1,0 +1,2 @@
+__code-examples__sql__database_get_10_user_aleatory__?
+SELECT      t.customerNumber, t.customerName FROM     customers AS t ORDER BY RAND() LIMIT 5; 

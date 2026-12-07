@@ -1,0 +1,4 @@
+__code-examples__css__how_to_apply_outline_to_text_in_html_css__?
+/* You have 2 options    The first is experimental */  /* text-stroke */ #example { 	font-size: 1em; 	-webkit-text-stroke: 1px #000000; }  /* Use 4 shadows    Probably best to use this until the above is standardised */ #example { 	font-size: 1em; 	text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; }
+#example3{ 	color: black; 	font-size: 34px; 	-webkit-text-stroke: 1px black; 	-webkit-text-fill-color: white; }
+.stroke {     color: white;     text-shadow:     -1px -1px 0 #000,     1px -1px 0 #000,     -1px 1px 0 #000,     1px 1px 0 #000;   }

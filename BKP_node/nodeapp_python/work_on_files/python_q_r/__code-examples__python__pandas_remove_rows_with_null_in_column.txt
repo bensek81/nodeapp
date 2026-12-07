@@ -1,0 +1,4 @@
+__code-examples__python__pandas_remove_rows_with_null_in_column__?
+df.dropna() 
+df = df[df['EPS'].notna()] 
+DataFrame.dropna() method 

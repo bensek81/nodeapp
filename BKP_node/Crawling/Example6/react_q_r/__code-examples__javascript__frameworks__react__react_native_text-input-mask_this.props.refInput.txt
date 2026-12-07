@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__react_native_text-input-mask_this.props.refInput__?
+<View style={container}>
+  <Text>Focusing next input</Text>
+  <TextInput
+    value={this.state.name}
+    onChangeText={name => {
+      this.setState({
+        name
+      })
+    }}
+    onSubmitEditing={() => {
+      this._cpfRef.getElement().focus()
+    }}
+    placeholder='Name'
+  />
+  <TextInputMask
+    ref={ref => this._cpfRef = ref}
+    type={'cpf'}
+    value={this.state.cpf}
+    onChangeText={text => {
+      this.setState({
+        cpf: text
+      })
+    }}
+    placeholder='Cpf'
+  />
+</View>

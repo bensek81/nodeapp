@@ -1,0 +1,2 @@
+__code-examples__php__datediff_in_hour_query_builder_laravel__?
+DB::table('product')-&gt;whereRaw('DATEDIFF(exp_date,current_date) &lt; 15')-&gt;get(); 

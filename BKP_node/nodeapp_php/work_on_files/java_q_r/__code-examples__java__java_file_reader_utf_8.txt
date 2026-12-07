@@ -1,0 +1,2 @@
+__code-examples__java__java_file_reader_utf_8__?
+// Java 7   BufferedReader reader = Files.newBufferedReader(path, StandardCharsets.UTF_8);    // Java 8   List&lt;String&gt; list = Files.readAllLines(path, StandardCharsets.UTF_8);    // Java 8   Stream&lt;String&gt; lines = Files.lines(path, StandardCharsets.UTF_8);    // Java 11   String s = Files.readString(path, StandardCharsets.UTF_8);

@@ -1,0 +1,2 @@
+__code-examples__shell__list_bucket_cli__?
+aws s3api list-buckets --query &quot;Buckets[].Name&quot;

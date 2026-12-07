@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__how_to_test_on_user_reaction_discord.js__?
+client.on('messageReactionAdd', (reaction, user) => {
+    console.log('a reaction has been added');
+});

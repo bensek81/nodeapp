@@ -1,0 +1,2 @@
+__code-examples__php__applying_multiple_order_by_in_codeigniter__?
+$this-&gt;db-&gt;from($this-&gt;table_name); $this-&gt;db-&gt;order_by(&quot;column1 asc,column2 desc&quot;); $query = $this-&gt;db-&gt;get();  return $query-&gt;result();

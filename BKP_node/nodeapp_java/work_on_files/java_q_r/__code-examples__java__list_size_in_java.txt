@@ -1,0 +1,4 @@
+__code-examples__java__list_size_in_java__?
+        Collection&lt;Object&gt; list = new ArrayList&lt;&gt;();         list.size();                  // All collections use size()         // array use array. length  
+Before operation: [1, 2, 3, 4, 5] Size of list = 5   
+import java.util.ArrayList; import java.util.List; public class Demo {    public static void main(String[] args) {       List aList = new ArrayList();       aList.add(&quot;Apple&quot;);       aList.add(&quot;Mango&quot;);       aList.add(&quot;Guava&quot;);       aList.add(&quot;Orange&quot;);       aList.add(&quot;Peach&quot;);       System.out.println(&quot;The size of the ArrayList is: &quot; + aList.size());    } }

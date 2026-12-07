@@ -1,0 +1,2 @@
+__code-examples__shell__uppercase_first_str_bash__?
+foo=&quot;bar&quot; echo &quot;$(tr '[:lower:]' '[:upper:]' &lt;&lt;&lt; ${foo:0:1})${foo:1}&quot; #returns 'Bar'

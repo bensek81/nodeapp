@@ -1,0 +1,5 @@
+__code-examples__javascript__jquery_move_element__?
+$(&quot;#source&quot;).appendTo(&quot;#destination&quot;);
+$('#source').appendTo('#destination');
+$('#element_to_move').appendTo('#PARENT_at_destination');
+$('#destination').append( $('#source') );

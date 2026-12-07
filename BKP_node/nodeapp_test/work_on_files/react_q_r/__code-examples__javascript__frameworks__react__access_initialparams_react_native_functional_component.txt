@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__access_initialparams_react_native_functional_component__?
+You can pass it as the initial param like below
+
+  <Stack.Screen
+    name="Home"
+    component={HomeScreen}
+    initialParams={{ setState: setState }}
+  />
+And access it like below
+
+function HomeScreen({ navigation, route }) {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Button
+        title="setState"
+        onPress={() => route.params.setState(false)}
+      />
+    </View>
+  );
+}

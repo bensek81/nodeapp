@@ -1,0 +1,5 @@
+__code-examples__php__how_to_check_php_version_in_php__?
+echo PHP_VERSION;
+&lt;?php echo 'PHP version: ' . phpversion(); ?&gt;
+/* in terminal type it*/ php -v
+&lt;?php   echo 'PHP version:' . phpinfo(); ?&gt;  

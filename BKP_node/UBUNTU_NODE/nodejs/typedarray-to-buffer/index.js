@@ -1,0 +1,1 @@
+../../../share/javascript/typedarray-to-buffer/index.min.js

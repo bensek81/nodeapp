@@ -1,0 +1,4 @@
+__code-examples__php__php_sleep_milliseconds__?
+usleep(500000);
+usleep(10);	// Sleeps 1 millisecond
+ &lt;?php  //&nbsp;Current&nbsp;time echo&nbsp;date('h:i:s')&nbsp;.&nbsp;&quot;\n&quot;;  //&nbsp;wait&nbsp;for&nbsp;2&nbsp;seconds usleep(2000000);  //&nbsp;back! echo&nbsp;date('h:i:s')&nbsp;.&nbsp;&quot;\n&quot;;  ?&gt;  

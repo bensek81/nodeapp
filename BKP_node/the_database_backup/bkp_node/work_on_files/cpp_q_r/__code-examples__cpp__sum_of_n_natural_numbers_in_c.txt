@@ -1,0 +1,2 @@
+__code-examples__cpp__sum_of_n_natural_numbers_in_c__?
+int addNumbers(int n) {     int count, sum = 0;      for(count=1; count &lt;= n; count++)     {         sum = sum + count;     }        return sum; }

@@ -1,0 +1,2 @@
+__code-examples__css__cypress_check_css_property_value__?
+cy.get('[data-test-id=&quot;test-example&quot;]')   .invoke('attr', 'data-test-id')   .should('equal', 'test-example')  // or you can get an element's CSS property cy.get('[data-test-id=&quot;test-example&quot;]')   .invoke('css', 'position')   .should('equal', 'static')

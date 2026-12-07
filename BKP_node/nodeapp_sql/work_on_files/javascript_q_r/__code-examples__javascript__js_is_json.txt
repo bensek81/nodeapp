@@ -1,0 +1,4 @@
+__code-examples__javascript__js_is_json__?
+var isJsonParsable = string =&gt; {     try {         JSON.parse(string);     } catch (e) {         return false;     }     return true; }
+function IsJsonString(str) {     try {         JSON.parse(str);     } catch (e) {         return false;     }     return true; }
+function isJson(str) {             try {                 return JSON.parse(str);             } catch (e) {                 return false;             }         }

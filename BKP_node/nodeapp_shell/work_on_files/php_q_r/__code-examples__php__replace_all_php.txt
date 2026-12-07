@@ -1,0 +1,4 @@
+__code-examples__php__replace_all_php__?
+//replaces every occurence of $search with $replace in the string $subject str_replace ($search, $replace, $subject);
+$vowels = array(&quot;a&quot;, &quot;e&quot;, &quot;i&quot;, &quot;o&quot;, &quot;u&quot;, &quot;A&quot;, &quot;E&quot;, &quot;I&quot;, &quot;O&quot;, &quot;U&quot;); $onlyconsonants = str_replace($vowels, &quot;&quot;, &quot;Hello World of PHP&quot;); // Fornece: Hll Wrld f PHP
+&lt;?php $string&nbsp;=&nbsp;str_ireplace(&quot;FoX&quot;,&nbsp;&quot;CAT&quot;,&nbsp;&quot;the quick brown fox jumps over the lazy dog&quot;); echo&nbsp;$string;&nbsp;//&nbsp;the quick brown CAT jumps over the lazy dog ?&gt;

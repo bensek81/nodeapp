@@ -1,0 +1,3 @@
+__code-examples__sql__sql_distinct_vs_unique__?
+SELECT [EmailAddress], [CustomerName] FROM [Customers] WHERE [EmailAddress] IN   (SELECT [EmailAddress] FROM [Customers] GROUP BY [EmailAddress] HAVING COUNT(*) &gt; 1)
+Unique: helps to ensure that all the values in a column are different Distinct: helps to remove all the duplicate records when retrieving the records from a table.

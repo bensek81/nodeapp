@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__prevent_refresh_react__?
+function onLinkClick(e) {
+   e.preventDefault();
+   // further processing happens here
+}
+
+<a href="/my-invoice-link" onClick={onLinkClick} />
+__code-examples__javascript__frameworks__react__prevent_refresh_react__?
+   function handleSubmit(event) {
+      event.preventDefault();
+    }
+
+
+	<form onSubmit={handleSubmit}></form>

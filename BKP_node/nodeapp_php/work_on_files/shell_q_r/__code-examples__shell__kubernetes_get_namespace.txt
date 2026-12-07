@@ -1,0 +1,5 @@
+__code-examples__shell__kubernetes_get_namespace__?
+kubectl config set-context --current --namespace=&lt;insert-namespace-name-here&gt; # Validate it kubectl config view --minify | grep namespace:
+# Get Namespaces for current cluster kubectl get namespaces
+# Create Namespace in current cluster kubectl create namespace my-namespace
+# Create NS kubectl create namespace my-namespace # Select NS kubectl config set-context --current --namespace=my-namespace # Check current NS kubectl config view | grep namespace

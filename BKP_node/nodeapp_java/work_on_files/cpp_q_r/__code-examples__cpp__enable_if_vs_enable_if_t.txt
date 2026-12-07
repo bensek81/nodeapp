@@ -1,0 +1,2 @@
+__code-examples__cpp__enable_if_vs_enable_if_t__?
+template&lt;   class T,   std::enable_if_t&lt;std::is_same&lt;int, T&gt;::value, int&gt;* = nullptr &gt; void f() { }  template&lt;   class T,   std::enable_if_t&lt;std::is_same&lt;double, T&gt;::value, int&gt;* = nullptr &gt; void f() { } 

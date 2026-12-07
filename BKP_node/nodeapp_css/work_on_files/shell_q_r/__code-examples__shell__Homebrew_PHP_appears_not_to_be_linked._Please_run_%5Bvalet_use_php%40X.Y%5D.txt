@@ -1,0 +1,2 @@
+__code-examples__shell__Homebrew_PHP_appears_not_to_be_linked._Please_run_%5Bvalet_use_php%40X.Y%5D__?
+#Find the PHP version brew list #In my case it was php@7.4, then brew link php@7.4 --force --overwrite #Now, install valet valet install

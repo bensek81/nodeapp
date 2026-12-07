@@ -1,0 +1,2 @@
+__code-examples__cpp__ano_de_nascimento_e_devolva_a_idade_c%2B%2B__?
+#include &lt;stdio.h&gt; #include &lt;stdlib.h&gt; #include &lt;conio.h&gt;  int main ()  { 	int anoatual; 	int anodenascimento; 	int idade;  	printf(&quot;Digite o ano atual:&quot;); 	scanf(&quot;%d,&amp;anoatual&quot;); 	 	printf(&quot;Digite o ano de nascimento:&quot;); 	scanf(&quot;%d,&amp;anodenascimento&quot;); 	 	idade=(anoatual-anodenascimento); 	 	printf (&quot;A idade e:%d&quot;,&amp;idade); 	system (&quot;pause&quot;);	 }

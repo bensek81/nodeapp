@@ -1,0 +1,4 @@
+__code-examples__css__css_max_one_line_three_dots__?
+.cut-text {    text-overflow: ellipsis;   overflow: hidden;   white-space: nowrap; }
+span {     display: inline-block;     width: 180px;     white-space: nowrap;     overflow: hidden !important;     text-overflow: ellipsis; }
+#content{   overflow: hidden;   width:100px;   display: -webkit-box;   -webkit-line-clamp: 3;   -webkit-box-orient: vertical; }

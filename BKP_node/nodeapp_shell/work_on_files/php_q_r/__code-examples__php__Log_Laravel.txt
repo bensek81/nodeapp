@@ -1,0 +1,7 @@
+__code-examples__php__Log_Laravel__?
+use Illuminate\Support\Facades\Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+use Illuminate\Support\Facades\Log;  Log::info(json_encode($user);
+use Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+Log::info('This is some useful information.');  Log::warning('Something could be going wrong.');  Log::error('Something is really going wrong.');
+use Monolog\Logger;  $orderLog = new Logger('order'); $orderLog-&gt;pushHandler(new StreamHandler(storage_path('logs/mylogs.log')), Logger::INFO); $orderLog-&gt;info(&quot;Order id: ${orderId}&quot;);
+use Illuminate\Support\Facades\Log;  // Severity levels base on RFC5424 commented on the right side Log::emergency($message);	// system is unusable Log::alert($message);		// action must be taken immediately Log::critical($message);	// critical conditions Log::error($message);		// error conditions Log::warning($message);		// warning conditions Log::notice($message);		// normal but significant condition Log::info($message);		// informational messages Log::debug($message);		// debug-level messages  // Checkout RFC5424 here - https://tools.ietf.org/html/rfc5424

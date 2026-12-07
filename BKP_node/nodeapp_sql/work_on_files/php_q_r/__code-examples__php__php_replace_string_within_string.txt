@@ -1,0 +1,7 @@
+__code-examples__php__php_replace_string_within_string__?
+&lt;?php //str_replace(&quot;Original Value&quot;, &quot;Value to be replaced&quot;, &quot;String&quot;); $result = str_replace(&quot;1&quot;, &quot;2&quot;, &quot;This is number 1&quot;); // Output: This is number 2 ?&gt;
+str_replace ($search, $replace, $subject);
+$new_string = str_replace( $take_out, $put_in, $string);
+$var1 = 'hello_john'; $var2 = str_replace(&quot;_&quot;, &quot;-&quot;, $var1); echo $var2; // hello-john
+&lt;?php $string&nbsp;=&nbsp;str_ireplace(&quot;FoX&quot;,&nbsp;&quot;CAT&quot;,&nbsp;&quot;the quick brown fox jumps over the lazy dog&quot;); echo&nbsp;$string;&nbsp;//&nbsp;the quick brown CAT jumps over the lazy dog ?&gt;
+str_replace ( array|string $needle , array|string $needle_replacement , string|array $haystack , int &amp;$output_count = null ) : string|array str_replace ($needle, $needle_replacement, $haystack, $output_count);   // $needle --&gt; the string value or array of string values you're looking for   // $needle_replacement --&gt; the string value or array of string values you'll replace the needle(s) with   // $haysytack --&gt; the string or array of strings you'd like to search/replace needles in   // $output_count --&gt; not an input, but can be used to get an aggregator to count how many needles were replaced  str_replace ($needle, $needle_replacement, $haystack) //w/out count

@@ -1,0 +1,4 @@
+__code-examples__python__get_screen_size_python__?
+&gt;&gt;&gt; import pyautogui  &gt;&gt;&gt; width, height= pyautogui.size()  &gt;&gt;&gt; print(width) 1366  &gt;&gt;&gt; print(height) 768
+from screeninfo import get_monitors screen = get_monitors()[0]  # if that raises an error, put this first # from os import environ # environ['DISPLAY'] = ':0.0'  print(screen)
+from win32api import GetSystemMetrics  print(&quot;Width =&quot;, GetSystemMetrics(0)) print(&quot;Height =&quot;, GetSystemMetrics(1)) 

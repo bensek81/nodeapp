@@ -1,0 +1,5 @@
+__code-examples__python__get_channel_from_id_discord.py__?
+channel = client.get_channel(channel_id)
+@bot.command() async def get_channel(ctx, *, given_name=None):     for channel in ctx.guild.channels:         if channel.name == given_name:             wanted_channel_id = channel.id      await ctx.send(wanted_channel_id) # this is just to check  
+channel = discord.utils.get(server.channels, name=&quot;Channel_name_here&quot;, type=&quot;ChannelType.voice&quot;) 
+channel_names = ['channel1', 'channel2', 'channel3'] for ch in channel_names:     channel = discord.get.utils(server.channels, name=ch, type=&quot;ChannelType.voice&quot;)     full(channel)

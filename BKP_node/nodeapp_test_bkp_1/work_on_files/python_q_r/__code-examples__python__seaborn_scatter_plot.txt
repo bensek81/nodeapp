@@ -1,0 +1,4 @@
+__code-examples__python__seaborn_scatter_plot__?
+import seaborn as sns  sns.scatterplot(data=df, x=&quot;x_var&quot;, y=&quot;y_var&quot;)
+&gt;&gt;&gt; import seaborn as sns; sns.set() &gt;&gt;&gt; import matplotlib.pyplot as plt &gt;&gt;&gt; tips = sns.load_dataset(&quot;tips&quot;) &gt;&gt;&gt; ax = sns.scatterplot(x=&quot;total_bill&quot;, y=&quot;tip&quot;, data=tips) 
+&gt;&gt;&gt; iris = sns.load_dataset(&quot;iris&quot;) &gt;&gt;&gt; g = sns.jointplot(&quot;sepal_width&quot;, &quot;petal_length&quot;, data=iris, ...                   kind=&quot;kde&quot;, space=0, color=&quot;g&quot;) 

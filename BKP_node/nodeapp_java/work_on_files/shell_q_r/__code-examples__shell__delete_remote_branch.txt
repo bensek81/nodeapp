@@ -1,0 +1,7 @@
+__code-examples__shell__delete_remote_branch__?
+// delete branch locally git branch -d localBranchName  //delete local branch that is unmerged git branch -D localBranchName  // delete branch remotely git push origin --delete remoteBranchName
+$ git push origin --delete feature/login 
+// delete branch locally git branch -d localBranchName  // delete branch remotely git push origin --delete remoteBranchName  // refresh branch list git fetch -p
+git branch -d &lt;branch_name&gt;
+git push --delete remoteName branchName
+git branch -r -d remoteBranchName

@@ -1,0 +1,2 @@
+__code-examples__java__classcastexception_in_java__?
+Object someStringAsObject=&quot;Hello&quot;; String asString=(String)someStringAsObject;//works Integer asInteger=(Integer)someStringAsObject;//throws ClassCastException because it is a String and not an Integer

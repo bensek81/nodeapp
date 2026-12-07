@@ -1,0 +1,2 @@
+__code-examples__java__Java_how_to_copy_file__?
+var source = new File(&quot;src/resources/bugs.txt&quot;); var dest = new File(&quot;src/resources/bugs2.txt&quot;);  Files.copy(source.toPath(), dest.toPath(),             StandardCopyOption.REPLACE_EXISTING);  //Source: http://zetcode.com/java/copyfile/

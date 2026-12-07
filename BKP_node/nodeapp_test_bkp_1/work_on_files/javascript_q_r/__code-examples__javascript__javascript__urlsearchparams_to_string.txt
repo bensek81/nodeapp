@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript__urlsearchparams_to_string__?
+let params = new URLSearchParams('foo=2'); // &quot;location.search&quot; to read from URL  params.append('bar', 4);                   //Add a bar parameter. console.log(params.toString());            //Prints 'foo=2&amp;bar=4'  location.search = params.toString();       // write changes to URL 

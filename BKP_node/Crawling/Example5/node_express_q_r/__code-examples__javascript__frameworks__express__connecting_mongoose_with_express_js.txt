@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__express__connecting_mongoose_with_express_js__?
+//connect with mongodb
+mongoose.connect('mongodb://localhost:27017/your_db_name', {useNewUrlParser: true});
+//you can also specify with user and pass
+mongoose.connect('mongodb://username:password@host:port/database?options...', {useNewUrlParser: true});
+//or goto docs https://mongoosejs.com/docs/connections.htmlconst mongoose = require('mongoose');
+mongoose.connect('mongodb://localhost:27017/test', {useNewUrlParser: true, useUnifiedTopology: true});

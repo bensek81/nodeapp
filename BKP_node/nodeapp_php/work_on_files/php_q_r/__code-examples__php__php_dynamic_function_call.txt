@@ -1,0 +1,3 @@
+__code-examples__php__php_dynamic_function_call__?
+//Simple $vFn = &quot;Login&quot;; $vFn();  //OR call_user_func($vFn, $vars); //Returns the return value of the callback.  //Best abstract class mBase { 	public function main() {     	.....   	} }  class mA extends mBase { 	public function main() {     	parent-&gt;main();     	.....   	} }  class mB extends mBase {   	public function main() {     	parent-&gt;main();     	.....   	} } function runMM(mBase $module) {   $module-&gt;main(); } $m = 'mB'; //example runMM ($m);
+public function view_all($building_post_id, $member_id = array());  // $this-&gt;view_all($building_post_id); 		// CORRECT, no need pass default params $this-&gt;view_all($building_post_id, 12);		// CORRECT, pass default params      

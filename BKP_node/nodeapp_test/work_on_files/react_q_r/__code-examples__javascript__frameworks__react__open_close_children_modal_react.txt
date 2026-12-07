@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__open_close_children_modal_react__?
+// Parent Component
+callbackModal = () => {
+   this.setState({ showModal: false });
+}
+//ChildButton
+closeButtonClickHandler = () => {
+  this.props.callbackModal();
+}

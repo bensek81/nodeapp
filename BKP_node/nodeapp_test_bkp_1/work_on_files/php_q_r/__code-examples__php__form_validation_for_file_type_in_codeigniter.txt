@@ -1,0 +1,2 @@
+__code-examples__php__form_validation_for_file_type_in_codeigniter__?
+if (empty($_FILES['userfile']['name'])) {     $this-&gt;form_validation-&gt;set_rules('userfile', 'Image', 'required'); }

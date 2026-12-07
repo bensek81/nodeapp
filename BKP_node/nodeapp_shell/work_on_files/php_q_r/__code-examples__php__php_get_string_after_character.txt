@@ -1,0 +1,5 @@
+__code-examples__php__php_get_string_after_character__?
+$data = &quot;123_String&quot;;     $whatIWant = substr($data, strpos($data, &quot;_&quot;) + 1);     echo $whatIWant;
+$string = &quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla felis diam, mattis id elementum eget, ullamcorper et purus.&quot;; $prefix = &quot;Nulla&quot;; $index = strpos($string, $prefix) + strlen($prefix); $result = substr($string, $index); 
+&lt;?php $my_url = 'http://www.example.com/5478631'; echo substr($my_url, strrpos($my_url, '/' )+1).&quot;\n&quot;; ?&gt;   // print: 5478631
+substr(string,start,length)

@@ -1,0 +1,4 @@
+__code-examples__css__CSS_Font-Family__?
+p{     font-family:garamond,serif; }
+font-family: &quot;Times New Roman&quot;, Georgia, serif; /* If the browser does not support the first font (ie: Times New Roman), it will then try the next font (ie: Georgia). The last font should always be a &quot;generic-family&quot; font (ie: serif, sans-serif, etc..). /* If font is more then one word, it must be put into quotes. */
+example {   font-family: &quot;font of choice&quot;, &quot;fallback font no1&quot;, sans-serif;

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__how_to_load_the_images_from_the_website_dynamically_in_react__?
+const images = require.context('../../public/images', true);
+
+// adding dynamic paths
+let dynamicImage = images(`./${someVariable}.png`);
+
+// static image
+let staticImage = images('./image.png');

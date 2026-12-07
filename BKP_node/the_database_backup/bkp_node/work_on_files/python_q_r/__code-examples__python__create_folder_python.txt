@@ -1,0 +1,7 @@
+__code-examples__python__create_folder_python__?
+# This requires Python&rsquo;s OS module import os  # 'mkdir' creates a directory in current directory. os.mkdir('tempDir')  # can also be used with a path, if the other folders exist. os.mkdir('tempDir2/temp2/temp')  # 'makedirs' creates a directory with it's path, if applicable. os.makedirs('tempDir2/temp2/temp') 
+import os  # define the name of the directory to be created path = &quot;/tmp/year&quot;  try:     os.mkdir(path) except OSError:     print (&quot;Creation of the directory %s failed&quot; % path) else:     print (&quot;Successfully created the directory %s &quot; % path) 
+newpath = r'C:\Program Files\arbitrary'  if not os.path.exists(newpath):     os.makedirs(newpath)
+newpath = 'C:\Program Files\arbitrary'  if not os.path.exists(newpath):     os.makedirs(newpath) 
+import os directory = &quot;Krishna&quot; path_dir = &quot;C:/Users/../Desktop/current_dir/&quot; if not os.path.exists(directory): 	os.mkdir(os.path.join(path_dir, directory))
+# Python program to create directory using os.makedirs() method  import os  # Directory path dir_path = &quot;C:/Projects/Tryouts/test/sample/mydir&quot; os.makedirs(dir_path) print(&quot;Directory '% s' created&quot; % dir_path)   # Directory path dir_path2 = &quot;C:/Projects/Tryouts/test/sample/mydir2&quot; # mode mode = 0o666 os.makedirs(dir_path2, mode) print(&quot;Directory '% s' created&quot; % dir_path2) 

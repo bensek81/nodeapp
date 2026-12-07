@@ -1,0 +1,4 @@
+__code-examples__css__no_bullets_in_ul__?
+ul {   list-style-type: none;   margin: 0;   padding: 0; }
+ul {   list-style-type: none; } /* if you want to remove indentation , set padding: 0 and margin: 0 */  /* if you want inline code*/ &lt;ul style=&quot;list-style: none;&quot;&gt;     &lt;li&gt;...&lt;/li&gt; &lt;/ul&gt;
+style=&quot;list-style-type:none;&quot;

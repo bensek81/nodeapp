@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__how_to_detech_ctrl%2BC_exist_in_nodejs__?
+export const detectKeyboard = () => {
+	process.openStdin().on('keypress', function (_, key) {
+		if (key && key.name === 'c' && key.ctrl) {
+			deleteData()
+			process.exit()
+		}
+	})
+}

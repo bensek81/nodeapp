@@ -1,0 +1,3 @@
+__code-examples__php__laravel_migration_change_column_length__?
+Schema::table('users', function ($table) {     $table-&gt;string('name', 50)-&gt;change(); });
+Schema::rename($currentTableName, $newTableName);

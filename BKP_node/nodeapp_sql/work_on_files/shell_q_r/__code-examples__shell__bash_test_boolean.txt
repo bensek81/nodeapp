@@ -1,0 +1,3 @@
+__code-examples__shell__bash_test_boolean__?
+the_world_is_flat=true # ...do something interesting... if [ &quot;$the_world_is_flat&quot; = true ] ; then     echo 'Be careful not to fall off!' fi
+trueOrFalse=true if ${trueOrFalse} ; then 	echo &quot;to consider ${trueOrFalse} is a boolean value&quot; else 	echo &quot;Correct me if any.&quot; fi

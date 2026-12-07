@@ -1,0 +1,2 @@
+__code-examples__php__php_date_format_minus_1_day__?
+date('Y-m-d',(strtotime ( '-1 day' , strtotime ( $date) ) ));

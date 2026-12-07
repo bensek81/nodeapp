@@ -1,0 +1,2 @@
+__code-examples__sql__sql_sum_and_other_fields__?
+SELECT sum(a) as car,b,c FROM toys  GROUP BY b, c 

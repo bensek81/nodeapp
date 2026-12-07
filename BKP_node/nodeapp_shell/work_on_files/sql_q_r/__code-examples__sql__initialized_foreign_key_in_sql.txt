@@ -1,0 +1,2 @@
+__code-examples__sql__initialized_foreign_key_in_sql__?
+CREATE TABLE Orders ( OrderID int NOT NULL, OrderNumber int NOT NULL, PersonID int, &nbsp;&nbsp;&nbsp; PRIMARY KEY (OrderID),&nbsp;&nbsp;&nbsp; FOREIGN KEY (PersonID) REFERENCES Persons(PersonID)  ); 

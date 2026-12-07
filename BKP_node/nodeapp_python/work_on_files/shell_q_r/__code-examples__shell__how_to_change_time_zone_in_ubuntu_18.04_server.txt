@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_change_time_zone_in_ubuntu_18.04_server__?
+sudo timedatectl set-timezone your_time_zone
+$ sudo timedatectl set-timezone Europe/Bratislava 
+timedatectl list-timezones
+$ timedatectl list-timezones | grep -i europe Europe/Amsterdam Europe/Andorra Europe/Astrakhan Europe/Athens Europe/Belgrade Europe/Berlin Europe/Bratislava Europe/Brussels Europe/Bucharest Europe/Budapest Europe/Busingen ... Europe/Zurich 

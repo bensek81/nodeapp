@@ -1,0 +1,2 @@
+__code-examples__html__vue_submit_reloads_page__?
+&lt;form @submit.prevent=&quot;onSubmit&quot;&gt;&lt;/form&gt;  &lt;script&gt; export default {   methods: {     onSubmit () {       // Do something...     }   } }; &lt;/script&gt;

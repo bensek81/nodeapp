@@ -1,0 +1,4 @@
+__code-examples__python__mode_of_a_list_python__?
+from collections import Counter data = Counter(your_list_in_here) data.most_common()   # Returns all unique items and their counts data.most_common(1)  # Returns the highest occurring item 
+import statistics statistics.mode(x)  #mean and median are also available.
+import random numbers = [] limit = int(input(&quot;Please enter how many numbers you would like to compare:\n&quot;)) mode =0 for i in range(0,limit):     numbers.append(random.randint(1,10))  maxiumNum = max(numbers) j = maxiumNum + 1 count = [0]*j for i in range(j):     count[i]=0  for i in range(limit):     count[numbers[i]] +=1  n = count[0]  for i in range(1, j):     if (count[i] &gt; n):         n = count[i]          mode = i    print(&quot;This is the mode = &quot;+str(mode)) print(&quot;This is the array = &quot;+str(numbers))  

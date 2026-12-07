@@ -1,0 +1,2 @@
+__code-examples__javascript__js_http_script__?
+const Http = new XMLHttpRequest(); const url='https://jsonplaceholder.typicode.com/posts'; Http.open(&quot;GET&quot;, url); Http.send();  Http.onreadystatechange = (e) =&gt; {   console.log(Http.responseText) }

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_vector_decimal_to_binary__?
+std::string toBinary(int n) {     std::string r;     while(n!=0) {r=(n%2==0 ?&quot;0&quot;:&quot;1&quot;)+r; n/=2;}     return r; } 

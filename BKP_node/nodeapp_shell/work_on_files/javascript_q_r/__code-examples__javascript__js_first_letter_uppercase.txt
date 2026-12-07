@@ -1,0 +1,7 @@
+__code-examples__javascript__js_first_letter_uppercase__?
+//capitalize only the first letter of the string.   function capitalizeFirstLetter(string) {      return string.charAt(0).toUpperCase() + string.slice(1);  }  //capitalize all words of a string.   function capitalizeWords(string) {      return string.replace(/(?:^|\s)\S/g, function(a) { return a.toUpperCase(); });  };
+function capitalizeFirstLetter(string) {   return string.charAt(0).toUpperCase() + string.slice(1); }  console.log(capitalizeFirstLetter('foo bar bag')); // Foo
+const lower = 'this is an entirely lowercase string'; const upper = lower.charAt(0).toUpperCase() + lower.substring(1);
+const str = 'captain picard';  function capitalize(str) {   return str.charAt(0).toUpperCase() + str.slice(1); }  const caps = str.split(' ').map(capitalize).join(' '); caps; // 'Captain Picard'
+const string = &quot;tHIS STRING'S CAPITALISATION WILL BE FIXED.&quot; const string = string[0].toUpperCase() + string.slice(1)
+const string = &quot;tHIS STRING'S CAPITALISATION WILL BE FIXED.&quot; const string = string.charAt(0).toUpperCase() + string.slice(1)

@@ -1,0 +1,2 @@
+__code-examples__cpp__print__pattern_and_space_in_cpp__?
+//WAP to print triangle pattern... LOGIC int num{}, i{1};   cin &gt;&gt; num;   while (i &lt;= num) {     for (int space = 1; space &lt;= (num - i); space++) {  // space       cout &lt;&lt; &quot; &quot;;     }     for (int value = 1; value &lt;= (2 * i - 1); value++) {  // value       cout &lt;&lt; value;     }     cout &lt;&lt; endl; //next row     i++;   }

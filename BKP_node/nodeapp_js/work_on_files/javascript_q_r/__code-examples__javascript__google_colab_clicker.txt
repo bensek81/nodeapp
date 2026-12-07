@@ -1,0 +1,4 @@
+__code-examples__javascript__google_colab_clicker__?
+function ConnectButton(){     console.log(&quot;Connect pushed&quot;);      document.querySelector(&quot;#top-toolbar &gt; colab-connect-button&quot;).shadowRoot.querySelector(&quot;#connect&quot;).click()  }  colabClicker = setInterval(ConnectButton, 60000);  // by assigning setInterval return to variable you can easily stop clicker anytime // clearInterval(colabClicker)
+__code-examples__javascript__google_colab_clicker__?
+function ConnectButton(){     console.log(&quot;Connect pushed&quot;);      document.querySelector(&quot;#top-toolbar &gt; colab-connect-button&quot;).shadowRoot.querySelector(&quot;#connect&quot;).click()  }  colabClicker = setInterval(ConnectButton, 60000);  // by assigning setInterval return to variable you can easily stop clicker anytime // clearInterval(colabClicker)

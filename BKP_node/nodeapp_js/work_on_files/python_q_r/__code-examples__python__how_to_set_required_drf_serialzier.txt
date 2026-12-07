@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_required_drf_serialzier__?
+class MySerializer(serializer.Modelserializer): 	class Meta:     	model = MyModel         fields = ['id', 'title']          	extra_kwargs = { 		&quot;title&quot;: {&quot;required&quot;: False} 	}

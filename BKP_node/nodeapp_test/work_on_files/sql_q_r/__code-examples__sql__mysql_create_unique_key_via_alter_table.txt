@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_create_unique_key_via_alter_table__?
+ ALTER TABLE Persons  ADD CONSTRAINT UC_Person UNIQUE (ID,LastName); 

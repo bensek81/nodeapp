@@ -1,0 +1,2 @@
+__code-examples__cpp__error_C4840%3A_non-portable_use_of_class_%27FString%27_as_an_argument_to_a_variadic_function__?
+Dereference the string. Instead of UE_LOG(LogTemp, Warning, TEXT(&quot;%s&quot;), MyString); Instead do UE_LOG(LogTemp, Warning, TEXT(&quot;%s&quot;), *MyString);

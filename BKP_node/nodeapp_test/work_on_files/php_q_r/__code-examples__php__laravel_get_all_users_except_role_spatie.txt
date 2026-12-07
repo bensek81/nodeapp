@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_all_users_except_role_spatie__?
+You can make 2 querys to get both groups of users that you want. I mean:  1) Users who dont have any role.  User::whereDoesntHave('roles')-&gt;get();  2) Users have any role, but not admin (from Adam Kozlowski answer)  $this-&gt;users()-&gt;whereHas('roles', function ($query) {     $query-&gt;where('name','!=', 'admin'); });

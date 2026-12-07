@@ -1,0 +1,2 @@
+__code-examples__python__python_maths_max_value_capped_at_x__?
+def clamp(n, minn, maxn):     return max(min(maxn, n), minn)

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_count_words__?
+SELECT description, LENGTH(TRIM(description)) - LENGTH(REPLACE(TRIM(description), ' ', '')) + 1 FROM test.city

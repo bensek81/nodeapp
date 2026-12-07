@@ -1,0 +1,5 @@
+__code-examples__php__php_date_compare_with_today__?
+$today = date(&quot;Y-m-d&quot;); $expire = $row-&gt;expireDate; //from database  $today_time = strtotime($today); $expire_time = strtotime($expire);  if ($expire_time &lt; $today_time) { /* do Something */ }
+&lt;?php  $datetime1 = new DateTime('2009-10-11 12:12:00'); $datetime2 = new DateTime('2009-10-13 10:12:00');  if ($datetime1 &gt; $datetime2) {     echo 'datetime1 greater than datetime2'; }  if ($datetime1 &lt; $datetime2) {     echo 'datetime1 lesser than datetime2'; }  if ($datetime1 == $datetime2) {     echo 'datetime2 is equal than datetime1'; }
+Select if(Date('2020-10-01') &gt; Date('2020-11-01'), '1', '2' ) as rslt_date
+$date1 = &quot;2021-01-15&quot;; $date2 = &quot;2021-01-18&quot;;  if ($date1 &lt; $date2) {  	echo &quot;$date1 is earlier than $date2&quot;; } else { 	echo &quot;$date1 is later than $date2&quot;; }

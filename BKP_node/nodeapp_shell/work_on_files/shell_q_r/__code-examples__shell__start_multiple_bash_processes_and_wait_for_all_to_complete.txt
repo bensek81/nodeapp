@@ -1,0 +1,2 @@
+__code-examples__shell__start_multiple_bash_processes_and_wait_for_all_to_complete__?
+#!/bin/bash  FAIL=0  echo &quot;starting&quot;  ./sleeper 2 0 &amp; ./sleeper 2 1 &amp; ./sleeper 3 0 &amp; ./sleeper 2 0 &amp;  for job in `jobs -p` do echo $job     wait $job || let &quot;FAIL+=1&quot; done  echo $FAIL  if [ &quot;$FAIL&quot; == &quot;0&quot; ]; then echo &quot;YAY!&quot; else echo &quot;FAIL! ($FAIL)&quot; fi

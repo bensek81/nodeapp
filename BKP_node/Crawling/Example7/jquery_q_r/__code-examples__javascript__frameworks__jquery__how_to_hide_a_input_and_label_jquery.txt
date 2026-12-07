@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_hide_a_input_and_label_jquery__?
+$('#Id').hide(); // Hide the ID and save display into cache to later be restored
+or
+$('inputID').css('display', 'none'); // To permenately set the display to none

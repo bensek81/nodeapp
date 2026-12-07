@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_loop_all_elements_with_class__?
+$('.testimonial').each(function(i, obj) {
+    //test
+});
+__code-examples__javascript__frameworks__jquery__jquery_loop_all_elements_with_class__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});

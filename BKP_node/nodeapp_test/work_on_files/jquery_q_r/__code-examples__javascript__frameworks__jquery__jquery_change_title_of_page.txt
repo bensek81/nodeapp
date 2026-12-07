@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_change_title_of_page__?
+$('#yourElementId').prop('title', 'your new title');
+__code-examples__javascript__frameworks__jquery__jquery_change_title_of_page__?
+<script type="text/javascript">
+
+    $(document).ready(function() {
+        document.title = 'blah';
+    });
+
+</script>

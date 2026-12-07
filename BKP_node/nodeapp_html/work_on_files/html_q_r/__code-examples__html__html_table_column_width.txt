@@ -1,0 +1,4 @@
+__code-examples__html__html_table_column_width__?
+&lt;tr&gt;     &lt;td style=&quot;width:70%&quot;&gt;January&lt;/td&gt;     &lt;td style=&quot;width:30%&quot;&gt;$100&lt;/td&gt; &lt;/tr&gt;
+&lt;!-- use the scope tag --&gt; &lt;table&gt;   &lt;tr scope=&quot;col&quot;&gt;Column&lt;/tr&gt;   &lt;tr scope=&quot;row&quot;&gt;Row&lt;/tr&gt; &lt;/table&gt;
+&lt;table style=&quot;width: 100%&quot;&gt;     &lt;tbody&gt;         &lt;tr&gt;             &lt;td style=&quot;background-color: #777&quot;&gt;15%&lt;/td&gt;             &lt;td style=&quot;background-color: #aaa&quot;&gt;70%&lt;/td&gt;             &lt;td style=&quot;background-color: #777&quot;&gt;15%&lt;/td&gt;         &lt;/tr&gt;     &lt;/tbody&gt; &lt;/table&gt;

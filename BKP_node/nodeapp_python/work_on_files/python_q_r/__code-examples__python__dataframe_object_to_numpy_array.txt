@@ -1,0 +1,2 @@
+__code-examples__python__dataframe_object_to_numpy_array__?
+import pandas as pd  #initialize a dataframe df = pd.DataFrame( 	[[21, 72, 67], 	[23, 78, 69], 	[32, 74, 56], 	[52, 54, 76]], 	columns=['a', 'b', 'c'])  #convert dataframe to numpy array arr = df.to_numpy()  print('\nNumpy Array\n----------\n', arr)

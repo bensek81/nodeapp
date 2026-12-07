@@ -1,0 +1,3 @@
+__code-examples__css__how_to_align_elements_horizontally_in_css__?
+.row {   width: 100%;   display: flex;   flex-direction: row;   justify-content: center; } .block {   width: 100px; }
+&lt;div class=&quot;row&quot;&gt;   &lt;div class=&quot;block&quot;&gt;Lorem&lt;/div&gt;   &lt;div class=&quot;block&quot;&gt;Ipsum&lt;/div&gt;   &lt;div class=&quot;block&quot;&gt;Dolor&lt;/div&gt; &lt;/div&gt;

@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_kill_tasks_using_grep__?
+kill -9 $(ps aux | grep KeyWordHere | awk '{print $2}')

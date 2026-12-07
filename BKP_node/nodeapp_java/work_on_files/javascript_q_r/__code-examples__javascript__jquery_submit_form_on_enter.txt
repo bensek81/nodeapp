@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_submit_form_on_enter__?
+//jQuery submit form when Enter key is pressed  $(&quot;#myInputID&quot;).keypress(function (e) {    if (e.which == 13) {       $(&quot;#myFormID&quot;).submit();       return false;     }  });  

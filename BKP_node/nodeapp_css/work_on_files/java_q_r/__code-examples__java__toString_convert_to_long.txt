@@ -1,0 +1,10 @@
+__code-examples__java__toString_convert_to_long__?
+ long l = 12345L; String str = Long.toString(l); System.out.println(str); //prints '12345' 
+ long l = 12345L; String str = new StringBuilder().append(l).toString(); 
+ long l = 0x11L; String str = Long.toString(l); System.out.println(str); //prints '17' l = 011L; str = Long.toString(l); System.out.println(str); //prints '9' 
+ package com.journaldev.string;  import java.text.DecimalFormat;  public class JavaLongToString {  	@SuppressWarnings(&quot;deprecation&quot;) 	public static void main(String[] args) { 		long l = 12345L; 		String str = Long.toString(l); 		System.out.println(str);  		str = String.valueOf(l); 		System.out.println(str);  		// deprecated from Java 9, use valueOf for better performance 		str = new Long(l).toString(); 		System.out.println(str);  		str = String.format(&quot;%d&quot;, l); 		System.out.println(str);  		str = l + &quot;&quot;; 		System.out.println(str);  		str = DecimalFormat.getNumberInstance().format(l); 		System.out.println(str);  		str = new DecimalFormat(&quot;#&quot;).format(l); 		System.out.println(str);  		str = new StringBuilder().append(l).toString(); 		System.out.println(str); 	} } 
+ long l = 12345L; //deprecated from Java 9, use valueOf for better performance String str = new Long(l).toString(); // str is '12345' 
+ long l = 369L; String s = String.format(&quot;%d&quot;, l); 
+ long l = 12345L; String str = String.valueOf(l); // str is '12345' 
+ long number = 45; System.out.println(Long.toBinaryString(number)); //101101 System.out.println(Long.toOctalString(number)); //55 System.out.println(Long.toHexString(number)); //2d System.out.println(Long.toString(number, 5)); //140 
+ long l = 12345L; String str = DecimalFormat.getNumberInstance().format(l); System.out.println(str); //str is '12,345' //if you don't want formatting str = new DecimalFormat(&quot;#&quot;).format(l); System.out.println(str); //str is '12345' 

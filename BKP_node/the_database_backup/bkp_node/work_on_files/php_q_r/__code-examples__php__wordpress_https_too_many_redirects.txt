@@ -1,0 +1,5 @@
+__code-examples__php__wordpress_https_too_many_redirects__?
+define('WP_HOME','https://mywebsite.com'); define('WP_SITEURL','https://mywebsite.com'); $_SERVER['HTTPS'] = 'on'; 
+Issue was solved by removing the .htaccess file as .htaccess files was containing &lt;FilesMatch &quot;.(phtml|php|PhP|php5|suspected)$&quot;&gt; Order Allow,Deny Deny from all &lt;/FilesMatch&gt;   reference :  https://cwiki.apache.org/confluence/display/HTTPD/ClientDeniedByServerConfiguration
+define('WP_HOME','http://example.com'); define('WP_SITEURL','http://example.com'); 
+if (strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false)    $_SERVER['HTTPS']='on';

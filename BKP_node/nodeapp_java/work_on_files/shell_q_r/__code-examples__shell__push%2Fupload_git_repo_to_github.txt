@@ -1,0 +1,3 @@
+__code-examples__shell__push%2Fupload_git_repo_to_github__?
+git remote add origin https://github.com/username/projectname.git #A new repo should be created on GitHub and the url used in the initial upload.  git push -u origin master #Subsequent command used to upload project. If name of master branch han been #changed, use that name.
+echo &quot;# Can-I-Shop-2&quot; &gt;&gt; README.md git init git add . git commit -m &quot;first commit&quot; git remote add origin https://github.com/username/projectname.git git push -u origin master                 

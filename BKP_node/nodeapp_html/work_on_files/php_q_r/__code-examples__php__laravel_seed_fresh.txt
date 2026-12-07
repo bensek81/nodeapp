@@ -1,0 +1,5 @@
+__code-examples__php__laravel_seed_fresh__?
+#All of them php artisan db:seed #One class php artisan db:seed --class=UserSeeder
+php artisan migrate:fresh --seed
+php artisan make:seeder UsersTableSeeder
+&lt;?php  namespace Database\Seeders;  use Illuminate\Database\Seeder; use Illuminate\Support\Facades\DB; use Illuminate\Support\Facades\Hash; use Illuminate\Support\Str;  class DatabaseSeeder extends Seeder {     /**      * Run the database seeders.      *      * @return void      */     public function run()     {         DB::table('users')-&gt;insert([             'name' =&gt; Str::random(10),             'email' =&gt; Str::random(10).'@gmail.com',             'password' =&gt; Hash::make('password'),         ]);     } }

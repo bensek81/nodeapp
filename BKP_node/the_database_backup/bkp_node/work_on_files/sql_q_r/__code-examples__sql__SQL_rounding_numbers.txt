@@ -1,0 +1,3 @@
+__code-examples__sql__SQL_rounding_numbers__?
+SELECT CAST(ROUND(125.025000, 2) AS NUMERIC(36,2)) returns: 125.03
+SELECT 2.555555; --&gt; Result 2.555555 SELECT ROUND(2.555555); --&gt; Result 3 SELECT ROUND(2.555555, 3); --&gt; Result 2.556 SELECT ROUND(2.555555, 0); --&gt; Result 3

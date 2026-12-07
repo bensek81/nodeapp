@@ -1,0 +1,2 @@
+__code-examples__sql__Concatenate_columns_in_table__?
+/*  Takes several columns to form a single name  */ select concat(prefix,' ',first,' ',last,' ',suffix) as title from names

@@ -1,0 +1,7 @@
+__code-examples__shell__dns_flush__?
+ipconfig /flushdns
+Dont flush your dns too much, or your wifi might get worse
+/etc/init.d/nscd restart
+sudo lookupd -flushcache
+sudo killall -HUP mDNSResponder
+sudo dscacheutil -flushcache

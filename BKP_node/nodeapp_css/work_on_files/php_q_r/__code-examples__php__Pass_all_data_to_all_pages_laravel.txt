@@ -1,0 +1,7 @@
+__code-examples__php__Pass_all_data_to_all_pages_laravel__?
+use Illuminate\Support\Facades\View;  class BaseController extends Controller {   public function __construct()   {     //its just a dummy data object.     $user = User::all();      // Sharing is caring     View::share('user', $user);   } } 
+namespace App\Providers; use Illuminate\Support\Facades\View; use Illuminate\Support\ServiceProvider; use Illuminate\Support\Facades\Schema;  use Illuminate\Support\Facades\Auth; use DB;   class AppServiceProvider extends ServiceProvider {     /**      * Bootstrap any application services.      *      * @return void      */     public function boot()     {          View::share('key', 'value');          Schema::defaultStringLength(191);          $categories=DB::table('categories')-&gt;get();         View::share('categories',$categories);        }      /**      * Register any application services.      *      * @return void      */     public function register()     {         //     } } 
+this work :) use Illuminate\Support\Facades\View; 
+php artisan make:middleware SomeMiddleware 
+# app/Providers/AppServiceProvider.php  public function boot() {    // add this     view()-&gt;share('someKey', 'This is shared data'); }
+{{Session::get('website_name', 'Value Goes Here')}} 

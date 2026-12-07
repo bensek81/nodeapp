@@ -1,0 +1,2 @@
+__code-examples__python__convert_pdf_to_base64_python__?
+# credit to the Stack Overflow user in the source link  import base64  with open(&quot;book.pdf&quot;, &quot;rb&quot;) as pdf_file:     encoded_string = base64.b64encode(pdf_file.read())

@@ -1,0 +1,4 @@
+__code-examples__sql__list_all_the_tables_in_sql__?
+SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_CATALOG='YOUR_Database_name'
+BY LOVE SINGH on May 19 2020  SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_CATALOG='YOUR_Database_name'
+select tablespace_name, table_name from all_tables;&nbsp;

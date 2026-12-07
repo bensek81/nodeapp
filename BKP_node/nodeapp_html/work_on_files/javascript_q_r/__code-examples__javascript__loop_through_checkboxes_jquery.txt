@@ -1,0 +1,2 @@
+__code-examples__javascript__loop_through_checkboxes_jquery__?
+$('input[type=checkbox]').each(function () {     sList += &quot;(&quot; + $(this).val() + &quot;-&quot; + (this.checked ? &quot;checked&quot; : &quot;not checked&quot;) + &quot;)&quot;; });

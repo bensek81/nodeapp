@@ -1,0 +1,2 @@
+__code-examples__python__remove_all_pyc_files__?
+find . -name &quot;*.pyc&quot; -exec rm -f {} \; 

@@ -1,0 +1,2 @@
+__code-examples__shell__bash_cat_remove_special_characters__?
+cat yourfile.txt | tr -dc '[:alnum:]\n\r' cat yourfile.txt | sed 's/[^a-zA-Z0-9]//g' cat yourfile.txt | tr -dc '[:print:]'

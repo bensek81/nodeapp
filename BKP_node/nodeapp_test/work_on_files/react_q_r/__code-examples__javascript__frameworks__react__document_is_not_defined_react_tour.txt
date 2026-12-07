@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__document_is_not_defined_react_tour__?
+import Loadable from 'react-loadable';
+
+const Tour = Loadable({
+  loader: () => import('reactour'),
+  loading: () => null,
+});__code-examples__javascript__frameworks__react__document_is_not_defined_react_tour__?
+import Loadable from 'react-loadable';
+
+const Tour = Loadable({
+  loader: () => import('reactour'),
+  loading: () => null,
+});__code-examples__javascript__frameworks__react__document_is_not_defined_react_tour__?
+import Loadable from 'react-loadable';
+
+const Tour = Loadable({
+  loader: () => import('reactour'),
+  loading: () => null,
+});

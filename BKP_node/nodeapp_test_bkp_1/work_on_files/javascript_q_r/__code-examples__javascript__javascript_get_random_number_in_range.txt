@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_get_random_number_in_range__?
+function getRandomNumberBetween(min,max){      return Math.floor(Math.random()*(max-min+1)+min);  }    //usage example: getRandomNumberBetween(20,400);   
+function randomRange(min, max) {  	return Math.floor(Math.random() * (max - min + 1)) + min;  }  console.log(randomRange(1,9));
+function getRandomNumberBetween(min,max){     return Math.floor(Math.random()*(max-min+1)+min); }
+const rnd = (min,max) =&gt; { return Math.floor(Math.random() * (max - min + 1) + min) };
+const randomInteger = (min, max) =&gt; Math.floor(Math.random() * (max - min + 1)) + min;
+function getRandomIntInclusive(min, max) {   min = Math.ceil(min);   max = Math.floor(max);   return Math.floor(Math.random() * (max - min + 1)) + min; //The maximum is inclusive and the minimum is inclusive  }

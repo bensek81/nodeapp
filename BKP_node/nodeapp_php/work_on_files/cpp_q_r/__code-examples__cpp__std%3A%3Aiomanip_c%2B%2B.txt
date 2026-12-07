@@ -1,0 +1,2 @@
+__code-examples__cpp__std%3A%3Aiomanip_c%2B%2B__?
+// setfill example #include &lt;iostream&gt;     // std::cout, std::endl #include &lt;iomanip&gt;      // std::setfill, std::setw  int main () {   std::cout &lt;&lt; std::setfill ('x') &lt;&lt; std::setw (10);   std::cout &lt;&lt; 77 &lt;&lt; std::endl;   return 0; }

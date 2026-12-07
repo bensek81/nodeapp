@@ -1,0 +1,5 @@
+__code-examples__css__%3A%3Abefore_in_css__?
+The ::before and ::after pseudo-elements in CSS allows you to insert content onto a page without it needing to be in the HTML. While the end result is not actually in the DOM, it appears on the page as if it is, and would essentially be like this:  div::before {   content: &quot;before&quot;; } div::after {   content: &quot;after&quot;; } &lt;div&gt;   before   &lt;!-- Rest of stuff inside the div --&gt;   after &lt;/div&gt;  The only reasons to use one over the other are:  You want the generated content to come before the element content, positionally. The ::after content is also &ldquo;after&rdquo; in source-order, so it will position on top of ::before if stacked on top of each other naturally.
+p::before { &nbsp; content: &quot;Read this: &quot;; }
+h2:before {      content: &quot;Read: &quot;; &lt;span class=&quot;Apple-converted-space&quot;&gt;    color: #F00;&lt;/span&gt; }
+p::before {   content: &quot;Read this: &quot;; }

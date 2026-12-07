@@ -1,0 +1,2 @@
+__code-examples__python__edit_line_if_str_end_with_pandas__?
+df.loc[df.stime.str.endswith('+2'), 'edate'] = pts['sdate']+1

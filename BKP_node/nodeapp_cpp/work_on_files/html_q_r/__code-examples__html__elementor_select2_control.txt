@@ -1,0 +1,2 @@
+__code-examples__html__elementor_select2_control__?
+$this-&gt;add_control( 			'show_elements', 			[ 				'label' =&gt; __( 'Show Elements', 'plugin-domain' ), 				'type' =&gt; \Elementor\Controls_Manager::SELECT2, 				'multiple' =&gt; true, 				'options' =&gt; [ 					'title'  =&gt; __( 'Title', 'plugin-domain' ), 					'description' =&gt; __( 'Description', 'plugin-domain' ), 					'button' =&gt; __( 'Button', 'plugin-domain' ), 				], 				'default' =&gt; [ 'title', 'description' ], 			] 		);

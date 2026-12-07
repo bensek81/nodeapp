@@ -1,0 +1,2 @@
+__code-examples__javascript__helmet_graphql_playground__?
+app.use(helmet({ contentSecurityPolicy: (process.env.NODE_ENV === 'production') ? undefined : false }));

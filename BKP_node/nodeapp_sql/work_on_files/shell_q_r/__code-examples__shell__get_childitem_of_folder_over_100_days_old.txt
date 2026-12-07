@@ -1,0 +1,2 @@
+__code-examples__shell__get_childitem_of_folder_over_100_days_old__?
+Get-ChildItem &quot;C:\temp&quot; -Recurse -File | Where CreationTime -lt  (Get-Date).AddDays(-15)  | Remove-Item -Force 

@@ -1,0 +1,2 @@
+__code-examples__sql__Sql_query_to_force_the_database_to_be_drop__?
+BY LOVE SINGH  USE master; GO ALTER DATABASE OnlineRestaurant2  SET SINGLE_USER  WITH ROLLBACK IMMEDIATE; GO DROP DATABASE OnlineRestaurant2; 

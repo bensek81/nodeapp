@@ -1,0 +1,2 @@
+__code-examples__java__replace_substring_at_index_java__?
+public static void main(String[] args) {          StringBuffer buf = new StringBuffer(&quot;123456789&quot;);          int start = 3;         int end = 6;         buf.replace(start, end, &quot;foobar&quot;);          System.out.println(buf);      }  } 

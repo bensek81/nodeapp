@@ -1,0 +1,2 @@
+__code-examples__php__php_get_content_phpinfo_without_show__?
+&lt;?php ob_start(); @phpinfo(); $content = ob_get_contents(); ob_end_clean();  //you get all the info in $content, but the user never see the data

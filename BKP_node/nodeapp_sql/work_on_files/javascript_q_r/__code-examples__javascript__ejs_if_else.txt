@@ -1,0 +1,2 @@
+__code-examples__javascript__ejs_if_else__?
+&lt;h1&gt;Hey &lt;%= title.toUpperCase() %&gt;, Welcome &lt;/h1&gt;  &lt;% if(title.toLowerCase() === &quot;Rabbit&quot;){ %&gt; &lt;p&gt;Welcome Code_Breaker!&lt;/p&gt; &lt;% } else { %&gt; &lt;p&gt;You are not Code_Breaker&lt;/p&gt; &lt;% } %&gt;

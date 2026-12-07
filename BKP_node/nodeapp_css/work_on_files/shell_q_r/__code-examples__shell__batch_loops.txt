@@ -1,0 +1,4 @@
+__code-examples__shell__batch_loops__?
+set LoopVar=0 :Loop echo %LoopVar% set /a LoopVar=%LoopVar%+1 if not %LoopVar%==100 goto Loop echo Done! pause  ------------------------------------             HOW IT WORKS ------------------------------------ set LoopVar=0 &lt;--- Sets the counter to 0 :Loop echo %LoopVar% &lt;--- Echos Status set /a LoopVar=%LoopVar%+1 &lt;--- Adds +1 to the Var &quot;LoopVar&quot; if not %LoopVar%==100 goto Loop &lt;-- Until &quot;LoopVar&quot; equals 100 it repeats the job. (You can change the 100 to any number you would like.) echo Done! pause 
+// batch for loop for /l %%x in (1, 1, 100) do (    echo %%x    copy %%x.txt z:\whatever\etc ) 
+for /l %x in (1, 1, 100) do (    echo %x    copy %x.txt z:\whatever\etc ) 

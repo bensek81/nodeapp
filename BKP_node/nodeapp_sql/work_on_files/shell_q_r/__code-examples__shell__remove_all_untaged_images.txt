@@ -1,0 +1,2 @@
+__code-examples__shell__remove_all_untaged_images__?
+docker rmi $(docker images | grep &quot;^&lt;none&gt;&quot; | awk &quot;{print $3}&quot;)

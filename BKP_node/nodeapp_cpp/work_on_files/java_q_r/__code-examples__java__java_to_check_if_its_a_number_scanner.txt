@@ -1,0 +1,2 @@
+__code-examples__java__java_to_check_if_its_a_number_scanner__?
+Scanner sc = new Scanner(System.in); int number; do {     System.out.println(&quot;Please enter a positive number!&quot;);     while (!sc.hasNextInt()) {         System.out.println(&quot;That's not a number!&quot;);         sc.next(); // this is important!     }     number = sc.nextInt(); } while (number &lt;= 0); System.out.println(&quot;Thank you! Got &quot; + number);

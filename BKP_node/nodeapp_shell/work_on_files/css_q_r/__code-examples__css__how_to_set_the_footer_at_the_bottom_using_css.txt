@@ -1,0 +1,5 @@
+__code-examples__css__how_to_set_the_footer_at_the_bottom_using_css__?
+#footer {    position:fixed;    left:0px;    bottom:0px;    height:30px;    width:100%;    background:#999; }  //name footer id=&quot;footer&quot;
+#page-container {   position: relative;   min-height: 100vh; }  #content-wrap {   padding-bottom: 2.5rem;    /* Footer height */ }  #footer {   position: absolute;   bottom: 0;   width: 100%;   height: 2.5rem;            /* Footer height */ }
+&lt;html&gt; &lt;title&gt;Set footer bottom&lt;/title&gt; &lt;body&gt; &lt;footer style = &quot;position: absolute;bottom: 0;&quot;&gt;copyright @2021&lt;/footer&gt; &lt;/body&gt; &lt;/html&gt;
+&lt;!DOCTYPE html&gt;  &lt;html&gt;  &lt;head&gt;    &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;main.css&quot; /&gt;  &lt;/head&gt;  &lt;body&gt;  &lt;div id=&quot;page-container&quot;&gt;    &lt;div id=&quot;content-wrap&quot;&gt;      &lt;!-- all other page content --&gt;    &lt;/div&gt;    &lt;footer id=&quot;footer&quot;&gt;&lt;/footer&gt;  &lt;/div&gt; &lt;/body&gt;  &lt;/html&gt;

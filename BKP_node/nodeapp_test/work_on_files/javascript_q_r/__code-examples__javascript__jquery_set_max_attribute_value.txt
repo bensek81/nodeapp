@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_set_max_attribute_value__?
+$(document).ready(function() {     $(&quot;input&quot;).attr({        &quot;max&quot; : 10,        // substitute your own        &quot;min&quot; : 2          // values (or variables) here     }); }); 

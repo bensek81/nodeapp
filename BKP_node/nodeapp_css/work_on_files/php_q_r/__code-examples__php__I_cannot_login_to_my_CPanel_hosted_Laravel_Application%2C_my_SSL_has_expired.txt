@@ -1,0 +1,2 @@
+__code-examples__php__I_cannot_login_to_my_CPanel_hosted_Laravel_Application%2C_my_SSL_has_expired__?
+Try to login with any of your subdomains that might still have a valid ssl certificate. This will grant you access to the CPanel so that you can install a certificate. e.g. http://subdomain.maindomain.com:2080

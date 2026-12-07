@@ -1,0 +1,5 @@
+__code-examples__javascript__disable_right_click__?
+document.addEventListener('contextmenu', event =&gt; event.preventDefault());
+//Disable mouse right click $(&quot;body&quot;).on(&quot;contextmenu&quot;, function(e) {   return false; });
+// for disabling right click use this as it is  document.addEventListener('contextmenu', event =&gt; event.preventDefault()); event.preventDefault()
+&lt;div&gt;     This is the Phone and NO ONE SHOULD RIGHT CLICK THIS! &gt;:) &lt;/br&gt;         &lt;img class=&quot;tlClogo&quot; src=&quot;http://i.imgur.com/0atiS5C.jpg&quot; style=&quot;height: 120px; width:120px;&quot;&gt;     &lt;/div&gt;&lt;/br&gt;&lt;/br&gt;&lt;/br&gt;&lt;/br&gt;     And this is the Keyboard, ofcourse yo can right click this :)&lt;/br&gt; &lt;img src=&quot;http://i.imgur.com/xkrKz1X.jpg&quot; style=&quot;height: 120px; width:120px;&quot;&gt;  $('img').bind('contextmenu', function(e){     alert(&quot;This Logo is protected&quot;);return false; });

@@ -1,0 +1,6 @@
+__code-examples__css__align_item_center_flex__?
+	display: flex;     width: 60%;     justify-content: center;     margin: 0 auto;
+section {   width: 200px;   border: 1px solid #2d2d2d;   display: flex;   justify-content: center; }
+   .flex-container { &nbsp; display: flex; &nbsp; height: 300px; &nbsp; justify-content:    center; &nbsp; align-items: center; }   
+.container {   justify-items: center; }
+.parent{ 	display: flex;     align-items: center;     height: 500px; }

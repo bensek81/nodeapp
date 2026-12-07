@@ -1,0 +1,5 @@
+__code-examples__php__php_serialize_array__?
+$array[&quot;a&quot;] = &quot;Foo&quot;; $array[&quot;b&quot;] = &quot;Bar&quot;; $array[&quot;c&quot;] = &quot;Baz&quot;; $array[&quot;d&quot;] = &quot;Wom&quot;;  $str = serialize($array);
+php array to be storable value in $_SESSION:  serialize($array)   serialized array element to be output on page: unserialize($serializedArray)
+//If you plan to serialize and store it in file or database use below syntax //to safely serialize $safe_string_to_store = base64_encode(serialize($multidimensional_array));  //to unserialize... $array_restored_from_db = unserialize(base64_decode($encoded_serialized_string));
+serializer in php  PHP: serialize()

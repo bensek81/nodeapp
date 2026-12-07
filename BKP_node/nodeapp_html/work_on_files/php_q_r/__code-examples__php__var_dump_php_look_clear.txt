@@ -1,0 +1,2 @@
+__code-examples__php__var_dump_php_look_clear__?
+// make php var_dump print_r var_export look clear and pretty echo '&lt;pre&gt;' . var_export($data, true) . '&lt;/pre&gt;'; die('&lt;pre&gt;' . var_export($data, true) . '&lt;/pre&gt;');

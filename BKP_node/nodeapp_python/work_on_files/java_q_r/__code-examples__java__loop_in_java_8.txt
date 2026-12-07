@@ -1,0 +1,4 @@
+__code-examples__java__loop_in_java_8__?
+List&lt;String&gt; someList = new ArrayList&lt;String&gt;(); // add &quot;monkey&quot;, &quot;donkey&quot;, &quot;skeleton key&quot; to someList for (String item : someList) {     System.out.println(item); }
+List&lt;Integer&gt; data = new ArrayList&lt;&gt;();  //Indexed Loop for(int i = 0,size=data.size();i&lt;size;i++){ 	System.out.println(data.get(i));   }  //For each loop for(Integer element : data){ 	System.out.println(element); }  //Using forEach data.forEach(System.out::println);  //Using Stream data.stream().forEach(System.out::println)    //While loop int i = 0; while(i&lt;data.size()){ 	System.out.println(data.get(i++));   }      
+names.forEach(name -&gt; System.out.println(name));

@@ -1,0 +1,3 @@
+__code-examples__java__calculate_time_java__?
+// get current time in java using LocalTime.now() method  import java.time.LocalTime; public class UsingLocalDate {    public static void main(String[] args)    {       System.out.println(LocalTime.now());      // hr : min : sec.fimto sec    } }
+System.out.println(LocalTime.now());

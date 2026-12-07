@@ -1,0 +1,4 @@
+__code-examples__python__ModuleNotFoundError%3A_No_module_named_%27StringIO%27__?
+pip install django-cors-headers  #https://www.fiverr.com/tamerjarrar
+pip install xlwt pip3 install xlwt
+try:     from StringIO import StringIO ## for Python 2 except ImportError:     from io import StringIO ## for Python 3 

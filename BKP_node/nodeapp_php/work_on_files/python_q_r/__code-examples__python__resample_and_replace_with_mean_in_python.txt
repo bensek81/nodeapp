@@ -1,0 +1,2 @@
+__code-examples__python__resample_and_replace_with_mean_in_python__?
+#Upsample and replace missing values with mean value data = data.resample('D').asfreq() data.fillna(data.mean())

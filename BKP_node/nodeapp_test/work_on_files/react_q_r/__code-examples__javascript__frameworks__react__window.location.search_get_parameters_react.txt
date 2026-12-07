@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__window.location.search_get_parameters_react__?
+import { useLocation } from 'react-router';
+import queryString from 'query-string';
+
+const Dashboard: React.FC = React.memo((props) => {
+    const location = useLocation();
+
+    console.log(queryString.parse(location.search));
+
+    // {__firebase_request_key: "blablabla", _k: "v9ifuf"}
+
+    ...
+
+    return <p>Example</p>;
+}

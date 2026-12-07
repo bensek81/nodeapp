@@ -1,0 +1,2 @@
+__code-examples__python__pyspark_convert_float_results_to_integer_replace__?
+data_df = data_df.withColumn(&quot;Plays&quot;, data_df[&quot;Plays&quot;].cast(IntegerType()))

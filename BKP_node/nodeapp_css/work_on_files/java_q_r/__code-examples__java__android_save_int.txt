@@ -1,0 +1,2 @@
+__code-examples__java__android_save_int__?
+public void saveInt(int val, String key){     SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(mainActivity);     SharedPreferences.Editor editor = prefs.edit();     editor.putInt(key, val);     editor.apply(); }  public int getInt(String key){     SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(mainActivity);     int val = prefs.getInt(key, 0);     return val; }

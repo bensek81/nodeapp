@@ -1,0 +1,2 @@
+__code-examples__shell__nmcli_connect_wifi__?
+# see available connections nmcli d wifi  # disconnect from the access point you are currently connected to # replace &lt;current AP&gt; with the AP you are currently connected to nmcli c down &lt;current AP&gt; # see previous command output  # connect to new AP # replace &lt;AP name&gt; with name of AP you want to connect to # replace &lt;password&gt; with the password of the AP nmcli d wifi c &lt;AP name&gt; password &lt;password&gt;  # hope this helped you :)

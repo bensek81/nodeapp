@@ -1,0 +1,4 @@
+__code-examples__shell__sublime_text_download_ubuntu__?
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -  echo &quot;deb https://download.sublimetext.com/ apt/stable/&quot; | sudo tee /etc/apt/sources.list.d/sublime-text.list sudo apt update &amp;&amp; sudo apt install sublime-text
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add - 
+sudo apt-get install apt-transport-https 

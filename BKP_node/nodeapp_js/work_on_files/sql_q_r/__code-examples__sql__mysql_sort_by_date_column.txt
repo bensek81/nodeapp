@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_sort_by_date_column__?
+SELECT * FROM members ORDER BY date_of_birth DESC; -- Dates are newest at the top of the table SELECT * FROM members ORDER BY date_of_birth; -- Dates are oldest at the top of the table

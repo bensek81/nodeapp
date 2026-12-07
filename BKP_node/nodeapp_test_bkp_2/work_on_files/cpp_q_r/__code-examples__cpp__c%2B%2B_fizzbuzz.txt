@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_fizzbuzz__?
+// a short fizzbuzz, can make smaller by removing spaces #include &lt;iostream&gt;  int i; int main() { for (auto &amp;o=std::cout; ++i &lt; 101; o&lt;&lt;'\n')     i%3? o :  o &lt;&lt; &quot;Fizz&quot;,     i%5? i%3? o &lt;&lt; i :o : o &lt;&lt; &quot;Buzz&quot;; }

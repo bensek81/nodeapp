@@ -1,0 +1,5 @@
+__code-examples__css__how_to_stop_form_from_submitting_on_enter__?
+//per form disabling &lt;form ... onkeydown=&quot;return event.key != 'Enter';&quot;&gt;      //or with jquery   &lt;script&gt;  $(document).on(&quot;keydown&quot;, &quot;form&quot;, function(event) {      return event.key != &quot;Enter&quot;; });  &lt;/script&gt;
+$(document).ready(function() {   $(window).keydown(function(event){     if(event.keyCode == 13) {       event.preventDefault();       return false;     }   }); });
+&lt;form ... onkeydown=&quot;return event.key != 'Enter';&quot;&gt;
+&lt;form action=&quot;...&quot;&gt;   &lt;!-- Prevent implicit submission of the form --&gt;   &lt;button type=&quot;submit&quot; disabled style=&quot;display: none&quot; aria-hidden=&quot;true&quot;&gt;&lt;/button&gt;    &lt;!-- ... --&gt;    &lt;button type=&quot;submit&quot;&gt;Submit&lt;/button&gt; &lt;/form&gt; 

@@ -1,0 +1,2 @@
+__code-examples__java__java_android_play_sound_file_with_variable__?
+private void playMp3(String nameOfFile){    MediaPlayer mPlayer = MediaPlayer.create(this, getResources().getIdentifier(nameOfFile, &quot;raw&quot;, getPackageName()));    mPlayer.start(); }

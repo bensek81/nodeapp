@@ -1,0 +1,2 @@
+__code-examples__sql__v%24db_pipes__?
+SELECT ownerid, name, type, pipe_size FROM   v$db_pipes ORDER BY 1,2;

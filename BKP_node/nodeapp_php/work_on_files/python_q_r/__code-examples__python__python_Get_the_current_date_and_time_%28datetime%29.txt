@@ -1,0 +1,2 @@
+__code-examples__python__python_Get_the_current_date_and_time_%28datetime%29__?
+from datetime import datetime  # datetime object containing current date and time now = datetime.now()   print(&quot;now =&quot;, now)  # dd/mm/YY H:M:S dt_string = now.strftime(&quot;%d/%m/%Y %H:%M:%S&quot;) print(&quot;date and time =&quot;, dt_string)	  # now = 2021-06-25 07:58:56.550604 # date and time = 25/06/2021 07:58:56

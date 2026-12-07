@@ -1,0 +1,3 @@
+__code-examples__shell__add_kernel_to_jupyter__?
+python -m ipykernel install --user --name=myenv 
+conda activate myenv conda install ipykernel python -m ipykernel install --user --name myenv  --display-name &quot;myenv&quot;

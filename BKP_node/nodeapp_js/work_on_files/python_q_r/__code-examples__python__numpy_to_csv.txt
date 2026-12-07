@@ -1,0 +1,4 @@
+__code-examples__python__numpy_to_csv__?
+from numpy import genfromtxt my_data = genfromtxt('my_file.csv', delimiter=',') 
+import pandas as pd  pd.DataFrame(np_array).to_csv(&quot;path/to/file.csv&quot;)
+import numpy as np x = np.arange(0.0,5.0,1.0) np.savetxt('test.csv', x, delimiter=',') 

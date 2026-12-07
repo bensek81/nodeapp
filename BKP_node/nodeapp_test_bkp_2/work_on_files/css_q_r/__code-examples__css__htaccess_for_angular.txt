@@ -1,0 +1,2 @@
+__code-examples__css__htaccess_for_angular__?
+RewriteEngine On RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -f [OR] RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -d RewriteRule ^.*$ - [NC,L] RewriteRule ^(.*) index.html [NC,L]

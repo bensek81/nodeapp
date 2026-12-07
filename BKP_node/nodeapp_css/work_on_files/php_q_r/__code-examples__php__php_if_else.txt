@@ -1,0 +1,7 @@
+__code-examples__php__php_if_else__?
+&lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;bigger&nbsp;than&nbsp;b&quot;; }&nbsp;elseif&nbsp;($a&nbsp;==&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;equal&nbsp;to&nbsp;b&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;smaller&nbsp;than&nbsp;b&quot;; } ?&gt;
+ &lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;bigger&nbsp;than&nbsp;b&quot;; }&nbsp;elseif&nbsp;($a&nbsp;==&nbsp;$b)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;equal&nbsp;to&nbsp;b&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;smaller&nbsp;than&nbsp;b&quot;; } ?&gt;  
+ &lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;bigger&nbsp;than&nbsp;b&quot;; &nbsp;&nbsp;$b&nbsp;=&nbsp;$a; } ?&gt;  
+$a = random_int(0, 10); $b = random_int(0, 10); if ($a &gt; $b) {   echo 'a is greater than b'; } elseif ($a == $b) {   echo 'a is equal to b'; } else {   echo 'a is less than b'; }
+ &lt;?php if&nbsp;($a&nbsp;&gt;&nbsp;$b)&nbsp;{ &nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;greater&nbsp;than&nbsp;b&quot;; }&nbsp;else&nbsp;{ &nbsp;&nbsp;echo&nbsp;&quot;a&nbsp;is&nbsp;NOT&nbsp;greater&nbsp;than&nbsp;b&quot;; } ?&gt;  
+&lt;?php $t = date(&quot;H&quot;);  if ($t &lt; &quot;20&quot;) {   echo &quot;Have a good day!&quot;; } ?&gt;

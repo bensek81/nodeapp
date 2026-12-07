@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_PKCS8_RSA_signature_in_python__?
+&gt;&gt;&gt; from Crypto.Signature import PKCS1_v1_5 &gt;&gt;&gt; from Crypto.Hash import SHA &gt;&gt;&gt; from Crypto.PublicKey import RSA &gt;&gt;&gt; &gt;&gt;&gt; message = 'To be signed' &gt;&gt;&gt; key = RSA.importKey(open('privkey.der').read()) &gt;&gt;&gt; h = SHA.new(message) &gt;&gt;&gt; signer = PKCS1_v1_5.new(key) &gt;&gt;&gt; signature = signer.sign(h)

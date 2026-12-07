@@ -1,0 +1,2 @@
+__code-examples__python__datetime.timedelta_months__?
+from datetime import timedelta from dateutil.relativedelta import relativedelta  end_date = start_date + relativedelta(months=delta_period) + timedelta(days=-delta_period)

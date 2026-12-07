@@ -1,0 +1,2 @@
+__code-examples__cpp__function_to_write_a_string_in_loercase_in_c%2B%2B__?
+/* tolower example */ #include &lt;stdio.h&gt; #include &lt;ctype.h&gt; int main () {   int i=0;   char str[]=&quot;Test String.\n&quot;;   char c;   while (str[i])   {     c=str[i];     putchar (tolower(c));     i++;   }   return 0; }

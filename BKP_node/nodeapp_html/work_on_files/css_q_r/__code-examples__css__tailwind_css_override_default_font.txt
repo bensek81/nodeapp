@@ -1,0 +1,2 @@
+__code-examples__css__tailwind_css_override_default_font__?
+// tailwind.config.js const defaultTheme = require('tailwindcss/defaultTheme')  module.exports = {   theme: {     extend: {       colors: {},       fontFamily: {         sans: ['Montserrat', ...defaultTheme.fontFamily.sans],       },     },   },   variants: {},   plugins: [], } 

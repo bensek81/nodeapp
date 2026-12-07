@@ -1,0 +1,2 @@
+__code-examples__css__operador_css_contain_attr__?
+/* &lt;a&gt; elementos com um atributo de t&iacute;tulo  */ a[title] {   color: purple; }  /* &lt;a&gt; elementos combinando com um href &quot;https://example.org&quot; */ a[href=&quot;https://example.org&quot;] {   color: green; }  /* &lt;a&gt; elementos com um href contendo &quot;example&quot; */ a[href*=&quot;example&quot;] {   font-size: 2em; }  /* &lt;a&gt; elementos com href terminando em &quot;.org&quot; */ a[href$=&quot;.org&quot;] {   font-style: italic; }

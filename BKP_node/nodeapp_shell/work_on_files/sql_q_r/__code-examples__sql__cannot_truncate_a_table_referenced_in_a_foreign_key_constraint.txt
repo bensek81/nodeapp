@@ -1,0 +1,4 @@
+__code-examples__sql__cannot_truncate_a_table_referenced_in_a_foreign_key_constraint__?
+SET FOREIGN_KEY_CHECKS = 0;  TRUNCATE table $table_name;  SET FOREIGN_KEY_CHECKS = 1; 
+DELETE FROM mytest.instance; ALTER TABLE mytest.instance AUTO_INCREMENT = 1;
+As the error says, you can not truncate tables referenced by foreign keys.  Delete should work though...  DB::table('some_table')-&gt;delete();

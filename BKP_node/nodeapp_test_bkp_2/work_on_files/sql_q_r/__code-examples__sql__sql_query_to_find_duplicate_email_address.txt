@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_to_find_duplicate_email_address__?
+select Id, email, From Person Group BY Id, email  Having Count(*) &gt; 1

@@ -1,0 +1,2 @@
+__code-examples__javascript__postman_test_for_true__?
+pm.test(&quot;Cookie JSESSIONID is present&quot;, () =&gt; {   pm.expect(pm.cookies.has('JSESSIONID')).to.be.true; });

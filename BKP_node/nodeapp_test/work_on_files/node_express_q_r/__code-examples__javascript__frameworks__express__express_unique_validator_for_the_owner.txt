@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__express__express_unique_validator_for_the_owner__?
+schmea.post('save', function(error, doc, next) {
+  if (error.name === 'MongoError' && error.code === 11000) {
+    next(new Error('email must be unique'));
+  } else {
+    next(error);
+  }
+});

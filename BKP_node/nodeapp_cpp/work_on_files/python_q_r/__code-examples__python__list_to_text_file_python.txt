@@ -1,0 +1,7 @@
+__code-examples__python__list_to_text_file_python__?
+# define list of places places = ['Berlin', 'Cape Town', 'Sydney', 'Moscow']  with open('listfile.txt', 'w') as filehandle:     for listitem in places:         filehandle.write('%s\n' % listitem)
+with open('your_file.txt', 'w') as f:     for item in my_list:         f.write(&quot;%s\n&quot; % item) 
+# attempt #1 f = open(&quot;Bills.txt&quot;, &quot;w&quot;) f.write(&quot;\n&quot;.join(map(lambda x: str(x), bill_List))) f.close()   # attempt #2 # Open a file in write mode f = open('Bills.txt', 'w') for item in bill_List: f.write(&quot;%s\n&quot; % item) # Close opend file f.close()  # attempt #3  with open('Bills.txt', 'w') as f: for s in bill_List:     f.write(s + '\n')  with open('Bills.txt', 'r') as f: bill_List = [line.rstrip('\n') for line in f]  # attempt #4 with open('Bills.txt', 'w') as out_file: out_file.write('\n'.join(     bill_List)) 
+# define list of places places = ['Berlin', 'Cape Town', 'Sydney', 'Moscow']  with open('listfile.txt', 'w') as filehandle:     for listitem in places:         filehandle.write('%s\n' % listitem) 
+a_list = [&quot;abc&quot;, &quot;def&quot;, &quot;ghi&quot;] f = open(&quot;a_file.txt&quot;, &quot;w&quot;) for item in a_list:    f.write(item + &quot;\n&quot;) f.close()
+#Salvar lista em .txt with open('your_file.txt', 'w') as f:     for item in my_list:         f.write(&quot;%s\n&quot; % item) 

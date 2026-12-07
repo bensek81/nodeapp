@@ -1,0 +1,3 @@
+__code-examples__php__check_duplicate_data_in_array_php__?
+$counts = array_count_values($array);             $duplicate_title  = array_filter($array, function ($value) use ($counts) {                 return $counts[$value] &gt; 1;             });
+function has_dupes($array) {     $dupe_array = array();     foreach ($array as $val) {         if (++$dupe_array[$val] &gt; 1) {             return true;         }     }     return false; }

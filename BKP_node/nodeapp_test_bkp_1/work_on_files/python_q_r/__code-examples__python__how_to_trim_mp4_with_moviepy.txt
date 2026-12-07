@@ -1,0 +1,2 @@
+__code-examples__python__how_to_trim_mp4_with_moviepy__?
+from moviepy.video.io.ffmpeg_tools import ffmpeg_extract_subclip # ffmpeg_extract_subclip(&quot;full.mp4&quot;, start_seconds, end_seconds, targetname=&quot;cut.mp4&quot;) ffmpeg_extract_subclip(&quot;full.mp4&quot;, 60, 300, targetname=&quot;cut.mp4&quot;) 

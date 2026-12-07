@@ -1,0 +1,2 @@
+__code-examples__php__php_if_string_is_already_in_database__?
+$check_email = $pdo-&gt;query(&quot;SELECT * FROM users WHERE email='test@example.com'&quot;); if ($check_email) {     // found }

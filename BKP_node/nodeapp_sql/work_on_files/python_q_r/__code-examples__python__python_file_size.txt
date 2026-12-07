@@ -1,0 +1,6 @@
+__code-examples__python__python_file_size__?
+&gt;&gt;&gt; import os &gt;&gt;&gt; b = os.path.getsize(&quot;/path/isa_005.mp3&quot;) &gt;&gt;&gt; b 2071611
+import os  # get size in bytes path = 'path/to/file.txt' size = os.path.getsize(path)
+import os the_file_that_you_Want_to_check_the_size = os.path.getsize(&quot;The file Name&quot;) print(the_file_that_you_Want_to_check_the_size) # Your result #
+import os filepath='file1.txt' size=os.path.getsize(filepath) print(str(size) + ' Bytes') 
+import os os.path.getsize('C:\\Python27\\Lib\\genericpath.py')

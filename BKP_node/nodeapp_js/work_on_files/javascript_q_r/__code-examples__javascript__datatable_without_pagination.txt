@@ -1,0 +1,2 @@
+__code-examples__javascript__datatable_without_pagination__?
+$(document).ready(function() { &nbsp;&nbsp;&nbsp;&nbsp;$('#example').DataTable( { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&quot;paging&quot;:&nbsp;&nbsp; false, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&quot;ordering&quot;: false, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&quot;info&quot;:&nbsp;&nbsp;&nbsp;&nbsp; false &nbsp;&nbsp;&nbsp;&nbsp;} ); } ); 

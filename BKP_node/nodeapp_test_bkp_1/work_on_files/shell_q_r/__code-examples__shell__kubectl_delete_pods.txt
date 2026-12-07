@@ -1,0 +1,5 @@
+__code-examples__shell__kubectl_delete_pods__?
+kubectl delete --all pods
+kubectl delete pods &lt;pod&gt; --grace-period=0 --force 
+kubectl delete pod podname
+$ kubectl get pods -n default --no-headers=true | awk '/web-app/{print $1}'| xargs  kubectl delete -n default podpod &quot;web-app-7fb4f5bff9-8crgx&quot; deletedpod &quot;web-app-7fb4f5bff9-ftzfd&quot; deletedpod &quot;web-app-7fb4f5bff9-rrkt2&quot; deleted

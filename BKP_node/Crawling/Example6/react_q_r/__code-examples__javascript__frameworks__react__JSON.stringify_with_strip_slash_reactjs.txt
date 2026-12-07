@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__JSON.stringify_with_strip_slash_reactjs__?
+var str = '{"2003":{"1":{"2":["test"],"3":["test2"]}}}';
+var obj = {"2003":{"1":{"2":["test"],"3":["test2"]}}};
+
+console.log( JSON.stringify(str) );  // {\"2003\":{\"1\":{\"2\":[\"test\"],\"3\":[\"test2\"]}}} 
+console.log( JSON.stringify(obj) );  // {"2003":{"1":{"2":["test"],"3":["test2"]}}} 

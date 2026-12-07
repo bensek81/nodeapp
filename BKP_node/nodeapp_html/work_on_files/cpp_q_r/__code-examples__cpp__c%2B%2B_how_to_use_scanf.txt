@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_how_to_use_scanf__?
+#include &lt;stdio.h&gt;  int main() {     int a, b, c;     printf(&quot;Enter the first value:&quot;);     scanf(&quot;%d&quot;, &amp;a);     printf(&quot;Enter the second value:&quot;);     scanf(&quot;%d&quot;, &amp;b);     c = a + b;     printf(&quot;%d + %d = %d\n&quot;, a, b, c);     return 0; } 

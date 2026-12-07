@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__nodejs__node_red_http_post_request_data__?
+msg.headers = {};
+msg.headers={ 
+    'Authorization':  'whatever',
+    'Content-Type': 'application/x-www-form-urlencoded'
+};
+
+msg.payload = {};
+msg.payload={ 
+    'key': 'whatever_value'
+};
+
+return msg

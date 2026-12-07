@@ -1,0 +1,3 @@
+__code-examples__shell__bash_if_substring__?
+string='Hi substring' #To check if string has &quot;Mylong&quot; substring do if [[ $string == *&quot;substring&quot;* ]]; then   echo &quot;String has substring&quot; fi
+string='Haystack';  if [[ $string =~ &quot;Needle&quot; ]] then    echo &quot;It's there!&quot; fi

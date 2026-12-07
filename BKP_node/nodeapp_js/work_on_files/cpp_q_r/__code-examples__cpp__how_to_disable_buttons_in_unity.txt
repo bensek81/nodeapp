@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_disable_buttons_in_unity__?
+Button.interactable = false; // Uses Disabled Color And Cant Click It Button.enabled = false; // Does Not Use Disabled Color And Cant Click It Button.gameObject.SetActive(false); // Removes It From UI Entirely 

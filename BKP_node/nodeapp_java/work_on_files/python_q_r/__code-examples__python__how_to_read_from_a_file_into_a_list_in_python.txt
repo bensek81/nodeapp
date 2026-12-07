@@ -1,0 +1,4 @@
+__code-examples__python__how_to_read_from_a_file_into_a_list_in_python__?
+text_file = open(&quot;filename.dat&quot;, &quot;r&quot;) lines = text_file.readlines() print lines print len(lines) text_file.close()
+f = open(filename, &quot;r&quot;)    listItems = f.read().splitlines() 
+f = open(filename, &quot;r&quot;)    listItems = f.read().splitlines()

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_calculate_number_of_days_between_two_dates_excluding_weekends_in_oracle__?
+-- All dates between 01/07/2021 and 15/07/2021 excluding weekends SELECT CAL_DATE FROM (          SELECT to_date('01/07/2021', 'DD/MM/YYYY') + ROWNUM - 1 AS CAL_DATE          FROM ALL_OBJECTS          WHERE ROWNUM &lt;= to_date('15/07/2021', 'DD/MM/YYYY')                               - to_date('01/07/2021', 'DD/MM/YYYY') + 1) WHERE to_char(CAL_DATE, 'DY', 'NLS_DATE_LANGUAGE=AMERICAN') NOT IN ('SAT', 'SUN');

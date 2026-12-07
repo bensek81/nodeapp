@@ -1,0 +1,5 @@
+__code-examples__shell__git_shortcuts__?
+# add shortcuts for common git commands git config --global alias.co checkout git config --global alias.br branch git config --global alias.ci commit git config --global alias.st status
+$ git config --global alias.co checkout $ git config --global alias.br branch $ git config --global alias.ci commit $ git config --global alias.st status
+# Setup short form of commands to save keystrokes  git config --global alias.co checkout git config --global alias.br branch git config --global alias.ci commit git config --global alias.st status
+# Setup short form of commands to save keystrokes git config --global alias.co checkout git config --global alias.br branch git config --global alias.ci commit git config --global alias.st status git config --global alias.unstage 'reset HEAD --' git config --global alias.last 'log -1 HEAD'

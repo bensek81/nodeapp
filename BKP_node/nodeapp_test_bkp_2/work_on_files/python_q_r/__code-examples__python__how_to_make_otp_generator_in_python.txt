@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_otp_generator_in_python__?
+# Python Program for simple OTP genertaor  import random as r # function for otp generation def otpgen():     otp=&quot;&quot;     for i in range(4):         otp+=str(r.randint(1,9))     print (&quot;Your One Time Password is &quot;)     print (otp) otpgen()

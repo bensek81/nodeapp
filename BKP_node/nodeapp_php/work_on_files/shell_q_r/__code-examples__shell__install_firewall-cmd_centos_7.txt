@@ -1,0 +1,4 @@
+__code-examples__shell__install_firewall-cmd_centos_7__?
+sudo firewall-cmd --zone=public --permanent --add-port=5000/tcp sudo firewall-cmd --zone=public --permanent --add-port=4990-4999/udp sudo firewall-cmd --zone=public --permanent --list-ports 
+sudo yum install firewalld sudo systemctl enable firewalld sudo reboot
+systemctl status firewalld

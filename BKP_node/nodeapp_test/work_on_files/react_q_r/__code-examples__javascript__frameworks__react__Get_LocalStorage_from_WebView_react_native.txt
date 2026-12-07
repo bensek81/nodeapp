@@ -1,0 +1,48 @@
+__code-examples__javascript__frameworks__react__Get_LocalStorage_from_WebView_react_native__?
+import { WebView } from 'react-native-webview';
+
+const INJECTED_JAVASCRIPT = `(function() {
+  const tokenLocalStorage = window.localStorage.getItem('token');
+  window.ReactNativeWebView.postMessage(tokenLocalStorage);
+})();`;
+
+export default function App() {
+  const onMessage = (payload) => {
+    console.log('payload', payload);
+  };
+
+  return (
+    <View style={styles.container}>
+      <StatusBar style="auto" />
+      <WebView
+        source={{ uri: 'https://somewebsite.com/login' }}
+        injectedJavaScript={INJECTED_JAVASCRIPT}
+        onMessage={onMessage}
+      />
+    </View>
+  );
+}
+__code-examples__javascript__frameworks__react__Get_LocalStorage_from_WebView_react_native__?
+import { WebView } from 'react-native-webview';
+
+const INJECTED_JAVASCRIPT = `(function() {
+  const tokenLocalStorage = window.localStorage.getItem('token');
+  window.ReactNativeWebView.postMessage(tokenLocalStorage);
+})();`;
+
+export default function App() {
+  const onMessage = (payload) => {
+    console.log('payload', payload);
+  };
+
+  return (
+    <View style={styles.container}>
+      <StatusBar style="auto" />
+      <WebView
+        source={{ uri: 'https://somewebsite.com/login' }}
+        injectedJavaScript={INJECTED_JAVASCRIPT}
+        onMessage={onMessage}
+      />
+    </View>
+  );
+}

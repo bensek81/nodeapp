@@ -1,0 +1,7 @@
+__code-examples__html__html_how_to_add_an_image__?
+&lt;img src=&quot;image.png&quot; alt=&quot;Description for image&quot; width=&quot;250&quot; height=&quot;250&quot;&gt;
+&lt;img src=&quot;flowers.jpg&quot; alt=&quot;flowers&quot;&gt;  //Always add the image type (jpg,png, etc) Adding alt text is also good coding practice :)
+&lt;html&gt;   &lt;head&gt;   &lt;/head&gt; 	&lt;body&gt;   &lt;img src=&quot;exampel.end&quot;&gt;     &lt;/img&gt;   &lt;/body&gt;         &lt;/html&gt;
+&lt;img src=&quot;image.jps&quot;&gt; //image.jpg is where you would put the inage source.
+&lt;img src=&quot;image.jpg&quot;&gt;
+&lt;img src=&quot;[image link here]&quot; alt=&quot;[alt text here]&quot;&gt;  &lt;!-- the src attribute defines an image link--&gt; &lt;!-- the alt attribute shows text when the browser cannot show the image--&gt; &lt;!-- When using semantics, the &lt;img&gt; should be surrounded by &lt;figure&gt; elements.--&gt;  &lt;figure&gt;   &lt;img src=&quot;link.jpg&quot; alt=&quot;an image&quot;&gt; &lt;/figure&gt;

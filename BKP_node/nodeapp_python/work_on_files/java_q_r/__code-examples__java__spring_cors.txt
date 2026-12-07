@@ -1,0 +1,4 @@
+__code-examples__java__spring_cors__?
+@Override 	public void configure(HttpSecurity http) throws Exception { 		http.cors().configurationSource(request -&gt; new CorsConfiguration().applyPermitDefaultValues())  		// ... 	}   	@Bean 	public WebMvcConfigurer corsConfigurer() { 		return new WebMvcConfigurer() { 			@Override 			public void addCorsMappings(CorsRegistry registry) { 				registry.addMapping(&quot;/**&quot;) 				.allowedOrigins(&quot;*&quot;) 				.allowedMethods(&quot;GET&quot;, &quot;PUT&quot;, &quot;POST&quot;, &quot;PATCH&quot;, &quot;DELETE&quot;, &quot;OPTIONS&quot;); 			} 		}; 	}
+@CrossOrigin 
+	public WebMvcConfigurer corsConfigurer() { 		return new WebMvcConfigurer() { 			@Override 			public void addCorsMappings(CorsRegistry registry) { 				registry.addMapping(&quot;/greeting-javaconfig&quot;).allowedOrigins(&quot;http://localhost:9000&quot;); 			} 		}; 	}Copy

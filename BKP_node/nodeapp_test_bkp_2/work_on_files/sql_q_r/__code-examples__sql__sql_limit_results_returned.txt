@@ -1,0 +1,2 @@
+__code-examples__sql__sql_limit_results_returned__?
+-- MySql SELECT * FROM emp ORDER BY sal DESC LIMIT 5;	 -- SQL Server  SELECT TOP 5 * FROM emp ORDER BY sal DESC;	 -- Oracle &lt; 11g  SELECT * FROM ( SELECT * FROM emp ORDER BY sal DESC ) WHERE ROWNUM &lt;= 5; -- Oracle 12c + SELECT * FROM emp ORDER BY sal DESC FETCH FIRST 5 ROWS ONLY;	

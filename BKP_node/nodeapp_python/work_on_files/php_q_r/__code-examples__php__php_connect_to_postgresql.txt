@@ -1,0 +1,2 @@
+__code-examples__php__php_connect_to_postgresql__?
+&lt;?php     $db_connection = pg_connect(&quot;host=localhost dbname=dbname user=username password=password&quot;); 	$result = pg_query($db_connection, &quot;SELECT lastname FROM employees&quot;); ?&gt; &lt;?php  // with PDO     $myPDO = new PDO('pgsql:host=localhost;dbname=dbname', 'username', 'password'); 	$result = $myPDO-&gt;query(&quot;SELECT lastname FROM employees&quot;); ?&gt;

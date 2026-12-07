@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_turn_of_autocomplete_in_react_hook_form_material_ui__?
+ <TextField
+                inputRef={input}
+                {...params}
+                inputProps={{
+                    ...params.inputProps,
+                    autoComplete: "disabled", // disable autocomplete and autofill
+                }}
+                margin="none"
+                fullWidth
+            />

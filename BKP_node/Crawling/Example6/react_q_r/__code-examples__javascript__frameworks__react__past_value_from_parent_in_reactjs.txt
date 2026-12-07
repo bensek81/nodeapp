@@ -1,0 +1,46 @@
+__code-examples__javascript__frameworks__react__past_value_from_parent_in_reactjs__?
+class ParentComponent extends React.Component {
+
+    state = { language: '' }
+
+    handleLanguage = (langValue) => {
+        this.setState({language: langValue});
+    }
+
+    render() {
+         return (
+                <div className="col-sm-9">
+                    <SelectLanguage onSelectLanguage={this.handleLanguage} /> 
+                </div>
+        )
+     }
+}
+__code-examples__javascript__frameworks__react__past_value_from_parent_in_reactjs__?
+var json = require("json!../languages.json");
+var jsonArray = json.languages;
+
+export class SelectLanguage extends React.Component {
+    state = {
+            selectedCode: '',
+            selectedLanguage: jsonArray[0],
+        }
+
+    handleLangChange = () => {
+        var lang = this.dropdown.value;
+        this.props.onSelectLanguage(lang);            
+    }
+
+    render() {
+        return (
+            <div>
+                <DropdownList ref={(ref) => this.dropdown = ref}
+                    data={jsonArray} 
+                    valueField='lang' textField='lang'
+                    caseSensitive={false} 
+                    minLength={3}
+                    filter='contains'
+                    onChange={this.handleLangChange} />
+            </div>            
+        );
+    }
+}

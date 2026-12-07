@@ -1,0 +1,45 @@
+__code-examples__javascript__frameworks__react__import_in_react__?
+import React from 'react';
+import ReactDOM from 'react-dom';__code-examples__javascript__frameworks__react__import_in_react__?
+import React from 'react';
+import {Text} from 'react-native';
+
+export default function Cat() {
+  return (
+    <Text>Hello, I am your cat!</Text>
+  );
+}__code-examples__javascript__frameworks__react__import_in_react__?
+/* ###### Import in React.js ###### */
+// Importing default export:
+import GIVEN_NAME from 'ADDRESS'
+
+// Importing named values:
+import { PARA_NAME } from 'ADDRESS'
+
+// Importing a combination of Default Exports and Named Values:
+import GIVEN_NAME, { PARA_NAME, ... } from 'ADDRESS'__code-examples__javascript__frameworks__react__import_in_react__?
+// ES5
+var React = require('react');
+ 
+// ES6
+import React from 'react';
+__code-examples__javascript__frameworks__react__import_in_react__?
+//Export single component in react.js
+import React from "react";
+
+function MyInfo() {
+    return (
+      <div>
+        <h1>Swapnil</h1>
+        <p>Hy this is Swapnil, I have no idea who I am</p>
+        <ul>
+          <li>Ladakh</li>
+          <li>Himachal Pradesh</li>
+          <li>Vellangiri Mountains</li>
+        </ul>
+      </div>
+    )
+  }
+
+export default MyInfo__code-examples__javascript__frameworks__react__import_in_react__?
+import Footer from '../../components/Footer/Footer';

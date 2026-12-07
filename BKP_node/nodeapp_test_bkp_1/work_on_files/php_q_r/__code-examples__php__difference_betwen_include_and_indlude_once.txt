@@ -1,0 +1,2 @@
+__code-examples__php__difference_betwen_include_and_indlude_once__?
+&quot;There is only one difference between include() and include_once().  If the code from a file has been already included then it will not be included again if we use include_once(). Means include_once() include the file only onceat a time.&quot;  include('filename'); include_once('filename');

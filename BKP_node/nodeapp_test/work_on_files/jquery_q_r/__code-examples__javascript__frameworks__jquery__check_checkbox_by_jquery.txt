@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+$('.myCheckbox').prop('checked', true);
+$('.myCheckbox').prop('checked', false);__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+$("checkbox").is(":checked")__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+// Check a checkbox
+$(selector).prop('checked', true);
+// Un-check a checkbox
+$(selector).prop('checked', false);
+// Determine if checked or not
+isChecked = $(selector).prop('checked');__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+if ($('#grepperRocks').is(':checked')) {
+	// this checkbox is checked
+}__code-examples__javascript__frameworks__jquery__check_checkbox_by_jquery__?
+$('.myCheckbox')[0].checked = true;
+$('.myCheckbox')[0].checked = false;

@@ -1,0 +1,5 @@
+__code-examples__shell__storage%2Flogs%2Flaravel.log%22_could_not_be_opened%3A_failed_to_open_stream%3A_Permission_denied__?
+$ chmod -R 775 storage bootstrap/cache 
+ chmod 777 -R storage bootstrap/cache
+# setenforce 0 
+Reference link if giving a permission doesn't solved your issue https://www.digitalocean.com/community/questions/the-stream-or-file-var-www-html-myscipt-storage-logs-laravel-log-could-not-be-opened-failed-to-open-stream-permission-denied

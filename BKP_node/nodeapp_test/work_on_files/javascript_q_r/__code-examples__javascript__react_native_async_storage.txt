@@ -1,0 +1,4 @@
+__code-examples__javascript__react_native_async_storage__?
+yarn add @react-native-async-storage/async-storage  import AsyncStorage from '@react-native-async-storage/async-storage'; // store item const storeData = async (value) =&gt; {		   try {     await AsyncStorage.setItem('@storage_Key', value)   } catch (e) {     // saving error   } } // get item const getData = async () =&gt; {   try {     const value = await AsyncStorage.getItem('@storage_Key')     if(value !== null) {       // value previously stored     }   } catch(e) {     // error reading value   } }
+npm i @react-native-community/async-storage
+npm install react-native-storage npm install @react-native-community/async-storage 

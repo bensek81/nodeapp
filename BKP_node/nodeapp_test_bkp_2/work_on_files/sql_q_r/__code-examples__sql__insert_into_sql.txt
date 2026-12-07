@@ -1,0 +1,7 @@
+__code-examples__sql__insert_into_sql__?
+--sql insert quest example INSERT INTO table_name (column1, column2, column3, ...) VALUES (value1, value2, value3, ...); 
+-- Note: This is specifically for SQL - Oracle -- --------------------------------------------------------------- -- OPTION 1: Insert specific values (other values will be null)  -- syntax  INSERT INTO &lt;TABLE_NAME&gt; (&lt;column1&gt;,&lt;column2&gt;,&lt;column3&gt;,...)  VALUES (&lt;value1&gt;,&lt;value2&gt;,&lt;value3&gt;,...);  -- example INSERT INTO SALES (SALE_ID,ITEM_ID,QUANTITY,AMOUNT) VALUES (631,13,4,59.99); -- --------------------------------------------------------------- -- OPTION 2: Insert a value for every field  -- syntax INSERT INTO &lt;TABLE_NAME&gt; VALUES (&lt;value1&gt;,&lt;value2&gt;,...,&lt;valueN&gt;);  -- example (SALES table only consists of 4 columns) INSERT INTO SALES VALUES (631,13,4,59.99); -- ---------------------------------------------------------------
+--format INSERT INTO Customers (CustomerName, City, Country) SELECT SupplierName, City, Country FROM Suppliers;  --examples INSERT INTO Customers (CustomerName, City, Country) SELECT SupplierName, City, Country FROM Suppliers;
+INSERT INTO table1 (emp_id, fname) SELECT emp_id, fname  FROM table2 WHERE status = 'Active';
+INSERT INTO table2 SELECT * FROM table1 WHERE condition;
+/*No List parameters */ INSERT INTO table_name  VALUES (value1, value2, value3, ...); 

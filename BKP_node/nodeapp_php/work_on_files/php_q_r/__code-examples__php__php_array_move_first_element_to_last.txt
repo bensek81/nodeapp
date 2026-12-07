@@ -1,0 +1,2 @@
+__code-examples__php__php_array_move_first_element_to_last__?
+$array = array(&quot;PHP&quot;, &quot;JS&quot;, &quot;JAVA&quot;); $first_element = array_shift($array); $array[count($array) + 1] = $first_element; print_r($array);

@@ -1,0 +1,2 @@
+__code-examples__java__send_whatsapp_message_java_android_studio__?
+//Java / Android_Studio : best Answer ...                             Intent In_Whats = new Intent(Intent.ACTION_VIEW);               In_Whats.setData(Uri.parse(&quot; http://api.whatsapp.com/send?phone=+99999999999&amp;&amp;text=Hi &quot;));               startActivity(In_Whats); 

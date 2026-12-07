@@ -1,0 +1,2 @@
+__code-examples__python__disable_DevTools_listening_on_ws%3A%2F%2F127.0.0.1_python__?
+options = webdriver.ChromeOptions() options.add_experimental_option('excludeSwitches', ['enable-logging']) driver = webdriver.Chrome(executable_path='&lt;path-to-chrome&gt;', options=options) 

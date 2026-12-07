@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_delete_rows__?
+DELETE FROM products WHERE product_id=1;
+DELETE FROM table_name [WHERE Clause]
+DELETE FROM `table_name` [WHERE condition];
+DELETE FROM table_name WHERE condition; In this statement: First, specify the table from which you delete data. Second, use a condition to specify which rows to delete in the WHERE clause.  for example: DELETE FROM customers WHERE id = 1;
+DELETE FROM table_name WHERE condition;
+To delete data from a table, you use the MySQL DELETE statement. The following illustrates the syntax of the DELETE statement:  DELETE FROM table_name WHERE condition; In this statement:  First, specify the table from which you delete data. Second, use a condition to specify which rows to delete in the WHERE clause. The DELETE statement will delete rows that match the condition,

@@ -1,0 +1,2 @@
+__code-examples__html__java_replace_all_html_tags__?
+public static String html2text(String html) {     return Jsoup.parse(html).text(); }

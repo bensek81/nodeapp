@@ -1,0 +1,2 @@
+__code-examples__java__java_print_stacktrace_to_file__?
+//printStackTrace() can accept PrintWriter or PrintStream as argument catch (Exception e) {      PrintWriter pw = new PrintWriter(new File(&quot;file.txt&quot;));     e.printStackTrace(pw);     pw.close(); }  /*Credits:  Stackoverflow Users:  Less (https://stackoverflow.com/users/587318/less) Qnan (https://stackoverflow.com/users/190670/qnan)*/

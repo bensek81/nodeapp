@@ -1,0 +1,7 @@
+__code-examples__shell__install_virtualenv__?
+pip install virtualenv  activate it by doing this: cd myproject/Scripts/activate
+python3 -m venv env python -m virtualenv env #py2  source env/bin/activate  #all this is on same directory 
+pip install virtualenv cd projectfolder #go to project folder virtualenv projectname #create the folder projectname  source projectname/bin/activate
+pip install virtualenv # install first cd projectfolder # go to project folder python -m venv ./venv # Create a virtual environment named venv Activate.ps1 # (powershell) start the file  to start the environment activate.bat # (cmd) start the file  to start the environment # if it worked you'll see a (venv) in front of your cursor path
+ # ------- How to use a virtual environment on MAC? -------- # # Use the command line to:   1&ordm; - Instal Python3 and pip3        2&ordm; - Create a folder for your virtual environment:     &gt;&gt; cd &quot;path_to_the_place_you_want_to_locate_your_folder&quot;      &gt;&gt; python3 -m venv &quot;name_of_env&quot;        3&ordm; - Activate this virtual environment:    &gt;&gt; source &quot;name_of_env&quot;/bin/activate        4&ordm; - Now you can install new things inside this environment:      &gt;&gt; pip3 install django  # for example   
+python3 -m venv env 

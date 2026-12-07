@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__how_to_redirect_to_a_website_in_react__?
+window.location.href = "http://mywebsite.com/home.html";__code-examples__javascript__frameworks__react__how_to_redirect_to_a_website_in_react__?
+import { Route, Redirect } from 'react-router'
+
+<Route exact path="/" render={() => (
+  loggedIn ? (
+    <Redirect to="/dashboard"/>
+  ) : (
+    <PublicHomePage/>
+  )
+)}/>__code-examples__javascript__frameworks__react__how_to_redirect_to_a_website_in_react__?
+window.location.href = 'http://domain.com';__code-examples__javascript__frameworks__react__how_to_redirect_to_a_website_in_react__?
+<Route exact path="/">
+  {loggedIn ? <Redirect to="/dashboard" /> : <PublicHomePage />}
+</Route>

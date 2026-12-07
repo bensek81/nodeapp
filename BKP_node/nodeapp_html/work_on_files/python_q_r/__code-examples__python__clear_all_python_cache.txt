@@ -1,0 +1,4 @@
+__code-examples__python__clear_all_python_cache__?
+find . | grep -E &quot;(__pycache__|\.pyc|\.pyo$)&quot; | xargs rm -rf
+find . | grep -E &quot;(__pycache__|\.pyc|\.pyo$)&quot; | xargs rm -rf 
+a = 10 print a   del a        print a      ## throws an error here because it's been deleted already.

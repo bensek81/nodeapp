@@ -1,0 +1,2 @@
+__code-examples__javascript__serialize_and_send_form_data_jquery_ajax__?
+$.ajax({     type : 'POST',     url : 'url',     data : $('#form').serialize() }

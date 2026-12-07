@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_change_page_on_click__?
+$('#someButton').click(function() {
+    window.location.href = '/some/new/page';
+    return false;
+});__code-examples__javascript__frameworks__jquery__jquery_change_page_on_click__?
+$('#link').click(function(){
+  alert("Clicked");
+  window.location.href="http://smashingmagazine.com";
+});

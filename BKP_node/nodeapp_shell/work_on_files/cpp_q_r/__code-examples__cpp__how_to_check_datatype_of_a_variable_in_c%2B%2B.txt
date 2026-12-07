@@ -1,0 +1,3 @@
+__code-examples__cpp__how_to_check_datatype_of_a_variable_in_c%2B%2B__?
+#include &lt;typeinfo&gt; ... cout &lt;&lt; typeid(variable).name() &lt;&lt; endl;
+int k; cout &lt;&lt; typeid(k).name() &lt;&lt; endl;

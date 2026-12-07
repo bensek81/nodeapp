@@ -1,0 +1,3 @@
+__code-examples__javascript__select2_find_option_by_text__?
+let long_name = 'Australia'; let $element = $('.country-js') let val = $element.find(&quot;option:contains('&quot;+long_name+&quot;')&quot;).val() $element.val(val).trigger('change.select2'); 
+$(&quot;#select&quot;).select2(&quot;val&quot;, $(&quot;#select option:contains('Text')&quot;).val() ); 

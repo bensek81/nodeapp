@@ -1,0 +1,8 @@
+37
+
+Tue Oct 12 2021 09:53:36 GMT+0000 (temps universel coordonné)
+
+ CRETE DATABASE AND ADD USER
+
+GRANT ALL PRIVILEGES ON DATABASE guru99 TO mytest;
+

@@ -1,0 +1,2 @@
+__code-examples__cpp__lpcwstr_to_string_c%2B%2B__?
+int main { 	std::string stringtoconvert;  	std::wstring temp = std::wstring(stringtoconvert.begin(), stringtoconvert.end()); 	LPCWSTR lpcwstr = temp.c_str(); }

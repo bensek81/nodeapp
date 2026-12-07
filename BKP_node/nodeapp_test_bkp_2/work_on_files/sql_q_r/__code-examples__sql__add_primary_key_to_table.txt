@@ -1,0 +1,4 @@
+__code-examples__sql__add_primary_key_to_table__?
+alter table Persion add primary key (persionId,Pname,PMID) 
+ALTER TABLE Persons  ADD PRIMARY KEY (ID); 
+CREATE TABLE Persons (     ID int NOT NULL,     LastName varchar(255) NOT NULL,     FirstName varchar(255),     Age int,     PRIMARY KEY (ID) );

@@ -1,0 +1,5 @@
+__code-examples__html__how_to_stop_screen_rotation_in_android_code__?
+android:screenOrientation=&quot;portrait&quot; 
+&lt;!-- inside of your AndroidManifest.xml --&gt; &lt;activity android:name=&quot;.MainActivity&quot; 		  android:screenOrientation=&quot;portrait&quot;/&gt;
+&lt;activity         ...         ...         android:screenOrientation=&quot;nosensor&quot;&gt;
+android:screenOrientation=&quot;portrait or landscape&quot; 

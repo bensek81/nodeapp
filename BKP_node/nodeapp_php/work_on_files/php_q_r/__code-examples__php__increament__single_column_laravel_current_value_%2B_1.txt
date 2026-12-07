@@ -1,0 +1,2 @@
+__code-examples__php__increament__single_column_laravel_current_value_%2B_1__?
+Product::increment('count' , 5); // count + 5  Product::decrement('count', 5); // count - 5  ---------------Or-----------------------    Product::where('product_id', $product-&gt;id)     -&gt;update([       'count'=&gt; DB::raw('count+1'),        'last_count_increased_at' =&gt; Carbon::now()     ]);

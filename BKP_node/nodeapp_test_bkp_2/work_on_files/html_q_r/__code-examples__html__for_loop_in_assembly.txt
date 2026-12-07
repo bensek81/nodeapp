@@ -1,0 +1,2 @@
+__code-examples__html__for_loop_in_assembly__?
+        xor cx,cx   ; cx-register is the counter, set to 0 loop1   nop         ; Whatever you wanna do goes here, should not change cx         inc cx      ; Increment         cmp cx,3    ; Compare cx to the limit         jle loop1   ; Loop while less or equal

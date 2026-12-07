@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__formatar_data_com_jquery__?
+var data = '2016-12-08 00:00:00.0';
+var dataFormatada = data.replace(/(\d*)-(\d*)-(\d*).*/, '$1-$2-$3');
+console.log(dataFormatada);

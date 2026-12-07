@@ -1,0 +1,11 @@
+1327
+
+Tue Oct 12 2021 10:55:48 GMT+0100 (GMT+01:00)
+
+ how to download data with sql
+
+select
+  *
+from
+  data;
+

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_function_default_argument__?
+void point(int x = 3, int y = 4); &nbsp; point(1,2); // calls point(1,2) point(1);   // calls point(1,4) point();    // calls point(3,4)

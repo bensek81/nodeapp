@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_prime__?
+#include &lt;bits/stdc++.h&gt;  using namespace std;  int main() {     int prime;     cin &gt;&gt; prime; // input should be greater then 0     bool is_prime = true;      for (int i = 2; i * i &lt;= prime; i++)     {         if (prime % i == 0)         {             is_prime = false;             break;         }     }      if (is_prime)     {         cout &lt;&lt; &quot;Prime number&quot; &lt;&lt; endl;     }     else     {         cout &lt;&lt; &quot;Not Prime number&quot; &lt;&lt; endl;     }     return 0; }

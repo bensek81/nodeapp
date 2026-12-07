@@ -1,0 +1,2 @@
+__code-examples__python__%3E%3E%3E_import_numpy_Illegal_instruction_%28core_dumped%29__?
+Confirmed. Just for the record, this solution (overriding environment variable) allows numpy to be loaded despite the wrong CPU detection:  &gt;&gt;&gt; import os &gt;&gt;&gt; os.environ[&quot;OPENBLAS_CORETYPE&quot;] = &quot;nehalem&quot; &gt;&gt;&gt; import numpy as np &gt;&gt;&gt;

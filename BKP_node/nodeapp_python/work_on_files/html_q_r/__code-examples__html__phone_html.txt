@@ -1,0 +1,7 @@
+__code-examples__html__phone_html__?
+One click should open the phone dialler and input the number to be called. &lt;a href=&quot;tel:5551234567&quot;&gt;Call (555)123-4567&lt;/a&gt;
+Area code with dashes, 1 and + sign  &lt;a href=&quot;tel:+1-555-555-1212&quot;&gt;555-555-1212&lt;/a&gt; Area code with no dashes, 1 and + sign  &lt;a href=&quot;tel:+15555551212&quot;&gt;555-555-1212&lt;/a&gt;
+&lt;a href=&quot;tel:0123456789&quot;&gt;Click to call&lt;/a&gt; &lt;!-- Adds country code with + --&gt; &lt;a href=&quot;tel:+0123456789&quot;&gt;Click to call&lt;/a&gt;  &lt;!-- Adds a 1 second pause (p) then dial 123 after phone number --&gt; &lt;a href=&quot;tel:0123456789p123&quot;&gt;Click to call&lt;/a&gt; 
+&lt;a href=&quot;tel:+5511981724236&quot;&gt;98172-4236&lt;/a&gt;
+&lt;a href=&quot;tel:5551234567&quot;&gt;&lt;img src=&quot;callme.jpg&quot; /&gt;&lt;/a&gt;
+&lt;a href=&quot;tel:1234567&quot;&gt;Call 123-4567&lt;/a&gt; 

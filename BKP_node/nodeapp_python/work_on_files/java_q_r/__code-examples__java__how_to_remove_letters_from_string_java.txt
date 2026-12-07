@@ -1,0 +1,4 @@
+__code-examples__java__how_to_remove_letters_from_string_java__?
+String str = &quot;abcdDCBA123&quot;; String strNew = str.replace(&quot;a&quot;, &quot;&quot;); // strNew is 'bcdDCBA123'
+# subString(int start, int end);  String a = &quot;Hello!&quot;; b = a.subString(0,a.length()-1) #Remove the last String # b should be &quot;Hello&quot; then
+public extractLetters(String str){ 	String result=&quot;&quot;; 	for(int i= 0; i&lt; str.length; i++){ 	    if(Character.isLetter(str.charAt(i))){ 	    result+=str.charAt(i); 	  	} 	}

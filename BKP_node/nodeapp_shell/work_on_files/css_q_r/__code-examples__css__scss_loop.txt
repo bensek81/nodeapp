@@ -1,0 +1,6 @@
+__code-examples__css__scss_loop__?
+@for $i from 1 through 6 {     .grid-#{$i} {         width: 100px*$i;     } }
+@for $i from 1 through 3 {   ul:nth-child(3n + #{$i}) {     background-color: lighten($base-color, $i * 5%);   } }
+@for $i from 1 through 3 {   ul:nth-child(3n + #{$i}) {    color: blue;   } }
+$base-color: #036;  @for $i from 1 through 3 {   ul:nth-child(3n + #{$i}) {     background-color: lighten($base-color, $i * 5%);   } }     
+@each $theme-name, $theme-color in $colors-theme-bo {   .theme-#{$theme-name} {     color: $theme-color;   } }

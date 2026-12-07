@@ -1,0 +1,5 @@
+__code-examples__java__check_java_version_linux__?
+//1.6 and higher versions java -version 
+sudo update-alternatives --display java 
+java -version
+sudo update-alternatives --config java 

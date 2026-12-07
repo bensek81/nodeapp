@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__javascript_jquery_get_form_field_value__?
+         $(document).ready(function(){
+         
+             $("#buttonSet").click(function () {
+                 $("#txtBox").val("Amit");
+                 $("input:radio").val(["male"]);
+                 $("#buttonGet").removeAttr('disabled');
+            });
+             $("#buttonGet").click(function () {
+                $("#result").html(
+                    $("#txtBox").val() + "<br/>" +
+                    $("input:radio[name=rd]:checked").val()
+                );
+            });
+         });

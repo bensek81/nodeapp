@@ -1,0 +1,5 @@
+__code-examples__html__get_data_from_fetch_response_html__?
+fetch('http://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v0002/?gameid=221380') &nbsp;&nbsp;&nbsp;&nbsp;.then(function(response) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return response.json(); &nbsp;&nbsp;&nbsp; }) &nbsp;&nbsp;&nbsp; .then(function(myJson) { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;console.log(JSON.stringify(myJson)); &nbsp;&nbsp;&nbsp;&nbsp;}); 
+fetch(url).then(function(response) {   response.text().then(function(dataFromServer) {     //do stuff   }); });
+fetch('/about').then(function (response) { 	// The API call was successful! 	return response.text(); }).then(function (html) {  	// Convert the HTML string into a document object 	var parser = new DOMParser(); 	var doc = parser.parseFromString(html, 'text/html');  	// Get the image file 	var img = doc.querySelector('img'); 	console.log(img);  }).catch(function (err) { 	// There was an error 	console.warn('Something went wrong.', err); }); 
+.catch(function() {  });

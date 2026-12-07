@@ -1,0 +1,2 @@
+__code-examples__cpp__gcc_suppress_warning_inline__?
+#pragma GCC diagnostic push #pragma GCC diagnostic ignored &quot;-Wunused-parameter&quot;  void f(int a, int b) {     std::cout &lt;&lt; a &lt;&lt; '\n';     // we are not using b! }  #pragma GCC diagnostic pop

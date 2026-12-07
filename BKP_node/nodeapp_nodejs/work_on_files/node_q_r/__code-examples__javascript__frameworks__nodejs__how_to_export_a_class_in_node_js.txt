@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__nodejs__how_to_export_a_class_in_node_js__?
+module.exports = class Person {
+	constructor(firstName, lastName) {
+		this.firstName = firstName;
+		this.lastName = lastName;
+	}
+
+	display() {
+		console.log(this.firstName + " " + this.lastName);
+	}
+}class TestClass {
+  
+}
+
+module.exports.TestClass = TestClass;
+module.exports ={
+ //functions
+}

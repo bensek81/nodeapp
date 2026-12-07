@@ -1,0 +1,2 @@
+__code-examples__java__how_to_do_substring_java__?
+class Main {   public static void main (String[] args) {          String str = &quot;Hello World!&quot;;          String firstWord = str.substring(0, 5);     //two parameters are start and end index: (inclusive, non-inclusive)          String secondWord = str.substring(6, 11);          //firstWord has string &quot;Hello&quot;     //secondWord has string &quot;World&quot;   } }

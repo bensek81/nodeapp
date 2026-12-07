@@ -1,0 +1,2 @@
+__code-examples__javascript__get_header_height_jquery__?
+var headerHeight = $('header').outerHeight();  $(window).scroll(function () {     if ($(window).scrollTop() &gt; headerHeight) {          $('#top_nav').slideDown(&quot;slow&quot;);     }     else{         $('#top_nav').slideUp(&quot;fast&quot;);     } });

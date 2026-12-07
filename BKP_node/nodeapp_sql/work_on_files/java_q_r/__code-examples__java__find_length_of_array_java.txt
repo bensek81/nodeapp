@@ -1,0 +1,7 @@
+__code-examples__java__find_length_of_array_java__?
+/** * An Example to get the Array Length is Java */ public class ArrayLengthJava { public static void main(String[] args) { String[] myArray = { &quot;I&quot;, &quot;Love&quot;, &quot;Music&quot; }; int arrayLength = myArray.length; //array length attribute System.out.println(&quot;The length of the array is: &quot; + arrayLength); } } 
+Int[] array = {1,2,3}; int lengthOfArray = array.length; /** Finding the length of the array and storing it */ System.out.println(String.valueOf(lengthOfArray)); /** Should print out 3, String.value Of() is optional as printLn does this automatically. */
+let coolCars = ['ford', 'chevy']; //to find length, use the array's built in method let length = coolCars.length; //length == 2.
+arr.length;
+class Main {   public static void main(String[] args) {     // Creating an array called x.     String[] x = new String[]{&quot;This&quot;, &quot;Should&quot;, &quot;return&quot;, &quot;4&quot;};     // &quot;x.length&quot; finds the length of the array &quot;x&quot;.     System.out.println(x.length);     // returns 4   } }
+arrayname.length

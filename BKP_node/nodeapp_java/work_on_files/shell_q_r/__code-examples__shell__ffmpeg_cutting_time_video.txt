@@ -1,0 +1,2 @@
+__code-examples__shell__ffmpeg_cutting_time_video__?
+ffmpeg -i input.mp4 -ss 00:00:30 -t 00:00:30 -async 1 output.mp4  # -ss start poin # -t time record 

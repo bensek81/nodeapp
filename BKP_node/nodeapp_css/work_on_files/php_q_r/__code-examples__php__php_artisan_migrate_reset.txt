@@ -1,0 +1,7 @@
+__code-examples__php__php_artisan_migrate_reset__?
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh
+// use the make:migration Artisan command to generate a database migration php artisan make:migration create_flights_table  // use --create to indicate whether the migration will be creating a new table php artisan make:migration create_flights_table --create=flights  // use --table to indicate the table name php artisan make:migration add_destination_to_flights_table --table=flights
+php artisan migrate:reset
+Schema::table('users', function ($table) {     $table-&gt;string('email')-&gt;after('id')-&gt;nullable(); });
+php artisan migrate:status
+php artisan make:Model Product -m -c  --resource

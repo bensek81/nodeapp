@@ -1,0 +1,2 @@
+__code-examples__css__D%C3%A9finir_le_nombre_minimum_de_mots_sur_les_publications_WordPress__?
+&lt;?php function minWord($content){ global $post; $num = 900; //set this to the minimum number of words $content = $post-&gt;post_content; if (str_word_count($content) &lt; $num) wp_die( __('Error: your post is below the minimum word count.') ); } add_action('publish_post', 'minWord'); ?&gt;

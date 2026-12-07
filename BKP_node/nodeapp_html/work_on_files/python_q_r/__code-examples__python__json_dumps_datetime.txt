@@ -1,0 +1,2 @@
+__code-examples__python__json_dumps_datetime__?
+def myconverter(o):     if isinstance(o, datetime.datetime):         return o.__str__()  print(json.dumps(d, default = myconverter))

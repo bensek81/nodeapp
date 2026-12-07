@@ -1,0 +1,4 @@
+__code-examples__html__use_disabled%3D_in_button__?
+&lt;button type=&quot;button&quot; disabled&gt;This button is disabled&lt;/button&gt;
+ .disabled { &nbsp; opacity: 0.6; &nbsp;&nbsp;cursor: not-allowed; } 
+&lt;button type=&quot;button&quot; disabled={condition? condition_true : condition_false}&gt;Disabled with ternary&lt;/button&gt;  ex: disabled={coin &gt; 0 ? buy_a_car() : &quot;No money&quot;}

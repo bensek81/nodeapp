@@ -1,0 +1,2 @@
+__code-examples__css__increase_width_from_right_to_left_css__?
+&lt;div class=&quot;icon&quot;&gt;    test &lt;/div&gt; &lt;style&gt; 	.icon{       width: 128px;       height: 128px;       background: url(icons.png) no-repeat red;       background-position: left top;       -webkit-transition: width .2s;       position:absolute;       top:0; right:0;    }   .icon:hover{       width:250px } &lt;/style&gt;

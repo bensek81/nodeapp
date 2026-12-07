@@ -1,0 +1,2 @@
+__code-examples__java__feignException_byteBuffer_to_string__?
+String s = StandardCharsets.UTF_8.decode(byteBuffer).toString();

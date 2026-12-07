@@ -1,0 +1,6 @@
+__code-examples__python__pandas_profiling__?
+//get the latest version of pandas_profiling import numpy as np import pandas as pd import pandas_profiling  df1=pd.read_csv(&lt;File path&gt;)  profile = df1.profile_report(title=&quot;&lt;give any name you want&gt;&quot;) profile.to_file(output_file=&quot;&lt;givefilename&gt;.html&quot;)
+!pip install https://github.com/pandas-profiling/pandas-profiling/archive/master.zip    from pandas_profiling import ProfileReport  profile = ProfileReport(df, title='Pandas Profiling Report', explorative=True) profile.to_widgets()
+import numpy as np import pandas as pd from pandas_profiling import ProfileReport profile = ProfileReport(train, title=&quot;Pandas Profiling Report&quot;) profile.to_widgets() profile.to_file(&quot;your_report.html&quot;)
+profile = df.profile_report(title=&rsquo;Pandas Profiling Report&rsquo;)profile.to_file(output_file=&rdquo;Pandas Profiling Report &mdash; AirBNB .html&rdquo;)
+# You can download pandas-profiling by installing the version that runs on your computer for me this worked: pip install pandas-profiling==1.1.0 # Paste this in the terminal # Now type pip install pandas-profiling in your terminal it will say, Requirment already satisfied.

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_loop_through_collection__?
+$users = App\User::where('active', 1)-&gt;get();  foreach ($users as $user) {     echo $user-&gt;name; }

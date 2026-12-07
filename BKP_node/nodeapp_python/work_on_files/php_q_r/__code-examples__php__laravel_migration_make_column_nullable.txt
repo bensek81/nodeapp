@@ -1,0 +1,2 @@
+__code-examples__php__laravel_migration_make_column_nullable__?
+Schema::table('users', function($table) {     $table-&gt;string('name', 50)-&gt;nullable()-&gt;change(); });  This is the correct syntax to revert the migration:  $table-&gt;integer('user_id')-&gt;unsigned()-&gt;nullable(false)-&gt;change(); 

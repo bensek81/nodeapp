@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_view_from_multiple_tables__?
+CREATE VIEW V AS (    SELECT i.country,i.year,p.pop,f.food,i.income FROM     INCOME i   LEFT JOIN      POP p    ON     i.country=p.country   LEFT JOIN     Food f   ON      i.country=f.country   WHERE      i.year=p.year   AND     i.year=f.year );

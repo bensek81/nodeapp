@@ -1,0 +1,6 @@
+__code-examples__php__get_specific_key_value_from_array_php__?
+$cnt = count(array_filter($array,function($element) {   return $element['your_key']=='foo'; }));
+$ids = array_column($users, 'id'); 
+$people = array(   2 =&gt; array(     'name' =&gt; 'John',     'fav_color' =&gt; 'green'   ),   5=&gt; array(     'name' =&gt; 'Samuel',     'fav_color' =&gt; 'blue'   )); $found_key = array_search('blue', array_column($people, 'fav_color'));
+$array = array(0 =&gt; 'blue', 1 =&gt; 'red', 2 =&gt; 'green', 3 =&gt; 'red');  $key = array_search('green', $array); // $key = 2; $key = array_search('red', $array);   // $key = 1; 
+    function cmp($a, $b)     {         return strcmp($a-&gt;display_name, $b-&gt;display_name);     }      usort($blogusers, &quot;cmp&quot;);      foreach ($blogusers as $bloguser)     {         ...

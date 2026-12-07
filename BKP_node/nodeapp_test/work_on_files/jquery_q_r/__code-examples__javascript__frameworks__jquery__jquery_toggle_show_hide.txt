@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_toggle_show_hide__?
+$( "#clickme" ).click(function() {
+  $( "#book" ).toggle( "slow", function() {
+    // Animation complete.
+  });
+});

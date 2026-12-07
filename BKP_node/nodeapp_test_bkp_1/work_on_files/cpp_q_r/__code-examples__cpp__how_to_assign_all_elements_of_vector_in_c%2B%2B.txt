@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_assign_all_elements_of_vector_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;vector&gt; using namespace std;  // program to illustrate use of std::vector::assign()  int main() { 	int vec_size, new_val; 	cin &gt;&gt; vec_size &gt;&gt; new_val; 	vector&lt;int&gt; vec(vec_size);  	for (int x : vec) 		cout &lt;&lt; x &lt;&lt; &quot; &quot;;  	cout &lt;&lt; endl;  	// vec.assign(n, val) assigns all n elements of vec new value = val 	vec.assign(vec_size, new_val); 	for (int x : vec) 		cout &lt;&lt; x &lt;&lt; &quot; &quot;; }

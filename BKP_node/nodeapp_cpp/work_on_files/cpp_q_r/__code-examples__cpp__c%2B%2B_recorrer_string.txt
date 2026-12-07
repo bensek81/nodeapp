@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_recorrer_string__?
+std::string Find(std::string const&amp; palabra, std::string const&amp; delim, int &amp; init) {   int end = palabra.find(delim, prev);   std::string toReturn = palabra.substr(init, end - init);   init = end;   return toReturn; }  std::string s = &quot;Hola-perro-Cosa&quot;; int init = 0; std::string string1 = Find(s, &quot;-&quot;, init); std::string string2 = Find(s, &quot;-&quot;, init); std::string string3 = Find(s, &quot;-&quot;, init); 
+std::string s = &quot;Hola-perro-Cosa&quot;; int init = 0; int end = 0; while( end = s.find(&quot;-&quot;, init), end &gt;= 0 ) {   std::cout &lt;&lt; s.substr(init, end - init) &lt;&lt; '\n';   init = end + 1; } std::cout &lt;&lt; s.substr(init); 

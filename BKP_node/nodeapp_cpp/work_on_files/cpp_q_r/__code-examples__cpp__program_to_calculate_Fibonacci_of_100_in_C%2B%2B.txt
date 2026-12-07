@@ -1,0 +1,2 @@
+__code-examples__cpp__program_to_calculate_Fibonacci_of_100_in_C%2B%2B__?
+#include &lt;iostream&gt; #include &lt;bigint/BigIntegerLibrary.hh&gt; using namespace std;  int main() {   BigInteger start = 0;   BigInteger next = 1;   BigInteger _new;      for (int r = 1; r &lt; 1000; r++)   {     _new = next + start;         start = next;     next = _new;   }      cout &lt;&lt; next &lt;&lt; endl; }

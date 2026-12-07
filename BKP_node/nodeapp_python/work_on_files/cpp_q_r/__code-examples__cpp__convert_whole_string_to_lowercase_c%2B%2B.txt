@@ -1,0 +1,2 @@
+__code-examples__cpp__convert_whole_string_to_lowercase_c%2B%2B__?
+#include&lt;bits/stdc++.h&gt;  using namespace std;  main() {      string s = &quot;Viet Nam&quot;;      transform(s.begin(), s.end(), s.begin(), ::tolower); //lowercase     cout &lt;&lt; s &lt;&lt; endl;  } 

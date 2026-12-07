@@ -1,0 +1,3 @@
+__code-examples__java__class_Main_%7B_public_static_void_main%28String_args%5B%5D%29_%7B_int_t%3B_System._out._println%28t%29_%3B__?
+public class Frazione {   public static void main(String[] args) { 	Frazione a = new Frazione(3, 4); 	Frazione b = new Frazione(5, 4);     System.out.println(getAddizione(a + b));   } }
+class TestClass {     static void Main(string[] args)     {         // Display the number of command line arguments.         Console.WriteLine(args.Length);     } } 

@@ -1,0 +1,2 @@
+__code-examples__python__create_a_response_object_in_python__?
+from requests.models import Response  the_response = Response() the_response.code = &quot;expired&quot; the_response.error_type = &quot;expired&quot; the_response.status_code = 400 the_response._content = b'{ &quot;key&quot; : &quot;a&quot; }'  print(the_response.json())

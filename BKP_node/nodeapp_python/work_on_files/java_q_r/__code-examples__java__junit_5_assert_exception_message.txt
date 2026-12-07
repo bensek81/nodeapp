@@ -1,0 +1,2 @@
+__code-examples__java__junit_5_assert_exception_message__?
+Throwable exceptionThatWasThrown = assertThrows(NullPointerException.class, () -&gt; {     codeThatThrows; });  assertThat(exceptionThatWasThrown.getMessage(), equalTo(&quot;Message I expected to be thrown&quot;));

@@ -1,0 +1,2 @@
+__code-examples__python__portscan_with_python__?
+import socket host = &quot;localhost&quot; ports = [21,22,23,24,25,110,80,443] # Add Port for port in ports:   s = socket.socket(socket.AF_INET,socket.SOCK_STREAM)   p = s.connect_ex((host,port))   if p == 0:     print(f&quot;Port: {port} Open!&quot;)   else:     print(f&quot;Port: {port} Filter!&quot;) 

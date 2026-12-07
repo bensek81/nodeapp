@@ -1,0 +1,5 @@
+__code-examples__php__laravel_remove_foreign_key__?
+Schema::table('posts', function (Blueprint $table) { 	$table-&gt;dropForeign(['category_id']); });
+$table-&gt;dropForeign('posts_user_id_foreign');
+$table-&gt;dropIndex(['state']); // Drops index 'geo_state_index'
+$table-&gt;dropPrimary('users_id_primary');

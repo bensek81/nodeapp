@@ -1,0 +1,2 @@
+__code-examples__python__create_a_named_tuple_python__?
+&gt;&gt;&gt; from collections import namedtuple &gt;&gt;&gt; Person = namedtuple('Person', 'first_name last_name zip_code') &gt;&gt;&gt; p1 = Person('Joe', 'Schmoe', '93002') &gt;&gt;&gt; p1.first_name 'Joe' &gt;&gt;&gt; p1[0] 'Joe' &gt;&gt;&gt; p1.zip_code '92002' &gt;&gt;&gt; len(p1) 3 &gt;&gt;&gt; type(p1) &lt;class '__main__.Person'&gt; &gt;&gt;&gt;

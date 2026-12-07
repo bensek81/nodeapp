@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__get_value_of_input_element_on_button_click_react__?
+const input = props => {
+
+let textInput = React.createRef();
+
+function handleClick() {
+  console.log(textInput.current.value);
+}
+
+return (
+    <div>
+      <input ref={textInput} placeholder="Type a message..." />
+      <div onClick={handleClick} className="icon">
+        <i className="fa fa-play" />
+      </div>
+    </div>
+  )
+}

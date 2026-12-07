@@ -1,0 +1,2 @@
+__code-examples__php__php_remove_line_if_it_contains_string__?
+$rows = file(&quot;problem.txt&quot;);     $blacklist = &quot;foo|bar|lol&quot;;  foreach($rows as $key =&gt; $row) {     if(preg_match(&quot;/($blacklist)/&quot;, $row)) {         unset($rows[$key]);     } }  file_put_contents(&quot;solved.txt&quot;, implode(&quot;\n&quot;, $rows));

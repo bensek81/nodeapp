@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_remove_all_but_numbers__?
+string.replace(/[^0-9]/g, '');
+numString = myString.replace(/\D/g,'');

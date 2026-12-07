@@ -1,0 +1,6 @@
+__code-examples__html__using_svg_in_html__?
+&lt;object data=&quot;algerie.svg&quot; type=&quot;image/svg+xml&quot;&gt;&lt;/object&gt; 
+&lt;!-- external svg --&gt; &lt;img src=&quot;mySvgImage.svg&quot; /&gt;  &lt;!-- internal svg example --&gt; &lt;svg viewBox=&quot;0 0 200 200&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;   &lt;rect width=&quot;100&quot; height=&quot;100&quot; x=&quot;50&quot; y=&quot;50&quot;/&gt; &lt;/svg&gt;
+&lt;img src=&quot;image.svg&quot; /&gt; 
+&lt;svg width=&quot;100&quot; height=&quot;100&quot;&gt;  &lt;!-- Draws a circle --&gt;   &lt;circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;40&quot; stroke=&quot;green&quot; stroke-width=&quot;4&quot; fill=&quot;yellow&quot; /&gt; &lt;/svg&gt; &lt;svg width=&quot;400&quot; height=&quot;100&quot;&gt;  &lt;!-- Draws a rectangle --&gt;   &lt;rect width=&quot;400&quot; height=&quot;100&quot; style=&quot;fill:rgb(0,0,255);stroke-width:10;stroke:rgb(0,0,0)&quot; /&gt; &lt;/svg&gt; &lt;svg width=&quot;300&quot; height=&quot;200&quot;&gt;  &lt;!-- Draws a star --&gt;   &lt;polygon points=&quot;100,10 40,198 190,78 10,78 160,198&quot;   style=&quot;fill:lime;stroke:purple;stroke-width:5;fill-rule:evenodd;&quot; /&gt; &lt;/svg&gt;
+&lt;img src=&quot;image.svg&quot; width=&quot;100&quot; height=&quot;100&quot; /&gt;

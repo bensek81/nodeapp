@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_if_array_is_full_java__?
+     int[] candy = new int[10];  //Array size is 10      //first array: Index 0, last array index: 9.       for (int x=0; x &lt; candy.length; x++)            if (x == candy.length - 1)                 //Reached last element of array 

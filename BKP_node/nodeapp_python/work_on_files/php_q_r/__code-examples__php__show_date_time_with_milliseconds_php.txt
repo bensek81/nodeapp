@@ -1,0 +1,3 @@
+__code-examples__php__show_date_time_with_milliseconds_php__?
+$now = DateTime::createFromFormat('U.u', microtime(true)); echo $now-&gt;format(&quot;m-d-Y H:i:s.u&quot;);
+$d = new DateTime(); echo $d-&gt;format(&quot;Y-m-d H:i:s.v&quot;); // v : Milliseconds 

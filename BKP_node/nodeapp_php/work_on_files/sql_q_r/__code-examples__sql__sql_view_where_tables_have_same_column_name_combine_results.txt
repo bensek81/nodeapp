@@ -1,0 +1,2 @@
+__code-examples__sql__sql_view_where_tables_have_same_column_name_combine_results__?
+SELECT table1.Column1, table1.Column2 FROM table1  UNION  SELECT table2.Column1, table2.Column2 FROM table2

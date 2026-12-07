@@ -1,0 +1,2 @@
+__code-examples__javascript__js_dynamicly_add_script__?
+var script = document.createElement('script'); script.src = &quot;https://www.examplesite/myscript.js&quot;; document.head.appendChild(script); 

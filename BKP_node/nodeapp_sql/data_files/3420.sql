@@ -1,0 +1,25 @@
+3420
+
+Tue Oct 12 2021 10:59:24 GMT+0100 (GMT+01:00)
+
+ query to find table size in oracle 12c
+
+SELECT
+  e.OWNER,
+  e.SEGMENT_NAME,
+  e.TABLESPACE_NAME,
+  sum(e.bytes) / 1048576 AS Megs
+FROM
+  dba_extents e
+WHERE
+  e.OWNER = 'SCHEME_NAME'
+  AND e.TABLESPACE_NAME = 'TBS_NAME'
+  AND e.SEGMENT_NAME IN ('TABLE_NAME')
+GROUP BY
+  e.OWNER,
+  e.SEGMENT_NAME,
+  e.TABLESPACE_NAME
+ORDER BY
+  e.TABLESPACE_NAME,
+  e.SEGMENT_NAME;
+

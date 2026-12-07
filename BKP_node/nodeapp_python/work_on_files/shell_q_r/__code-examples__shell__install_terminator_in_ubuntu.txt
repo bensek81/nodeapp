@@ -1,0 +1,5 @@
+__code-examples__shell__install_terminator_in_ubuntu__?
+sudo apt install terminator
+sudo add-apt-repository ppa:gnome-terminator
+sudo apt install terminator &amp;&amp; sudo update-alternatives --config x-terminal-emulator
+# ubuntu users can install through command line sudo snap install termius-app

@@ -1,0 +1,6 @@
+__code-examples__css__align_div_to_center_of_screen__?
+.container {   display: flex;   justify-content: center;   align-items: center; }
+Admit it, you can never remeber how to center a div....
+div.the-center-div { 	margin: 0 auto; }
+.class{ position: realtive; text-align: center; top: 50%; transform:translateY(-50%); }
+.class { 	text-align: center; }

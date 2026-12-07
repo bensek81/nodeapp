@@ -1,0 +1,4 @@
+__code-examples__shell__git_delete_all_branches_except_master__?
+git branch | %{ $_.Trim() } | ?{ $_ -ne 'master' } | %{ git branch -D $_ }
+git branch | grep -v &quot;master&quot; | xargs git branch -D
+$ git branch | grep -v '^*' | xargs git branch -D

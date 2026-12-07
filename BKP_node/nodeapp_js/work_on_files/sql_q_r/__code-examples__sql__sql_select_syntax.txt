@@ -1,0 +1,7 @@
+__code-examples__sql__sql_select_syntax__?
+select [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; from &lt;TABLE_NAME&gt; [join &lt;JOIN_CONDITION&gt;] [where &lt;CONDITION&gt;] [group by &lt;COLUMN_NAME&gt;] [having &lt;SEARCH_CONDITION&gt;] [order by &lt;SORT_SPECIFICATION&gt;]   /* Specifically for SQL -&gt; Oracle  LEGEND:  [...]   :   optional entries &lt;...&gt;   :   your specific entry */
+SELECT * FROM TABLE_NAME;
+SELECT columname FROM tablename
+SELECT ime, prezime FROM studenti WHERE ime = 'Dejan';
+SELECT column_name FROM table_name;
+Mit SELECT k&ouml;nnen Daten aus der Datenbank abgefragt werden. Es ist die am  meissten verbreitete Art.    SELECT name   FROM country   WHERE region = (       SELECT region       FROM country       WHERE name = 'Brasilien'       ) 

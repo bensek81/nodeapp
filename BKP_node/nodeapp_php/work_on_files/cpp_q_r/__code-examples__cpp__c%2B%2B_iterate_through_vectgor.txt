@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_iterate_through_vectgor__?
+std::vector&lt;int&gt; vec_of_ints(10, 1); // 10 ints all with value 1 for (int i : vec_of_ints) {          // use auto for more complex types  	std::cout &lt;&lt; vec_of_ints.at(i) &lt;&lt; &quot; &quot;;  } std::cout &lt;&lt; std::endl;

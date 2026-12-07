@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__i18n_turn_off_suspense_react__?
+i18n
+  .use(XHR)
+  .use(LanguageDetector)
+  .init({
+    react: { 
+      useSuspense: false //   <---- this will do the magic
+    }
+});

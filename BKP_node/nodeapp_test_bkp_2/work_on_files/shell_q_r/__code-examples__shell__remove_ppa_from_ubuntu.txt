@@ -1,0 +1,5 @@
+__code-examples__shell__remove_ppa_from_ubuntu__?
+sudo add-apt-repository --remove ppa:whatever/ppa # or sudo apt-add-repository --remove 'deb some/repo your_distro main'
+sudo add-apt-repository --remove ppa:dhor/myway
+sudo add-apt-repository --remove ppa:whatever/ppa sudo apt-get install ppa-purge sudo ppa-purge ppa:whatever/ppa sudo apt-get purge package_name
+sudo add-apt-repository --remove ppa:PPA_Name/ppa

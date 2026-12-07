@@ -1,0 +1,7 @@
+__code-examples__php__php_location__?
+&lt;?php // This will just redirect you to example.com header(&quot;Location: https://example.com&quot;);   ?&gt;
+&lt;?php header('Location: http://www.example.com/');
+&lt;?php // This will just redirect you to example.com $url = &quot;https://example.com&quot;; header(&quot;Location: $url&quot;);   ?&gt;
+&lt;?php /* 	This will redirect  to facebook.com */ $url = &quot;https://facebook.com.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;
+ &lt;html&gt; &lt;?php /*&nbsp;This&nbsp;will&nbsp;give&nbsp;an&nbsp;error.&nbsp;Note&nbsp;the&nbsp;output &nbsp;*&nbsp;above,&nbsp;which&nbsp;is&nbsp;before&nbsp;the&nbsp;header()&nbsp;call&nbsp;*/ header('Location:&nbsp;http://www.example.com/'); exit; ?&gt;  
+/* This will just redirect you to example.com */  &lt;?php $url = &quot;https://example.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;  /* I hope it will help you. Namaste */

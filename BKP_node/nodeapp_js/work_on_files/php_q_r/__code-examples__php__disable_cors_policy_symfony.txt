@@ -1,0 +1,2 @@
+__code-examples__php__disable_cors_policy_symfony__?
+//his code in the file public/index.php work perfectly.  header('Access-Control-Allow-Origin: *'); header(&quot;Access-Control-Allow-Headers: X-API-KEY, Origin, X-Requested-With, Content-Type, Accept, Access-Control-Request-Method&quot;); header(&quot;Access-Control-Allow-Methods: GET, POST, OPTIONS, PUT, DELETE&quot;); header(&quot;Allow: GET, POST, OPTIONS, PUT, DELETE&quot;); $method = $_SERVER['REQUEST_METHOD']; if ($method == &quot;OPTIONS&quot;) {     die(); }  https://stackoverflow.com/a/60642286/7610978

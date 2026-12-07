@@ -1,0 +1,3 @@
+__code-examples__python__python_open_mat_file__?
+import scipy.io mat = scipy.io.loadmat('file.mat')
+#!python #!/usr/bin/env python from scipy.io import loadmat x = loadmat('test.mat') lon = x['lon'] lat = x['lat'] # one-liner to read a single variable lon = loadmat('test.mat')['lon'] 

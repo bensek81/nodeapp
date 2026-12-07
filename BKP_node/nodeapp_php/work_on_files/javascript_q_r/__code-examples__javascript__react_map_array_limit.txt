@@ -1,0 +1,2 @@
+__code-examples__javascript__react_map_array_limit__?
+var film = this.props.data.slice(0, 5).map((item) =&gt; {         return &lt;FilmItem key={item.id} film={item} /&gt;     });  return film;

@@ -1,0 +1,6 @@
+__code-examples__javascript__ready_function_javascript__?
+// jQuery document ready $(document).ready(function() {      });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+window.onload = function() {  };
+&lt;!doctype html&gt; &lt;html&gt; &lt;head&gt; &lt;/head&gt; &lt;body&gt; Your HTML here  &lt;script&gt; // self executing function here (function() {    // your page initialization code here    // the DOM will be available here  })(); &lt;/script&gt; &lt;/body&gt; &lt;/html&gt; 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    //we ready baby });

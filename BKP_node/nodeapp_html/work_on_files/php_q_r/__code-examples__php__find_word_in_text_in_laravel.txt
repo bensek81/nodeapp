@@ -1,0 +1,2 @@
+__code-examples__php__find_word_in_text_in_laravel__?
+$string = 'Cassandra is a clean word so it should pass the check'; $blacklistArray = ['ass','ball sack'];  $contains = str_contains($string, $blacklistArray);

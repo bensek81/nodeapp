@@ -1,0 +1,2 @@
+__code-examples__java__get_class_from_generic_type_java__?
+class Foo&lt;T&gt; {     final Class&lt;T&gt; typeParameterClass;      public Foo(Class&lt;T&gt; typeParameterClass) {         this.typeParameterClass = typeParameterClass;     }      public void bar() {         // you can access the typeParameterClass here and do whatever you like     }

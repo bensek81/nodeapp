@@ -1,0 +1,4 @@
+__code-examples__html__ion-select_placeholder__?
+&lt;ion-select cancel-text=&quot;Cancelar&quot;&gt; 	&lt;ion-select-option *ngFor=&quot;let country of countries&quot; value=&quot;{{ country.name }}&quot;&gt; 		{{ country.name }} 	&lt;/ion-select-option&gt; &lt;/ion-select&gt;
+&lt;ion-select placeholder=&quot;Select One&quot;&gt;       &lt;ion-select-option value=&quot;f&quot;&gt;Female&lt;/ion-select-option&gt;       &lt;ion-select-option value=&quot;m&quot;&gt;Male&lt;/ion-select-option&gt; &lt;/ion-select&gt;
+ &lt;ion-select &gt;           &lt;ion-select-option *ngFor=&quot;let country of countries&quot; value=&quot;{{ country.name }}&quot;&gt;             {{ country.name }}           &lt;/ion-select-option&gt;      &lt;/ion-select&gt;

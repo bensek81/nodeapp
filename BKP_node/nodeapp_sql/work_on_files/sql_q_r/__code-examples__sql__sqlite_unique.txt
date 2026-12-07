@@ -1,0 +1,2 @@
+__code-examples__sql__sqlite_unique__?
+sqlite uniue -------------------------         CREATE TABLE contacts(   contact_id INTEGER PRIMARY KEY,   first_name TEXT,   last_name TEXT,   email TEXT NOT NULL UNIQUE ); 

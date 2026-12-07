@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery__duplicate_last_table_row__?
+var $tableBody = $('#tbl').find("tbody"),
+    $trLast = $tableBody.find("tr:last"),
+    $trNew = $trLast.clone();
+
+$trLast.after($trNew);

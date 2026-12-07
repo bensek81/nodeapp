@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_uncommit_in_git__?
+ git reset --soft HEAD^  git reset HEAD^ //And if you actually want to completely undo it, throwing away all uncommitted changes, resetting everything to the previous commit (as the original question asked):  git reset --hard HEAD^
+git reset --soft HEAD^ 
+git reset --soft &quot;HEAD^&quot; git reset --soft &quot;asdf&quot; 

@@ -1,0 +1,2 @@
+__code-examples__python__standardize_columns_in_pandas__?
+columns = ['A', 'B','C'] #specify the column names for col in columns:   df[col] = (df[col] - df[col].mean())/df[col].std()    

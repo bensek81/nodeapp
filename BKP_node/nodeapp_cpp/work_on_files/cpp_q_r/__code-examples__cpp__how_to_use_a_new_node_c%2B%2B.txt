@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_a_new_node_c%2B%2B__?
+struct node(){   int key;    node *next;   node(x){       key = x;     next = NULL;      }} // after you take a input of a linked list . // creating a new node. node *temp = new node(key);  // tem pointer pointing towards the new node.  temp -&gt; next = head; // inserting the mew node in the start .    

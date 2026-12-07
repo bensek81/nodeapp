@@ -1,0 +1,2 @@
+__code-examples__python__how_to_obtain_the_content_of_brackets__?
+&quot;&quot;&quot; This will try to split the argument into 2, using the square brackets, then will split the index one, so, the variable foo just is the content of any group of characters. like ()[]{} &quot;&quot;&quot; try:   foo = arg.split(&quot;[&quot;)[1].split(&quot;]&quot;)[0] except:     # The argument doesn't contain a class.     pass

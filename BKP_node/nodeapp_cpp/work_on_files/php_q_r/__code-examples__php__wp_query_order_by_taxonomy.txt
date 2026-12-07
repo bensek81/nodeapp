@@ -1,0 +1,2 @@
+__code-examples__php__wp_query_order_by_taxonomy__?
+$timeline_taxonomies = get_terms(array(     'fields' =&gt; 'ids',   //get the IDs     'taxonomy'     =&gt; 'taxonomy_name',     'orderby'      =&gt; 'term_order',     'hide_empty'   =&gt; true, ));

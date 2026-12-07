@@ -1,0 +1,2 @@
+__code-examples__python__pandas_read_google_sheet__?
+from io import BytesIO import pandas as pd import requests r = requests.get('https://docs.google.com/spreadsheet/ccc?key=0Ak1ecr7i0wotdGJmTURJRnZLYlV3M2daNTRubTdwTXc&amp;output=csv') data = r.content df = pd.read_csv(BytesIO(data), index_col=0,parse_dates=['Quradate']) df.head()

@@ -1,0 +1,4 @@
+__code-examples__javascript__find_in_highest_value_key_from_an_object_javascript__?
+Math.max.apply(Math, array.map(function(o) { return o.y; }))
+var obj = {a: 1, b: 2, undefined: 1};  Object.keys(obj).reduce((a, b) =&gt; obj[a] &gt; obj[b] ? a : b);
+var obj = {a: 1, b: 2, undefined: 1};  Object.keys(obj).reduce((a, b) =&gt; obj[a] &gt; obj[b] ? a : b); 

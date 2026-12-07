@@ -1,0 +1,4 @@
+__code-examples__shell__git_initial_commit_steps__?
+# New local repository git init git add . git commit -m &quot;Initial commit&quot;  # New remote repository # Create remote repository (likely on github), then: git remote add origin https://github.com/username/new_repo #https git remote add origin git@github.com:username/new_repo #ssh # Now push git push -u origin master
+# On server: mkdir my_project.git cd my_project.git git --bare init # On client: mkdir my_project cd my_project touch .gitignore git init git add . git commit -m &quot;Initial commit&quot; git remote add origin youruser@yourserver.com:/path/to/my_project.git git push origin master
+git configuration 

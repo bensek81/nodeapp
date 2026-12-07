@@ -1,0 +1,2 @@
+__code-examples__java__skip_values_in_a_for_loop_java__?
+for(int i = 0; i &lt; 10; i++) {     	/*    		 Want to skip values between 3 and 7?          'continue' tells the for loop to skip to the next value of i 	*/     if(i &gt;= 3 &amp;&amp; i &lt;= 7) continue;    }

@@ -1,0 +1,7 @@
+__code-examples__css__hide_title_bar_android__?
+@Override protected void onCreate(Bundle savedInstanceState) {     super.onCreate(savedInstanceState);      try     {         this.getSupportActionBar().hide();     }     catch (NullPointerException e){}      setContentView(R.layout.activity_main); }
+&lt;style name=&quot;AppTheme&quot; parent=&quot;Theme.AppCompat.Light.NoActionBar&quot; /&gt;
+getSupportActionBar().hide(); 
+requestWindowFeature(Window.FEATURE_NO_TITLE); getSupportActionBar().hide(); this.getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,                  			  WindowManager.LayoutParams.FLAG_FULLSCREEN); setContentView(R.layout.activity_main);  
+getSupportActionBar().hide();
+change &lt;style name=&quot;AppTheme&quot; parent=&quot;Theme.AppCompat.Light.DarkActionBar&quot;&gt; to &lt;style name=&quot;AppTheme&quot; parent=&quot;Theme.AppCompat.Light.NoActionBar&quot;&gt;

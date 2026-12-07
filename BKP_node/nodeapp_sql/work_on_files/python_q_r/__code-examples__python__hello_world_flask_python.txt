@@ -1,0 +1,5 @@
+__code-examples__python__hello_world_flask_python__?
+#Save the file as app.py from flask import Flask app=Flask(__name__)  @app.route('/',methods=['GET','POST'])  def Home():   return &quot;Hello World&quot;  #Run on command Prompt following commands(Windows): #   &gt;&gt;cd Desktop/ #   &gt;&gt;cd FlaskFolder #   &gt;&gt;py -3 -m venv venv #   &gt;&gt;venv\Scripts\activate #   &gt;&gt;python app.py
+from flask import Flask app = Flask(__name__)  @app.route(&quot;/&quot;) def index():     return 'Hello World'  if __name__ == '__main__':     app.run(debug=True)
+# Extremely simple flask application, will display 'Hello World!' on the screen when you run it # Access it by running it, then going to whatever port its running on (It'll say which port it's running on). from flask import Flask app = Flask(__name__)  @app.route('/') def hello_world():     return 'Hello, World!'  if __name__ == '__main__':     app.run()
+from flask import Flask  app = Flask(__name__)  @app.route(&quot;/&quot;) def hello_world():     return &quot;&lt;p&gt;Hello, World!&lt;/p&gt;&quot;  if __name__ == &quot;__main__&quot;: 	app.run(debug=True)

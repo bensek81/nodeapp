@@ -1,0 +1,4 @@
+__code-examples__php__laravel_clear_table__?
+// Delete everythin in the table  // Option 1  Project::truncate();  // Option 2 Project::whereNotNull('id')-&gt;delete();  // Option 3 Project::where('id', 'like' '%%')-&gt;delete();  // Option 4 DB::table('projects')-&gt;delete();
+MyModel::truncate();
+Visitor::query()-&gt;truncate();

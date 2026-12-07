@@ -1,0 +1,4 @@
+__code-examples__sql__ms_sql_mac__?
+alias mysqlstart='sudo /usr/local/mysql/support-files/mysql.server start' alias mysqlstop='sudo /usr/local/mysql/support-files/mysql.server stop' 
+sudo docker pull mcr.microsoft.com/mssql/server:2019-latest 
+select @@version 

@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_first_element__?
+foreach($array as $key =&gt; $element) {     if ($key === array_key_first($array))         echo 'FIRST ELEMENT!';      if ($key === array_key_last($array))         echo 'LAST ELEMENT!'; } 

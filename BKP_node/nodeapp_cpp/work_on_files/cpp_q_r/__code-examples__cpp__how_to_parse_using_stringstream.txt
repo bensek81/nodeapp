@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_parse_using_stringstream__?
+#include &lt;iostream&gt; #include &lt;sstream&gt;  std::string input = &quot;abc,def,ghi&quot;; std::istringstream ss(input); std::string token;  while(std::getline(ss, token, ',')) {     std::cout &lt;&lt; token &lt;&lt; '\n'; }

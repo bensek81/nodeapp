@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_uninstall_oh_my_zsh__?
+source ~/.oh-my-zsh/tools/uninstall.sh 
+rm -rf ~/.oh-my-zsh rm ~/.zshrc cp ~/.zshrc.pre-oh-my-zsh ~/.zshrc source ~/.zshrc
+rm -rf ~/.oh-my-zsh rm ~/.zshrc cp ~/.zshrc.pre-oh-my-zsh ~/.zshrc source ~/.zshrc 

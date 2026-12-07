@@ -1,0 +1,7 @@
+__code-examples__java__split_string_into_array_java__?
+String string = &quot;004-034556&quot;; String[] parts = string.split(&quot;-&quot;); String part1 = parts[0]; // 004 String part2 = parts[1]; // 034556 
+String yourString = &quot;Hello/Test/World&quot;; String[] strings = yourString.split(&quot;/&quot; /*&lt;- Regex */);   Output: strings = [Hello, Test, World]
+String s=&quot;abcd&quot;; char[] a=s.toCharArray();
+public class SplitExample2 {      public static void main(String args[])      {          String str = &quot;My name is Chaitanya&quot;;         //regular expression is a whitespace here          String[] arr = str.split(&quot; &quot;);             for (String s : arr)              System.out.println(s);      }  }
+String[] array = values.split(&quot;\\|&quot;, -1);
+String s =&quot;123456789abcdefgh&quot;; String sub = s.substring(0, 10); String remainder = s.substring(10);

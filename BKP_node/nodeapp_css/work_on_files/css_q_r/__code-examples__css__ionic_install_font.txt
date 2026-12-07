@@ -1,0 +1,2 @@
+__code-examples__css__ionic_install_font__?
+// in the fonts.scss file, add the font-face for each font file @font-face {    font-family: 'Source Code Pro';    src: url('../assets/fonts/SourceCodePro-ExtraLight.ttf');    font-weight: 200;    font-style: normal; }  // Import font.scss; add the following line to src &gt; app &gt; app.scss @import '../theme/fonts';

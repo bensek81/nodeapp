@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__can_you_wrap_redux_provider_within_react.strictmode__?
+// React.StrictMode should wrap the whole application including the provider too. So Change your code like bellow:  
+  <React.StrictMode>
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </React.StrictMode>,
+  document.getElementById('root')__code-examples__javascript__frameworks__react__can_you_wrap_redux_provider_within_react.strictmode__?
+// React.StrictMode should wrap the whole application including the provider too. So Change your code like bellow:  
+  <React.StrictMode>
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </React.StrictMode>,
+  document.getElementById('root')

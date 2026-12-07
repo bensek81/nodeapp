@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_put_bitset_into_a_string_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;bitset&gt; int main() {     std::bitset&lt;8&gt; b(42);     std::cout &lt;&lt; b.to_string() &lt;&lt; '\n'               &lt;&lt; b.to_string('*') &lt;&lt; '\n'               &lt;&lt; b.to_string('O', 'X') &lt;&lt; '\n'; }

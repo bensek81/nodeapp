@@ -1,0 +1,22 @@
+2356
+
+Tue Oct 12 2021 10:57:35 GMT+0100 (GMT+01:00)
+
+ mysql search for column name in all tables
+
+SELECT
+  DISTINCT TABLE_NAME,
+  COLUMN_NAME
+FROM
+  INFORMATION_SCHEMA.COLUMNS
+WHERE
+  COLUMN_NAME LIKE '%partial_column_name%'
+  AND TABLE_SCHEMA = 'YourDatabase';
+SELECT
+  DISTINCT TABLE_NAME
+FROM
+  INFORMATION_SCHEMA.COLUMNS
+WHERE
+  COLUMN_NAME IN ('columnA', 'ColumnB')
+  AND TABLE_SCHEMA = 'YourDatabase';
+

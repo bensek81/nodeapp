@@ -1,0 +1,4 @@
+__code-examples__css__write_the_CSS_styling_inside_the_HTML_page__?
+/*a normal, unvisited link*/ a:link{ 	color: green; } /*a link the user has visited*/ a:visited{ 	color: purple; } /*a link when the user mouses over it*/ a:hover{ 	color: yellow; } /*a link the moment it is clicked*/ a:active{ 	color: brown; }
+&lt;p style=&quot;text-align: center; color: pink;&quot;&gt;Hello World&lt;/p&gt;
+&lt;!DOCTYPE html&gt; &lt;head&gt;   &lt;style&gt;     /* Your Style Goes Here*/     .my-div{       background-color: #f00'     }   &lt;/style&gt; &lt;/head&gt; &lt;html&gt;   &lt;body&gt;        &lt;/body&gt; &lt;/html&gt;

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_pointer_from_unique_ptr__?
+#include &lt;memory&gt;  std::unique_ptr&lt;int&gt; myUniquePtr = std::unique_optr&lt;int&gt;(new int(5)); int* rawPtr = myUniquePtr.get();

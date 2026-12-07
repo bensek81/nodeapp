@@ -1,0 +1,2 @@
+__code-examples__javascript__js_string_only_positive_float_numbers__?
+if (&quot;10&quot;.match(/^(?!0\d)\d*(\.\d+)?$/)) { 	console.log('match') } // expected output: 'match'  // matches 	// 10.0 	// 0.10 	// 123.456 // Does not match 	// a1 	// 00.10

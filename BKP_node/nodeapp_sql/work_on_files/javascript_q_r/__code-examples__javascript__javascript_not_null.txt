@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_not_null__?
+if (variable !== null) {   console.log(&quot;Var is NOT null&quot;); }
+//Even if the value is 0, this will execute.   if (myVar !== null) {...}  //If you don't want it to execute when it's 0, then set it as  if (myVar) {...}  //This will return false if var value is 0.
+if(data !== null &amp;&amp; data !== '') {    // do something }

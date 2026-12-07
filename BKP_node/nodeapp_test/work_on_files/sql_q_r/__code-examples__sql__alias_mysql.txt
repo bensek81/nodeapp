@@ -1,0 +1,3 @@
+__code-examples__sql__alias_mysql__?
+SELECT sysdate() AS &quot;Current date&quot;;   -- MySql Alias
+SELECT coluna AS alias_coluna FROM tabela AS alias_tabela;

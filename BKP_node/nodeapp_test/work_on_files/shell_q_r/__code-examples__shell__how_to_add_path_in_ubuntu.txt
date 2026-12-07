@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_add_path_in_ubuntu__?
+ # Edit .bashrc, or .zshrc in your home directory and add the following line:  export PATH=&quot;/path/to/dir:$PATH&quot;  $ source ~/.bashrc source ~/.zshrc
+export PATH=&quot;$HOME/bin:$PATH&quot; 
+export PATH=&quot;/path/to/dir:$PATH&quot; 
+$ source ~/.bashrc 

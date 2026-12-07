@@ -1,0 +1,2 @@
+__code-examples__sql__if_not_exists_insert_sql__?
+IF NOT EXISTS (SELECT * FROM EmailsRecebidos                     WHERE De = @_DE                    AND Assunto = @_ASSUNTO                    AND Data = @_DATA)    BEGIN        INSERT INTO EmailsRecebidos (De, Assunto, Data)        VALUES (@_DE, @_ASSUNTO, @_DATA)    END

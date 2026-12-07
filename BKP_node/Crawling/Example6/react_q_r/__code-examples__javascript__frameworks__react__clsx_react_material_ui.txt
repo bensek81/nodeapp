@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const menuStyle = clsx({
+    [classes.root] : true, //always applies
+    [classes.menuOpen] : open //only when open === true
+})
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const { foo, bar, baz } = classes
+const style = clsx(foo, bar, baz)
+
+return <div className={style} />
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+<div className={`${classes.foo} ${classes.bar} ${classes.baz}`} />
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const menuStyle = clsx({
+    [classes.root] : true, //always applies
+    [classes.menuOpen] : open //only when open === true
+})
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const { foo, bar, baz } = classes
+const style = clsx(foo, bar, baz)
+
+return <div className={style} />
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+<div className={`${classes.foo} ${classes.bar} ${classes.baz}`} />
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const menuStyle = clsx({
+    [classes.root] : true, //always applies
+    [classes.menuOpen] : open //only when open === true
+})
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+const { foo, bar, baz } = classes
+const style = clsx(foo, bar, baz)
+
+return <div className={style} />
+__code-examples__javascript__frameworks__react__clsx_react_material_ui__?
+<div className={`${classes.foo} ${classes.bar} ${classes.baz}`} />

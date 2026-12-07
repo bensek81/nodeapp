@@ -1,0 +1,2 @@
+__code-examples__java__java_program_to_find_perimeter_of_rectangle__?
+Scanner sc = new Scanner(System.in); System.out.println(&quot;Enter Width of the rectangle: &quot;); double width = sc.nextDouble(); System.out.println(&quot;Enter Height of the rectangle: &quot;); double height = sc.nextDouble(); sc.close(); // Logic for finding the perimeter of the rectangle double perimeter = 2 * (width + height); System.out.println(&quot;Perimeter of Rectangle: &quot; + perimeter);

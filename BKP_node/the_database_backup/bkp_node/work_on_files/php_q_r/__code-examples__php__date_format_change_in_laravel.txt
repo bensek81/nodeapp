@@ -1,0 +1,5 @@
+__code-examples__php__date_format_change_in_laravel__?
+date('d-m-Y', strtotime($user-&gt;from_date)); /** or **/ date_format($user-&gt;from_date,'D M Y')
+// $editData-&gt;hld_end_date ? date('d-m-Y',strtotime($editData-&gt;hld_end_date)) : null // bydefault null  date('d-m-Y',strtotime(str_replace('/', '-', $editData-&gt;hld_end_date) //bydefault value is null then 01-01-1970                         date_format(date_create($editData-&gt;hld_end_date),'d-m-Y') //bydefault value is null then Today date                         $editData-&gt;hld_end_date-&gt;format('d-m-Y') // null error                         \Carbon\Carbon::parse($editData-&gt;hld_end_date)-&gt;format('d/m/Y') //bydefault value is null then 01-01-1970 //$uj@y
+{{date_format($data-&gt;con_date_maintained,'D M Y')}}  {{ $data-&gt;con_wash_start_date == null ? date_format($data-&gt;con_date_maintained,'D M Y') : &quot;-&quot; }} //$uj@y
+date('d-m-Y', strtotime($user-&gt;from_date)); 

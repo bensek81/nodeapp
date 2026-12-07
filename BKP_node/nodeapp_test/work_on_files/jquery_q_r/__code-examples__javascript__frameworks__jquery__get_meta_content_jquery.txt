@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__get_meta_content_jquery__?
+var bizId = $("meta[name='biz-id']").attr("content");  
+__code-examples__javascript__frameworks__jquery__get_meta_content_jquery__?
+var m = $("meta[name=locale]");    
+
+alert(m.attr("content"));

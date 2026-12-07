@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__semantic_ui_dropdown_value_react__?
+  handleDropDownSelect = (event, data) => {
+   console.log(data.value);
+  };
+  
+  <Dropdown
+          className="ui primary"
+          onChange={this.handleDropDownSelect}         
+          options={this.props.DropDownValues}
+        />

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__gradlew_clean_in_react_native__?
+@echo on
+cd (path to project/android folder) && ^
+gradlew clean && ^
+cd (path to project root folder) && ^
+react-native run-android
+__code-examples__javascript__frameworks__react__gradlew_clean_in_react_native__?
+cd android
+gradlew clean

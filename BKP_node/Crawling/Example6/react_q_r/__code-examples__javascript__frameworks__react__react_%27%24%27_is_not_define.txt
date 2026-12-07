@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__react_%27%24%27_is_not_define__?
+//to define $ to jquery,the globla variable is from windows.
+import $ from 'jquery';
+window.$ = $;

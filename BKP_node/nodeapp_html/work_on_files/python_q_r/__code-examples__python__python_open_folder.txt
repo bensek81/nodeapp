@@ -1,0 +1,5 @@
+__code-examples__python__python_open_folder__?
+import subprocess subprocess.Popen(r'explorer /select,&quot;C:\path\of\folder\file&quot;')
+path = 'C:\\Users\\Username\\Path\\To\\File' file=open(path, &quot;r&quot;)
+&gt;&gt;&gt; import os &gt;&gt;&gt; entries = os.listdir('my_directory/') 
+import webbrowser  path = &quot;C:/Users/Username/PycharmProjects&quot; webbrowser.open(path) # Opens 'PycharmProjects' folder.

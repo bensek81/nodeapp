@@ -1,0 +1,2 @@
+__code-examples__php__laravel_timestamps_on_pivot_table__?
+return $this-&gt;belongsToMany('TableModelClassName')-&gt;using('PivotTableModelClassName')-&gt;withTimestamps(); 

@@ -1,0 +1,4 @@
+__code-examples__php__How_to_Log_Query_in_Laravel__?
+DB::enableQueryLog(); $arr_user = DB::table('users')-&gt;select('name', 'email as user_email')-&gt;get(); dd(DB::getQueryLog());
+DB::enableQueryLog(); $user = DB::table('users')-&gt;select('name', 'email as user_email')-&gt;get(); dd(DB::getQueryLog());
+html { height: 100%; } body {     min-height:100%;      position:relative;      padding-bottom:[footer-height]  } .footer {      position: absolute;      left: 0 ; right: 0; bottom: 0;      height:[footer-height]  }

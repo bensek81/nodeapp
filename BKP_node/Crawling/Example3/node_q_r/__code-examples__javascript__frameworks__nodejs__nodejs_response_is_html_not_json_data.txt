@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_response_is_html_not_json_data__?
+// use this after route not before route
+if (process.env.NODE_ENV === 'production') {
+  app.use(express.static(resolve(process.cwd(), 'client/build')))
+  app.get('*', (req, res) => {
+    res.sendFile(resolve(process.cwd(), 'client/build/index.html'))
+  })
+}

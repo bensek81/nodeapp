@@ -1,0 +1,2 @@
+__code-examples__python__how_to_openn_file_dialog_in_tkinter__?
+from tkinter import filedialog text_file=filedialog.askopenfilename(initialdir=&quot;D:/IT related folders and documents/&quot;,title=&quot;Open Text File&quot;,filetypes=((&quot;Text Files&quot;, &quot;*.txt&quot;),))

@@ -1,0 +1,48 @@
+__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+1-npm install --save react-native-vector-icons
+2-Edit android/app/build.gradle : (add below code)
+    apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+3-Edit android/settings.gradle : (add below codes)
+	+ include ':react-native-vector-icons'
+	+ project(':react-native-vector-icons').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-vector-icons/android')
+4-Edit android/app/build.gradle : (add below code to dependencies)
+    dependencies {
+    ...
+    compile project(':react-native-vector-icons')
+}
+5-import fontawesome to App.js :
+import FontAwesome5 from 'react-native-vector-icons/FontAwesome5';__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+In 'android/app/build.gradle' (not in android/build.gradle),
+
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+
+Then,
+react-native link react-native-vector-icons 
+react-native run-android
+react-native start__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+//USING EXPO
+
+//Firtsly, install expo icons and import  
+import { MaterialCommunityIcons } from "@expo/vector-icons/"
+//Later in your code, use them like this
+<MaterialCommunityIcons color="white" name="close" size={35} />
+__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+rootProject.name = 'MyApp'
+
+include ':app'
+
++ include ':react-native-vector-icons'
++ project(':react-native-vector-icons').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-vector-icons/android')__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"__code-examples__javascript__frameworks__react__how_to_use_icons_in_react_native__?
+apply plugin: 'com.android.application'
+
+android {
+  ...
+}
+
+dependencies {
+  compile fileTree(dir: 'libs', include: ['*.jar'])
+  compile "com.android.support:appcompat-v7:23.0.1"
+  compile "com.facebook.react:react-native:+"  // From node_modules
++ compile project(':react-native-vector-icons')
+}

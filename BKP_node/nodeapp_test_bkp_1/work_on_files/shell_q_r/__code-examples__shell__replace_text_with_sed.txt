@@ -1,0 +1,4 @@
+__code-examples__shell__replace_text_with_sed__?
+sed -i 's/old-text/new-text/g' input.txt
+sed -i 's/foo/bar/g' hello.txt
+Just concatenate var '&quot;$var&quot;' to replace values string in sed command: $ sed -i 's/string_to_replace/'&quot;$var&quot;'/g' file_to_replace.txt

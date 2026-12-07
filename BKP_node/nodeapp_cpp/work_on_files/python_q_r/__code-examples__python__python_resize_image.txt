@@ -1,0 +1,7 @@
+__code-examples__python__python_resize_image__?
+from PIL import Image image = Image.open(&quot;path/.../image.png&quot;) image = image.resize((500,500),Image.ANTIALIAS) image.save(fp=&quot;newimage.png&quot;)
+from PIL import Image  # Image.open() can also open other image types img = Image.open(&quot;some_random_image.jpg&quot;) # WIDTH and HEIGHT are integers resized_img = img.resize((WIDTH, HEIGHT)) resized_img.save(&quot;resized_image.jpg&quot;)
+from PIL import Image # set the base width of the result basewidth = 300 img = Image.open('somepic.jpg') # determining the height ratio wpercent = (basewidth/float(img.size[0])) hsize = int((float(img.size[1])*float(wpercent))) # resize image and save img = img.resize((basewidth,hsize), Image.ANTIALIAS) img.save('sompic.jpg') 
+from PIL import Image from resizeimage import resizeimage  fd_img = open('test-image.jpeg', 'r') img = Image.open(fd_img) img = resizeimage.resize_cover(img, [200, 100]) img.save('test-image-cover.jpeg', img.format) fd_img.close() 
+im = Image.open('image.jpg')   im = im.resize((w, h)) 
+from PIL import Image  from resizeimage import resizeimage   with open('test-image.jpeg', 'r+b') as f:     with Image.open(f) as image:         cover = resizeimage.resize_cover(image, [200, 100])         cover.save('test-image-cover.jpeg', image.format) 

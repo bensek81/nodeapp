@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__react__react_ternary_operator__?
+<img 
+  src={this.state.photo} 
+  alt="" 
+  style={ isLoggedIn ? { display:'block'} : {display : 'none'} }  
+/>
+
+// or
+
+<img
+  src={this.state.photo} 
+  alt=""
+  style={ { display: isLoggedIn ? 'block' : 'none' } }  
+/>__code-examples__javascript__frameworks__react__react_ternary_operator__?
+render () {
+  return (
+    <div className="row">
+      { //Check if message failed
+        (this.state.message === 'failed')
+          ? <div> Something went wrong </div> 
+          : <div> Everything in the world is fine </div> 
+      }
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_ternary_operator__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    
+	</div>
+  );
+}__code-examples__javascript__frameworks__react__react_ternary_operator__?
+render() {
+  const isLoggedIn = this.state.isLoggedIn;
+  return (
+    <div>
+      The user is <b>{isLoggedIn ? 'currently' : 'not'}</b> logged in.    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_ternary_operator__?
+function Mailbox(props) {
+  const unreadMessages = props.unreadMessages;
+  return (
+    <div>
+      <h1>Hello!</h1>
+      {unreadMessages.length > 0 &&
+        <h2>
+          You have {unreadMessages.length} unread messages.
+        </h2>
+      }
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__react_ternary_operator__?
+function Mailbox(props) {
+  const unreadMessages = props.unreadMessages;
+  return (
+    <div>
+      <h1>Hello!</h1>
+      {unreadMessages.length > 0 &&
+        <h2>
+          You have {unreadMessages.length} unread messages.
+        </h2>
+      }
+    </div>
+  );
+}
+
+const messages = ['React', 'Re: React', 'Re:Re: React'];
+ReactDOM.render(
+  <Mailbox unreadMessages={messages} />,
+  document.getElementById('root')
+);

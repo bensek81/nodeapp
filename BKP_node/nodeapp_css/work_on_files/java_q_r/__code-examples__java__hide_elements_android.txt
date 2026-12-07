@@ -1,0 +1,2 @@
+__code-examples__java__hide_elements_android__?
+//in your XML file: android:visibility=&quot;gone&quot; &lt;-- hides  android:visibility=&quot;visible&quot; &lt;-- makes it visible  //or in java file: textView.setVisibility(View.GONE);//makes it disappear  textView.setVisibility(View.VISIBLE);//makes it visible again

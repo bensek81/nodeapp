@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_network_request_failed_fetch__?
+// Add this to info.plist  &lt;key&gt;NSAppTransportSecurity&lt;/key&gt; &lt;dict&gt;     &lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;     &lt;true/&gt; &lt;/dict&gt;  // Add this to AndroidManifest.xml &lt;application android:usesCleartextTraffic=&quot;true&quot;&gt; &lt;/application&gt; 

@@ -1,0 +1,2 @@
+__code-examples__html__display_image_in_twig__?
+{# it is assumed the Product entity has @Vich/Uploadable annotation configured #} &lt;img src=&quot;{{ vich_uploader_asset(product) }}&quot; /&gt; 

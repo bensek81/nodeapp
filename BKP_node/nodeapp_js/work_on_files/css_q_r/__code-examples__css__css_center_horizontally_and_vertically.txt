@@ -1,0 +1,6 @@
+__code-examples__css__css_center_horizontally_and_vertically__?
+.parent {   position: relative; } .child {     position: absolute;     left: 50%;     top: 50%;     transform: translate(-50%, -50%); }
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+/* No Flexbox */ .parent {   position: relative; } .child {   position: absolute;   top: 50%;   transform: translateY(-50%); }  /* With Flexbox */  .parent {   display: flex;   flex-direction: column;   justify-content: center; }   
+.parent-class {   display: flex;   align-items: center;   justify-content: space-around; }
+&lt;!--  	 Simple CSS CENTER DIV Example  	  	 * See Fiddle in link for PoC * --&gt;  &lt;div class=&quot;parent&quot;&gt;   &lt;div class=&quot;child&quot;&gt;     &lt;p&gt;       Eh Up Me Duck!     &lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;  &lt;style&gt; .parent {   /* Just for aesthetics: see fiddle */   border: 1px solid black;   padding: 2px; }  .child {   border: 1px solid red;   width: 50%;      /* This is where the magic happens */   margin-left: auto;   margin-right: auto;   /**********************************/ }  p {   /* As you do */   text-align: center; } &lt;/style&gt;

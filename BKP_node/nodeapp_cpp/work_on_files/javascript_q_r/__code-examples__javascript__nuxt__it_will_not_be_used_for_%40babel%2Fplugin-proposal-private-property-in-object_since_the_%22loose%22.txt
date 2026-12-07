@@ -1,0 +1,2 @@
+__code-examples__javascript__nuxt__it_will_not_be_used_for_%40babel%2Fplugin-proposal-private-property-in-object_since_the_%22loose%22__?
+// Open the nuxt.config.js file that you just created. Edit the file // with the following:  export default {   build: {     babel: {       &quot;presets&quot;: [         [           &quot;@babel/preset-env&quot;,           {             targets: {               esmodules: true             },             &quot;loose&quot;: true,             &quot;shippedProposals&quot;: true           }         ]       ]     },   } }

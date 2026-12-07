@@ -1,0 +1,2 @@
+__code-examples__sql__where_date_major_today_mysql__?
+SELECT * FROM users WHERE created &gt;= CURRENT_TIMESTAMP;

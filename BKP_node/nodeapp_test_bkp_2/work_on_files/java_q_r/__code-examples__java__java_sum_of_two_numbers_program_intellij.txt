@@ -1,0 +1,3 @@
+__code-examples__java__java_sum_of_two_numbers_program_intellij__?
+import java.util.Scanner; public class AddTwoNumbers2 {      public static void main(String[] args) {                  int num1, num2, sum;         Scanner sc = new Scanner(System.in);         System.out.println(&quot;Enter First Number: &quot;);         num1 = sc.nextInt();                  System.out.println(&quot;Enter Second Number: &quot;);         num2 = sc.nextInt();                  sc.close();         sum = num1 + num2;         System.out.println(&quot;Sum of these numbers: &quot;+sum);     } }  Output:
+int x=5; int y=10; int z=x+y; 

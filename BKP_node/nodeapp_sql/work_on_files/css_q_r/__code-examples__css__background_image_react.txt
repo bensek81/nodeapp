@@ -1,0 +1,5 @@
+__code-examples__css__background_image_react__?
+import React from 'react'; import car from './images/car.png' function App() {   return (     &lt;div  styles={{ backgroundImage:`url(${car})` }}&gt;      &lt;h1&gt;This is red car&lt;/h1&gt;     &lt;/div&gt;   ); }  export default App;
+style={{     backgroundImage: &quot;url(&quot; + &quot;https://images.pexels.com/photos/34153/pexels-photo.jpg?auto=compress&amp;cs=tinysrgb&amp;h=350&quot; + &quot;)&quot;,   backgroundPosition: 'center',   backgroundSize: 'cover',   backgroundRepeat: 'no-repeat' }}
+in your css   .background {   background-image: url('./Images/img.png') }
+style={{backgroundImage: `url(${pencil})`}}

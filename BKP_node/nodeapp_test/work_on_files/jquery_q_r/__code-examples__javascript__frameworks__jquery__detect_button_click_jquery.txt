@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__detect_button_click_jquery__?
+$(".btn").click(function(){
+  var clk = $(this).attr("id");
+});

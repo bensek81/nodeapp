@@ -1,0 +1,6 @@
+__code-examples__css__jquery_add_css__?
+//revising Ankur's answer //Syntax: $(selector).css({property-name:property-value});  //Example: $('.bodytext').css({'color':'red'});
+$('#element').css('display', 'block'); /* Single style */ $('#element').css({'display': 'block', 'background-color' : '#2ECC40'}); /* Multiple style */ 
+$('#start').css({'font-weight':'bold'});
+$('.ama').css('color','red'); 
+$('head').append('&lt;link rel=&quot;stylesheet&quot; href=&quot;style2.css&quot; type=&quot;text/css&quot; /&gt;'); 

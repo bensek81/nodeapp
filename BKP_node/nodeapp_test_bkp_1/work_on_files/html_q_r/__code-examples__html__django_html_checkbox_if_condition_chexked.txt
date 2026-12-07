@@ -1,0 +1,2 @@
+__code-examples__html__django_html_checkbox_if_condition_chexked__?
+&lt;input type=&quot;checkbox&quot; name=&quot;is_closed&quot; value=&quot;closed&quot; {% if 'closed' in 'is_closed %} checked {% else %} '' {% endif %}&gt; 

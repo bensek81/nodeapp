@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_json_type_jquery_ajax__?
+$.ajax({
+    type: "POST",
+    contentType: "application/json",
+    url: 'http://localhost:16329/Hello',
+    data: { name: 'norm' },
+    dataType: "json"
+});__code-examples__javascript__frameworks__jquery__how_to_set_json_type_jquery_ajax__?
+        $.ajax({
+            type: "POST",
+            url: siteRoot + "api/SpaceGame/AddPlayer",
+            async: false,
+            data: JSON.stringify({ Name: playersShip.name, Credits: playersShip.credits }),
+            contentType: "application/json",
+            complete: function (data) {
+            console.log(data);
+            wait = false;
+        }
+    });

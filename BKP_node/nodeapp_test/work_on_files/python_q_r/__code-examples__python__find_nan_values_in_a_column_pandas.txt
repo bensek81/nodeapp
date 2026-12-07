@@ -1,0 +1,6 @@
+__code-examples__python__find_nan_values_in_a_column_pandas__?
+df.isnull().values.any() 
+df['your column name'].isnull().sum() 
+df[df['col'].isnull()]
+df['your column name'].isnull().values.any() 
+df.isnull().sum().sum() 

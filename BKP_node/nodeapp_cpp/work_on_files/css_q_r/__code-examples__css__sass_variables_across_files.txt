@@ -1,0 +1,3 @@
+__code-examples__css__sass_variables_across_files__?
+// assets/_master.scss  $accent: #6D87A7;            $error: #811702; 
+// When importing the master, you leave out the underscore, and it // will look for a file with the underscore. This prevents the SCSS // compiler from generating a CSS file from it. @import &quot;assets/master&quot;;  // Then do the rest of my CSS afterwards: .text { color: $accent; } 

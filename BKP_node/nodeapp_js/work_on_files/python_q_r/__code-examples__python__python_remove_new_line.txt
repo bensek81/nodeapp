@@ -1,0 +1,5 @@
+__code-examples__python__python_remove_new_line__?
+line = line.strip('\n') line = line.strip('\t')
+a_string = a_string.rstrip(&quot;\n&quot;)
+lines = (&quot;line 1 \r\n&quot;) lines.rstrip(&quot;\n\r&quot;)
+mylist = [] # Assuming that you have loaded data into a lines variable.  for line in lines:     mylist.append(line.strip().split('\t')

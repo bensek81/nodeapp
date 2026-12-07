@@ -1,0 +1,4 @@
+__code-examples__sql__alter_schema_sql__?
+ALTER SCHEMA toSchemaName TRANSFER fromSchemaName.TableName
+USE AdventureWorks2012;   GO   ALTER SCHEMA HumanResources TRANSFER Person.Address;   GO   
+ALTER TABLE domain.old RENAME TO new

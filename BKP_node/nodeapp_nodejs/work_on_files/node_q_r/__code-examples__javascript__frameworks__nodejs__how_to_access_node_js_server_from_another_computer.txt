@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__how_to_access_node_js_server_from_another_computer__?
+/* 
+Change the host so you're not listening on localhost(127.0.0.1)
+*/
+const port = 3000;
+const host = '0.0.0.0';
+
+app.listen(port, host, () => {
+  console.log('Listening on port ' + port);
+});

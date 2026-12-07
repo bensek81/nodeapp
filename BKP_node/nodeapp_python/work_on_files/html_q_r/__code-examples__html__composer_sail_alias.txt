@@ -1,0 +1,2 @@
+__code-examples__html__composer_sail_alias__?
+&lt;!-- So you can just run sail up  instead of: vendor/bin/sail up     (If you add -d to your command it runs in the background of the same terminal) Run this inside your project. Also this method does not carry over sessions --&gt; alias sail=&quot;bash vendor/bin/sail&quot; &lt;!-- here is the official documentation for this  https://laravel.com/docs/8.x/sail#configuring-a-bash-alias --&gt;

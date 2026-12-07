@@ -1,0 +1,11 @@
+__code-examples__shell__react__?
+npx create-react-app my-app cd my-app npm start
+npx create-react-app my-app --use-npm
+rweact uwu
+A JS Library that is considered one of the best frameworks/libraries of JS, Thi is Made by Facebook, If u want check out Clever Programmer, the god of React in Youtube
+Dependency injection for most popular framework, check documentation for more about example usage.  npm install kibrow -S or yarn add kibrow -S
+{     enableTime: true,     noCalendar: true,     minuteIncrement: 5,     time_24hr: true } 
+import React from 'react'; import ReactDOM from 'react-dom';  const myfirstelement = &lt;h1&gt;Hellow Ammar!&lt;/h1&gt;  ReactDOM.render(myfirstelement, document.getElementById('root'));
+useEffect(didUpdate);
+ import toast from 'toasted-notes'  import 'toasted-notes/src/styles.css';  toast.notify('Hello world!')                 
+class HelloMessage extends React.Component {   render() {     return (       &lt;div&gt;         Hello {this.props.name}       &lt;/div&gt;     );   } }  ReactDOM.render(   &lt;HelloMessage name=&quot;Pakistan&quot; /&gt;,   document.getElementById('hello-example') );

@@ -1,0 +1,2 @@
+__code-examples__python__frequency_count_of_values_in_pandas_dataframe__?
+df['column_name'].value_counts() df.groupby(['column_name']).count()  #Each returns the results in a pandas Series.

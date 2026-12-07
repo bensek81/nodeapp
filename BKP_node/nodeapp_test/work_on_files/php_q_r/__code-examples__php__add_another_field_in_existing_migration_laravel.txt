@@ -1,0 +1,5 @@
+__code-examples__php__add_another_field_in_existing_migration_laravel__?
+php artisan make:migration add_paid_to_users_table --table=users
+Schema::table('users', function($table) {     $table-&gt;string('phone_nr')-&gt;after('id'); }); 
+Schema::table('users', function (Blueprint $table) { 	$table-&gt;dateTime('verify_date')-&gt;nullable()-&gt;after(&quot;password_updated_at&quot;); });
+php artisan make:migration add_store_id_to_users_table --table=users 

@@ -1,0 +1,5 @@
+__code-examples__sql__how_to_take_database_dump_in_postgresql__?
+pg_dump -U username dbname &gt; dbexport.pgsql 
+pg_dump dbname &gt; outfile
+#To dump a database called mydb into a SQL-script file: pg_dump mydb &gt; db.sql  #To reload such a script into a (freshly created) database named newdb: psql -d newdb -f db.sql
+psql databasename &lt; data_base_dump

@@ -1,0 +1,7 @@
+__code-examples__sql__mysql_show_all_tables__?
+show tables; 
+SHOW TABLES;
+# First, select your database USE yourDb;  # Then, simply SHOW TABLES;
+Copied mysql&gt; DESCRIBE pet; +---------+-------------+------+-----+---------+-------+ | Field   | Type        | Null | Key | Default | Extra | +---------+-------------+------+-----+---------+-------+ | name    | varchar(20) | YES  |     | NULL    |       | | owner   | varchar(20) | YES  |     | NULL    |       | | species | varchar(20) | YES  |     | NULL    |       | | sex     | char(1)     | YES  |     | NULL    |       | | birth   | date        | YES  |     | NULL    |       | | death   | date        | YES  |     | NULL    |       | +---------+-------------+------+-----+---------+-------+
+ -- Select all:  SELECT * FROM Customers;  
+mysqlcheck -c mydatabasename -u root -p

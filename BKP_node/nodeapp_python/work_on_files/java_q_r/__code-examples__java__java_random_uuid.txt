@@ -1,0 +1,3 @@
+__code-examples__java__java_random_uuid__?
+import java.util.UUID;  public class RandomStringUUID {     public static void main(String[] args) {         // Creating a random UUID (Universally unique identifier).         UUID uuid = UUID.randomUUID();         String randomUUIDString = uuid.toString();          System.out.println(&quot;Random UUID String = &quot; + randomUUIDString);         System.out.println(&quot;UUID version       = &quot; + uuid.version());         System.out.println(&quot;UUID variant       = &quot; + uuid.variant());     } } 
+String id = UUID.randomUUID().toString();

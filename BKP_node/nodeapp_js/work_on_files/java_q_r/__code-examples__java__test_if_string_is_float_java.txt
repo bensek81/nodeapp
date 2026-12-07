@@ -1,0 +1,2 @@
+__code-examples__java__test_if_string_is_float_java__?
+public static void main(String[] args) {     String str = &quot;5588&quot;;     //check if int     try{         Integer.parseInt(str);     }catch(NumberFormatException e){         //not int     }     //check if float     try{         Float.parseFloat(str);     }catch(NumberFormatException e){         //not float     } } 

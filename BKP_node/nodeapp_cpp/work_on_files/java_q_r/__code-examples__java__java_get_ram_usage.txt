@@ -1,0 +1,2 @@
+__code-examples__java__java_get_ram_usage__?
+MemoryUsage heapMemoryUsage = ManagementFactory.getMemoryMXBean().getHeapMemoryUsage(); long maxMB = heapMemoryUsage.getMax()/(1024*1024); long usedMB = heapMemoryUsage.getUsed()/(1024*1024);

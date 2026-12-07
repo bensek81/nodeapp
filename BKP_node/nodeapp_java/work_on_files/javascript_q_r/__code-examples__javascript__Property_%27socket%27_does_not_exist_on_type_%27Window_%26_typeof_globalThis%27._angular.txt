@@ -1,0 +1,2 @@
+__code-examples__javascript__Property_%27socket%27_does_not_exist_on_type_%27Window_%26_typeof_globalThis%27._angular__?
+declare const window: any;  componentDidMount() {   let FB = window.socket; } // No errors, works well 

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_define_a_composite_primary_key_in_sql__?
+CREATE TABLE person(id INT,  					name TEXT, 					PRIMARY KEY (id, name) 				   );

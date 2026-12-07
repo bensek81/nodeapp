@@ -1,0 +1,2 @@
+__code-examples__java__java_variables_in_annotations__?
+import org.junit.Test; import static org.junit.Assert.*;  public class MyTestClass {     private static final int TEST_TIMEOUT = 60000; // one minute per test      @Test(timeout=TEST_TIMEOUT)     public void testJDK()     {         assertTrue(&quot;Something is very wrong&quot;, Boolean.TRUE);     } }

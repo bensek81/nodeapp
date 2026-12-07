@@ -1,0 +1,5 @@
+__code-examples__shell__command_to_check_size_of_folder_in_linux__?
+du -sh /var
+df -sh .
+du -lh --max-depth=1 --block-size=M | sort -nr
+du -hs * | sort -rh

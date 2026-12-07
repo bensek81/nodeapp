@@ -1,0 +1,2 @@
+__code-examples__cpp__vector.find%28%29__?
+#include &lt;algorithm&gt; #include &lt;vector&gt;  if ( std::find(vec.begin(), vec.end(), item) != vec.end() )    do_this(); else    do_that();

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+import { useNavigation } from '@react-navigation/native';
+
+const navigation = useNavigation();
+navigation.navigate('WallScreen')__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+npm install @react-navigation/native @react-navigation/stack
+__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+ const storeData = data => {
+    Settings.set(data);
+    setData(Settings.get("data"));
+  };
+__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+import { useNavigation } from '@react-navigation/native';
+
+const navigation = useNavigation();
+navigation.navigate('WallScreen')__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+npm install @react-navigation/native @react-navigation/stack
+__code-examples__javascript__frameworks__react__how_to_go_to_settings_on_next_click_in_react_native__?
+ const storeData = data => {
+    Settings.set(data);
+    setData(Settings.get("data"));
+  };

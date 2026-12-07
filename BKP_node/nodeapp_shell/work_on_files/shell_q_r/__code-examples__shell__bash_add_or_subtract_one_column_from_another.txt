@@ -1,0 +1,2 @@
+__code-examples__shell__bash_add_or_subtract_one_column_from_another__?
+# Basic syntax: awk 'BEGIN {set_delimiter}; {print $column# +_or_- $column#}' input_file  # Example usage: awk 'BEGIN {OFS=&quot;\t&quot;}; {print $1 - $2}' input_file # Set the delimiter to tab-delimited, print column 1 minus column 2  awk 'BEGIN {OFS=&quot;\t&quot;}; {print $0, $1 + $2}' input_file # Set the delimiter to tab-delimited, print all columns followed by # column 1 plus column 2

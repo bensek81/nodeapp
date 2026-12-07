@@ -1,0 +1,2 @@
+__code-examples__javascript__getthe_array_length_of_jsonb_object_postgres__?
+SELECT jsonb_array_length('[&quot;question&quot;,&quot;solved&quot;]') AS length; 

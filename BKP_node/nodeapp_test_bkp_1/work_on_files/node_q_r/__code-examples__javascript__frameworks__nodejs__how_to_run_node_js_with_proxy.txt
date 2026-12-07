@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__how_to_run_node_js_with_proxy__?
+$ npm config set proxy http://localhost:3128
+$ npm config set https-proxy http://localhost:3128
+$ npm config delete http-proxy
+$ npm config delete https-proxy

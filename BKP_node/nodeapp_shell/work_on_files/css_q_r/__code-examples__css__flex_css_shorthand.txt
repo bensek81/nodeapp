@@ -1,0 +1,2 @@
+__code-examples__css__flex_css_shorthand__?
+flex: none | [ &lt;'flex-grow'&gt; &lt;'flex-shrink'&gt;? || &lt;'flex-basis'&gt; ]  .flex-item {    /* this */   flex: 1 100px;    /* is the same as */   flex-grow: 1;   flex-basis: 100px;    /* and it leaves the flex-shrink property alone, which would be */   flex-shrink: inherit; /* defaults to 1 */  }

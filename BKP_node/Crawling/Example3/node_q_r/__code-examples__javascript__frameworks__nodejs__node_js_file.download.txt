@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__node_js_file.download__?
+const http = require('http'); // or 'https' for https:// URLs
+const fs = require('fs');
+
+const file = fs.createWriteStream("file.jpg");
+const request = http.get("http://i3.ytimg.com/vi/J---aiyznGQ/mqdefault.jpg", function(response) {
+  response.pipe(file);
+});

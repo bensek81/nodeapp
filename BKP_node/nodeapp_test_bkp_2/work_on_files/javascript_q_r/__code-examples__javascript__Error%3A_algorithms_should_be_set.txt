@@ -1,0 +1,4 @@
+__code-examples__javascript__Error%3A_algorithms_should_be_set__?
+expressJwt({ secret:  process.env.JWT_SECRET, algorithms: ['RS256'] }); 
+expressJwt({ secret:  process.env.JWT_SECRET, algorithms: ['RS256'] });
+expressJwt({   secret: 'secret',   algorithms: ['HS256'] })

@@ -1,0 +1,2 @@
+__code-examples__shell__check_cuda_nn_version__?
+cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2orcat /usr/include/cudnn.h | grep CUDNN_MAJOR -A 2

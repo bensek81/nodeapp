@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_selected_value_of_dynamically_created_dropdown_in_jquery__?
+$("select").change(function() {
+  console.log($(this).children("option:selected").val());
+})

@@ -1,0 +1,4 @@
+__code-examples__shell__No_Xcode_or_CLT_version_detected%21__?
+sudo rm -rf $(xcode-select -print-path) xcode-select --install
+xcode-select --print-path # in my case /Library/Developer/CommandLineTools  # the next line deletes the path returned by the command above sudo rm -rf $(xcode-select --print-path)  # install them (again) if you don't get a default installation prompt xcode-select --install 
+sudo xcode-select --reset

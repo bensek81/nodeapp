@@ -1,0 +1,2 @@
+__code-examples__javascript__ngfor_select_angular__?
+&lt;select [(ngModel)]=&quot;passenger.Title&quot;&gt;     &lt;option *ngFor=&quot;let title of titleArray&quot; [value]=&quot;title.Value&quot;&gt;       {{title.Text}}     &lt;/option&gt; &lt;/select&gt;

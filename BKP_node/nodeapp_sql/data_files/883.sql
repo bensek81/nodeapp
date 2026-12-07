@@ -1,0 +1,13 @@
+883
+
+Tue Oct 12 2021 10:55:03 GMT+0100 (GMT+01:00)
+
+ display total number of tables in mysql
+
+SELECT
+  count(*) AS TOTALNUMBEROFTABLES - >
+FROM
+  INFORMATION_SCHEMA.TABLES - >
+WHERE
+  TABLE_SCHEMA = 'SCHEMA_HERE';
+

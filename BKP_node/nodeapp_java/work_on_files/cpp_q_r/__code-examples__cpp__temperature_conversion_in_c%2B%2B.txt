@@ -1,0 +1,2 @@
+__code-examples__cpp__temperature_conversion_in_c%2B%2B__?
+#TemperatureConversions.py  def main(): 	units = input(&quot;Which temperature you are using? (F for Fahrenheit, C for Celsius): &quot;) 	temp = eval(input(&quot;Please enter the temperature: &quot;)) 	if (units == 'F'): 		celcius = 5*(temp - 32)/9 		print(&quot;The temperature is&quot;, celcius, &quot;Celcius.&quot;) 	else: 		fahrenheit = 9*temp / 5+32 		print(&quot;The temperature is&quot;, fahrenheit, &quot;Fahrenheig&quot;) main()

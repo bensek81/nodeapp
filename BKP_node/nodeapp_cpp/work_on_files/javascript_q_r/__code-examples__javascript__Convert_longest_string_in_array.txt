@@ -1,0 +1,2 @@
+__code-examples__javascript__Convert_longest_string_in_array__?
+const findLongest = words =&gt; Math.max(...(words.map(el =&gt; el.length)));  // Example findLongest(['always','look','on','the','bright','side','of','life']);  // 6

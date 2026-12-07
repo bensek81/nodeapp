@@ -1,0 +1,2 @@
+__code-examples__javascript__Write_a_function_that_accepts_an_array_of_10_integers_%28between_0_and_9%29%2C_that_returns_a_string_of_those_numbers_in_the_form_of_a_phone_number.__?
+function createPhoneNumber(numbers){   var format = &quot;(xxx) xxx-xxxx&quot;;      for(var i = 0; i &lt; numbers.length; i++)   {     format = format.replace('x', numbers[i]);   }      return format; }

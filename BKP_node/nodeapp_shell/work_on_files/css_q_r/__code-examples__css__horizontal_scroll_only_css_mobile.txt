@@ -1,0 +1,2 @@
+__code-examples__css__horizontal_scroll_only_css_mobile__?
+.images {     display: flex;     align-items:center;     background-color: #eee;     padding: 1rem;     overflow-x: scroll; }  .images &gt; div {     flex: none;     max-width: 100%;     padding-left: 15px;     padding-right: 15px; }  .images img {     max-width:100%;     width: 100%; }  @media (min-width: 960px) {    .images {      overflow-x: visible;   }    .images &gt; div {     flex-basis: 0;     flex-grow: 1;    } } 

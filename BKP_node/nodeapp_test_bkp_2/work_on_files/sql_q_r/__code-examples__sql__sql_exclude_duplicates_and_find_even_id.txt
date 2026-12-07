@@ -1,0 +1,2 @@
+__code-examples__sql__sql_exclude_duplicates_and_find_even_id__?
+SELECT DISTINCT city FROM tablename WHERE id % 2 = 0 

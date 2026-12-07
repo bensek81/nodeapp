@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__binary_search_trees_react__?
+// Performs inorder traversal of a tree
+inorder(node)
+{
+    if(node !== null)
+    {
+        this.inorder(node.left);
+        console.log(node.data);
+        this.inorder(node.right);
+    }
+}
+__code-examples__javascript__frameworks__react__binary_search_trees_react__?
+// Performs preorder traversal of a tree   
+preorder(node)
+{
+    if(node !== null)
+    {
+        console.log(node.data);
+        this.preorder(node.left);
+        this.preorder(node.right);
+    }
+}

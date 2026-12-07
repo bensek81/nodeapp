@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_featured_image_as_a_background_image__?
+&lt;?php   	if ( has_post_thumbnail() ) {     	$image_b1 = get_the_post_thumbnail_url();   	} 	else {   		$image_b1 = get_stylesheet_directory_uri().'/images/noimage.png'; 	} ?&gt;     &lt;div style=&quot;background-image: url(&lt;?php echo $image_b1; ?&gt;);&quot;&gt;

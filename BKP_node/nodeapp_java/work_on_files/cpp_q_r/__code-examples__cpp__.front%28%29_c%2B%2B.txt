@@ -1,0 +1,2 @@
+__code-examples__cpp__.front%28%29_c%2B%2B__?
+// queue::front #include &lt;iostream&gt;       // std::cout #include &lt;queue&gt;          // std::queue  int main () {   std::queue&lt;int&gt; myqueue;    myqueue.push(77);   myqueue.push(16); 	cout &lt;&lt; myqueue.front();   myqueue.front() -= myqueue.back();    // 77-16=61    std::cout &lt;&lt; &quot;myqueue.front() is now &quot; &lt;&lt; myqueue.front() &lt;&lt; '\n';    return 0; }

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_loop_over_classlist__?
+var myElements = document.getElementsByClassName(&quot;some_class_name&quot;); for(var i = 0; i &lt; myElements.length; i++){ 	console.log(myElements[i]); }

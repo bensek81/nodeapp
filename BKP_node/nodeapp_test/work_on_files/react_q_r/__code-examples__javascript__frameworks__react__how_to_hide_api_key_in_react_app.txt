@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__how_to_hide_api_key_in_react_app__?
+// .env
+API_KEY=your_api_key            <-- this won't work
+REACT_APP_API_KEY=your_api_key  <-- yes! this work
+// Example:
+// REACT_APP_GOOGLE_API_KEY=123456
+__code-examples__javascript__frameworks__react__how_to_hide_api_key_in_react_app__?
+node_modules
+public  
+src 
+.env     <---- Here
+.gitignore  
+LICENSE 
+README.md   
+package-lock.json   
+package.json

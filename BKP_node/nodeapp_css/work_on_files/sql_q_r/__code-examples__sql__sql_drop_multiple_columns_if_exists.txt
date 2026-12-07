@@ -1,0 +1,3 @@
+__code-examples__sql__sql_drop_multiple_columns_if_exists__?
+-- SQL Server ALTER TABLE t DROP COLUMN IF EXISTS col1,                     COLUMN IF EXISTS col2;
+ALTER TABLE TableName     DROP COLUMN Column1,     DROP COLUMN Column2; 

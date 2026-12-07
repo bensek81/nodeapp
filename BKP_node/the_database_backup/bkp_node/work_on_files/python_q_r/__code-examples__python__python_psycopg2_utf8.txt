@@ -1,0 +1,2 @@
+__code-examples__python__python_psycopg2_utf8__?
+#Make sure you're using the right encodind by running: print conn.encoding  #and if you need, you can set the right encoding by conn.set_client_encoding('UNICODE') #or conn.set_client_encoding('UTF8').

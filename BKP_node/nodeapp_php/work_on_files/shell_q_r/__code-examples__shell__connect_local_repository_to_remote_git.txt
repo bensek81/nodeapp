@@ -1,0 +1,4 @@
+__code-examples__shell__connect_local_repository_to_remote_git__?
+git remote add origin &lt;remote repository URL&gt; # Sets the new remote git remote -v # Verifies the new remote URL git push origin master
+git remote add origin &lt;remote_repo_url&gt; git push --all origin  If you want to set all of your branches to  automatically use this remote repo when you use git pull, add --set-upstream to the push:  git push --all --set-upstream origin
+git init git commit -m &quot;[message]&quot; git remote add origin &quot;github repository link&quot; git push -u origin master

@@ -1,0 +1,2 @@
+__code-examples__python__python_json_dump_utf8__?
+data = {    &quot;name&quot;: &quot;foo&quot;,   &quot;age&quot;: 27 } with open(&quot;test.json&quot;, 'w', encoding='utf8') as outfile:     json.dump(data, outfile, indent=2)

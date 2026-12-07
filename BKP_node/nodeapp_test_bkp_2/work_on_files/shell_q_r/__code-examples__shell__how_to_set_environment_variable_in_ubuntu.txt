@@ -1,0 +1,6 @@
+__code-examples__shell__how_to_set_environment_variable_in_ubuntu__?
+sudo -H gedit /etc/environment
+export VARNAME=&quot;my value&quot;      # shorter, less portable version
+# syntax  # setenv SHELL *&lt;filepath-of-file-containing-environment-settings&gt;  # example setenv SHELL /usr/bin/bash
+# Linux - Bash  # syntax  # export *&lt;variable-name&gt;=*&lt;variable-value&gt;;  # example  export ORACLE_SID='sales_database';
+# Linux - Bash   # syntax  # export *&lt;variable-name&gt;=*&lt;variable-value&gt;;  # example  export ORACLE_SID='sales_database';

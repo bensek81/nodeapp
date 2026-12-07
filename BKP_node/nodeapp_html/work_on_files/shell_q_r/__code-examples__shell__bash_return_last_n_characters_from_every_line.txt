@@ -1,0 +1,2 @@
+__code-examples__shell__bash_return_last_n_characters_from_every_line__?
+# Basic syntax: cat file.txt | rev | cut -c 1-3 | rev &gt; output.txt # Here we reverse each line, grab characters 1-3 (the last two  #	characters of the original string), and then reverse the string again

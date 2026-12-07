@@ -1,0 +1,2 @@
+__code-examples__php__change_the_method_name_in_resource_in_laravel__?
+Route::resource('my/path/to/whereever/I/like', 'MyController', [     'names' =&gt; [         'index' =&gt; 'my_route_base_name.index',         'edit' =&gt; 'my_route_base_name.edit',         'create' =&gt; 'my_route_base_name.create',         etc...     ], ])

@@ -1,0 +1,4 @@
+__code-examples__css__css_selector_first_level_child__?
+:first-child { 	//styles here }  :nth-child(1) { //the benefit of this is you can do it for 2nd, 3rd etc... 	//styles here  }
+li:nth-child(-n+5) {     color: green;    }
+.MyClass&gt;tbody&gt;tr&gt;td { border: solid 1px red; }

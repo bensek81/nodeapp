@@ -1,0 +1,12 @@
+==============================
+ jquery get parameter from url  
+==============================
+function GetUrlParameter(sParam)  {     var sPageURL = window.location.search.substring(1);      var sURLVariables = sPageURL.split('&');      for (var i = 0; i < sURLVariables.length; i++)     {         var sParameterName = sURLVariables[i].split('=');          if (sParameterName[0] == sParam)          {             return sParameterName[1];         }     } }  And this is how you can use this function assuming the URL is, http://dummy.com/?technology=jquery&blog=jquerybyexample.  var tech = GetUrlParameter('technology'); var blog = GetUrlParameter('blog');
+var currentURL = $(location).attr('href');  var currentURL = window.location.href;
+function getUrlParameter(name, url) {     if (!url) {         url = window.location.href;     }     name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');     var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');     var results = regex.exec(url);     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' ')); }   //url = abc.com?techonology=software&blog=test var tech = getUrlParameter('technology'); var blog = getUrlParameter('blog'); 
+var getUrlParameter = function getUrlParameter(sParam) {     var sPageURL = window.location.search.substring(1),         sURLVariables = sPageURL.split('&'),         sParameterName,         i;      for (i = 0; i < sURLVariables.length; i++) {         sParameterName = sURLVariables[i].split('=');          if (sParameterName[0] === sParam) {             return typeof sParameterName[1] === undefined ? true : decodeURIComponent(sParameterName[1]);         }     }     return false; }; And this is how you can use this function assuming the URL is, http://dummy.com/?technology=jquery&blog=jquerybyexample.  var tech = getUrlParameter('technology'); var blog = getUrlParameter('blog');
+var getUrlParameter = function getUrlParameter(sParam) {     var sPageURL = window.location.search.substring(1),         sURLVariables = sPageURL.split('&'),         sParameterName,         i;      for (i = 0; i < sURLVariables.length; i++) {         sParameterName = sURLVariables[i].split('=');          if (sParameterName[0] === sParam) {             return typeof sParameterName[1] === undefined ? true : decodeURIComponent(sParameterName[1]);         }     }     return false; }; 
+  
+==============================
+2928 at  Tue Oct 12 2021 13:31:06 GMT+0100 (GMT+01:00)
+==============================

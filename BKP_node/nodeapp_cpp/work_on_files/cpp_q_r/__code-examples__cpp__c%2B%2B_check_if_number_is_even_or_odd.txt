@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_if_number_is_even_or_odd__?
+#include &lt;iostream&gt; using namespace std; int main() { &nbsp; &nbsp;int num = 7; &nbsp; &nbsp;if((num &amp; 1) == 0) &nbsp; &nbsp;cout&lt;&lt;num&lt;&lt;&quot; is even&quot;; &nbsp; &nbsp;else &nbsp; &nbsp;cout&lt;&lt;num&lt;&lt;&quot; is odd&quot;; &nbsp; &nbsp;return 0; }

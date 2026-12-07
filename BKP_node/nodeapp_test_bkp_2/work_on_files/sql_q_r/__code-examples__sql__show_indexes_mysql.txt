@@ -1,0 +1,4 @@
+__code-examples__sql__show_indexes_mysql__?
+SHOW INDEX FROM yourtable;
+SHOW INDEXES FROM table_name;
+SELECT     tablename,     indexname,     indexdef FROM     pg_indexes WHERE     schemaname = 'yourschema' and tablename='yourtable' ORDER BY     tablename,     indexname; (POSTRGRESQL)

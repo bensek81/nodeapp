@@ -1,0 +1,2 @@
+__code-examples__php__laravel_display_multiple_selected_values__?
+$selected = explode(&quot;,&quot;, $products-&gt;supplier_id);  &lt;select  name=&quot;supplier_id[]&quot; multiple=&quot;multiple&quot;&gt;    @foreach($suppliers as $supplier)      &lt;option value=&quot;{{ $supplier-&gt;id }}&quot; {{ (in_array($supplier-&gt;id, $selected)) ? 'selected' : '' }}&gt;{{ $supplier-&gt;name}}&lt;/option&gt;    @endforeach &lt;/select&gt; 

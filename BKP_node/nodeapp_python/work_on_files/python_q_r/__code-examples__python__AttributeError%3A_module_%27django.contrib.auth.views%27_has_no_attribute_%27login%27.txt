@@ -1,0 +1,2 @@
+__code-examples__python__AttributeError%3A_module_%27django.contrib.auth.views%27_has_no_attribute_%27login%27__?
+from django.contrib.auth import views as auth_views  urlpatterns = [    url( r'^login/$',auth_views.LoginView.as_view(template_name=&quot;useraccounts/login.html&quot;), name=&quot;login&quot;), ]

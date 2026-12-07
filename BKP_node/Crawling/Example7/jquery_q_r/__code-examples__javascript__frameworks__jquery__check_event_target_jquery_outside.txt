@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__check_event_target_jquery_outside__?
+$(document).on("click", function (event) {
+  // If the target is not the container or a child of the container, then process
+  // the click event for outside of the container.
+  if ($(event.target).closest("#container").length === 0) {
+    console.log("You clicked outside of the container element");
+  }
+});

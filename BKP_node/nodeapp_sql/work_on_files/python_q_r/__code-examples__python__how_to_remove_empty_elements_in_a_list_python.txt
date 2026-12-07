@@ -1,0 +1,4 @@
+__code-examples__python__how_to_remove_empty_elements_in_a_list_python__?
+def compact(lst):     return list(filter(None, lst))  compact([0, 1, False, 2, '', 3, 'a', 's', 34])     # [ 1, 2, 3, 'a', 's', 34 ]
+without_empty_strings = [string for string in a_list if string != &quot;&quot;]
+list2 = filter(None, list1)

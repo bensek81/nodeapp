@@ -1,0 +1,6 @@
+__code-examples__shell__vue_install__?
+npm install -g @vue/cli # OR yarn global add @vue/cli
+/*for development ===&gt;*/ &lt;script src=&quot;https://cdn.jsdelivr.net/npm/vue/dist/vue.js&quot;&gt;&lt;/script&gt; /*for production ===&gt;*/ &lt;script src=&quot;https://cdn.jsdelivr.net/npm/vue@2.6.11&quot;&gt;&lt;/script&gt; 
+npm install -g vue-cli    //make sure you have node and npm installed  vue init webpack &lt;appname&gt;  //  eg:  vue init webpack myapp cd &lt;appname&gt;               // cd myapp npm install npm run dev  //server will start in port 8080
+npm install -g @vue/cli    yarn global add @vue/cli
+&lt;script src=&quot;https://unpkg.com/vue@next&quot;&gt;&lt;/script&gt; # CDN Version  # NPM or Yarn Version npm install vue@next  #Vue 3 CLI Installation yarn global add @vue/cli # OR npm install -g @vue/cli  # Vue CLI Create Project vue create my-project

@@ -1,0 +1,2 @@
+__code-examples__python__jupyter_notebook_pass_python_variable_to_shell__?
+dir_path = &quot;/home/foo/bar&quot; !cp file1 $dir_path  dir_path = &quot;/home/foo/bar&quot; !cp file1 {dir_path}  !cp file1 {dir_path + sub_dir}

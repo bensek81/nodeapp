@@ -1,0 +1,3 @@
+__code-examples__python__index_to_datetime_pandas__?
+ df.index = pd.to_datetime(df.index)
+import pandas as pd df = pd.Dataframe(data) df.index = pd.DatetimeIndex(data=df.index, tz='US/Eastern') # naive--&gt; aware df.index = pd.DatetimeIndex(df.index.tz_convert('US/Pacific')) # aware--&gt; aware df

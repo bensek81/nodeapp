@@ -1,0 +1,3 @@
+__code-examples__javascript__file_get_contents_in__javascript__?
+$.post('phppage.php', { url: url }, function(data) {     document.getElementById('somediv').innerHTML = data;         }); 
+//Or You can use php.js library. Which allow some php functions for javascript.  //file_get_contents() function one of them.  &lt;script&gt; 	var data = file_get_contents('Your URL'); &lt;/script&gt;  //You can find more info about php.js : http://phpjs.org/ 

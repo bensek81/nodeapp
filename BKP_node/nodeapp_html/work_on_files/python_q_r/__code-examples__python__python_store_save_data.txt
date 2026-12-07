@@ -1,0 +1,2 @@
+__code-examples__python__python_store_save_data__?
+import shelve  shelf = shelve.open(filename) shelf['key1'] = value1 shelf['key2'] = value2  shelf.close()  # ---  shelf.open(filename)  value1 = shelf['key1']

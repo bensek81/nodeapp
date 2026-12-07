@@ -1,0 +1,2 @@
+__code-examples__javascript__get_current_platform_react_native__?
+// You should import Platform module // Or use .android.js and .ios.js file extensions  // Example import { View, Text, Platform } from 'react-native';  function App() {   return (     &lt;View style={styles.container}&gt;       &lt;Text&gt;I'm a(n) {Platform.OS} device&lt;/Text&gt;     &lt;/View&gt;   ); }  export default App;

@@ -1,0 +1,2 @@
+__code-examples__javascript__stackoverflow_array_reduce__?
+const arr = [{x:1}, {x:2}, {x:4}]; arr.reduce(function (acc, obj) {      return acc + obj.x;    }, 0); //result = 7  // acc = accumulator (result from the last iteration) // obj = iterated object from arr // 0 = initial value for the accumulator(acc)  // Arrow function =&gt; arr.reduce((acc, obj) =&gt; acc + obj.x, 0);  // 0 + 1 = 1  // 1 + 2 = 3  // 3 + 4 = 7; // *note when multiplying use a initial value of 1  // beceause =&gt; (0 * 2 = 0)  

@@ -1,0 +1,4 @@
+__code-examples__css__sweetalert2_form_example__?
+swal({      title: &quot;Deleted!&quot;,      text: &quot;Your row has been deleted.&quot;,      button: &quot;Close&quot;, // Text on button      icon: &quot;success&quot;, //built in icons: success, warning, error, info      timer: 3000, //timeOut for auto-close       buttons: {         confirm: {           text: &quot;OK&quot;,           value: true,           visible: true,           className: &quot;&quot;,           closeModal: true         },         cancel: {           text: &quot;Cancel&quot;,           value: false,           visible: true,           className: &quot;&quot;,           closeModal: true,         }       }      });
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/sweetalert2@9&quot;&gt;&lt;/script&gt;
+jjghj kjhkjhkhjkjh

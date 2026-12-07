@@ -1,0 +1,3 @@
+__code-examples__cpp__define_c%2B%2B__?
+#include &lt;iostream&gt;     // macro definition  #define LIMIT 5   int main()  {      for (int i = 0; i &lt; LIMIT; i++) {          std::cout &lt;&lt; i &lt;&lt; &quot;\n&quot;;      }         return 0;  } 
+#define SPEED ios::sync_with_stdio(false); cin.tie(0); cout.tie(0) #define ar array #define ll long long #define pb push_back

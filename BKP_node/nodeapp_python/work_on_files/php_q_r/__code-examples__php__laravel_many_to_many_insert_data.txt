@@ -1,0 +1,3 @@
+__code-examples__php__laravel_many_to_many_insert_data__?
+$user = User::find(2);    $roleIds = [1, 2]; $user-&gt;roles()-&gt;attach($roleIds);  $user = User::find(3);    $roleIds = [1, 2]; $user-&gt;roles()-&gt;sync($roleIds);
+$employee = employee::find(1);  $salary1 = new Salary; $salary-&gt;amount = '123456789'; $salary-&gt;payment_date = '15/07/2020';  $salary2 = new Salary; $salary-&gt;amount = '123456789'; $salary-&gt;payment_date = '16/07/2020';  $employee = $employee-&gt;salary()-&gt;saveMany([$salary1, $salary2]);

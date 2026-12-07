@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__jquery__get_date_and_change_format_and_increase_date_or_month_in_javascript_jquery__?
+month = Number($("#con_months_of_contract").val());
+
+var date = $('#datepicker2').val();
+var newdate = date.split("-").reverse().join("-");
+var myDate = new Date(newdate);
+// select month one change
+var newDate2 = new Date(myDate.setMonth(myDate.getMonth()+month));
+//renewal date is -1 
+newDate2.setDate(newDate2.getDate()-1);
+$("#datepicker4").datepicker("setDate", newDate2);
+
+//@sujay__code-examples__javascript__frameworks__jquery__get_date_and_change_format_and_increase_date_or_month_in_javascript_jquery__?
+month = Number($("#con_months_of_contract").val());
+
+var date = $('#datepicker2').val();
+var newdate = date.split("-").reverse().join("-");
+var myDate = new Date(newdate);
+// select month one change
+var newDate2 = new Date(myDate.setMonth(myDate.getMonth()+month));
+//renewal date is -1 
+newDate2.setDate(newDate2.getDate()-1);
+$("#datepicker4").datepicker("setDate", newDate2);
+
+//@sujay

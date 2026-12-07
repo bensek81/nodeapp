@@ -1,0 +1,4 @@
+__code-examples__php__get_duplicate_value_from_array_php__?
+&lt;?php $fruits_list = array('Orange',  'Apple', ' Banana', 'Cherry', ' Banana'); $result = array_unique($fruits_list); print_r($result); ?&gt;    Output:  Array ( [0] =&gt; Orange [1] =&gt; Apple [2] =&gt; Banana [3] =&gt; Cherry ) 
+$arr = array(1, 4, 6, 1, 8, 9, 4, 6);  $unique = array_unique($arr);  $duplicates = array_diff_assoc($arr, $unique);  print_r($duplicates); Array ( [3] =&gt; 1 [6] =&gt; 4 [7] =&gt; 6 )
+function has_dupes($array) {     $dupe_array = array();     foreach ($array as $val) {         if (++$dupe_array[$val] &gt; 1) {             return true;         }     }     return false; }

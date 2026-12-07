@@ -1,0 +1,2 @@
+__code-examples__python__head_or_tail_python__?
+import random name = str(input(&quot;Who will take head your name:- &quot;)) name2 = str(input(&quot;Who will take tail your name:- &quot;)) head_or_tail = random.randint(0,1) if head_or_tail == 1:     print(name,&quot;you won it's Head and&quot;,name2,&quot;lost&quot;) elif head_or_tail == 0:     print(name2,&quot;You won it's tail and&quot;,name,&quot;you lost&quot;)

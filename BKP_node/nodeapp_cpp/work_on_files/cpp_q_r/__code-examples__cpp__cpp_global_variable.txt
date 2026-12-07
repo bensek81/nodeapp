@@ -1,0 +1,4 @@
+__code-examples__cpp__cpp_global_variable__?
+// a.cpp int x = 5;  // b.cpp extern int x; // allows b.cpp to access 'x' from a.cpp
+#include &lt;iostream&gt;  int global = 3; // Une variable globale  void ChangeGlobal() {    global = 5; // R&eacute;f&eacute;rence &agrave; la variable globale &agrave; l'int&eacute;rieur d'une fonction }  int main() {    std::cout &lt;&lt; global &lt;&lt; '\n'; // R&eacute;f&eacute;rence &agrave; la variable globale dans une autre fonction    ChangeGlobal();    std::cout &lt;&lt; global &lt;&lt; '\n';    return 0; } 
+int g_x; // global variable g_x

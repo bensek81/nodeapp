@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_insert_sibling_after__?
+&lt;!-- beforebegin --&gt; &lt;p&gt;   &lt;!-- afterbegin --&gt;   foo   &lt;!-- beforeend --&gt; &lt;/p&gt; &lt;!-- afterend --&gt;  var tempDiv = document.createElement('div'); paragraph.insertAdjacentElement('afterend', tempDiv);  // inserted div after end of paragraph tag &lt;p&gt; 	foo &lt;/p&gt; &lt;div&gt;&lt;/div&gt;

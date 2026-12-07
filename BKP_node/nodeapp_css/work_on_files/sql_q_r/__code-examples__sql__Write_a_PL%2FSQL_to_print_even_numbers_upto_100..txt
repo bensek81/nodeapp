@@ -1,0 +1,2 @@
+__code-examples__sql__Write_a_PL%2FSQL_to_print_even_numbers_upto_100.__?
+Declare NUM1 number:=0; begin loop NUM1 := NUM1+2; dbms_output.put_line (NUM1||','); exit when NUM1=100; end loop; end;

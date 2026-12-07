@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_add_div_element__?
+$('#someParent').append('&lt;div&gt;I am new here&lt;/div&gt;');    
+$('#box').append(   $('&lt;div/&gt;')     .attr(&quot;id&quot;, &quot;newDiv1&quot;)     .addClass(&quot;newDiv purple bloated&quot;)     .append(&quot;&lt;span/&gt;&quot;)       .text(&quot;hello world&quot;) );
+$(&quot;p&quot;).append(&quot; &lt;b&gt;Appended text&lt;/b&gt;.&quot;); 

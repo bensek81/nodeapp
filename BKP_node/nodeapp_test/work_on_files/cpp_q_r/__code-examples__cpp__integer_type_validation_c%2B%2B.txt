@@ -1,0 +1,2 @@
+__code-examples__cpp__integer_type_validation_c%2B%2B__?
+cout &lt;&lt; endl &lt;&lt; &quot;Introduce an integer: &quot;; p = scanf(&quot;%d&quot;, &amp;x);       //Scanf returns a false when the value doesn't match the correct format. getchar();  while (p == false) {   cout &lt;&lt; endl &lt;&lt; &quot;You didn't introduce an integger. Try again.&quot;;   	cout &lt;&lt; endl &lt;&lt; &quot;Introduce an integer: &quot;;      p = scanf(&quot;%d&quot;, &amp;x);   	getchar(); }

@@ -1,0 +1,2 @@
+__code-examples__javascript__express_get_request_origin__?
+app.use((req, res, next) =&gt; {   const host = req.get('host');   const origin = req.get('origin'); });

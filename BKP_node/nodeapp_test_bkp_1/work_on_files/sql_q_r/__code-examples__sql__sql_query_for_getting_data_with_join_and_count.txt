@@ -1,0 +1,2 @@
+__code-examples__sql__sql_query_for_getting_data_with_join_and_count__?
+Correlated subquery  SELECT job_Desc  ,(select count(*) from employee where employee.job_id = jobs.job_id) as count FROM Jobs ORDER BY 2  refrence: https://azagappan.wordpress.com/2006/06/23/using-count-with-joins/#:~:text=COUNT(*)%20returns%20the%20number,number%20of%20unique%2C%20nonnull%20values.

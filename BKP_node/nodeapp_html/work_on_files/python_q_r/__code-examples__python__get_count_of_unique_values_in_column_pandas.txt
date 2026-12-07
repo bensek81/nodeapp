@@ -1,0 +1,7 @@
+__code-examples__python__get_count_of_unique_values_in_column_pandas__?
+#TO count repetition of each unique values(to find How many times the same- # unique value is appearing in the data)  item_counts = df[&quot;Your_Column&quot;].value_counts() #Returns Dictionary =&gt; {&quot;Value_name&quot; : number_of_appearences} 
+df['column'].nunique()
+df = df.groupby('domain')['ID'].nunique()  print (df) domain 'facebook.com'    1 'google.com'      1 'twitter.com'     2 'vk.com'          3 Name: ID, dtype: int64
+pd.value_counts(df.Account_Type)  Gold        3 Platinum    1 Name: Account_Type, dtype: int64
+data = df.groupby('ColumnName')['IDColumnName'].nunique() print(data)
+dataframe.column.nunique()

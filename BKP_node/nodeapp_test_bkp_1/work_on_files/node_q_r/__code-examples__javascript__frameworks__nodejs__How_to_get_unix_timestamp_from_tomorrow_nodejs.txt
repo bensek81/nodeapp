@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__How_to_get_unix_timestamp_from_tomorrow_nodejs__?
+var d = new Date();
+d.setDate(d.getDay() - 1);
+d.setHours(0, 0, 0);
+d.setMilliseconds(0);
+console.log(d/1000|0)

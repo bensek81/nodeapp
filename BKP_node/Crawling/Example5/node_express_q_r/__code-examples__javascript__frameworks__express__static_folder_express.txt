@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__express__static_folder_express__?
+app.use('/', express.static('public'));// dependencies
+const path = require('path');
+
+// set static folder
+app.set(express.static(path.join(__dirname, 'public')));app.use(express.static('public'))
+app.use(express.static('files'))

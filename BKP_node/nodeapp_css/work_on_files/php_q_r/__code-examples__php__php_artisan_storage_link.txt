@@ -1,0 +1,4 @@
+__code-examples__php__php_artisan_storage_link__?
+php artisan storage:link
+Route::get('/foo', function () {     Artisan::call('storage:link'); });
+$exists = Storage::disk('s3')-&gt;exists('file.jpg');

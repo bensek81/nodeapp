@@ -1,0 +1,7 @@
+__code-examples__php__update_laravel__?
+# The easiest way to create a model instance is using the  # make:model Artisan command:  php artisan make:model Flight  # If you would like to generate a database migration when you  # generate the model, you may use the --migration or -m option:  php artisan make:model Flight --migration php artisan make:model Flight -m
+$user = User::updateOrCreate(['name' =&gt; request()-&gt;name], [      'foo' =&gt; request()-&gt;foo ]); 
+php composer.phar update
+// If there's a flight from Oakland to San Diego, set the price to $99. // If no matching model exists, create one. $flight = App\Models\Flight::updateOrCreate(     ['departure' =&gt; 'Oakland', 'destination' =&gt; 'San Diego'],     ['price' =&gt; 99, 'discounted' =&gt; 1] );
+use App\Models\Flight;  $flight = Flight::find(1);  $flight-&gt;name = 'Paris to London';  $flight-&gt;save();
+DB::table('vendor_managements')-&gt;where('vendor_code', $vendor_code)-&gt;update(array('state'=&gt; $state_namne));

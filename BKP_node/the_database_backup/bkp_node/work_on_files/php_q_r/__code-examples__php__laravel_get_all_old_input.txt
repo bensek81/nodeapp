@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_all_old_input__?
+$old = session()-&gt;getOldInput();  // or javascript  var oldInput = &lt;?= json_encode(session()-&gt;getOldInput()); ?&gt;; console.log(&quot;oldInput&quot;, oldInput);

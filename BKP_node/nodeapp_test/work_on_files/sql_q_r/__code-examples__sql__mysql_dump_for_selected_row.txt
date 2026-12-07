@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_dump_for_selected_row__?
+mysqldump -u username -ppassword database_name table_name --where=&quot;date_created='2013-06-25'&quot; &gt; few_rows_dump.sql 

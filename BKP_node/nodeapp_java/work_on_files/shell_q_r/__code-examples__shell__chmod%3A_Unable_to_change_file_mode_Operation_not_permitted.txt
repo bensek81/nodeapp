@@ -1,0 +1,3 @@
+__code-examples__shell__chmod%3A_Unable_to_change_file_mode_Operation_not_permitted__?
+$ sudo chmod -R +rwX . 
+$ sudo chown -R $(whoami) . 

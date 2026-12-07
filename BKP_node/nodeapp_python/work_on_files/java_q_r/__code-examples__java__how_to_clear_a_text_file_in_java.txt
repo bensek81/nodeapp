@@ -1,0 +1,2 @@
+__code-examples__java__how_to_clear_a_text_file_in_java__?
+File file = new File(&quot;/path/to/file.txt&quot;); PrintWriter writer = new PrintWriter(file); writer.print(&quot;&quot;); writer.close();

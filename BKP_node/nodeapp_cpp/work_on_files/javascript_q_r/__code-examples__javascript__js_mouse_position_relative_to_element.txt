@@ -1,0 +1,2 @@
+__code-examples__javascript__js_mouse_position_relative_to_element__?
+// e = Mouse click event. let rect = e.target.getBoundingClientRect(); let x = e.clientX - rect.left; //x position within the element. let y = e.clientY - rect.top;  //y position within the element.

@@ -1,0 +1,3 @@
+__code-examples__css__custom_properties_css__?
+/* create */ :root { 	--variable-name: variable-property; } /* use */ selector { 	property: var(--variable-name); }
+// get variable from inline style element.style.getPropertyValue(&quot;--my-var&quot;);  // get variable from wherever getComputedStyle(element).getPropertyValue(&quot;--my-var&quot;);  // set variable on inline style element.style.setProperty(&quot;--my-var&quot;, jsVar + 4); 

@@ -1,0 +1,2 @@
+__code-examples__html__ngfor_display_in_html_table__?
+&lt;table&gt;      &lt;ng-container *ngFor=&quot;let group of groups&quot;&gt;          &lt;tr&gt;&lt;td&gt;&lt;h2&gt;{{group.name}}&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;          &lt;tr *ngFor=&quot;let item of group.items&quot;&gt;&lt;td&gt;{{item}}&lt;/td&gt;&lt;/tr&gt;      &lt;/ng-container&gt; &lt;/table&gt; 

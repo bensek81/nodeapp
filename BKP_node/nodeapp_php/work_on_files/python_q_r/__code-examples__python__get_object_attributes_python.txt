@@ -1,0 +1,6 @@
+__code-examples__python__get_object_attributes_python__?
+for att in dir(your_object):     print (att, getattr(your_object,att))
+x = getattr(t, 'attr1') setattr(t, 'attr1', 21)
+getattr(object, 'attribute_name')
+import inspect  class myclass:   a = 5   def method(b):     return b  for i in inspect.getmembers(myclass):   print(i)
+field_name = &quot;fullName&quot; print getattr(user, field_name) # prints content of user.fullName 

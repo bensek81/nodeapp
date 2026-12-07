@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_remove_item_from_list__?
+// remove from list #include &lt;iostream&gt; #include &lt;list&gt;  int main () {   int myints[]= {17,89,7,14};   std::list&lt;int&gt; mylist (myints,myints+4);    mylist.remove(89);    std::cout &lt;&lt; &quot;mylist contains:&quot;;   for (std::list&lt;int&gt;::iterator it=mylist.begin(); it!=mylist.end(); ++it)     std::cout &lt;&lt; ' ' &lt;&lt; *it;   std::cout &lt;&lt; '\n';    return 0; }

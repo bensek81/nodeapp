@@ -1,0 +1,2 @@
+__code-examples__php__grenerating_random_text_color_for_text_for_image_php__?
+$im     =  imagecreatetruecolor(800,400); function color_generator($im){   $color = imagecolorallocate($im,rand(0,500),rand(0,500),rand(0,500));   return $color; } $color = color_generator($im);

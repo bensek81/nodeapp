@@ -1,0 +1,3 @@
+__code-examples__javascript__get_params_js__?
+// www.example.com/users?token=12345  let params = (new URL(document.location)).searchParams; let token = params.get(&quot;token&quot;); // 12345
+let params = {}; window.location.search.slice(1).split('&amp;').forEach(elm =&gt; {   if (elm === '') return;   let spl = elm.split('=');   const d = decodeURIComponent;   params[d(spl[0])] = (spl.length &gt;= 2 ? d(spl[1]) : true); });  // https://example.com/?foo=bar&amp;best%20food=D%C3%B6ner params['foo'] // bar params['best food'] // D&ouml;ner

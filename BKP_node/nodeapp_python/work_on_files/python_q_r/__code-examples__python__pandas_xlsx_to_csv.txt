@@ -1,0 +1,3 @@
+__code-examples__python__pandas_xlsx_to_csv__?
+import pandas as pd data_xls = pd.read_excel('excelfile.xlsx', 'Sheet2', dtype=str, index_col=None) data_xls.to_csv('csvfile.csv', encoding='utf-8', index=False) 
+ssconvert --export-type=Gnumeric_stf:stf_csv SampleData.xlsx convert.csv

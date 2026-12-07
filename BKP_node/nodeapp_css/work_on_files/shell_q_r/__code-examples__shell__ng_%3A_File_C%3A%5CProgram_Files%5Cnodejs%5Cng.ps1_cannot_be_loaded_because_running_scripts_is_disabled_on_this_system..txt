@@ -1,0 +1,4 @@
+__code-examples__shell__ng_%3A_File_C%3A%5CProgram_Files%5Cnodejs%5Cng.ps1_cannot_be_loaded_because_running_scripts_is_disabled_on_this_system.__?
+Set-ExecutionPolicy -Scope &quot;CurrentUser&quot; -ExecutionPolicy &quot;RemoteSigned&quot;
+Run this command on your VScode integrated terminal:  Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+deleting ng.ps1 everything was going in perfect way

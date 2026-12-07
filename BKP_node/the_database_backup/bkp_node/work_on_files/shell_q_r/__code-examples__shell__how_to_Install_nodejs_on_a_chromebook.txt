@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_Install_nodejs_on_a_chromebook__?
+step 1: open a termnal step 2: type the folowing Into a termnal sudo apt-get update sudo apt-get install curl gnupg -y curl -sl https://deb.nodesource.com/setup_13.x | sudo -E bash - sudo apt-get install -y nodejs  this installs nodeJS v13.12.0

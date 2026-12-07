@@ -1,0 +1,3 @@
+__code-examples__shell__How_to_create_a_file_with_a_given_size_in_Linux%3F__?
+dd if=/dev/zero of=upload_test bs=1M count=size_in_megabytes
+dd if=/dev/zero of=upload_test bs=file_size count=1

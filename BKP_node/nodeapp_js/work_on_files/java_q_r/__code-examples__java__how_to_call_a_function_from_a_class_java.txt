@@ -1,0 +1,2 @@
+__code-examples__java__how_to_call_a_function_from_a_class_java__?
+public class Classroom { 	 private String teacherName; 	   	 public Classroom(String teacherName){        this.teacherName = teacherName;      }      	 public String getTeacherName() {         return teacherName;      }  }  public static void main(String[] args){ 	Classroom firstGrade = new Classroom(&quot;John&quot;);     /*Once you type the 'firstGrade.' your IDE most likely  	will show all the functions it can acess*/     firstGrade.getTeacherName(); }

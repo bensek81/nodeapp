@@ -1,0 +1,7 @@
+__code-examples__javascript__js_startswith__?
+var str = &quot;Hello world, welcome to the universe.&quot;; var n = str.startsWith(&quot;Hello&quot;);
+const str = &quot;Saturday night plans&quot;; const res = str.startsWith(&quot;Sat&quot;); console.log(res); //&gt; true
+const str1 = 'Saturday night plans';  console.log(str1.startsWith('Sat')); // expected output: true  console.log(str1.startsWith('Sat', 3)); // expected output: false 
+//checks if a string starts with a word  function startsWith(str, word) {      return str.lastIndexOf(word, 0) === 0;  }  startsWith(&quot;Welcome to earth.&quot;,&quot;Welcome&quot;); //true
+const s = 'I am going to become a FULL STACK JS Dev with Coderslang';  console.log(s.startsWith('I am'));             // true console.log(s.startsWith('You are'));          // false
+if (!String.prototype.startsWith) {     Object.defineProperty(String.prototype, 'startsWith', {         value: function(search, rawPos) {             var pos = rawPos &gt; 0 ? rawPos|0 : 0;             return this.substring(pos, pos + search.length) === search;         }     }); } 

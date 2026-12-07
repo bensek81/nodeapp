@@ -1,0 +1,2 @@
+__code-examples__php__what_is_app_env_in_laravel__?
+Laravel 5 uses .env file to configure your app. .env should not be committed on your repository, like github or bitbucket. On your local environment your .env will look like the following:  # .env APP_ENV=local For your production server, you might have the following config:  # .env APP_ENV=production

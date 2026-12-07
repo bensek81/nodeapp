@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_contains__?
+SELECT id FROM TAG_TABLE WHERE 'aaaaaaaa' LIKE '%' || tag_name || '%';

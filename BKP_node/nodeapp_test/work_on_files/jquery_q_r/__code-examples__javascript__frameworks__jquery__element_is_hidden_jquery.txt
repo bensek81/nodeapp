@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__element_is_hidden_jquery__?
+// Checks CSS content for display:[none|block], ignores visibility:[true|false]
+$(element).is(":visible");
+
+// The same works with hidden
+$(element).is(":hidden");

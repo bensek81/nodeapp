@@ -1,0 +1,3 @@
+__code-examples__sql__sql_server_rename_database__?
+ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy ; 
+USE master;   GO   ALTER DATABASE MyTestDatabase SET SINGLE_USER WITH ROLLBACK IMMEDIATE GO ALTER DATABASE MyTestDatabase MODIFY NAME = MyTestDatabaseCopy ; GO   ALTER DATABASE MyTestDatabaseCopy SET MULTI_USER GO

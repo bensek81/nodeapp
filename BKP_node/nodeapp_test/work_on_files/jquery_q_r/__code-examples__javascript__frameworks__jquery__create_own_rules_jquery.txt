@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__create_own_rules_jquery__?
+jQuery.validator.addMethod("domain", function(value, element) {
+
+  return this.optional(element) || /^http:\/\/mycorporatedomain.com/.test(value);
+
+}, "Please specify the correct domain for your documents");
+
+__code-examples__javascript__frameworks__jquery__create_own_rules_jquery__?
+jQuery.validator.addMethod("domain", function(value, element) {
+
+  return this.optional(element) || /^http:\/\/mycorporatedomain.com/.test(value);
+
+}, "Please specify the correct domain for your documents");
+

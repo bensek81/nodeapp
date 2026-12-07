@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__performance.now_nodejs_example__?
+const {
+  performance
+} = require('perf_hooks');
+
+console.log('performance', performance.now());

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_select_element_inside_element__?
+$( "li.item-ii" ).find( "li" ).css( "background-color", "red" );
+__code-examples__javascript__frameworks__jquery__jquery_select_element_inside_element__?
+$("input[type='submit']").click(function() {
+    if ($(".Mandatory").length > 0) {
+        // Do some code here
+    }
+});
+__code-examples__javascript__frameworks__jquery__jquery_select_element_inside_element__?
+$("#moo") > $("#foo #moo") > $("div#foo span#moo") > $("#foo span") > $("#foo > #moo")

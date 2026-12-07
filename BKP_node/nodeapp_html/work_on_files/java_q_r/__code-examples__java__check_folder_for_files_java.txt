@@ -1,0 +1,2 @@
+__code-examples__java__check_folder_for_files_java__?
+public void listFilesForFolder(final File folder) {     for (final File fileEntry : folder.listFiles()) {         if (fileEntry.isDirectory()) {             listFilesForFolder(fileEntry);         } else {             System.out.println(fileEntry.getName());         }     } }  final File folder = new File(&quot;/home/you/Desktop&quot;); listFilesForFolder(folder);

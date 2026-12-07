@@ -1,0 +1,2 @@
+__code-examples__javascript__create_button_inside_td_tag_javascript__?
+var btn = document.createElement('input'); btn.type = &quot;button&quot;; btn.className = &quot;btn&quot;; btn.value = entry.email; btn.onclick = (function(entry) {return function() {chooseUser(entry);}})(entry); td.appendChild(btn);

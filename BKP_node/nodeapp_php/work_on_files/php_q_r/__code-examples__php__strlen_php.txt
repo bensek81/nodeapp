@@ -1,0 +1,7 @@
+__code-examples__php__strlen_php__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+ &lt;?php $str&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $str&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;  
+&lt;?php $name&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $string&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;
+&lt;?php $str&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $str&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;
+&lt;?php echo strlen(&quot;Hello world!&quot;);	// will output 12 ?&gt;
+&lt;?php  $string='YourString';  echo strlen($string); //outputs 10  /*** how do it will count   Y  | o |  u |  r  | S | t  | r  | i  | n  |  g  1  | 2 |  3 |  4  | 5 | 6  | 7  | 8  | 9  | 10 ***/ ?&gt;

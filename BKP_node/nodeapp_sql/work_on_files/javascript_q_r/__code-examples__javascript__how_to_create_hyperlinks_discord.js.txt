@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_create_hyperlinks_discord.js__?
+    const botInfo = new Discord.MessageEmbed()     .setDescription('[Click here!](https://support.discord.com/hc/en-us/community/posts/360038398572-Hyperlink-Markdown)')          message.channel.send(botInfo);

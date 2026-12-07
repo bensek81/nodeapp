@@ -1,0 +1,4 @@
+__code-examples__php__laravel_if_request_has__?
+if ($request-&gt;has('name')) {     // } 
+if ($request-&gt;has('name')) {     // }
+dd($request-&gt;all()); //print an array of the input name and the input value

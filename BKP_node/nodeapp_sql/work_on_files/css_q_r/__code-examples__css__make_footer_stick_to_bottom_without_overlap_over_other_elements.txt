@@ -1,0 +1,2 @@
+__code-examples__css__make_footer_stick_to_bottom_without_overlap_over_other_elements__?
+body {   display: flex;   flex-direction: column;   min-height: 100vh; }  #footer {   background-color: #efefef;   flex: 0 0 50px;/*or just height:50px;*/   margin-top: auto; }

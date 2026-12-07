@@ -1,0 +1,2 @@
+__code-examples__php__%27https%3A%2F%2F%27%2C_%27www.%27_%26_all_sub_derictories_reomve_from_a_url_with_regex__?
+&lt;?php      $url = &quot;https:// http://www.app.azonedev.com/somet hing/nothi     ng&quot;;     $url_to_main_domain = preg_replace('/(https|http|:|\/\/|www.|\s)/i','',$url);     $remove_sub_dir_from_url = preg_replace('/(\/).*/','',$url_to_main_domain);     echo $remove_sub_dir_from_url;

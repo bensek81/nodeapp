@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__error_handling_in_call_back_function_in_nodejs__?
+fs.readFile('/foo.txt', function(err, data) {
+  // TODO: Error Handling Still Needed!
+  console.log(data);
+});

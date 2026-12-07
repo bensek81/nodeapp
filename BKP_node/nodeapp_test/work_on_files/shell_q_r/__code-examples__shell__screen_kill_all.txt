@@ -1,0 +1,7 @@
+__code-examples__shell__screen_kill_all__?
+screen -X -S SCREENID kill 
+killall screen
+for scr in $(screen -ls | awk '{print $1}'); do screen -S $scr -X kill; done
+$ screen -X -S [session # you want to kill] quit 
+screen -X -S [session # you want to kill] kill 
+screen -wipe

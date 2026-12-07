@@ -1,0 +1,4 @@
+__code-examples__html__remove_basic_html_style_link__?
+ a, a:hover, a:focus, a:active {      text-decoration: none;      color: inherit;  }
+a {   color: blue;   text-decoration: none; /* no underline */ } 
+body {   color: blue; } a {   color: inherit; /* blue colors for links too */   text-decoration: inherit; /* no underline */ } 

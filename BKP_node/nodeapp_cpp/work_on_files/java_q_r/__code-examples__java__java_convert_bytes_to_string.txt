@@ -1,0 +1,2 @@
+__code-examples__java__java_convert_bytes_to_string__?
+byte[] bytes = &quot;hello&quot;.getBytes(); String s = new String(bytes, StandardCharsets.UTF_8);

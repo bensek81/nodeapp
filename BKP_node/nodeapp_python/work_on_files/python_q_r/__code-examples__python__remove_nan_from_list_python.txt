@@ -1,0 +1,5 @@
+__code-examples__python__remove_nan_from_list_python__?
+cleanedList = [x for x in countries if str(x) != 'nan'] 
+x = x[~numpy.isnan(x)]
+df = df[df['my_var'].notna()]
+df.dropna(subset = [&quot;column2&quot;], inplace=True)

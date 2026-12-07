@@ -1,0 +1,2 @@
+__code-examples__python__if_else_condition_in_kusto__?
+T  | extend day = iff(floor(Timestamp, 1d)==floor(now(), 1d), &quot;today&quot;, &quot;anotherday&quot;) 

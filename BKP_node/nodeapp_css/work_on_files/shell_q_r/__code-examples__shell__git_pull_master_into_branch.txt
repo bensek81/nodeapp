@@ -1,0 +1,4 @@
+__code-examples__shell__git_pull_master_into_branch__?
+git checkout &lt;branch-name&gt;  # gets you on &lt;branch-name&gt; git fetch origin        	# gets you up to date with origin git merge origin/master		# pull master into &lt;branch-name&gt; 
+git pull origin
+git checkout dmgr2      # gets you &quot;on branch dmgr2&quot; git fetch origin        # gets you up to date with origin git merge origin/master 

@@ -1,0 +1,2 @@
+__code-examples__php__display_date_time_twig__?
+// date {{ post.published_at|date(&quot;m/d/Y&quot;) }}  // date time {{ post.published_at|date('Y-m-d H:i:s') }} 

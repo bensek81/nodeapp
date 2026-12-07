@@ -1,0 +1,4 @@
+__code-examples__python__mean_of_a_column_pandas__?
+df[&quot;Column&quot;].mean()
+df.mean(axis=0)#average for each column df.mean(axis=1)#average for each row 
+df[&quot;columnName&quot;].mean()

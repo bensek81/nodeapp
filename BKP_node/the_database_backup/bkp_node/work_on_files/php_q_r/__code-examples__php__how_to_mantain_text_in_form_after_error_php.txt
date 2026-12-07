@@ -1,0 +1,2 @@
+__code-examples__php__how_to_mantain_text_in_form_after_error_php__?
+&lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; value=&quot;&lt;?php echo isset($_POST[&quot;name&quot;]) ? $_POST[&quot;name&quot;] : ''; ?&gt;&quot;&gt; 

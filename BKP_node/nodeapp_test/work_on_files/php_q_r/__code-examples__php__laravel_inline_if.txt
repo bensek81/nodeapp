@@ -1,0 +1,4 @@
+__code-examples__php__laravel_inline_if__?
+{{ $var == &quot;hello&quot; ? &quot;Hi&quot; : &quot;Goodbye&quot; }}
+//in blade: {{ ($data-&gt;position == 1) ? 'active' : 'disable'}}  //in Controller $result = ($data-&gt;status == 1) ? 'active' : 'disable'
+{{$var == 'hello' ? 'Hi' : ($var == 'bye' ? 'Goodbye' : 'another option')}}

@@ -1,0 +1,4 @@
+__code-examples__sql__How_do_I_add_a_user_to_a_postgres_database%3F_cli__?
+# https://www.postgresql.org/docs/8.0/sql-createuser.html CREATE USER &lt;username&gt; WITH PASSWORD '&lt;password&gt;' VALID UNTIL '&lt;date here&gt;';
+GRANT ALL PRIVILEGES ON DATABASE yourdbname TO youruser;
+psql=# grant all privileges on database &lt;dbname&gt; to &lt;username&gt;

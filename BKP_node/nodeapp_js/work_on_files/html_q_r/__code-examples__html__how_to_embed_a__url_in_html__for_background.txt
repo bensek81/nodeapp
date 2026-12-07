@@ -1,0 +1,3 @@
+__code-examples__html__how_to_embed_a__url_in_html__for_background__?
+&lt;html&gt;   &lt;style&gt; 	body       {       background-color: url('url from web'); /* replace &quot;url from the web&quot; with your url*/       }   &lt;/style&gt;   &lt;body&gt;     &lt;!-- Your body displayed with the picture--&gt;     &lt;h1&gt;&lt;/h1&gt;    &lt;/body&gt;   &lt;/html&gt;
+div {    /* Background pattern from Toptal Subtle Patterns */    background-image: url(&quot;https://amymhaddad.s3.amazonaws.com/morocco-blue.png&quot;);    height: 400px;    width: 100%; } 

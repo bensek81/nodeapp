@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__react__get_query_params_react__?
+new URLSearchParams(location.search).get("your_query_param_key")
+______________________________________
+
+    if(location && location?.search?.includes("registration_token")){
+      const emailValue = new URLSearchParams(location.search).get("email")
+      const regTokenValue = new URLSearchParams(location.search).get("registration_token")
+
+      setValue("email", emailValue) 
+      setValue("registration_token", regTokenValue) 
+      console.log(regTokenValue, emailValue);
+    }__code-examples__javascript__frameworks__react__get_query_params_react__?
+new URLSearchParams(this.props.location.search).get("your_query_param_key")__code-examples__javascript__frameworks__react__get_query_params_react__?
+this.props.match.params.id__code-examples__javascript__frameworks__react__get_query_params_react__?
+ const query = new URLSearchParams(this.props.location.search);
+
+const token = query.get('token')
+console.log(token)//123__code-examples__javascript__frameworks__react__get_query_params_react__?
+const Child = ({ match }) => (
+  <div>
+    <h3>ID: {match.params.id}</h3>
+  </div>
+)

@@ -1,0 +1,4 @@
+__code-examples__sql__1396%28hy00%29_mysql_error__?
+drop user someuser; flush privileges;
+grant all privileges on *.* to 'someuser'@'localhost' with grant option;
+create user 'someuser'@'localhost' identified by 'somepassword'; ERROR 1396 (HY000): Operation CREATE USER failed for 'someuser'@'localhost'

@@ -1,0 +1,2 @@
+__code-examples__php__symfony_call_another_controller__?
+// OtherController::fancy($name, $color) will be executed public function myAction($name) {     $response = $this-&gt;forward(     	'App\Controller\OtherController::fancy',     	array(       		'name'  =&gt; $name,         	'color' =&gt; 'green',     	)     );     // ... further modify the response or return it directly     return $response; }

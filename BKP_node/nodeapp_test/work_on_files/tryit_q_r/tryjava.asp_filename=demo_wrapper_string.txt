@@ -1,0 +1,8 @@
+tryjava.asp?filename=demo_wrapper_string__?
+public class Main { 
+  public static void main(String[] args) { 
+    Integer myInt = 100; 
+    String myString = myInt.toString();
+    System.out.println(myString.length());
+  }
+}

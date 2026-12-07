@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_check_if_file_upload_is_empty_jquery__?
+if( document.getElementById("videoUploadFile").files.length == 0 ){
+    console.log("no files selected");
+}

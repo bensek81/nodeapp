@@ -1,0 +1,5 @@
+__code-examples__javascript__onclick_open_modal_jquery__?
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide');
+$('#myModal').modal('show'); 
+$(window).on('shown.bs.modal', function() {      $('#code').modal('show');     alert('shown'); });
+$('#my-modal').modal({     show: 'false' }); 

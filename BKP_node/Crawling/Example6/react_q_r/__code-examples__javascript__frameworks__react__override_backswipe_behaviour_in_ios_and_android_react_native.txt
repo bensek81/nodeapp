@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__override_backswipe_behaviour_in_ios_and_android_react_native__?
+useEffect(() => {
+  const gestureEndListener = () => {
+    console.log('iOS back gesture ended');
+  };
+  // https://reactnavigation.org/docs/3.x/navigation-events
+  const gestureHandler = navigation.addListener('didBlur', gestureEndListener);
+  return () => {
+    gestureHandler.remove();
+  };
+}, []);

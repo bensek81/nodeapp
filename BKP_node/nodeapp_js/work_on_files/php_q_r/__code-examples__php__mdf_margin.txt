@@ -1,0 +1,2 @@
+__code-examples__php__mdf_margin__?
+&lt;?php $mpdf = new \Mpdf\Mpdf([ 			'mode' =&gt; '', 			'format' =&gt; 'A4', 			'default_font_size' =&gt; 0, 			'default_font' =&gt; '', 			'margin_left' =&gt; 15, 			'margin_right' =&gt; 15, 			'margin_top' =&gt; 16, 			'margin_bottom' =&gt; 16, 			'margin_header' =&gt; 9, 			'margin_footer' =&gt; 9, 			'orientation' =&gt; 'P', 		]); $mpdf-&gt;WriteHTML('Hello World');  // Saves file on the server as 'filename.pdf' $mpdf-&gt;Output('filename.pdf', \Mpdf\Output\Destination::FILE);

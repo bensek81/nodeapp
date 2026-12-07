@@ -1,0 +1,2 @@
+__code-examples__cpp__How_to_remove_the_%25_in_zsh_that_show_after_running_c%2B%2B_file__?
+put ` PROMPT_EOL_MARK='' ` into your .zshrc file to hide the difference between trailing newline or not on command output.

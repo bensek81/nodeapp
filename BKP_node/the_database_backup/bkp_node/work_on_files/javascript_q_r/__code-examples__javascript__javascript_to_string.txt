@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_to_string__?
+var obj = {a: &quot;a&quot;, b: &quot;b&quot; /*...*/}; var string = JSON.stringify(obj); // OUTPUT: // &quot;{'a':'a', 'b':'b'}&quot;
+var myNumber=120;  var myString = myNumber.toString(); //converts number to string &quot;120&quot;
+num.toString();
+value.toString() String(value) value + &quot;&quot;
+var num = 15; var n = num.toString(); /* now */ &quot;15&quot;
+const str = 'Hello!';  console.log(Array.from(str)); // &nbsp;[&quot;H&quot;, &quot;e&quot;, &quot;l&quot;, &quot;l&quot;, &quot;o&quot;, &quot;!&quot;]

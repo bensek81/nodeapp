@@ -1,0 +1,6 @@
+__code-examples__html__html_special_characters__?
+&lt; : &amp;lt; &gt; : &amp;gt;
+&amp;#64; &amp;commat;
+&lt;!-- Answer to: &quot;html special characters&quot; --&gt;  ! &amp;excl; [ &amp;lsqb; &amp;lbrack; _ &amp;lowbar; ` &amp;grave; &amp;DiacriticalGrave; | &amp;verbar; &amp;vert; &amp;VerticalLine; } &amp;rcub; &amp;rbrace; &cent; &amp;cent; &lt;!-- There's many more at https://dev.w3.org/html5/html-author/charref --&gt;
+Special Characters \n New line \r Carriage return \t Tab \v Vertical tab \f Form feed \xxx Octal character xxx \xhh Hex character hh
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;style&gt; .classname {   background-color: green;   color: white; } #idname {   background-color: pink;   color: white; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt; &lt;div class=&quot;classname&quot;&gt;I am  green colour&lt;div&gt; &lt;div id=&quot;idname&quot;&gt;I am  pink colour&lt;/div&gt; &lt;/body&gt; &lt;/html&gt; 

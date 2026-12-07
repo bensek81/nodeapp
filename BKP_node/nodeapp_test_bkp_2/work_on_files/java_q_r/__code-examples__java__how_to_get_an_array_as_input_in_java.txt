@@ -1,0 +1,2 @@
+__code-examples__java__how_to_get_an_array_as_input_in_java__?
+    public class TakingInput {      public static void main(String[] args) {          Scanner s = new Scanner(System.in);          System.out.println(&quot;enter number of elements&quot;);          int n=s.nextInt();          int arr[]=new int[n];          System.out.println(&quot;enter elements&quot;);          for(int i=0;i&lt;n;i++){//for reading array             arr[i]=s.nextInt();          }          for(int i: arr){ //for printing array              System.out.println(i);          }       }  } 

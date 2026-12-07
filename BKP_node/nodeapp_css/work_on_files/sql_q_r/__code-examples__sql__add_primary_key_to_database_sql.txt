@@ -1,0 +1,5 @@
+__code-examples__sql__add_primary_key_to_database_sql__?
+alter table Persion add primary key (persionId,Pname,PMID) 
+ALTER TABLE `tblauto`   ADD PRIMARY KEY (`id`);  --
+ALTER TABLE Production.TransactionHistoryArchive    ADD CONSTRAINT PK_TransactionHistoryArchive_TransactionID PRIMARY KEY CLUSTERED (TransactionID); 
+CREATE TABLE Persons (     ID int NOT NULL,     LastName varchar(255) NOT NULL,     FirstName varchar(255),     Age int,     PRIMARY KEY (ID) );

@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_inside_sum__?
+SELECT x.prod_name      , SUM(x.total)   FROM ( SELECT bp.prod_name               , ( SELECT SUM( wh.quantity ) * bp.weight                      FROM bus_warehouse_entries wh                    WHERE bp.prod_code = wh.org_product_code ) AS total        FROM bus_products bp ) x  GROUP BY x.prod_name

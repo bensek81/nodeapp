@@ -1,0 +1,14 @@
+__code-examples__javascript__jquery_add_disabled_to_button__?
+$(&quot;#button&quot;).attr(&quot;disabled&quot;, true);
+$( &quot;button&quot; ).prop( &quot;disabled&quot;, true );
+ $('#edit').click(function(){ // click to             $('.inputDisabled').attr('disabled',false); // removing disabled in this class  });
+$('.class').prop(&quot;disabled&quot;, true); $('#id').prop(&quot;disabled&quot;, true);  // As function const disable = (id) =&gt; $(`#${id}`).prop(&quot;disabled&quot;, true);
+//for a class $('.inputDisabled').prop(&quot;disabled&quot;, false); //for a ID $('#inputDisabled').prop(&quot;disabled&quot;, false);
+$(&quot;#edit&quot;).click(function(event){    event.preventDefault();    $('.inputDisabled').prop(&quot;disabled&quot;, false); // Element(s) are now enabled. });
+__code-examples__javascript__jquery_add_disabled_to_button__?
+$(&quot;#button&quot;).attr(&quot;disabled&quot;, true);
+$( &quot;button&quot; ).prop( &quot;disabled&quot;, true );
+ $('#edit').click(function(){ // click to             $('.inputDisabled').attr('disabled',false); // removing disabled in this class  });
+$('.class').prop(&quot;disabled&quot;, true); $('#id').prop(&quot;disabled&quot;, true);  // As function const disable = (id) =&gt; $(`#${id}`).prop(&quot;disabled&quot;, true);
+//for a class $('.inputDisabled').prop(&quot;disabled&quot;, false); //for a ID $('#inputDisabled').prop(&quot;disabled&quot;, false);
+$(&quot;#edit&quot;).click(function(event){    event.preventDefault();    $('.inputDisabled').prop(&quot;disabled&quot;, false); // Element(s) are now enabled. });

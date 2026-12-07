@@ -1,0 +1,2 @@
+__code-examples__shell__bash_how_to_remove_rows_if_specific_field_is_blank__?
+# Basic syntax: awk -F'delimiter' '$column# != &quot;&quot;' input_file  # Example usage: awk -F'\t' '$3 != &quot;&quot;' input_file # This prints every line in which the 3rd tab-delimited column is  # not blank. Change the 3 to any column and/or add other conditions  # for your application

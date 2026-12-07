@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_thread_incide_class__?
+#include &lt;iostream&gt; #include &lt;thread&gt;  class foo { public:     void make_foo_func_thread()     {         t=std::thread(&amp;foo::foo_func, this);         t.join();     }  private:     std::thread t;     void foo_func() { std::cout &lt;&lt; &quot;Hello\n&quot;; } };  int main() {     foo f;     f.make_foo_func_thread(); } 

@@ -1,0 +1,3 @@
+__code-examples__css__change_place_holder_color_of_select__?
+select {   color: #9e9e9e; } option:not(:first-of-type) {   color: black; }
+/* Html */ &lt;select id=&quot;businesstype&quot;&gt;   &lt;option value=&quot;&quot; disabled selected hidden&gt;Business Type&lt;/option&gt;   &lt;option value=&quot;&quot;&gt;Restaurant&lt;/option&gt;   &lt;option value=&quot;&quot;&gt;Hotel&lt;/option&gt; &lt;/select&gt;  /* Css */ #businesstype {   color: gray; }  #businesstype option {   color: black; }

@@ -1,0 +1,2 @@
+__code-examples__java__destory_fragment__?
+getSupportFragmentManager().beginTransaction().remove(yourFragment).commitAllowingStateLoss(); 

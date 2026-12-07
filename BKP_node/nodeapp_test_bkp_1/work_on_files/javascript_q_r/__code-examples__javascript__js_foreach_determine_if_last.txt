@@ -1,0 +1,2 @@
+__code-examples__javascript__js_foreach_determine_if_last__?
+arr = [1, 2, 3];   arr.forEach(function(i, idx, array){    if (idx === array.length - 1){         console.log(&quot;Last callback call at index &quot; + idx + &quot; with value &quot; + i );     } }); 

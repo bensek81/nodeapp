@@ -1,0 +1,2 @@
+__code-examples__javascript__laravel_csrf_token_ajax_post__?
+$.ajaxSetup({     headers: {         'X-CSRF-TOKEN': $('meta[name=&quot;csrf-token&quot;]').attr('content')     } });

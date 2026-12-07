@@ -1,0 +1,2 @@
+__code-examples__java__java_enum_get_nex__?
+public static enum A {      X, Y, Z;     private static A[] vals = values();     public A next()     {         return vals[(this.ordinal()+1) % vals.length];     } }

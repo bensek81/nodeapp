@@ -1,0 +1,2 @@
+__code-examples__python__python_detect_if_tkinter_page_closed__?
+import tkinter as tk from tkinter import messagebox  root = tk.Tk()  def on_closing():     if messagebox.askokcancel(&quot;Quit&quot;, &quot;Do you want to quit?&quot;):         root.destroy()  root.protocol(&quot;WM_DELETE_WINDOW&quot;, on_closing) root.mainloop()

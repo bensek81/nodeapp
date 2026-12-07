@@ -1,0 +1,8 @@
+==============================
+ javascript redirect to another url example  
+==============================
+window.location.href = "http://mywebsite.com/home.html";
+  
+==============================
+2533 at  Tue Oct 12 2021 13:30:26 GMT+0100 (GMT+01:00)
+==============================

@@ -1,0 +1,3 @@
+__code-examples__java__java_fill_list__?
+// -- Filling with fill() method example: List&lt;String&gt; arrlist = new ArrayList&lt;String&gt;();   //Add elements in the list   arrlist.add(&quot;one&quot;);   arrlist.add(&quot;two&quot;);   arrlist.add(&quot;three&quot;);   // contents of list: [AAA, BBB, CCC]  //Fill the list with 'four'   Collections.fill(arrlist,&quot;four&quot;);   // contents of list: [four, four, four]  // -- Second example                 List&lt;Integer&gt; arrList = Arrays.asList(1,2,3,4);       //Fill the list with 551   Collections.fill(arrList,42); // contents of list: [42, 42, 42]
+//x is the list and value is what it is to be set to for (int i = 0; i &lt; x.length; i++) {   x[i] = value; }

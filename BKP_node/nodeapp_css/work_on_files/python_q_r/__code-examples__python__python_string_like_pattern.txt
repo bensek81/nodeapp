@@ -1,0 +1,2 @@
+__code-examples__python__python_string_like_pattern__?
+import re pattern = re.compile(&quot;^([A-Z][0-9]+)+$&quot;) pattern.match(string)

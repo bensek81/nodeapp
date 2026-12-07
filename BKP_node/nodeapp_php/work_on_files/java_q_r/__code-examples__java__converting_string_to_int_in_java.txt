@@ -1,0 +1,7 @@
+__code-examples__java__converting_string_to_int_in_java__?
+String myString = &quot;1234&quot;; int foo = Integer.parseInt(myString);
+int result = Integer.parseInt(number);
+int result = Integer.parseInt(&quot;500&quot;); System.out.println(result) // prints 500 as int
+	String number = &quot;10&quot;; 	int result = Integer.parseInt(number);			 	System.out.println(result); Copy
+String myString = &quot;1234&quot;; int number = Integer.parseInt(myString);
+There are two methods available in java to convert string to integer. One is Integer.parseInt() method and another one is Integer.valueOf() method. Both these methods are static methods of java.lang.Integer class. Both these methods throw NumberFormatException if input string is not a valid integer.

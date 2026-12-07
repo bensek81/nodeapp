@@ -1,0 +1,2 @@
+__code-examples__cpp__vector_stop_at_newline__?
+// read N1 &amp; N2 using cin int N1, N2; cin &gt;&gt; N1; cin &gt;&gt; N2;  // skip the new line which is after N2 (i.e; 2 value in 1st line) cin.ignore(numeric_limits&lt;streamsize&gt;::max(), '\n');  // now read 3 4 5 elements int ele; // 2nd EOF condition may required, //    depending on if you dont have last new-line, and it is end of file. while ((cin_.peek() != '\n') &amp;&amp; (cin_.peek() != EOF)) {   cin &gt;&gt; ele;   // do something with ele } 

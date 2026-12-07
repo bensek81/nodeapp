@@ -1,0 +1,3 @@
+__code-examples__javascript__react_native_italic_text__?
+&lt;Text style={styles.bold}&gt;I'm bold!&lt;/Text&gt; &lt;Text style={styles.italic}&gt;I'm italic!&lt;/Text&gt; &lt;Text style={styles.underline}&gt;I'm underlined!&lt;/Text&gt;  const styles = StyleSheet.create({     bold: {fontWeight: 'bold'},     italic: {fontStyle: 'italic'},     underline: {textDecorationLine: 'underline'} }) 
+&lt;View flex={1}&gt;     &lt;Text style={style}&gt;Example of Italic Text&lt;/Text&gt; &lt;/View&gt;  const style = StyleSheet.create({     textAlign: 'center',     fontWeight: 'bold'     fontStyle: 'italic'     fontSize: 20, });

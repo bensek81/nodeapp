@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_check_if_elevated__?
+([Security.Principal.WindowsPrincipal] `   [Security.Principal.WindowsIdentity]::GetCurrent() ` ).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)

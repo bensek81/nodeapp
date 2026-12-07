@@ -1,0 +1,2 @@
+__code-examples__sql__sql_alchemy_or__?
+from sqlalchemy import or_ filter(or_(User.name == 'ed', User.name == 'wendy'))

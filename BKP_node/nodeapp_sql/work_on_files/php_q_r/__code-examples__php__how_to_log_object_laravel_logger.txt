@@ -1,0 +1,4 @@
+__code-examples__php__how_to_log_object_laravel_logger__?
+use Illuminate\Support\Facades\Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+use Illuminate\Support\Facades\Log;  Log::info(json_encode($user);
+Log::info(print_r($user, true));

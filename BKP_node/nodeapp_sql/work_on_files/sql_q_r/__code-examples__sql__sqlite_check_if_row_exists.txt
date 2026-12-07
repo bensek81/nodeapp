@@ -1,0 +1,2 @@
+__code-examples__sql__sqlite_check_if_row_exists__?
+SELECT EXISTS(SELECT 1 FROM myTbl WHERE u_tag=&quot;tag&quot;);

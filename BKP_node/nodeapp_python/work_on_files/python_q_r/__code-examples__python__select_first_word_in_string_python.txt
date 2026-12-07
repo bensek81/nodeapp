@@ -1,0 +1,3 @@
+__code-examples__python__select_first_word_in_string_python__?
+name = &quot;Rick Sanchez&quot; first_name = name.split(' ').pop(0) print(first_name) #Output 'Rick'  #BONUS #From strings in a list (using list comprehension) names = [&quot;Rick Sanchez&quot;, &quot;Morty Smith&quot;, &quot;Summer Smith&quot;, &quot;Jerry Smith&quot;, &quot;Beth Smith&quot;] first_names = [name.split(' ').pop(0) for name in names] print(first_names) #Output ['Rick', 'Morty', 'Summer', 'Jerry', 'Beth']
+def print_first_word():     words = &quot;All good things come to those who wait&quot;     print(words.split().pop(0))     #to print the last word use pop(-1) print_first_word()

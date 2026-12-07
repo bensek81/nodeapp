@@ -1,0 +1,2 @@
+__code-examples__shell__How_to_count_number_of_files_in_each_directory__?
+du -a | cut -d/ -f2 | sort | uniq -c | sort -nr

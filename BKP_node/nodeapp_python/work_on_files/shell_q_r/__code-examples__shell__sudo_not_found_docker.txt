@@ -1,0 +1,2 @@
+__code-examples__shell__sudo_not_found_docker__?
+# FROM ubuntu:12.04  # RUN  apt-get update  # And apt-get -y install sudo  #RUN  useradd -m docker &amp;&amp; echo &quot;docker:docker&quot; | chpasswd &amp;&amp; adduser docker sudo  USER docker CMD /bin/bash 

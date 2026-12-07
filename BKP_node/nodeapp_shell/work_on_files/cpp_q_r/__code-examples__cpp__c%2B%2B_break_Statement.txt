@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_break_Statement__?
+break; statement helps in coming out of the current loop Further in case of nested loop it gets you out of the innermost loop.
+for (int i = 0; i &lt; 10; i++) {   if (i == 4) {     continue;   }   cout &lt;&lt; i &lt;&lt; &quot;\n&quot;; }

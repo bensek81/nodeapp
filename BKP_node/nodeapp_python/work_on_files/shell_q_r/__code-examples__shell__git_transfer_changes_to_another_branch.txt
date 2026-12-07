@@ -1,0 +1,4 @@
+__code-examples__shell__git_transfer_changes_to_another_branch__?
+git stash git checkout -b new-branch git stash pop 
+git stash git checkout correct-branch git stash pop 
+git stash git checkout -b new-branch git stash pop

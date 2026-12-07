@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_get_duplicate_rows__?
+SELECT [CaseNumber], COUNT(*) AS Occurrences FROM [CaseCountry] GROUP BY [CaseNumber] HAVING (COUNT(*) &gt; 1)

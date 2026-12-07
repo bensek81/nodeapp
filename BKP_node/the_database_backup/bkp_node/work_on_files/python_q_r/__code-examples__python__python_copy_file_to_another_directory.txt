@@ -1,0 +1,6 @@
+__code-examples__python__python_copy_file_to_another_directory__?
+import shutil  shutil.copytree(source, destination)
+import shutil shutil.copy2('/src/dir/file.ext', '/dst/dir/newname.ext') # complete target filename given shutil.copy2('/src/file.ext', '/dst/dir') # target filename is /dst/dir/file.ext
+import shutil  original = r'original path where the file is currently stored\file name.file extension' target = r'target path where the file will be copied\file name.file extension'  shutil.copyfile(original, target) 
+# Source path  src = 'C:/Users / Rajnish / Desktop / GeeksforGeeks / source'     # Destination path  dest = 'C:/Users / Rajnish / Desktop / GeeksforGeeks / destination'     # Copy the content of  # source to destination  destination = shutil.copytree(src, dest) 
+from shutil import copyfile copyfile(src, dst) 

@@ -1,0 +1,4 @@
+__code-examples__css__how_to_put_background_gradient_css__?
+body{   /*Radial Gradient*/   background-image: radial-gradient(#EA52F8 5.66%, #0066FF 94.35%);   /*Linear Gradient*/   background-image: linear-gradient(45.34deg, #EA52F8 5.66%, #0066FF 94.35%); }
+.element {   background: linear-gradient(   #FF0000 /*Colour 1*/   #00FFFF /*Colour 2*/   ); }  /*Linear Gradient (Popular)*/       .element {   background: radial-gradient(   #FF0000 /*Colour 1*/   #00FFFF /*Colour 2*/   ); }  /*Radial Gradient*/
+body{   background-image: linear-gradient(45.34deg, #EA52F8 5.66%, #0066FF 94.35%); }

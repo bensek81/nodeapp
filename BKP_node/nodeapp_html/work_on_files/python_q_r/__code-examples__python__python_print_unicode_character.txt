@@ -1,0 +1,2 @@
+__code-examples__python__python_print_unicode_character__?
+def str_to_unicode(s: str):     return s.encode(&quot;unicode_escape&quot;).decode() print(str_to_unicode('Python is Great '))

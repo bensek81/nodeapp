@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__dropzone_react_view_photo__?
+<Dropzone
+            getUploadParams={getUploadParams}
+            onChangeStatus={handleChangeStatus}
+            onSubmit={handleSubmit}
+            accept="image/*,audio/*,video/*"
+            
+            inputContent={(files, extra) => (extra.reject ? 'Only Image, audio and video files allowed!' : 'Select and Drop Files')}
+            styles={{
+                dropzoneReject: { borderColor: '#F19373', backgroundColor: '#F1BDAB' },
+                inputLabel: (files, extra) => (extra.reject ? { color: '#A02800' } : {}),
+            }}
+ />

@@ -1,0 +1,4 @@
+__code-examples__css__css_transition_on_hover__?
+/* Transition is how much my element will take time to change his state     or apply a specific style on it at specific */ .my-div{   background-color: #f00; /*Red*/   transition: 3s ease-in-out;   /* transition: .5s ease-in-out; [0.5 seconds] */ } .my-div:hover{   background-color: #00f; /*Blue*/ } /* .my-div background-color will be changed from red to blue in 3 seconds*/
+div {   transition: background-color 0.5s ease;   background-color: red; } div:hover {   background-color: green; }
+/* Simple CSS color transition effect on selector */  div { 	color: white;   	background-color: black;  }  div:hover { 	background-color: red; }   /* Additional transition effects on selector */  div { 	background-color: black;   	color: white;   	height: 100px;   	transition: width 1.5s, height 3s;   	width: 100px;   	 }  div:hover { 	background-color: red;   	height: 300px;	   	width: 150px; }   

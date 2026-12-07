@@ -1,0 +1,2 @@
+__code-examples__python__django_load_model_by_name__?
+from django.apps import apps user = apps.get_model(app_label='auth', model_name='User') # Can also support syntax like 'auth.User' passing a single parameter user = apps.get_model('auth.User')

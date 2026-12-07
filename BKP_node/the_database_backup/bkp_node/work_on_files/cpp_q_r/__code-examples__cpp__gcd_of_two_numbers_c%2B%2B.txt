@@ -1,0 +1,4 @@
+__code-examples__cpp__gcd_of_two_numbers_c%2B%2B__?
+// gcd function definition below: int gcd(int a, int b) { &nbsp; &nbsp;if (b == 0) &nbsp; &nbsp;return a; &nbsp; &nbsp;return gcd(b, a % b); }  int a = 105, b = 30; cout&lt;&lt;&quot;GCD of &quot;&lt;&lt; a &lt;&lt;&quot; and &quot;&lt;&lt; b &lt;&lt;&quot; is &quot;&lt;&lt; gcd(a, b); // output = &quot;GCD of 105 and 30 is 15&quot;;
+#include&lt;iostream&gt; using namespace std; long long gcd(long long a, long long b)  {      if (b == 0)          return a;      return gcd(b, a % b);          }  int main() { 	long long a,b; 	cin&gt;&gt;a&gt;&gt;b; 	cout&lt;&lt;gcd(a,b); }
+int gcd(int a, int b)  {      // Everything divides 0       if (a == 0)         return b;      if (b == 0)         return a;      // base case      if (a == b)          return a;      // a is greater      if (a &gt; b)          return gcd(a-b, b);      return gcd(a, b-a);  }

@@ -1,0 +1,3 @@
+__code-examples__css__css_especifico_para_safari__?
+@media not all and (min-resolution:.001dpcm) {       @supports (-webkit-appearance:none) {           ...      } }
+/* Safari 7.1+ */  _::-webkit-full-page-media, _:future, :root .safari_only {    color:#0000FF;    background-color:#CCCCCC;   }

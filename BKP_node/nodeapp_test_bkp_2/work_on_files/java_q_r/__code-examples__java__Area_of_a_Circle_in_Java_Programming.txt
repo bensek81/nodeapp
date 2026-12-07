@@ -1,0 +1,2 @@
+__code-examples__java__Area_of_a_Circle_in_Java_Programming__?
+import java.util.Scanner;  public class Main {     public static void main(String[] args){         double R,A;         Scanner sc = new Scanner(System.in);         R = sc.nextDouble();         A = 3.14159 * R * R;         System.out.printf(&quot;A=%.4f\n&quot;,  A);    } }

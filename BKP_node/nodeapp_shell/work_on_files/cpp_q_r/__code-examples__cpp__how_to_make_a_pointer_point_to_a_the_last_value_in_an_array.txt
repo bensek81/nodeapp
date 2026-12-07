@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_make_a_pointer_point_to_a_the_last_value_in_an_array__?
+#include &lt;stdio.h&gt;  int main( void ) {     int a[4] = { 0, 1, 2, 3, };      int *p = (int *)(&amp;a + 1) - 1;      return 0; }

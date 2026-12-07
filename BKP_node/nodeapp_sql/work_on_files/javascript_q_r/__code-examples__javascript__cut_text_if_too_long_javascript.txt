@@ -1,0 +1,2 @@
+__code-examples__javascript__cut_text_if_too_long_javascript__?
+if(snippet.length &gt; 1024) { text = snippet.substring(0, 1024)//cuts to 1024 last = text.lastIndexOf(&quot; &quot;)//gets last space (to avoid cutting the middle of a word) text = text.substring(0, last)//cuts from last space (to avoid cutting the middle of a word) text = text + ` (...)`//adds (...) at the end to show that it's cut }

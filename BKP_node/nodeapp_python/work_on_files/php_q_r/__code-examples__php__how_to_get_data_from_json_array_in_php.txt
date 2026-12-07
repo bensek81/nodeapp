@@ -1,0 +1,7 @@
+__code-examples__php__how_to_get_data_from_json_array_in_php__?
+&lt;?php   // JSON string   $someJSON = '[{&quot;name&quot;:&quot;Jonathan Suh&quot;,&quot;gender&quot;:&quot;male&quot;},{&quot;name&quot;:&quot;William Philbin&quot;,&quot;gender&quot;:&quot;male&quot;},{&quot;name&quot;:&quot;Allison McKinnery&quot;,&quot;gender&quot;:&quot;female&quot;}]';    // Convert JSON string to Array   $someArray = json_decode($someJSON, true);   print_r($someArray);        // Dump all data of the Array   echo $someArray[0][&quot;name&quot;]; // Access Array data    // Convert JSON string to Object   $someObject = json_decode($someJSON);   print_r($someObject);      // Dump all data of the Object   echo $someObject[0]-&gt;name; // Access Object data ?&gt; 
+$personJSON = '{&quot;name&quot;:&quot;Johny Carson&quot;,&quot;title&quot;:&quot;CTO&quot;}';  $person = json_decode($personJSON);  echo $person-&gt;name; // Johny Carson
+header('Content-type: application/json'); echo json_encode($array);
+header('Content-Type: application/json');   $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;); echo json_encode($colors);
+$data = json_decode(file_get_contents('php://input'), true); print_r($data); echo $data; 
+ $data = json_decode($json);

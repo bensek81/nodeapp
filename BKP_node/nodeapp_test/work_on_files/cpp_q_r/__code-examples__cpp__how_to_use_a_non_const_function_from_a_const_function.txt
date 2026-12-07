@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_a_non_const_function_from_a_const_function__?
+struct A {     int i=0; 	void foo() const     {       const_cast&lt;A&amp;&gt;(*this).func();     }   	void func()     {       i++;     } };

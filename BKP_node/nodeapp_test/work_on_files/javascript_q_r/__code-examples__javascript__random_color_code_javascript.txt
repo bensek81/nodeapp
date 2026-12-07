@@ -1,0 +1,7 @@
+__code-examples__javascript__random_color_code_javascript__?
+'#'+Math.floor(Math.random()*16777215).toString(16);
+function generateRandomColor() {    var letters = '0123456789ABCDEF';    var color = '#';    for (var i = 0; i &lt; 6; i++) {      color += letters[Math.floor(Math.random() * 16)];    }    return color;  }    var randomColor=generateRandomColor();//&quot;#F10531&quot;
+var randomColor = '#'+Math.floor(Math.random()*16777215).toString(16); //generates a random color -&gt; #56eec7
+var r = () =&gt; Math.random() * 256 &gt;&gt; 0; var color = `rgb(${r()}, ${r()}, ${r()})`;
+var randomColor = Math.floor(Math.random()*16777215).toString(16);
+var randomColor = '#'+Math.floor(Math.random()*16777215).toString(16);

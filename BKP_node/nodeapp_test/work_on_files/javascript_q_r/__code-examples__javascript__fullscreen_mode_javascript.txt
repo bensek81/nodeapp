@@ -1,0 +1,2 @@
+__code-examples__javascript__fullscreen_mode_javascript__?
+//creating a button and linking it to bClicked() document.onload=()=&gt;{   let b = documentbody.createElement(&quot;button&quot;);   b.onclick = bClicked; }  function bClicked(){   //yourID is the id of element that you want to fullscreen    document.getElementByID(&quot;yourID&quot;).requestFullscreen(); }  //to exit fullscreen document.exitFullscreen();

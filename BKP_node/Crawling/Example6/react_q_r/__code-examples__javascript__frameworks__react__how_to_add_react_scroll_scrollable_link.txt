@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__how_to_add_react_scroll_scrollable_link__?
+// To scroll down to your anchor tags, you need to install
+// React Router Hash Link, with:
+
+npm install --save react-router-hash-link
+
+//then import Hash Link:
+import { HashLink as Link } from 'react-router-hash-link';
+
+//then use Hash Link, for example.
+
+<Link to="/pathLink#yourAnchorTag">Your link text</Link>

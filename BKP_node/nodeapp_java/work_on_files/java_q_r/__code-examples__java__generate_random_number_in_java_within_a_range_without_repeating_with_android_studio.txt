@@ -1,0 +1,2 @@
+__code-examples__java__generate_random_number_in_java_within_a_range_without_repeating_with_android_studio__?
+ public void NextRandom(View view) // button clicked function     {         int previousIndex = index;         index = rand.nextInt(array.size());          while (index == previousIndex)         {             index = rand.nextInt(array.size());         }     }

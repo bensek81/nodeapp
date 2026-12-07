@@ -1,0 +1,5 @@
+__code-examples__javascript__on_enter_key_press_react__?
+onKeyPress={(e) =&gt; e.key === 'Enter' &amp;&amp; handleSearch()}
+const Enter = () =&gt; {   	const handle = () =&gt; console.log('Enter pressed');    	return &lt;input type=&quot;text&quot; onKeyDown={e =&gt; e.key === 'Enter' &amp;&amp; handle} /&gt;; };
+var Input = React.createClass({   render: function () {     return &lt;input type=&quot;text&quot; onKeyDown={this._handleKeyDown} /&gt;;   },   _handleKeyDown: function(e) {     if (e.key === 'Enter') {       console.log('do validate');     }   } }); 
+  useEffect(() =&gt; {     const listener = event =&gt; {       if (event.code === &quot;Enter&quot; || event.code === &quot;NumpadEnter&quot;) {         console.log(&quot;Enter key was pressed. Run your function.&quot;);         event.preventDefault();         // callMyFunction();       }     };     document.addEventListener(&quot;keydown&quot;, listener);     return () =&gt; {       document.removeEventListener(&quot;keydown&quot;, listener);     };   }, []); 

@@ -1,0 +1,5 @@
+__code-examples__php__php_time_difference_in_hours__?
+$hourdiff = round((strtotime($time1) - strtotime($time2))/3600, 1);
+	date_default_timezone_set(&quot;Africa/Johannesburg&quot;);     $now = new DateTime();     $future_date = new DateTime('2020-10-21 00:00:00');          $interval = $future_date-&gt;diff($now);          echo ($interval-&gt;format(&quot;%a&quot;) * 24) + $interval-&gt;format(&quot;%h&quot;). &quot; hours&quot;. $interval-&gt;format(&quot; %i minutes &quot;);     print_r($now-&gt;format('Y-m-d H:i:s')); 
+$currentTime = (new DateTime('01:00'))-&gt;modify('+1 day'); $startTime = new DateTime('22:00'); $endTime = (new DateTime('07:00'))-&gt;modify('+1 day');  if ($currentTime &gt;= $startTime &amp;&amp; $currentTime &lt;= $endTime) {     // Do something }
+$time1 = new DateTime('09:00:59'); $time2 = new DateTime('09:01:00'); $interval = $time1-&gt;diff($time2); echo $interval-&gt;format('%s second(s)');  Result: 1 second(s)

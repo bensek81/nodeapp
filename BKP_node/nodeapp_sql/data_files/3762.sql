@@ -1,0 +1,18 @@
+3762
+
+Tue Oct 12 2021 10:59:58 GMT+0100 (GMT+01:00)
+
+ sql case update
+
+UPDATE
+  dbo.TestStudents
+SET
+  LASTNAME = CASE
+    WHEN LASTNAME = 'AAA' THEN 'BBB'
+    WHEN LASTNAME = 'CCC' THEN 'DDD'
+    WHEN LASTNAME = 'EEE' THEN 'FFF'
+    ELSE LASTNAME
+  END
+WHERE
+  LASTNAME IN ('AAA', 'CCC', 'EEE')
+

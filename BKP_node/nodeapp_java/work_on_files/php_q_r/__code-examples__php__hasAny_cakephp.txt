@@ -1,0 +1,2 @@
+__code-examples__php__hasAny_cakephp__?
+// check same schoolcode. $conditions = array( 'School.school_code' =&gt; $data['School']['school_code'], );  if ($this-&gt;School-&gt;hasAny($conditions)) { 	$this-&gt;Session-&gt;setFlash(__('school_code_is_exist'), 'flash/error'); 	goto load_data; }

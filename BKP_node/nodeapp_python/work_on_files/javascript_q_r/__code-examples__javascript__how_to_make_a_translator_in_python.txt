@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_make_a_translator_in_python__?
+from translate import Translator translator= Translator(to_lang=&quot;German&quot;) translation = translator.translate(&quot;Good Morning!&quot;) print translation
+pip install translate

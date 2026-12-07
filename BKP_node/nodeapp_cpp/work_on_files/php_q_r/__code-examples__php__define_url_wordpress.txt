@@ -1,0 +1,5 @@
+__code-examples__php__define_url_wordpress__?
+// Add to top of wp-config.php define( 'WP_HOME', 'http://example.com' ); define( 'WP_SITEURL', 'http://example.com' );
+$url = home_url(); echo $url; // Output: http://www.example.com  $url = home_url( '/' ); echo $url; // Output: http://www.example.com/  $url = home_url( $path = '/', $scheme = 'https' ); echo $url; // Output: https://www.example.com/  $url = home_url( $path = 'example', $scheme = 'relative' ); echo $url; // Output: /example
+//It is possible to set the site URL manually in the wp-config.php file.  //Add these two lines to your wp-config.php, where &ldquo;example.com&rdquo; is the correct location of your site.  define( 'WP_HOME', 'http://example.com' ); define( 'WP_SITEURL', 'http://example.com' );  //Important! Do not leave this code in the functions.php file. Remove them after the site is up and running again.  update_option( 'siteurl', 'http://example.com' ); update_option( 'home', 'http://example.com' );
+options table 1. siteurl 2. home  ######## OR ########  // Add to top of wp-config.php define( 'WP_HOME', 'http://example.com' ); define( 'WP_SITEURL', 'http://example.com' ); 

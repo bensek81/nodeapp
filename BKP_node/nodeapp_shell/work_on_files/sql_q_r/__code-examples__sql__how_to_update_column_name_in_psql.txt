@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_update_column_name_in_psql__?
+ALTER TABLE table_name   RENAME COLUMN old_name TO new_name;
+ALTER TABLE order_details   RENAME TO order_information;
+ALTER TABLE order_details   DROP COLUMN notes;

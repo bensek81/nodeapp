@@ -1,0 +1,2 @@
+__code-examples__sql__return_insert_results_in_POSTGRESQL__?
+# to select specific columns INSERT INTO users (firstname, lastname) VALUES ('Joe', 'Cool') RETURNING id, firstname; # to return every column INSERT INTO users (firstname, lastname) VALUES ('Joe', 'Cool') RETURNING *;

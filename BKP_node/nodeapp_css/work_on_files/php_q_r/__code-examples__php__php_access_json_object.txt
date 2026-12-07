@@ -1,0 +1,3 @@
+__code-examples__php__php_access_json_object__?
+&lt;?php   // JSON string   $someJSON = '[{&quot;name&quot;:&quot;Jonathan Suh&quot;,&quot;gender&quot;:&quot;male&quot;},{&quot;name&quot;:&quot;William Philbin&quot;,&quot;gender&quot;:&quot;male&quot;},{&quot;name&quot;:&quot;Allison McKinnery&quot;,&quot;gender&quot;:&quot;female&quot;}]';    // Convert JSON string to Object   $someObject = json_decode($someJSON);   echo $someObject[0]-&gt;name; // Access Object data ?&gt; 
+&lt;?php  $data = '{ 	&quot;name&quot;: &quot;Aragorn&quot;, 	&quot;race&quot;: &quot;Human&quot; }';  $character = json_decode($data); echo $character-&gt;name;

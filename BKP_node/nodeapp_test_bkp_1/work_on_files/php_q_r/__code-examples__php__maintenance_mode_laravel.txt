@@ -1,0 +1,4 @@
+__code-examples__php__maintenance_mode_laravel__?
+env('APP_URL')
+php artisan down
+if (\Illuminate\Support\Facades\App::environment('production')) {     // The environment is production }

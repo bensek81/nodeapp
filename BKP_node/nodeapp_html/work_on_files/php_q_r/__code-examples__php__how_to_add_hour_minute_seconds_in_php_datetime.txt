@@ -1,0 +1,4 @@
+__code-examples__php__how_to_add_hour_minute_seconds_in_php_datetime__?
+date('Y-m-d H:i',strtotime('+1 hour +20 minutes',strtotime($start)));
+&lt;?php  $date = new DateTime(); echo $date-&gt;getTimestamp(). &quot;&lt;br&gt;&quot;; $date-&gt;add(new DateInterval('PT674165S')); // adds 674165 secs echo $date-&gt;getTimestamp(); ?&gt;
+$minutes_to_add = 5;  $time = new DateTime('2011-11-17 05:05'); $time-&gt;add(new DateInterval('PT' . $minutes_to_add . 'M'));  $stamp = $time-&gt;format('Y-m-d H:i');

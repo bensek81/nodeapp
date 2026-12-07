@@ -1,0 +1,53 @@
+__code-examples__javascript__frameworks__react__react_native_ignore_warnings__?
+console.disableYellowBox = true;
+//add it anywhere in any page to disable warnings in emulator__code-examples__javascript__frameworks__react__react_native_ignore_warnings__?
+console.disableYellowBox = true;__code-examples__javascript__frameworks__react__react_native_ignore_warnings__?
+// for RN >= 0.63
+// in your entry file (eg. App.tsx)
+
+import { LogBox } from 'react-native';
+// ignore warnings that start in a string that matchs any of
+// the ones in the array
+LogBox.ignoreLogs(["Require cycle:"])__code-examples__javascript__frameworks__react__react_native_ignore_warnings__?
+UPDATE RN V0.63 ABOVE
+YellowBox is now changed and replace with LogBox
+
+FUNCTIONAL
+
+import React, { useEffect } from 'react';
+import { LogBox } from 'react-native';
+
+useEffect(() => {
+    LogBox.ignoreLogs(['VirtualizedLists should never be nested']);
+}, [])
+
+CLASS BASED
+
+import React from 'react';
+import { LogBox } from 'react-native';
+
+componentDidMount() {
+    LogBox.ignoreLogs(['VirtualizedLists should never be nested']);
+}
+
+
+
+
+UPDATE RN V0.63 BELOW
+FUNCTIONAL
+
+import React, { useEffect } from 'react';
+import { YellowBox } from 'react-native';
+
+useEffect(() => {
+    YellowBox.ignoreWarnings(['VirtualizedLists should never be nested']);
+}, [])
+
+CLASS BASED
+
+import React from 'react';
+import { YellowBox } from 'react-native';
+
+componentDidMount() {
+    YellowBox.ignoreWarnings(['VirtualizedLists should never be nested']);
+}

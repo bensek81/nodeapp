@@ -1,0 +1,7 @@
+__code-examples__shell__ubuntu_delete_directory_and_all_files__?
+rm -rf ./test
+rm -rf /path/to/directory 
+$ rm -r directoryName
+# for removing empty directory $ rmdir myDirectory  # to remove a directory that contains files and subdirectory $ rm -r myDirectory rm -rf /config/filegroups/*/  
+rm -rf /config/filegroups/*/
+To remove all non-hidden files and sub-directories (along with all of their contents) in a  directory use: rm -r /path/to/directory/*

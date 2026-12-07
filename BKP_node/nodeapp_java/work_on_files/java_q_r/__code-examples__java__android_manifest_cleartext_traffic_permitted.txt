@@ -1,0 +1,2 @@
+__code-examples__java__android_manifest_cleartext_traffic_permitted__?
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt; &lt;manifest ...&gt;     &lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;     &lt;application         ...         android:usesCleartextTraffic=&quot;true&quot;         ...&gt;         ...     &lt;/application&gt; &lt;/manifest&gt;

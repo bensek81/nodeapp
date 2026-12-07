@@ -1,0 +1,2 @@
+__code-examples__javascript__update_data_firebase_firestore_javascript__?
+db.collection('orders').doc('docId').update({   property: value, }).then(() =&gt; console.log('Data updated'))

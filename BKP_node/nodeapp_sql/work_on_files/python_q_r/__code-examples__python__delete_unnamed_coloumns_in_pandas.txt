@@ -1,0 +1,6 @@
+__code-examples__python__delete_unnamed_coloumns_in_pandas__?
+# Best method so far. df = df.loc[:, ~df.columns.str.contains('^Unnamed')]
+df.drop('column_name', axis=1, inplace=True)
+df.to_csv(path, index=False)
+del df['column_name']
+del df['column_name'] #to remove a column from dataframe

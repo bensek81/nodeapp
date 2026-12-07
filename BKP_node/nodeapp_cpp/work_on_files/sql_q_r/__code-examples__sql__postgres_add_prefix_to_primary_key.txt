@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_add_prefix_to_primary_key__?
+CREATE TRIGGER test BEFORE INSERT ON name_of_table FOR EACH ROW SET row_nanme = CONCAT('prefix-', primary_key);

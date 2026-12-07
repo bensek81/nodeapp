@@ -1,0 +1,2 @@
+__code-examples__python__Python_IRR_calculation__?
+irr1 = np.irr(project1_cf[&quot;cf&quot;]) irr2 = np.irr(project2_cf[&quot;cf&quot;]) irr_df = pd.DataFrame({&quot;Name&quot;:[&quot;Project1&quot;, &quot;Project2&quot;],                       &quot;IRR&quot;:[irr1, irr2]}) print(irr_df)                   

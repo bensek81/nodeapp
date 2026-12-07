@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__jquery__jquery_select_specific_radio_button_by_value__?
+$("input[name=mygroup][value=" + value + "]").prop('checked', true);

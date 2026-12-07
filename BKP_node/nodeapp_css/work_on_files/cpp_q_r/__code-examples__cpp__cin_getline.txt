@@ -1,0 +1,6 @@
+__code-examples__cpp__cin_getline__?
+string z,s;  while (true)     {       cin&gt;&gt;z;       s+=z;       if(cin.peek()=='\n')       break;     } ................................ 			OR\/ ................................. string s; getline(cin,s);
+// extract to string #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string name;    std::cout &lt;&lt; &quot;Please, enter your full name: &quot;;   std::getline (std::cin,name);   std::cout &lt;&lt; &quot;Hello, &quot; &lt;&lt; name &lt;&lt; &quot;!\n&quot;;    return 0; }
+cin&gt;&gt;n; cin.ignore(); cin.getline(cin,string,'\n');
+getline(cin, variable_name);
+getline(cin, variable_name, '\n'); 

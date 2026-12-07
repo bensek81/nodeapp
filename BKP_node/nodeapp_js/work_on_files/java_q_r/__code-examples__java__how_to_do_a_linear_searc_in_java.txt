@@ -1,0 +1,2 @@
+__code-examples__java__how_to_do_a_linear_searc_in_java__?
+public static int linear(int[] arr, int keyValue) {   int pos = -1;       for (int i = 0; i &lt; arr.length; i++)     {         if (arr[i] == keyValue)         {             pos = i;             break;         } 	} 	return pos; }

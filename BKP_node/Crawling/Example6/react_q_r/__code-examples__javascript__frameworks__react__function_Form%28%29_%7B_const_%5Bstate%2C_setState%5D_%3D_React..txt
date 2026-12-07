@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__function_Form%28%29_%7B_const_%5Bstate%2C_setState%5D_%3D_React.__?
+function Counter({initialCount}) {
+  const [count, setCount] = useState(initialCount);
+  return (
+    <>
+      Count: {count}
+      <button onClick={() => setCount(initialCount)}>Reset</button>
+      <button onClick={() => setCount(prevCount => prevCount - 1)}>-</button>
+      <button onClick={() => setCount(prevCount => prevCount + 1)}>+</button>
+    </>
+  );
+}

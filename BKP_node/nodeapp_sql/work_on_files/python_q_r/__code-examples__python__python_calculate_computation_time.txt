@@ -1,0 +1,2 @@
+__code-examples__python__python_calculate_computation_time__?
+import time  begin = time.time() ''' your script here ''' time.sleep(1)  # store end time  end = time.time()  # total time taken  print(f&quot;Total runtime of the program is {end - begin}&quot;)  # https://www.geeksforgeeks.org/python-measure-time-taken-by-program-to-execute/

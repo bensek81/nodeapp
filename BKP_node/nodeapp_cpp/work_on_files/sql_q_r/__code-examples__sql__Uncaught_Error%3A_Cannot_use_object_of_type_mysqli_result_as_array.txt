@@ -1,0 +1,2 @@
+__code-examples__sql__Uncaught_Error%3A_Cannot_use_object_of_type_mysqli_result_as_array__?
+$query = &quot;SELECT 1&quot;; $result = $mysqli-&gt;query($query); $followingdata = $result-&gt;fetch_assoc() 

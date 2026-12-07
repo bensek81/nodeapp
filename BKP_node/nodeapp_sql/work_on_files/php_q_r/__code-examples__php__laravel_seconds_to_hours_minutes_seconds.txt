@@ -1,0 +1,2 @@
+__code-examples__php__laravel_seconds_to_hours_minutes_seconds__?
+$value = '90060'; $dt = Carbon::now(); $days = $dt-&gt;diffInDays($dt-&gt;copy()-&gt;addSeconds($value)); $hours = $dt-&gt;diffInHours($dt-&gt;copy()-&gt;addSeconds($value)-&gt;subDays($days)); $minutes = $dt-&gt;diffInMinutes($dt-&gt;copy()-&gt;addSeconds($value)-&gt;subDays($days)-&gt;subHours($hours)); echo CarbonInterval::days($days)-&gt;hours($hours)-&gt;minutes($minutes)-&gt;forHumans();

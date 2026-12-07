@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_format_date_dd%2Fmm%2Fyyyy__?
+select to_char(date_col, 'DD/MM/YYYY') from table;

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_remover_acentos__?
+string.normalize('NFD').replace(/[\u0300-\u036f]/g, &quot;&quot;);

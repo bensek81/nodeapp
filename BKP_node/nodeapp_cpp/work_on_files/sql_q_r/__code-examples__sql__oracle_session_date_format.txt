@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_session_date_format__?
+ALTER SESSION SET NLS_DATE_FORMAT = 'DD-MM-YYYY HH24:MI:SS'; SELECT sysdate FROM dual;  SELECT to_char(sysdate,'HH24:MI:SS') FROM dual;

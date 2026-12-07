@@ -1,0 +1,2 @@
+__code-examples__php__fetch_row_in_php__?
+$sql = &quot;SELECT Lastname, Age FROM Persons ORDER BY Lastname&quot;; $result = $mysqli -&gt; query($sql); while ($row = $result -&gt; fetch_row()) {     //statements   }

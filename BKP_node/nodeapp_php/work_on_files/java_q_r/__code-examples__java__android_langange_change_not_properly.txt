@@ -1,0 +1,2 @@
+__code-examples__java__android_langange_change_not_properly__?
+ @Override public void onCreate() {     super.onCreate();     LocaleUtil.setLocale(new Locale(LocaleUtil.with(this).getPreference()));     LocaleUtil.updateConfig(this,getBaseContext().getResources().getConfiguration()); } // Add this method in all activity @Override public void onConfigurationChanged(Configuration newConfig) {     super.onConfigurationChanged(newConfig);     LocaleUtil.setLocale(new Locale(LocaleUtil.with(this).getPreference()));     LocaleUtil.updateConfig(this, newConfig); }

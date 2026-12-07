@@ -1,0 +1,2 @@
+__code-examples__java__android_java_seekbar__?
+final SeekBar SeekBarName = (SeekBar) findViewById(R.id.SeekBarId); SeekBarName.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {  Set Max: SeekBarName.setMax(); Set starting point: SeekBarName.setProgress();

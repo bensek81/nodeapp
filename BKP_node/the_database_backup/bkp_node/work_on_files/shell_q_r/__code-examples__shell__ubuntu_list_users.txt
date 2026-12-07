@@ -1,0 +1,6 @@
+__code-examples__shell__ubuntu_list_users__?
+cat /etc/passwd
+awk -F: '{ print $1}' /etc/passwd
+cat /etc/passwd #check list of users in linux ubuntu
+cut -d: -f1 /etc/passwd 
+awk -F: '{ print $1}' /etc/passwdCopy

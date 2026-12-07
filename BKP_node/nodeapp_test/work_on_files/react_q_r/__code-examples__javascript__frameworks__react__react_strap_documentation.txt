@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__react_strap_documentation__?
+import React from 'react';
+import { Button } from 'reactstrap';
+
+export default (props) => {
+  return (
+    <Button color="danger">Danger!</Button>
+  );
+};

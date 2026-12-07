@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_get_taxonomy_of_a_post__?
+&lt;?php $term_obj_list = get_the_terms( $post-&gt;ID, 'taxonomy_name' ); ?&gt;

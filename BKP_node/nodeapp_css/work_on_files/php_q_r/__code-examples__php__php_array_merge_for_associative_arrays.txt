@@ -1,0 +1,2 @@
+__code-examples__php__php_array_merge_for_associative_arrays__?
+&lt;?php  $array1 = array('key1' =&gt; 'test1', 'key2' =&gt; 'test2'); $array2 = array('key3' =&gt; 'test3', 'key4' =&gt; 'test4');  $resultArray = array_merge($array1, $array2);  // If you have numeric or numeric like keys, array_merge will  // reset the keys to 0 and start numbering from there  $resultArray = $array1 + $array2;  // Using the addition operator will allow you to preserve your keys, // however any duplicate keys will be ignored.

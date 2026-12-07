@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_width_of_element__?
+$('#element').width();__code-examples__javascript__frameworks__jquery__jquery_get_width_of_element__?
+$(".example").width("px");__code-examples__javascript__frameworks__jquery__jquery_get_width_of_element__?
+$("#divId").width();__code-examples__javascript__frameworks__jquery__jquery_get_width_of_element__?
+$("button").click(function(){
+
+  var txt = "";
+
+  txt += "Width: " + $("#div1").width() + "</br>";
+
+  txt += "Height: " + $("#div1").height();
+
+  $("#div1").html(txt);
+
+}); __code-examples__javascript__frameworks__jquery__jquery_get_width_of_element__?
+// Returns width of HTML document
+$( document ).width();

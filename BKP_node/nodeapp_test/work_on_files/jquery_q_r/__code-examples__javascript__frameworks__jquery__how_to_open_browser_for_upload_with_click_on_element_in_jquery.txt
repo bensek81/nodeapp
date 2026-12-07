@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__how_to_open_browser_for_upload_with_click_on_element_in_jquery__?
+<input type="file" id="imgupload" style="display:none"/> 
+<button id="OpenImgUpload">Image Upload</button
+--------------- script with jquery ----------------------
+$('#OpenImgUpload').click(function(){ $('#imgupload').trigger('click'); });

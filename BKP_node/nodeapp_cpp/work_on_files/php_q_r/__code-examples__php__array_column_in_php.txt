@@ -1,0 +1,2 @@
+__code-examples__php__array_column_in_php__?
+$a = array(   array(     'id' =&gt; 5698,     'first_name' =&gt; 'Peter',     'last_name' =&gt; 'Griffin',   ),   array(     'id' =&gt; 4767,     'first_name' =&gt; 'Ben',     'last_name' =&gt; 'Smith',   ),   array(     'id' =&gt; 3809,     'first_name' =&gt; 'Joe',     'last_name' =&gt; 'Doe',   ) );  $last_names = array_column($a, 'last_name'); print_r($last_names);

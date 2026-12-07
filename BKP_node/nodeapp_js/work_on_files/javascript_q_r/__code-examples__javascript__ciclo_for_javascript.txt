@@ -1,0 +1,3 @@
+__code-examples__javascript__ciclo_for_javascript__?
+//Ejemplo de ciclo for var colores=[&quot;rojo&quot;,&quot;azul&quot;,&quot;verde&quot;]; for (let i = 0; i &lt; colores.length; i++) {    console.log(colores[i]); } //Se espera que imprima: rojo azul verde
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; colors.forEach(function(color) {   console.log(color); });

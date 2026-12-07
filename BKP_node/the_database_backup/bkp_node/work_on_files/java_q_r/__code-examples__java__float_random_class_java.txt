@@ -1,0 +1,2 @@
+__code-examples__java__float_random_class_java__?
+import java.util.Random; public class Example { &nbsp; &nbsp;public static void main(String[] args) { &nbsp; &nbsp; &nbsp; Random rd = new Random(); // creating Random object &nbsp; &nbsp; &nbsp; System.out.println(rd.nextFloat()); // displaying a random float value between 0.0 and 1.0 &nbsp; &nbsp;} }

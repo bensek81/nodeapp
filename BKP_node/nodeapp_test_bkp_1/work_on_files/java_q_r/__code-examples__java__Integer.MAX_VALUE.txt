@@ -1,0 +1,6 @@
+__code-examples__java__Integer.MAX_VALUE__?
+public const int MaxValue = 2147483647;
+Integer.MAX_VALUE //== 2147483647, once you increment past that, you   				  //&quot;wrap around&quot; to Integer.MIN_VALUE
+public int x = Integer.MAX_VALUE;  System.out.println(x)  // prints out 2147483647. you can't go over this number
+public class Test {    public static void main(String[] args)    {      System.out.println(Integer.MIN_VALUE);      System.out.println(Integer.MAX_VALUE);      System.out.println(Integer.MIN_VALUE - 1);      System.out.println(Integer.MAX_VALUE + 1);    } }
+Integer.MAX_VALUE

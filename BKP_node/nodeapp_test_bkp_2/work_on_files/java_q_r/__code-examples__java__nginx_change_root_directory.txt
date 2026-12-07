@@ -1,0 +1,2 @@
+__code-examples__java__nginx_change_root_directory__?
+edit file  &gt; sudo vim /etc/nginx/sites-available/default  server {     listen 80;     listen [::]:80;     root /mnt/volume-mn1/html; # # # change this # # #     index  index.php index.html index.htm;     server_name  example.com www.example.com;      location / {     try_files $uri $uri/ /index.php?$args;             }     ... }  save file  make sure file is ok  &gt; sudo nginx -t  restart nginx  &gt; sudo systemctl reload nginx.service

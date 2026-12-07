@@ -1,0 +1,2 @@
+__code-examples__python__django_postgres_user_permissions__?
+CREATE DATABASE myproj_db WITH OWNER myproj_user TEMPLATE=template1 ENCODING='utf-8'; CREATE USER myproj_user WITH PASSWORD '123' SUPERUSER CREATEDB CREATEROLE LOGIN;  DATABASES = {     'default': {         'ENGINE': 'django.db.backends.postgresql_psycopg2',         'NAME': 'myproj_db',         'USER': 'myproj_user',         'PASSWORD': '123',         'HOST': '',         'PORT': '',     }, }

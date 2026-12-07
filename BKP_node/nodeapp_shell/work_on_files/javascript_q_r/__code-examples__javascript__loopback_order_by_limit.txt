@@ -1,0 +1,3 @@
+__code-examples__javascript__loopback_order_by_limit__?
+weapons.find({   order: 'audibleRange DESC',   limit: 3 });
+Cars.find({limit: 10, skip: 0},  function() { /* ... */ });

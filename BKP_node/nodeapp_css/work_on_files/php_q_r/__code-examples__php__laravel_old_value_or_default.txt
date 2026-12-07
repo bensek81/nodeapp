@@ -1,0 +1,2 @@
+__code-examples__php__laravel_old_value_or_default__?
+{{ old('salary_' . $employee-&gt;id, 'Default') }}

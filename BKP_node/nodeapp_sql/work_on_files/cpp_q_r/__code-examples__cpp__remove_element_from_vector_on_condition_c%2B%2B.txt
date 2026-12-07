@@ -1,0 +1,3 @@
+__code-examples__cpp__remove_element_from_vector_on_condition_c%2B%2B__?
+#include &lt;algorithm&gt; #include &lt;vector&gt;  // using the erase-remove idiom  std::vector&lt;int&gt; vec {2, 4, 6, 8}; int value = 8 // value to be removed vec.erase(std::remove(vec.begin(), vec.end(), value), vec.end());
+v.erase(std::remove_if(     v.begin(), v.end(),     [](const int&amp; x) {          return x &gt; 10; // put your condition here     }), v.end()); // therefore elements &gt; 10 are removed, leaving only elements&lt;= 10

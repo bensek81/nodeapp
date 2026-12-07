@@ -1,0 +1,2 @@
+__code-examples__java__java_8_stream_option__?
+things.stream()     .map(this::resolve)     .filter(Optional::isPresent)     .map(Optional::get)     .findFirst(); 

@@ -1,0 +1,4 @@
+__code-examples__java__java_print_2d_array_as_table__?
+for (int row = 0; row &lt; arr.length; row++)//Cycles through rows {   for (int col = 0; col &lt; arr[row].length; col++)//Cycles through columns   {     System.out.printf(&quot;%5d&quot;, arr[row][col]); //change the %5d to however much space you want   }   System.out.println(); //Makes a new row } //This allows you to print the array as matrix
+int[][] array = new int[rows][columns]; System.out.println(Arrays.deepToString(array)); 
+static void debugV2(Object... obj) {         System.out.println(Arrays.deepToString(obj)                 .replace(&quot;],&quot;, &quot;\n&quot;).replace(&quot;,&quot;, &quot;\t&quot;)                 .replaceAll(&quot;[\\[\\]]&quot;, &quot; &quot;));     }      static void debug(Object... obj) {         System.err.println(Arrays.deepToString(obj).replace(&quot;], &quot;, &quot;]\n&quot;));     }

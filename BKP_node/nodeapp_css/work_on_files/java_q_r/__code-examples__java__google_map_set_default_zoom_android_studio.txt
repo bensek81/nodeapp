@@ -1,0 +1,2 @@
+__code-examples__java__google_map_set_default_zoom_android_studio__?
+LatLng loc = new LatLng(33.8688, 151.2093); mMap.addMarker(new MarkerOptions().position(loc).title(&quot;Sydney&quot;)); mMap.animateCamera(CameraUpdateFactory.newLatLngZoom(loc, 18), 5000, null);

@@ -1,0 +1,4 @@
+__code-examples__python__how_to_open_a_website_in_python__?
+import webbrowser webbrowser.open('https://www.google.co.uk/')
+import urllib.request  try:    with urllib.request.urlopen('http://www.python.org/') as f:       print(f.read().decode('utf-8')) except urllib.error.URLError as e:    print(e.reason) print('i thik this is how u do it')
+please subscribe my channel - https://bit.ly/2Me2CfB  import webbrowser webbrowser.open('https://bit.ly/2Me2CfB')

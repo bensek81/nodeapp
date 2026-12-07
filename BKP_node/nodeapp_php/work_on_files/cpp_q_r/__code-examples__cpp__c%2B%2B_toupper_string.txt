@@ -1,0 +1,6 @@
+__code-examples__cpp__c%2B%2B_toupper_string__?
+transform(str.begin(), str.end(), str.begin(), ::toupper); 
+std::string data = &quot;This is a sample string.&quot;; // convert string to upper case std::for_each(data.begin(), data.end(), [](char &amp; c){ c = ::toupper(c); });
+int result = toupper(charecterVariable);// return the int that corresponding upper case char //if there is none then it will return the int for the original input. //can convert int to char after char result2 = (char)toupper(variableChar);
+#include &lt;cctype&gt; #include &lt;iostream&gt; #include &lt;cstring&gt; #include &lt;cstdio&gt;  using namespace std;  int main() {     char str[] = &quot;John is from USA.&quot;;      cout &lt;&lt; &quot;The uppercase version of \&quot;&quot; &lt;&lt; str &lt;&lt; &quot;\&quot; is &quot; &lt;&lt; endl;      for (int i=0; i&lt;strlen(str); i++)         putchar(toupper(str[i]));          return 0; }
+// toupper example (C++) #include &lt;iostream&gt;       // std::cout #include &lt;string&gt;         // std::string #include &lt;locale&gt;         // std::locale, std::toupper  int main () {   std::locale loc;   std::string str=&quot;Test String.\n&quot;;   for (std::string::size_type i=0; i&lt;str.length(); ++i)     std::cout &lt;&lt; std::toupper(str[i],loc);   return 0; }  /* Output: TEST STRING. */

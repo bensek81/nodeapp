@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_run_docker_without_sudo__?
+$ sudo groupadd docker $ sudo usermod -aG docker $USER $ newgrp docker 
+# my case solution sudo setfacl -m user:$USER:rw /var/run/docker.sock  #other solution sudo usermod -aG docker $USER  #an other solution sudo groupadd docker sudo gpasswd -a $USER docker docker run hello-world
+# No sudo with docker &gt; sudo groupadd docker &gt; sudo gpasswd -a username docker &gt; sudo service docker restart  

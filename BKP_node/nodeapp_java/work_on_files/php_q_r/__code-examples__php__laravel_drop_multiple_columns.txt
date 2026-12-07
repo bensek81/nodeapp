@@ -1,0 +1,3 @@
+__code-examples__php__laravel_drop_multiple_columns__?
+public function up() {   Schema::table('table', function($table) {     $table-&gt;dropColumn('column_name');   }); }
+// You may drop multiple columns from a table by passing an array of column // names to the dropColumn method. Before dropping columns from a SQLite DB, // you will need to add the doctrine/dbal dependency to your composer.json file // and run the composer update command in your terminal to install the library:  Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn(['votes', 'avatar', 'location']); });

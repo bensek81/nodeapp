@@ -1,0 +1,4 @@
+__code-examples__php__laravel_drop_column_if_exists__?
+if (Schema::hasColumn('users', 'phone')) {  	Schema::table('users', function (Blueprint $table){        $table-&gt;dropColumn('phone');     }); }
+Schema::table('users', function (Blueprint $table) {      if (Schema::hasColumn('users', 'phone')) {               $table-&gt;dropColumn('phone'); 		} });
+Schema::table('users', function (Blueprint $table) {      $table-&gt;dropColumn('name'); });

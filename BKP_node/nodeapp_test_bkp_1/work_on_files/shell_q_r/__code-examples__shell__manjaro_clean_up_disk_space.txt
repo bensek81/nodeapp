@@ -1,0 +1,2 @@
+__code-examples__shell__manjaro_clean_up_disk_space__?
+sudo pacman -Sc sudo pacman -Qdt sudo pacman -Rns $(pacman -Qtdq) sudo journalctl --vacuum-size=50M

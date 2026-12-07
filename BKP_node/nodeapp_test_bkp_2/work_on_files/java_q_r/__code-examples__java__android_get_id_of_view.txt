@@ -1,0 +1,3 @@
+__code-examples__java__android_get_id_of_view__?
+//Don't get the ID name/string from the view ID.  //Instead use the  android:tag = &quot;String&quot; //in your xml   //Then in Java use  View.getTag()    //To still get the ID name/string from view ID. getResources().getResourceEntryName(View.getId())
+public void onClick(View v) {     switch (v.getId()) {     case R.id.add_04:         Toast.makeText(MainActivity.this, &quot;1&quot;, Toast.LENGTH_LONG).show();         break;     case R.id.add_05:         Toast.makeText(MainActivity.this, &quot;2&quot;, Toast.LENGTH_LONG).show();         break;     } }

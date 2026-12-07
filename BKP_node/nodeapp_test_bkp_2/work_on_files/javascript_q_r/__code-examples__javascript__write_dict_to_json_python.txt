@@ -1,0 +1,4 @@
+__code-examples__javascript__write_dict_to_json_python__?
+import json with open('result.json', 'w') as fp:     json.dump(sample, fp)
+import json  with open('data.json', 'w') as fp:     json.dump(data, fp)
+import json    # Data to be written dictionary ={      &quot;A&quot;: 5,      &quot;B&quot;: &quot;guys&quot;,    }  # Serializing json json_object = json.dumps(dictionary, indent = 4)    print(json_object) # Output {     &quot;A&quot;: 5,     &quot;B&quot;: &quot;guys&quot;, }

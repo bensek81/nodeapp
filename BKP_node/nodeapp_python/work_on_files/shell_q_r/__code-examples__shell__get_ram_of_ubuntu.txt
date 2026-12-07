@@ -1,0 +1,4 @@
+__code-examples__shell__get_ram_of_ubuntu__?
+$ free -m
+free -h  #              total        used        free      shared  buff/cache   available #Mem:      --&gt;  7.7G  &lt;--   6.2G        157M        503M        1.3G        709M #Swap:          2.0G        118M        1.9G  
+sudo dmidecode | grep -A 15 Memory

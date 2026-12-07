@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__making_all_makers_to_show_in_react_native_map__?
+render() {
+    return (
+        <MapView>
+            {this.state.pois && this.state.pois.map(marker => (
+                <CustomMarker
+                    key={marker.id}
+                    isZoomed={this.isMapZoomed(this.state.displayedRegion)}
+                />
+            ))}
+        </MapView>
+    );}

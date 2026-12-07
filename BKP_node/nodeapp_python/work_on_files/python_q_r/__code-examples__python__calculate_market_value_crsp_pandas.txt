@@ -1,0 +1,2 @@
+__code-examples__python__calculate_market_value_crsp_pandas__?
+CRSP['market_value'] = (CRSP['PRC']/CRSP['CFACPR'])*(CRSP['SHROUT']*CRSP['CFACSHR'])

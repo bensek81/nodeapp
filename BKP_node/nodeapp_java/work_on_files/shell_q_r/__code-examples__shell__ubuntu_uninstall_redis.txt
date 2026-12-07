@@ -1,0 +1,6 @@
+__code-examples__shell__ubuntu_uninstall_redis__?
+sudo apt-get purge --auto-remove redis-server  # Check if there is any packages left apt list --installed | grep redis
+# restart redis service sudo service redis-server restart  # stop redis service sudo service redis-server stop
+sudo apt update sudo apt install redis-server  sudo systemctl restart redis.service  sudo systemctl status redis  redis-cli
+apt-get purge --auto-remove redis-servers # check if the package is present or not apt-cache policy redis-server 
+sudo micro /etc/redis/redis.conf

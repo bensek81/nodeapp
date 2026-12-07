@@ -1,0 +1,4 @@
+__code-examples__javascript__%3A_Timeout_-_Async_callback_was_not_invoked_within_the_5000_ms_timeout_specified_by_jest.setTimeout.Timeout_-_Async_callback_was_not_invoked_within_the_5000_ms_timeout_specified_by_jest.setTimeout.Error%3A__?
+// add this in your test   beforeEach(() =&gt; {   jest.useFakeTimers()   jest.setTimeout(100000) })  afterEach(() =&gt; {   jest.clearAllTimers() })
+// jest.config.js module.exports = {   // setupTestFrameworkScriptFile has been deprecated in   // favor of setupFilesAfterEnv in jest 24   setupFilesAfterEnv: ['./jest.setup.js'] }  // jest.setup.js jest.setTimeout(30000)
+Timeout &ndash; Async callback was not invoked within the 5000 ms timeout specified by jest.setTimeout

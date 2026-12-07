@@ -1,0 +1,2 @@
+__code-examples__java__replace_regex_group%28%29_java__?
+Pattern p = Pattern.compile(&quot;(\\d)(.*)(\\d)&quot;); String input = &quot;6 example input 4&quot;; Matcher m = p.matcher(input); if (m.find()) {     // replace first number with &quot;number&quot; and second number with the first     String output = m.replaceFirst(&quot;number $3$1&quot;);  // number 46 }

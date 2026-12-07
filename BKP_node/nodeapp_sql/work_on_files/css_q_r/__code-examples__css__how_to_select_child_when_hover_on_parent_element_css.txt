@@ -1,0 +1,3 @@
+__code-examples__css__how_to_select_child_when_hover_on_parent_element_css__?
+/* Selecting a child element on :hover parent element*/  .parent:hover .child {    /* ... */ }
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;style&gt; .parent{   width: 500px;   height: 100px;   background-color: red;   cursor:pointer; }  .parent:hover &gt; .child{  animation-name: example;  animation-duration: 1s;  animation-timing-function: ease; } @keyframes example {   0% {margin-left:0px; color:white;}   50%{margin-left:200px;} } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;div class=&quot;parent&quot;&gt; 	&lt;h3 class=&quot;child&quot;&gt;hello js&lt;/h3&gt; &lt;/div&gt;  &lt;/body&gt; &lt;/html&gt; 

@@ -1,0 +1,70 @@
+__code-examples__javascript__frameworks__react__floating_button_react__?
+// Install
+npm install react-floating-button
+
+
+// Usage
+import { FloatingButton, Item } from "react-floating-button";
+import downloadIcon from "./assets/DOWNLOAD.svg";
+import forwardIcon from "./assets/FORWARD.svg";
+ 
+<FloatingButton>
+  <Item
+    imgSrc={downloadIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+  <Item
+    imgSrc={forwardIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+</FloatingButton>;__code-examples__javascript__frameworks__react__floating_button_react__?
+// Install
+npm install react-floating-button
+
+
+// Usage
+import { FloatingButton, Item } from "react-floating-button";
+import downloadIcon from "./assets/DOWNLOAD.svg";
+import forwardIcon from "./assets/FORWARD.svg";
+ 
+<FloatingButton>
+  <Item
+    imgSrc={downloadIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+  <Item
+    imgSrc={forwardIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+</FloatingButton>;__code-examples__javascript__frameworks__react__floating_button_react__?
+// Install
+npm install react-floating-button
+
+
+// Usage
+import { FloatingButton, Item } from "react-floating-button";
+import downloadIcon from "./assets/DOWNLOAD.svg";
+import forwardIcon from "./assets/FORWARD.svg";
+ 
+<FloatingButton>
+  <Item
+    imgSrc={downloadIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+  <Item
+    imgSrc={forwardIcon}
+    onClick={() => {
+      console.log("callback function here");
+    }}
+  />
+</FloatingButton>;

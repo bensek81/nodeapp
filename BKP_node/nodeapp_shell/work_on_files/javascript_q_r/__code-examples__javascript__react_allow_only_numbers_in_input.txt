@@ -1,0 +1,2 @@
+__code-examples__javascript__react_allow_only_numbers_in_input__?
+class App extends React.Component{    constructor(){       super();       this.state = {value: ''};       this.onChange = this.onChange.bind(this)    }        onChange(e){       const re = /^[0-9\b]+$/;       if (e.target.value === '' || re.test(e.target.value)) {          this.setState({value: e.target.value})       }    }        render(){      return &lt;input value={this.state.value} onChange={this.onChange}/&gt;    } }  ReactDOM.render(&lt;App/&gt;,document.getElementById('app'))

@@ -1,0 +1,3 @@
+__code-examples__python__how_to_create_dynamic_variable_names_in_python__?
+for x in range(0, 9):     globals()['string%s' % x] = 'Hello' # string0 = 'Hello', string1 = 'Hello' ... string8 = 'Hello'
+for i in range(0, 9):     globals()[f&quot;my_variable{i}&quot;] = f&quot;Hello from variable number {i}!&quot;   print(my_variable3) # Hello from variable number 3!

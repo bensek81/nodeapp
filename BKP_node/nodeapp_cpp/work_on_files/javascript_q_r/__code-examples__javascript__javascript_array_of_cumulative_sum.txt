@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_array_of_cumulative_sum__?
+const accumulate = arr =&gt; arr.map((sum =&gt; value =&gt; sum += value)(0));  // Example accumulate([1, 2, 3, 4]);   // [1, 3, 6, 10] // 1             = 1 // 1 + 2         = 3 // 1 + 2 + 3     = 6 // 1 + 2 + 3 + 4 = 10

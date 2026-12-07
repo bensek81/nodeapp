@@ -1,0 +1,4 @@
+__code-examples__php__laravel_get_certain_columns__?
+Table::select('name','surname')-&gt;where('id', 1)-&gt;get();
+   $result = DB::Table('table_name')-&gt;select('column1','column2')-&gt;where('id',1)-&gt;get();  
+ModelName::all('column1', 'column2', 'column3');

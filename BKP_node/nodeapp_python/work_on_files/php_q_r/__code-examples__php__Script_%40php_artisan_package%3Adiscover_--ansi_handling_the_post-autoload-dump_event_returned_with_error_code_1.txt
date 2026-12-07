@@ -1,0 +1,4 @@
+__code-examples__php__Script_%40php_artisan_package%3Adiscover_--ansi_handling_the_post-autoload-dump_event_returned_with_error_code_1__?
+Run composer update
+&quot;extra&quot;: {     &quot;laravel&quot;: {         &quot;dont-discover&quot;: [             &quot;laravel/dusk&quot;         ]     } },  and also do composer update 
+updating in file  vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php $installed = json_decode($this-&gt;files-&gt;get($path), true); $packages = $installed['packages'] ?? $installed;

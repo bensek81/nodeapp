@@ -1,0 +1,2 @@
+__code-examples__sql__incompatible_sql_mode%3Donly_full_group_by__?
+mysql &gt; SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY','')); 

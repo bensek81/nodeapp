@@ -1,0 +1,2 @@
+__code-examples__python__python_3_text_file_leng__?
+f = open(&quot;filename&quot;, &quot;r&quot;) #Load file in any mode that's able to read, ie r, r+, w+ etc  #to get length len(f.readlines())  #To iterate over each line for line in f.readlines(): #file.readlines(), splits the file into a list, where each element is a seperate line   print(line)

@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_write_lowercase_in_sql__?
+select UPPER('converted to upper'); select LOWER('CONVERTED TO LOWER');
+SELECT UPPER(FIRST_NAME) , LOWER(LAST_NAME) FROM CUSTOMERS ;
+LOWER(string);

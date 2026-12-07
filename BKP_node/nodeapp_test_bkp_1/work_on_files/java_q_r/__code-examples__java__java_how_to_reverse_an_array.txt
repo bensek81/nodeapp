@@ -1,0 +1,5 @@
+__code-examples__java__java_how_to_reverse_an_array__?
+int length = array.length; 		for(int i=0;i&lt;length/2;i++) { 			int swap = array[i]; 			array[i] = array[length-i-1]; 			array[length-i-1] = swap; 		} or Collections.reverse(Arrays.asList(array)); 
+int length = array.length; 		for(int i=0;i&lt;length/2;i++) { 			int swap = array[i]; 			array[i] = array[length-i-1]; 			array[length-i-1] = swap; 		}
+public class ReverseArray {       public static void main(String[] args) {           //Initialize array           int [] arr = new int [] {1, 2, 3, 4, 5};           System.out.println(&quot;Original array: &quot;);           for (int i = 0; i &lt; arr.length; i++) {               System.out.print(arr[i] + &quot; &quot;);           }           System.out.println();           System.out.println(&quot;Array in reverse order: &quot;);           //Loop through the array in reverse order           for (int i = arr.length-1; i &gt;= 0; i--) {               System.out.print(arr[i] + &quot; &quot;);           }       }   } 
+// reverse array  for(int i=intArray.length-1;i&gt;=0;i--)          System.out.print(intArray[i] + &quot;  &quot;);

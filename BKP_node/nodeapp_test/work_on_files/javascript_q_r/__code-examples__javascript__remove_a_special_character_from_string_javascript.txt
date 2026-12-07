@@ -1,0 +1,4 @@
+__code-examples__javascript__remove_a_special_character_from_string_javascript__?
+var str = &quot;Hello^# World/&quot;; str.replace(/[^a-zA-Z ]/g, &quot;&quot;); // &quot;Hello World&quot;
+//You can do it specifying the characters you want to remove: string = string.replace(/[&amp;\/\\#,+()$~%.'&quot;:*?&lt;&gt;{}]/g, ''); //Alternatively, to change all characters except numbers and letters, try: string = string.replace(/[^a-zA-Z0-9]/g, '');
+const str = &quot;abc's test#s&quot;; console.log(str.replace(/[^a-zA-Z ]/g, &quot; &quot;));

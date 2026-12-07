@@ -1,0 +1,3 @@
+__code-examples__python__export_pandas_dataframe_as_excel__?
+df.to_excel(r'C:\Users\Ron\Desktop\File_Name.xlsx', index = False)  #if you omit the file path (must also omit 'r') and  #enter only file_name.xlsx, it will save to your default file location, # that is, where the file you're reading from is located.
+#Python, pandas #To export a pandas dataframe into Excel  df.to_excel(r'Path where you want to store the exported excel file\File Name.xlsx', index = False) 

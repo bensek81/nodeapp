@@ -1,0 +1,2 @@
+__code-examples__java__spigot_spawn_entity__?
+	World myWorld = Bukkit.getWorld(&quot;world&quot;); 	Location spawnLocation = new Location(myWorld, 0, 10, 0); 	Entity spawnedPig = myWorld.spawnEntity(spawnLocation, EntityType.PIG);	

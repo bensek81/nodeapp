@@ -1,0 +1,2 @@
+__code-examples__python__select_text_in_a_div_selenium_python__?
+    price = driver.find_element_by_xpath(&quot;//div[@class='price inlineBlock strong mediumText']&quot;)     price_content = price.get_attribute('innerHTML')     print price_content.strip()

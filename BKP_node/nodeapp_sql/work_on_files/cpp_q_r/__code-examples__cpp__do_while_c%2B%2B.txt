@@ -1,0 +1,7 @@
+__code-examples__cpp__do_while_c%2B%2B__?
+do {    // codes; } while (testExpression);
+while (test_expression) {    // statements     update_expression; }
+while (x != 0){ ... }
+do {    statement(s); } while(condition);
+//Executes a statement repeatedly, until the value of condition becomes false. //The test takes place before each iteration while(condition) {   statement }
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std; &nbsp; int main() &nbsp;{ &nbsp;&nbsp;&nbsp;cout&lt;&lt;&quot;Printing 2's multiples less than 20&quot;&lt;&lt;endl; &nbsp;&nbsp;&nbsp;int i=2; &nbsp;&nbsp;&nbsp;do &nbsp;&nbsp;&nbsp;{ &nbsp;&nbsp;&nbsp;cout&lt;&lt;&quot;i = &quot;&lt;&lt;i&lt;&lt;&quot;\t&quot;; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i += 2; &nbsp;&nbsp;&nbsp;}while(i&lt;=20); &nbsp;} 

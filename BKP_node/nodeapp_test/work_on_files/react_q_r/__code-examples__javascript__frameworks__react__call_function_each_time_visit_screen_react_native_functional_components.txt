@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__react__call_function_each_time_visit_screen_react_native_functional_components__?
+You have to add focus listener so when you go back, It will refresh the data like
+
+import * as React from 'react';
+import { View } from 'react-native';
+
+function AppScreen({ navigation }) {
+  React.useEffect(() => {
+    const unsubscribe = navigation.addListener('focus', () => {
+      // The screen is focused
+      // Call any action and update data
+    });
+
+    // Return the function to unsubscribe from the event so it gets removed on unmount
+    return unsubscribe;
+  }, [navigation]);
+
+  return <View />;
+}

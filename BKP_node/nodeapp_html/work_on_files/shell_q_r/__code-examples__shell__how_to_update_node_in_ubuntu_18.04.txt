@@ -1,0 +1,5 @@
+__code-examples__shell__how_to_update_node_in_ubuntu_18.04__?
+sudo npm cache clean -f sudo npm install -g n sudo n stable
+sudo npm cache clean -f sudo npm install -g n sudo n stable 
+# Using Ubuntu curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash - sudo apt-get install -y nodejs  # Using Debian, as root curl -sL https://deb.nodesource.com/setup_12.x | bash - apt-get install -y nodejs 
+# Using Ubuntu curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash - sudo apt-get install -y nodejs

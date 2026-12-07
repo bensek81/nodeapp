@@ -1,0 +1,7 @@
+__code-examples__php__php_random__?
+function generateRandomString($length = 25) {     $characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';     $charactersLength = strlen($characters);     $randomString = '';     for ($i = 0; $i &lt; $length; $i++) {         $randomString .= $characters[rand(0, $charactersLength - 1)];     }     return $randomString; } //usage  $myRandomString = generateRandomString(5);
+you can use rand() function for that in php. Example: Generate random numbers between 1 to 50 &lt;?php   echo rand(1,50); ?&gt;
+// $min and $max are optional rand($min,$max);
+function rand_str() {     $characters = '0123456789-=+{}[]:;@#~.?/&amp;gt;,&amp;lt;|\!&quot;&pound;$%^&amp;amp;*()abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';     $randomstr = '';     for ($i = 0; $i &lt; random_int(50, 100); $i++) {       $randomstr .= $characters[rand(0, strlen($characters) - 1)];     }     return $randomstr;   }
+echo random_int(0,50);
+mt_rand(1000, 9999)

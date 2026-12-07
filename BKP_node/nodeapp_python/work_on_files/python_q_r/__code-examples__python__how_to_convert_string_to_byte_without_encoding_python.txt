@@ -1,0 +1,3 @@
+__code-examples__python__how_to_convert_string_to_byte_without_encoding_python__?
+&gt;&gt;&gt; message = 'test 112 hello: what?!' &gt;&gt;&gt; message = message.encode('iso-8859-15') &gt;&gt;&gt; message  b'test 112 hello: what?!' 
+import struct  def rawbytes(s):     &quot;&quot;&quot;Convert a string to raw bytes without encoding&quot;&quot;&quot;     outlist = []     for cp in s:         num = ord(cp)         if num &lt; 255:             outlist.append(struct.pack('B', num))         elif num &lt; 65535:             outlist.append(struct.pack('&gt;H', num))         else:             b = (num &amp; 0xFF0000) &gt;&gt; 16             H = num &amp; 0xFFFF             outlist.append(struct.pack('&gt;bH', b, H))     return b''.join(outlist) 

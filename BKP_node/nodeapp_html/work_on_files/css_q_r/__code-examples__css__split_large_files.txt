@@ -1,0 +1,3 @@
+__code-examples__css__split_large_files__?
+split -b 53750k &lt;your-file&gt; cat xa* &gt; &lt;your-file&gt; 
+$ split -l 10 data.json

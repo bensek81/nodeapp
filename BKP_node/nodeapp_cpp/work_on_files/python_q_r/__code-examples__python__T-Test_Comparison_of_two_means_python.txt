@@ -1,0 +1,2 @@
+__code-examples__python__T-Test_Comparison_of_two_means_python__?
+from scipy import stats ttest = stats.ttest_ind(mean_a, mean_b, equal_var = False) p_value = ttest[1] print('p_value: {:0.3f}'.format(p_value))  # H0: mean_a - mean_b = 0 # HA:  mean_a - mean_b != 0 # For one tail t-test divide the p-value by 2 # For p-value &lt;= 0.05: Reject H0

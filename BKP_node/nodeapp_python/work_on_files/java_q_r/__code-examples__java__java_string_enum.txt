@@ -1,0 +1,4 @@
+__code-examples__java__java_string_enum__?
+package test;  /**  * @author The Elite Gentleman  *  */ public enum Strings {     STRING_ONE(&quot;ONE&quot;),     STRING_TWO(&quot;TWO&quot;)     ;      private final String text;      /**      * @param text      */     Strings(final String text) {         this.text = text;     }      /* (non-Javadoc)      * @see java.lang.Enum#toString()      */     @Override     public String toString() {         return text;     } }
+public static class Status {     public const string Awesome = &quot;Awesome&quot;;     public const string Cool = &quot;Cool&quot;; } //Not an enum but has a similar effect without needing to convert ints 
+public enum EXIT_CODE {     A(104), B(203);      private int numVal;      EXIT_CODE(int numVal) {         this.numVal = numVal;     }      public int getNumVal() {         return numVal;     } }

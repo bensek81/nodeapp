@@ -1,0 +1,2 @@
+__code-examples__cpp__insertion_overloading_in_c%2B%2B__?
+//&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;insertion operator overloading&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt; Amir Ammar std::ostream&amp; operator&lt;&lt;(std::ostream&amp; out, const Bigint&amp; i){   for(auto b = i.m_digits.begin(); b != i.m_digits.end(); ++b){     out&lt;&lt;(*b);   }   return (out); } 

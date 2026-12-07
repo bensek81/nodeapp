@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_copy_table1_to_table2__?
+INSERT INTO TARGET_TABLE (`col1_`,`col2_`) SELECT `col1`,`col2` FROM SOURCE_TABLE WHERE `foo`=1 

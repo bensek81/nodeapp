@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__how_to_change_checkbox_state_in_jquery__?
+//jQuery listen for checkbox change
+$("#myCheckBoxID").change(function() {
+    if(this.checked) {
+        //I am checked
+    }else{
+        //I'm not checked
+    }
+});__code-examples__javascript__frameworks__jquery__how_to_change_checkbox_state_in_jquery__?
+ $('[name="SelectedGroup"]').prop('checked', true);__code-examples__javascript__frameworks__jquery__how_to_change_checkbox_state_in_jquery__?
+$(".myCheckBox").selected(true);

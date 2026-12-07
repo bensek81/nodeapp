@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_input_multiple_lines_of_a_file_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;fstream&gt; #include &lt;sstream&gt; #include &lt;string&gt;  using namespace std;  int main() {          ifstream in(&quot;file.txt&quot;);     stringstream sstr;     while(in &gt;&gt; sstr.rdbuf());     cout &lt;&lt; sstr.str() &lt;&lt; endl;        return 0; } 

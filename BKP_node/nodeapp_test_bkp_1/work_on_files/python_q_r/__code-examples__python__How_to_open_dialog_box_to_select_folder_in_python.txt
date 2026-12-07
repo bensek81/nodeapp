@@ -1,0 +1,2 @@
+__code-examples__python__How_to_open_dialog_box_to_select_folder_in_python__?
+&gt;&gt;&gt; from tkinter import Tk, filedialog &gt;&gt;&gt; &gt;&gt;&gt; root = Tk() # pointing root to Tk() to use it as Tk() in program. &gt;&gt;&gt; root.withdraw() # Hides small tkinter window. '' &gt;&gt;&gt; root.attributes('-topmost', True) # Opened windows will be active. above all windows despite of selection. '' &gt;&gt;&gt; open_file = filedialog.askdirectory() # Returns opened path as str &gt;&gt;&gt; print(open_file)  C:/Users/User/Music &gt;&gt;&gt; 

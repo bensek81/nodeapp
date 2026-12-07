@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_get_all_folders_in_directory__?
+const getAllFromDir = source =>
+      fs.readdirSync(source).map(name => path.join(source, name));
+      console.log(getDirectories("C:/"));const { readdirSync } = require('fs')
+
+const getDirectories = source =>
+  readdirSync(source, { withFileTypes: true })
+    .filter(dirent => dirent.isDirectory())
+    .map(dirent => dirent.name)

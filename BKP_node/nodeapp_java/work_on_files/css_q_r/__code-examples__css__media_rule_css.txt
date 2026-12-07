@@ -1,0 +1,7 @@
+__code-examples__css__media_rule_css__?
+@media only screen and (max-width: 1200px){     /*Tablets [601px -&gt; 1200px]*/ } @media only screen and (max-width: 600px){ 	/*Big smartphones [426px -&gt; 600px]*/ } @media only screen and (max-width: 425px){ 	/*Small smartphones [325px -&gt; 425px]*/ }
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+/* BOOSTRAP MEDIA BREAKPOINTS */ /* Small devices (landscape phones, 576px and up) */ @media (min-width: 576px) {     .selector {   	background-color:#f00;   } } /* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */ @media (min-width: 768px) {} /* Large devices (desktops, 992px and up) */ @media (min-width: 992px) {} /* Extra large devices (large desktops, 1200px and up) */ @media (min-width: 1200px) {}
+@media only screen and (min-width: 1000px) {   /* place here CSS for when the screen is more than 1000px wide */   .card {     width: 50%;   } }
+@media (max-width: 991px){     .mobile{         display: block;     } }
+/* When the width is between 600px and 900px OR above 1100px */ @media screen and (min-width: 600px) and (max-width: 900px), (min-width: 1100px) {   div.example {...} }

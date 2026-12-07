@@ -1,0 +1,4 @@
+__code-examples__javascript__website_link_regex_stackoverflow__?
+var regex = new RegExp(&quot;^(https:\\/\\/www\\.){1}([0-9A-Za-z-\\.@:%_+~#=]+)+((\\.[a-zA-Z]{2,3})+)(/(.)*)?(\\?(.)*)?&quot;;);  if(regex.test(&quot;http://google.com&quot;)){   alert(&quot;Successful match&quot;); }else{   alert(&quot;No match&quot;); } 
+var regex = new RegExp(&quot;^(http[s]?:\\/\\/(www\\.)?|ftp:\\/\\/(www\\.)?|www\\.){1}([0-9A-Za-z-\\.@:%_\+~#=]+)+((\\.[a-zA-Z]{2,3})+)(/(.)*)?(\\?(.)*)?&quot;);  if(regex.test(&quot;http://google.com&quot;)){   alert(&quot;Successful match&quot;); }else{   alert(&quot;No match&quot;); } 
+https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_\+.~#?&amp;//=]*) 

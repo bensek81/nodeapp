@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_remove_css_style__?
+$('#tag-id').removeAttr('style');
+__code-examples__javascript__frameworks__jquery__jquery_remove_css_style__?
+//removing css with jQuery. i.e: set to default 
+$( "#myElementID" ).css("background-color", "");//just blank it out__code-examples__javascript__frameworks__jquery__jquery_remove_css_style__?
+$("#id").css({ 'background-color' : '', 'opacity' : '' });
+$(".class").css({ 'background-color' : '', 'opacity' : '' });
+//You can remove css by the above.__code-examples__javascript__frameworks__jquery__jquery_remove_css_style__?
+$("#id .class").css({ 'background-color' : '' });
+
+/* 
+   As mentioned in the jquery documentation:
+   Setting the value of a style property to an empty string  
+   removes that property from an element 
+   if it has already been directly applied
+   e.g. $('#mydiv').css('color', '')
+*/

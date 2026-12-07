@@ -1,0 +1,2 @@
+__code-examples__java__test_thrown_expected_with_jupiter_spring_boot__?
+@Test public void whenExceptionThrown_thenAssertionSucceeds() {     Exception exception = assertThrows(NumberFormatException.class, () -&gt; {         Integer.parseInt(&quot;1a&quot;);     });      String expectedMessage = &quot;For input string&quot;;     String actualMessage = exception.getMessage();      assertTrue(actualMessage.contains(expectedMessage)); }

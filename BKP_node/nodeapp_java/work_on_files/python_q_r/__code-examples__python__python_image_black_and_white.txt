@@ -1,0 +1,2 @@
+__code-examples__python__python_image_black_and_white__?
+from PIL import Image img = Image.open(&quot;image.jpg&quot;) img.convert(&quot;1&quot;).save(&quot;result.jpg&quot;)

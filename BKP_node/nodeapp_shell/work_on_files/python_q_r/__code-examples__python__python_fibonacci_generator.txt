@@ -1,0 +1,4 @@
+__code-examples__python__python_fibonacci_generator__?
+def fib(num):     a = 0     b = 1     for i in range(num):         yield a         temp = a         a = b         b = temp + b   for x in fib(100):     print(x)   def fib2(num): # Creates fib numbers in a list     a = 0     b = 1     result = []     for i in range(num):         result.append(a)         temp = a         a = b         b = temp + b     return result   print(fib2(100)) 
+def fib(num):     a = 0     b = 1     for i in range(num):         yield a         a, b = b, a + b # Adds values together then swaps them  for x in fib(100):     print(x)
+number1 = 0 print('1:', number1) number2 = 1 for count in range(2, 101):   print(count, ':', number1 + number2)   number1 += number2   number2 = number1 - number2

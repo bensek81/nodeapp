@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_appendchild_image_node__?
+    let img = document.createElement(&quot;img&quot;);     img.src = source.getAttribute('data-image');     document.getElementByID(&quot;target&quot;).appendChild(img);

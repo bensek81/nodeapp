@@ -1,0 +1,7 @@
+__code-examples__javascript__Javascript_key_exists__?
+var person={&quot;name&quot;:&quot;Billy&quot;,&quot;age&quot;:20}  person.hasOwnProperty(&quot;name&quot;); // true  person.hasOwnProperty(&quot;sex&quot;); // false
+if (obj.hasOwnProperty(&quot;key1&quot;)) {   ... }
+&quot;key&quot; in obj // true, regardless of the actual value  If you want to check if a key doesn't exist, remember to use parenthesis: !(&quot;key&quot; in obj) // true if &quot;key&quot; doesn't exist in object !&quot;key&quot; in obj   // ERROR!  Equivalent to &quot;false in obj&quot;  Or, if you want to particularly test for properties of the object instance (and not inherited properties), use hasOwnProperty: obj.hasOwnProperty(&quot;key&quot;) // true
+&quot;key&quot; in obj // true, regardless of the actual value
+!(&quot;key&quot; in obj) // true if &quot;key&quot; doesn't exist in object !&quot;key&quot; in obj   // ERROR!  Equivalent to &quot;false in obj&quot; 
+var obj = { key: undefined }; obj[&quot;key&quot;] !== undefined // false, but the key exists!

@@ -1,0 +1,3 @@
+__code-examples__shell__ffmpeg_convert_mov_to_mp4__?
+ffmpeg -i my-video.mov -vcodec h264 -acodec mp2 my-video.mp4
+ffmpeg -i &quot;file.mkv&quot; -codec copy -strict -2 &quot;file.mp4&quot;

@@ -1,0 +1,4 @@
+__code-examples__shell__extract_tar.gz_ubuntu_terminal__?
+tar -xvf yourfile.tar.gz
+gzip -d file.gz
+cd ~/Downloads/archive.tar.gz #first navigate to file location tar -xzvf archive.tar.gz -C /path/to/new/directory/  #-C flag will change the extraction to a new directory. #remove -C if you want to extract it to current location.

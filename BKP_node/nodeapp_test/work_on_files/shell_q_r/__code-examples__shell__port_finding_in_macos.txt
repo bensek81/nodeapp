@@ -1,0 +1,2 @@
+__code-examples__shell__port_finding_in_macos__?
+$ lsof -nP -iTCP -sTCP:LISTEN | grep 8000

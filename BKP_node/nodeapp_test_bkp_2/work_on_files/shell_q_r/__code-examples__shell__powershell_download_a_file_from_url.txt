@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_download_a_file_from_url__?
+$Link = &quot;https://www.7-zip.org/a/7z1900-x64.msi&quot; $WebClient = New-Object System.Net.WebClient $WebClient.DownloadFile(&quot;$Link&quot;,&quot;$env:USERPROFILE\Downloads\7zip1900.msi&quot;);

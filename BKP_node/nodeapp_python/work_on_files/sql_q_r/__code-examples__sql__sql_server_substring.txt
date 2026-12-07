@@ -1,0 +1,7 @@
+__code-examples__sql__sql_server_substring__?
+SELECT SUBSTRING('SQL Tutorial', 1, 3) AS ExtractString;
+-- substr(string, start, [, length ]) SELECT substr('Hello World', 1, 3) ;      -- Hel SELECT substr('Hello World', 4, 5) ;      -- lo Wo SELECT substr('Hello World', 4);          -- lo World SELECT substr('Hello World', -3);         -- rld
+SUBSTRING(string, start, length)
+SELECT  &nbsp;&nbsp;&nbsp;&nbsp;SUBSTRING('SQLTutorial.org', &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;POSITION('.' IN 'SQLTutorial.org'));
+SELECT SUBSTR(first_name, 0 , 3) From employees;
+SELECT SUBSTRING('SQL Tutorial', 4, (LENGTH('SQL Tutorial'))                   AS LastCharactersString; //Result -&gt; Tutorial

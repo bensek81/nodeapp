@@ -1,0 +1,3 @@
+__code-examples__cpp__inline_in_class_in_C%2B%2B__?
+#include &lt;iostream&gt;   using namespace std;  inline int Max(int x, int y) {    return (x &gt; y)? x : y; }  // Main function for the program int main() {    cout &lt;&lt; &quot;Max (20,10): &quot; &lt;&lt; Max(20,10) &lt;&lt; endl;    cout &lt;&lt; &quot;Max (0,200): &quot; &lt;&lt; Max(0,200) &lt;&lt; endl;    cout &lt;&lt; &quot;Max (100,1010): &quot; &lt;&lt; Max(100,1010) &lt;&lt; endl;        return 0; }
+Inline Member Functions (C++) A member function that is both declared and defined in the class member list is called an inline member function. Member functions containing a few lines of code are usually declared inline. 

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_logger__?
+use Illuminate\Support\Facades\Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+use Illuminate\Support\Facades\Log;  Log::info(json_encode($user);
+use Log;  Log::emergency($message); Log::alert($message); Log::critical($message); Log::error($message); Log::warning($message); Log::notice($message); Log::info($message); Log::debug($message);
+use Monolog\Logger;  $orderLog = new Logger('order'); $orderLog-&gt;pushHandler(new StreamHandler(storage_path('logs/mylogs.log')), Logger::INFO); $orderLog-&gt;info(&quot;Order id: ${orderId}&quot;);
+Log::info(print_r($user, true));
+composer require spatie/laravel-activitylog 

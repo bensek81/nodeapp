@@ -1,0 +1,4 @@
+__code-examples__php__how_to_check_the_day_of_any_date_in_php__?
+$timestamp = strtotime('2009-10-22');  $day = date('D', $timestamp); var_dump($day);
+// how to check the day of any date in php?  //Our YYYY-MM-DD date string. $date = $request-&gt;start_date;  //Convert the date string into a unix timestamp. $unixTimestamp = strtotime($date);  //Get the day of the week using PHP's date function. $dayOfWeek = date(&quot;l&quot;, $unixTimestamp);  //Print out the day that our date fell on. $day = $date . ' fell on a ' . $dayOfWeek;
+// function cal_days_in_month(calendar,month,year); //e.g. $d=cal_days_in_month(CAL_GREGORIAN,10,2005); echo &quot;There was $d days in October 2005&quot;;

@@ -1,0 +1,3 @@
+__code-examples__css__css_select_all_elements_except_last_css__?
+To give a border to all 'div's except the last one: div:not(:nth-last-of-type(1)) { 	border-bottom:2px solid #f1f1f1; }  syntax:  &lt;html tag name&gt;:not(:nth-last-of-type(n)) {-----} 
+:not(:last-child) { /* styles */ } 

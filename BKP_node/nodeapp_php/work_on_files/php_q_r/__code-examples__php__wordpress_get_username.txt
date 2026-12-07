@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_get_username__?
+$current_user = wp_get_current_user(); echo($current_user-&gt;user_login);

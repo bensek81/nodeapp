@@ -1,0 +1,5 @@
+__code-examples__python__pillow_python_crop__?
+im = Image.open('image.jpg')  im = im.crop((left, top, width, height))  #       ├─input image width─┤ #   ┬   ┌───────────────────┐ ┬   ┬    #   │   │                   │top  │    # input │       ┌───────┐   │ ┴ height # image │       │       │   │     │    # height│       └───────┘   │     ┴    #   │   │                   │   #   ┴   └───────────────────┘    #       ├─left─┤ #       ├─────width─────┤
+im = Image.open('image.jpg')  im = im.crop((left, top, right, bottom))  # coordinates of the crop
+im = Image.open('0.png').convert('L') im = im.crop((1, 1, 98, 33)) im.save('_0.png')
+import cv2 img = cv2.imread(&quot;lenna.png&quot;) crop_img = img[y:y+h, x:x+w] cv2.imshow(&quot;cropped&quot;, crop_img) cv2.waitKey(0)

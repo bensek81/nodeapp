@@ -1,0 +1,70 @@
+__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+### ISNTALATION
+
+npm install @react-navigation/native --save
+yarn add @react-navigation/native
+
+### core dependencies
+
+expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
+
+### stack navigation
+yarn add @react-navigation/stack__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+import { useNavigation } from '@react-navigation/native';
+
+const navigation = useNavigation();
+navigation.navigate('WallScreen')__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+// USAGE
+
+// In App.js in a new project
+
+import * as React from 'react';
+import { View, Text } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
+
+function HomeScreen() {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Home Screen</Text>
+    </View>
+  );
+}
+
+const Stack = createStackNavigator();
+
+function App() {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen name="Home" component={HomeScreen} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+export default App;__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+import * as React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
+
+const Stack = createStackNavigator();
+
+const MyStack = () => {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen
+          name="Home"
+          component={HomeScreen}
+          options={{ title: 'Welcome' }}
+        />
+        <Stack.Screen name="Profile" component={ProfileScreen} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+};
+__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+npm install @react-navigation/native @react-navigation/stack
+__code-examples__javascript__frameworks__react__navigation_in_react_native__?
+npm install react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view

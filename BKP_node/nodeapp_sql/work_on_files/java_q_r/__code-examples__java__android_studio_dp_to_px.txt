@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_dp_to_px__?
+// Converts 14 dip into its equivalent px float dip = 14f; Resources r = getResources(); float px = TypedValue.applyDimension(     TypedValue.COMPLEX_UNIT_DIP,     dip,     r.getDisplayMetrics() ); 

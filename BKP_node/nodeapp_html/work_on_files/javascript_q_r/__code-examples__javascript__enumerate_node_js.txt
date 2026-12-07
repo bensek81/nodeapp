@@ -1,0 +1,2 @@
+__code-examples__javascript__enumerate_node_js__?
+const foobar = ['A', 'B', 'C'];  for (const [index, element] of foobar.entries()) {   console.log(index, element); }

@@ -1,0 +1,8 @@
+1880
+
+Tue Oct 12 2021 10:56:46 GMT+0100 (GMT+01:00)
+
+ multi row functions in sql
+
+--- GROUP FUNCTION | MULTI ROW FUNCTION | AGGREGATE FUNCTION  --- COUNT , MAX , MIN , SUM , AVG
+

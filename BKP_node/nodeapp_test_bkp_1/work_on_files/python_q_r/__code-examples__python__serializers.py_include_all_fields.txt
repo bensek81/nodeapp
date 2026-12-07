@@ -1,0 +1,2 @@
+__code-examples__python__serializers.py_include_all_fields__?
+# Include all fields in the Order model in the Serializer class OrderSerializer(serializers.ModelSerializer):     class Meta:         model = Order         fields = '__all__' 

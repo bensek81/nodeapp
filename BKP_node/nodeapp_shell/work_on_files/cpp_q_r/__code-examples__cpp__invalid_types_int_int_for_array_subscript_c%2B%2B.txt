@@ -1,0 +1,2 @@
+__code-examples__cpp__invalid_types_int_int_for_array_subscript_c%2B%2B__?
+template&lt;int numberOfRows, int numberOfColumns&gt; void printArray(int (&amp;theArray)[numberOfRows][numberOfColumns]) {     for(int x = 0; x &lt; numberOfRows; x++){         for(int y = 0; y &lt; numberOfColumns; y++){             cout &lt;&lt; theArray[x][y] &lt;&lt; &quot; &quot;;         }         cout &lt;&lt; endl;     } }

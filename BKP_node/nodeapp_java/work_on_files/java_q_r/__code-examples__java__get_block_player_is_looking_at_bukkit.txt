@@ -1,0 +1,2 @@
+__code-examples__java__get_block_player_is_looking_at_bukkit__?
+Player player = (Player) sender; Block block = player.getTargetBlock(null, 100); Location bl = block.getLocation();

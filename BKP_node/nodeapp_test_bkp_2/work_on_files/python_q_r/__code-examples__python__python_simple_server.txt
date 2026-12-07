@@ -1,0 +1,7 @@
+__code-examples__python__python_simple_server__?
+python3 -m http.server 8000
+# If Python version is 3.X python3 -m http.server  # If Python version is 2.X python -m SimpleHTTPServer
+python3 -m http.server port
+python -m http.server 8000 --bind 127.0.0.1 
+python -m SimpleHTTPServer port
+On Ubuntu go to Commands and hit these two commands-&gt; cd folderName python3 -m http.server 8080

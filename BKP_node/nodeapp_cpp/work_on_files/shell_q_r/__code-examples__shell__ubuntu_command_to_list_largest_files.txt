@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_command_to_list_largest_files__?
+du -a /dir/ | sort -n -r | head -n 20 # where /dir/ is the directory name

@@ -1,0 +1,5 @@
+__code-examples__php__add_column_in_laravel_migration_cmnd__?
+php artisan make:migration add_paid_to_users_table --table=users    public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }  public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }  php artisan migrate
+php artisan make:migration add_paid_to_users_table --table=users 
+Schema::table('users', function (Blueprint $table) { 	$table-&gt;dateTime('verify_date')-&gt;nullable()-&gt;after(&quot;password_updated_at&quot;); });
+migration add column to existing table in laravel 6 

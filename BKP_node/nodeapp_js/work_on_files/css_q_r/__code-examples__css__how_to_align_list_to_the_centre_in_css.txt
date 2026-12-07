@@ -1,0 +1,5 @@
+__code-examples__css__how_to_align_list_to_the_centre_in_css__?
+dropdwon-menu { 	left: 50%; 	transform: translateX(-50%); }
+/* Either center the list directly or center the parent element */  ul {  text-align: center; }  /* OR */  div .list {  text-align: center; } 
+&lt;ul class=&quot;text-center&quot; style=&quot;list-style-position: inside&quot;&gt;     &lt;li&gt;Born&lt;/li&gt; &lt;/ul&gt; 
+&lt;div id=&quot;menu-centered&quot;&gt;      &lt;ul&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My first item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My second item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My third item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My fourth item&lt;/a&gt;&lt;/li&gt;           &lt;li&gt;&lt;a href=&quot;&quot;&gt;My fifth item&lt;/a&gt;&lt;/li&gt;      &lt;/ul&gt; &lt;/div&gt;

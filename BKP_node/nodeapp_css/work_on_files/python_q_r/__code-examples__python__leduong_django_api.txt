@@ -1,0 +1,2 @@
+__code-examples__python__leduong_django_api__?
+from time import time  from django.http import JsonResponse   def api_params(request):     ts = time()     if request.method == &quot;GET&quot;:         try:             params = request.GET.dict()             results = JsonResponse({&quot;params&quot;: list(params)})          except Exception as e:             results = JsonResponse({&quot;errors&quot;: list(e)})     print('Took: ', time() - ts, 's')     return results 

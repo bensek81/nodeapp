@@ -1,0 +1,4 @@
+__code-examples__cpp__delete_an_array_c%2B%2B__?
+// Delete pointer int* ptr1 = new int; delete ptr1;  // Delete array int* array = new int[10]; delete[] array;  
+delete myarray[elemen];
+// operator delete[] example // an advanced example : #include &lt;iostream&gt;   using namespace std;  struct MyClass {   MyClass() {cout &lt;&lt;&quot;MyClass constructed\n&quot;;}   ~MyClass() {cout &lt;&lt;&quot;MyClass destroyed\n&quot;;} };  int main () {   MyClass * pt;    pt = new MyClass[3];   delete[] pt;    return 0; } //simple exmaple : int main () {   int * pt;    pt = new int [3];   delete[] pt;    return 0; }

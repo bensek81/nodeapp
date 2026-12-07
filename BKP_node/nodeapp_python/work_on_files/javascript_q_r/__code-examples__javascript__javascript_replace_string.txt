@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_replace_string__?
+var str = &quot;JavaScript replace method test&quot;; var res = str.replace(&quot;test&quot;, &quot;success&quot;);   //res = Javscript replace method success
+var res = str.replace(&quot;find&quot;, &quot;replace&quot;);
+function replaceAll(str, find, replace) {      var escapedFind=find.replace(/([.*+?^=!:${}()|\[\]\/\\])/g, &quot;\\$1&quot;);      return str.replace(new RegExp(escapedFind, 'g'), replace);  }  //usage example  var sentence=&quot;How many shots did Bill take last night? That Bill is so crazy!&quot;;  var blameSusan=replaceAll(sentence,&quot;Bill&quot;,&quot;Susan&quot;); 
+let string = 'soandso, my name is soandso';  let replaced = string.replace(/soandso/gi, 'Dylan');  console.log(replaced); //Dylan, my name is Dylan
+let re = /apples/gi;  let str = &quot;Apples are round, and apples are juicy.&quot;; let newstr = str.replace(re, &quot;oranges&quot;);  console.log(newstr)  output:  &quot;oranges are round, and oranges are juicy.&quot;
+str.replace(/abc/g, '');

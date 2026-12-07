@@ -1,0 +1,2 @@
+__code-examples__cpp__stringstream_stream_number_to_string__?
+#include &lt;sstream&gt;  std::string number_to_string(int num) {     std::stringstream stream;      stream &lt;&lt; num;     return stream.str(); }

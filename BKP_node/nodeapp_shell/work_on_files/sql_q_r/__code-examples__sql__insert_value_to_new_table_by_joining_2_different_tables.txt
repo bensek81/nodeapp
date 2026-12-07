@@ -1,0 +1,2 @@
+__code-examples__sql__insert_value_to_new_table_by_joining_2_different_tables__?
+INSERT INTO table ( col1 , col2, col3, col4) SELECT p.col1, p.col2, c.col3, c.col4 FROM table1 p INNER JOIN table2 c ON c.Id = p.Id 

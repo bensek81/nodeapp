@@ -1,0 +1,4 @@
+__code-examples__cpp__remove_space_in_string_c%2B%2B__?
+#include &lt;algorithm&gt;  int main() {     std::string str = &quot;H e l l o&quot;;     str.erase(remove(str.begin(), str.end(), ' '), str.end());     std::cout &lt;&lt; str; // Output Hello          return 0; }
+static std::string removeSpaces(std::string str) { 	str.erase(remove(str.begin(), str.end(), ' '), str.end()); 	return str; }
+string removeSpaces(string str) {     stringstream s(str);     string temp;     str = &quot;&quot;;     while (getline(s, temp, ' ')) {         str = str + temp;     }     return str; } //Input: Ha Noi Viet Nam //Output: HaNoiVietNam

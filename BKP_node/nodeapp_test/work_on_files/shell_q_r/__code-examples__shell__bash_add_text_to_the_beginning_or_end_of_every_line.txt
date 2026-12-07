@@ -1,0 +1,2 @@
+__code-examples__shell__bash_add_text_to_the_beginning_or_end_of_every_line__?
+# Basic syntax: awk '{print &quot;PREFIX&quot;$0}' input_file # Prepend &quot;PREFIX&quot; to every row in the input_file awk '{print $0&quot;SUFFIX&quot;}' input_file # Append &quot;SUFFIX&quot; to every row in the input_file awk '{print &quot;PREFIX&quot;$0&quot;SUFFIX&quot;}' # Prepend &quot;PREFIX&quot; and append &quot;SUFFIX&quot; to every row in the input_file

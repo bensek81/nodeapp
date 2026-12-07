@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__create_unique_transaction_ids_nodejs__?
+const crypto = require("crypto");
+
+const id = crypto.randomBytes(16).toString("hex");
+
+console.log(id); // => f9b327e70bbcf42494ccb28b2d98e00e

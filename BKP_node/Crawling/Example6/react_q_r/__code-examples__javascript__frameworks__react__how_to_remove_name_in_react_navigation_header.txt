@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__how_to_remove_name_in_react_navigation_header__?
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false
+  }}
+>
+  <Stack.Screen name="route-name" component={ScreenComponent} />
+</Stack.Navigator>

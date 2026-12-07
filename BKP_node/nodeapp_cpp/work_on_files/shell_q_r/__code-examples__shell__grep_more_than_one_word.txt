@@ -1,0 +1,3 @@
+__code-examples__shell__grep_more_than_one_word__?
+Just use one of following forms with grep or egrep commands :) grep &quot;PATTERN1\|PATTERN2&quot; FILE grep -E &quot;PATTERN1|PATTERN2&quot; FILE grep -e PATTERN1 -e PATTERN2 FILE egrep &quot;PATTERN1|PATTERN2&quot; FILE
+# Basic syntax: grep 'word1\|word2\|word3' /path/to/file # This prints all lines that match word1, word2, OR, word3

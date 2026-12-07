@@ -1,0 +1,2 @@
+__code-examples__java__isinstance_java__?
+public class MyClass{ 	//... }  Object m=new MyClass(); Object o=new Object(); boolean mInstanceOf=m instanceof MyClass;//true boolean oInstanceOf=o instanceof MyClass;//false boolean misInstance=MyClass.class.isInstance(m);//true boolean oisInstance=MyClass.class.isInstance(o);//false

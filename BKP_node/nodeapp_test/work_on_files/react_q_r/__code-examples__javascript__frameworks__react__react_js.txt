@@ -1,0 +1,55 @@
+__code-examples__javascript__frameworks__react__react_js__?
+let count = Object.keys(myobj).length__code-examples__javascript__frameworks__react__react_js__?
+This is a formatted version of Komadori's answer 
+(https://tinyurl.com/Komadori)
+React is a JavaScript library for building user interfaces. 
+It is maintained by Facebook and a community of 
+individual developers and companies. 
+React can be used as a base in the development of single-page 
+or mobile applications.
+__code-examples__javascript__frameworks__react__react_js__?
+//npm
+npx create-react-app my-app
+
+//yarn
+yarn create react-app my-react-app__code-examples__javascript__frameworks__react__react_js__?
+class ShoppingList extends React.Component {
+  render() {
+    return (
+      <div className="shopping-list">
+        <h1>Shopping List for {this.props.name}</h1>
+        <ul>
+          <li>Instagram</li>
+          <li>WhatsApp</li>
+          <li>Oculus</li>
+        </ul>
+      </div>
+    );
+  }
+}
+
+// Example usage: <ShoppingList name="Mark" />__code-examples__javascript__frameworks__react__react_js__?
+function Cart() {
+    const monsteraPrice = 8
+    const [cart, updateCart] = useState(0)
+    const [isOpen, setIsOpen] = useState(false)
+ 
+    return isOpen ? (
+        <div className='lmj-cart'>
+            <button onClick={() => setIsOpen(false)}>Fermer</button>
+            <h2>Panier</h2>
+            <div>
+                Monstera : {monsteraPrice}€
+                <button onClick={() => updateCart(cart + 1)}>
+                    Ajouter
+                </button>
+            </div>
+            <h3>Total : {monsteraPrice * cart}€</h3>
+        </div>
+    ) : (
+        <button onClick={() => setIsOpen(true)}>Ouvrir le Panier</button>
+    )
+}
+__code-examples__javascript__frameworks__react__react_js__?
+// use npm package manager
+npx create-react-app my-app --use-npm

@@ -1,0 +1,2 @@
+__code-examples__javascript__discord_bot_javascript_remove_user_data_in_array__?
+case 'remove' :     var remove = function(removeID){         var index = array.indexOf(removeID);         if (index&gt;-1) {             array.splice(index, 1);         }     }     remove(args[1]);     break; //this code removes a specific value the user entered in an array i.e. !remove (the value here)

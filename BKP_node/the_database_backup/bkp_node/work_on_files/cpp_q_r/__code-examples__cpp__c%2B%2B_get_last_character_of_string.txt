@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_last_character_of_string__?
+// Example YourStr.substr(YourStr.length() - 1)  // Syntax std::string YourStr = &quot;abcdef&quot;; std::cout &lt;&lt; YourStr.substr(YourStr.length() - 1) &lt;&lt; &quot;\n&quot;; // OUTPUT: f
+auto find_char = 'a' size_t last_occurence_index = str.find_last_of(find_char);
+String[strlen(String) - 1]; 

@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_disable_all_input_form__?
+//In older versions you could use attr.  //As of jQuery 1.6 you should use prop instead: $(&quot;#target :input&quot;).prop(&quot;disabled&quot;, true);  //To disable all form elements inside 'target'. See :input: //Matches all input, textarea, select and button elements.  //If you only want the &lt;input&gt; elements: $(&quot;#target input&quot;).prop(&quot;disabled&quot;, true);
+// Disable #x $( &quot;#x&quot; ).prop( &quot;disabled&quot;, true );   // Enable #x $( &quot;#x&quot; ).prop( &quot;disabled&quot;, false );
+$(&quot;#myForm :input&quot;).prop(&quot;disabled&quot;, true);

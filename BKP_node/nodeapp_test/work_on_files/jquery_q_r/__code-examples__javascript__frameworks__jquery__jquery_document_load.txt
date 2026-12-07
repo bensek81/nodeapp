@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__jquery_document_load__?
+// jQuery document ready
+$(document).ready(function() {
+    
+});__code-examples__javascript__frameworks__jquery__jquery_document_load__?
+$(document).ready(function () {
+  // Function code here.
+});__code-examples__javascript__frameworks__jquery__jquery_document_load__?
+$(document).ready(function() {
+  // code here
+});__code-examples__javascript__frameworks__jquery__jquery_document_load__?
+$(function(){
+  // equal to $( document ).ready(function() {
+});
+  __code-examples__javascript__frameworks__jquery__jquery_document_load__?
+$( window ).load(function() {
+  // Run code
+});
+__code-examples__javascript__frameworks__jquery__jquery_document_load__?
+jQuery offers several ways to attach a function that will run when the DOM is ready. All of the following syntaxes are equivalent:
+
+$( handler )
+$( document ).ready( handler )
+$( "document" ).ready( handler )
+$( "img" ).ready( handler )
+$().ready( handler )

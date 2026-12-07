@@ -1,0 +1,6 @@
+__code-examples__java__java_string_lowercase__?
+string.toLowerCase();  
+Character.toLowerCase(char ch) 
+&quot;Hello World&quot;.toLowerCase()
+/* to find the lowercase or uppercase of a string,  * we just .toLowerCase() or .toUpperCase() */  public class CaseDemonstration {   public static void main(String[] args) {         	String testString = &quot;THIS IS AN EXAMPLE OF A STRING&quot;;     String testStringLower = testString.toLowerCase(); // make a string lowercase     System.out.println(testStringLower); // &quot;this is an example of a string&quot;     String testStringUpper = testStringLower.toUpperCase(); // make it upper again     System.out.println(testStringUpper); // &quot;THIS IS AN EXAMPLE OF A STRING&quot;        } }
+String s1 = &quot;JAVATPOINT HELLO stRIng&quot;;   String s1lower = s1.toLowerCase(); // s1lower = &quot;javatpoint hello string&quot; 

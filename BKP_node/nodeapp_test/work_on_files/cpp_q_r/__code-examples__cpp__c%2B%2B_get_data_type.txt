@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_data_type__?
+#include &lt;typeinfo&gt; ... cout &lt;&lt; typeid(variable).name() &lt;&lt; endl;
+#include &lt;typeinfo&gt; ... cout &lt;&lt; typeid(variable).name() &lt;&lt; endl; 
+// Example std::cout &lt;&lt; &quot;Data-type = &quot; &lt;&lt; typeid(YourVariable).name() &lt;&lt; &quot;\n&quot;;    // Syntax typeid(YourVariable).name()

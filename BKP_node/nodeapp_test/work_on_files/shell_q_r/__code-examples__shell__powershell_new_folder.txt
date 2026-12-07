@@ -1,0 +1,5 @@
+__code-examples__shell__powershell_new_folder__?
+New-Item -ItemType directory -Path C:\Scripts\newDir
+md &lt;directory name&gt;
+mkdir &lt;directory name&gt;
+New-Item &quot;C:\file.txt&quot; -ItemType File -Force

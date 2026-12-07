@@ -1,0 +1,4 @@
+__code-examples__css__style_highlight_css__?
+/*Term: css text highlight*/  /*This uses the element ::selection, which is as far as i know only supported by Google Chrome so far. This is not a problem though, since other browsers will simply keep the regular highliting styles.*/  /*Example*/ ::selection {   background-color: #000; /*Highlight Color*/   color: #fff; /*Text Color*/ }
+.highlight {     box-shadow: 0 0 0 100000px rgba(0, 0, 0, .8); }
+/* Now supported by all major browsers */  ::selection {   background-color: #000 /* Selection highight color */   color: #FFF /* Optional colour change of text that is being selected */ }

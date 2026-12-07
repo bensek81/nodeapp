@@ -1,0 +1,7 @@
+__code-examples__css__rotate_element_css__?
+div {   width: 80px;   height: 80px;   background-color: skyblue; }  .tourne {   transform: rotate(45deg); /* &Eacute;quivalent &agrave; rotateZ(45deg) */   background-color: pink; } 
+&lt;style&gt; div {   width: 80px;   height: 80px;   background-color: skyblue; } .rotated {   transform: rotate(45deg);   background-color: pink; } &lt;/style&gt;  /* In body of html doc */ &lt;div&gt;Normal&lt;/div&gt; &lt;div class=&quot;rotated&quot;&gt;Rotated&lt;/div&gt;
+div {   width: 80px;   height: 80px;   background-color: skyblue; }  .rotated {   transform: rotate(45deg); /* Equal to rotateZ(45deg) */   background-color: pink; } 
+transform: matrix(1, 2, 3, 4, 5, 6); transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1); transform: translate(120px, 50%); transform: scale(2, 0.5); transform: rotate(0.5turn); transform: skew(30deg, 20deg); transform: scale(0.5) translate(-100%, -100%); transform: perspective(17px); 
+div {   position: absolute;   left: 40px;   top: 40px;   width: 100px;   height: 100px;   background-color: lightgray; }  .rotate {   background-color: transparent;   outline: 2px dashed;   transform: rotate(45deg); }  .rotate-translate {   background-color: pink;   transform: rotate(45deg) translateX(180px); }  .translate-rotate {   background-color: gold;   transform: translateX(180px) rotate(45deg); } 
+/* &lt;length-percentage&gt; values */ transform: translateX(200px); transform: translateX(50%); 

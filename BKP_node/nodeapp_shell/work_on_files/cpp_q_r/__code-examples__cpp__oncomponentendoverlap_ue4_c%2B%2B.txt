@@ -1,0 +1,2 @@
+__code-examples__cpp__oncomponentendoverlap_ue4_c%2B%2B__?
+// Signature for OnOverlapEnd UFUNCTION() void OnOverlapEnd(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);  // In the constructor make sure to use AddDynamic to handle this function dynamically TriggerComp-&gt;OnComponentEndOverlap.AddDynamic(this, &amp;AClass::OnOverlapEnd);

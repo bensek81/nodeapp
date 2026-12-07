@@ -1,0 +1,7 @@
+__code-examples__cpp__for_loop_in_c%2B%2B__?
+//'i' can be any number //Can be any comparison operater  //can be any number compared //can be any mathmatic operater  for (int i = 0; i&lt;100; i++){ //Do thing }  //more info on operaters //https://www.w3schools.com/cpp/cpp_operators.asp
+#include &lt;iostream&gt; using namespace std;  int main() { 	for (int i = 0; i &lt; 20; i++)     { 		cout &lt;&lt; i &lt;&lt; endl;     }   	//prints the number (i) }
+for(int i=0; i&lt;=limit; i++) { 	//statement }
+for ( int i = 0; i &lt; 5; i++) {   cout &lt;&lt; &quot;Hello&quot; &lt;&lt; endl; } // prints hello 5 times. 
+for (int i = start; i &lt; stop; i = i + step){     // statement 1     // statement 2     // etc }
+for (&lt;exp_1&gt;; &lt;exp_2&gt;; &lt;exp_3&gt;){     // loop body }

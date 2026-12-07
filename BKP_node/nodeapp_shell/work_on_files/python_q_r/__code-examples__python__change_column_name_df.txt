@@ -1,0 +1,7 @@
+__code-examples__python__change_column_name_df__?
+import pandas as pd data = pd.read_csv(file) data.rename(columns={'original':'new_name'}, inplace=True)
+df = df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;}) 
+df.rename(columns={&quot;old_col1&quot;: &quot;new_col1&quot;, &quot;old_col2&quot;: &quot;new_col2&quot;}, inplace=True)
+&gt;&gt;&gt; df = pd.DataFrame({&quot;A&quot;: [1, 2, 3], &quot;B&quot;: [4, 5, 6]}) &gt;&gt;&gt; df.rename(columns={&quot;A&quot;: &quot;a&quot;, &quot;B&quot;: &quot;c&quot;})    a  c 0  1  4 1  2  5 2  3  6 
+df = pd.DataFrame({&quot;A&quot;: [1, 2, 3], &quot;B&quot;: [4, 5, 6]})  # Option 1 df.rename({&quot;A&quot;: &quot;a&quot;, &quot;B&quot;: &quot;c&quot;}, axis=1)  # Option 2 df.rename(columns={&quot;A&quot;: &quot;a&quot;, &quot;B&quot;: &quot;c&quot;})  # Result    a  c 0  1  4 1  2  5 2  3  6
+&gt;&gt;&gt; df.rename({1: 2, 2: 4}, axis='index')    A  B 0  1  4 2  2  5 4  3  6 

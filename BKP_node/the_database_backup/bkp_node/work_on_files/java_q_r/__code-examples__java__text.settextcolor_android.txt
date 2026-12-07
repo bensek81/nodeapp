@@ -1,0 +1,3 @@
+__code-examples__java__text.settextcolor_android__?
+mTextView.setTextColor(Color.parseColor(&quot;#bdbdbd&quot;));
+//From API 23 onward, getResources().getColor() is deprecated. textView.setTextColor(ContextCompat.getColor(getApplicationContext(), R.color.color_black)); 

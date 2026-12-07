@@ -1,0 +1,3 @@
+__code-examples__css__daphne_vs_gunicorn__?
+gunicorn app.wsgi:application --bind 0.0.0.0:8000 --reload &amp;&amp; daphne -b 0.0.0.0 -p 8089 app.asgi:application 
+It looks like gunicorn is used for wsgi applications while dpahne is used for asgi and also wsgi applications. Here you have to decide how you want your code to look like ...

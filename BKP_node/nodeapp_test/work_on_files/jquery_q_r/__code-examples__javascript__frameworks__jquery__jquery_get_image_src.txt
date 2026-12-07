@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_image_src__?
+$('.img1 img').attr('src');__code-examples__javascript__frameworks__jquery__jquery_get_image_src__?
+$('img').attr(src);__code-examples__javascript__frameworks__jquery__jquery_get_image_src__?
+$('#imageContainerId').prop('src')
+__code-examples__javascript__frameworks__jquery__jquery_get_image_src__?
+readTextFile("file:///C:/your/path/to/file.txt");
+
+function readTextFile(file)
+{
+    var rawFile = new XMLHttpRequest();
+    rawFile.open("GET", file, false);
+    rawFile.onreadystatechange = function ()
+    {
+        if(rawFile.readyState === 4)
+        {
+            if(rawFile.status === 200 || rawFile.status == 0)
+            {
+                var allText = rawFile.responseText;
+                alert(allText);
+            }
+        }
+    }
+    rawFile.send(null);
+}

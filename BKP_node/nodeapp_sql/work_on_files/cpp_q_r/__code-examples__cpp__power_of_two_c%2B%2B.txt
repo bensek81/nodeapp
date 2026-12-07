@@ -1,0 +1,2 @@
+__code-examples__cpp__power_of_two_c%2B%2B__?
+bool IsPowerOfTwo(int x) {     return x &amp;&amp; ((x &amp; (x - 1)) == 0); }

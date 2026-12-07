@@ -1,0 +1,5 @@
+__code-examples__javascript__change_background_image_with_jquery__?
+jQuery(document).ready(function($) {     $('.bg-image').css(&quot;background-image&quot;, &quot;url('myurl.jpg')&quot;); });
+$(document).ready(function() {   $(&quot;button&quot;).mouseover(function() {     var p = $(&quot;p#44.test&quot;).css(&quot;background-color&quot;, &quot;yellow&quot;);     p.hide(1500).show(1500);     p.queue(function() {       p.css(&quot;background-color&quot;, &quot;red&quot;);     });   }); }); 
+var imageUrl = &quot;images/sky.jpg&quot;; $(&quot;.div_with_class&quot;).css(&quot;background-image&quot;, &quot;url(&quot; + imageUrl + &quot;)&quot;);
+$('myObject').css('background-image', 'url(' + imageUrl + ')'); 

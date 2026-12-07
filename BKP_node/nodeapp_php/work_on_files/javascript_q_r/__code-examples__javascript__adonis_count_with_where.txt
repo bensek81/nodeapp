@@ -1,0 +1,2 @@
+__code-examples__javascript__adonis_count_with_where__?
+await UserRating.query().where('user_id', '=', 42).avg('rating')

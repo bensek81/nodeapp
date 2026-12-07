@@ -1,0 +1,4 @@
+__code-examples__php__get_users_of_specific_role_laravel_role_spatie__?
+$user-&gt;assignRole('writer');  // You can also assign multiple roles at once $user-&gt;assignRole('writer', 'admin'); // or as an array $user-&gt;assignRole(['writer', 'admin']); 
+$users = User::role('writer')-&gt;get(); 
+$role-&gt;givePermissionTo($permission); $permission-&gt;assignRole($role); 

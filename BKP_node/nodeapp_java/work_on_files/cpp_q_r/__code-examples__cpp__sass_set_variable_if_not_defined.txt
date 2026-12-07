@@ -1,0 +1,2 @@
+__code-examples__cpp__sass_set_variable_if_not_defined__?
+$content: &quot;First content&quot;; $content: &quot;Second content?&quot; !default; $new_content: &quot;First time reference&quot; !default;  #main {   content: $content;   new-content: $new_content; }  /*   * Compiles to  * #main {  *   content: &quot;First content&quot;;  *   new-content: &quot;First time reference&quot;; }  */

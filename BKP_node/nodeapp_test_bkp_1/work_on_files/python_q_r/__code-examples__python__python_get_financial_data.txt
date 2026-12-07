@@ -1,0 +1,2 @@
+__code-examples__python__python_get_financial_data__?
+#In your command prompt you first need to install yfinance by running: #pip install yfinance import yfinance as yf AAPL = yf.Ticker('AAPL').history('5y')

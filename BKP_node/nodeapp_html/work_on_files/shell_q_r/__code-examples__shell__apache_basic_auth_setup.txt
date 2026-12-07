@@ -1,0 +1,2 @@
+__code-examples__shell__apache_basic_auth_setup__?
+#install apache utilis sudo apt-get install apache2 apache2-utils #add apache user sudo htpasswd -c /etc/apache2/.htpasswd some_username_here  #Setup Directory permissions in Apache Config &lt;Directory &quot;/var/www/html&quot;&gt; 	AuthType Basic 	AuthName &quot;Restricted Content&quot;     AuthUserFile /etc/apache2/.htpasswd     Require valid-user &lt;/Directory&gt; #restart apache sudo service apache2 restart

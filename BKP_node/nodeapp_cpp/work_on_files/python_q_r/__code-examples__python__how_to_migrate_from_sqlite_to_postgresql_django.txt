@@ -1,0 +1,2 @@
+__code-examples__python__how_to_migrate_from_sqlite_to_postgresql_django__?
+# when using sqlite3 python manage.py dumpdata &gt; datadump.json # after chagne db python manage.py makemigrations python manage.py migrate --run-syncdb python manage.py shell from django.contrib.contenttypes.models import ContentType ContentType.objects.all().delete() quit() python manage.py loaddata datadump.json

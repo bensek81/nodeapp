@@ -1,0 +1,5 @@
+__code-examples__javascript__delete_duplicates_array_of_strings_Javascript__?
+const names = ['John', 'Paul', 'George', 'Ringo', 'John'];  let unique = [...new Set(names)]; console.log(unique); // 'John', 'Paul', 'George', 'Ringo'
+const names = ['John', 'Paul', 'George', 'Ringo', 'John'];  let unique = [...new Set(names)]; console.log(unique); // 'John', 'Paul', 'George', 'Ringo' 
+const names = ['John', 'Paul', 'George', 'Ringo', 'John'];  function removeDups(names) {   let unique = {};   names.forEach(function(i) {     if(!unique[i]) {       unique[i] = true;     }   });   return Object.keys(unique); }  removeDups(names); // // 'John', 'Paul', 'George', 'Ringo'
+const arr = [1, 2, [3, 4]];  // To flat single level array arr.flat(); // is equivalent to arr.reduce((acc, val) =&gt; acc.concat(val), []); // [1, 2, 3, 4]  // or with decomposition syntax const flattened = arr =&gt; [].concat(...arr); 

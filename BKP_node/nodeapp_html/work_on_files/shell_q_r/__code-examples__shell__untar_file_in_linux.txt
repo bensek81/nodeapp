@@ -1,0 +1,4 @@
+__code-examples__shell__untar_file_in_linux__?
+tar -xvf yourfile.tar.gz
+$ tar -xvf &lt;tar_archive&gt; &lt;filename&gt;
+tar -xvf file.tar etc/resolv.conf tar -xzvf file.tar.gz etc/resolv.conf tar -xjvf file.tar.bz2 etc/resolv.conf  #Extract files into a specific folder tar -xf archive.tar.gz -C /home/linuxize/files 

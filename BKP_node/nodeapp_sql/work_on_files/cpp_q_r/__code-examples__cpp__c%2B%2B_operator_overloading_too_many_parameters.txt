@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_operator_overloading_too_many_parameters__?
+friend ostream&amp; operator&lt;&lt;(ostream&amp; out, int x){      out &lt;&lt; names[x] &lt;&lt; &quot; &quot; &lt;&lt; ages[x] &lt;&lt;endl;      return out; }

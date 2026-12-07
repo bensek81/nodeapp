@@ -1,0 +1,33 @@
+683
+
+Tue Oct 12 2021 10:54:43 GMT+0100 (GMT+01:00)
+
+ create procedure sql
+
+CREATE PROCEDURE SelectAllCustomers @ City nvarchar(30),
+@ PostalCode nvarchar(10) AS
+SELECT
+  *
+FROM
+  Customers
+WHERE
+  City = @ City
+  AND PostalCode = @ PostalCode GO;
+IF OBJECT_ID ('Production.uspGetList', 'P') IS NOT NULL DROP PROCEDURE Production.uspGetList;
+GO CREATE PROCEDURE Production.uspGetList @ Product varchar(40),
+@ MaxPrice money,
+@ ComparePrice money OUTPUT,
+@ ListPrice money OUT AS
+SET
+  NOCOUNT ON;
+SELECT
+  p.[ Name ] AS Product,
+  p.ListPrice AS 'List Price'
+FROM
+  Production.Product AS p
+  JOIN Production.ProductSubcategory AS s ON p.ProductSubcategoryID = s.ProductSubcategoryID
+WHERE
+  s.[ Name ] LIKE @ Product
+  AND p.ListPrice < @ MaxPrice;
+-- Populate the output variable @ListPprice.   SET @ListPrice = (SELECT MAX(p.ListPrice)           FROM Production.Product AS p           JOIN  Production.ProductSubcategory AS s              ON p.ProductSubcategoryID = s.ProductSubcategoryID           WHERE s.[Name] LIKE @Product AND p.ListPrice < @MaxPrice);   -- Populate the output variable @compareprice.   SET @ComparePrice = @MaxPrice;   GO
+

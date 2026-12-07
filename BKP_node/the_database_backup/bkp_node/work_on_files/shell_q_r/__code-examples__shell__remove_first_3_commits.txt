@@ -1,0 +1,4 @@
+__code-examples__shell__remove_first_3_commits__?
+git reset --hard HEAD~1 
+git push origin HEAD --force 
+git reset --hard &lt;sha1-commit-id&gt; 

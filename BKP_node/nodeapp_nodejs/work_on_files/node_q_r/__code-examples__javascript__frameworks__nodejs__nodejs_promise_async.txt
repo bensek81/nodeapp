@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_promise_async__?
+// server.js
+ 
+function square(x) {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve(Math.pow(x, 2));
+    }, 2000);
+  });
+}
+ 
+async function layer(x)
+{
+  const value = await square(x);
+  console.log(value);
+}
+ 
+layer(10);
+// Normal Function
+function add(a,b){
+  return a + b;
+}
+// Async Function
+async function add(a,b){
+  return a + b;
+}

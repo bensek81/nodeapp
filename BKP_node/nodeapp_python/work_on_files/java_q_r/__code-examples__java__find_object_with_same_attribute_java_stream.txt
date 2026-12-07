@@ -1,0 +1,2 @@
+__code-examples__java__find_object_with_same_attribute_java_stream__?
+Optional&lt;Person&gt; matchingObject = objects.stream().     filter(p -&gt; p.email().equals(&quot;testemail&quot;)).     findFirst(); 

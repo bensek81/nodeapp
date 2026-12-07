@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_prepare_key_in_object_dyamically_javascript__?
+function resolve(path, obj) {     return path.split('.').reduce(function(prev, curr) {         return prev ? prev[curr] : null     }, obj || self) } 

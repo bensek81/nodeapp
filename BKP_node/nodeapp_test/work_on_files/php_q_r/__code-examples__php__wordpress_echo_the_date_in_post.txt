@@ -1,0 +1,4 @@
+__code-examples__php__wordpress_echo_the_date_in_post__?
+&lt;?php echo get_the_date( 'l F j, Y' ); ?&gt;
+$post_date = get_the_date( 'D M j' ); echo $post_date; 
+$post_date = get_the_date( 'l F j, Y' ); echo $post_date; 

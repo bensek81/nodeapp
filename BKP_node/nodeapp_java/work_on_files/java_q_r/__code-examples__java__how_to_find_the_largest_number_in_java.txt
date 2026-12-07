@@ -1,0 +1,4 @@
+__code-examples__java__how_to_find_the_largest_number_in_java__?
+int a = Integer.MAX_VALUE;
+int number1 = 2; int number2 = 1;    System.out.println(&quot;The largest number is &quot; + Math.max(number1, number2)); System.out.println(&quot;The smallest number is &quot; + Math.min(number1, number2));
+int max = (The provided List).stream().max((i1,i2)-&gt;(i1&gt;i2)?1:(i1&lt;i2)-1:0).get();

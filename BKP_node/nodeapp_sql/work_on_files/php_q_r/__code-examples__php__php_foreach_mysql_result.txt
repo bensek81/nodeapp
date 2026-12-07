@@ -1,0 +1,2 @@
+__code-examples__php__php_foreach_mysql_result__?
+$result_select = mysqli_query($cnx,$query_select); $rows = array(); while($row = mysqli_fetch_array($cnx,$result_select))     $rows[] = $row; foreach($rows as $row){      $ename = stripslashes($row['name']);     $eemail = stripcslashes($row['email']);     $epost = stripslashes($row['post']);     $eid = $row['id']; }

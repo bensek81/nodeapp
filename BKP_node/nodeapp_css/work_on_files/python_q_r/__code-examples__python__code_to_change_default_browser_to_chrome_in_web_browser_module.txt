@@ -1,0 +1,2 @@
+__code-examples__python__code_to_change_default_browser_to_chrome_in_web_browser_module__?
+import webbrowser chrome_path = 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe %s' webbrowser.get(chrome_path).open('http://docs.python.org/')

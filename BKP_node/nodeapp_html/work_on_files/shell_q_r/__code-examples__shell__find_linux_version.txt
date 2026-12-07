@@ -1,0 +1,5 @@
+__code-examples__shell__find_linux_version__?
+#Get details about linux distro cat /etc/os-release
+cat /etc/os-release
+cat /proc/version
+cat /etc/os-release lsb_release -a hostnamectl Type the following command to find Linux kernel version: uname -r

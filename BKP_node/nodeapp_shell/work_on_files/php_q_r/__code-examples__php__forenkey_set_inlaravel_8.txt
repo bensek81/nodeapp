@@ -1,0 +1,2 @@
+__code-examples__php__forenkey_set_inlaravel_8__?
+use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;  Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); });

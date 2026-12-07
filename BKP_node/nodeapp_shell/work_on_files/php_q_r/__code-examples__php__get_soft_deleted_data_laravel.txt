@@ -1,0 +1,2 @@
+__code-examples__php__get_soft_deleted_data_laravel__?
+To also get soft deleted models :   $trashedAndNotTrashed = Model::withTrashed()-&gt;get();  Only soft deleted models in your results :   $onlySoftDeleted = Model::onlyTrashed()-&gt;get();

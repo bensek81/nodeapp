@@ -1,0 +1,4 @@
+__code-examples__php__assign_multiple_variables_php__?
+$var_a = $var_b = $same_var = $var_d = $some_var = 'A';
+[$var1, $var2, $var3, $var4, $var5] = array(1, 2, 3, 4, 5);
+$totalvariablename = $variablename * $othervariablename + ($othervariablename * 2);

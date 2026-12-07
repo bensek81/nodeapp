@@ -1,0 +1,4 @@
+__code-examples__shell__force_delete_pod_kubernetes__?
+kubectl delete --all pods
+kubectl delete pods &lt;pod&gt; --grace-period=0 --force 
+kubectl delete pod podname

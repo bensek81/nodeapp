@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+$(this).attr('id')__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+var myId = $(this).attr('id');
+alert( myId );__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+	var rid = $(this).attr('id');	//for dynamically created elements__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+alert($(this).attr('id'))__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+var myId = $("#test").prop("id");
+__code-examples__javascript__frameworks__jquery__get_id_value_jquery__?
+$(document).ready(function(){
+  $("button").click(function(){
+  var myid = $( "#old" ).html()
+    $("#some").html(myid);
+  });
+});

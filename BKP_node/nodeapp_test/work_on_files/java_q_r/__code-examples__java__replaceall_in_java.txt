@@ -1,0 +1,4 @@
+__code-examples__java__replaceall_in_java__?
+public class ReplaceAllExample{   public static void main(String args[]){   String s1=&quot;Google is a very good website&quot;;   String replaceString=s1.replaceAll(&quot;a&quot;,&quot;e&quot;);//replaces all occurrences of &quot;a&quot; to &quot;e&quot;   System.out.println(replaceString);   }}  
+String meal = &quot;Hambbburger&quot;;  String replaced = meal.replaceAll(&quot;b&quot;,&quot;&quot;);
+String s1 = &quot;my name is khan and my name is java&quot;; String replaceString = s1.replace(&quot;is&quot;,&quot;was&quot;); //replaces all occurrences of &quot;is&quot; to &quot;was&quot; System.out.println(replaceString);

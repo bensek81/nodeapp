@@ -1,0 +1,2 @@
+__code-examples__cpp__vector_of_int_to_string_c%2B%2B__?
+#include &lt;vector&gt; // vector  #include &lt;sstream&gt; // string stream  #include &lt;iterator&gt; // ostream_iterator  #include &lt;iostream&gt; // cout  using namespace std;  int main() {     vector&lt;int&gt; nums = {10, 7, 76, 415};     stringstream result;     copy(nums.begin(), nums.end(), std::ostream_iterator&lt;int&gt;(result, &quot;&quot;));     string n = result.str();     cout &lt;&lt; n; }  

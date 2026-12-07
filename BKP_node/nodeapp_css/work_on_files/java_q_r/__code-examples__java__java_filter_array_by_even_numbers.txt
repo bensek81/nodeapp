@@ -1,0 +1,2 @@
+__code-examples__java__java_filter_array_by_even_numbers__?
+function even(t) {     return t.filter(function(x){ return x % 2 == 0; }); }

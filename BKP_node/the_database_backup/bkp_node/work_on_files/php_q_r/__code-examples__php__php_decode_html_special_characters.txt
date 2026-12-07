@@ -1,0 +1,2 @@
+__code-examples__php__php_decode_html_special_characters__?
+$str = &quot;This is some &amp;lt;b&amp;gt;bold&amp;lt;/b&amp;gt; text.&quot;; echo htmlspecialchars_decode($str); // out will be like: // This is some &lt;b&gt;bold&lt;/b&gt; text.

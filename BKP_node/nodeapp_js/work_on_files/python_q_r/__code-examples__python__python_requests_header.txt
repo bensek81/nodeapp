@@ -1,0 +1,4 @@
+__code-examples__python__python_requests_header__?
+url = 'https://api.github.com/some/endpoint' headers = {'user-agent': 'my-app/0.0.1'} r = requests.get(url, headers=headers)
+Raise an exception if a request is unsuccessful  import requests url = &quot;http://mock.kite.com/status/404&quot; r = requests.get(url) try:      r.raise_for_status() except requests.exceptions.HTTPError as e:      print e OUTPUT 404 Client Error: NOT FOUND
+b'{\n  &quot;cookies&quot;: {\n    &quot;cookie1&quot;: &quot;value1&quot;\n  }\n}\n'

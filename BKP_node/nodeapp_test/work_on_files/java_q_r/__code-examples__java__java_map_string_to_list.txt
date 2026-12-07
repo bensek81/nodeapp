@@ -1,0 +1,2 @@
+__code-examples__java__java_map_string_to_list__?
+    Map&lt;String, List&lt;String&gt;&gt; myMaps = new HashMap&lt;String, List&lt;String&gt;&gt;();     for (DataObject item : myList) {         if (!myMaps.containsKey(item.getKey())) {             myMaps.put(item.getKey(), new ArrayList&lt;String&gt;());         }         myMaps.get(item.getKey()).add(item.getValue());     }

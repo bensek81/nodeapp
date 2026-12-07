@@ -1,0 +1,5 @@
+__code-examples__php__sort_laravel_eloquent__?
+$users = DB::table('users')          -&gt; orderBy('name', 'desc')          -&gt; get();
+$collection = collect([5, 3, 1, 2, 4]);  $sorted = $collection-&gt;sortDesc();  $sorted-&gt;values()-&gt;all();  // [5, 4, 3, 2, 1]
+$posts = Post::orderBy('id', 'DESC')-&gt;get(); 
+$results = Project::orderBy('name')-&gt;get();

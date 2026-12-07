@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_print_mysql_query_of_codeigniter_query_builder__?
+To display the query string:  print_r($this-&gt;db-&gt;last_query());      To display the query result:  print_r($query); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_current_date_and_time_in_jquery_datetime-local__?
+$("#startDate").val(new Date().toJSON().slice(0,19));

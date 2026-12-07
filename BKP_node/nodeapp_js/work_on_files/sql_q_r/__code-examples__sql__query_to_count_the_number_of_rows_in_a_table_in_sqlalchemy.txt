@@ -1,0 +1,2 @@
+__code-examples__sql__query_to_count_the_number_of_rows_in_a_table_in_sqlalchemy__?
+UserImage.query.filter(UserImage.user_id == 1).count() 

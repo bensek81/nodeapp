@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__get_all_data_attributes_jquery_from_multiple_elements__?
+var allAttributes = jQuery('.class').map(function() { /* example: .class */
+  return jQuery(this).data('id'); /* example: id */ 
+}).get();
+
+/* Returns all attributes witin an array like: ["1", "2", "3", "4"] */
+console.log(allAttributes);

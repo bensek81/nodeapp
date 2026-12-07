@@ -1,0 +1,2 @@
+__code-examples__python__numpy_find_rows_containing_nan__?
+# in each case returns array of bool np.isnan(a).any(axis=1) # rows where any value is nan np.isnan(a).all(axis=1) # rows where all values are nan

@@ -1,0 +1,2 @@
+__code-examples__java__java_how_to_open_a_link__?
+Runtime rt = Runtime.getRuntime(); String url = &quot;https://www.example.com&quot;; try { 	rt.exec(&quot;rundll32 url.dll,FileProtocolHandler &quot; + url); } catch (IOException ioException) { 	ioException.printStackTrace(); }

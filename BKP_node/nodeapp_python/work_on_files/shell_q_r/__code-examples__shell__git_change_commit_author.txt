@@ -1,0 +1,6 @@
+__code-examples__shell__git_change_commit_author__?
+# For one commit git commit --amend --author=&quot;Author Name &lt;email@address.com&gt;&quot;  # for multiple commits git rebase -i B  #if you need to edit A, use  git rebase -i --root #change the lines for both C and D from pick to edit #Once the rebase started, it would first pause at C You would  git commit --amend --author=&quot;Author Name &lt;email@address.com&gt;&quot; #Then  git rebase --continue #It would pause again at D #Then you would  git commit --amend --author=&quot;Author Name &lt;email@address.com&gt;&quot; #again git rebase --continue #The rebase would complete. #Use  git push -f #to update your origin with the updated commits. 
+git commit --amend --author=&quot;Author Name &lt;email@address.com&gt;&quot; --no-edit 
+ git rebase -i HEAD~2  git commit --amend --author=&quot;Cesar Bueno &lt;cesar.bueno.tx@gmail.com&gt;&quot;  git rebase --continue
+# Changes the username and email of all commits from the start. git rebase -i --root -x &quot;git commit --amend --author='YOUR_USERNAME &lt;user@example.com&gt; --no-edit'&quot;
+git rebase -i YOUR_SHA -x &quot;git commit --amend --author 'New Name &lt;new_address@example.com&gt;' -CHEAD&quot; 

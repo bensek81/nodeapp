@@ -1,0 +1,2 @@
+__code-examples__javascript__add_expiry_to_jwt_extended_token__?
+@jwt_required def create_dev_token():     username = get_jwt_identity()     expires = datetime.timedelta(days=365)     token = create_access_token(username, expires_delta=expires)     return jsonify({'token': token}), 201

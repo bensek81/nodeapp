@@ -1,0 +1,5 @@
+__code-examples__shell__bash_get_timestamp__?
+// If you want to get unix timestamp, then you need to use: timestamp=$(date +%s)
+# put current date as yyyy-mm-dd in $date # -1 -&gt; explicit current date, bash &gt;=4.3 defaults to current time if not provided # -2 -&gt; start time for shell printf -v date '%(%Y-%m-%d)T\n' -1   # put current date as yyyy-mm-dd HH:MM:SS in $date printf -v date '%(%Y-%m-%d %H:%M:%S)T\n' -1   # to print directly remove -v flag, as such: printf '%(%Y-%m-%d)T\n' -1 # -&gt; current date printed to terminal 
+timestamp=`date +%Y%m%d%H%M%S` curl -s http://mywebsite.com/myscript.txt -o /tmp/.myscript.${timestamp}.tmp bash /tmp/.myscript.${timestamp}.tmp rm -f /tmp/.myscript.${timestamp}.tmp 
+date +%s   # Give the number of seconds since epoch

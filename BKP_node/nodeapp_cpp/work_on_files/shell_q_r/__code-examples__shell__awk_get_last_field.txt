@@ -1,0 +1,2 @@
+__code-examples__shell__awk_get_last_field__?
+awk -F &quot;/&quot; '{print $NF}' input	 #Retrieves last field in line delimited with &quot;/&quot;

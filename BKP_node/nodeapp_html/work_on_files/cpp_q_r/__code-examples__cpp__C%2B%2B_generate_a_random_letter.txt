@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_generate_a_random_letter__?
+#include &lt;iostream&gt;  int main() {     srand(time(0));     std::cout &lt;&lt;&quot;random uppercase = &quot; &lt;&lt; char('A' + rand() % 26) &lt;&lt; std::endl;     // or     std::cout &lt;&lt;&quot;random uppercase = &quot; &lt;&lt; char('a' + rand() % 26) &lt;&lt; std::endl; }

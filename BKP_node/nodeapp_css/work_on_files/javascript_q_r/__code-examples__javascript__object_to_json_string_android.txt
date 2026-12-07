@@ -1,0 +1,3 @@
+__code-examples__javascript__object_to_json_string_android__?
+Gson gson = new Gson(); String json = gson.toJson(myObj);
+String json = {&quot;phonetype&quot;:&quot;N95&quot;,&quot;cat&quot;:&quot;WP&quot;};  try {      JSONObject obj = new JSONObject(json);      Log.d(&quot;My App&quot;, obj.toString());  } catch (Throwable t) {     Log.e(&quot;My App&quot;, &quot;Could not parse malformed JSON: \&quot;&quot; + json + &quot;\&quot;&quot;); }

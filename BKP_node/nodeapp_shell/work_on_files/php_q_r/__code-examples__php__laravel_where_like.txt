@@ -1,0 +1,7 @@
+__code-examples__php__laravel_where_like__?
+User::query()    -&gt;where('name', 'LIKE', &quot;%{$searchTerm}%&quot;)     -&gt;orWhere('email', 'LIKE', &quot;%{$searchTerm}%&quot;)     -&gt;get();  reference: https://freek.dev/1182-searching-models-using-a-where-like-query-in-laravel
+$data = DB::table('borrowers')         -&gt;join('loans', 'borrowers.id', '=', 'loans.borrower_id')         -&gt;select('borrowers.*', 'loans.*')            -&gt;where('loan_officers', 'like', '%' . $officerId . '%')         -&gt;where('loans.maturity_date', '&lt;', date(&quot;Y-m-d&quot;))         -&gt;get(); 
+$camps = $field-&gt;camps()-&gt;where('status', 0)-&gt;where(function ($q) {     $q-&gt;where('sex', Auth::user()-&gt;sex)-&gt;orWhere('sex', 0); })-&gt;get();
+$users = DB::table('users')                 -&gt;where('name', 'like', 'T%')                 -&gt;get();
+$users = DB::table('users')                 -&gt;where('votes', '&gt;=', 100)                 -&gt;get();  $users = DB::table('users')                 -&gt;where('votes', '&lt;&gt;', 100)                 -&gt;get();  $users = DB::table('users')                 -&gt;where('name', 'like', 'T%')                 -&gt;get();
+$book = array('book2','book3','book5');    $name = DB::Table('bookinfo')         -&gt;select('BookName', 'bookId')                         -&gt;Where(function ($query) use($book) {              for ($i = 0; $i &lt; count($book); $i++){                 $query-&gt;orwhere('bookname', 'like',  '%' . $book[$i] .'%');              }               })-&gt;get(); 

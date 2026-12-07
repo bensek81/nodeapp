@@ -1,0 +1,2 @@
+__code-examples__sql__apex_enable_log_session__?
+-- Enable degugging for a specific, running session APEX_SESSION.set_debug (     p_session_id =&gt; 1234, 	p_level =&gt; APEX_DEBUG.c_log_level_info );   -- set NULL to disable debugging COMMIT;

@@ -1,0 +1,7 @@
+__code-examples__php__php_%3F%3F__?
+Q: What is PHP?    A: PHP is a general-purpose scripting&nbsp;for the scripting of web developments. It was originally produced in 1994 by Rasmus Lerdorf, a Danish Canadian programmer. The PHP Group is now producing the PHP reference implementation. PHP used to stand for Personal Home Page, now it stands for Hypertext Preprocessor.    Implementation language: C (primarily; some components C++) Stable release: 8.0.2 / 4 February 2021; 4 days ago Developer: The PHP Development Team, Zend Technologies Typing discipline: Dynamic, weak since version 7.0: Gradual Designed by: Rasmus Lerdorf Memory limit: 128 megabytes
+// Example usage for: Null Coalesce Operator $action = $_POST['action'] ?? 'default';  // The above is identical to this if/else statement if (isset($_POST['action'])) {     $action = $_POST['action']; } else {     $action = 'default'; }
+&lt;?php  echo &quot;Hello, World!&quot;;  ?&gt;
+PHP is a scripting language normally used by web developers to build websites. It supports object oriented programming. It even has support for building windows desktop applications with PHP Desktop
+PHP is a server side scripting language. It is open source. It is embedded language. 
+PHP stands for Hypertext Preprocessor.  It is an open source server-side scripting language which is widely used for web development. It supports many databases like MySQL, Oracle, Sybase, Solid, PostgreSQL, generic ODBC etc.

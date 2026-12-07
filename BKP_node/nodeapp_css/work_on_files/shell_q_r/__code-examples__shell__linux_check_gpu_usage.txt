@@ -1,0 +1,4 @@
+__code-examples__shell__linux_check_gpu_usage__?
+sudo lshw -C display 
+nvidia-smi -l 1 
+nvidia-smi 

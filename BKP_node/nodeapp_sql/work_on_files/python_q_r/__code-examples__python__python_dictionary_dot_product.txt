@@ -1,0 +1,2 @@
+__code-examples__python__python_dictionary_dot_product__?
+dot_product = sum(dict_1[key]*dict_2.get(key, 0) for key in dict_1)

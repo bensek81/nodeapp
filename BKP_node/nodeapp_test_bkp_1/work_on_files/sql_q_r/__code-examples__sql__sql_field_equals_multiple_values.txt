@@ -1,0 +1,2 @@
+__code-examples__sql__sql_field_equals_multiple_values__?
+SELECT ads.*, location.county  FROM ads LEFT JOIN location ON location.county = ads.county_id WHERE ads.published = 1  AND ads.type = 13 AND ads.county_id IN (2, 5, 7, 9) 

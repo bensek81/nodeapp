@@ -1,0 +1,5 @@
+__code-examples__html__how_to_remove_suggestions_from_input_field__?
+&lt;input type=&quot;text&quot; autocomplete=&quot;off&quot;&gt;&lt;/input&gt; 
+&lt;input     id={field.name}     className=&quot;form-control&quot;     type=&quot;text&quot;     placeholder={field.name}     autoComplete=&quot;off&quot;     {...fields}/&gt; 
+&lt;input type=&quot;text&quot; name=&quot;foo&quot; autocomplete=&quot;off&quot; /&gt;
+autocomplete=&quot;off&quot;

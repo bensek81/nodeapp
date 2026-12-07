@@ -1,0 +1,4 @@
+__code-examples__java__uuid_from_any_string_java__?
+// Import Java UUID Utils import java.utils.UUID;  // Execute function fromString() with your string as argument. // Returns an uuid, which is your string converted into an UUID. UUID uuid = UUID.fromString(string);
+import java.utils.UUID;  String strInput = &quot;-1068942631&quot;; String uuidFromString = UUID.nameUUIDFromBytes( String.valueOf( strInput ).getBytes() ).toString();  System.out.println(uuidFromString);
+UUID.fromString(string);

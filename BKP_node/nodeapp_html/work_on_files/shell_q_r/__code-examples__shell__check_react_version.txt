@@ -1,0 +1,5 @@
+__code-examples__shell__check_react_version__?
+npm view react version npm view react-script version 
+// To view which version of React is/was used for a particular app, type in the below in commandline/terminal. npm view react version npm view react-native version
+npm list react
+const REACT_VERSION = React.version;  ReactDOM.render(   &lt;div&gt;React version: {REACT_VERSION}&lt;/div&gt;,   document.getElementById('root') ); &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/react/15.1.0/react.min.js&quot;&gt;&lt;/script&gt; &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/react/15.1.0/react-dom.min.js&quot;&gt;&lt;/script&gt;  &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;

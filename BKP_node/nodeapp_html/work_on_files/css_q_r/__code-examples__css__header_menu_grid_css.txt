@@ -1,0 +1,2 @@
+__code-examples__css__header_menu_grid_css__?
+.header { /* parent div with class header*/     display: grid;     gap: 0.5rem;     grid-template-columns:       max-content       auto       max-content;     grid-template-areas: &quot;logo nav user&quot;;        .logo { /* header child div class logo*/       grid-area: logo;     }     .nav { /* header child div class nav*/       grid-area: nav;       text-align: center;     }     .user { /* header child div class user*/       grid-area: user;     }   }

@@ -1,0 +1,2 @@
+__code-examples__php__last_login_date_time_in_wordpress__?
+#Set function user_last_login( $user_login, $user ) {     update_user_meta( $user-&gt;ID, 'last_login', time() ); } add_action( 'wp_login', 'user_last_login', 10, 2 );  #get echo get_user_meta( $user-&gt;ID, 'last_login' , true );

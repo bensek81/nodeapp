@@ -1,0 +1,6 @@
+__code-examples__python__numpy_standard_deviation__?
+# Calculate standard deviaton based on population/sample import numpy as np values = [1,5,4,3,3,4] # as default, std() calculates basesd on a population # by specifying ddof=1, it calculates based on the sample np.std(values)				# ==1.247219128924647 np.std(values ,ddof=1)		# ==1.3662601021279464
+import numpy as np data = [68,86,36,57,24,46,32,53] #define some data data_std = np.std(data) #outputs 19.00493356999703
+import numpy numbers = [1,5,6,7,9,11,13] standard = numpy.std(numbers) #Calculates standard deviation print(standard)
+import numpy as np values=[1,10,100] print(np.std(values)) values=[1,10,100,np.nan] print(np.nanstd(values))
+a = [1,2,3,4,5] numpy.std(a) # will give the standard deviation of a

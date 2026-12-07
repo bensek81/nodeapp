@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_run_a_function_when_the_window_is_closing_javascript__?
+window.onbeforeunload = closingCode; function closingCode(){    // do something...    return null; }

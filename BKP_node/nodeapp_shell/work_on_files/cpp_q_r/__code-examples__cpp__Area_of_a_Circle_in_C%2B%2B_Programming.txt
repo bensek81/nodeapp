@@ -1,0 +1,2 @@
+__code-examples__cpp__Area_of_a_Circle_in_C%2B%2B_Programming__?
+#include &lt;iostream&gt; #include &lt;iomanip&gt; using namespace std;  int main(){     double R,A;     cin &gt;&gt; R;     A = 3.14159 * R * R;     cout &lt;&lt; &quot;A=&quot; &lt;&lt; fixed &lt;&lt; setprecision(4) &lt;&lt; A &lt;&lt; endl;     return 0; }

@@ -1,0 +1,2 @@
+__code-examples__shell__install_avro_on_linix__?
+sudo apt install git libibus-1.0-dev automake autoconf make gjs ibus  git clone git://github.com/sarim/ibus-avro.git cd ibus-avro aclocal &amp;&amp; autoconf &amp;&amp; automake --add-missing ./configure --prefix=/usr sudo make install   #Select an input method -&gt; Bengali -&gt; Avro

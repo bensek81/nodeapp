@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_next_record__?
+public function show($id) {      // get the current user     $user = User::find($id);      // get previous user id     $previous = User::where('id', '&lt;', $user-&gt;id)-&gt;max('id');      // get next user id     $next = User::where('id', '&gt;', $user-&gt;id)-&gt;min('id');      return View::make('users.show')-&gt;with('previous', $previous)-&gt;with('next', $next); }

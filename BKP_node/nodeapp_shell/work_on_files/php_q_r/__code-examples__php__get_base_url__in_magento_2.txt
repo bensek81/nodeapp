@@ -1,0 +1,2 @@
+__code-examples__php__get_base_url__in_magento_2__?
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance(); $storeManager = $objectManager-&gt;get('\Magento\Store\Model\StoreManagerInterface'); $storeManager-&gt;getStore()-&gt;getBaseUrl(); 

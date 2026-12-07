@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_increase_nginx_maximum_file_upload_size__?
+sudo nano /etc/nginx/nginx.conf # edit/add the following line  client_max_body_size 8M; # put the size that is enough sudo nano /etc/php/php.ini # edit the following upload_max_filesize=8M # also put what is enough

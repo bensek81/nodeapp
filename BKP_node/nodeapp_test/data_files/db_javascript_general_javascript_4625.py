@@ -1,0 +1,12 @@
+==============================
+ useHistory()  
+==============================
+import { useHistory } from 'react-router-dom';  function Home() {   const history = useHistory();   return <button onClick={() => history.push('/profile')}>Profile</button>; }
+import { useHistory } from "react-router-dom";  function HomeButton() {   let history = useHistory();    function handleClick() {     history.push("/home");   }    return (     <button type="button" onClick={handleClick}>       Go home     </button>   ); } 
+import { useLocation } from 'react-router-dom'  // Location is, for example: http://localhost:3000/users/new  // Care! MyComponent must be inside Router to work const MyComponent = () => { 	const location = useLocation()          // location.pathname is '/users/new'     return <span>Path is: {location.pathname}</span> }  export default MyComponent
+In react-router-dom version 6  useHistory() is replaced by useNavigate() ;  import {useNavigate} from 'react-router-dom'; const navigate = useNavigate(); navigate('/home')
+import styled from 'styled-components' import {useHistory} from 'react-router-dom' import {useState , useEffect} from 'react' function Sidebar() {      const [channel , setChannel ] = useState([])      const getConnectFirebase = ()=>{         db.collection('channels').onSnapshot((snapshot)=>{             setChannel(snapshot.docs.map((doc)=>{                 return {id:doc.id , name:doc.data().name}             }))         })     }      const history = useHistory();      const goToChannel = (id)=>{         if(id)         {             history.push(`/channel/${id}`)         }     }       useEffect(()=>{         getConnectFirebase()     })      return (       <div>       	<Container>        		<CreateChannel>       			{          			channel.map((items)=>{          			return (          				<NamingChannel onClick={goToChannel(items.id)} >          					# {items.name}            				</NamingChannel>    						   ) 						} ) 				}           	</CreateChannel>           </Container>                     </div>     ) }  export default Sidebar  const Container = styled.div` background:#350d36; height:95.9vh; padding-left:35px; color:violet; font-family: 'Courier New', Courier, monospace; `;  const CreateChannel = styled.div` margin-top:25px; `;  const NamingChannel = styled.div ` padding-left:5px; color:violet; cursor:pointer; :hover{     color:whitesmoke; } `;
+  
+==============================
+4625 at  Tue Oct 12 2021 13:34:00 GMT+0100 (GMT+01:00)
+==============================

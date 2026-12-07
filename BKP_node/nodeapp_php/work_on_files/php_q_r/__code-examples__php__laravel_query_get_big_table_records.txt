@@ -1,0 +1,2 @@
+__code-examples__php__laravel_query_get_big_table_records__?
+#METHOD 1 DB::table('users')-&gt;orderBy('id')-&gt;chunk(100, function ($users) {     foreach ($users as $user) {         //     } });  #METHOD 2 foreach (DB::table('users')-&gt;orderBy('id')-&gt;cursor() as $flight) {     // }

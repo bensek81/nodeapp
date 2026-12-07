@@ -1,0 +1,2 @@
+__code-examples__java__android_how_to_determine_if_the_edit_text__focus_changes__?
+for (EditText view : editList){    view.setOnFocusChangeListener(focusListener); } .... private OnFocusChangeListener focusListener = new OnFocusChangeListener() {     public void onFocusChange(View v, boolean hasFocus) {         if (hasFocus){              focusedView = v;         } else {              focusedView  = null;         }     } } 

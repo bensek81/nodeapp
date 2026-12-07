@@ -1,0 +1,4 @@
+__code-examples__html__the_function_tag_in_js__?
+&lt;html&gt;   &lt;p id = demo&gt; &lt;/p&gt;   &lt;p&gt; this javascript function is returning the product of p1 and p2.  &lt;script&gt;    function myFunction (p1, p2){    return p1 * p2    }    document.getElementById(&quot;demo&quot;).innerHTML = myFunction(8, 8)   &lt;/script&gt;
+function myFunction() { console.log('Party time') } myFunction();
+&lt;html&gt;     &lt;head&gt;          &lt;/head&gt;     &lt;body&gt;         &lt;p id = demo&gt; &lt;/p&gt;         &lt;script&gt;             function myEquation(p1, p2, p3, p4) {                 return p1 * p2 * p3 * p4             }             document.getElementById(&quot;demo&quot;).innerHTML = myEquation(8, 7, 1, 9);         &lt;/script&gt;         &lt;p&gt; 504 is the answer of my function that made the script say 8x7x1x9.     &lt;/body&gt; &lt;/html&gt;

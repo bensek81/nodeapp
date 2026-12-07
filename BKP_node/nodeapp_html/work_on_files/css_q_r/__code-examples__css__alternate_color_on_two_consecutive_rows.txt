@@ -1,0 +1,2 @@
+__code-examples__css__alternate_color_on_two_consecutive_rows__?
+tr {     background: blue; }  tr:nth-child(4n+1), tr:nth-child(4n+2) {     background: red; }

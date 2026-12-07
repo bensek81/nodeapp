@@ -1,0 +1,2 @@
+__code-examples__cpp__arduino_sprintf_float__?
+// On arduino, sprintf does not support formatting floats, but it can be done  // with some simple integer formatting:  float f = 3.14; sprintf(str, &quot;Float value: %d.%02d&quot;, (int)f, (int)(fabsf(f)*100)%100);  // str will now be: &quot;Float value: 3.14&quot;

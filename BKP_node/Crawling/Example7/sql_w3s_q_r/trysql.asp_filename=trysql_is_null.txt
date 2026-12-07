@@ -1,0 +1,6 @@
+trysql.asp?filename=trysql_is_null__?
+SELECT CustomerName, ContactName, Address
+FROM Customers
+WHERE Address IS NULL;
+
+        

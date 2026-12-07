@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_empty_table_after_closing_modal_using_jquery__?
+$('#yourModalName').on('hidden.bs.modal', function(event) {      $('#yourModalName').empty(); });

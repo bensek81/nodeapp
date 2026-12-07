@@ -1,0 +1,7 @@
+__code-examples__java__string_to_double_java__?
+public class stringtodouble { 	public static void main(String args) {     	String string = &quot;1.23&quot;;       	double decimal = Double.parseDouble(string);     } }
+try {   a = Double.parseDouble(b); } catch (NumberFormatException e) {   //the parseDouble failed and you need to handle it here }
+String str=&quot;122.202&quot;; double dnum = Double.parseDouble(str);
+Double d = Double.valueOf(String str);
+Double myDouble = Double.parseDouble(&quot;23.5&quot;);
+String text = &quot;12.34&quot;; double value = Double.parseDouble(text);

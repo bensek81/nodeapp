@@ -1,0 +1,4 @@
+__code-examples__php__sha256_php__?
+echo hash('sha256', $_POST['ppasscode']);
+$hash = hash('sha256', 'hello, world!'); var_dump($hash); 
+echo hash('sha256', 'some string');

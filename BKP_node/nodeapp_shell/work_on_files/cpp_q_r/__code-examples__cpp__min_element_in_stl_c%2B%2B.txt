@@ -1,0 +1,2 @@
+__code-examples__cpp__min_element_in_stl_c%2B%2B__?
+#include &lt;bits/stdc++.h&gt; using namespace std; int main() {   	vector&lt;int&gt; v{ 9, 4, 7, 2, 5, 10, 11, 12, 1, 3, 6 }; 	int c = *min_element(v.begin(), v.end());        cout&lt;&lt;&quot;Min Element of the vector is &quot;&lt;&lt; c;     return 0; }

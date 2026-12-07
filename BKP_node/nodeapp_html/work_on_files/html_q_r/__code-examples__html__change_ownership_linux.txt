@@ -1,0 +1,3 @@
+__code-examples__html__change_ownership_linux__?
+&lt;!--  This is to change permissions for a directory in linux :  755 is better but for local operations you shoul be ok using 777 the -R is to apply to all containing folders. It stands for recursive. --&gt; &lt;!-- 755 is safer --&gt; chmod 755 -R folder-Name  &lt;!-- 777 is mighty and powerful ;) --&gt; chmod 777 -R folder-Name
+# chown new-owner  filename 

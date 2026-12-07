@@ -1,0 +1,7 @@
+__code-examples__php__remove_last_character_from_string_in_php__?
+//Remove the last character using substr $string = substr($string, 0, -1);
+&lt;?php echo&nbsp;substr('abcdef',0,&nbsp;-1);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;abcde ?&gt;
+echo substr($string, 0, -3);
+$arrStr = 'Str1, Str2, str3, '; echo rtrim($arrStr, &quot;, &quot;); //Str1, Str2, str3 echo substr_replace($arrStr, &quot;&quot;, -2); //Str1, Str2, str3 echo substr($arrStr, 0, -2); // Str1, Str2, str3
+$newarraynama = rtrim($arraynama, &quot;, &quot;); 
+phpCopy&lt;?php $mystring = &quot;This is a PHP program.&quot;; echo(&quot;This is the string before removal: $mystring\n&quot;); $newstring = rtrim($mystring, &quot;. &quot;); echo(&quot;This is the string after removal: $newstring&quot;); ?&gt; 

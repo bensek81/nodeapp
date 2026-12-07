@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__react__center_an_element_react_native__?
+   
+var styles = StyleSheet.create({
+    content:{
+        flex:1,
+        flexDirection:'row',
+        alignItems:'center',
+        justifyContent:'center'
+    },
+   …
+});__code-examples__javascript__frameworks__react__center_an_element_react_native__?
+// Add these styles to a parent element (could be a view)
+   
+const styles = StyleSheet.create({
+    parent:{
+        flex:1, // Covers the available space
+        justifyContent:"center", // aligns through main axis
+        alignItems:"center" // aligns though secondary axis
+    }
+});

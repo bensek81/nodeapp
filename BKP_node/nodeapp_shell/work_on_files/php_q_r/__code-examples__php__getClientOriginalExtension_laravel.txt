@@ -1,0 +1,4 @@
+__code-examples__php__getClientOriginalExtension_laravel__?
+$extension = Input::file('photo')-&gt;getClientOriginalExtension();
+$name = Input::file('photo')-&gt;getClientOriginalName();
+if (Input::file('photo')-&gt;isValid()) {     // }

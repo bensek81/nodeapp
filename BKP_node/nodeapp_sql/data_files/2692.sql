@@ -1,0 +1,23 @@
+2692
+
+Tue Oct 12 2021 10:58:08 GMT+0100 (GMT+01:00)
+
+ oracle cpu per session
+
+SELECT
+  ss.USERNAME,
+  se.SID,
+  se.VALUE / 100 CPU_USAGE_SECONDS
+FROM
+  V $ SESSION ss,
+  V $ SESSTAT se,
+  V $ STATNAME sn
+WHERE
+  se.STATISTIC # = sn.STATISTIC #
+  AND NAME LIKE '%CPU used by this session%'
+  AND se.SID = ss.SID
+  AND ss.STATUS = 'ACTIVE'
+  AND ss.USERNAME IS NOT NULL
+ORDER BY
+  VALUE DESC;
+

@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__react__set_className_with_ref_react__?
+class Test extends Component {
+    constructor(props){
+        //codes
+    }
+
+    hide = () => {
+        const span = this.refs.spanLoading;
+        span.ClassName = "hidden";
+    }
+
+    render() {
+
+        return (
+            <span ref="spanLoading" id="test-id" className="">The Quick Brown Fox.</span>
+
+            <button onClick={() => this.hide()}>Hide</button>
+        );
+    }
+}
+
+export default Test;

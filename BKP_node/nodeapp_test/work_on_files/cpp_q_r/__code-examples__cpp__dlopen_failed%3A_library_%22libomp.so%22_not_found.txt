@@ -1,0 +1,2 @@
+__code-examples__cpp__dlopen_failed%3A_library_%22libomp.so%22_not_found__?
+#I have changed flags in CMakeLists.txt as following: set(CMAKE_C_FLAGS &quot;${CMAKE_C_FLAGS} -fopenmp -static-openmp&quot;) set(CMAKE_CXX_FLAGS &quot;${CMAKE_CXX_FLAGS} -fopenmp -static-openmp&quot;)

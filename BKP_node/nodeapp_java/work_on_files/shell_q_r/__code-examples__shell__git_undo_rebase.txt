@@ -1,0 +1,5 @@
+__code-examples__shell__git_undo_rebase__?
+git reflog 
+git reset --hard ORIG_HEAD 
+git reset --hard HEAD@{5} 
+git reflog # determine pre-rebase head number, N git reset --hard HEAD@{N}

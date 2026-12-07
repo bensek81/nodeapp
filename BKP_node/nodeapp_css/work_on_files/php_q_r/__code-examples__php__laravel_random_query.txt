@@ -1,0 +1,4 @@
+__code-examples__php__laravel_random_query__?
+Model::select('column')-&gt;where('column','value')-&gt;inRandomOrder()     -&gt;limit(2) // here is yours limit     -&gt;get();  ------------------ OR --------------------  Model::inRandomOrder()-&gt;select('column')-&gt;where('column','value')-&gt;first();
+User::all()-&gt;random(); User::all()-&gt;random(10); // The amount of items you wish to receive
+User::inRandomOrder()-&gt;limit(5)-&gt;get();

@@ -1,0 +1,4 @@
+__code-examples__python__python_download_image__?
+import urllib.request  image_url = 'https://bit.ly/2XuVzB4' #the image on the web save_name = 'my_image.jpg' #local name to be saved urllib.request.urlretrieve(image_url, save_name)
+import urllib.request imgURL = &quot;http://site.meishij.net/r/58/25/3568808/a3568808_142682562777944.jpg&quot;  urllib.request.urlretrieve(imgURL, &quot;D:/abc/image/local-filename.jpg&quot;) 
+import requests with open('00000001.jpg','wb') as f: 	f.write(requests.get('http://www.gunnerkrigg.com//comics/00000001.jpg').content) 

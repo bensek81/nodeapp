@@ -1,0 +1,2 @@
+__code-examples__css__css_absolute_from_center_and_not_corner__?
+this makes it so position absolute focuses in the middle of the element instead of the top-left corner  .parent{   position: relative; } .child-element-you-want-centered {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }

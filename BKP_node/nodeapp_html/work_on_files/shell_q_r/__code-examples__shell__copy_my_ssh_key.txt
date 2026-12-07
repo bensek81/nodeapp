@@ -1,0 +1,3 @@
+__code-examples__shell__copy_my_ssh_key__?
+clip &lt; ~/.ssh/id_rsa.pub
+ssh-copy-id -i ~/.ssh/mykey user@host

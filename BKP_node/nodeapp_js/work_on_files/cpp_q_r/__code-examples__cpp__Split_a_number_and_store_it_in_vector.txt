@@ -1,0 +1,2 @@
+__code-examples__cpp__Split_a_number_and_store_it_in_vector__?
+#include &lt;bits/stdc++.h&gt; using namespace std; main() { 	int n = 1213456; 	vector&lt;int&gt; v; 	for(; n; n/=10)   		v.push_back( n%10 ); 	reverse(v.begin(), v.end()); 	for (auto &amp;i : v) cout&lt;&lt;i; }

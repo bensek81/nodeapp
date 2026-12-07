@@ -1,0 +1,54 @@
+__code-examples__javascript__frameworks__react__firebase_for_React_Native__?
+import { firebase } from "@firebase/app";
+//import modules
+import "@firebase/auth";
+
+const firebaseConfig = {
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+};
+
+//Delete that after realisation of authContext !!
+if (!firebase.apps.length) {
+  firebase.initializeApp(firebaseConfig);
+}
+
+
+//Auth with email and password
+//Put into export App
+const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  useEffect(() => {
+    firebase
+      .auth()
+      .signInWithEmailAndPassword("email@email.com", "password")
+      .then((user) => {
+        console.log(user);
+        setIsAuthenticated(true);
+      })
+      .catch((e) => {
+        console.log(e);
+      });
+  }, []);__code-examples__javascript__frameworks__react__firebase_for_React_Native__?
+// Using npm
+npm install --save @react-native-firebase/app
+
+# create your firebase android project and follow the steps for implementations. 
+# check: https://rnfirebase.io/#generating-android-credentials
+
+
+
+__code-examples__javascript__frameworks__react__firebase_for_React_Native__?
+/* Answer to: "react native firebase" */
+
+/*
+  React Native Firebase is the officially recommended collection
+  of packages that brings React Native support for all Firebase
+  services on both Android and iOS apps.
+*/__code-examples__javascript__frameworks__react__firebase_for_React_Native__?
+apply plugin: 'com.android.application'
+apply plugin: 'com.google.gms.google-services' // <- Add this line

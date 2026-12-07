@@ -1,0 +1,2 @@
+__code-examples__php__regex_to_check_date_format_php__?
+if (preg_match(&quot;/\d{4}\-\d{2}-\d{2}/&quot;, $date)) {     echo 'true'; } else {     echo 'false'; }

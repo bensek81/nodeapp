@@ -1,0 +1,3 @@
+__code-examples__python__python_b_to_string__?
+# utf-8 is used here because it is a very common encoding, but you # need to use the encoding your data is actually in. bytes = b'abcde' bytes.decode(&quot;utf-8&quot;)  'abcde'
+b'hello'.decode(encoding=&quot;utf-8&quot;) 

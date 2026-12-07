@@ -1,0 +1,4 @@
+__code-examples__php__validate_time_in_laravel__?
+ $request-&gt;validate([         'start_date' =&gt; 'date_format:d/m/Y',         'end_date' =&gt; 'date_format:d/m/Y'     ]);
+public function store(Illuminate\Http\Request $request) {     $this-&gt;validate($request, [         'time_start' =&gt; 'date_format:H:i',         'time_end' =&gt; 'date_format:H:i|after:time_start',     ]);      // do other stuff }
+ 'day'            =&gt;  'required|date',

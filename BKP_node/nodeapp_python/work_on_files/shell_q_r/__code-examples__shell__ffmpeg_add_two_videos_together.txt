@@ -1,0 +1,2 @@
+__code-examples__shell__ffmpeg_add_two_videos_together__?
+$ cat mylist.txt file '/path/to/file1' file '/path/to/file2' file '/path/to/file3'      $ ffmpeg -f concat -safe 0 -i mylist.txt -c copy output.mp4 

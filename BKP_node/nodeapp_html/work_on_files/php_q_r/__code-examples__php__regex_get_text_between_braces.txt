@@ -1,0 +1,2 @@
+__code-examples__php__regex_get_text_between_braces__?
+$text = 'ignore everything except this {{ text1  }}'; preg_match('#\{\{(.*?)\}\}#', $text, $match); var_dump($match); 

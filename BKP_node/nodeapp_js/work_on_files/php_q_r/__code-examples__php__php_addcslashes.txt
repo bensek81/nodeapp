@@ -1,0 +1,4 @@
+__code-examples__php__php_addcslashes__?
+$str = addslashes('What does &quot;yolo&quot; mean?'); echo($str); $str = addcslashes('What does &quot;yolo&quot; mean?','?'); echo($str);
+$str = addslashes('What does &quot;yolo&quot; mean?'); echo($str);
+$str = addslashes('What does &quot;yolo&quot; mean?'); // for either ' or &quot; echo($str); $str = addcslashes('What does &quot;yolo&quot; mean?','?'); // specify charaters to preceed by \ echo($str);

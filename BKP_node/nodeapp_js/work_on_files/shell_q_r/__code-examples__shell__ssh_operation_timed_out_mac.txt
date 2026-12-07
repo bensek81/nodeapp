@@ -1,0 +1,2 @@
+__code-examples__shell__ssh_operation_timed_out_mac__?
+$ ping server_address $ traceroute server_address $ ssh -v login_name@server_address # Please check that you are connecting # to your targeted server with the right network interface.  # If you suspect a legitimate or accidental filtering, # you will be able to diagnose it with:  $ nmap -Pn -p22 server_address

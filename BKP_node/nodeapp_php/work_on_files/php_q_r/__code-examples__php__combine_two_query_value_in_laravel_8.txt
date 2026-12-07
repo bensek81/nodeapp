@@ -1,0 +1,2 @@
+__code-examples__php__combine_two_query_value_in_laravel_8__?
+ // get all film projects $filmProjects= FilmProject::all();   // get all new media projects $newMediaProjects=  NewMediaProject::all();   // merge projects, foreach($filmProjects as $filmProject) {     $newMediaProjects-&gt;add($filmProject); }   // or we can also do this $newMediaProjects-&gt;toBase()-&gt;merge($filmProjects);   dd($newMediaProjects-&gt;toArray());

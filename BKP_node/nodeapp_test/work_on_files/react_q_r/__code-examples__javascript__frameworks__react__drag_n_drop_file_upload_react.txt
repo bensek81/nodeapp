@@ -1,0 +1,27 @@
+__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+<FileDrop
+  onTargetClick={onTargetClick}__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+const onFileInputChange = (event) => {
+  const { files } = event.target;
+  // do something with your files...
+}__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+nvm use # Probably optional, but it can't hurt
+
+cd file-drop
+npm install
+npm start
+
+cd demo
+npm install
+npm start
+__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+const fileInputRef = useRef(null);__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+const onTargetClick = () => {
+  fileInputRef.current.click()
+}__code-examples__javascript__frameworks__react__drag_n_drop_file_upload_react__?
+<input
+  onChange={onFileInputChange}
+  ref={fileInputRef}
+  type="file"
+  className="hidden"
+/>

@@ -1,0 +1,2 @@
+__code-examples__cpp__find_min_and_max_in_array_c%2B%2B__?
+#include&lt;iostream&gt;  using namespace std;  public void getMax_MinValue(int arr[]) {     int max, min;      max = arr[0];     min = arr[0];     for (int i = 0; i &lt; sizeof(arr); i++)     {         if (max &lt; arr[i])             max = arr[i];         else if (min &gt; arr[i])             min = arr[i];     }      cout &lt;&lt; &quot;Largest element : &quot; &lt;&lt; max;     cout &lt;&lt; &quot;Smallest element : &quot; &lt;&lt; min;   }

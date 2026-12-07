@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_toggle_checkbox__?
+checkBoxes.attr(&quot;checked&quot;, !checkBoxes.attr(&quot;checked&quot;));
+$(&quot;#chkAll&quot;).on(&quot;click&quot;,function(){     $(&quot;input[name=checkBoxName]&quot;).prop(&quot;checked&quot;,$(this).prop(&quot;checked&quot;)); }); 
+$(document).ready(function() {     $(&quot;#select-all-teammembers&quot;).click(function() {         var checkBoxes = $(&quot;input[name=recipients\\[\\]]&quot;);         checkBoxes.prop(&quot;checked&quot;, !checkBoxes.prop(&quot;checked&quot;));     });                  }); 

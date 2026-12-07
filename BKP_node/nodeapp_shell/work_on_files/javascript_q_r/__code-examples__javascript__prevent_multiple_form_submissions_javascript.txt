@@ -1,0 +1,2 @@
+__code-examples__javascript__prevent_multiple_form_submissions_javascript__?
+var form = document.getElementById('formID'); var submitButton = document.getElementById('submitID');  form.addEventListener('submit', function() {     // Disable the submit button    submitButton.setAttribute('disabled', 'disabled');     // Change the &quot;Submit&quot; text    submitButton.value = 'Please wait...'; 			 }, false);

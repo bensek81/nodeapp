@@ -1,0 +1,3 @@
+__code-examples__javascript__pass_header_in_ajax__?
+$.ajax({     url: &quot;/test&quot;,     headers: {&quot;X-Test-Header&quot;: &quot;test-value&quot;} });
+$.ajax({   type: &quot;POST&quot;,   beforeSend: function(request) {     request.setRequestHeader(&quot;Authority&quot;, authorizationToken);   },   url: &quot;entities&quot;,   data: &quot;json=&quot; + escape(JSON.stringify(createRequestObject)),   processData: false,   success: function(msg) {     $(&quot;#results&quot;).append(&quot;The result =&quot; + StringifyPretty(msg));   } });

@@ -1,0 +1,2 @@
+__code-examples__python__add_self_role_with_discord_bot_python__?
+@async def on_message(message):      if message.content == &quot;give me admin&quot;            role = discord.utils.get(server.roles, name=&quot;Admin&quot;)            await client.add_roles(message.author.id, role)

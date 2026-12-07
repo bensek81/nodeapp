@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__jquery__get_id_of_first_td_jquery__?
+$(".hit").click(function(){    
+   var value=$(this).closest('tr').children('td:first').text();
+   alert(value);    
+});

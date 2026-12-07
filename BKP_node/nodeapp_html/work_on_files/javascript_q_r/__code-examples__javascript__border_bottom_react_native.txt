@@ -1,0 +1,2 @@
+__code-examples__javascript__border_bottom_react_native__?
+It seems borderBottom doesn't work for the Text component. You can either add a View wrapper and supply borderBottom to it or add a TextInput and make editable={false}  &lt;View style={styles.headerWrapper}&gt;     &lt;Text style={styles.header}&gt; Registration &lt;/Text&gt;  &lt;/View&gt; ...  headerWrapper: {     borderBottomColor: 'red',     borderBottomWidth: 2,     marginBottom: 30, }, header: {     fontSize: 36,     alignSelf: 'auto',     color: 'red',  },

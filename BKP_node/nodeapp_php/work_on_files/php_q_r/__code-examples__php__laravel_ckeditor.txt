@@ -1,0 +1,3 @@
+__code-examples__php__laravel_ckeditor__?
+composer require unisharp/laravel-ckeditor 
+    &lt;script src=&quot;/vendor/unisharp/laravel-ckeditor/ckeditor.js&quot;&gt;&lt;/script&gt;     &lt;script src=&quot;/vendor/unisharp/laravel-ckeditor/adapters/jquery.js&quot;&gt;&lt;/script&gt;     &lt;script&gt;         $('textarea').ckeditor();         // $('.textarea').ckeditor(); // if class is prefered.     &lt;/script&gt;

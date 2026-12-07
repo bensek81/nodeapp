@@ -1,0 +1,5 @@
+__code-examples__shell__ubuntu_install_gimp__?
+#ubuntu 20.04 upwards sudo apt update sudo apt install gimp 
+sudo apt-get autoremove gimp gimp-plugin-registry sudo add-apt-repository ppa:otto-kesselgulasch/gimp sudo apt-get update sudo apt-get install gimp 
+sudo snap install gimp
+sudo add-apt-repository ppa:otto-kesselgulasch/gimp-edge &amp;&amp; sudo apt update &amp;&amp; sudo apt install gimp gimp-gmic

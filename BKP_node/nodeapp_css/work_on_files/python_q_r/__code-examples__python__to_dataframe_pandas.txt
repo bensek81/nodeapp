@@ -1,0 +1,6 @@
+__code-examples__python__to_dataframe_pandas__?
+df = pd.DataFrame(my_series) 
+&gt;&gt;&gt; s = pd.Series([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;], ...               name=&quot;vals&quot;) &gt;&gt;&gt; s.to_frame()   vals 0    a 1    b 2    c 
+df = pd.DataFrame([s]) print (df)          product_id_y  count 6159402       1159730      1
+pd.DataFrame({'email':sf.index, 'list':sf.values})
+df = my_series.to_frame() 

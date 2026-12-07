@@ -1,0 +1,2 @@
+__code-examples__cpp__remove_item_from_layout__?
+QLayoutItem* item; while ( ( item = layout-&gt;takeAt( 0 ) ) != NULL ) {     delete item-&gt;widget();     delete item; } delete m_view-&gt;layout();

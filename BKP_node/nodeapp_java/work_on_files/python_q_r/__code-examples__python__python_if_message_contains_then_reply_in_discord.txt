@@ -1,0 +1,2 @@
+__code-examples__python__python_if_message_contains_then_reply_in_discord__?
+@client.event async def on_message(message):   if message.author == client.user:     return      #MSG   msg = message.content      if any(word in msg for word in keyword):     #reply     await message.channel.send(&quot;ABC&quot;)  #keywords keyword = [&quot;1&quot;, &quot;2&quot;, &quot;3&quot;]

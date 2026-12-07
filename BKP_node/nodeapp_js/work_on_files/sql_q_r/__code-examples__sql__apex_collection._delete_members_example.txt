@@ -1,0 +1,2 @@
+__code-examples__sql__apex_collection._delete_members_example__?
+BEGIN     APEX_COLLECTION.DELETE_MEMBER(         p_collection_name =&gt; 'EMPLOYEES_CL',         p_seq =&gt; '2');	-- sequence ID of the collection member to be deleted  	-- Deletes all members having 'ADMIN' for attr n&deg;5     APEX_COLLECTION.DELETE_MEMBERS(             p_collection_name =&gt; 'EMPLOYEE_CL',             p_attr_number =&gt; 5,             p_attr_value =&gt; 'ADMIN'); END;

@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__react_export__?
+import React from 'react';
+import {Text} from 'react-native';
+
+export default function Cat() {
+  return (
+    <Text>Hello, I am your cat!</Text>
+  );
+}__code-examples__javascript__frameworks__react__react_export__?
+/* ###### Export in React.js ###### */
+// Exporting default export:
+export default GIVEN_NAME
+
+// Exporting named values:
+export { PARA_NAME }__code-examples__javascript__frameworks__react__react_export__?
+//Export single component in react.js
+import React from "react";
+
+function MyInfo() {
+    return (
+      <div>
+        <h1>Swapnil</h1>
+        <p>Hy this is Swapnil, I have no idea who I am</p>
+        <ul>
+          <li>Ladakh</li>
+          <li>Himachal Pradesh</li>
+          <li>Vellangiri Mountains</li>
+        </ul>
+      </div>
+    )
+  }
+
+export default MyInfo

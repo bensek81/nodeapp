@@ -1,0 +1,2 @@
+__code-examples__html__innerHTML_pug%2Fjade__?
+The syntax you need is :  !{yourJsVariable} if you use #{yourJsVariable} it shows consider it as string, but with !{} it doesn't.

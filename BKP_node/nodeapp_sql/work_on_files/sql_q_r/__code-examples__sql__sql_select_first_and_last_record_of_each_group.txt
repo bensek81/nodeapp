@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_first_and_last_record_of_each_group__?
+select v.* from (select v.*,              row_number() over (partition by vehicleid, tripid order by datetime asc) as seqnum_asc,              row_number() over (partition by vehicleid, tripid order by datetime desc) as seqnum_desc       from vehicles v      ) v where seqnum_asc = 1 or seqnum_desc = 1;

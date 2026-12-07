@@ -1,0 +1,2 @@
+__code-examples__javascript__await_async_sleep__?
+const sleep = (milliseconds) =&gt; {   return new Promise(resolve =&gt; setTimeout(resolve, milliseconds)) }  /*Use like so*/  async function timeSensativeAction(){ //must be async func   //do something here   await sleep(5000) //wait 5 seconds   //continue on... }  

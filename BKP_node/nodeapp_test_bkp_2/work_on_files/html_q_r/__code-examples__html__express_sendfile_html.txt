@@ -1,0 +1,4 @@
+__code-examples__html__express_sendfile_html__?
+var express = require('express'); var app = express(); var path = require('path');  // viewed at http://localhost:8080 app.get('/', function(req, res) {     res.sendFile(path.join(__dirname + '/index.html')); });  app.listen(8080);
+res.sendFile(path.join(__dirname + '/index.html'));
+app.get('/', function(req, res){   res.sendFile('index.html'); });  

@@ -1,0 +1,2 @@
+__code-examples__javascript__remove_all_characters_from_string_javascript__?
+const string = &quot;hello world 123&quot;;  // remove all o's from the string string.replace(/o/g, &quot;&quot;) // &quot;hell wrld 123&quot;  // remove all letters from the string string.replace(/[A-Za-z]/g, &quot;&quot;) // &quot;  123&quot;  // remove all digits from the string string.replace(/\d/g, &quot;&quot;) // &quot;hello world &quot;

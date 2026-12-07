@@ -1,0 +1,7 @@
+__code-examples__python__np.random.seed__?
+import numpy as np np.random.seed(42) random_numbers = np.random.random(size=4) random_numbers 
+&gt;&gt;&gt; import numpy as np &gt;&gt;&gt;  &gt;&gt;&gt; np.random.seed(0) &gt;&gt;&gt;  &gt;&gt;&gt; np.random.rand(3) array([0.5488135 , 0.71518937, 0.60276338]) &gt;&gt;&gt; np.random.rand(3) array([0.54488318, 0.4236548 , 0.64589411]) &gt;&gt;&gt;  &gt;&gt;&gt;  &gt;&gt;&gt; np.random.seed(1) &gt;&gt;&gt;  &gt;&gt;&gt; np.random.rand(3) array([4.17022005e-01, 7.20324493e-01, 1.14374817e-04]) &gt;&gt;&gt; np.random.rand(3) array([0.30233257, 0.14675589, 0.09233859]) &gt;&gt;&gt;  &gt;&gt;&gt;  &gt;&gt;&gt; np.random.seed(0) &gt;&gt;&gt;  &gt;&gt;&gt; np.random.rand(3) array([0.5488135 , 0.71518937, 0.60276338]) &gt;&gt;&gt; np.random.rand(3) array([0.54488318, 0.4236548 , 0.64589411])
+numpy.random.seed()
+np.random.seed(0) np.random.randint(10, size = 5)
+&gt;&gt;&gt; numpy.random.seed(0) ; numpy.random.rand(4) array([ 0.55,  0.72,  0.6 ,  0.54]) &gt;&gt;&gt; numpy.random.seed(0) ; numpy.random.rand(4) array([ 0.55,  0.72,  0.6 ,  0.54]) 
+array([0.3745012, 0.95071431, 0.73199394, 0.59865848]) 

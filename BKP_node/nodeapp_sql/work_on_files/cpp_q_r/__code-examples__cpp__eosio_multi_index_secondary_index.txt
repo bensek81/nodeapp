@@ -1,0 +1,2 @@
+__code-examples__cpp__eosio_multi_index_secondary_index__?
+voting::identity_index identities(_self, _self.value); auto idx = identities.get_index&lt;&quot;byhash&quot;_n&gt;(); auto itr = idx.find(out); eosio_assert(itr == identities.end(), &quot;User already registered to vote!&quot;);

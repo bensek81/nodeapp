@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__node_change_version_windows__?
+npm install -g node@<version>nvm use --delete-prefix $NODE_VERSION
+
+example:
+nvm use --delete-prefix v8.9.4

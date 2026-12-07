@@ -1,0 +1,5 @@
+__code-examples__sql__row_number_mysql__?
+//number of rows retrieved from a query &lt;?php  $link&nbsp;=&nbsp;mysql_connect(&quot;localhost&quot;,&nbsp;&quot;mysql_user&quot;,&nbsp;&quot;mysql_password&quot;); mysql_select_db(&quot;database&quot;,&nbsp;$link);  $result&nbsp;=&nbsp;mysql_query(&quot;SELECT&nbsp;*&nbsp;FROM&nbsp;table1&quot;,&nbsp;$link); $num_rows&nbsp;=&nbsp;mysql_num_rows($result);  echo&nbsp;&quot;$num_rows&nbsp;Rows\n&quot;;  ?&gt;  
+SELECT row_number() over ( order by firstName) RowNumberSqeuence,FirstName from rowNumberDemo  order by FirstName;
+                                     set @row_number := 0;  SELECT      @row_number:=CASE         WHEN @customer_no = customerNumber  			THEN @row_number + 1         ELSE 1     END AS num,     @customer_no:=customerNumber customerNumber,     paymentDate,     amount FROM     payments ORDER BY customerNumber;
+SET @row_number = 0;  SELECT      (@row_number:=@row_number + 1) AS num,      firstName,      lastName FROM     employees ORDER BY firstName, lastName     LIMIT 5;

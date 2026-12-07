@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript__anagram_check__?
+const areAnagram = (str1, str2) =&gt; str1.toLowerCase().split('').sort().join('') === str2.toLowerCase().split('').sort().join('');  // Examples areAnagram('listen', 'silent');         // true areAnagram('they see', 'the eyes');     // true areAnagram('node', 'deno');             // true
+function isAnagram(stringA, stringB) {   // Sanitizing   stringA = stringA.toLowerCase().replace(/[\W_]+/g, &quot;&quot;);   stringB = stringB.toLowerCase().replace(/[\W_]+/g, &quot;&quot;);    // sorting   const stringASorted = stringA.split(&quot;&quot;).sort().join(&quot;&quot;);   const stringBSorted = stringB.split(&quot;&quot;).sort().join(&quot;&quot;);    return stringASorted === stringBSorted; }
+function anagram(name, words) { 	name =  name.toLowerCase().split('').sort().join('').trim();   words = words.join('').toLowerCase().split('').sort().join('');   return name === words; }

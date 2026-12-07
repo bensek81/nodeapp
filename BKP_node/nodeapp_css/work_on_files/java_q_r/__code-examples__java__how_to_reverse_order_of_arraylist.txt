@@ -1,0 +1,2 @@
+__code-examples__java__how_to_reverse_order_of_arraylist__?
+ArrayList&lt;Integer&gt; arrlist = new ArrayList&lt;Integer&gt;(); //This is how to reverse arrlist's oringinal order. Collections.reverse(arrlist);  //This is how to sort in a reverse order  Collections.sort(arrlist, Collections.reverseOrder());

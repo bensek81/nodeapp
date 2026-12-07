@@ -1,0 +1,2 @@
+__code-examples__python__how_to_change_number_of_steps_in_tensorflow_object_detection_api__?
+python model_main_tf2.py --pipeline_config_path=training/ssd_efficientdet_d0_512x512_coco17_tpu-8.config --num_train_steps=5000 --model_dir=training --alsologtostderr

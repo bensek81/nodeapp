@@ -1,0 +1,4 @@
+__code-examples__php__dump_php_array_into_javascript_array__?
+var arrNums = json_encode(&lt;?php echo $arrNums; ?&gt;);
+var js_array = [&lt;?php echo '&quot;'.implode('&quot;,&quot;',  $disabledDaysRange ).'&quot;' ?&gt;]; 
+//in js do this var masterarray =  &lt;?php echo '[&quot;' . implode('&quot;, &quot;', $masterarray) . '&quot;]' ?&gt;;

@@ -1,0 +1,7 @@
+__code-examples__python__pip_install_pandas__?
+pip install pandas
+sudo pip3 install pandas
+# install pandas (basic, if path is not set yet) py -m pip install pandas # or set PATH to use pip: setx PATH &quot;%PATH%;C:\&lt;path\to\python\directory\&gt;\Scripts&quot; pip install pandas # if &quot;connection error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed&quot; [!]: py -m pip install --trusted-host pypi.python.org pip pandas # if PermissionError: [WinError 5] Access is denied py -m pip install --user pandas # or via creating a virtual environment venv: py -m venv c:\path\to\new\environment # then execute: c:\path\to\new\environment\Scripts\activate.bat
+pip install pandas 
+C:\&gt; py      -m pip install pandas  %= one of Python on the system =% C:\&gt; py -2   -m pip install pandas  %= one of Python 2 on the system =% C:\&gt; py -2.7 -m pip install pandas  %= only for Python 2.7 =% C:\&gt; py -3   -m pip install pandas  %= one of Python 3 on the system =% C:\&gt; py -3.6 -m pip install pandas  %= only for Python 3.6 =% 
+conda install pandas

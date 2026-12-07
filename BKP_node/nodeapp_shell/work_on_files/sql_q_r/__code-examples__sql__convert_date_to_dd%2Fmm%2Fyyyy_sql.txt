@@ -1,0 +1,5 @@
+__code-examples__sql__convert_date_to_dd%2Fmm%2Fyyyy_sql__?
+SELECT CONVERT(varchar(10), CONVERT(date, '13/12/2016', 103), 120)
+Cast( '2011-07-07' as date ) as convertedDate
+select CONVERT(char(10), GetDate(),103) /* 30/06/2021 */
+select CONVERT(char(10), GetDate(),126) /* 2020-12-23 */

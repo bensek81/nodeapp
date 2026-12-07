@@ -1,0 +1,2 @@
+__code-examples__javascript__sanitise_string_js__?
+function sanitizeString(str){     str = str.replace(/[^a-z0-9&aacute;&eacute;&iacute;&oacute;&uacute;&ntilde;&uuml; \.,_-]/gim,&quot;&quot;);     return str.trim(); }

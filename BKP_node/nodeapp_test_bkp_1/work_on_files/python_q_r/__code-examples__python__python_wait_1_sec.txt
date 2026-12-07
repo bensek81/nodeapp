@@ -1,0 +1,4 @@
+__code-examples__python__python_wait_1_sec__?
+import time &nbsp; # Wait for 5 seconds time.sleep(5) &nbsp; # Wait for 300 milliseconds # .3 can also be used time.sleep(.300) 
+import time while True:     print(&quot;This prints once a minute.&quot;)     time.sleep(60) # Delay for 1 minute (60 seconds).
+from time import sleep sleep(2)    print(&quot;hello world&quot;)

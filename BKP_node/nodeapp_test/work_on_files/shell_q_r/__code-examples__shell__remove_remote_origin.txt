@@ -1,0 +1,4 @@
+__code-examples__shell__remove_remote_origin__?
+git remote remove origin 
+$ git remote -v # View current remotes &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push) &gt; destination  https://github.com/FORKER/REPOSITORY.git (fetch) &gt; destination  https://github.com/FORKER/REPOSITORY.git (push)  $ git remote rm destination # Remove remote $ git remote -v # Verify it's gone &gt; origin  https://github.com/OWNER/REPOSITORY.git (fetch) &gt; origin  https://github.com/OWNER/REPOSITORY.git (push)
+# The example will remove the github remote.  # Note that the command will not delete the repository,  # just the local reference. git remote rm origin

@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_delete_limit__?
+DELETE FROM logtable WHERE ctid IN (     SELECT ctid     FROM logtable     ORDER BY timestamp     LIMIT 10 ) 

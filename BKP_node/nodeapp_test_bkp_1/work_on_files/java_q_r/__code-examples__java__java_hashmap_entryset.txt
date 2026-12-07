@@ -1,0 +1,2 @@
+__code-examples__java__java_hashmap_entryset__?
+for (Map.Entry&lt;String, String&gt; entry : yourHashMap.entrySet()) { 	System.out.println(entry.getKey() + &quot; = &quot; + entry.getValue()); }

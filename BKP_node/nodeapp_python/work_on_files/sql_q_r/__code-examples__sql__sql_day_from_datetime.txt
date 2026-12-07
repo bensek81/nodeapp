@@ -1,0 +1,3 @@
+__code-examples__sql__sql_day_from_datetime__?
+SELECT DATENAME(dw,'09/23/2013') as theDayName  
+SET @@lc_time_names = 'fr_FR'; SELECT DAYNAME('2000-01-01') dayname; +---------+ | dayname | +---------+ | samedi  | +---------+

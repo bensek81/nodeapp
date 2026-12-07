@@ -1,0 +1,2 @@
+__code-examples__python__django_making_a_custom_403_page__?
+def csrf_failure(request, reason=&quot;&quot;):       context = RequestContext(request)       response = render_to_response('error403.html', context)       response.status_code = 403       return response

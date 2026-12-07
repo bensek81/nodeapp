@@ -1,0 +1,4 @@
+__code-examples__php__remove_last_comma_from_string_php__?
+rtrim($my_string, ','); 
+$string = rtrim($string, ',');
+echo substr($string, 0, -2);

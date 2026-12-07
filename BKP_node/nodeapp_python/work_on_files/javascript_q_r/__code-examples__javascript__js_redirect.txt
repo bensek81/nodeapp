@@ -1,0 +1,7 @@
+__code-examples__javascript__js_redirect__?
+// similar behavior as an HTTP redirect window.location.replace(&quot;http://stackoverflow.com&quot;);  // similar behavior as clicking on a link window.location.href = &quot;http://stackoverflow.com&quot;;
+&lt;script&gt;   window.location.href = &quot;http://mywebsite.com/home.html&quot;; &lt;/script&gt;
+&lt;button onclick=&quot;location.href='www.yoursite.com'&quot;&gt;Click Me&lt;/button&gt;
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+// similar as an HTTP redirect, page will be not in browser history window.location.replace(&quot;/replaced.html&quot;);  // similar as clicking on a link, page will be on history :-) window.location.href = &quot;/replaced.html&quot;; 
+window.location.href = &quot;https://your_website.php/page2.php; // to remove actual address from the history: window.location.replace = &quot;https://your_website.php/page2.php;

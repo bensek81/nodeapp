@@ -1,0 +1,3 @@
+__code-examples__javascript__jquery_cast_to_string__?
+value.toString() String(value) value + &quot;&quot;
+var $elem = $('&lt;a href=&quot;#&quot;&gt;Some element&lt;/a&gt;'); console.log(&quot;HTML is: &quot; + $elem.get(0).outerHTML);

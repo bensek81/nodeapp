@@ -1,0 +1,7 @@
+__code-examples__javascript__last_index_array_javascript__?
+let arr = [1,2,3] arr[arr.length - 1] //returns last element in an array
+var my_array = /* some array here */; var last_element = my_array[my_array.length - 1];
+var myArray = [1, 2, 3, 4]; myArray[myArray.length - 1];
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;];  var green = colors[colors.length - 1]; //get last item in the array  
+var last = arr.slice(-1)[0]
+const str = &quot;Users/Edit/12345&quot;; let idx = str.lastIndexOf(&quot;/&quot;); // returns 10 idx = str.lastIndexOf(&quot;x&quot;); // returns -1  idx = str.lastIndexOf(&quot;Edit&quot;) // returns 6 idx = str.lastIndexOf(&quot;edit&quot;) // returns -1 -- case sensitive  // add &quot;from&quot; parameter // the search happens backwards, starting at the provided from parameter idx = str.lastIndexOf(&quot;s&quot;); // returns 4 idx = str.lastIndexOf(&quot;s&quot;, 3); // returns 1 

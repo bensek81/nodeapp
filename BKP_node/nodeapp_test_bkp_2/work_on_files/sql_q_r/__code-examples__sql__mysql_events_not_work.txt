@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_events_not_work__?
+SET GLOBAL event_scheduler = ON; SHOW PROCESSLIST; select @@event_scheduler;  it will return ON

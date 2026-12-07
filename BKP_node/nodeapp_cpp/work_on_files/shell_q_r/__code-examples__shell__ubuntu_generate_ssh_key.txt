@@ -1,0 +1,6 @@
+__code-examples__shell__ubuntu_generate_ssh_key__?
+ssh-keygen -t rsa -b 4096 ssh-keygen -t dsa ssh-keygen -t ecdsa -b 521 ssh-keygen -t ed25519
+ssh-keygen -t rsa -C &quot;your_email@example.com&quot;
+ssh-keygen -t rsa 4056
+cat ~/.ssh/id_rsa.pub | ssh username@remote_host &quot;mkdir -p ~/.ssh &amp;&amp; touch ~/.ssh/authorized_keys &amp;&amp; chmod -R go= ~/.ssh &amp;&amp; cat &gt;&gt; ~/.ssh/authorized_keys&quot; 
+ssh-copy-id -i ~/.ssh/id_rsa.pub user@server

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_the_nth_child_of_dom_js__?
+ //method one    var c = document.getElementById(&quot;myDIV&quot;).childNodes;   c[1].style.backgroundColor = &quot;yellow&quot;;//first child   c[2].style.backgroundColor = &quot;red&quot;;//second child   c[-1].style.backgroundColor = &quot;green&quot;;//last child   c[-2].style.backgroundColor = &quot;blue&quot;;//secound last child //method two  let nth-child = document.querySeletorAll('myDiv:nth-child(n)');//gives nth child 

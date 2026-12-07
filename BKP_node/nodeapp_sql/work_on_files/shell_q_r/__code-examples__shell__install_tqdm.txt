@@ -1,0 +1,4 @@
+__code-examples__shell__install_tqdm__?
+pip install tqdm
+sudo pip3 install tqdm
+from tqdm import tqdm for i in tqdm(range(10000)):     pass 

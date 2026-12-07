@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_get_file_extension__?
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  string GetFileExtension(string Filename) {    size_t LastDot = Filename.find_last_of(&quot;.&quot;);     if (LastDot == string::npos)    {       return &quot;&quot;; // No extension in Filename string    }     return Filename.substr(LastDot); }
+All C++ header extensions: .c , .h , .hpp , .hxx , .cpp , .hh C++ file (items / source code): .cpp , .cc , .cxx 

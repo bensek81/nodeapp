@@ -1,0 +1,2 @@
+__code-examples__shell__set_git_pull_rebase_default__?
+## command git pull --rebase  ## configs # git version &gt;= 1.7.9 git config --global pull.rebase true # git version &lt; 1.7.9 git config --global branch.autosetuprebase always

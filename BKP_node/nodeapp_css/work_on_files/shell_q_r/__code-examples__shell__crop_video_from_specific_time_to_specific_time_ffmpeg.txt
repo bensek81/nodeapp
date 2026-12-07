@@ -1,0 +1,2 @@
+__code-examples__shell__crop_video_from_specific_time_to_specific_time_ffmpeg__?
+ ffmpeg -ss 00:01:00 -i input.mp4 -to 00:02:00 -c copy output.mp4 # Triming in ffmpeg

@@ -1,0 +1,6 @@
+__code-examples__python__seaborn_figure_size__?
+plt.figure(figsize=(20,10))
+import seaborn as sns  sns.set(rc={'figure.figsize':(11.7,8.27)})
+plt.rcParams['figure.figsize'] = [width, height]
+from matplotlib import pyplot import seaborn  import mylib  a4_dims = (11.7, 8.27) df = mylib.load_data() fig, ax = pyplot.subplots(figsize=a4_dims) seaborn.violinplot(ax=ax, data=df, **violin_options)
+import seaborn as sns  sns.set(rc={'figure.figsize':(11.7,8.27)}) 

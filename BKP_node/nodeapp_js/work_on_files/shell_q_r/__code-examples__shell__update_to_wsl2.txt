@@ -1,0 +1,2 @@
+__code-examples__shell__update_to_wsl2__?
+#enable wsl  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart #make sure windows version is &gt;=2004 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart #restart wsl --set-default-version 2 #if kernal error https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel 

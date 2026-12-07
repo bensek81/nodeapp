@@ -1,0 +1,2 @@
+__code-examples__php__remove_html_tags_from_a_string_except_p_in_php__?
+$text = '&lt;div class=&quot;test&quot;&gt;&lt;p&gt;Clean &lt;a href=&quot;#&quot;&gt;text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Bold&lt;/b&gt; text&lt;/p&gt;&lt;/div&gt;';  $cleanText = strip_tags($text, ['p','b','i','br']);

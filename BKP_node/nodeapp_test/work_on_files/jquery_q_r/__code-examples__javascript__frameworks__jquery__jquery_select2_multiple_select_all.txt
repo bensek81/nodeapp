@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_select2_multiple_select_all__?
+$("#checkbox").click(function(){
+    if($("#checkbox").is(':checked') ){
+        $("select > option").prop("selected","selected");
+    }else{
+        $("select > option").removeAttr("selected");
+     }
+});

@@ -1,0 +1,2 @@
+__code-examples__cpp__get_window_position__?
+void GetWindowPos( int *x, int *y ) {     RECT rect = { NULL };     if( GetWindowRect( GetConsoleWindow(), &amp;rect ) ) {         *x = rect.left;         *y = rect.top;     } } 

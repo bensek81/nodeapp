@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_to_uppercase__?
+UPDATE my_table SET my_column = UPPER(my_column)
+SELECT upper('Hello World');		-- HELLO WORLD SELECT lower('Hello World');		-- hello world

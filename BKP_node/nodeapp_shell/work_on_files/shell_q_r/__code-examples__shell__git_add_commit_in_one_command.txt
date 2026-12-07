@@ -1,0 +1,4 @@
+__code-examples__shell__git_add_commit_in_one_command__?
+git commit -am &quot;message&quot; 
+# The following command does not add new files, only updated pre-existing ones. git commit -am &quot;commit all the things&quot; &amp;&amp; git push
+// first define a new alias for the commands: git config --global alias.add-commit '!git add -A &amp;&amp; git commit'  // and then use it by typing in the message: git add-commit -m 'My commit message'  //Credit for the original post on stackoverflow.

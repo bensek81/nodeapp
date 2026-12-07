@@ -1,0 +1,7 @@
+__code-examples__javascript__how_to_convert_string_to_int_js__?
+let string = &quot;1&quot;; let num = parseInt(string); //num will equal 1 as a int
+var myInt = parseInt(&quot;10.256&quot;); //10  var myFloat = parseFloat(&quot;10.256&quot;); //10.256
+// Method - 1 ### parseInt() ### var text = &quot;42px&quot;; var integer = parseInt(text, 10); // returns 42  // Method - 2 ### parseFloat() ### var text = &quot;3.14someRandomStuff&quot;; var pointNum = parseFloat(text); // returns 3.14  // Method - 3 ### Number() ### Number(&quot;123&quot;); // returns 123 Number(&quot;12.3&quot;); // returns 12.3 Number(&quot;3.14someRandomStuff&quot;); // returns NaN Number(&quot;42px&quot;); // returns NaN
+var myString = &quot;869.99&quot; var myFloat = parseFloat(myString) var myInt = parseInt(myString)
+//It accepts two arguments.  //The first argument is the string to convert.  //The second argument is called the radix. This is the base number used in mathematical systems. For our use, it should always be 10.   var text = '42px'; var integer = parseInt(text, 10);   // returns 42
+var text = '42px'; var integer = parseInt(text, 10); // returns 42 let myNumber = Number(&quot;5.25&quot;); //5.25

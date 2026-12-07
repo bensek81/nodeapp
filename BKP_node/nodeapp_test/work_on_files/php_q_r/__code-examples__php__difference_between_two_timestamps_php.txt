@@ -1,0 +1,2 @@
+__code-examples__php__difference_between_two_timestamps_php__?
+$datetime1 = new DateTime('2016-11-30 03:55:06');//start time $datetime2 = new DateTime('2016-11-30 11:55:06');//end time $interval = $datetime1-&gt;diff($datetime2); echo $interval-&gt;format('%Y years %m months %d days %H hours %i minutes %s seconds');//00 years 0 months 0 days 08 hours 0 minutes 0 seconds

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_redirect_back__?
+return Redirect::back()-&gt;withErrors(['msg', 'The Message']);  and inside your view call this  @if($errors-&gt;any()) &lt;h4&gt;{{$errors-&gt;first()}}&lt;/h4&gt; @endif
+// Laravel 5 return redirect()-&gt;back()-&gt;withInput(); // Laravel 6,7, 8 return back()-&gt;withInput();
+return redirect()-&gt;back()-&gt;withInput(); 
+Route::post('user/profile', function () {     // Update the user's profile...      return redirect('dashboard')-&gt;with('status', 'Profile updated!'); });
+1. The cleanest way seems to be using the url() helper: 	{{ url()-&gt;previous() }}  2. URL::previous() works for me in my Laravel 5.1 project. Here is Laravel 5.1    doc for previous() method, which is accessible through URL Facade.  3. You can still try alternatives, in your views you can do:  	{{ redirect()-&gt;getUrlGenerator()-&gt;previous() }} 						OR 	{{ redirect()-&gt;back()-&gt;getTargetUrl() }}
+return back();  return redirect()-&gt;back();  return redirect()-&gt;previous(); 

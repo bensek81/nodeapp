@@ -1,0 +1,2 @@
+__code-examples__python__Import_%22django.core.urlresolvers%22_could_not_be_resolved__?
+#Django 2.0 removes the django.core.urlresolvers module, #which was moved to django.urls in version 1.10. #You should change any import to use django.urls instead, like this: from django.urls import reverse 

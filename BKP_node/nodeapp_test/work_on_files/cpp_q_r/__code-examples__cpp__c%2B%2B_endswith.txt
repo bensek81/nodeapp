@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_endswith__?
+#include &lt;iostream&gt; using namespace std;  inline bool endsWith(string const &amp;value, string const &amp;ending) {     if (ending.size() &gt; value.size()) return false;     return equal(ending.rbegin(), ending.rend(), value.rbegin()); }  int main() { 	string teststring = &quot;This should return true because the string ends with a period.&quot;;     string ending = &quot;.&quot;;        	cout &lt;&lt; endsWith(teststring, ending);       }

@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react_native_get_timezone__?
+var date = new Date();
+var offsetInHours = date.getTimezoneOffset() / 60;__code-examples__javascript__frameworks__react__react_native_get_timezone__?
+import DeviceInfo from 'react-native-device-info';
+console.log(DeviceInfo.getTimezone());   //   'America/New_York'

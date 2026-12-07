@@ -1,0 +1,2 @@
+__code-examples__php__php_date_strtotime_format__?
+$date = '25/05/2010'; $date = str_replace('/', '-', $date); echo date('Y-m-d', strtotime($date)); 

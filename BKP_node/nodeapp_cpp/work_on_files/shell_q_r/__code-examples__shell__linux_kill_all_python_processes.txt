@@ -1,0 +1,5 @@
+__code-examples__shell__linux_kill_all_python_processes__?
+sudo pkill python sudo pgrep python
+sudo pkill python  or sudo pkill python3
+sudo pkill -9 python
+ps -elf | grep python kill -9 &lt;whatever_the_PID_is&gt;

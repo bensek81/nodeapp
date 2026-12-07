@@ -1,0 +1,7 @@
+__code-examples__javascript__check_for_substring_javascript__?
+const string = &quot;javascript&quot;; const substring = &quot;script&quot;;  console.log(string.includes(substring));  //true
+var string = &quot;foo&quot;,     substring = &quot;oo&quot;;  console.log(string.includes(substring));
+var str = &quot;We got a poop cleanup on isle 4.&quot;; if(str.indexOf(&quot;poop&quot;) !== -1){ 	alert(&quot;Not again&quot;); } //use indexOf (it returns position of substring or -1 if not found)
+ var str = &quot;Hello world, welcome to the universe.&quot;; var n = str.includes(&quot;world&quot;);  
+var str = &quot;We got a poop cleanup on isle 4.&quot;; if(str.indexOf(&quot;poop&quot;) !== -1){ 	alert(&quot;Not again&quot;); }
+var string = &quot;foo&quot;, var substring = &quot;oo&quot;;  console.log(string.includes(substring));

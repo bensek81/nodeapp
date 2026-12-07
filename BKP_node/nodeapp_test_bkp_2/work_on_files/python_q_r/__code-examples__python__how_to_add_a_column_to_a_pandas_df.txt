@@ -1,0 +1,2 @@
+__code-examples__python__how_to_add_a_column_to_a_pandas_df__?
+#using the insert function: df.insert(location, column_name, list_of_values)  #example df.insert(0, 'new_column', ['a','b','c']) #explanation: #put &quot;new_column&quot; as first column of the dataframe #and puts 'a','b' and 'c' as values  #using array-like access: df['new_column_name'] = value  #df stands for dataframe

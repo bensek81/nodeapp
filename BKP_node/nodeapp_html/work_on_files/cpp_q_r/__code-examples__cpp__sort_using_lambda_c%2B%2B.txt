@@ -1,0 +1,2 @@
+__code-examples__cpp__sort_using_lambda_c%2B%2B__?
+vector&lt;int&gt; v = {50, -10, 20, -30};  sort(v.begin(), v.end());  // the default sort // now v should be { -30, -10, 20, 50 }  // sort by absolute value: sort(v.begin(), v.end(), [](int a, int b) { return abs(a)&lt;abs(b); }); // now v should be { -10, 20, -30, 50 }

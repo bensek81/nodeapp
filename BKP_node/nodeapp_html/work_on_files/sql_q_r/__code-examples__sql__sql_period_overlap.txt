@@ -1,0 +1,2 @@
+__code-examples__sql__sql_period_overlap__?
+-- table1          &lt;-----row 1 interval-------&gt; -- table2  &lt;---find this--&gt; &lt;--and this--&gt; &lt;--and this--&gt;  SELECT *  FROM table1,table2  WHERE table2.start &lt;= table1.end  AND (table2.end IS NULL OR table2.end &gt;= table1.start)

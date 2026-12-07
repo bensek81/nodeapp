@@ -1,0 +1,4 @@
+__code-examples__python__matplotlib_title__?
+import matplotlib.pyplot as plt  plt.title('TITLE')
+import matplotlib. pyplot as plt A= [2,1,4,5]; B = [3,2,-2,1] plt.scatter(A,B) plt.title(&quot;title&quot;, x=0.9, y=0.9) plt.xlabel(&quot;x-axis&quot;) plt.ylabel(&quot;y-axis&quot;) plt.show() 
+import matplotlib.pyplot as plt  fig, axs = plt.subplots(1, 2) axs[0].set_title('TITLE1')

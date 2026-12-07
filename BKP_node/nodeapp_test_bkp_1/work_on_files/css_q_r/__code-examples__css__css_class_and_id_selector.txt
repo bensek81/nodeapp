@@ -1,0 +1,4 @@
+__code-examples__css__css_class_and_id_selector__?
+Select an element with the ID &quot;id&quot; and the class &quot;class&quot;: #id.class { } example: &lt;div&gt;   &lt;strong id=&quot;id&quot; class=&quot;class&quot;&gt;       Foobar   &lt;/strong&gt;   &lt;strong class=&quot;class&quot;&gt;       Foobar   &lt;/strong&gt; &lt;/div&gt; =&gt; Will select the first &lt;strong&gt; element  Select all elements with the class &quot;class&quot;, which are decendents of a element with an ID of &quot;id&quot;: #id .class { } example: &lt;div id=&quot;id&quot;&gt; 	&lt;strong class=&quot;class&quot;&gt;Foobar&lt;/strong&gt; &lt;/div&gt; =&gt; Will select the &lt;strong&gt; element
+div#content.myClass.aSecondClass.aThirdClass /* Won't work in IE6, but valid */ div.firstClass.secondClass /* ditto */ 
+&lt;div class=&quot;a-class another-class&quot;&gt;&lt;/div&gt;

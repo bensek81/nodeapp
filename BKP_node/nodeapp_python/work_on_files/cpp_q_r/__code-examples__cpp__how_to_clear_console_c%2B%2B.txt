@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_clear_console_c%2B%2B__?
+#include &lt;Windows.h&gt;  int main() { 	//print stuff      	system(&quot;cls&quot;); // clear console }
+system (&quot;CLS&quot;);
+#ifdef __cplusplus__   #include &lt;cstdlib&gt; #else   #include &lt;stdlib.h&gt; #endif  if (system(&quot;CLS&quot;)) system(&quot;clear&quot;);
+i swear if you write system(&quot;cls&quot;); one more time you're ugly

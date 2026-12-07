@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__Determine_if_text_is_written_into_input_text_in_jquery__?
+var timerid;
+$("#input").on("input", function(e) {
+  var value = $(this).val();
+  if ($(this).data("lastval") != value) {
+
+    $(this).data("lastval", value);
+    clearTimeout(timerid);
+
+    timerid = setTimeout(function() {
+      //your change action goes here 
+      console.log(value);
+    }, 500);
+  };
+});

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_parent_child_same_table__?
+    public function parent()     {         return $this-&gt;belongsTo('App\CourseModule','parent_id')-&gt;where('parent_id',0);     }      public function children()     {         return $this-&gt;hasMany('App\CourseModule','parent_id');     } 

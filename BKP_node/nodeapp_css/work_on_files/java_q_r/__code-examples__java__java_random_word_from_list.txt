@@ -1,0 +1,2 @@
+__code-examples__java__java_random_word_from_list__?
+private static String[] names = { &quot;Terminator&quot;, &quot;Slicer&quot;,&quot;Ninja&quot;, &quot;cow&quot;, &quot;Robot&quot;, &quot;littlegirl&quot; }; name = names[(int) (Math.random() * names.length)]; System.out.println(name); 

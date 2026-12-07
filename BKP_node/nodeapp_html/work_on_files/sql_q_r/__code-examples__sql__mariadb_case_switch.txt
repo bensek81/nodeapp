@@ -1,0 +1,2 @@
+__code-examples__sql__mariadb_case_switch__?
+mysql&gt; SELECT CASE  WHEN 2&gt;3 THEN 'this is true' ELSE 'this is false' END;  +-------------------------------------------------------------+ | CASE  WHEN 2&gt;3 THEN 'this is true' ELSE 'this is false' END | +-------------------------------------------------------------+ | this is false                                               |  +-------------------------------------------------------------+

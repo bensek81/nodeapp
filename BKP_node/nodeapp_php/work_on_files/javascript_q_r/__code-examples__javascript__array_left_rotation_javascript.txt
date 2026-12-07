@@ -1,0 +1,2 @@
+__code-examples__javascript__array_left_rotation_javascript__?
+function rotLeft(a, d)  {     let rslt = a.slice(d).concat(a.slice(0,d));     return rslt  }

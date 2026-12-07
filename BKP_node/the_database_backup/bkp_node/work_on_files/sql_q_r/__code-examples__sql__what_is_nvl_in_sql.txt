@@ -1,0 +1,2 @@
+__code-examples__sql__what_is_nvl_in_sql__?
+(NVL) replaces NULL values with same type default value provided. For Example =  Select NVL(commission_percentage, 0) From Employees;

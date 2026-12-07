@@ -1,0 +1,2 @@
+__code-examples__php__get_records_from_Sunday_to_Sunday_laravel__?
+$now = Carbon::now(); $weekStartDate = $now-&gt;startOfWeek()-&gt;format('Y-m-d H:i'); $weekEndDate = $now-&gt;endOfWeek()-&gt;format('Y-m-d H:i');

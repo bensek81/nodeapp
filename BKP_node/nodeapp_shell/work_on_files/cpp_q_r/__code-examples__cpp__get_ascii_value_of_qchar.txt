@@ -1,0 +1,2 @@
+__code-examples__cpp__get_ascii_value_of_qchar__?
+QString test(&quot;test&quot;); QChar c = test.at(0); int v_latin = c.toLatin1(); // for QT &gt; 5 int v_ascii = c.toAscii(); // for QT &lt;= 5 [DEPRECATED]

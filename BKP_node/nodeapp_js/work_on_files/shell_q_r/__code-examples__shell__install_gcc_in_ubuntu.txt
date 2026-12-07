@@ -1,0 +1,5 @@
+__code-examples__shell__install_gcc_in_ubuntu__?
+$ sudo apt install build-essential
+1 cd ~ 2 mkdir build &amp;&amp; cd build 3 ../gcc-10.1.0/configure -v --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --prefix=/usr/local/gcc-10.1.0 --enable-checking=release --enable-languages=c,c++,fortran --disable-multilib --program-suffix=-10.1
+sudo apt-get install manpages-devCopy
+sudo apt install build-essentialCopy

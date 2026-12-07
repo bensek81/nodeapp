@@ -1,0 +1,2 @@
+__code-examples__css__how_to_make_slideshow_not_go_over_navigation_bar__?
+/* Add the 'z-index' makes sure the nav bar goes infront of everything,    if some things still go over then up the number until it works.*/ nav{ 	z-index: 10; /* Don't hesitate to change '10' to a higher number. */ }

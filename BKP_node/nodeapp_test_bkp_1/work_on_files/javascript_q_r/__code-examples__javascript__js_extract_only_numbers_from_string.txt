@@ -1,0 +1,2 @@
+__code-examples__javascript__js_extract_only_numbers_from_string__?
+&quot;1.23-45/6$7.8,9&quot;.replace(/[^0-9]/g,'')  // Response: &quot;123456789&quot;

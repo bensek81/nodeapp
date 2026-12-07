@@ -1,0 +1,2 @@
+__code-examples__java__java_get_longest_string_in_array__?
+int index = 0;  int elementLength = array[0].length(); for(int i=1; i&lt; array.length(); i++) {     if(array[i].length() &gt; elementLength) {         index = i; elementLength = array[i].length();     } } return array[index]; 

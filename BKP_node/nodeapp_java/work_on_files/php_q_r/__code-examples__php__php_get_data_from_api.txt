@@ -1,0 +1,4 @@
+__code-examples__php__php_get_data_from_api__?
+$api_url = 'http://dummy.restapiexample.com/api/v1/employees';  // Read JSON file $json_data = file_get_contents($api_url);  // Decode JSON data into PHP array $response_data = json_decode($json_data);  // Print data if need to debug //print_r($user_data);
+use &lt;?php $_SERVER['REQUEST_URI'] ?&gt; in action&quot;&quot; to get the data properly
+Add action=&quot;&lt;?php $_SERVER['REQUEST_URI']; ?&gt;&quot; if you dont know just copy and paste it

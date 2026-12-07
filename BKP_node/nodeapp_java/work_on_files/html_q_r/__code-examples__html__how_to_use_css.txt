@@ -1,0 +1,7 @@
+__code-examples__html__how_to_use_css__?
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;PathToYourFile.css&quot;&gt;
+&lt;p style=&quot;color: blue; font-size: 46px;&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;file_name.css&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;stylesheet.css&quot;&gt; &lt;div class=&quot;mydiv&quot;&gt;&lt;/div&gt; &lt;style&gt; .mydiv { background-color: /*Color*/; color: /*Another color*/; } &lt;/style&gt;
+&lt;html&gt; &lt;head&gt; &lt;style&gt; body{ 	direction:rtl; }   &lt;/style&gt;   &lt;/head&gt;   &lt;body&gt;   &lt;/body&gt; &lt;/html&gt;
+&lt;!-- There are 3 ways to do this--&gt;  &lt;!-- #1: Inline CSS--&gt; &lt;h1 style=&quot;color: red;&quot;&gt;Red Heading&lt;/h1&gt;  &lt;!-- #2 Element CSS--&gt; &lt;style&gt;   h1 {     color: red;   } &lt;/style&gt; &lt;h1&gt;Red Heading&lt;/h1&gt;  &lt;!-- #3 Stylesheet CSS--&gt; &lt;link rel=&quot;stylesheet&quot; href=&quot;[stylesheet link]&quot;&gt;

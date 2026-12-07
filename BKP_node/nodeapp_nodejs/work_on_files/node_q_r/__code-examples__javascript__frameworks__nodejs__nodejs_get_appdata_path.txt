@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_get_appdata_path__?
+// npm install -S appdata-path
+import getAppDataPath from "appdata-path";
+var defaultAppData = getAppDataPath();
+var customAppData = getAppDataPath("my-app");

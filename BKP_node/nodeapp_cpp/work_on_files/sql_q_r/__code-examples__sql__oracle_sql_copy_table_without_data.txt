@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_copy_table_without_data__?
+-- Copy datas and structure: CREATE TABLE new_table AS SELECT * FROM my_table; -- Copy structure only: CREATE TABLE new_table AS SELECT * FROM my_table WHERE 1=0;

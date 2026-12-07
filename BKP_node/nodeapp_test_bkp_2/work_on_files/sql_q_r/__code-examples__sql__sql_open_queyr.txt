@@ -1,0 +1,2 @@
+__code-examples__sql__sql_open_queyr__?
+ SELECT * FROM OPENQUERY (&lt;Linked Server&gt;, 'SELECT name FROM joe.titles WHERE name = ''NewTitle''');   

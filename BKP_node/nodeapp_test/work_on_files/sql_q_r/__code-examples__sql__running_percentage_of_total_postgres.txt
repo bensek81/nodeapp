@@ -1,0 +1,2 @@
+__code-examples__sql__running_percentage_of_total_postgres__?
+SELECT   *,  (value / SUM(value) OVER ()) AS &quot;% of total&quot; FROM   transactions WHERE   quarter = '2015-03-31' and company_id = 1;

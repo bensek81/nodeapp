@@ -1,0 +1,4 @@
+__code-examples__javascript__clear_terminal_node_js__?
+process.stdout.write('\x1Bc'); 
+console.clear()
+console.log('\033[2J');

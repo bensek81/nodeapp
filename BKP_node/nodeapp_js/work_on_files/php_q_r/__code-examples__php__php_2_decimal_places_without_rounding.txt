@@ -1,0 +1,3 @@
+__code-examples__php__php_2_decimal_places_without_rounding__?
+&lt;?php  function cutAfterDot($number, $afterDot = 2){ $a = $number * pow(10, $afterDot); $b = floor($a); $c = pow(10, $afterDot); echo &quot;a $a, b $b, c $c&lt;br/&gt;&quot;; return $b/$c ; } echo cutAfterDot(2.05,2);  /* output =   a 205, b 204, c 100  2.04 */  ?&gt;
+function cutNum($num, $precision = 2) {     return floor($num) . substr(str_replace(floor($num), '', $num), 0, $precision + 1); }

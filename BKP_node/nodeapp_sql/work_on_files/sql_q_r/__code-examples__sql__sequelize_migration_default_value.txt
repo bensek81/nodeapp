@@ -1,0 +1,4 @@
+__code-examples__sql__sequelize_migration_default_value__?
+queryInterface.addColumn('OrderBackups', 'my_column', {   type: Sequelize.INTEGER,   defaultValue: 0 })
+queryInterface.addColumn('My_table', 'my_column', {   type: Sequelize.INTEGER,   defaultValue: 0 })
+await queryInterface.addColumn('my_list', 'is_deleted', {   type: Sequelize.BOOLEAN,   defaultValue: false });

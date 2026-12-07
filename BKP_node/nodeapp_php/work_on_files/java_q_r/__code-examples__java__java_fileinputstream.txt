@@ -1,0 +1,3 @@
+__code-examples__java__java_fileinputstream__?
+InputStream pdf = // greate some input stream data try (FileOutputStream outputStream = new FileOutputStream(new File(&quot;/Users/kirkbrown/documents/my.pdf&quot;))) {  			int read; 			byte[] bytes = new byte[1024];  			while ((read = pdf.read(bytes)) != -1) { 				outputStream.write(bytes, 0, read); 			} 		}
+          try{                 FileInputStream fin=new FileInputStream(&quot;D:\\testout.txt&quot;);                 int i=0;                 while((i=fin.read())!=-1){                  System.out.print((char)i);                 }                 fin.close();               }catch(Exception e){System.out.println(e);}   

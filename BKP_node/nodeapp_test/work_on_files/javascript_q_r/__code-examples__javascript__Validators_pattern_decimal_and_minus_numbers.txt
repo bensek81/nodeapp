@@ -1,0 +1,2 @@
+__code-examples__javascript__Validators_pattern_decimal_and_minus_numbers__?
+new FormControl({value: field.value}, [Validators.required, Validators.pattern(/^-?(0|[1-9]\d*)?$/)]) 

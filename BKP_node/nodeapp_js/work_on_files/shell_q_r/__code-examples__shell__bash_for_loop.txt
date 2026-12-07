@@ -1,0 +1,7 @@
+__code-examples__shell__bash_for_loop__?
+for i in {1..5} do    echo &quot;Welcome $i times&quot; done
+#!/bin/bash for (( c=1; c&lt;=5; c++ )) do      echo &quot;Welcome $c times&quot; done 
+#!/bin/bash  # A simple bash &quot;for loop&quot; example below... # This loop will run 5 times, and will echo the number in sequence as it goes. # Mind the double . between the {} # Note how the variable is called with the $ prefix, which can be done within the &quot;&quot; quotes!  for i in {1..5} do    echo &quot;This is loop number $i&quot; done  # To achieve the same in a single line is also simple  for i in {1..5};do echo &quot;this is loop number $i&quot;;done  ## Happy coding, my homies! &lt;3
+years=(2018 2019) days=(74 274)  for year in &quot;${years[@]}&quot;; do     for day in $(seq -w ${days[0]} ${days[1]}); do                echo $year                echo $day     done done
+for VARIABLE in file1 file2 file3 do 	command1 on $VARIABLE 	command2 	commandN done
+for FILE in $(ls -A); do la $FILE; done

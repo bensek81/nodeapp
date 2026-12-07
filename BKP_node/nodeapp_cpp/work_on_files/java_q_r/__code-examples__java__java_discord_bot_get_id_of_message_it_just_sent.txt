@@ -1,0 +1,2 @@
+__code-examples__java__java_discord_bot_get_id_of_message_it_just_sent__?
+channel.sendMessage(content).queue((message) -&gt; {     long messageId = message.getIdLong();     // use messageId here });

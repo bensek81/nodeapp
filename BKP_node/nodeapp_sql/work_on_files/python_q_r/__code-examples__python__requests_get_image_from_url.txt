@@ -1,0 +1,2 @@
+__code-examples__python__requests_get_image_from_url__?
+import requests import io from PIL import Image  response = requests.get(&quot;https://i.imgur.com/ExdKOOz.png&quot;) image_bytes = io.BytesIO(response.content)  img = Image.open(image_bytes) print(f'Size: {img.size}') img.show() 

@@ -1,0 +1,2 @@
+__code-examples__sql__Find_all_triggers_in_database__?
+SELECT       name,     is_instead_of_trigger FROM      sys.triggers   WHERE      type = 'TR';

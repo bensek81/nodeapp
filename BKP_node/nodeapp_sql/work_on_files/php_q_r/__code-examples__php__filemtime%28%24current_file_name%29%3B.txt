@@ -1,0 +1,2 @@
+__code-examples__php__filemtime%28%24current_file_name%29%3B__?
+ &lt;?php //&nbsp;outputs&nbsp;e.g.&nbsp;&nbsp;somefile.txt&nbsp;was&nbsp;last&nbsp;modified:&nbsp;December&nbsp;29&nbsp;2002&nbsp;22:16:23.  $filename&nbsp;=&nbsp;'somefile.txt'; if&nbsp;(file_exists($filename))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;$filename&nbsp;was&nbsp;last&nbsp;modified:&nbsp;&quot;&nbsp;.&nbsp;date&nbsp;(&quot;F&nbsp;d&nbsp;Y&nbsp;H:i:s.&quot;,&nbsp;filemtime($filename)); } ?&gt;  

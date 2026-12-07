@@ -1,0 +1,2 @@
+__code-examples__html__applying_padding_increases_the_size_of_the_element__?
+/* apply a natural box layout model to all elements, but allowing components to change */ html {   box-sizing: border-box; } *, *:before, *:after {   box-sizing: inherit; } 

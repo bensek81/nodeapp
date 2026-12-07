@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_prevent_bash_or_zsh_from_interpreting_special_characters__?
+# Short answer: Escape the special characters with backslash e.g.: echo This_is_a_wildcard_* --&gt; zsh: no matches found: This_is_a_wildcard_* echo This_is_a_wildcard_\* --&gt; This_is_a_wildcard_*  # Using double quotes around the argument works as well, e.g.: echo &quot;This is a wildcard *&quot; --&gt; This is a wildcard *  # Note, some of the special characters interpreted by bash/zsh include: ' &quot; ! $ &amp; [ ] ( ) ? * 

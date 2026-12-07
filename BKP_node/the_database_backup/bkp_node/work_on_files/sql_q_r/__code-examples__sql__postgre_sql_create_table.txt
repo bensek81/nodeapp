@@ -1,0 +1,4 @@
+__code-examples__sql__postgre_sql_create_table__?
+ -- Example table  CREATE TABLE accounts ( 	user_id serial PRIMARY KEY, 	username VARCHAR ( 50 ) UNIQUE NOT NULL, 	password VARCHAR ( 50 ) NOT NULL, 	email VARCHAR ( 255 ) UNIQUE NOT NULL, 	created_on TIMESTAMP NOT NULL,         last_login TIMESTAMP  );
+CREATE TABLE cities (     city_id serial PRIMARY KEY,     city_name VARCHAR (255) NOT NULL,     population INT NOT NULL CHECK (population &gt;= 0) );  
+CREATE TABLE films_recent AS   SELECT * FROM films WHERE date_prod &gt;= '2002-01-01'; 

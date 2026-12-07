@@ -1,0 +1,5 @@
+__code-examples__sql__sql_if_statement_in_where_clause_multiple_values__?
+SELECT CASE col1 	WHEN 'agree' THEN 'Ok' 	WHEN 'disagree' THEN 'Ko'     ELSE         CASE              WHEN col2 &gt;= 1 THEN 'Ko'             ELSE 'Maybe'         END END AS my_result FROM table_name;
+SELECT * FROM suppliers WHERE (state = 'California' AND supplier_id &lt;&gt; 900) OR (supplier_id = 100);
+SQL&gt; SELECT ID, NAME, SALARY  FROM CUSTOMERS WHERE SALARY &gt; 2000 OR age &lt; 25;
++----+----------+----------+ | ID | NAME     | SALARY   | +----+----------+----------+ |  3 | kaushik  |  2000.00 | |  4 | Chaitali |  6500.00 | |  5 | Hardik   |  8500.00 | |  6 | Komal    |  4500.00 | |  7 | Muffy    | 10000.00 | +----+----------+----------+ 

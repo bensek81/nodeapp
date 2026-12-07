@@ -1,0 +1,2 @@
+__code-examples__java__java_stream_write_to_file__?
+@Test public void givenWritingStringToFile_whenUsingPrintWriter_thenCorrect()    throws IOException {     FileWriter fileWriter = new FileWriter(fileName);     PrintWriter printWriter = new PrintWriter(fileWriter);     printWriter.print(&quot;Some String&quot;);     printWriter.printf(&quot;Product name is %s and its price is %d $&quot;, &quot;iPhone&quot;, 1000);     printWriter.close(); }

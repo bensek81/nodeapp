@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_intermediate_value_eror__?
+window.Glog = function(msg) {
+  console.log(msg);
+}; // <--- Add this semicolon
+
+(function(win) {
+  // ...
+})(window);

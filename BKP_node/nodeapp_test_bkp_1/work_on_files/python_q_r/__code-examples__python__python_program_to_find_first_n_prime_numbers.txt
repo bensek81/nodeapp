@@ -1,0 +1,3 @@
+__code-examples__python__python_program_to_find_first_n_prime_numbers__?
+n = int(input(&quot;Enter a number : &quot;)) c = 2 while n!=0:   for i in range(2,c):     if c%i==0:       break   else:       print(c,end=&quot; &quot;)       n-=1   c+=1  
+&gt;&gt;&gt; def getprimes(x):	primes = []	# Loop through 9999 possible prime numbers	for a in range(1, 10000):		# Loop through every number it could divide by		for b in range(2, a):			# Does b divide evenly into a ?			if a % b == 0:				break		# Loop exited without breaking ? (It is prime)		else:			# Add the prime number to our list			primes.append(a)		# We have enough to stop ?		if len(primes) == x:			return primes		&gt;&gt;&gt; getprimes(5)[1, 2, 3, 5, 7]&gt;&gt;&gt; getprimes(7)[1, 2, 3, 5, 7, 11, 13]

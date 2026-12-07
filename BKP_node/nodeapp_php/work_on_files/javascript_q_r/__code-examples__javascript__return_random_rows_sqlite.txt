@@ -1,0 +1,2 @@
+__code-examples__javascript__return_random_rows_sqlite__?
+// Use db.all() let Query = `SELECT * FROM Table ORDER BY RANDOM() LIMIT 3;` db.all(Query, (err, data) =&gt; {     if (err) {         console.log(err)         return;     }     if (data) {         console.log(data)     } else {         console.log(&quot;Not Enough Data&quot;)     } })

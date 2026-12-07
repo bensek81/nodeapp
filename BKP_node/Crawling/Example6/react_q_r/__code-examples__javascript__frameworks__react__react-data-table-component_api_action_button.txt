@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__react-data-table-component_api_action_button__?
+{
+  name: "Actions",
+  cell: () => <Button raised primary onClick={this.handleAction}>Action</Button>,
+  ignoreRowClick: true,
+  allowOverflow: true,
+  button: true,
+},

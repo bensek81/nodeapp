@@ -1,0 +1,7 @@
+__code-examples__shell__django.core.exceptions.ImproperlyConfigured%3A_Error_loading_MySQLdb_module._Did_you_install_mysqlclient%3F__?
+sudo apt-get install libmysqlclient-dev sudo apt-get install libssl-dev pip install mysqlclient  #for Debian su apt install libmysqlclient-dev su apt install libssl-dev pip install mysqlclient
+//For Mysql sudo apt-get install libmysqlclient-dev  //If you are using MariaDB sudo apt-get install libmariadbclient-dev  pip install mysqlclient  /* 	If you are getting a error like     error: command 'x86_64-linux-gnu-gcc' failed with exit status 1     then :  */ sudo apt-get install python3-dev  //Then  pip install mysqlclient
+pip install pymysql 
+pip3 install http://cdn.mysql.com/Downloads/Connector-Python/mysql-connector-python-2.0.4.zip
+import pymysql  pymysql.install_as_MySQLdb() 
+ File &quot;C:\Users\user\env\lib\site-packages\django\db\backends\mysql\base.py&quot;, line 30, in &lt;module&gt;     'Did you install mysqlclient or MySQL-python?' % e django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module: No module named 'MySQLdb'. Did you install mysqlclient or MySQL-python? 

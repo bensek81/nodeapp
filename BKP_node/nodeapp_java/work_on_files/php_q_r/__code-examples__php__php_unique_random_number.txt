@@ -1,0 +1,5 @@
+__code-examples__php__php_unique_random_number__?
+you can use rand() function for that in php. Example: Generate random numbers between 1 to 50 &lt;?php   echo rand(1,50); ?&gt;
+$uniqueCode = md5(uniqid(rand(), true)); echo $uniqueCode;
+&lt;?php      $random = substr(md5(mt_rand()), 0, 7);     echo $random; ?&gt;
+&lt;?php $n=range(11,20); shuffle($n); for ($x=0; $x&lt; 10; $x++) { echo $n[$x].' '; } echo &quot;\n&quot; ?&gt;  

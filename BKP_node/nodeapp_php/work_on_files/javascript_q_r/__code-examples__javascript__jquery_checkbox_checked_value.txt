@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_checkbox_checked_value__?
+//using plane javascript   if(document.getElementById('on_or_off_checkbox').checked) {      //I am checked  }     //using jQuery  if($('#on_or_off_checkbox').is(':checked')){      //I am checked  }
+if ($('#check_id').is(&quot;:checked&quot;)) {   // it is checked }
+//For jQuery 1.6 and above $('#myCheckBoxID').prop('checked', true); //For jQuery Before 1.6 $('#myCheckBoxID').attr('checked','checked');
+console.log($('input[name=&quot;locationthemes&quot;]:checked').serialize());  //or  $('input[name=&quot;locationthemes&quot;]:checked').each(function() {    console.log(this.value); });
+if($('#on_or_off_checkbox').is(':checked')){     //I am checked }
+if ($('[name=&quot;your_input_checkbox_name&quot;]').is(&quot;:checked&quot;)) {   // it is checked } else {   // it isn't checked	 }

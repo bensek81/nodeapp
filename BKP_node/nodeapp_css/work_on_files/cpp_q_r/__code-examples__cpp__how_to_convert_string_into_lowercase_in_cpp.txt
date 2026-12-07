@@ -1,0 +1,5 @@
+__code-examples__cpp__how_to_convert_string_into_lowercase_in_cpp__?
+  // sl is the string which is converted to lowercase      string sl = &quot;Jatin Goyal&quot;;         // using transform() function and ::tolower in STL      transform(sl.begin(), sl.end(), sl.begin(), ::tolower); 
+#include&lt;bits/stdc++.h&gt;  using namespace std;  main() {      string s = &quot;Viet Nam&quot;;      transform(s.begin(), s.end(), s.begin(), ::tolower); //lowercase     cout &lt;&lt; s &lt;&lt; endl;  } 
+str[i] = tolower(str[i]);
+int i = 0;     while(str[i])     {         if(str[i] == std::toupper(str[i]) &amp;&amp; std::isalpha(str[i]) == 1024)         str[i]+= 32;         ++i;     }

@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_check_machine_is_32bit_or_64bit_linux__?
+uname -m   NOTE: It shows if your system is running 32-bit (i686 or i386) or 64-bit(x86_64). Example 1: prashad@ubuntu:~/Desktop$ uname -m x86_64     &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;this is 64-bit  Example 2:(you can check with 'lscpu' command also) durga@ubuntu:~/Desktop$$ lscpu Architecture:          i686	  &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;this is 32-bit CPU op-mode(s):        32-bit  

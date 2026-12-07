@@ -1,0 +1,6 @@
+__code-examples__cpp__position_of_max_element_in_vector_c%2B%2B__?
+auto max = *max_element(vector.begin(), vector.end());
+cout&lt;&lt;*max_element(a.begin(), a.end())&lt;&lt;endl;
+int maxElementIndex = std::max_element(v.begin(),v.end()) - v.begin(); int maxElement = *std::max_element(v.begin(), v.end());  int minElementIndex = std::min_element(v.begin(),v.end()) - v.begin(); int minElement = *std::min_element(v.begin(), v.end());
+int main()  {      // Get the vector      vector&lt;int&gt; a = { 1, 45, 54, 71, 76, 12 };         // Print the vector      cout &lt;&lt; &quot;Vector: &quot;;      for (int i = 0; i &lt; a.size(); i++)          cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;      cout &lt;&lt; endl;         // Find the max element      cout &lt;&lt; &quot;\nMax Element = &quot;          &lt;&lt; *max_element(a.begin(), a.end());      return 0;  } 
+int main(int argc, char** argv) {   int A[4] = {0, 2, 3, 1};   const int N = sizeof(A) / sizeof(int);    cout &lt;&lt; &quot;Index of max element: &quot;        &lt;&lt; distance(A, max_element(A, A + N))        &lt;&lt; endl;    return 0; } 

@@ -1,0 +1,5 @@
+__code-examples__php__laravel_meta_csrf__?
+$.ajaxSetup({    headers: {      'X-CSRF-TOKEN': $('meta[name=&quot;csrf-token&quot;]').attr('content')    } });
+&lt;meta name=&quot;csrf-token&quot; content=&quot;{{ csrf_token() }}&quot;&gt;
+&lt;form method=&quot;POST&quot; action=&quot;/profile&quot;&gt;     @csrf     &lt;input name=&quot;name&quot;&gt;   	&lt;button type=&quot;submit&quot;&gt;send&lt;/button&gt; &lt;/form&gt;
+&lt;form action=&quot;{{ url('my-url') }}&quot;&gt;    @csrf

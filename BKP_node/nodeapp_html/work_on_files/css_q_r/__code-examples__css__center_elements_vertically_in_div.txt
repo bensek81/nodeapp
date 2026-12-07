@@ -1,0 +1,4 @@
+__code-examples__css__center_elements_vertically_in_div__?
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+.container {             display: flex;     align-items: center; } 
+// example 1  div { display: grid; place-items: center; }  // example 3 div{ display:flex; align-items:center; }  // example 3 div { width: 100%; margin: 0 auto; }

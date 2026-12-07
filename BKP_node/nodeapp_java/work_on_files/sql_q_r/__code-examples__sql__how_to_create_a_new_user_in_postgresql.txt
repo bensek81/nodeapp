@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_create_a_new_user_in_postgresql__?
+CREATE DATABASE yourdbname;CREATE USER youruser WITH ENCRYPTED PASSWORD 'yourpass';GRANT ALL PRIVILEGES ON DATABASE yourdbname TO youruser;
+$ sudo -u postgres psqlpsql=# alter user &lt;username&gt; with encrypted password '&lt;password&gt;';
+$ sudo -u postgres createdb &lt;dbname&gt;

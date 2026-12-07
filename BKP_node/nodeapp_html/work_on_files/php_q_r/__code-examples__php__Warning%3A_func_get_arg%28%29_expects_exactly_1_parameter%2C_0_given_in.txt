@@ -1,0 +1,2 @@
+__code-examples__php__Warning%3A_func_get_arg%28%29_expects_exactly_1_parameter%2C_0_given_in__?
+  $func_data = array();   for($i = 0;$i &lt; func_num_args();$i++)   {     array_push($func_data,func_get_arg($i));   }

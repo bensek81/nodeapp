@@ -1,0 +1,2 @@
+__code-examples__cpp__set_cmd_size_c%2B%2B__?
+void setConsoleSize(int WIDHT, int HEIGHT) {     HWND console = GetConsoleWindow();    	RECT r;     GetWindowRect(console, &amp;r);     MoveWindow(console, r.left, r.top, WIDHT, HEIGHT, TRUE); }

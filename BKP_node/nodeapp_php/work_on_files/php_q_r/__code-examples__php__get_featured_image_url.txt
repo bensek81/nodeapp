@@ -1,0 +1,4 @@
+__code-examples__php__get_featured_image_url__?
+echo get_the_post_thumbnail_url();
+&lt;?php    // ALL parameters are optional. Not needed if you are on WP LOOP   echo get_the_post_thumbnail_url( $the_query-&gt;ID, array( 500, 400) ); ?&gt;
+if ( has_post_thumbnail()) { &nbsp;&nbsp;&nbsp;$large_image_url = wp_get_attachment_image_src( get_post_thumbnail_id(), 'large'); &nbsp;&nbsp;&nbsp;echo '&lt;a href=&quot;' . $large_image_url[0] . '&quot;&gt;'; &nbsp;&nbsp;&nbsp;the_post_thumbnail('thumbnail'); &nbsp;&nbsp;&nbsp;echo '&lt;/a&gt;'; } 

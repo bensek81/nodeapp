@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_remove_dom_element__?
+//removing element by ID  var element = document.getElementById(&quot;myElementID&quot;);      element.parentNode.removeChild(element);
+//remove a dom element var element = document.getElementById(&quot;someId&quot;); 	element.parentNode.removeChild(element);  //remove element from array var colors=[&quot;red&quot;,&quot;green&quot;,&quot;blue&quot;,&quot;yellow&quot;]; var blue=colors.splice(2, 1);//first arg is array index to remove //colors is now [&quot;red&quot;,&quot;green&quot;,&quot;yellow&quot;] 
+var elem = document.querySelector('#some-element'); elem.parentNode.removeChild(elem); 
+const labelEmail = document.getElementById('label-email'); labelEmail.remove();
+// Get the element you want to remove var element = document.getElementById(elementId);  // Get the parent and remove the element since it is a child of the parent element.parentNode.removeChild(element);
+var colors=[&quot;red&quot;,&quot;green&quot;,&quot;blue&quot;,&quot;yellow&quot;]; var blue=colors.splice(&quot;green&quot;)

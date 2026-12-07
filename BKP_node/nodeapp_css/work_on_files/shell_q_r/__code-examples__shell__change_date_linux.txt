@@ -1,0 +1,4 @@
+__code-examples__shell__change_date_linux__?
+date -s &quot;19 APR 2012 11:14:00&quot; 
+date --set=&quot;YYYYMMDD HH:MM:SS&quot;
+sudo date -s &quot;$(wget -qSO- --max-redirect=0 google.com 2&gt;&amp;1 | grep Date: | cut -d' ' -f5-8)Z&quot; sudo hwclock --systohc

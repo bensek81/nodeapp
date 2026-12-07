@@ -1,0 +1,2 @@
+__code-examples__java__spigot_respawn_player_location__?
+@EventHandler public void playerRespawn(PlayerRespawnEvent e) { 	e.setRespawnLocation(new Location(world, x, y, z, yaw, pitch)); }

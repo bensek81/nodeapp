@@ -1,0 +1,4 @@
+__code-examples__shell__powershell_rename_replace__?
+ls *.csv | Rename-Item -NewName {$_.name -replace &quot;Default&quot;,&quot;VOD&quot;}
+Rename-Item       [-Path] &lt;String&gt;       [-NewName] &lt;String&gt;       [-Force]       [-PassThru]       [-Credential &lt;PSCredential&gt;]       [-WhatIf]       [-Confirm]        [&lt;CommonParameters&gt;]
+Get-ChildItem -Path &quot;C:\All&quot; -Filter &quot;*.pdf&quot; | Rename-Item -NewName { $_.BaseName.Replace(&quot;.&quot;,&quot;_&quot;) + $_.Extension } 

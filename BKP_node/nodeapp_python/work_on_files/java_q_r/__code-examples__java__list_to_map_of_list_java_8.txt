@@ -1,0 +1,2 @@
+__code-examples__java__list_to_map_of_list_java_8__?
+   Map&lt;String,Set&lt;String&gt;&gt; map =  list.stream().            collect(Collectors.groupingBy(                     Student::getName,                     Collectors.mapping(e-&gt;getNum(e.getAddr()), Collectors.toSet())                 ));     System.out.println(&quot;Map : &quot;+map); 

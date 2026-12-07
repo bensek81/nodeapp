@@ -1,0 +1,5 @@
+__code-examples__javascript__angular_bootstrap_not_working__?
+@import &quot;node_modules/bootstrap/scss/bootstrap.scss&quot;
+&quot;styles&quot;: [     &quot;styles.css&quot;,     &quot;./node_modules/bootstrap/dist/css/bootstrap.min.css&quot;   ],   &quot;scripts&quot;: [     &quot;./node_modules/jquery/dist/jquery.min.js&quot;,     &quot;./node_modules/bootstrap/dist/js/bootstrap.min.js&quot;   ], 
+npm install bootstrap jquery --save 
+npm install popper.js 

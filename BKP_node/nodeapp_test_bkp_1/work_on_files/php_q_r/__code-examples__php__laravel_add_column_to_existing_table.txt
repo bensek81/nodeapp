@@ -1,0 +1,7 @@
+__code-examples__php__laravel_add_column_to_existing_table__?
+php artisan make:migration add_paid_to_users_table --table=users    public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }  public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }  php artisan migrate
+php artisan make:migration add_paid_to_users_table --table=users
+public function down() {     Schema::table('users', function($table) {         $table-&gt;dropColumn('paid');     }); }
+php artisan make:migration add_paid_to_users_table --table=users 
+php artisan make:migration create_users_table --create=users  php artisan make:migration add_votes_to_users_table --table=users
+public function up() {     Schema::table('users', function($table) {         $table-&gt;integer('paid');     }); }

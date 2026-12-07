@@ -1,0 +1,2 @@
+__code-examples__javascript__elixir_file_open_and_parse_json__?
+defmodule Test do   def get_json(filename) do     with {:ok, body} &lt;- File.read(filename),          {:ok, json} &lt;- Poison.decode(body), do: {:ok, json}   end end 

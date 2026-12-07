@@ -1,0 +1,5 @@
+__code-examples__python__python-_number_of_row_in_a_dataframe__?
+index = df.index number_of_rows = len(index)
+len(df[df['score'] == 1.0])
+# Returns the number of rows in this DataFrame  df.count() # 2
+number_of_rows = len(df)

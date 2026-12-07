@@ -1,0 +1,2 @@
+__code-examples__sql__%22i_am_a_dummy_flag%22_in_MySQL__?
+&quot;i_am_a_dummy flag&quot; in mysql engine refuses to execute any UPDATE or DELETE Statement, if WHERE clause is not present in statement. Hence it will save user to DELETE or UPDATE table data without WHERE clause. We can achieve similar functionality with 'safe_updates' option in MySQL.

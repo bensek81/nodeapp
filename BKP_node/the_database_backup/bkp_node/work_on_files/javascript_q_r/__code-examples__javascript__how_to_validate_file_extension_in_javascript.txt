@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_validate_file_extension_in_javascript__?
+//If your code above is simply trying to get the file extension of the filename then you can split the filename to an array by . and then use pop(). You can also put the valid extensions in an array and use indexOf() to check for validity. Try this:  var validExt = [ 'pdf', 'jpg', 'png' ]; var ext = this.value.split('.').pop();  if (validExt.indexOf(ext.toLowerCase()) == -1) {     alert('Not allowed file type');     this.value = ''; }

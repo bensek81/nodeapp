@@ -1,0 +1,4 @@
+__code-examples__shell__check_postgres_version_in_ubuntu__?
+psql --version
+$ locate bin/postgres /usr/lib/postgresql/9.3/bin/postgres 
+SELECT version();

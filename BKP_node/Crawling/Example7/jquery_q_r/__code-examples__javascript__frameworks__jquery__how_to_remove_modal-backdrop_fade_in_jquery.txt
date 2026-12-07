@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_remove_modal-backdrop_fade_in_jquery__?
+$('.modal').remove();
+$('.modal-backdrop').remove();
+$('body').removeClass( "modal-open" );

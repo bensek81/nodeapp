@@ -1,0 +1,5 @@
+__code-examples__cpp__cpp_class_constructor__?
+class MyClass {     // The class   public:           // Access specifier     MyClass() {     // Constructor       cout &lt;&lt; &quot;Hello World!&quot;;     } };
+class MyClass {    public:       MyClass();  // This is the constructor    private:       int someInt; };  MyClass::MyClass(void) {    someInt = 1; }
+struct S {     int n;     S(int); // constructor declaration     S() : n(7) {} // constructor definition.                   // &quot;: n(7)&quot; is the initializer list                   // &quot;: n(7) {}&quot; is the function body }; S::S(int x) : n{x} {} // constructor definition. &quot;: n{x}&quot; is the initializer list int main() {     S s; // calls S::S()     S s2(10); // calls S::S(int) }
+class Book {public:&nbsp;&nbsp;&nbsp;&nbsp;Book(const char*);    ~Book();&nbsp;&nbsp;&nbsp;&nbsp;void display();private:&nbsp;&nbsp;&nbsp;&nbsp;char* name;};

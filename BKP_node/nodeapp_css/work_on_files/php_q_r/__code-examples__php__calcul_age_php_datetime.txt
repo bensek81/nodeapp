@@ -1,0 +1,2 @@
+__code-examples__php__calcul_age_php_datetime__?
+function get_age( $date ) {      $age = date('Y') - $date;     if (date('md') &lt; date('md', strtotime($date))) {         return $age - 1;     }     return $age;  } 

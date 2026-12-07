@@ -1,0 +1,7 @@
+__code-examples__shell__delete_all_docker_images__?
+docker rmi -f $(docker images -a -q) 
+# List all containers (only IDs) docker ps -aq # Stop all running containers docker stop $(docker ps -aq) # Remove all containers docker rm $(docker ps -aq) # Remove all images docker rmi $(docker images -q)
+docker rmi $(docker images --filter &quot;dangling=true&quot; -q --no-trunc)
+docker rm $(docker ps -a -q)
+docker rmi $(docker images -a -q) 
+docker system prune -a

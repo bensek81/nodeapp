@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__react-map-interaction__?
+import { MapInteractionCSS } from 'react-map-interaction';
+
+// This component uses CSS to scale your content.
+// Just pass in content as children and it will take care of the rest.
+const ThingMap = () => {
+  return (
+    <MapInteractionCSS>
+      <img src="path/to/thing.png" />
+    </MapInteractionCSS>
+  );
+}

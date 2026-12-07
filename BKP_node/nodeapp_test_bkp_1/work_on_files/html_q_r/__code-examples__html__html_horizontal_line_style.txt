@@ -1,0 +1,6 @@
+__code-examples__html__html_horizontal_line_style__?
+&lt;!-- HTML --&gt;  &lt;!-- You can change the style of the horizontal line like this: --&gt;   &lt;hr style=&quot;width:50%&quot;, size=&quot;3&quot;, color=black&gt;     &lt;!-- Or like this: --&gt;  &lt;hr style=&quot;height:2px; width:50%; border-width:0; color:red; background-color:red&quot;&gt;  
+/* Red border */ hr.new1 {   border-top: 1px solid red; }  /* Dashed red border */ hr.new2 {   border-top: 1px dashed red; }  /* Dotted red border */ hr.new3 {   border-top: 1px dotted red; }  /* Thick red border */ hr.new4 {   border: 1px solid red; }  /* Large rounded green border */ hr.new5 {   border: 10px solid green;   border-radius: 5px; }
+&lt;!-- code --&gt;  &lt;hr&gt;  &lt;!-- code --&gt;
+var elem = document.createElement(&quot;hr&quot;); elem.setAttribute(&quot;width&quot;, &quot;100px&quot;); document.body.appendChild(elem);
+&lt;!-- You can add a horizontal line in html by a &lt;hr&gt; tag.--&gt; &lt;!Doctype Html&gt;  &lt;html&gt;    &lt;head&gt;      	&lt;meta charset=&quot;UTF-8&quot;&gt;     &lt;title&gt;HR Tag&lt;/title&gt;        &lt;/head&gt;   &lt;body&gt;        &lt;h1&gt;Hello&lt;/h1&gt;     &lt;hr&gt;      &lt;/body&gt;    &lt;/html&gt;   &lt;hr&gt;

@@ -1,0 +1,2 @@
+__code-examples__html__how_to_align_buttons_vertically_in_html__?
+&lt;style&gt;/*The Css Code*/   #test {     vertical-align: top/middle/bottom; /*your choice*/   }   button {     display: block;/*will place the buttons on seperate lines*/   } &lt;/style&gt;  &lt;!--The Html Code--&gt; &lt;div id=&quot;test&quot;&gt;&lt;!--In order to align buttons you need a container div (or any parent element) with the apropriate style--&gt;   &lt;button&gt;Button 1&lt;/button&gt;   &lt;button&gt;Button 2&lt;/button&gt;   &lt;button&gt;Button 3&lt;/button&gt; &lt;/div&gt;

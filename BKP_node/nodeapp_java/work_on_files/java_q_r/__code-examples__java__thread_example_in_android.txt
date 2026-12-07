@@ -1,0 +1,2 @@
+__code-examples__java__thread_example_in_android__?
+//if your project supports java8, you can implement with lambda function new Thread(() -&gt; {         // do background stuff here         runOnUiThread(()-&gt;{             // OnPostExecute stuff here         });     }).start();

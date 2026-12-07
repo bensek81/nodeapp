@@ -1,0 +1,3 @@
+__code-examples__shell__bash_find_file_by_name__?
+find . -name 'mystring*'
+# syntax  # find *&lt;/path/to/dir&gt; '(' *&lt;filter-1&gt; -o *&lt;filter-2&gt; ')'  # example  find . '(' -name '*ERR5312209.zip' -o -name '*ERR5312209.TXT' ')'

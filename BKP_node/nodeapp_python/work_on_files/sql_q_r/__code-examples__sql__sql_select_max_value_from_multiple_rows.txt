@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_max_value_from_multiple_rows__?
+SELECT name,price FROM fake_apps WHERE price = (SELECT max(price) FROM fake_apps); 

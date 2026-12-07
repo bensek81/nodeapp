@@ -1,0 +1,2 @@
+__code-examples__sql__select_count_distinct_multiple_columns_sql_server__?
+SELECT COUNT(DISTINCT (CHECKSUM(DocumentId,DocumentSessionId)) + CHECKSUM(REVERSE(DocumentId),REVERSE(DocumentSessionId)) ) FROM DocumentOutPutItems

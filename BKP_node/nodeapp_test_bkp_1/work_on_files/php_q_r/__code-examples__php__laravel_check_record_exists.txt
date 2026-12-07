@@ -1,0 +1,4 @@
+__code-examples__php__laravel_check_record_exists__?
+$user = User::where('email', '=', Input::get('email'))-&gt;first(); if ($user === null) {    // user doesn't exist }
+if (User::where('email', '=', Input::get('email'))-&gt;exists()) {    // user found }
+//User::  User is going to be what model you use. //$user can be what ever you need it to be $user = User::where('email', '=', Input::get('email'))-&gt;first(); if ($user != null) {    // Record does exist }

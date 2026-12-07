@@ -1,0 +1,6 @@
+__code-examples__javascript__update_nodejs_windows__?
+//First, clear the npm cache: 	npm cache clean -f  //Install n, Node&rsquo;s version manager: 	npm install -g n      //With the n module installed, you can use it to: 	Install the latest stable version: n stable 	Install the latest release: n latest
+Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force npm install -g npm-windows-upgrade npm-windows-upgrade 
+//check node version &gt;node -v // let's install a program called n that will let us easily switch  //between Node versions. &gt;npm install -g n //Upgrading to the latest stable version &gt;n stable  //Changing to a specific version &gt;n 10.16.0 
+sudo npm cache clean -f  sudo npm install -g n sudo n stable/lts 
+# win choco upgrade nodejs

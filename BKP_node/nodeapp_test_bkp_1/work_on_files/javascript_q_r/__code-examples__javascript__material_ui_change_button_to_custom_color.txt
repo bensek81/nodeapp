@@ -1,0 +1,2 @@
+__code-examples__javascript__material_ui_change_button_to_custom_color__?
+/*  style={{backgroundColor: '#12824C', color: '#FFFFFF'}} backgroundColor changes the button color  color changes the text color These examples use Hex to define the color (Green button with white text) */  // Example import React from 'react'; import Button from '@material-ui/core/Button';  const GreenButton = () =&gt; {   return(     &lt;Button      style={{backgroundColor: '#12824C', color: '#FFFFFF'}}     &gt;Green&lt;/Button&gt;   ) }  export default GreenButton;

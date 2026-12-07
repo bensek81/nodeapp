@@ -1,0 +1,2 @@
+__code-examples__shell__Create_A_Shared_Folder_On_Linux_With_Samba__?
+sudo apt install samba #Installing Samba sudo service smbd status #Check Samba Service mkdir /home/&lt;username&gt;/mysambafolder #create your shared folder sudo nano /etc/samba/smb.conf #edit this file with nano  #add this to the end of the smb.conf file [mysambafolder]     comment = My Samba Folder     path = /home/&lt;username&gt;/mysambafolder     readonly = no     writeable = yes     browsable = yes

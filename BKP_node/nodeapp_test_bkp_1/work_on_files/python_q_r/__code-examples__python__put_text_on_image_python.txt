@@ -1,0 +1,2 @@
+__code-examples__python__put_text_on_image_python__?
+from PIL import Image, ImageFont, ImageDraw  my_image = Image.open(&quot;image.jpg&quot;)  title_font = ImageFont.truetype('font.ttf', 200)  image_editable = ImageDraw.Draw(my_image) image_editable.text((15,15), &quot;Text goes here&quot;, (237, 230, 211), font=title_font)  my_image.save(&quot;image-text.jpg&quot;)

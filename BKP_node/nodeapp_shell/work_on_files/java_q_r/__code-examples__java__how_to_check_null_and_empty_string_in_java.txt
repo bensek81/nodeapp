@@ -1,0 +1,5 @@
+__code-examples__java__how_to_check_null_and_empty_string_in_java__?
+if(str != null &amp;&amp; !str.isEmpty()) { /* do your stuffs here */ }
+public class Null {   	public static boolean isNullOrEmpty(String str) {         if(str != null &amp;&amp; !str.isEmpty())             return false;         return true;     } }
+if(str != null &amp;&amp; !str.isEmpty()) Be sure to use the parts of &amp;&amp; in this order, because java will not proceed to evaluate the second part if the first part of &amp;&amp; fails, thus ensuring you will not get a null pointer exception from str.isEmpty() if str is null.
+if (myString == null || myString.equals(&quot;&quot;)) 			throw new IllegalArgumentException(&quot;empty string&quot;);

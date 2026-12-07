@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__react_Spread_Attributes_conditionally__?
+const DriverSelector = props => {
+  const Container = props.container;
+  const otherProps = {
+    ...( props.containerStyles && { style: props.containerStyles } )
+  };
+
+  return (
+    <Container {...otherProps} >

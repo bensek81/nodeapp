@@ -1,0 +1,115 @@
+__code-examples__javascript__frameworks__react__switch_in_react__?
+render () {
+  return (
+    <div>
+      <div>
+        {/* removed for brevity */}
+      </div>
+      {
+        {
+          'foo': <Foo />,
+          'bar': <Bar />
+        }[param]
+      }
+      <div>
+        {/* removed for brevity */}
+      </div>
+    </div>
+  )
+}
+__code-examples__javascript__frameworks__react__switch_in_react__?
+renderSwitch(param) {
+  switch(param) {
+    case 'foo':
+      return 'bar';
+    default:
+      return 'foo';
+  }
+}
+
+render() {
+  return (
+    <div>
+      <div>
+          // removed for brevity
+      </div>
+      {this.renderSwitch(param)}
+      <div>
+          // removed for brevity
+      </div>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__switch_in_react__?
+ReactDOM.render((
+       <Switch>
+         <Route exact path="/" component={Home} />
+         <Route path="/login" component={Login} />
+         <Route path="/explore" component={Explore} />
+       </Switch>),
+       document.getElementById('root')
+   );
+__code-examples__javascript__frameworks__react__switch_in_react__?
+> npm i bootstrap-switch-button-react --save
+
+import BootstrapSwitchButton from 'bootstrap-switch-button-react'
+
+<BootstrapSwitchButton 
+      				onlabel='Hide'
+                    onstyle='danger'
+                    offlabel='Show'
+                    offstyle='success'
+					style="border"
+                    width={80}
+                    onChange={() => {
+                        handleReload()
+                    }} />
+                    <label> Show Hide Switch Button </label>
+__code-examples__javascript__frameworks__react__switch_in_react__?
+render() {
+  return (
+    <>
+    {
+      {
+        foo: <Foo />,
+        bar: <Bar />
+      }[param]
+    }
+    </>
+  )
+}__code-examples__javascript__frameworks__react__switch_in_react__?
+import * as actionTypes from "../store/actions/actionTypes";
+
+const initialState = {
+  counter: 0,
+  name: "Ginny",
+  tasks: ["cut onion", "drive car"],
+};
+
+const reducer = (state = initialState, action) => {
+  switch (action.type) {
+    case actionTypes.INCREMENT:
+      return {
+        ...state,
+        counter: state.counter + 1,
+      };
+    case actionTypes.DECREMENT:
+      return {
+        ...state,
+        counter: state.counter - 1,
+      };
+    case actionTypes.ADD:
+      return {
+        ...state,
+        counter: state.counter + action.value,
+      };
+    case actionTypes.ADD_TEN:
+      return {
+        ...state,
+        counter: state.counter + action.payload,
+      };
+    default:
+      return state;
+  }
+};
+
+export default reducer;

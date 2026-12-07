@@ -1,0 +1,2 @@
+__code-examples__cpp__template%2B__?
+// function templates #include &lt;iostream&gt; using namespace std;  template &lt;class T, class U&gt; bool are_equal (T a, U b) {   return (a==b); }  int main () {   if (are_equal(10,10.0))     cout &lt;&lt; &quot;x and y are equal\n&quot;;   else     cout &lt;&lt; &quot;x and y are not equal\n&quot;;   return 0; }

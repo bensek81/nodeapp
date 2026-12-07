@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_uninstall_everything_in_pip__?
+pip3 freeze | xargs pip3 uninstall -y
+pip freeze &gt; requirements.txt pip uninstall -r requirements.txt
+pip freeze | xargs pip uninstall -y

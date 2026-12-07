@@ -1,0 +1,4 @@
+__code-examples__html__composer_new_laravel__?
+composer create-project --prefer-dist laravel/laravel:^7.0 blog 
+composer create-project --prefer-dist laravel/laravel blog &quot;6.*&quot;
+&lt;!-- The curl option works with sail (Docker) --&gt; curl -s https://laravel.build/app-name | bash cd app-name sail up -d &lt;!-- OR --&gt; composer create-project --prefer-dist laravel/laravel app-name &quot;8.*&quot;

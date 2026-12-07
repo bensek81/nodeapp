@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__jquery__jquery_data__?
+const dataId = $('#elementId').attr("data-id");__code-examples__javascript__frameworks__jquery__jquery_data__?
+<a data-id="123">link</a>
+
+
+var id = $(this).data("id"); // Will set id to 123__code-examples__javascript__frameworks__jquery__jquery_data__?
+$( "body" ).data( "foo", 52 );
+$( "body" ).data( "bar", { isManual: true } );
+$( "body" ).data( { baz: [ 1, 2, 3 ] } );
+$( "body" ).data( "foo" ); // 52
+$( "body" ).data(); // { foo: 52, bar: { isManual: true }, baz: [ 1, 2, 3 ] }
+__code-examples__javascript__frameworks__jquery__jquery_data__?
+data attribute in jquery 
+
+For setting attribute data to the element
+Html
+<p id="assign">Assigning data attribute</p>
+jquery
+$("#assign").data("title","firstparagraph");
+
+Output:
+<p id="assign" data-title="firstparagraph">Assigning data attribute</p>
+
+For getting attribute data from the element
+Html
+<p id="assign" data-title="firstparagraph">Assigning data attribute</p>
+jquery
+console.log($("#assign").data("title"));
+console.log($("#assign").data());
+
+Output:
+firstparagraph
+{ title: firstparagraph }

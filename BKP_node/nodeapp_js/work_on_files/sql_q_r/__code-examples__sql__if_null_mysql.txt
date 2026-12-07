@@ -1,0 +1,7 @@
+__code-examples__sql__if_null_mysql__?
+SELECT *  FROM table  WHERE YourColumn IS NOT NULL;
+SELECT * FROM contacts WHERE last_name IS NULL;
+IFNULL(MAX(EMAIL), &quot;example@google.com&quot;) as email
+SELECT * from TABLE where CODE IS NULL OR CODE!='C'
+ SELECT      contactname, IFNULL(bizphone, homephone) phone FROM     contacts;
+SELECT IFNULL(NULL, &quot;W3Schools.com&quot;);

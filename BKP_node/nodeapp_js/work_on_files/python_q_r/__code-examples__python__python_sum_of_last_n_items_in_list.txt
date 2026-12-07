@@ -1,0 +1,2 @@
+__code-examples__python__python_sum_of_last_n_items_in_list__?
+test_list = [4, 5, 2, 6, 7, 8, 10]&nbsp; K = 5 &nbsp;&nbsp; # Inverse K slice Sum using list slicing + sum() res = sum(test_list[-K:])   print(&quot;The last K elements sum of list is : &quot; + str(res))&nbsp;  # Result: # The last K elements sum of list is : 33

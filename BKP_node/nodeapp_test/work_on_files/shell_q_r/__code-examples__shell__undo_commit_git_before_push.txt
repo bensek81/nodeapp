@@ -1,0 +1,4 @@
+__code-examples__shell__undo_commit_git_before_push__?
+# Removes latest commit from the stash, KEEPS changes git reset --soft HEAD~  # Removes latest commit from the stash, DELETES changes git reset --hard HEAD~
+git reset HEAD~       
+git reset &lt;hash&gt; # Run this then merge, commit, and push

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__click_on_a_radio_button_using_jquery__?
+$('input:radio[name=sex]:nth(0)').attr('checked',true);
+or
+$('input:radio[name=sex]')[0].checked = true;__code-examples__javascript__frameworks__jquery__click_on_a_radio_button_using_jquery__?
+$("input[@name='lom']").change(function(){
+    // Do something interesting here
+});

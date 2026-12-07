@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__how_to_add_value_with_useref_in_react__?
+useEffect(() => {
+  if (titleRef.current) titleRef.current.value = item?.title;
+  if (desRef.current) desRef.current.value = item?.description;
+});

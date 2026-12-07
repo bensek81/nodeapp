@@ -1,0 +1,3 @@
+__code-examples__shell__extract_numners_from_string_linux__?
+$ NUMBER=$(echo &quot;I am 999 years old.&quot; | grep -o -E '[0-9]+') $ echo $NUMBER 999 
+echo 'Insert completed. 100 rows added ' | awk '{print $(NF-2)}'

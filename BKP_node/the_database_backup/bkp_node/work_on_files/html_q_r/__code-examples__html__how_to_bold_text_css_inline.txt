@@ -1,0 +1,7 @@
+__code-examples__html__how_to_bold_text_css_inline__?
+.text { 	font-weight: bold; }
+p.normal {   font-weight: normal; }  p.thick {   font-weight: bold; }  p.thicker {   font-weight: 900; }
+&lt;p style=&quot;font-weight:bold&quot;&gt;Hey there&lt;/p&gt;
+&lt;html&gt;  &lt;head&gt;    &lt;title&gt;Bold text&lt;/title&gt;  &lt;/head&gt;  &lt;body&gt;    &lt;p&gt;Use the strong element to &lt;strong&gt;indicate strongly emphasized&lt;/strong&gt; content.&lt;/p&gt;  &lt;/body&gt; &lt;/html&gt;
+we can set text bold using css property named 'font-weight' Syntax: selector{   font-weight: bold; }
+&lt;b&gt; Bold Text &lt;/b&gt;

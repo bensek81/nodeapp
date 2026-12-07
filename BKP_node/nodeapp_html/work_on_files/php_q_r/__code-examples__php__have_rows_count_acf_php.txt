@@ -1,0 +1,2 @@
+__code-examples__php__have_rows_count_acf_php__?
+$numrows = count( get_field( 'field_name', 'post_id' ) ); // post_id isn't need but required in some situations

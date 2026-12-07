@@ -1,0 +1,4 @@
+__code-examples__javascript__run_function_every_second_javascript__?
+setInterval(function(){       //this code runs every second   }, 1000);  
+setInterval(function(){      //this code runs every second  }, 1000);
+var time = 1;  var interval = setInterval(function() {     if (time &lt;= 3) {        alert(time);       time++;    }    else {        clearInterval(interval);    } }, 5000); 

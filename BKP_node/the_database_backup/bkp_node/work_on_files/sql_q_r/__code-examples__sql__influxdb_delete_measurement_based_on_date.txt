@@ -1,0 +1,2 @@
+__code-examples__sql__influxdb_delete_measurement_based_on_date__?
+# InfluxDB: delete from measurement, based on time DELETE FROM foo WHERE time &gt; '2014-06-30' and time &lt; '2014-06-30 15:16:01'

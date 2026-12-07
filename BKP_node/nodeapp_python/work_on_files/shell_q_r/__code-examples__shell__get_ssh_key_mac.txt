@@ -1,0 +1,3 @@
+__code-examples__shell__get_ssh_key_mac__?
+ssh-keygen -t rsa  //copy to clipboard pbcopy &lt; ~/.ssh/id_rsa.pub
+$ ls -al ~/.ssh # Lists the files in your .ssh directory, if they exist

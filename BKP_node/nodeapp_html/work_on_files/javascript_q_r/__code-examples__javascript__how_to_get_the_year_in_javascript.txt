@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_get_the_year_in_javascript__?
+var currentYear= new Date().getFullYear(); 
+new Date().getFullYear(); // This will get you the current year
+new Date().getFullYear() // returns the current year 
+document.write(new Date().getFullYear());

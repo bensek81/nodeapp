@@ -1,0 +1,3 @@
+__code-examples__php__multi_catch_for_try_php__?
+&lt;?php try {     /* ... */ } catch (FirstException $ex) {     $this-&gt;manageException($ex); } catch (SecondException $ex) {     $this-&gt;manageException($ex); } ?&gt;    &lt;------------------------- To ---------------------&gt;    &lt;?php try {  } catch (FirstException | SecondException $ex) {     $this-&gt;manageException($ex); } ?&gt;
+try {     // Some code... } catch(AError | BError $e) {     // Handle exceptions } catch(Exception $e) {     // Handle the general case }

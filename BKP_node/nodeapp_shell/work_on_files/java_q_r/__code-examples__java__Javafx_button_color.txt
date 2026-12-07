@@ -1,0 +1,4 @@
+__code-examples__java__Javafx_button_color__?
+//making a red button in javafx  Button button = new Button(&quot;My Button&quot;); button.setStyle(&quot;-fx-background-color: #ff0000; &quot;); 
+BackgroundImage backgroundImage = new BackgroundImage( new Image( getClass().getResource(&quot;/testing/background.jpg&quot;).toExternalForm()), BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.DEFAULT, BackgroundSize.DEFAULT);         Background background = new Background(backgroundImage);          Button button = new Button( &quot;Click me!&quot;);         button.setBackground(background);
+/*can address these properties: */ -fx-border-width -fx-border-color -fx-background-color -fx-font-size -fx-text-fill  /*	see source for more examples 	see JavaFX CSS Reference Guide for additional properties: 	https://docs.oracle.com/javafx/2/api/javafx/scene/doc-files/cssref.html */

@@ -1,0 +1,2 @@
+__code-examples__sql__racle_create_auto_increment_column__?
+-- Use a sequence: CREATE SEQUENCE id_seq START WITH 1; INSERT INTO my_table (ID, VALUE) VALUES (id_seq.NEXTVAL, 'My value');

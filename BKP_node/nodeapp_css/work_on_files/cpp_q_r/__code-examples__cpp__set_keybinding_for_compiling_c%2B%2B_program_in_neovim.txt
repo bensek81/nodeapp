@@ -1,0 +1,2 @@
+__code-examples__cpp__set_keybinding_for_compiling_c%2B%2B_program_in_neovim__?
+autocmd filetype cpp nnoremap &lt;F10&gt; :w !g++ -std=c++14 -O2 -Wall % -o %:r &amp;&amp; %:r.exe

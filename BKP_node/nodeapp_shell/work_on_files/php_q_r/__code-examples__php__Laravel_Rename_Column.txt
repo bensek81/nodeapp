@@ -1,0 +1,7 @@
+__code-examples__php__Laravel_Rename_Column__?
+Schema::table('users', function (Blueprint $table) {     $table-&gt;renameColumn('from', 'to'); });
+public function up() {   Schema::table('table', function($table) {     $table-&gt;dropColumn('column_name');   }); }
+Schema::table('users', function (Blueprint $table) {     $table-&gt;string('name', 50)-&gt;nullable()-&gt;change(); });
+php artisan make:migration add_votes_to_users_table --table=users  php artisan make:migration create_users_table --create=users
+// To drop a column, use the dropColumn method on the schema builder. // Before dropping columns from a SQLite database, you will need to add // the doctrine/dbal dependency to your composer.json file and run the // composer update command in your terminal to install the library:  Schema::table('users', function (Blueprint $table) {     $table-&gt;dropColumn('votes'); });
+public function down() {     Schema::table('posts', function (Blueprint $table) {         $table-&gt;renameColumn('user_id', 'author_ID');     }); } 

@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__jquery__if_window_width_jquery_then_display_a_div_at_scroll__?
+function updateContainer() {
+    $(window).scroll(function() {
+
+        if ( $(window).width() > 960 ) {
+
+            if( $(window).scrollTop() > 40 && $(document).height() - $(window).height() > 79 ) { // scroll bug appears if 78 or lower
+                add_desktop();
+            } else if ($(window).scrollTop() <= 40 ) {
+                remove_desktop();
+            }
+
+        } else {
+
+            if( $(window).scrollTop() > 40 && $(document).height() - $(window).height() > 160 ) {
+                add_mobile();
+            } else if ($(window).scrollTop() <= 40 ) {
+                remove_mobile();
+                //alert (winwidth);
+            }
+
+        }
+
+    });
+
+}

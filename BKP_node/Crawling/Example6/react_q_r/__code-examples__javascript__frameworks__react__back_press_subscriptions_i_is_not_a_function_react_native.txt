@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__back_press_subscriptions_i_is_not_a_function_react_native__?
+componentDidMount() {
+        this.interval = setInterval(() => this.setState({ time: this.state.time + 1 }), 1000 * 60);
+        this.handler = BackHandler.addEventListener('hardwareBackPress', () => {return true})
+    }
+
+    componentWillUnmount() {
+        clearInterval(this.interval)
+        this.handler.remove()
+        BackHandler.addEventListener('hardwareBackPress', () => {return false})
+    }

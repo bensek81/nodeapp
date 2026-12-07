@@ -1,0 +1,2 @@
+__code-examples__php__if_button_is_clicked_php__?
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {     // Something posted      if (isset($_POST['btnDelete'])) {         // btnDelete     } else {         // Assume btnSubmit     } } 

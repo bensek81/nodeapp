@@ -1,0 +1,2 @@
+__code-examples__shell__convert_jpg_to_pdf_imagemagick__?
+find /path/to/files -iname '*.jpg' -exec mogrify -format pdf {} +

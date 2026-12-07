@@ -1,0 +1,5 @@
+__code-examples__python__iterate_over_rows_dataframe__?
+for index, row in df.iterrows():     print(row['c1'], row['c2'])  Output:     10 100    11 110    12 120
+df = pd.DataFrame([{'c1':10, 'c2':100}, {'c1':11,'c2':110}, {'c1':12,'c2':120}]) for index, row in df.iterrows():     print(row['c1'], row['c2'])
+import pandas as pd import numpy as np  df = pd.DataFrame({'c1': [10, 11, 12], 'c2': [100, 110, 120]})  for index, row in df.iterrows():     print(row['c1'], row['c2']) 
+# creating a list of dataframe columns  columns = list(df)     for i in columns:         # printing the third element of the column      print (df[i][2])

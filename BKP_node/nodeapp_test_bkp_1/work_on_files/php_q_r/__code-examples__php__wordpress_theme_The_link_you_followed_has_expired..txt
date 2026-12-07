@@ -1,0 +1,3 @@
+__code-examples__php__wordpress_theme_The_link_you_followed_has_expired.__?
+//Add to functions.php file @ini_set( 'upload_max_size' , '120M' ); @ini_set( 'post_max_size', '120M'); @ini_set( 'max_execution_time', '300' );
+Place in .htaccess file  php_value upload_max_filesize 64M php_value post_max_size 64M php_value max_execution_time 300 php_value max_input_time 300

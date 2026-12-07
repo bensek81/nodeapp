@@ -1,0 +1,5 @@
+__code-examples__java__java_how_to_create_arraylist__?
+import java.util.ArrayList;
+ArrayList&lt;Integer&gt; integerArray = new ArrayList&lt;Integer&gt;(); ArrayList&lt;String&gt; integerArray = new ArrayList&lt;String&gt;(); ArrayList&lt;Double&gt; integerArray = new ArrayList&lt;Double&gt;(); //... keep replacing what is inside the &lt;&gt; with the appropriate //data type 
+import java.util.ArrayList; //create ArrayList ArrayList&lt;String&gt; arrayList = new ArrayList&lt;String&gt;();
+List&lt;Integer&gt; list = new ArrayList&lt;&gt;();

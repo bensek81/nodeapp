@@ -1,0 +1,43 @@
+__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+// OBJECTS
+const obj = {
+  one: 1,
+  two: 2,
+  three: 3,
+  four: 4,
+  five: 5
+};
+
+$.each(obj, function(key, value) {
+  console.log(value);
+});
+
+// Outputs: 1 2 3 4 5
+__code-examples__javascript__frameworks__jquery__for_each_jquery__?
+$('.testimonial').each(function(){
+    //if statement here 
+    // use $(this) to reference the current div in the loop
+    //you can try something like...
+    if(condition){
+    }
+ });

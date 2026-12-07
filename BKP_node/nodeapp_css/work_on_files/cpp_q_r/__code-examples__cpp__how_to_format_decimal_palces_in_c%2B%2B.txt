@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_format_decimal_palces_in_c%2B%2B__?
+std::cout &lt;&lt; std::setprecision(2) &lt;&lt; std::fixed; // where the 2 is how many decimal places you want // note you need to &lt;iomanip&gt;

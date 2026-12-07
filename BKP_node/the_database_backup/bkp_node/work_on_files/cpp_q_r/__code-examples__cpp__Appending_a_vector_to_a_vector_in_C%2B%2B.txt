@@ -1,0 +1,2 @@
+__code-examples__cpp__Appending_a_vector_to_a_vector_in_C%2B%2B__?
+Input:     vector&lt;int&gt; v1{ 10, 20, 30, 40, 50 };     vector&lt;int&gt; v2{ 100, 200, 300, 400 };      //appending elements of vector v2 to vector v1     v1.insert(v1.end(), v2.begin(), v2.end());      Output:     v1: 10 20 30 40 50 100 200 300 400     v2: 100 200 300 400

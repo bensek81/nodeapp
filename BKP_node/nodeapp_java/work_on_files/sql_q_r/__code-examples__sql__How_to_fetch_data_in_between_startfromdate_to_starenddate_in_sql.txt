@@ -1,0 +1,2 @@
+__code-examples__sql__How_to_fetch_data_in_between_startfromdate_to_starenddate_in_sql__?
+Select id from eventos_sapo where startDate &gt;= '2013-01-03' OR endDate &lt;= '2015-02-14' 

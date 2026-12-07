@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_pass_std%3A%3Aarray_with_unknown_size_to_function_C%2B%2B__?
+template&lt;std::size_t SIZE&gt; void mulArray(std::array&lt;int, SIZE&gt;&amp; arr, const int multiplier) {     for(auto&amp; e : arr) {         e *= multiplier;     } } 

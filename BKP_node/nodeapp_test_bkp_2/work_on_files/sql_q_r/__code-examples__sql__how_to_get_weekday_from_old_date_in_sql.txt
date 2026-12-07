@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_weekday_from_old_date_in_sql__?
+select format(columnName, 'dddd') as WeekDay from tableName; -- SQL Server 17

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_add_nd_st_th_to_number__?
+function ordinal(number) {     const english_ordinal_rules = new Intl.PluralRules(&quot;en&quot;, {         type: &quot;ordinal&quot;     });     const suffixes = {         one: &quot;st&quot;,         two: &quot;nd&quot;,         few: &quot;rd&quot;,         other: &quot;th&quot;     }     const suffix = suffixes[english_ordinal_rules.select(number)];     return (number + suffix); }  ordinal(3); /* output: 3rd */ ordinal(111); /* output: 111th */ ordinal(-1); /* output: -1st */

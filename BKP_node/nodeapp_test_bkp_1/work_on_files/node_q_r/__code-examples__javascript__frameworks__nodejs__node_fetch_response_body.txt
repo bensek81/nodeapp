@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__node_fetch_response_body__?
+const fetch = require('node-fetch');	//npm install node-fetch
+
+fetch('https://httpbin.org/post', {
+  method: 'POST',
+  body: 'a=1'
+})
+  .then(res => res.json())
+  .then(json => {
+	// Do something...
+  })
+  .catch(err => console.log(err)); fetch('https://api.github.com/users/github')    
+   .then(res => res.json())    
+   .then(json => console.log(json));

@@ -1,0 +1,2 @@
+__code-examples__html__load_static_css_django_and_image__?
+{% load static %} &lt;img src=&quot;{% static 'my_app/example.jpg' %}&quot; alt=&quot;My image&quot;&gt; 

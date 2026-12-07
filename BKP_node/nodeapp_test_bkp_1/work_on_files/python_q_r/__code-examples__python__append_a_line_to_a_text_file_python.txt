@@ -1,0 +1,2 @@
+__code-examples__python__append_a_line_to_a_text_file_python__?
+# Open a file with access mode 'a' file_object = open('sample.txt', 'a') &nbsp; # Append 'hello' at the end of file file_object.write('hello') &nbsp; # Close the file file_object.close() 

@@ -1,0 +1,6 @@
+__code-examples__sql__extract_month_from_date_in_mysql__?
+SELECT MONTH(field_name) as month FROM yourtable 
+SELECT DATE_FORMAT(test_date,'%Y%m') AS date FROM test_table;
+SELECT EXTRACT(MONTH FROM '2020-07-05')
+SELECT MONTHNAME(column_date,&rsquo;%m&rsquo;)) as monthname from tablename;
+MONTH(date) 

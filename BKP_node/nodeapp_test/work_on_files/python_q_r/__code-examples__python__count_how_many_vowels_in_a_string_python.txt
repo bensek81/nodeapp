@@ -1,0 +1,3 @@
+__code-examples__python__count_how_many_vowels_in_a_string_python__?
+def vowel_count(string):   vowels = ['a', 'e', 'i', 'o', 'u']   return len([i for i in string if i in vowels])
+vow = ['a', 'A', 'e',           'E', 'i', 'I',           'o', 'O', 'U',           'u', 'Y', 'y']  def vowels(str):      global vow   string = list(str)   count = 0      for i in range(len(string)):          if string[i] in vow:              count += 1   return count 

@@ -1,0 +1,4 @@
+__code-examples__php__php_remove_cookie__?
+if (isset($_COOKIE['key'])) {     unset($_COOKIE['key']);     setcookie('key', '', time() - 3600, '/'); // empty value and old timestamp }
+unset($_COOKIE['hello']);
+setcookie ('name', 'value', $expiresOn, $path, $domain, $secure, $httponly)

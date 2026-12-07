@@ -1,0 +1,2 @@
+__code-examples__php__php_undefined_index__?
+// Your array index has no value or is not referencing anything, // The easiest way to overcome this is to simply check whether // it has been defined if (isset($arr[$i])) { 	// Do something }

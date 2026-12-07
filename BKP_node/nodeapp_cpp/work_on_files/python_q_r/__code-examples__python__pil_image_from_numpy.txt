@@ -1,0 +1,4 @@
+__code-examples__python__pil_image_from_numpy__?
+from PIL import Image image_from_array = Image.fromarray(nd_array)
+from PIL import Image  PIL_image = Image.fromarray(numpy_image.astype('uint8'), 'RGB')
+&gt;&gt;&gt; pix = numpy.array(pic)

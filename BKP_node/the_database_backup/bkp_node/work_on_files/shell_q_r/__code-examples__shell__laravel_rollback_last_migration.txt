@@ -1,0 +1,7 @@
+__code-examples__shell__laravel_rollback_last_migration__?
+php artisan migrate:rollback --step=1
+php artisan migrate:rollback
+To rollback one step:  php artisan migrate:rollback  To rollback multiple steps:  php artisan migrate:rollback --step=[x]    To drop all tables and reload all migrations:  php artisan migrate:fresh
+Try this command it works for me  php artisan migrate:fresh However, be careful! This command will drop all data from your DB:
+php artisan make:migration add_votes_to_users_table --table=users  php artisan make:migration create_users_table --create=users
+php artisan migrate:rollback --step=5

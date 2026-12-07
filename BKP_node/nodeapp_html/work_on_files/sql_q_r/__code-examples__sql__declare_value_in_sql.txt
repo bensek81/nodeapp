@@ -1,0 +1,4 @@
+__code-examples__sql__declare_value_in_sql__?
+-- Declare the variable to be used. DECLARE @MyCounter int;  -- Initialize the variable. SET @MyCounter = 0;
+DECLARE @COURSE_ID AS INT, @COURSE_NAME VARCHAR (10); 
+DECLARE  { @LOCAL_VARIABLE[AS] data_type  [ = value ] } 

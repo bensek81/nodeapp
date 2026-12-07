@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_character_in_string_is_digit_c%2B%2B__?
+#include&lt;stdio.h&gt; #include&lt;ctype.h&gt;  int main() { &nbsp; &nbsp;char val1 = 's'; &nbsp; &nbsp;char val2 = '8';  &nbsp; &nbsp;if(isdigit(val1)) &nbsp; &nbsp;printf(&quot;The character is a digit\n&quot;); &nbsp; &nbsp;else &nbsp; &nbsp;printf(&quot;The character is not a digit\n&quot;);  &nbsp; &nbsp;if(isdigit(val2)) &nbsp; &nbsp;printf(&quot;The character is a digit\n&quot;); &nbsp; &nbsp;else &nbsp; &nbsp;printf(&quot;The character is not a digit&quot;);  &nbsp; &nbsp;return 0; }

@@ -1,0 +1,7 @@
+__code-examples__python__swapping_in_python__?
+x = 5 y = 10  x, y = y, x print(&quot;x =&quot;, x) print(&quot;y =&quot;, y) 
+a=5 b=10 a,b=b,a  #swapped 
+a = 10 b = 20 print(&quot;not swiped value of a is&quot;,a) print(&quot;not swiped value of b is&quot;,b) stored_value = a a = b b = stored_value print(&quot;swiped value of a is&quot;,a) print(&quot;swiped value of b is&quot;,b)  
+a = 5 b = 6 # now swp the variables a, b = b, a # to swap two variables you need an other string harder than the first one c = a	# 5 a = b	# 6 b = c	# 5
+a = 1 b = 2  a, b = b, a # a = 2 , b = 1
+def swap0(s1, s2):     assert type(s1) == list and type(s2) == list     tmp = s1[:]     s1[:] = s2     s2[:] = tmp      # However, the easier and better way to do a swap in Python is simply: s1, s2 = s2, s1

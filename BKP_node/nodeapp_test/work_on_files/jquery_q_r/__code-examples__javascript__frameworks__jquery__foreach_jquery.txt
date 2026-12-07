@@ -1,0 +1,82 @@
+__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+var arr = ['one','two','three','four','five'];
+$.each(arr, function(index, value){
+	console.log('The value at arr[' + index + '] is: ' + value);
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$.each(largeJSONobject.ReleatedDoc, function (index,value) {
+    $('select.mrdDisplayBox').addOption(value.Id, value.Id + ' - ' + value.Number, false);
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+var arr = ['one','two','three','four','five'];
+$.each(arr, function(index, value){
+	console.log('The value at arr[' + index + '] is: ' + value);
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$.each(largeJSONobject.ReleatedDoc, function (index,value) {
+    $('select.mrdDisplayBox').addOption(value.Id, value.Id + ' - ' + value.Number, false);
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+var arr = ['one','two','three','four','five'];
+$.each(arr, function(index, value){
+	console.log('The value at arr[' + index + '] is: ' + value);
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$( "li" ).each(function( index ) {
+  console.log( index + ": " + $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//looping through list elements in jquery
+$('#myUlID li').each(function() {
+  console.log($(this));
+})__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+//Array
+$.each( arr, function( index, value ){
+    sum += value;
+});
+
+//Object
+$.each( obj, function( key, value ) {
+    sum += value;
+});__code-examples__javascript__frameworks__jquery__foreach_jquery__?
+$.each(largeJSONobject.ReleatedDoc, function (index,value) {
+    $('select.mrdDisplayBox').addOption(value.Id, value.Id + ' - ' + value.Number, false);
+});

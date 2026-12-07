@@ -1,0 +1,2 @@
+__code-examples__php__add_like_and_equal_in_same_query_in_laravel__?
+$data = DB::table('borrowers')         -&gt;join('loans', 'borrowers.id', '=', 'loans.borrower_id')         -&gt;select('borrowers.*', 'loans.*')            -&gt;where('loan_officers', 'like', '%' . $officerId . '%')         -&gt;where('loans.maturity_date', '&lt;', date(&quot;Y-m-d&quot;))         -&gt;get(); 

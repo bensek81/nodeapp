@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__images_not_appearing_in_react_native_ios__?
+// Add this in RCTUIImageViewAnimated.m
+
+// .
+// .
+// .
+// previous code.
+#pragma mark - CALayerDelegate
+
+- (void)displayLayer:(CALayer *)layer
+{
+    if (_currentFrame) {
+        layer.contentsScale = self.animatedImageScale;
+        layer.contents = (__bridge id)_currentFrame.CGImage;
+      } 
+  else {[super displayLayer:layer];}  // <---- add this 
+      
+}

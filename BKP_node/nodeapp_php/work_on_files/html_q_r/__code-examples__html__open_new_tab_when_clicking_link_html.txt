@@ -1,0 +1,7 @@
+__code-examples__html__open_new_tab_when_clicking_link_html__?
+&lt;!DOCTYPE html&gt; ## Code by Scratchy (Twitter @S_cratchy) &lt;html&gt; &lt;body&gt;  &lt;a href=&quot;https://www.Google.com&quot; target=&quot;_blank&quot;&gt;Gooooooooogle!&lt;/a&gt;   &lt;/body&gt; &lt;/html&gt;
+ &lt;button class=&quot;btn btn-success&quot; onclick=&quot; window.open('http://google.com','_blank')&quot;&gt; Google&lt;/button&gt; 
+The short answer is: just add a target=&quot;_blank&quot; attribute to your links (anchor tags).  &lt;a href=&quot;https://www.thesitewizard.com/&quot; target=&quot;_blank&quot;&gt;thesitewizard.com&lt;/a&gt;
+&lt;!-- add target=&quot;_blank&quot; to open new tab when link is clicked [in HTML]--&gt; &lt;a href=&quot;YourLink&quot; target=&quot;_blank&quot;&gt;YourText&lt;/a&gt;
+&lt;a href=&quot;#&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Link&lt;/a&gt;
+&lt;a href=&quot;The link of the page&quot; target=&quot;_blank&quot;&gt;Open page in new tab&lt;/a&gt;

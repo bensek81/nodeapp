@@ -1,0 +1,2 @@
+__code-examples__cpp__why_exceptions_can_lead_to_memory_leaks__?
+//If an exception is raised between allocation and deallocation, memory leak will occur.  void f1() {     int* ptr = new int;      // do something which may throw an exception      // we never get here if an exception is thrown     delete ptr; }

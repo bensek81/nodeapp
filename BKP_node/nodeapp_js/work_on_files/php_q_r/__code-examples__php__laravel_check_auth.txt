@@ -1,0 +1,5 @@
+__code-examples__php__laravel_check_auth__?
+use Illuminate\Support\Facades\Auth;  if (Auth::check()) {     // The user is logged in... }
+composer require laravel/ui  php artisan ui vue --auth  npm install &amp;&amp; npm run dev
+//namespace use Illuminate\Support\Facades\Auth;
+Auth::login($user);

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__how_to_trigger_on_Blur_only_when_clicked_outside_parent_component_and_not_child_component_in_react_js__?
+// assign handleBlur to parent's onBlur i.e. <Parent onBlur={handleBlur} />
+handleBlur(event) {
+    // currentTarget is the parent element, relatedTarget is the clicked element
+    if (!event.currentTarget.contains(event.relatedTarget)) {
+        // code when clicked outside parent and children components
+    }
+}

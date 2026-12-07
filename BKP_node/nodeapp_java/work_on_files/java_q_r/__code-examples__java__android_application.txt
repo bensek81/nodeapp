@@ -1,0 +1,2 @@
+__code-examples__java__android_application__?
+import android.app.Application;  public class MyApplication extends Application {     // Called when the application is starting;     // before any activity, service, or receiver objects have been created. 	@Override 	public void onCreate() { 	    super.onCreate();         // your code here 	} }  in the AndroidManifest.xml:  &lt;application      android:name=&quot;.MyApplication&quot;     ...&gt;  get application object in other parts of the code:  MyApplication app = (MyApplication) getApplication(); 

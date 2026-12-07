@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_wysiwyg_editor_val_acf__?
+/* You have to find your ACF field, find the textarea within the editor, get that ID, then setContent using TinyMCE JS API that's built in to WordPress: */ let description = &quot;Some text!&quot;; let f = acf.getField(&quot;your_field_key&quot;); let tinyID = f.$el.find(&quot;textarea&quot;).attr(&quot;id&quot;); let tinyInstance = tinyMCE.editors[tinyID]; tinyInstance.setContent(description);

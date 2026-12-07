@@ -1,0 +1,4 @@
+__code-examples__php__automatic_years_php__?
+&amp;copy; &lt;?php echo date(&quot;Y&quot;); ?&gt;
+&amp;copy; 2008-&lt;?php echo date(&quot;Y&quot;); ?&gt; // 2008-20??
+&lt;?php function auto_copyright($year = 'auto'){ ?&gt;    &lt;?php if(intval($year) == 'auto'){ $year = date('Y'); } ?&gt;    &lt;?php if(intval($year) == date('Y')){ echo intval($year); } ?&gt;    &lt;?php if(intval($year) &lt; date('Y')){ echo intval($year) . ' - ' . date('Y'); } ?&gt;    &lt;?php if(intval($year) &gt; date('Y')){ echo date('Y'); } ?&gt; &lt;?php } ?&gt;     &lt;?php auto_copyright(); // 2011?&gt;  &lt;?php auto_copyright(&quot;2010&quot;);  // 2010 - 2017 ?&gt;

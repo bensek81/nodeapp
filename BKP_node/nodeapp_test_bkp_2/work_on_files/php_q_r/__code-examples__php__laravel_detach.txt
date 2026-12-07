@@ -1,0 +1,5 @@
+__code-examples__php__laravel_detach__?
+// Detach a single role from the user... $user-&gt;roles()-&gt;detach($roleId);  // Detach all roles from the user... $user-&gt;roles()-&gt;detach();
+//id for single $user-&gt;reasons-&gt;attach($reasonId);  //array for multiple $user-&gt;reasons-&gt;attach($reasonIds);  $user-&gt;save();
+$movies = Movie::whereHas('director', function($q) {     $q-&gt;where('name', 'great'); })-&gt;get(); 
+$user-&gt;roles()-&gt;attach($roleId, ['expires' =&gt; $expires]);

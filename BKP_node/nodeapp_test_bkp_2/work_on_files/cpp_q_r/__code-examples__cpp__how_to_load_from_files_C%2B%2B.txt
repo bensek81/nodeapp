@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_load_from_files_C%2B%2B__?
+// basic file operations #include &lt;iostream&gt; #include &lt;fstream&gt; using namespace std;  int main () {   ofstream myfile;   myfile.open (&quot;example.txt&quot;);   myfile &lt;&lt; &quot;Writing this to a file.\n&quot;;   myfile.close();   return 0; }

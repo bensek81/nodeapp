@@ -1,0 +1,12 @@
+phptryit.asp?filename=tryphp_array_length__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+$cars = array("Volvo", "BMW", "Toyota");
+echo count($cars);
+?>
+
+</body>
+</html>

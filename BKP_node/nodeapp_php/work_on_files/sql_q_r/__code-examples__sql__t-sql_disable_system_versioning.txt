@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_disable_system_versioning__?
+-- REF: https://docs.microsoft.com/en-us/sql/relational-databases/tables/stopping-system-versioning-on-a-system-versioned-temporal-table?view=sql-server-ver15 ALTER TABLE [TABLE_NAME]  SET(SYSTEM_VERSIONING = OFF) GO

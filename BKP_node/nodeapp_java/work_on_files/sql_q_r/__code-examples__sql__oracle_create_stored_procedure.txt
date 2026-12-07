@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_create_stored_procedure__?
+-- Oracle  -- EXAMPLE CREATE OR REPLACE PROCEDURE select_employees() BEGIN    select *     from employees     limit 1000; -- Remember, the delimiters within the stored procedure remain ; END;  /* SYNTAX CREATE OR REPLACE PROCEDURE &lt;Your-procedure-name&gt;(&lt;argument1&gt;&lt;argument2&gt;...&lt;argumentN&gt;) BEGIN    &lt;Code-that-stored-procedure-executes&gt;; -- Remember, the delimiters within the stored procedure remain ; END; */

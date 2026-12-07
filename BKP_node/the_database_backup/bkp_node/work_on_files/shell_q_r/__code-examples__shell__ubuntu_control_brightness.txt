@@ -1,0 +1,2 @@
+__code-examples__shell__ubuntu_control_brightness__?
+xrandr | grep &quot; connected&quot; | cut -f1 -d &quot; &quot;  xrandr --output LVDS1 --brightness 0.7

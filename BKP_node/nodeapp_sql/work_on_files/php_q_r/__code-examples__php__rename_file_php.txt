@@ -1,0 +1,4 @@
+__code-examples__php__rename_file_php__?
+ rename('old_filename.txt', 'new_filename.txt');
+&lt;?php rename (&quot;/folder/file.ext&quot;, &quot;newfile.ext&quot;); ?&gt;  The above doesn't rename the file within the folder, as you might assume,  instead, it moves the file to whatever the PHP working directory is...  Chances are you'll not find it in your FTP tree.  Instead, use the following:  &lt;?php rename (&quot;/folder/file.ext&quot;, &quot;/folder/newfile.ext&quot;); ?&gt;
+&lt;?php  $oldname = 'readme.txt'; $newname = 'readme_v2.txt';  if (rename($oldname, $newname)) { 	$message = sprintf( 		'The file %s was renamed to %s successfully!', 		$oldname, 		$newname 	); } else { 	$message = sprintf( 		'There was an error renaming file %s', 		$oldname 	); }  echo $message; Code language: HTML, XML (xml)

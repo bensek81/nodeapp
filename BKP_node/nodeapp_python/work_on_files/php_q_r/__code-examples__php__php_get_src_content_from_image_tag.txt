@@ -1,0 +1,2 @@
+__code-examples__php__php_get_src_content_from_image_tag__?
+$html = '&lt;img id=&quot;12&quot; border=&quot;0&quot; src=&quot;/images/image.jpg&quot;          alt=&quot;Image&quot; width=&quot;100&quot; height=&quot;100&quot; /&gt;';  $doc = new DOMDocument(); $doc-&gt;loadHTML($html); $xpath = new DOMXPath($doc); $src = $xpath-&gt;evaluate(&quot;string(//img/@src)&quot;); # &quot;/images/image.jpg&quot;

@@ -1,0 +1,7 @@
+__code-examples__php__php_filter_array__?
+$my_array = ['foo' =&gt; 1, 'hello' =&gt; 'world']; $allowed  = ['foo', 'bar']; $filtered = array_filter(     $my_array,     function ($key) use ($allowed) {         return in_array($key, $allowed);     },     ARRAY_FILTER_USE_KEY );
+$numbers = [2, 4, 6, 8, 10];  function MyFunction($number) {   return $number &gt; 5; }  $filteredArray = array_filter($numbers, &quot;MyFunction&quot;);  /**  * `$filteredArray` now contains: `[6, 8, 10]`  * NB: Use this to remove what you don't want in the array  * @see `array_map` when you want to alter/change elements  * in the array.  */
+ &lt;?php  $arr&nbsp;=&nbsp;['a'&nbsp;=&gt;&nbsp;1,&nbsp;'b'&nbsp;=&gt;&nbsp;2,&nbsp;'c'&nbsp;=&gt;&nbsp;3,&nbsp;'d'&nbsp;=&gt;&nbsp;4];  var_dump(array_filter($arr,&nbsp;function($k)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;$k&nbsp;==&nbsp;'b'; },&nbsp;ARRAY_FILTER_USE_KEY));  var_dump(array_filter($arr,&nbsp;function($v,&nbsp;$k)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;$k&nbsp;==&nbsp;'b'&nbsp;||&nbsp;$v&nbsp;==&nbsp;4; },&nbsp;ARRAY_FILTER_USE_BOTH)); ?&gt;  
+$array = [1, 2, 3, 4, 5];  $filtered = array_filter($array, function($item) {     return $item != 4; // Return (include) current item if expression is truthy });  // $filtered = [1, 2, 3, 5]
+$numbers = [-2, 4, -6, 8, 10];  function isPositive($number) {   return $number &gt; 0; }  $filteredArray = array_filter($numbers, &quot;isPositive&quot;); 
+array_filter example

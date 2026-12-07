@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__react__controlled_components_reactjs_interview_questions__?
+function FormValidation(props) {
+ let [inputValue, setInputValue] = useState("");
+
+ let updateInput = e => {
+   setInputValue(e.target.value);
+ };
+
+ return (
+   <div>
+     <form>
+       <input type="text" value={inputValue} onChange={updateInput} />
+     </form>
+   </div>
+ );
+}

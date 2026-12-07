@@ -1,0 +1,10 @@
+__code-examples__css__add_tailwind_to_next__?
+npx create-next-app -e with-tailwindcss my-project cd my-project
+# If you're on Next.js v10 or newer npm install -D tailwindcss@latest postcss@latest autoprefixer@latest  # If you're on Next.js v9 or older npm install -D tailwindcss@npm:@tailwindcss/postcss7-compat postcss@^7 autoprefixer@^9
+  // pages/_app.js - import '../styles/globals.css' + import 'tailwindcss/tailwind.css'    function MyApp({ Component, pageProps }) {     return &lt;Component {...pageProps} /&gt;   }    export default MyApp
+// pages/_app.js import '../styles/globals.css'  function MyApp({ Component, pageProps }) {   return &lt;Component {...pageProps} /&gt; }  export default MyApp
+npx tailwindcss init -p
+// tailwind.config.js module.exports = {   purge: [],   darkMode: false, // or 'media' or 'class'   theme: {     extend: {},   },   variants: {     extend: {},   },   plugins: [], }
+// postcss.config.js module.exports = {   plugins: {     tailwindcss: {},     autoprefixer: {},   }, }
+  // tailwind.config.js   module.exports = { -   purge: [], +   purge: ['./pages/**/*.{js,ts,jsx,tsx}', './components/**/*.{js,ts,jsx,tsx}'],     darkMode: false, // or 'media' or 'class'     theme: {       extend: {},     },     variants: {       extend: {},     },     plugins: [],   }
+/* ./styles/globals.css */ @tailwind base; @tailwind components; @tailwind utilities;

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_split_a_name_js__?
+var firstName = fullName.split(' ').slice(0, -1).join(' '); var lastName = fullName.split(' ').slice(-1).join(' '); 

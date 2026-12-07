@@ -1,0 +1,2 @@
+__code-examples__cpp__elements_of_set_c%2B%2B__?
+//Method 1:  set&lt;int&gt;:: iterator it;  for( it = s.begin(); it != s.end(); ++it){     int ans = *it;     cout &lt;&lt; ans &lt;&lt; endl;  } //Method 2:  for( auto&amp; it : s) {      cout &lt;&lt; it &lt;&lt; &quot; &quot;;  }

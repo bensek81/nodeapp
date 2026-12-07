@@ -1,0 +1,7 @@
+__code-examples__javascript__object_to_query_string_javascript__?
+const params = {lat: 35.681236, lng: 139.767125, zoom: 15}; new URLSearchParams(params).toString(); // &quot;lat=35.681236&amp;lng=139.767125&amp;zoom=15&quot;  // OR  const queryString = Object.keys(params).map(key =&gt; {   encodeURIComponent(key) + '=' + encodeURIComponent(params[key]) }).join('&amp;');
+const params = {foo:&quot;Hi&quot;, bar:&quot;there&quot;} const queryString = new URLSearchParams(params).toString();  console.log(queryString); 
+const queryString = Object.keys(params).map(key =&gt; {   encodeURIComponent(key) + '=' + encodeURIComponent(params[key]) }).join('&amp;');
+var queryString = Object.keys(params).map(key =&gt; key + '=' + params[key]).join('&amp;');
+function objectToQueryString(obj) {    var str = [];    for (var p in obj)      if (obj.hasOwnProperty(p)) {        str.push(encodeURIComponent(p) + &quot;=&quot; + encodeURIComponent(obj[p]));      }    return str.join(&quot;&amp;&quot;);  }    var person = { first_name : &quot;Marty&quot;,last_name : &quot;Mcfly&quot;};  var queryString=objectToQueryString(person); //&quot;first_name=Marty&amp;last_name=Mcfly&quot;
+ const queryString = new URLSearchParams(props.location.search); //or var queryString = Object.keys(params).map(key =&gt; key + '=' + params[key]).join('&amp;'); //Extracting query String key value pairs for (let param of queryString.entries()) {       console.log(param); }

@@ -1,0 +1,26 @@
+__code-examples__javascript__frameworks__react__react_beforeunload__?
+window.addEventListener('beforeunload', (event) => {
+  event.returnValue = `Are you sure you want to leave?`;
+});
+__code-examples__javascript__frameworks__react__react_beforeunload__?
+let formChanged = false;
+myForm.addEventListener('change', () => formChanged = true);
+window.addEventListener('beforeunload', (event) => {
+  if (formChanged) {
+    event.returnValue = 'You have unfinished changes!';
+  }
+});
+__code-examples__javascript__frameworks__react__react_beforeunload__?
+const pendingOps = new Set();
+
+window.addEventListener('beforeunload', (event) => {
+  if (pendingOps.size) {
+    event.returnValue = 'There is pending work. Sure you want to leave?';
+  }
+});
+
+function addToPendingWork(promise) {
+  pendingOps.add(promise);
+  const cleanup = () => pendingOps.delete(promise);
+  promise.then(cleanup).catch(cleanup);
+}

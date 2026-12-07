@@ -1,0 +1,3 @@
+__code-examples__java__java_choose_random_enum__?
+return yourEnum.values()[new Random().nextInt(yourEnum.values().length)];
+return Letter.values()[new Random().nextInt(Letter.values().length)];

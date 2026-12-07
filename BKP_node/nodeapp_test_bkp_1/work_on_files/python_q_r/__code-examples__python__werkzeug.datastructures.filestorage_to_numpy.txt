@@ -1,0 +1,2 @@
+__code-examples__python__werkzeug.datastructures.filestorage_to_numpy__?
+#read image file string data filestr = request.files['file'].read() #convert string data to numpy array npimg = numpy.fromstring(filestr, numpy.uint8) # convert numpy array to image img = cv2.imdecode(npimg, cv2.CV_LOAD_IMAGE_UNCHANGED)

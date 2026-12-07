@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_jdbc_query__?
+Connection conn = DriverManager.getConnection(url,username,password); Statement stmt  = conn.createStatement(); String sql = &quot;SELECT first_name, last_name, email &quot; +              &quot;FROM candidates&quot;; ResultSet rs    = stmt.executeQuery(sql)

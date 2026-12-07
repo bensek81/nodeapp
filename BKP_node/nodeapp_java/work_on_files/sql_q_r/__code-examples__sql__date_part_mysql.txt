@@ -1,0 +1,2 @@
+__code-examples__sql__date_part_mysql__?
+mysql&gt; SELECT EXTRACT(YEAR FROM '2019-07-02');         -&gt; 2019 mysql&gt; SELECT EXTRACT(YEAR_MONTH FROM '2019-07-02 01:02:03');         -&gt; 201907 mysql&gt; SELECT EXTRACT(DAY_MINUTE FROM '2019-07-02 01:02:03');         -&gt; 20102 mysql&gt; SELECT EXTRACT(MICROSECOND     -&gt;                FROM '2003-01-02 10:30:00.000123');         -&gt; 123

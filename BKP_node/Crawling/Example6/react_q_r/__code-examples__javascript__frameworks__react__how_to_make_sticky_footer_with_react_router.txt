@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__how_to_make_sticky_footer_with_react_router__?
+document.addEventListener('click', function(e) {
+    e = e || window.event;
+    var target = e.target || e.srcElement,
+        text = target.textContent || target.innerText;   
+}, false);__code-examples__javascript__frameworks__react__how_to_make_sticky_footer_with_react_router__?
+  <div id="container">
+    <Header loaded={loaded} />
+    <div id="main-content">
+      <Switch>
+        <Route
+          path="/about"
+          render={props => <About loaded={loaded} {...props} />}
+        />
+        <Route
+          exact
+          path="/"
+          render={props => <MainPage loaded={loaded} {...props} />}
+        />
+        <Redirect to="/" />
+      </Switch>
+    </div>
+    <Footer />
+  </div>__code-examples__javascript__frameworks__react__how_to_make_sticky_footer_with_react_router__?
+#container {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+#main-content {
+  flex: 1;
+}

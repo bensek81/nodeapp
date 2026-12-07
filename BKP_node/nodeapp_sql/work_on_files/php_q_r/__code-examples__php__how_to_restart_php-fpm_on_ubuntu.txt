@@ -1,0 +1,3 @@
+__code-examples__php__how_to_restart_php-fpm_on_ubuntu__?
+service php-fpm restart    # typical service php5-fpm restart   # debian-style service php7.0-fpm restart # debian-style PHP 7 service php7.2-fpm restart # debian-style PHP 7.2 service php7.4-fpm restart # debian-style PHP 7.4 
+sudo /etc/init.d/php-fpm restart

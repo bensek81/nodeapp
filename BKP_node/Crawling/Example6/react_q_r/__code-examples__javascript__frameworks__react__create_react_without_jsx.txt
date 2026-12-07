@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__create_react_without_jsx__?
+const text = React.createElement('p', {}, 'This is a text');
+const container = React.createElement('div','{}',text );
+ReactDOM.render(container,rootElement);

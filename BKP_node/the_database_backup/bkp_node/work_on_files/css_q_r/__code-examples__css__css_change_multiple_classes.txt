@@ -1,0 +1,5 @@
+__code-examples__css__css_change_multiple_classes__?
+To specify multiple classes, separate the class names with a space, e.g. &lt;span class=&quot;classA classB&quot;&gt;. This allows you to combine several CSS classes for one HTML element.
+//HTML Code &lt;div class = 'firstClass secondClass'&gt;&lt;/div&gt;  //CSS Code .firstClass.secondClass {    }
+.objectOne, .objectTwo { /* We will now both be changed */ 	margin: 0 auto;  }
+&lt;div class=&quot;a-class another-class&quot;&gt;&lt;/div&gt;

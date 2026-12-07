@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_name_array_value_checked_in_jquery__?
+$("input:checkbox[name=type]:checked").each(function(){
+    yourArray.push($(this).val());
+});
+__code-examples__javascript__frameworks__jquery__how_to_get_name_array_value_checked_in_jquery__?
+$('.theClass:checkbox:checked')

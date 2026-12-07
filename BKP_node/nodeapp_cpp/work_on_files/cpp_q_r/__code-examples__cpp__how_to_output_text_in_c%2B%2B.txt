@@ -1,0 +1,3 @@
+__code-examples__cpp__how_to_output_text_in_c%2B%2B__?
+std::cout &lt;&lt; &quot; Something &quot;;
+//typing using namespace std; before the int main will make things easier so that you  //won't need to type std:: every time you code something. // For example:  using namespace std;  int main() { 	cout &lt;&lt; &quot;Hello World!&quot;;  }

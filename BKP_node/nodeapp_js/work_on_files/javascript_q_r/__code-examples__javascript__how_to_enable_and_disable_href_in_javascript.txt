@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_enable_and_disable_href_in_javascript__?
+// Example link // &lt;a id=&quot;my-link&quot; href=&quot;https://codegrepper.com&quot;&gt;Text&lt;/a&gt; var a = document.getElementById(&quot;my-link&quot;); a.originalLink = a.href; // disable link a.href = 'javascript:void(0)'; // re-enable link a.href = a.originalLink;

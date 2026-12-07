@@ -1,0 +1,4 @@
+__code-examples__python__from_threading_import_thread_ImportError%3A_cannot_import_name_%27thread%27_from_%27threading%27_%28%2Fusr%2Flib%2Fpython3.7%2Fthreading.py%29__?
+pip3 install thread6
+# If you're running a linux (I've only tried this on a raspi) you should pip3 install thread6 # That worked for me at least
+&quot;&quot;&quot; You've named your file threading.py which hides the standard library module  by the same name... don't do that :-) &quot;&quot;&quot;

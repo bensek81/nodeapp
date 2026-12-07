@@ -1,0 +1,4 @@
+__code-examples__php__php_get_timezone__?
+date_default_timezone_set(&quot;Asia/Kolkata&quot;); // List of Supported Timezones https://www.php.net/manual/en/timezones.php
+echo date_default_timezone_get(); //UTC  //Read more at https://www.php.net/manual/en/function.date-default-timezone-get.php
+date_default_timezone_set(&quot;Asia/Ho_Chi_Minh&quot;); echo(date('Y-m-d H:i:s');)

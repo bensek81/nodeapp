@@ -1,0 +1,2 @@
+__code-examples__php__php_pdo_set_charset__?
+$con=&quot;&quot;; $MODE=&quot;&quot;; $dbhost = &quot;localhost&quot;; $dbuser = &quot;root&quot;; $dbpassword = &quot;&quot;; $database = &quot;name&quot;;  $con = new PDO ( &quot;mysql:host=$dbhost;dbname=$database&quot;, &quot;$dbuser&quot;, &quot;$dbpassword&quot;, array(PDO::MYSQL_ATTR_INIT_COMMAND =&gt; &quot;SET NAMES utf8&quot;)); $con-&gt;setAttribute ( PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION );    

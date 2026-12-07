@@ -1,0 +1,7 @@
+__code-examples__python__pandas_dataframe__?
+&gt;&gt;&gt; df2 = pd.DataFrame(np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]]), ...                    columns=['a', 'b', 'c']) &gt;&gt;&gt; df2    a  b  c 0  1  2  3 1  4  5  6 2  7  8  9 
+d = {'col1': [1, 2], 'col2': [3, 4]} df = pd.DataFrame(data=d) df 
+import numpy as np import pandas as pd vect1=np.zeros(10) vect2=np.ones(10) df=pd.DataFrame({'col1':vect1,'col2':vect2})
+import pandas as pd  data = {'First Column Name':  ['First value', 'Second value',...], &nbsp; &nbsp; &nbsp; &nbsp; 'Second Column Name': ['First value', 'Second value',...], &nbsp; &nbsp; &nbsp; &nbsp;  .... &nbsp; &nbsp; &nbsp;   }  df = pd.DataFrame (data, columns = ['First Column Name','Second Column Name',...])  print (df)
+&gt;&gt;&gt; d = {'col1': [1, 2], 'col2': [3, 4]} &gt;&gt;&gt; df = pd.DataFrame(data=d) &gt;&gt;&gt; df    col1  col2 0     1     3 1     2     4 
+&gt;&gt;&gt; df2 = pd.DataFrame(np.array([[23, 99, 78], [65, 95, 90], [90, 98, 96]]), ...                    columns=['krish', 'ishwar', 'raj']) &gt;&gt;&gt; df2    a  b  c 0  1  2  3 1  4  5  6 2  7  8  9 

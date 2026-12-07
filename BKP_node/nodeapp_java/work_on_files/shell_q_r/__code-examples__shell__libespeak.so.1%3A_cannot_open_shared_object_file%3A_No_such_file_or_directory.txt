@@ -1,0 +1,6 @@
+__code-examples__shell__libespeak.so.1%3A_cannot_open_shared_object_file%3A_No_such_file_or_directory__?
+pyttsx3 problem: It's because you don't have espeak installed on your system. That's why it is giving error  sudo apt-get update &amp;&amp; sudo apt-get install espeak 
+sudo apt-get install libglu1
+sudo apt-get update &amp;&amp; sudo apt-get install espeak 
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64/
+sudo apt install libespeak1 

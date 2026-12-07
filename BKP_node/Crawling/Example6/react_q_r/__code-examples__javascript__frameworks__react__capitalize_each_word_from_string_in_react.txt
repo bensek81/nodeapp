@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__capitalize_each_word_from_string_in_react__?
+// I think the best way is to do it using styles (it will work for any UI framework)
+// JS
+<Text class="capitalize-me">sometext</Text>
+// CSS
+.capitalize-me::first-letter {
+  text-transform: capitalize;
+}__code-examples__javascript__frameworks__react__capitalize_each_word_from_string_in_react__?
+text.replace(/(^\w|\s\w)(\S*)/g, (_,m1,m2) => m1.toUpperCase()+m2.toLowerCase())

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__Mobx-react_console_warning_related_observer__?
+//Adding this to the file.
+//Error - [MobX] You haven't configured observer batching which might result in unexpected behavior in some cases. See more at https://github.com/mobxjs/mobx-react-lite/#observer-batching
+import 'mobx-react-lite/batchingForReactDom'

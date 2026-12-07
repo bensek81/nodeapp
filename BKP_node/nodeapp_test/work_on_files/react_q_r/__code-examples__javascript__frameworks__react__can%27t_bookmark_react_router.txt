@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__react__can%27t_bookmark_react_router__?
+// Add the following to .htaccess file in the public folder
+// NOTE: This is for Apache servers!
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-l
+  RewriteRule . /index.html [L]
+</IfModule>__code-examples__javascript__frameworks__react__can%27t_bookmark_react_router__?
+// Add the following to .htaccess file in the public folder
+// NOTE: This is for Apache servers!
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-l
+  RewriteRule . /index.html [L]
+</IfModule>

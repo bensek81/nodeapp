@@ -1,0 +1,2 @@
+__code-examples__python__python_get_human_readable_file_size__?
+def human_readable_size(size, decimal_places=3):     for unit in ['B','KiB','MiB','GiB','TiB']:         if size &lt; 1024.0:             break         size /= 1024.0     return f&quot;{size:.{decimal_places}f}{unit}&quot;

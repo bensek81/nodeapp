@@ -1,0 +1,4 @@
+__code-examples__sql__sql_select_first_row__?
+SELECT your_column FROM your_table WHERE your_condition LIMIT 5; -- your limit of rows you want to show here
+-- NOTE: This is for Oracle/PLSQL only  -- &gt; EXAMPLE select *  from CONSUMERS where ROWNUM &lt;= 1  /* -- &gt; SYNTAX select *  from {yourTable} where ROWNUM &lt;= {number-of-rows}  */
+In MySQL, top 50 rows are displayed by using this following query: SELECT * FROM LIMIT 0, 50;

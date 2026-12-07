@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_print__?
+#include &lt;iostream&gt;  int main() {   std::cout &lt;&lt; &quot;Hello, World!&quot;; // prints 'Hello, World!' to the output.   return 0; }
+std::cout &lt;&lt; &quot; Something &quot;;
+#include &lt;iostream&gt; using namespace std;  int main(){   cout&lt;&lt;&quot;Hello World!&quot;&lt;&lt; endl; // prints &quot;Hello World&quot;   return 0; }
+/*there are 2 ways of doing it.*/ #include &lt;iostream&gt; // including the main thing needed int main(){   std::cout &lt;&lt; &quot;Text here.&quot;;   //you could put using namespace std; so you just have to do   cout &lt;&lt; &quot;Text Here.&quot;;   //this isnt reccomended though.   printf(&quot;hi&quot;);   //is also an option.   return 0; }
+cout &lt;&lt; &quot;put text here&quot;
+cout &lt;&lt; &quot;hello world&quot;

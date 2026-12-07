@@ -1,0 +1,59 @@
+__code-examples__javascript__frameworks__react__react_class_component__?
+class MyComponent extends React.Component{
+    constructor(props){
+        super(props);
+    };
+    render(){
+        return(
+            <div>
+              <h1>
+              	My First React Component!
+              </h1>
+            </div>
+        );
+    }
+};
+__code-examples__javascript__frameworks__react__react_class_component__?
+class Welcome extends React.Component {
+  render() {
+    return <h1>Hello, {this.props.name}</h1>;
+  }
+}__code-examples__javascript__frameworks__react__react_class_component__?
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+function App() {
+  return (
+    <div>
+      <Welcome name="Sara" />      <Welcome name="Cahal" />      <Welcome name="Edite" />    </div>
+  );
+}
+
+ReactDOM.render(
+  <App />,
+  document.getElementById('root')
+);__code-examples__javascript__frameworks__react__react_class_component__?
+class Clock extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {date: new Date()};
+  }
+
+  componentDidMount() {  }
+  componentWillUnmount() {  }
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}__code-examples__javascript__frameworks__react__react_class_component__?
+import React from 'react'; const App = () => {  const greeting = 'Hello Function Component!';   return <Headline value={greeting} />;}; const Headline = ({ value }) =>  <h1>{value}</h1>; export default App;__code-examples__javascript__frameworks__react__react_class_component__?
+class Welcome extends React.Component {
+  render() {
+    return <h1>Bonjour, {this.props.name}</h1>;
+  }
+}

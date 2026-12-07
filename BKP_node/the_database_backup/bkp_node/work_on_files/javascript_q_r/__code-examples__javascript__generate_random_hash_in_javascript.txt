@@ -1,0 +1,4 @@
+__code-examples__javascript__generate_random_hash_in_javascript__?
+var crypto = require(&quot;crypto&quot;); var id = crypto.randomBytes(20).toString('hex');  // &quot;bb5dc8842ca31d4603d6aa11448d1654&quot;
+let r = Math.random().toString(36).substring(7); console.log(&quot;random&quot;, r);
+Math.random().toString(36).substr(2, 5);

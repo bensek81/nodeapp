@@ -1,0 +1,7 @@
+__code-examples__php__date_to_string_in_php__?
+$s = '06/10/2011 19:00:02'; $date = strtotime($s); echo date('d/M/Y H:i:s', $date); The above one is the one of the example of converting a string to date. echo $s -&gt;format('Y-m-d'); The above one is another method 
+ &lt;?php $date&nbsp;=&nbsp;new&nbsp;DateTime('2000-01-01'); echo&nbsp;$date-&gt;format('Y-m-d&nbsp;H:i:s'); ?&gt;  
+$element = '15-Feb-2009'; $date = DateTime::createFromFormat('j-M-Y', $element);
+echo date('Y.m.d H:i:s');
+Date to string  $date = &quot;2021/03/13&quot;; $newdate= date('d M, Y', strtotime($date)); echo $newdate;
+$date_string_prepared = date_create(&quot;2020-08-07&quot;); $date_string = $date_string_prepared-&gt;format(&quot;d M Y&quot;); // result 07 Jul 2020

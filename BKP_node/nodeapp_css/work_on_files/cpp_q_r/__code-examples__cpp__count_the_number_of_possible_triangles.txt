@@ -1,0 +1,2 @@
+__code-examples__cpp__count_the_number_of_possible_triangles__?
+#include&lt;bits/stdc++.h&gt; using namespace std;  int count_triangles(int arr[], int n) {   int ans = 0;   for (int i = n - 1; i &gt;= 2; i--){     int l = 0, r = i - 1;     while(l &lt; r){       if (arr[l] + arr[r] &gt; arr[i]){         ans += r - l;         r--;       }       else l++;   }      return ans; }

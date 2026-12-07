@@ -1,0 +1,3 @@
+__code-examples__python__how_to_select_a_single_cell_in_a_pandas_dataframe__?
+# how to select a single cell in a pandas dataframe  import pandas as pd  old = pd.DataFrame({'A' : [4,5], 'B' : [10,20], 'C' : ['cell wanted',50], 'D' : [-30,-50]}) var = old['C'].values[0]  print(var)
+import pandas as pd  data = [&quot;thing&quot;] df = pd.DataFrame(data)  print(df.values) print(df.values[0]) print(df.values[0][0]) #Get first element each time you want to remove the &quot;[]&quot; from a SINGLE value  &gt;&gt;&gt;[['thing']] &gt;&gt;&gt;['thing'] &gt;&gt;&gt;'thing'

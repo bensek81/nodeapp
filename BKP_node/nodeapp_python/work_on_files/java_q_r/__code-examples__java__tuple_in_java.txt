@@ -1,0 +1,2 @@
+__code-examples__java__tuple_in_java__?
+Map.Entry tuple=Map.entry(&quot;value1&quot;,&quot;value2&quot;);//since Java 9 //Map.Entry tuple=new AbstractMap.SimpleEntry(&quot;value1&quot;,&quot;value2&quot;);//until Java 8 String val1=tuple.getKey(); String val2=tuple.getValue();

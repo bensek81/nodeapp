@@ -1,0 +1,2 @@
+__code-examples__css__htacess_mono-site__?
+# COMMENCER WordPress  Moteur de r&eacute;&eacute;criture activ&eacute; RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}] Base de r&eacute;&eacute;criture / RewriteRule ^index\.php$ - [L] RewriteCond %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d R&egrave;gle de r&eacute;&eacute;criture . /index.php [L]  # FIN WordPress 

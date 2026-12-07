@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__Get_position_of_each_element_using_jquery__?
+var $animatedEls = $('.marked');
+
+        $(window).scroll(function(e) {
+
+            $.each($animatedEls, function(index, item) {
+                console.log($(item).offset());
+            }
+
+        }

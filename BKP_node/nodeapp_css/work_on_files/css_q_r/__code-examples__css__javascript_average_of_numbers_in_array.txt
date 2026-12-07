@@ -1,0 +1,4 @@
+__code-examples__css__javascript_average_of_numbers_in_array__?
+const arrAvg = arr =&gt; arr.reduce((a,b) =&gt; a + b, 0) / arr.length
+const scores = [ 20, 50, 75, 100, 115 ]; let total = 0;  for ( let i = 0; i &lt; scores.length; i++ ) {   total += scores[i]; }  console.log( total / scores.length ); 
+const avg = arr =&gt; {   const sum = arr.reduce((acc, cur) =&gt; acc + cur);   const average = sum/arr.length;   return average; }  console.log(avg([1, 2, 3, 7, 8]));

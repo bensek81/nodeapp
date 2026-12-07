@@ -1,0 +1,3 @@
+__code-examples__php__seconds_to_minutes_php__?
+echo gmdate(&quot;H:i:s&quot;, 685);
+function seconds2human($ss) { $s = $ss%60; $m = floor(($ss%3600)/60); $h = floor(($ss%86400)/3600); $d = floor(($ss%2592000)/86400); $M = floor($ss/2592000);  return &quot;$M months, $d days, $h hours, $m minutes, $s seconds&quot;; }

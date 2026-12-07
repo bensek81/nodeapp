@@ -1,0 +1,4 @@
+__code-examples__css__scss_hover__?
+.class {     margin:20px;     &amp;:hover {         color:yellow;     } } 
+.button {     &amp;:hover {       opacity: 1;     }     &amp;:active {       position: relative;       top: 7px;       box-shadow: none;     } } 
+.alert {   // The parent selector can be used to add pseudo-classes to the outer   // selector.   &amp;:hover {     font-weight: bold;   }    // It can also be used to style the outer selector in a certain context, such   // as a body set to use a right-to-left language.   [dir=rtl] &amp; {     margin-left: 0;     margin-right: 10px;   }    // You can even use it as an argument to pseudo-class selectors.   :not(&amp;) {     opacity: 0.8;   } } 

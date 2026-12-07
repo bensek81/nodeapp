@@ -1,0 +1,5 @@
+__code-examples__shell__docker_copy_files_from_container_to_host__?
+docker cp &lt;containerId&gt;:/file/path/within/container /host/path/target 
+docker cp &lt;containerId&gt;:/file/path/within/container /host/path/target
+docker cp foo.txt mycontainer:/foo.txt 
+docker cp foo.txt mycontainer:/foo.txt

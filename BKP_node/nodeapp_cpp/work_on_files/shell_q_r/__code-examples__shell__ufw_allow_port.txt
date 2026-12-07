@@ -1,0 +1,4 @@
+__code-examples__shell__ufw_allow_port__?
+sudo ufw allow http sudo ufw allow 80  
+sudo ufw allow from 15.15.15.0/24  to any port 22 
+sudo ufw allow from 134.243.212.34 to any port 22

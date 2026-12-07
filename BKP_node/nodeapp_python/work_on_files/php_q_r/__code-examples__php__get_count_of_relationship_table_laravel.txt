@@ -1,0 +1,2 @@
+__code-examples__php__get_count_of_relationship_table_laravel__?
+Category::where('parent_id', 0)-&gt;withCount('articles')-&gt;get(); 

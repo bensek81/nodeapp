@@ -1,0 +1,7 @@
+__code-examples__html__javascript_get_form_data__?
+$('form').serializeArray() // gives  // 	[ {&quot;name&quot;:&quot;foo&quot;,&quot;value&quot;:&quot;1&quot;}, //  {&quot;name&quot;:&quot;bar&quot;,&quot;value&quot;:&quot;xxx&quot;}, //  {&quot;name&quot;:&quot;this&quot;,&quot;value&quot;:&quot;hi&quot;} ]   // or   $('form').serialize() // gives : &quot;foo=1&amp;bar=xxx&amp;this=hi&quot;
+const form = document.querySelector('form'); const data = new FormData(form); 
+&lt;html&gt;     &lt;form id=&quot;myForm&quot;&gt;         &lt;input type=&quot;text&quot; name=&quot;email&quot; value=&quot;user@example.com&quot;&gt;     &lt;/form&gt;     &lt;p id='text'&gt;&lt;/p&gt;      &lt;script&gt;         window.setInterval(()=&gt;{             var myForm = document.getElementById('myForm');             var text = document.getElementById('text');              text.innerText = myForm.elements['email'].value;         }, 1);     &lt;/script&gt; &lt;/html&gt;
+// return data in key value pair $('#form').serializeArray().reduce(function(obj, item) {     obj[item.name] = item.value;     return obj; }, {});
+var nameValue = document.getElementById(&quot;uniqueID&quot;).value; 
+document.addEventListener('submit', function (event) {  	event.preventDefault();  	fetch('https://xxx.xxx', { 		method: 'POST', 		body: new FormData(event.target), 	}).then(function (response) { 		if (response.ok) { 			return response.json(); 		} 		return Promise.reject(response); 	}).then(function (data) { 		console.log(data); 	}) }); 

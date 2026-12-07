@@ -1,0 +1,2 @@
+__code-examples__cpp__binary_representation___c%2B%2B__?
+#include &lt;bitset&gt; ...  char a = -58; std::bitset&lt;8&gt; x(a); std::cout &lt;&lt; x &lt;&lt; '\n';  short c = -315; std::bitset&lt;16&gt; y(c); std::cout &lt;&lt; y &lt;&lt; '\n'; 

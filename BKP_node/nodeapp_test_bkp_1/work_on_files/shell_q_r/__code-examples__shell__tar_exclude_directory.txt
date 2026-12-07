@@ -1,0 +1,6 @@
+__code-examples__shell__tar_exclude_directory__?
+$ tar --exclude='./folder' --exclude='./upload/folder2' -zcvf /backup/filename.tgz .
+tar -cvf backup.tar --exclude=&quot;log&quot; --exclude=&quot;cache&quot; public_heml/
+# create a gzip archive of my-backup-folder # but exclude all node_module directories # flags: #	--exclude = exclude files, given as a PATTERN # 	-c = create a new archive # 	-z = filter the archive through gzip # 	-f = use archive file or device ARCHIVE # # IMPORTANT NOTE: # the exclude flag needs to come first to work tar --exclude &quot;node_modules&quot; -czf backup.tar.gz /my-backup-folder 
+tar -cvf backup.tar --exclude=&quot;public_html/template/cache&quot; public_html/
+tar -cvf backup.tar -X exclude_directory.txt public_html/

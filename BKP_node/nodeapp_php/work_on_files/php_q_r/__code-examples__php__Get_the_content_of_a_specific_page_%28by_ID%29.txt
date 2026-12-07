@@ -1,0 +1,2 @@
+__code-examples__php__Get_the_content_of_a_specific_page_%28by_ID%29__?
+	$id=352;  	$post = get_post($id);  	$content = apply_filters('the_content', $post-&gt;post_content);  	echo $content;  

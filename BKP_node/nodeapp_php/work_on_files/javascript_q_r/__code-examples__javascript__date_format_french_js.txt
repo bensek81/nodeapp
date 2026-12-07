@@ -1,0 +1,2 @@
+__code-examples__javascript__date_format_french_js__?
+const start = Date.now(); const date = new Date(start); const formatted = date.toLocaleDateString(&quot;fr-FR&quot;)  setTimeout(() =&gt; { 	console.log(formatted); }, 2000); // output after two seconds: &quot;02/09/2021&quot;

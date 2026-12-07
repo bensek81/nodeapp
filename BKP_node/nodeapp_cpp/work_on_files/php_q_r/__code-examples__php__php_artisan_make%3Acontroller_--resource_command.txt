@@ -1,0 +1,6 @@
+__code-examples__php__php_artisan_make%3Acontroller_--resource_command__?
+php artisan make:controller MyController
+php artisan make:controller UserController
+php artisan make:controller PhotoController --resource --model=Photo
+php artisan make:controller NameofController --resource // It will create the controller with all methods. laravel version 5.2+
+Route::resource('photos', PhotoController::class);

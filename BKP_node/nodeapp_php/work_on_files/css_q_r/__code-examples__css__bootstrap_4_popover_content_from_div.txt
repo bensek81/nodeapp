@@ -1,0 +1,4 @@
+__code-examples__css__bootstrap_4_popover_content_from_div__?
+var popOverSettings = {     placement: 'bottom',     container: 'body',     html: true,     selector: '[rel=&quot;popover&quot;]', //Sepcify the selector here     content: function () {         return $('#popover-content').html();     } }  $('body').popover(popOverSettings);
+  &lt;script&gt; $(document).ready(function(){ &nbsp;&nbsp;$('[data-toggle=&quot;popover&quot;]').popover({   	  html: true   });  }); &lt;/script&gt;  
+.popover-html ul {   list-style: none;   margin: 0;   padding: 0; }  .popover-html ul li {       display: inline-block;     white-space: nowrap;     width: 33%; }  .popover-html ul li + li {   padding-left: 5px; }  

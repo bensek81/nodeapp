@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_hasownproperty__?
+var person = {	   	&quot;first_name&quot;: &quot;Bob&quot;, 	&quot;last_name&quot;: &quot;Dylan&quot; }; person.hasOwnProperty('first_name'); //returns true person.hasOwnProperty('age'); //returns false
+var x = {     y: 10 }; console.log(x.hasOwnProperty(&quot;y&quot;)); //true console.log(x.hasOwnProperty(&quot;z&quot;)); //false
+if (someVar.hasOwnProperty('someProperty') ) {  // do something(); } else {  // do somethingElse(); }
+var person = {'first_name': 'bill','age':20};    if ( person.hasOwnProperty('first_name') ) {      //person has a first_name property  }  
+The hasOwnProperty() method returns a boolean indicating whether the object has the specified property as its own property (as opposed to inheriting it).  const object1 = {}; object1.property1 = 42;  console.log(object1.hasOwnProperty('property1')); // expected output: true  console.log(object1.hasOwnProperty('toString')); // expected output: false 
+//hasOwnPropertydevuelve un valor booleano que indica si el objeto al que est&aacute; llamando tiene una propiedad con el nombre del argumento. Por ejemplo:  var x = { y: 10}; console.log(x.hasOwnProperty(&quot;y&quot;)); //true console.log(x.hasOwnProperty(&quot;z&quot;)); //false

@@ -1,0 +1,5 @@
+__code-examples__css__crop_img_css__?
+    .crop {         width: 200px;         height: 150px;         overflow: hidden;     }
+.img { 	object-fit: cover;            	object-position: 100% 0;  //move image position in x direction.    	object-position: 0 100%; //move image position in y direction. }
+img{ 	object-fit: cover; }
+.imgContainerDiv {   overflow: hidden; }

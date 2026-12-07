@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__TS2339%3A_Property_%27value%27_does_not_exist_on_type_%27Component%3C%7B%7D%2C_%7B%7D%2C_any%3E%27._react_renderer_unit_test__?
+const title = getByPlaceholderText("test") as HTMLInputElement;__code-examples__javascript__frameworks__react__TS2339%3A_Property_%27value%27_does_not_exist_on_type_%27Component%3C%7B%7D%2C_%7B%7D%2C_any%3E%27._react_renderer_unit_test__?
+//If you want to get around this in not a type safe way and only if you are sure you are getting the values, try this.
+
+const { valueX, valueY } = location.state as any

@@ -1,0 +1,5 @@
+__code-examples__php__illuminate_database_queryexception_could_not_find_driver_laravel__?
+You might need to comment out the following in your php.ini file. ;extension=pdo_mysql.so  ############# OR ############## Other solution might be you may have a missing dependency  If you can, run : composer update  composer require doctrine/dbal 
+In Ubuntu (18.04)  apt install php-mysql   Happy coding #uzi :)
+sudo apt-get install php-sqlite3 
+sudo apt-get install php5.6-mysql/php7.2-mysql sudo apt-cache serch drivername

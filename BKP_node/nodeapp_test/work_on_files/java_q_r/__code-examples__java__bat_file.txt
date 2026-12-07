@@ -1,0 +1,4 @@
+__code-examples__java__bat_file__?
+The ERRORLEVEL environment variable holds the latest return value: IF %ERRORLEVEL% NEQ 0 (   echo &quot;Previous command execution failed.&quot;   exit %ERRORLEVEL% )
+//Save it as start_dev.bat  @ECHO off cd &quot;C:\xampp&quot; start xampp-control.exe  cd &quot;C:\Users\...&quot; start cmd /k &quot;code . &amp;&amp; ng s -o&quot;   cd &quot;C:\Users\...&quot; start cmd /k &quot;code-insiders . &amp;&amp; php artisan serve&quot;
+@ECHO OFF ECHO Congratulations! Your first batch file executed successfully. PAUSE 

@@ -1,0 +1,2 @@
+__code-examples__shell__kill_xcode_from_command_line__?
+#!/bin/bash echo &quot;Killing xcode...&quot; kill $(ps aux | grep 'Xcode' | awk '{print $2}') 

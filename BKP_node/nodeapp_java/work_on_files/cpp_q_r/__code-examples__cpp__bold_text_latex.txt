@@ -1,0 +1,7 @@
+__code-examples__cpp__bold_text_latex__?
+\textbf{}
+\textbf{text}
+\textbf{accident}
+\textbf{\textit{text}} 
+\documentclass{article}  \makeatletter \DeclareRobustCommand\bfseriesitshape{%   \not@math@alphabet\itshapebfseries\relax   \fontseries\bfdefault   \fontshape\itdefault   \selectfont } \makeatother  \DeclareTextFontCommand{\textbfit}{\bfseriesitshape}  \begin{document}  \scshape % now the current font shape is small caps  \textit{\textbf{f}}f  \textbf{\textit{f}}f %% causes LaTeX Font Warning  {\fontseries\bfdefault\textit{f}f}  \textbfit{f}f  \end{document} 
+\textit{\textbf{text}} 

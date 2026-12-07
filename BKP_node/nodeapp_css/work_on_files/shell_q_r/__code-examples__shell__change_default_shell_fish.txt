@@ -1,0 +1,2 @@
+__code-examples__shell__change_default_shell_fish__?
+&gt; echo /usr/local/bin/fish | sudo tee -a /etc/shells &gt; chsh -s /usr/local/bin/fish

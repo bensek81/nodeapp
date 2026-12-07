@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_replace_an_element_in_array_in_c%2B%2B__?
+#include&lt;iostream&gt; #include&lt;bits/stdc++.h&gt; using namespace std; int main(){ 	int arr[3] = {0,1,2}; 	cout &lt;&lt; &quot;Before update &quot;&lt;&lt;arr[2]&lt;&lt;endl; 	arr[2]=1;//updating element 	cout &lt;&lt;&quot;After update &quot;&lt;&lt;arr[2]&lt;&lt;endl; }  /*output:- Before update 2 After update 1*/

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_datatable_draw_false__?
+redraw the table maintaining current paging position
+
+Example :
+var table = $('#example').DataTable();
+ 
+// Sort by column 1 and then re-draw
+table
+    .order( [[ 1, 'asc' ]] )
+    .draw( false );

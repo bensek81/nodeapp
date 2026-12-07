@@ -1,0 +1,6 @@
+__code-examples__javascript__repeat_string_n_times_javascript__?
+&quot;a&quot;.repeat(10)
+let string = 'Plumbus' let count = 3  string.repeat(count); // -&gt; 'PlumbusPlumbusPlumbus'
+var a=&quot;a&quot;;  var aaa=a.repeat(3); // &quot;aaa&quot;  
+function repeatStringNumTimes(string, times) {   var repeatedString = &quot;&quot;;   while (times &gt; 0) {     repeatedString += string;     times--;   }   return repeatedString; } repeatStringNumTimes(&quot;abc&quot;, 3);
+The code below is written using ES6 syntaxes but could just as easily be written in ES5 or even less. ES6 is not a requirement to create a &quot;mechanism to loop x times&quot;  If you don't need the iterator in the callback, this is the most simple implementation  const times = x =&gt; f =&gt; {   if (x &gt; 0) {     f()     times (x - 1) (f)   } }  // use it times (3) (() =&gt; console.log('hi'))  // or define intermediate functions for reuse let twice = times (2)  // twice the power ! twice (() =&gt; console.log('double vision'))

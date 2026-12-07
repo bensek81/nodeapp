@@ -1,0 +1,2 @@
+__code-examples__python__python_extract_all_numbers_from_string_re__?
+&gt;&gt;&gt; str = &quot;h3110 23 cat 444.4 rabbit 11 2 dog&quot; &gt;&gt;&gt; [int(s) for s in str.split() if s.isdigit()] [23, 11, 2] 

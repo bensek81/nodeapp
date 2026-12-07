@@ -1,0 +1,2 @@
+__code-examples__cpp__find_in_set_of_pairs_using_first_value_cpp__?
+auto it = std::find_if(st.begin(), st.end(), [](const pair&lt;int,int&gt;&amp; p ){ return p.first == 1; });

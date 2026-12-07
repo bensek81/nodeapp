@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+$('.myCheckbox').prop('checked', true);
+$('.myCheckbox').prop('checked', false);__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+if ($('#check_id').is(":checked"))
+{
+  // it is checked
+}__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+$('#checkbox_id:checked').val();
+//if checkbox is selected than gets its value__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+console.log($('input[name="locationthemes"]:checked').serialize());
+
+//or
+
+$('input[name="locationthemes"]:checked').each(function() {
+   console.log(this.value);
+});__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+$('#grepperRocks').prop('checked', true);__code-examples__javascript__frameworks__jquery__how_to_get_checkbox_value_in_jquery__?
+var grenval = $('.green').val();
+ $('.showCheckedValue').text(redval+'&'+grenval );

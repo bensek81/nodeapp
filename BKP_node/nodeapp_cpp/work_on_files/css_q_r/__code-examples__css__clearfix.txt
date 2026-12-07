@@ -1,0 +1,4 @@
+__code-examples__css__clearfix__?
+.clearfix:after {     content: &quot;&quot;;     display: block;     clear: both;     visibility: hidden;     font-size: 0;     height: 0;     }   .clearfix {     *display: inline-block;     _height: 1%; }  /* use when overflow hidden can't be used
+   .clearfix::after { &nbsp; content: &quot;&quot;; &nbsp; clear: both; &nbsp;    display: table; } 
+ .clearfix::after { &nbsp;&nbsp;content: &quot;&quot;; &nbsp;&nbsp;clear: both;    &nbsp; display: table; } 

@@ -1,0 +1,6 @@
+__code-examples__html__slider_input__?
+&lt;input type=&quot;range&quot; min=&quot;1&quot; max=&quot;100&quot; value=&quot;50&quot; class=&quot;slider&quot; id=&quot;myRange&quot;&gt;
+&lt;input type=&quot;range&quot; name=&quot;rangeInput&quot; min=&quot;0&quot; max=&quot;100&quot; onchange=&quot;updateTextInput(this.value);&quot;&gt; &lt;input type=&quot;text&quot; id=&quot;textInput&quot; value=&quot;&quot;&gt;
+&lt;form&gt;   &lt;div class=&quot;form-group&quot;&gt;     &lt;label for=&quot;formControlRange&quot;&gt;Example Range input&lt;/label&gt;     &lt;input type=&quot;range&quot; class=&quot;form-control-range&quot; id=&quot;formControlRange&quot;&gt;   &lt;/div&gt; &lt;/form&gt;
+&lt;form&gt;   &lt;div&gt;     &lt;input id=&quot;rangeInput&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;200&quot; oninput=&quot;amount.value=rangeInput.value&quot; /&gt;     &lt;input id=&quot;amount&quot; type=&quot;number&quot; value=&quot;100&quot; min=&quot;0&quot; max=&quot;200&quot; oninput=&quot;rangeInput.value=amount.value&quot; /&gt;   &lt;/div&gt; &lt;/form&gt;
+&lt;input type=&quot;range&quot;&gt;

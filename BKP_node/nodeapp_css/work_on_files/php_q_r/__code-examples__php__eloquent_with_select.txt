@@ -1,0 +1,2 @@
+__code-examples__php__eloquent_with_select__?
+Post::query()     -&gt;with(array('user' =&gt; function($query) {         $query-&gt;select('id','username');     }))     -&gt;get(); 

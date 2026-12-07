@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__get_time_from_a_date_time_in_jquery__?
+$(document).ready(function() {
+    var today = new Date();
+    var cHour = today.getHours();
+    var cMin = today.getMinutes();
+    var cSec = today.getSeconds();
+    alert(cHour+ ":" + cMin+ ":" +cSec );
+});

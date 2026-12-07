@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_execute_stored_procedure_with_parameters__?
+CREATE PROCEDURE dbo.uspGetAddress @City nvarchar(30) AS SELECT * FROM Person.Address WHERE City = @City  EXEC dbo.spGetAddress @City = 'Bordeaux'

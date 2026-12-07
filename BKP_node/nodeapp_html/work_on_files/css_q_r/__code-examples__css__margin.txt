@@ -1,0 +1,7 @@
+__code-examples__css__margin__?
+.yourClass {   margin-bottom: 25px; }
+/* Apply to all four sides */ margin: 1em; margin: -3px;  /* vertical | horizontal */ margin: 5% auto;  /* top | horizontal | bottom */ margin: 1em auto 2em;   /* top | right | bottom | left */ margin: 2px 1em 0 auto;  /* Global values */ margin: inherit; margin: initial; margin: unset;
+*{     margin: 0;     padding: 0;     box-sizing: border-box;   	font-size: 2rem; }
+#blockOrInline-Block {margin: 0px/*top*/ 0px/*right*/ 0px/*bottom*/ 0px/*left*/;}
+*{     margin: 0;     padding: 0;     box-sizing: border-box; }
+margin: top right bottom left;

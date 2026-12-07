@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_img_dimensions_from_remote_url_js__?
+function getMeta(url, callback) {     var img = new Image();     img.src = url;     img.onload = function() { callback(this.width, this.height); } } getMeta(   &quot;http://snook.ca/files/mootools_83_snookca.png&quot;,   function(width, height) { alert(width + 'px ' + height + 'px') } );

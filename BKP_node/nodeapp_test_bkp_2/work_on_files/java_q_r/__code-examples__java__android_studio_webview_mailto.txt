@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_webview_mailto__?
+webView.setWebViewClient(new WebViewClient() {             @Override             public boolean shouldOverrideUrlLoading(WebView view, String url) {                 if( URLUtil.isNetworkUrl(url) ) {                     return false;                 }                  Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));                 startActivity( intent );                 return true;             }         });

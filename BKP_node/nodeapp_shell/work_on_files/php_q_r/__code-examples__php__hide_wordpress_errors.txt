@@ -1,0 +1,4 @@
+__code-examples__php__hide_wordpress_errors__?
+/* provided by joshiyogesh0333@gmail.com */ /* add in config file  */ define( 'WP_DEBUG', false ); define( 'WP_DEBUG_LOG', false ); define( 'WP_DEBUG_DISPLAY', false ); define( 'SCRIPT_DEBUG', false ); define( 'SAVEQUERIES', false );  /* add in function.php file  */  ini_set('display_errors', 0); ini_set('display_startup_errors', 0); error_reporting(0);
+ini_set('display_errors','Off'); ini_set('error_reporting', E_ALL ); define('WP_DEBUG', false); define('WP_DEBUG_DISPLAY', false); 
+ini_set('display_errors','Off'); ini_set('error_reporting', E_ALL ); define('WP_DEBUG', false); define('WP_DEBUG_DISPLAY', false);  #https://www.fiverr.com/tamerjarrar

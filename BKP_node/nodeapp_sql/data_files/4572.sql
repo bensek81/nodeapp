@@ -1,0 +1,8 @@
+4572
+
+Tue Oct 12 2021 11:01:22 GMT+0100 (GMT+01:00)
+
+ unsigned int in mysql
+
+id INT(10) UNSIGNED NOT NULL AUTO_INCREMENT
+

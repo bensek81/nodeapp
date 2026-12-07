@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__jquery_calc_height_based_on_width__?
+$(function() {
+  var myDivWidth = $(".main-div").css("width") + "px";
+  // the variable will now have our div width
+  $(".main-div").css("height", myDivWidth)
+  // Another Way
+  $(".main-div").css({
+    "height": myDivWidth
+  })
+})

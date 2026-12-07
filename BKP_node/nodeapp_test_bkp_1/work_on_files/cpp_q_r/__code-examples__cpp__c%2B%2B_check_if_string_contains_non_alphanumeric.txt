@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_if_string_contains_non_alphanumeric__?
+#include &lt;algorithm&gt;  any_of(str.begin(), str.end(), [](const char&amp; c) -&gt; bool { return !isalnum(c); });

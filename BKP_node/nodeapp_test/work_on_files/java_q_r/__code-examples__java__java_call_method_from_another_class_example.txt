@@ -1,0 +1,7 @@
+__code-examples__java__java_call_method_from_another_class_example__?
+public class method{   public static void sayHello(){     System.out.println(&quot;Hello World&quot;);   } } public class app{   public static void main(String[] args){     method m = new method(); // Creating an instance from our class     m.sayHello(); // using the class methods by the instance we created.   } }
+1_ you should first create an instance from this class. 2_ once you create one, you use it for calling the class methods.
+class A {&nbsp;  &nbsp;     public void a1 ( ) {&nbsp;     }&nbsp; &nbsp;     private void a2 ( ) {&nbsp;     }&nbsp; }&nbsp; &nbsp; class B {&nbsp; &nbsp;     private A objA = new A ( );&nbsp; &nbsp;     public void b1 ( ) {&nbsp;         // Call to method a1. This works.&nbsp;         objA.a1 ();&nbsp;     }&nbsp; &nbsp;     void b2 ( ) {&nbsp;         // Call to method a2. This will give compile error.&nbsp;         objA.a2 ();&nbsp;     }&nbsp; }&nbsp;
+public class Alpha {      public void DoSomethingAlpha() {           Beta cbeta = new Beta();           cbeta.DoSomethingBeta();  //?      } } 
+public class Alpha extends Beta{      public void DoSomethingAlpha() {           DoSomethingBeta();  //?      } } 
+Beta.DoSomethingBeta(); 

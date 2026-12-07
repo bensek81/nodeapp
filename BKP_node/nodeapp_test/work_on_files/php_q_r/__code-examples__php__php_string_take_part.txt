@@ -1,0 +1,3 @@
+__code-examples__php__php_string_take_part__?
+substr ( $string , $start , $length  );  /**Returns the extracted part of string;   *or FALSE on failure, or an empty string   */
+&lt;?php $str = &quot;Africa Beautiful!&quot;; echo substr($str, 0, 6);  // Outputs: Africa echo substr($str, 0, -10); // Outputs: Beautiful echo substr($str, 0);     // Outputs: Africa Beautiful! ?&gt;

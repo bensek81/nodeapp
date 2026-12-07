@@ -1,0 +1,2 @@
+__code-examples__css__jquery_change_css_variiable_value__?
+$(&quot;html&quot;).on('click', function() {      $(&quot;body&quot;).get(0).style.setProperty(&quot;--color&quot;, &quot;hotpink&quot;);    });

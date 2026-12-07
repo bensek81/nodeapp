@@ -1,0 +1,4 @@
+__code-examples__php__check_if_date_between_two_dates_laravel_eloquent__?
+//get or exist data between two dates return Set::where('type', $type)             -&gt;whereDate('active_start', '&lt;=', date(&quot;Y-m-d&quot;))             -&gt;whereDate('active_end', '&gt;=', date(&quot;Y-m-d&quot;))             -&gt;first(); //@sujay
+&lt;?php    //check if date between two dates $currentDate = date('Y-m-d'); $currentDate = date('Y-m-d', strtotime($currentDate));    $startDate = date('Y-m-d', strtotime(&quot;01/09/2019&quot;)); $endDate = date('Y-m-d', strtotime(&quot;01/10/2019&quot;));    if (($currentDate &gt;= $startDate) &amp;&amp; ($currentDate &lt;= $endDate)){      echo &quot;Current date is between two dates&quot;; }else{       echo &quot;Current date is not between two dates&quot;;   } //@sujay
+sdfsdf

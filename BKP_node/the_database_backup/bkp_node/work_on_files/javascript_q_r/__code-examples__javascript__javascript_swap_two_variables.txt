@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_swap_two_variables__?
+[a, b] = [b, a];
+var a = 1,     b = 2; b = [a, a = b][0];
+var a = 5; var b = 3; [a, b] = [b, a];

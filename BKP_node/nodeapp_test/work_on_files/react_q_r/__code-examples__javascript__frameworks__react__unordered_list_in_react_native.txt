@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__unordered_list_in_react_native__?
+renderRow(data) {
+  return (
+    <View style={{flexDirection: 'row'}}>
+      <Text>{'\u2022'}</Text>
+      <Text style={{flex: 1, paddingLeft: 5}}>{data}</Text>
+    </View>
+  );
+}

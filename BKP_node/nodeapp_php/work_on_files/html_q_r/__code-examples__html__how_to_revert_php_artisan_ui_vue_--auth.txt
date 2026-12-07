@@ -1,0 +1,2 @@
+__code-examples__html__how_to_revert_php_artisan_ui_vue_--auth__?
+You can remove the package by running  composer remove laravel/ui but you need to manually need to remove blade and controller files. Also, you need to update the web.php route file.

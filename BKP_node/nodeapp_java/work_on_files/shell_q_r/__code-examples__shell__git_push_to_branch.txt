@@ -1,0 +1,7 @@
+__code-examples__shell__git_push_to_branch__?
+git push origin --force
+# If its your first push git push -u origin BRANCH  # Otherwise git push origin BRANCH 
+Create a new branch: git checkout -b feature_branch_name  Edit, add and commit your files.  Push your branch to the remote repository: git push -u origin feature_branch_name
+git push -u origin &lt;branch-name&gt; 
+git push -u origin &lt;branch&gt;
+git checkout -b &lt;branch&gt; git add . git commit -m &quot;comment&quot; git push -u origin &lt;branch&gt;

@@ -1,0 +1,4 @@
+__code-examples__java__java_double_to_string_with_comma__?
+Double.parseDouble(p.replace(',','.')) 
+NumberFormat format = NumberFormat.getInstance(Locale.FRANCE); Number number = format.parse(&quot;1,234&quot;); double d = number.doubleValue(); 
+NumberFormat format = NumberFormat.getInstance(Locale.getDefault()); 

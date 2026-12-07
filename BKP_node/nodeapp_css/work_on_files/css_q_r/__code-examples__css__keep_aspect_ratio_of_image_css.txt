@@ -1,0 +1,6 @@
+__code-examples__css__keep_aspect_ratio_of_image_css__?
+img {     display: block;     max-width: 100%;     max-height: 100%;     width: auto;     height: auto; }
+img {   object-fit: cover;   width: 100px;   height:100px; }
+/* Simply add width without height, aspect ratio will be maintained  and height will be calculated accordingly*/  img {   width: 100px; }
+.image-full {     background: url(...some image...) no-repeat;     background-size: cover;     background-position: center center; } 
+Don't set height AND width. Use one or the other and the correct aspect ratio will be maintained.

@@ -1,0 +1,2 @@
+__code-examples__css__grid-area_top_top__?
+.item-a {   grid-area: header; } .item-b {   grid-area: main; } .item-c {   grid-area: sidebar; } .item-d {   grid-area: footer; }  .container {   display: grid;   grid-template-columns: 50px 50px 50px 50px;   grid-template-rows: auto;   grid-template-areas:      &quot;header header header header&quot;     &quot;main main . sidebar&quot;     &quot;footer footer footer footer&quot;; }

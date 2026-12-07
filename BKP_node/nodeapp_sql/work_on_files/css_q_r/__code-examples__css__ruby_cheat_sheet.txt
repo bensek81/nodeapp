@@ -1,0 +1,7 @@
+__code-examples__css__ruby_cheat_sheet__?
+Four good ruby cheat Sheets: https://overapi.com/ruby http://www.testingeducation.org/conference/wtst3_pettichord9.pdf https://github.com/ThibaultJanBeyer/cheatsheets/blob/master/Ruby-Cheatsheet.md#basics https://www.vikingcodeschool.com/professional-development-with-ruby/ruby-cheat-sheet
+def greeting(hello, *names) # *name is a splat argument, takes several parameters passed in an array   return &quot;#{hello}, #{names}&quot; end  start = greeting(&quot;Hi&quot;, &quot;Justin&quot;, &quot;Maria&quot;, &quot;Herbert&quot;) # call a method by name  def name(variable=default)   ### The last line in here get's returned by default end
+lambda { |param| block } multiply = lambda { |x| x * 3 } y = [1, 2].collect(&amp;multiply) # 3 , 6
+unless false # unless checks if the statement is false (opposite to if). puts &ldquo;I&rsquo;m here&rdquo; else puts &ldquo;not here&rdquo; end # or puts &quot;not printed&quot; unless true
+my_array = [a,b,c,d,e] my_array[1] # b my_array[2..-1] # c , d , e multi_d = [[0,1],[0,1]] [1, 2, 3] &lt;&lt; 4 # [1, 2, 3, 4] same as [1, 2, 3].push(4)
+=begin Bla Multyline comment =end

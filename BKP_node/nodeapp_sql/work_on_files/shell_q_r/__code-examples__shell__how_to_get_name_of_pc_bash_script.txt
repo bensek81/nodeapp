@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_get_name_of_pc_bash_script__?
+computer_name=$(whoami)  if [ $computer_name == &quot;NAME&quot; ] then     echo &quot;a is equal to b in NAME pc&quot;     echo $computer_name else     echo &quot;a is not equal to b another pc&quot;     echo $computer_name fi

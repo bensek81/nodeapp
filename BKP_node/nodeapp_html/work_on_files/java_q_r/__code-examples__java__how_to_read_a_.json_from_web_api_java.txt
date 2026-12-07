@@ -1,0 +1,2 @@
+__code-examples__java__how_to_read_a_.json_from_web_api_java__?
+try { 			URL url = new URL(&quot;url&quot;); 			HttpURLConnection conn = (HttpURLConnection)url.openConnection(); 			conn.setRequestMethod(&quot;GET&quot;); 			conn.connect(); 			if(conn.getResponseCode() == 200) { 				Scanner scan = new Scanner(url.openStream()); 				while(scan.hasNext()) { 					String temp = scan.nextLine();                   	//parse json here                 }             } }

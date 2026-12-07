@@ -1,0 +1,2 @@
+__code-examples__php__get_user_symfony__?
+$user = $this-&gt;get('security.token_storage')-&gt;getToken()-&gt;getUser(); $user-&gt;getUsername(); 

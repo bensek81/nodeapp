@@ -1,0 +1,3 @@
+__code-examples__cpp__declare_vector_of_size_n_in_c%2B%2B__?
+// First include the vector library: #include &lt;vector&gt;  // The syntax to create a vector looks like this: std::vector&lt;type&gt; name;  // We can create &amp; initialize &quot;lol&quot; vector with specific values: std::vector&lt;double&gt; lol = {66.666, -420.69};  // it would look like this: 66.666 | -420.69
+#include &lt;vector&gt;  auto n = 20 // create a vector with n=20 integer elements std::vector&lt;int&gt; arr(n);

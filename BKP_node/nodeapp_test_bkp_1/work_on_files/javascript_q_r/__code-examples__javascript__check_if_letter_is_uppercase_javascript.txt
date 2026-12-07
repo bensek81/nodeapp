@@ -1,0 +1,7 @@
+__code-examples__javascript__check_if_letter_is_uppercase_javascript__?
+function isUpper(str) {     return !/[a-z]/.test(str) &amp;&amp; /[A-Z]/.test(str); }  isUpper(&quot;FOO&quot;); //true isUpper(&quot;bar&quot;); //false isUpper(&quot;123&quot;); //false isUpper(&quot;123a&quot;); //false isUpper(&quot;123A&quot;); //true isUpper(&quot;A123&quot;); //true isUpper(&quot;&quot;); //false 
+const isUpperCase = (string) =&gt; /^[A-Z]*$/.test(string) 
+isUpperCase('A') // true isUpperCase('a') // false 
+var regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!#\*\?])(?=.{8,})/;
+var strings = 'this iS a TeSt 523 Now!'; var i=0; var character=''; while (i &lt;= strings.length){     character = strings.charAt(i);     if (!isNaN(character * 1)){         alert('character is numeric');     }else{         if (character == character.toUpperCase()) {             alert ('upper case true');         }         if (character == character.toLowerCase()){             alert ('lower case true');         }     }     i++; } 
+var str = S;    if (str == str.toUpperCase())   {     console.log(&quot; Uppercase&quot;);   }   else   {     console.log(&quot;Lowercase&quot;);   }

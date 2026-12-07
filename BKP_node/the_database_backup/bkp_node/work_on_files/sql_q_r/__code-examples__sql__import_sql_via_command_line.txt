@@ -1,0 +1,4 @@
+__code-examples__sql__import_sql_via_command_line__?
+mysql -u &lt;username&gt; -p &lt;databasename&gt; &lt; &lt;filename.sql&gt; 
+mysql&gt; use db_name;  mysql&gt; SET autocommit=0 ; source the_sql_file.sql ; COMMIT ; 
+use DATABASE_NAME source SQL_FILE_PATH   e.g. use test source c://users.sql

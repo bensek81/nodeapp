@@ -1,0 +1,5 @@
+__code-examples__php__php_copy_file__?
+// Will copy foo/test.php to bar/test.php // overwritting it if necessary copy('foo/test.php', 'bar/test.php'); 
+ &lt;?php $file&nbsp;=&nbsp;'example.txt'; $newfile&nbsp;=&nbsp;'example.txt.bak';  if&nbsp;(!copy($file,&nbsp;$newfile))&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;echo&nbsp;&quot;failed&nbsp;to&nbsp;copy&nbsp;$file...\n&quot;; } ?&gt;  
+Press Ctrl+Shift+C  copy file path in php storm
+$file = 'http://3.bp.blogspot.com/-AGI4aY2SFaE/Tg8yoG3ijTI/AAAAAAAAA5k/nJB-mDhc8Ds/s400/rizal001.jpg'; $newfile = '/img/submitted/yoyo.jpg';  if ( copy($file, $newfile) ) {     echo &quot;Copy success!&quot;; }else{ echo &quot;Copy failed.&quot;; }

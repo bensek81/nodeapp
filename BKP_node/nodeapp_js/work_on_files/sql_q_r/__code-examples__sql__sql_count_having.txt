@@ -1,0 +1,3 @@
+__code-examples__sql__sql_count_having__?
+-- Classes with more than 10 students SELECT student_class, COUNT(*) FROM students GROUP BY student_class  	HAVING count(*) &gt; 10;
+SELECT COUNT( * )  FROM agents  HAVING COUNT(*)&gt;1; --count is greater than 1

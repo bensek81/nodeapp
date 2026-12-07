@@ -1,0 +1,7 @@
+__code-examples__shell__kill_process_on_port__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+#To list any process listening to the port 8080: lsof -i:8080  #To kill any process listening to the port 8080: kill $(lsof -t -i:8080)  #or more violently: kill -9 $(lsof -t -i:8080)
+netstat -ano | findstr :3001 taskkill /PID &lt;yourid&gt; /F
+# To list any process listening to the port 8080: lsof -i:8080  # To kill any process listening to the port 8080: kill $(lsof -t -i:8080)  # or more violently: kill -9 $(lsof -t -i:8080) # (-9 corresponds to the SIGKILL - terminate immediately/hard kill signal: see List of Kill Signals and What is the purpose of the -9 option in the kill command?. If no signal is specified to kill, the TERM signal a.k.a. -15 or soft kill is sent, which sometimes isn't enough to kill a process.).
+#list process running on specified port (here 80, change to your port) sudo lsof -i:80  #kill process on specified port (here 80, change to your port) sudo kill $(sudo lsof -t -i:80)
+lsof -i:3000           // Change 3000 to whatever your port is! sudo kill 9 &lt;PID&gt;      // Change &lt;PID&gt; to the Pid number the above command returns 

@@ -1,0 +1,3 @@
+__code-examples__cpp__C%2B%2B_sum_a_vector_of_digits__?
+accumulate(a.begin(), a.end(), 0);
+ // Sum digits in vector int digit_sum(vector&lt;int&gt; num) {     int sum = 0;     for (auto x : num) sum += x;     return sum; }

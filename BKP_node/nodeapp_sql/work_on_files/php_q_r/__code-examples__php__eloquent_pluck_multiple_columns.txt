@@ -1,0 +1,3 @@
+__code-examples__php__eloquent_pluck_multiple_columns__?
+$records = $records-&gt;pluck('data', 'id')-&gt;toArray(); // [ //	'id' =&gt; 'data', //  ... //] 
+YourModelName::all('id', 'name');

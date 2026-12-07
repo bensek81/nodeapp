@@ -1,0 +1,2 @@
+__code-examples__php__show_xml_parse_error_in_php__?
+&lt;?php libxml_use_internal_errors(true); $myXMLData = &quot;&lt;?xml version='1.0' encoding='UTF-8'?&gt; &lt;document&gt;   &lt;user&gt;John Doe&lt;/wronguser&gt;   &lt;email&gt;john@example.com&lt;/wrongemail&gt; &lt;/document&gt;&quot;;  $xml = simplexml_load_string($myXMLData); if ($xml === false) {     echo &quot;Failed loading XML: &quot;;     foreach(libxml_get_errors() as $error) {         echo &quot;&lt;br&gt;&quot;, $error-&gt;message;     } } else {     print_r($xml); } ?&gt;

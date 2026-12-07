@@ -1,0 +1,2 @@
+__code-examples__sql__sql_from_jupyter_notebooks__?
+# import packages import pandas as pd import sqlite3   # connect database and create cursor conn = sqlite3.connect('data.sqlite') cur = conn.cursor()  # executing the query cur.execute(&quot;&quot;&quot;SELECT * FROM employees LIMIT 5;&quot;&quot;&quot;)  # creating a dataframe object df = pd.DataFrame(cur.fetchall())  # find database attributes from cursor.description to use as column names cur.description  # creating dataframe columns df.columns = [x[0] for x in cur.description] df.head()

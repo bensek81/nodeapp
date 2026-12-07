@@ -1,0 +1,4 @@
+__code-examples__php__laravel_where_is_null__?
+DB::table('users')	-&gt;whereNotNull('name')	-&gt;get();
+DB::table('users')	-&gt;whereNull('name')	-&gt;get();
+ DB::table('users')             -&gt;whereNull('first_name');

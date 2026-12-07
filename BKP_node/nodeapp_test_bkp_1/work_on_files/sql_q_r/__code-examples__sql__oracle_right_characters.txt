@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_right_characters__?
+-- For Oracle only  -- syntax  SUBSTR(&lt;main-string&gt;,-&lt;number-of-characters&gt;)  -- example  SUBSTR('Useless stuff',-9) -- OUTPUT: ess stuff  -- practical example SELECT SUBSTR('Useless stuff',-9) FROM DUAL;

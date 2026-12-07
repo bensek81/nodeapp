@@ -1,0 +1,2 @@
+__code-examples__python__how_to_round_the_values_in_a_list__?
+a_list = [1.234, 2.345, 3.45, 1.45] round_to_whole = [round(num) for num in a_list]  print(round_to_whole)

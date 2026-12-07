@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_get_element_by_class__?
+var elementsArray = document.getElementsByClassName(&quot;someclassname&quot;);
+var elements = document.getElementsByClassName(names); // or: var elements = rootElement.getElementsByClassName(names);
+document.getElementsByClassName('Name');
+var elements = document.querySelector(&quot;.class&quot;);
+var x = document.getElementsByClassName(&quot;example&quot;); var i; for (i = 0; i &lt; x.length; i++) {   x[i].style.backgroundColor = &quot;red&quot;; }
+const whiteBoxes = document.getElementsByClassName(&quot;box-white&quot;)

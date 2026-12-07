@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_output__?
+std::cout &lt;&lt; &quot; Something &quot;;
+// cin with strings #include &lt;iostream&gt; #include &lt;string&gt; using namespace std;  int main () {   string mystr;   cout &lt;&lt; &quot;What's your name? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;Hello &quot; &lt;&lt; mystr &lt;&lt; &quot;.\n&quot;;   cout &lt;&lt; &quot;What is your favorite team? &quot;;   getline (cin, mystr);   cout &lt;&lt; &quot;I like &quot; &lt;&lt; mystr &lt;&lt; &quot; too!\n&quot;;   return 0; }
+std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; //Or you can do std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt;; //Only in some scenarios 
+  int i;   cout &lt;&lt; &quot;Please enter an integer value: &quot;;   cin &gt;&gt; i;
+#include &lt;iostream&gt;  int main(){   std::cout &lt;&lt; &quot;Hello World!&quot; &lt;&lt; std::endl; // prints &quot;Hello World&quot; }
+#include &lt;iostream&gt; int main() {   int year; //variable created as a integer   std::cin &gt;&gt; year;//It takes input from the user   std::cout &lt;&lt; &quot;Year: &quot; &lt;&lt; year; //It prints output on the screen }

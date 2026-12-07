@@ -1,0 +1,2 @@
+__code-examples__shell__arch_console_set_default_keyboard_layout__?
+# localectl set-keymap --no-convert &lt;keymap&gt; keymap is a string such as en, fr_FR, en_US, fr, ... For example (as root) : localectl set-keymap --no-convert fr  You can also edit /etc/vconsole.conf as such but      you will need to restart your computer : KEYMAP=fr

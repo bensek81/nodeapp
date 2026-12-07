@@ -1,0 +1,6 @@
+__code-examples__php__Jwt_for_Laravel__?
+composer require tymon/jwt-auth 
+php artisan jwt:secret
+php artisan jwt:secret 
+php artisan vendor:publish --provider=&quot;Tymon\JWTAuth\Providers\LaravelServiceProvider&quot; 
+'providers' =&gt; [      ...      Tymon\JWTAuth\Providers\LaravelServiceProvider::class, ] 

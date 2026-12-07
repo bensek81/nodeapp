@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_get_nth_highest__?
+CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT BEGIN   SET N = N-1;      RETURN (       # Where Salary is your column name and Employee your table       SELECT DISTINCT(Salary) FROM Employee ORDER BY Salary DESC LIMIT N, 1   ); END

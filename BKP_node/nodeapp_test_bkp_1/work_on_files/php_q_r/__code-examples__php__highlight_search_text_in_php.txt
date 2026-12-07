@@ -1,0 +1,2 @@
+__code-examples__php__highlight_search_text_in_php__?
+function highlightWords($text, $word){     $text = preg_replace('#'. preg_quote($word) .'#i', '&lt;span style=&quot;background-color: #F9F902;&quot;&gt;\\0&lt;/span&gt;', $text);     return $text; }  //function calling highlightWords($desc, $search_word);

@@ -1,0 +1,2 @@
+__code-examples__javascript__discord.js_how_to_get_all_guilds__?
+client.on(&quot;ready&quot;, () =&gt; {     const Guilds = client.guilds.cache.map(guild =&gt; guild.id);     console.log(Guilds); });

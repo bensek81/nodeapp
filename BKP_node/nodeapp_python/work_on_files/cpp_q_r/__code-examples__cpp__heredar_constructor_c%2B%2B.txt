@@ -1,0 +1,2 @@
+__code-examples__cpp__heredar_constructor_c%2B%2B__?
+class Bar {   public:       Bar(int weight, int height); }  class Computer: public Bar { 	public:  	   Computer(int weight, int height): Bar(weight, height) {}; }; 

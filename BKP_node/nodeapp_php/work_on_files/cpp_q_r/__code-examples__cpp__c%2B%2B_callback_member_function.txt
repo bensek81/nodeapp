@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_callback_member_function__?
+class Foo { 	int (*func)(int);    public:   	void setCallback( int (*cFunc)(int) ) {       func = cFunc;     }      	void set() {     	setCallback(callback);	// Set callback function to be called later     }        void use() {       	func(5);	// Call the previously set callback function     }              	// Note the 'static'     static int callback(int param) {       	return 1;     } };

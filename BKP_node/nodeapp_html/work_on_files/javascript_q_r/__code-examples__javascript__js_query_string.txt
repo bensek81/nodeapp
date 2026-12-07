@@ -1,0 +1,6 @@
+__code-examples__javascript__js_query_string__?
+const urlParams = new URLSearchParams(window.location.search); const myParam = urlParams.get('myParam');
+function getUrlParameter(name) {     name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');     var regex = new RegExp('[\\?&amp;]' + name + '=([^&amp;#]*)');     var results = regex.exec(location.search);     return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' ')); };
+const querystring = require('querystring'); const url = &quot;http://example.com/index.html?code=string&amp;key=12&amp;id=false&quot;; const qs = &quot;code=string&amp;key=12&amp;id=false&quot;;  console.log(querystring.parse(qs)); // &gt; { code: 'string', key: '12', id: 'false' }  console.log(querystring.parse(url));
+serialize = function(obj) {   var str = [];   for (var p in obj)     if (obj.hasOwnProperty(p)) {       str.push(encodeURIComponent(p) + &quot;=&quot; + encodeURIComponent(obj[p]));     }   return str.join(&quot;&amp;&quot;); }  console.log(serialize({   foo: &quot;hi there&quot;,   bar: &quot;100%&quot; })); // foo=hi%20there&amp;bar=100%25
+//Using query string to concat variable with string const txt = &quot;My name is&quot; console.log(`${txt} Paul`);

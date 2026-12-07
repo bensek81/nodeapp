@@ -1,0 +1,2 @@
+__code-examples__javascript__js_get_numbers_only__?
+    var str = &quot;Rs. 6,67,000&quot;;     var res = str.replace(/\D/g, &quot;&quot;);     alert(res); // 667000

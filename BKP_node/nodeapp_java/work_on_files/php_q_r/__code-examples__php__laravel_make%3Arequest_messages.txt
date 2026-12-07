@@ -1,0 +1,2 @@
+__code-examples__php__laravel_make%3Arequest_messages__?
+public function rules() {     return [         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]; }  public function messages() {     return [         'title.required' =&gt; 'A title is required',         'body.required' =&gt; 'A message is required',     ]; }

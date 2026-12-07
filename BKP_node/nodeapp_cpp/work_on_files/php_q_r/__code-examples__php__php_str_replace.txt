@@ -1,0 +1,7 @@
+__code-examples__php__php_str_replace__?
+&lt;?php //str_replace(&quot;Original Value&quot;, &quot;Value to be replaced&quot;, &quot;String&quot;); $result = str_replace(&quot;1&quot;, &quot;2&quot;, &quot;This is number 1&quot;); // Output: This is number 2 ?&gt;
+str_replace ($search, $replace, $subject);
+$var1 = 'hello.world'; $var2 = str_replace(&quot;.&quot;, &quot;-&quot;, $var1); echo $var2; // hello-world 
+$new_string = str_replace( $take_out, $put_in, $string);
+echo str_replace(&quot;worss&quot;,&quot;world&quot;,&quot;Hello worss in PHP!!&quot;);
+ &lt;?php  //&nbsp;Produce:&nbsp;Hll&nbsp;Wrld&nbsp;f&nbsp;PHP $vowels&nbsp;=&nbsp;array(&quot;a&quot;,&nbsp;&quot;e&quot;,&nbsp;&quot;i&quot;,&nbsp;&quot;o&quot;,&nbsp;&quot;u&quot;,&nbsp;&quot;A&quot;,&nbsp;&quot;E&quot;,&nbsp;&quot;I&quot;,&nbsp;&quot;O&quot;,&nbsp;&quot;U&quot;); $onlyconsonants&nbsp;=&nbsp;str_replace($vowels,&nbsp;&quot;&quot;,&nbsp;&quot;Hello&nbsp;World&nbsp;of&nbsp;PHP&quot;);  ?&gt;  

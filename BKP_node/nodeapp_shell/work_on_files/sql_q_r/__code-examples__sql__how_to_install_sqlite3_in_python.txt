@@ -1,0 +1,7 @@
+__code-examples__sql__how_to_install_sqlite3_in_python__?
+pip install pysqlite3 
+pip install sqlite
+if you are using python3, sqlite3 is built in into it.
+#!/usr/bin/python  import sqlite3  conn = sqlite3.connect('test.db')  print &quot;Opened database successfully&quot;;
+from sqlalchemy import create_engineengine = create_engine('sqlite:///:memory:')dff.to_sql('mySQLtable', con = engine)sqldf = pd.read_sql('mySQLtable', con = engine)sqldf
+$chmod +x sqlite.py $./sqlite.py Open database successfully 

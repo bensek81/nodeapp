@@ -1,0 +1,2 @@
+__code-examples__php__delete_after_30_days_in_php__?
+DELETE FROM archive WHERE STR_TO_DATE(SUBSTR(created_date, 0, 25), '%a, %d %b %Y %H:%i:%S') &lt;       DATE_SUB(NOW(), INTERVAL 30 DAY); 

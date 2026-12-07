@@ -1,0 +1,2 @@
+__code-examples__php__woocommerce_change_place_order_button_text__?
+&lt;?php add_filter( 'woocommerce_order_button_text', 'woo_custom_order_button_text' );   function woo_custom_order_button_text() {     return __( 'Your new button text here', 'woocommerce' );  } 

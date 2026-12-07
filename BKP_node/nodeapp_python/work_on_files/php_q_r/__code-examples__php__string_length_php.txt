@@ -1,0 +1,7 @@
+__code-examples__php__string_length_php__?
+ &lt;?php $str&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $str&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;  
+&lt;?php $name&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $string&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;
+&lt;?php $str&nbsp;=&nbsp;'abcdef'; echo&nbsp;strlen($str);&nbsp;//&nbsp;6  $str&nbsp;=&nbsp;'&nbsp;ab&nbsp;cd&nbsp;'; echo&nbsp;strlen($str);&nbsp;//&nbsp;7 ?&gt;
+&lt;?php 	$arr = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;]; 	echo count($arr);   ?&gt;
+&lt;?php $str&nbsp;=&nbsp;'php'; echo&nbsp;strlen($str);&nbsp;//&nbsp;3  $str = 's p a c e'; echo strlen($str); // 9 ?&gt;
+$name = &quot;Per&uacute;&quot;; // With accent mark echo strlen($name); // Display 5, because &quot;&uacute;&quot; require 2 bytes.  $name = &quot;Peru&quot;; // Without accent mark echo strlen($name); // Display 4

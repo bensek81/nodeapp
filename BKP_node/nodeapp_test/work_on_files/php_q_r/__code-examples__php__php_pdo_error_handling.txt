@@ -1,0 +1,2 @@
+__code-examples__php__php_pdo_error_handling__?
+$database -&gt; errorInfo()[0] # SQLSTATE error code (a five characters alphanumeric identifier defined in the ANSI SQL standard). $database -&gt; errorInfo()[1] # Driver-specific error code. $database -&gt; errorInfo()[2] # Driver-specific error message.

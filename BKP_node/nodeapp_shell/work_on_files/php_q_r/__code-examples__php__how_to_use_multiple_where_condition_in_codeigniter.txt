@@ -1,0 +1,2 @@
+__code-examples__php__how_to_use_multiple_where_condition_in_codeigniter__?
+$data = array('name' =&gt; 'Rockky'); 		$multiClause = array('id' =&gt; $ids, 'name' =&gt; $name, 'status' =&gt; 1 );  		$this-&gt;db-&gt;where($multiClause);		 		$query = $this-&gt;db-&gt;get('table-name', $data);	 		return $query-&gt;result();

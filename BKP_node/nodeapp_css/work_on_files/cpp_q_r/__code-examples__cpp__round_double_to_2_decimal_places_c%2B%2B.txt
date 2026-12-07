@@ -1,0 +1,5 @@
+__code-examples__cpp__round_double_to_2_decimal_places_c%2B%2B__?
+float roundoff(float value, unsigned char prec) {   float pow_10 = pow(10.0f, (float)prec);   return round(value * pow_10) / pow_10; }  auto rounded = roundoff(100.123456, 3); // rounded = 100.123;
+value = round( value * 100.0 ) / 100.0; // 2 decimal places value = round( value * 1000.0 ) / 1000.0; // 3 decimal places
+ float a,b,c,d,sum;   cin&gt;&gt;a&gt;&gt;b&gt;&gt;c&gt;&gt;d; // reading decimal values  sum=(a*b*c*d);  sum=round(sum*100)/100; // here it is for 2 decimal points  if((float)sum &lt; (float) 9.58)   cout&lt;&lt;&quot;YES\n&quot;; else   cout&lt;&lt;&quot;NO\n&quot;;   
+double d = 0.12345; std::cout.precision(2); // for accuracy to 2 decimal places  std::cout &lt;&lt; d &lt;&lt; std::endl; // 0.12

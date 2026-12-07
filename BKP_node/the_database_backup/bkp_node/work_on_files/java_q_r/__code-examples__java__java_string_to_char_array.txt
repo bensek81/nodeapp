@@ -1,0 +1,7 @@
+__code-examples__java__java_string_to_char_array__?
+String str = &quot;example&quot;; char[] ch = str.toCharArray(); 
+char[] a = {'h', 'e', 'l', 'l', 'o', ' ', 'w', 'o', 'r', 'l', 'd'}; String str = new String(a);
+// java convert array of char to string public class CharArrayToString {    public static void main(String[] args)    {       char[] charArray = new char[]{'F','l','o','w','e','r','B','r','a','c','k','e','t','s'};       String str = new String(charArray);       System.out.println(str);    } }
+    final char[] charArray = { 'g','e','e','k','s','f','o','r','g','e','e','k','s' };     String string = new String(charArray);  	System.out.println(string);  	// -&gt; &quot;geeksforgeeks&quot;
+String myString = &quot;Hello, world!&quot;; char[] myCharArray = myString.toCharArray();
+       // Method 1: Using String object       char[] ch = {'g', 'o', 'o', 'd', ' ', 'm', 'o', 'r', 'n', 'i', 'n', 'g'};       String str = new String(ch);       System.out.println(str);  

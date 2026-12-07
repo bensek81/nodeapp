@@ -1,0 +1,2 @@
+__code-examples__php__how_to_use_php_echo_data_in_javascript__?
+&lt;?php $php_variable = 'string'; //Define our PHP variable. You can of course get the value of this variable however you need. ?&gt;			 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;script&gt; js_variable_name = &quot;&lt;?php echo $php_variable; ?&gt;&quot;;&lt;/script&gt; 

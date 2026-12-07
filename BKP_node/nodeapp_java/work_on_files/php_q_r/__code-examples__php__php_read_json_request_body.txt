@@ -1,0 +1,4 @@
+__code-examples__php__php_read_json_request_body__?
+//e.g your JSON Req is like this {&quot;UserName&quot;:&quot;Ranish&quot;,&quot;Password&quot;:&quot;asdasdasd&quot;} $jsonReqUrl  = &quot;php://input&quot;; $reqjson = file_get_contents($jsonReqUrl); $reqjsonDecode = json_decode($reqjson, true); echo $reqjsonDecode['UserName'];
+header('Content-Type: application/json');   $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;); echo json_encode($colors);
+&lt;?php $jsonurl = &quot;https://reqres.in/api/users/2&quot;; $json = file_get_contents($jsonurl); $jsonDecode = json_decode($json, true); echo $jsonDecode['data']['email']; ?&gt;

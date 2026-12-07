@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__Detect_the_city_on_application_launch_via_geolocation_react_native__?
+navigator.geolocation.getCurrentPosition((geo) => console.log(geo))
+
+// or using lib
+
+import Geolocation from '@react-native-community/geolocation';
+
+Geolocation.getCurrentPosition(info => console.log(info));

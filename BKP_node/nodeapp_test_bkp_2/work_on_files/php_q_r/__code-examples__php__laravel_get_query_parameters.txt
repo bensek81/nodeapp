@@ -1,0 +1,6 @@
+__code-examples__php__laravel_get_query_parameters__?
+$name = $request-&gt;query('name', 'Helen');
+$query-&gt;toSql();  $query-&gt;getBindings() 
+$request-&gt;input('name'); $request-&gt;input('user.name'); // fetch from user object
+$result = array_map(function ($value) {     return (array)$value; }, $result);
+$request-&gt;fullUrl() 

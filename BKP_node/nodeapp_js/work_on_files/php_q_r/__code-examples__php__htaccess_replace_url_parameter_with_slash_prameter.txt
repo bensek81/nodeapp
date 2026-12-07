@@ -1,0 +1,2 @@
+__code-examples__php__htaccess_replace_url_parameter_with_slash_prameter__?
+RewriteEngine On RewriteBase / RewriteRule ^edit/id/([0-9]+)/?$ edit.php?id=$1 [NC,QSA,L] 

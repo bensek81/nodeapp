@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__react__react_js_http_post_500_internal_server_error__?
+export default function callApi2(endpoint, method = 'GET', body) {
+
+  let headers = { 'content-type': 'application/json' }
+  console.log(body);
+
+  return axios({
+    method: method,
+    url: `${Config.API_URL2}/${endpoint}`,
+    data: JSON.stringify(body),
+    headers: { 'content-type': 'application/json' },
+  }).catch(err => {
+    console.log(err);
+  });__code-examples__javascript__frameworks__react__react_js_http_post_500_internal_server_error__?
+ res.header('Access-Control-Allow-Origin', '*');
+ res.header('Access-Control-Allow-Headers', 'Content-Type');
+ res.header('Access-Control-Allow-Methods','GET, POST, PATCH, PUT, DELETE, OPTIONS');__code-examples__javascript__frameworks__react__react_js_http_post_500_internal_server_error__?
+export default function callApi2(endpoint, method = 'GET', body) {
+
+  let headers = { 'content-type': 'application/json' }
+  console.log(body);
+
+  return axios({
+    method: method,
+    url: `${Config.API_URL2}/${endpoint}`,
+    data: JSON.stringify(body),
+    headers: { 'content-type': 'application/json' },
+  }).catch(err => {
+    console.log(err);
+  });__code-examples__javascript__frameworks__react__react_js_http_post_500_internal_server_error__?
+ res.header('Access-Control-Allow-Origin', '*');
+ res.header('Access-Control-Allow-Headers', 'Content-Type');
+ res.header('Access-Control-Allow-Methods','GET, POST, PATCH, PUT, DELETE, OPTIONS');

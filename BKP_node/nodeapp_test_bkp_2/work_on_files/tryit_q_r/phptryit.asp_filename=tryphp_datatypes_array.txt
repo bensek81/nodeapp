@@ -1,0 +1,12 @@
+phptryit.asp?filename=tryphp_datatypes_array__?
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php  
+$cars = array("Volvo","BMW","Toyota");
+var_dump($cars);
+?>  
+
+</body>
+</html>

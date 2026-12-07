@@ -1,0 +1,4 @@
+__code-examples__cpp__conditional_operator_in_c%2B%2B__?
+(condition) ? (if_true) : (if_false)
+//(expression 1) ? expression 2 : expression 3 //If expression 1 evaluates to true, then expression 2 is evaluated.    int x, y = 10;     x = (y &lt; 10) ? 30 : 40;    cout &lt;&lt; &quot;value of x: &quot; &lt;&lt; x &lt;&lt; endl; //prints 40      
+ // syntax condition ? inline code for ture condition : inline code for false condition;  3 &gt; 2 ? true : false; // return true

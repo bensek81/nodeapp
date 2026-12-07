@@ -1,0 +1,2 @@
+__code-examples__python__get_all_paragraph_tags_beautifulsoup__?
+soup = BeautifulSoup('html_file', 'html.parser') all_paragraphs = soup.find_all('p')

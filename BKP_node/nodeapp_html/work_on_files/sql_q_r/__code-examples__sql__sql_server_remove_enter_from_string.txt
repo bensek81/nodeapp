@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_remove_enter_from_string__?
+SELECT REPLACE(REPLACE(@str, CHAR(13), ''), CHAR(10), '')

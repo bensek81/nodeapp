@@ -1,0 +1,5 @@
+__code-examples__html__alter_table_add_column_psql__?
+ALTER TABLE customers  ADD COLUMN contact_name VARCHAR NOT NULL; 
+ALTER TABLE table_name ADD column_name data_type column_constraint;
+CREATE TABLE my_table ( 	id serial NOT NULL,     user_name text, 	created_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP //here )
+Alter Postgres Table

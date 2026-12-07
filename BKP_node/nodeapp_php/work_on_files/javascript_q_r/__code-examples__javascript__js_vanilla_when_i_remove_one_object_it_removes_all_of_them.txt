@@ -1,0 +1,3 @@
+__code-examples__javascript__js_vanilla_when_i_remove_one_object_it_removes_all_of_them__?
+// delete an element from the dom var elem = document.querySelector('#some-element'); elem.parentNode.removeChild(elem);   // keep element in dom var elem = document.querySelector('#some-element'); elem.style.display = 'none'; 
+function removeItem(e) {     var target = e.target;     if(target.tagName !== 'LI') return;     target.parentNode.removeChild(target); } list.addEventListener('click', removeItem); 

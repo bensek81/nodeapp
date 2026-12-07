@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_switch_string__?
+switch(str2int(&quot;my string&quot;)) {   case str2int(&quot;my string&quot;)):     {     }     break; }  constexpr unsigned int str2int(const char* str, int h = 0) {     return !str[h] ? 5381 : (str2int(str, h+1) * 33) ^ str[h]; } 
+switch(expr) {   case 1:     // do something     break;   case 2:     // do something     break;   default:     // do something }

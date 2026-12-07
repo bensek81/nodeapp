@@ -1,0 +1,4 @@
+__code-examples__php__php_array_get_first_x_elements__?
+$sliced_array = array_slice($array, 0, 5) 
+array_values($array)[0]; 
+&lt;?php $stack&nbsp;=&nbsp;array(&quot;orange&quot;,&nbsp;&quot;banana&quot;,&nbsp;&quot;apple&quot;,&nbsp;&quot;raspberry&quot;); $fruit&nbsp;=&nbsp;array_shift($stack); //Remove &quot;orange&quot; from array and return it print_r($stack); /** OUTPUT: Array (     [0] =&gt; banana     [1] =&gt; apple     [2] =&gt; raspberry ) */ ?&gt;

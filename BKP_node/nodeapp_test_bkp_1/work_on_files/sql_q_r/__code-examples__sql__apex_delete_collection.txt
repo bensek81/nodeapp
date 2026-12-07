@@ -1,0 +1,2 @@
+__code-examples__sql__apex_delete_collection__?
+BEGIN     APEX_COLLECTION.DELETE_COLLECTION(p_collection_name =&gt; 'EMPLOYEE_CL');     -- All collections belonging to current session     APEX_COLLECTION.DELETE_ALL_COLLECTIONS_SESSION;     -- All collections belonging to current user     APEX_COLLECTION.DELETE_ALL_COLLECTIONS; END;

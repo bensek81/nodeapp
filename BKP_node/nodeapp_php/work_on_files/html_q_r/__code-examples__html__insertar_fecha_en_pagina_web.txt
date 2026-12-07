@@ -1,0 +1,2 @@
+__code-examples__html__insertar_fecha_en_pagina_web__?
+&lt;div style=&quot;float:right;&quot;&gt; &lt;script type=&quot;text/javascript&quot;&gt; //&lt;![CDATA[ var  today = new Date(); var m = today.getMonth() + 1; var mes = (m &lt; 10) ? '0' + m : m;   document.write('Fecha: '+today.getDate(),'/' +mes,'/'+today.getYear()); //]]&gt;  &lt;/script&gt;&lt;/div&gt;    

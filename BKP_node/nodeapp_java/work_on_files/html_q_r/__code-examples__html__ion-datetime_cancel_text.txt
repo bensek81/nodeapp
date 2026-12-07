@@ -1,0 +1,4 @@
+__code-examples__html__ion-datetime_cancel_text__?
+&lt;ion-datetime displayFormat=&ldquo;MM/DD/YYYY&rdquo; [(ngModel)]=&ldquo;birthday&rdquo; cancelText=&quot;&hellip;&quot; doneText=&quot;&hellip;&quot;&gt;
+public date:any = new Date().toISOString(); ... &lt;ion-datetime [(ngModel)]=&quot;date&quot;     displayFormat=&quot;MMM DD, YYYY HH:mm&quot;     formControlName=&quot;myDate&quot;&gt; &lt;/ion-datetime&gt;
+{{valueDate | date: 'dd/MM/yyyy'}} 

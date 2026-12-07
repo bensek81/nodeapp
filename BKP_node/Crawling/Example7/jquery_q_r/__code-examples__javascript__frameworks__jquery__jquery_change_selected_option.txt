@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__jquery_change_selected_option__?
+$(document).ready(function() {
+    $("#gate option[value='Gateway 2']").prop('selected', true);
+    // you need to specify id of combo to set right combo, if more than one combo
+});
+__code-examples__javascript__frameworks__jquery__jquery_change_selected_option__?
+$('select option[value=8272]').attr('selected', '');__code-examples__javascript__frameworks__jquery__jquery_change_selected_option__?
+$('#ddlID').val('New_OptionValue').change()__code-examples__javascript__frameworks__jquery__jquery_change_selected_option__?
+$("#mySelectElementID").val("my_new_value"); //change selected option/value with jQuery
+__code-examples__javascript__frameworks__jquery__jquery_change_selected_option__?
+    $('#choose').change(function(event) {
+        $.post('info.php', { selected: $('#choose').val() },
+            function(data) {
+                $('#update').html(data);
+            }
+        );            
+    });

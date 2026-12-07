@@ -1,0 +1,2 @@
+__code-examples__php__Making_visible_or_hidden_attributes_from_Eloquent_temporarily__?
+$users = $users-&gt;makeVisible(['address', 'phone_number']); $users = $users-&gt;makeHidden(['address', 'phone_number']);

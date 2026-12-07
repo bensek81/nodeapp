@@ -1,0 +1,4 @@
+__code-examples__sql__this_is_incompatible_with_sql_mode%3Donly_full_group_by_laravel__?
+SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY','')); SET SESSION sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+mysql &gt; SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+'connections' =&gt; [ ...      'mysql' =&gt; [     ...         'strict' =&gt; false,         ...      ],  ]

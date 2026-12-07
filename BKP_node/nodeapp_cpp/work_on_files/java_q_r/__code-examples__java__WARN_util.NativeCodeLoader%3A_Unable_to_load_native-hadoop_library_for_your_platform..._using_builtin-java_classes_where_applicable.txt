@@ -1,0 +1,2 @@
+__code-examples__java__WARN_util.NativeCodeLoader%3A_Unable_to_load_native-hadoop_library_for_your_platform..._using_builtin-java_classes_where_applicable__?
+Sounds silly, but if you've copied .bashrc lines from somewhere check that the quotation marks are like this:     export HADOOP_OPTS=&quot;-Djava.library.path=$HADOOP_HOME/lib/native&quot; and not like this     export HADOOP_OPTS=&rdquo;-Djava.library.path=$HADOOP_HOME/lib/native&rdquo;  ...took me some time

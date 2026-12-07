@@ -1,0 +1,2 @@
+__code-examples__php__Adding_or_Subtracting_Time__?
+$dateTime = new DateTime('2016-01-01'); $dateTime-&gt;modify('+1 day'); echo $dateTime-&gt;format('Y-m-d H:i:s');` # Output: 2016-01-02 00:00:00  # You can as well use the constructor if you work on the current date:    $dateTime = new DateTime('+1d'); echo $dateTime-&gt;format('Y-m-d H:i:s');` # Output the current date plus one day.

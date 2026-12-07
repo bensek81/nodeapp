@@ -1,0 +1,2 @@
+__code-examples__javascript__js_insert_string_at_position__?
+var a = &quot;I want apple&quot;; var b = &quot; an&quot;; var position = 6; var output = [a.slice(0, position), b, a.slice(position)].join(''); console.log(output);

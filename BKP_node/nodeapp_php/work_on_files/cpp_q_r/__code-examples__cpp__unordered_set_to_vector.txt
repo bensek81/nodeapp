@@ -1,0 +1,2 @@
+__code-examples__cpp__unordered_set_to_vector__?
+Before C++17 vector.insert(vector.end(), set.begin(), set.end());  After C++17 vector.reserve(set.size()); for (auto it = set.begin(); it != set.end(); ) {     vector.push_back(std::move(set.extract(it++).value())); } 

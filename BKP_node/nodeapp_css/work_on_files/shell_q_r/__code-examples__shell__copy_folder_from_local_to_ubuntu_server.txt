@@ -1,0 +1,2 @@
+__code-examples__shell__copy_folder_from_local_to_ubuntu_server__?
+rsync -avz -e 'ssh' /path/to/local/dir user@remotehost:/path/to/remote/dir 

@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_list_datafiles_in_tablespace__?
+SELECT * FROM DBA_DATA_FILES WHERE TABLESPACE_NAME = 'tbs_name' ORDER BY FILE_NAME;

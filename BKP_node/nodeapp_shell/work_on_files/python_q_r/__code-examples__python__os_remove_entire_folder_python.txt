@@ -1,0 +1,2 @@
+__code-examples__python__os_remove_entire_folder_python__?
+import os import shutil  os.remove('/your/path/to/file.txt') #removes a file.  os.rmdir('/your/folder/path/') #removes an empty directory.  shutil.rmtree('/your/folder/path/') #deletes a directory and all its contents.

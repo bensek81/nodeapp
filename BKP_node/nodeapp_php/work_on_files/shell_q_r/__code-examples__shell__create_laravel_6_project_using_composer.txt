@@ -1,0 +1,5 @@
+__code-examples__shell__create_laravel_6_project_using_composer__?
+composer create-project --prefer-dist laravel/laravel blog &quot;6.*&quot;
+You can create project by 2 ways:  First is installing it without defining version: composer create-project laravel/laravel yourProjectName  Secondly you can install by defining version: composer create-project laravel/laravel=&quot;VersionOfYourChoice&quot; yourProjectName
+composer global require laravel/installer  laravel new blog
+composer create-project laravel/laravel=4.1.27 your-project-name --prefer-dist

@@ -1,0 +1,7 @@
+__code-examples__php__laravel_collection_unique__?
+$collection = collect([1, 2, 3, 4]);  $filtered = $collection-&gt;filter(function ($value, $key) {     return $value &gt; 2; });  $filtered-&gt;all();  // [3, 4]
+$collection = collect([1, 1, 2, 2, 3, 4, 2]);  $unique = $collection-&gt;unique();  $unique-&gt;values()-&gt;all();  // [1, 2, 3, 4]
+$item = collect(); $item-&gt;push($product);
+/**  * Store a new blog post.  *  * @param  Request  $request  * @return Response  */  public function store(Request $request) {     $validatedData = $request-&gt;validate([         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]);      // The blog post is valid... }
+'required|email|unique:company_users,email_address,NULL,id,company_id,' . $request-&gt;company_id 
+$users = $users-&gt;unique();

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_set_appends__?
+return $user-&gt;append('is_admin')-&gt;toArray();  return $user-&gt;setAppends(['is_admin'])-&gt;toArray();

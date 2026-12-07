@@ -1,0 +1,2 @@
+__code-examples__css__how_to_put_an_element_in_front__?
+/* You must use the z-index property */  .element1 { 	z-index: 2; }  .element2 { 	z-index: 1; }  /* all elements with the element1 class will be in front of elements with element2 class */

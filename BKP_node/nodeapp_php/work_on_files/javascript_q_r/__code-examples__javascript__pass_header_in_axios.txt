@@ -1,0 +1,6 @@
+__code-examples__javascript__pass_header_in_axios__?
+const headers = {   'Content-Type': 'application/json',   'Authorization': 'JWT fefege...' }  axios.post(Helper.getUserAPI(), data, {     headers: headers   })   .then((response) =&gt; {     dispatch({       type: FOUND_USER,       data: response.data[0]     })   })   .catch((error) =&gt; {     dispatch({       type: ERROR_FINDING_USER     })   })
+axios.post('url', {&quot;body&quot;:data}, {     headers: {     'Content-Type': 'application/json'     }   } )
+// Send a POST request axios({   method: 'post',   url: '/user/12345',   data: {     firstName: 'Fred',     lastName: 'Flintstone'   },   headers: {'Authorization': 'Bearer ...'} });
+// Send a POST request axios({   method: 'post',   url: '/user/12345',   data: {     firstName: 'Fred',     lastName: 'Flintstone'   } });
+let auth = ``; //auth key let url = ``; //api url  const axios = require(`axios`); axios({     method: 'get',     url: url,     headers: {         &quot;Authorization&quot;: auth     }, }).then(function (res) {     console.log(res.data) });

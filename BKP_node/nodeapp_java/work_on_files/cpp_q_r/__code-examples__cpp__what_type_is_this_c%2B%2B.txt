@@ -1,0 +1,2 @@
+__code-examples__cpp__what_type_is_this_c%2B%2B__?
+class ClassName {   void foo() {     // here `this` has `ClassName *` type   }    void bar() const {     // here `this` has `const ClassName *` type   } }; 

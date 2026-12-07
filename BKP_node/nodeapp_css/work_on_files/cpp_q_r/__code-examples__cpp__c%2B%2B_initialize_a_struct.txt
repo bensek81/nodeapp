@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_initialize_a_struct__?
+// exemple avec la structure Coordonnees : struct Coordonnees {   int x;   int y; }  int main() {   Coordonnees coords = {1,2}; }
+struct address {     int street_no;     char *street_name;     char *city;     char *prov;     char *postal_code; };  address temp_address = {   0,  // street_no   nullptr,  // street_name   &quot;Hamilton&quot;,  // city   &quot;Ontario&quot;,  // prov   nullptr,  // postal_code };

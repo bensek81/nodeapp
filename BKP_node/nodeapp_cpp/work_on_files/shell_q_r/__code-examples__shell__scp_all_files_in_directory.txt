@@ -1,0 +1,3 @@
+__code-examples__shell__scp_all_files_in_directory__?
+scp -r myfoldername root@315.915.237.191:/home/myfoldername
+scp -r &quot;${PWD}&quot; ${remote}:${dst_path}

@@ -1,0 +1,3 @@
+__code-examples__java__android_pass_object_to_activity__?
+Intent intent = new Intent(fromClass.this,toClass.class).putExtra(&quot;myCustomerObj&quot;,customerObj);
+Customer customerObjInToClass = getIntent().getExtras().getParcelable(&quot;myCustomerObj&quot;);

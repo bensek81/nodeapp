@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_insert_into_temp_table__?
+--This will create a temp table on the fly SELECT last_name, first_name, hire_date, job_title  INTO #tmp_employees FROM dbo.employee WHERE hire_date &gt; '1/1/2010'

@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__login_condition_if_and_else_in_router_dom_of__react_jsx__?
+ let redirectToUrl;
+      if ( not logged in ) //check condition
+      {
+        redirectToUrl = <Redirect to={loginPage}/>;
+      }

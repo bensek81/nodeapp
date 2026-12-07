@@ -1,0 +1,3 @@
+__code-examples__cpp__vbs_check_if_file_exists__?
+Public Function IsFile(s)     IsFile = CreateObject(&quot;Scripting.FileSystemObject&quot;).FileExists(s) End Function
+Dim FSO Set FSO = CreateObject(&quot;Scripting.FileSystemObject&quot;)  If fso.FileExists(&quot;C:\myFolder\newFile.txt&quot;) Then     'Perform Code End If 

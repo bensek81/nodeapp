@@ -1,0 +1,5 @@
+__code-examples__php__ERROR_1071_%2842000%29_at_line_76%3A_Specified_key_was_too_long%3B_max_key_length_is_767_bytes_laravel__?
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 
+// Update your /app/Providers/AppServiceProvider.php to contain:  use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); }  //ON this error  //   PDOException::(&quot;SQLSTATE[42S01]: Base table or view already exists: 1050 Table 'users' already exists&quot;) // After run -&gt;  php artisan migrate:fresh  &lt;- ! Note this will reset all tables in db
+'charset' =&gt; 'utf8', 'collation' =&gt; 'utf8_unicode_ci',
+'charset' =&gt; 'utf8mb4', 'collation' =&gt; 'utf8mb4_unicode_ci',

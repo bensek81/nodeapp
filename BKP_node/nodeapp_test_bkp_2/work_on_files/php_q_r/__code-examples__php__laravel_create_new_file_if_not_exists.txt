@@ -1,0 +1,2 @@
+__code-examples__php__laravel_create_new_file_if_not_exists__?
+if (!file_exists('somefile.txt')) {     touch('somefile.txt', strtotime('-1 days')); }

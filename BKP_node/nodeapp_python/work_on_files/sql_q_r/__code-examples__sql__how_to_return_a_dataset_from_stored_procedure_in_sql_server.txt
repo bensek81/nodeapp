@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_return_a_dataset_from_stored_procedure_in_sql_server__?
+CREATE PROC myproc AS  BEGIN      SELECT name FROM SYSOBJECTS END go  DECLARE @t TABLE (name varchar(100)) INSERT @t (name) exec myproc

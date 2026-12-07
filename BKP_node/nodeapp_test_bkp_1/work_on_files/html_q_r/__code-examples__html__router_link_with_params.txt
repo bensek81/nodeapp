@@ -1,0 +1,5 @@
+__code-examples__html__router_link_with_params__?
+               content_copy              &lt;a [routerLink]=&quot;['/user/bob']&quot; [queryParams]=&quot;{debug: true}&quot; fragment=&quot;education&quot;&gt;   link to user component &lt;/a&gt;     
+&lt;a class=&quot;nav-link&quot; [routerLink]=&quot;['/home']&quot; (click)=&quot;doSomeLogic()&quot;&gt;Home&lt;/a&gt;
+&lt;!-- Import in module... --&gt; imports: [     RouterModule,   	.... ],    &lt;!-- HTML --&gt; &lt;button [routerLink]=&quot;['profile', user.id]&quot;........ 
+&lt;a [routerLink]=&quot;['/', 'red-pill', {x: 'white-rabbit'}, 'neo']&quot;&gt;   Param! &lt;/a&gt;

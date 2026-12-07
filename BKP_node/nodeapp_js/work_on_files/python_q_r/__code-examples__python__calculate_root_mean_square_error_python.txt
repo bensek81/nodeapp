@@ -1,0 +1,2 @@
+__code-examples__python__calculate_root_mean_square_error_python__?
+def rmse(predictions, targets):     return np.sqrt(((predictions - targets) ** 2).mean())

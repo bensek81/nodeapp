@@ -1,0 +1,4 @@
+__code-examples__javascript__js_deep_copy_array__?
+const numbers = [1, [2], [3, [4]], 5];  // Using JavaScript JSON.parse(JSON.stringify(numbers));  // Using Lodash _.cloneDeep(numbers); 
+var sheep=[  {&quot;height&quot;:20,&quot;name&quot;:&quot;Melvin&quot;},  {&quot;height&quot;:18,&quot;name&quot;:&quot;Betsy&quot;}  ];  var clonedSheep=JSON.parse(JSON.stringify(sheep)); //clone array of objects  //note: cloning like this will not work with some complex objects such as:  Date(), undefined, Infinity  // For complex objects try: lodash's cloneDeep() method or angularJS angular.copy() method
+var ar = [&quot;apple&quot;,&quot;banana&quot;,&quot;canaple&quot;]; var bar = Array.from(ar); alert(bar[1]); // alerts 'banana'  // Notes: this is for in In ES6, works for an object of arrays too!  // (May not be applicable for deep-copy situations?)

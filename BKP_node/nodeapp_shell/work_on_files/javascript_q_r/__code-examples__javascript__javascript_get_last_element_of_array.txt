@@ -1,0 +1,11 @@
+__code-examples__javascript__javascript_get_last_element_of_array__?
+var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; var green = colors[colors.length - 1];//get last item in the array
+var foods = [&quot;kiwi&quot;,&quot;apple&quot;,&quot;banana&quot;]; var banana = foods[foods.length - 1]; // Getting last element
+var name = [&quot;jon&quot;,&quot;tem&quot;,&quot;kevin&quot;, &quot;ramos&quot;]; var lastNameInArray = name[name.length - 1];//  &gt;&gt; ramos
+var array = [1,2,3,4,5,6]; var val = array[array.length - 1]; // 6
+Yo an add that was searching this up, is where I found the chrome extension.
+const lastItem = colors[colors.length - 1] 
+const lastItem = colors[colors.length - 1]
+var my_array = /* some array here */; var last_element = my_array[my_array.length - 1]; 
+array[array.length - 1];
+let arry = [2, 4, 6, 8, 10, 12, 14, 16]; let lastElement = arry[arry.length - 1];  console.log(lastElement);  //Output: 16 

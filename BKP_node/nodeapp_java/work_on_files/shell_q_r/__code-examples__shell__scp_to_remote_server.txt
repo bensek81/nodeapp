@@ -1,0 +1,6 @@
+__code-examples__shell__scp_to_remote_server__?
+scp ./file.txt remote_username@remote_ip:/remote/directory
+scp username@remote:/file/to/send /where/to/put
+scp -i &lt;private_key&gt; ./file.txt remote_username@remote_ip:/remote/directory
+scp /users/Edward/desktop root@191.162.0.2:/writing/article
+dragonmnl@local $ scp -P 2222 file.ext username@domain:~/  

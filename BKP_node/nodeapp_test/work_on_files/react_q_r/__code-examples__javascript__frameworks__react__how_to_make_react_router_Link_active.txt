@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__how_to_make_react_router_Link_active__?
+const Router = () => (
+  <BrowserRouter>
+    <div>
+      <Nav>
+        <NavLink exact={true} activeClassName='is-active' to='/'>Home</NavLink>
+        <NavLink activeClassName='is-active' to='/about'>About</NavLink>
+      </Nav>
+
+      <Match pattern='/' exactly component={Home} />
+      <Match pattern='/about' exactly component={About} />
+      <Miss component={NoMatch} />
+    </div>
+  </BrowserRouter>
+)

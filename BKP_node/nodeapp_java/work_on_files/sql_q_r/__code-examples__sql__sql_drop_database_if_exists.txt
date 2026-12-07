@@ -1,0 +1,4 @@
+__code-examples__sql__sql_drop_database_if_exists__?
+BY LOVE SINGH  USE master; GO ALTER DATABASE OnlineRestaurant2  SET SINGLE_USER  WITH ROLLBACK IMMEDIATE; GO DROP DATABASE OnlineRestaurant2;
+BY LOVE SINGH  USE master; GO ALTER DATABASE OnlineRestaurant2  SET SINGLE_USER  WITH ROLLBACK IMMEDIATE; GO DROP DATABASE OnlineRestaurant2; 
+DROP DATABASE IF EXISTS TestDb; Code language: SQL (Structured Query Language) (sql)

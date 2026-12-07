@@ -1,0 +1,2 @@
+__code-examples__java__java_add_commas_to_numbers__?
+String number = &quot;1000500000.574&quot;; double amount = Double.parseDouble(number); DecimalFormat formatter = new DecimalFormat(&quot;#,###.00&quot;); // the zeroes after the point are the number of digits shown after the period // you can also switch point and commas and get for example 1.002,45 System.out.println(formatter.format(amount)); // this prints 1,000,500,000.57

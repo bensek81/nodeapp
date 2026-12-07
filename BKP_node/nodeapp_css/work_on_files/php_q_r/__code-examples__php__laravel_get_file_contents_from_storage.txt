@@ -1,0 +1,4 @@
+__code-examples__php__laravel_get_file_contents_from_storage__?
+$contents = Storage::disk('local')-&gt;get('file.txt');
+use Illuminate\Support\Facades\Storage;  $path = Storage::path('file.jpg');
+Storage::get('\public\FileNameHere')

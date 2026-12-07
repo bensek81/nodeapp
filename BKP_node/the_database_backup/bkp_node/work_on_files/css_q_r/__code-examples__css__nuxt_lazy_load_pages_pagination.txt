@@ -1,0 +1,2 @@
+__code-examples__css__nuxt_lazy_load_pages_pagination__?
+&lt;article-card-block   v-for=&quot;(article, i) in articles&quot;   :key=&quot;article.id&quot;   v-observe-visibility=&quot;     i === articles.length - 1 ? lazyLoadArticles : false   &quot;   :article=&quot;article&quot;   class=&quot;article-card-block&quot; /&gt; Copy

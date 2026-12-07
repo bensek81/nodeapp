@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_what_type_of_file_in_python__?
+import os  # unpacking the tuple file_name, file_extension = os.path.splitext(&quot;/Users/pankaj/abc.txt&quot;)  print(file_name) #returns abc print(file_extension) #returns .txt 

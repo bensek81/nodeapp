@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_time_nanoseconds__?
+#include &lt;iostream&gt; #include &lt;chrono&gt;  int main() {     auto start = std::chrono::high_resolution_clock::now();     // operation to be timed ...     auto finish = std::chrono::high_resolution_clock::now();     auto time_in_nanoseconds =  std::chrono::duration_cast&lt;std::chrono::nanoseconds&gt;(finish-start).count(); } 

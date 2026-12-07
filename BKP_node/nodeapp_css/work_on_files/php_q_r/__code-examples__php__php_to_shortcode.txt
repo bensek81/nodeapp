@@ -1,0 +1,3 @@
+__code-examples__php__php_to_shortcode__?
+echo do_shortcode('[name_of_shortcode]');
+// function that runs when shortcode is called function wpb_demo_shortcode() {  &nbsp; // Things that you want to do.  $message = 'Hello world!';  &nbsp; // Output needs to be return return $message; }  // register shortcode add_shortcode('greeting', 'wpb_demo_shortcode');  

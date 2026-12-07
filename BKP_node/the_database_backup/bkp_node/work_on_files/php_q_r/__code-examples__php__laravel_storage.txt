@@ -1,0 +1,6 @@
+__code-examples__php__laravel_storage__?
+How to get base path(Project Root) in laravel ? base_path(); // Path of application root   How to get storage folder path in laravel ? storage_path(); // Path of storage/   How to get app folder path in laravel ? app_path(); // Path of app/
+use Illuminate\Support\Facades\Storage;  $path = Storage::path('file.jpg');
+use Illuminate\Support\Facades\Storage;  Storage::disk('local')-&gt;put('example.txt', 'Contents');
+$path = $request-&gt;file('avatar')-&gt;store(     'avatars', 'public' ); 
+$exists = Storage::disk('s3')-&gt;exists('file.jpg');

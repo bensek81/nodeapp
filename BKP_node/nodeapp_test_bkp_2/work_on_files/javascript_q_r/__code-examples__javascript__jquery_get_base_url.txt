@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_get_base_url__?
+var url = window.location.origin;
+console.log(window.location.origin);
+var currentURL = $(location).attr('href');  var currentURL = window.location.href;

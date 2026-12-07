@@ -1,0 +1,3 @@
+__code-examples__html__convert_gene_id_to_gene_symbol_in_R__?
+library(&quot;org.Hs.eg.db&quot;) # remember to install it if you don't have it already symbols &lt;- mapIds(org.Hs.eg.db, keys = ensemblsIDS, keytype = &quot;ENSEMBL&quot;, column=&quot;SYMBOL&quot;) 
+library(&quot;biomaRt&quot;) ensembl = useMart(&quot;ensembl&quot;,dataset=&quot;hsapiens_gene_ensembl&quot;) getBM(attributes='hgnc_symbol',        filters = 'ensembl_gene_id',        values = ensemblsIDS,        mart = ensembl) 

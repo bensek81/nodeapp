@@ -1,0 +1,2 @@
+__code-examples__python__binary_to_text_python__?
+a_binary_string = &quot;01100001 01100010 01100011&quot; ascii_string = &quot;&quot;.join([chr(int(binary, 2)) for binary in a_binary_string.split(&quot; &quot;)]) # ascii_string = &quot;abc&quot;

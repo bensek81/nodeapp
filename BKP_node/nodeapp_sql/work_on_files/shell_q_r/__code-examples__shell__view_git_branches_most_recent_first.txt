@@ -1,0 +1,2 @@
+__code-examples__shell__view_git_branches_most_recent_first__?
+git for-each-ref --sort=-committerdate refs/heads/  # Or using git branch (since version 2.7.0) git branch --sort=-committerdate  # DESC git branch --sort=committerdate  # ASC

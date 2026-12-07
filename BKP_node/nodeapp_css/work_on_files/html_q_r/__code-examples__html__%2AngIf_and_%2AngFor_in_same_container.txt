@@ -1,0 +1,2 @@
+__code-examples__html__%2AngIf_and_%2AngFor_in_same_container__?
+&lt;ng-container *ngIf=&quot;show&quot;&gt;   &lt;div *ngFor=&quot;let thing of stuff&quot;&gt;     {{log(thing)}}     &lt;span&gt;{{thing.name}}&lt;/span&gt;   &lt;/div&gt; &lt;/ng-container&gt; 

@@ -1,0 +1,5 @@
+__code-examples__javascript__node_json_stringify__?
+let data = {   name: &quot;John Smith&quot;,   age: 30,   hobbies: [&quot;Programming&quot;, &quot;Video Games&quot;] };  // {name:&quot;John Smith&quot;,age:30,hobbies:[&quot;Programming&quot;,&quot;Video Games&quot;]} let miny = JSON.stringify(data);  // The 4 parameter signifys 4 spaces. You can also use &quot;\t&quot;. /* {  *     name: &quot;John Smith&quot;,  *     age: 30,  *     ...  */ let pretty = JSON.stringify(data, null, 4);
+var person={&quot;first_name&quot;:&quot;Tony&quot;,&quot;last_name&quot;:&quot;Hawk&quot;,&quot;age&quot;:31};  var personJSONString=JSON.stringify(person); 
+var obj = JSON.parse(&quot;{no:'u',my:'sql'}&quot;);//returnes {no:'u',my:'sql'}
+var Num=[1,2,3,4,5,6] console.log(&quot;The Numbers Are &quot;+JSON.stringify(Num)) //output= The Number Are [1,2,3,4,5,6] 

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_make_a_bot_say_hello_%3Cusername%3E_when_a_user_says_hello_in_discord_with_python__?
+@client.command() async def hello(ctx):     await ctx.send(f&quot;hello, {ctx.author.name}&quot;)

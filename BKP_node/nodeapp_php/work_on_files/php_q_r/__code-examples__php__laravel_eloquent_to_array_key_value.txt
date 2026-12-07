@@ -1,0 +1,4 @@
+__code-examples__php__laravel_eloquent_to_array_key_value__?
+Icon::all()-&gt;keyBy('name') 
+$roles = collect(DB::table('roles')-&gt;get())-&gt;keyBy('name'); 
+$roles = Role::all()-&gt;keyBy('name'); 

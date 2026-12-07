@@ -1,0 +1,2 @@
+__code-examples__python__how_to_get_prime_numbers_in_a_list_in_python_using_list_comprehension__?
+&gt;&gt;&gt; [x for x in range(2, 20)      if all(x % y != 0 for y in range(2, x))] [2, 3, 5, 7, 11, 13, 17, 19] 

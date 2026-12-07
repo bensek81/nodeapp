@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_ascii_value_of_char__?
+//It is almost know to everybody , how to print an ASCII code of a character. #include &lt;bits/stdc++.h&gt; using namespace std; int main() { 	int var=65; 	cout&lt;&lt;(char)var&lt;&lt;endl; //By this way, you can get the character with that mentioned ASCII code. 	return 0; }
+#include&lt;iostream&gt; using namespace std; int main () {     char c;     cout &lt;&lt; &quot;Enter a character : &quot;;     cin &gt;&gt; c;     cout &lt;&lt; &quot;ASCII value of &quot; &lt;&lt; c &lt;&lt;&quot; is :  &quot; &lt;&lt; (int)c;     return 0; }
+#include&lt;iostream.h&gt; #include&lt;conio.h&gt; void main() {   char a;   clrscr();   cout&lt;&lt;&quot;\nEnter any key: &quot;;   cin&gt;&gt;a;   cout&lt;&lt;&quot;ASCII value of &quot;&lt;&lt;a&lt;&lt;&quot; is: &quot;&lt;&lt;int(a);   getch(); }

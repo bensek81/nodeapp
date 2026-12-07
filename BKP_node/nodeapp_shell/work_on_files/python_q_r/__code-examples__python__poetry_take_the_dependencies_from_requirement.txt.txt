@@ -1,0 +1,3 @@
+__code-examples__python__poetry_take_the_dependencies_from_requirement.txt__?
+$ cat requirements.txt|xargs poetry add 
+poetry add `cat requirements.txt` 

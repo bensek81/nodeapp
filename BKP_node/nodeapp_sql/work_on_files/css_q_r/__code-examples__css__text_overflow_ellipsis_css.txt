@@ -1,0 +1,7 @@
+__code-examples__css__text_overflow_ellipsis_css__?
+div {   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+{   width: 250px;   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis; }
+.element{    text-overflow: ellipsis;    /* Required for text-overflow to do anything */   white-space: nowrap;   overflow: hidden; } 
+max-width: 100px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;
+  width: 250px; //width has to be set to work   white-space: nowrap;   overflow: hidden;   text-overflow: ellipsis;

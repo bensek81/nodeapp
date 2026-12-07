@@ -1,0 +1,2 @@
+__code-examples__sql__upsert_postgres__?
+INSERT INTO table_name(column_list) VALUES(value_list) ON CONFLICT target [DO NOTHING]  -- or       INSERT INTO table_name(column_list) VALUES(value_list) ON CONFLICT target DO UPDATE SET column_1 = value_1, .. WHERE condition]

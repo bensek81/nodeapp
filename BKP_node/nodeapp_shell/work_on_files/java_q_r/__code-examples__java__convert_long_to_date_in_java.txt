@@ -1,0 +1,2 @@
+__code-examples__java__convert_long_to_date_in_java__?
+//The Date constructor (click the link!) accepts the time as long in milliseconds, not seconds. long currentDateTime = System.currentTimeMillis(); //creating Date from millisecond Date currentDate = new Date(currentDateTime);

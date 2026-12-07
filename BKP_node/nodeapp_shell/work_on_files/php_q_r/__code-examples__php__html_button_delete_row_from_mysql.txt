@@ -1,0 +1,2 @@
+__code-examples__php__html_button_delete_row_from_mysql__?
+&lt;?php  include &quot;dbConn.php&quot;; // Using database connection file here  $id = $_GET['id']; // get id through query string  $del = mysqli_query($db,&quot;delete from tblemp where id = '$id'&quot;); // delete query  if($del) {     mysqli_close($db); // Close connection     header(&quot;location:all_records.php&quot;); // redirects to all records page     exit;	 } else {     echo &quot;Error deleting record&quot;; // display error message if not delete } ?&gt;

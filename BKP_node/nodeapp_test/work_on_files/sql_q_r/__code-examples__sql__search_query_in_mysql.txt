@@ -1,0 +1,4 @@
+__code-examples__sql__search_query_in_mysql__?
+SELECT * FROM `articles` where (description LIKE '%how to make%')
+SELECT * FROM table_name WHERE MATCH(col1, col2) AGAINST('search terms' IN NATURAL LANGUAGE MODE)  
+mysql&gt; CREATE TABLE tutorial ( id INT UNSIGNED AUTO_INCREMENT NOT NULL PRIMARY KEY,  title VARCHAR(200),  description TEXT,  FULLTEXT(title,description) ) ENGINE=InnoDB; Query OK, 0 rows affected (2.40 sec)

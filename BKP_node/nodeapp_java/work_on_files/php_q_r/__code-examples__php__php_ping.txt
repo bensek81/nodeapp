@@ -1,0 +1,3 @@
+__code-examples__php__php_ping__?
+&lt;?php $ip_address = '123.456.789.0'; // IP address you'd like to ping. exec(&quot;ping -c 1 &quot; . $ip_address . &quot; | head -n 2 | tail -n 1 | awk '{print $7}'&quot;, $ping_time); print $ping_time[0]; // First item in array, since exec returns an array. ?&gt;
+exec(&quot;ping &quot;.$ip, $output, $status); // $ip: desired ip address // $output: result messages from the ping // $status: result status code from the ping //		0: success //		1: no response //		2: other errors

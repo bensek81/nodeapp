@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_erase_duplicates_from_vector__?
+sort( vec.begin(), vec.end() ); vec.erase( unique( vec.begin(), vec.end() ), vec.end() );
+sort( vec.begin(), vec.end() ); vec.erase( unique( vec.begin(), vec.end() ), vec.end() ); 
+sort( res.begin(), res.end() ); res.erase( unique( res.begin(), res.end() ), res.end() );  SYNTAX:  ForwardIterator unique (ForwardIterator first, ForwardIterator last);  first: Forward iterator to the first element in the container. last: forward iterator to the last element in the container.

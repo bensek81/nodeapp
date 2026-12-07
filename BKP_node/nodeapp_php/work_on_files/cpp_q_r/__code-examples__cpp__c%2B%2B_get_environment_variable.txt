@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_environment_variable__?
+#include &lt;stdlib.h&gt;   int main() {   std::string pathVar = getenv(&quot;PATH&quot;);   return 0; }

@@ -1,0 +1,2 @@
+__code-examples__php__send_multiple_mail_in_laravel__?
+$emails = ['myoneemail@esomething.com', 'myother@esomething.com','myother2@esomething.com'];  Mail::send('emails.welcome', [], function($message) use ($emails) {         $message-&gt;to($emails)-&gt;subject('This is test e-mail');     }); var_dump( Mail:: failures()); exit; 

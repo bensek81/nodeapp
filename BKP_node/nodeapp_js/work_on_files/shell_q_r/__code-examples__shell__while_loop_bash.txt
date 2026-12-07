@@ -1,0 +1,7 @@
+__code-examples__shell__while_loop_bash__?
+while true; do 	#code done
+#!/bin/sh INPUT_STRING=hello while [ &quot;$INPUT_STRING&quot; != &quot;bye&quot; ] do   echo &quot;Please type something in (bye to quit)&quot;   read INPUT_STRING   echo &quot;You typed: $INPUT_STRING&quot; done
+#!/bin/sh  a=0  while [ $a -lt 10 ] do    echo $a    a=`expr $a + 1` done
+while CONDITION_STATEMENT; do SOME_CODE; done
+# The syntax is as follows:  while [ condition ] do    command1    command2    command3 done  # command1 to command3 will be executed repeatedly till the 'condition' # is true. # The argument for a while loop can be any boolean expression. # Infinite loop occurs when the conditional never evaluates to false. # Here is the while loop for a one-liner syntax:  while [ condition ]; do commands; done while control-command; do COMMANDS; done  # For example, the following while loop will print 'welcome x times' 5 times # on the screen:    #!/bin/bash x=1 while [ $x -le 5 ] do   echo &quot;Welcome $x times&quot;   x=$(( $x + 1 )) done   # as one-liner: x=1; while [ $x -le 5 ]; do echo &quot;Welcome $x times&quot; $(( x++ )); done    # Here is a sample shell code to calculate factorial using while loop:    #!/bin/bash counter=$1 factorial=1 while [ $counter -gt 0 ] do    factorial=$(( $factorial * $counter ))    counter=$(( $counter - 1 )) done echo $factorial    # To run just type: $ chmod +x script.sh $ ./script.sh 5  
+while true; do 	#code ;done

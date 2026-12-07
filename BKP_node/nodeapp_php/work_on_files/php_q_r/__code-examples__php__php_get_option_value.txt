@@ -1,0 +1,2 @@
+__code-examples__php__php_get_option_value__?
+&lt;?php     if(isset($_POST['submit'])){     if(!empty($_POST['Fruit'])) {         $selected = $_POST['Fruit'];         echo 'You have chosen: ' . $selected;     } else {         echo 'Please select the value.';     }     } ?&gt;

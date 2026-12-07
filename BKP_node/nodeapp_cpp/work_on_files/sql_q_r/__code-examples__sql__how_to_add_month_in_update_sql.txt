@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_add_month_in_update_sql__?
+UPDATE users SET date = DATEADD(MONTH, 1, date) 
+UPDATE users SET date = DATE_ADD(date, INTERVAL 1 month ) 
+UPDATE users SET date = ADD_MONTHS(date, 1) 

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__create_an_element_jquery__?
+var newDiv = $('<div>My new div</div>');  //create Div Element w/ jquery
+$( "#someOtherElement" ).append(newDiv); //append new div somewhere__code-examples__javascript__frameworks__jquery__create_an_element_jquery__?
+<!--You can insert Jquery into HTML with the <script> tag in the <head>-->
+<!--Insert the next line of code into your <head> tags.-->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> <!-- jquery (help with javascript) -->__code-examples__javascript__frameworks__jquery__create_an_element_jquery__?
+$('<div>hello</div>').appendTo('#parent');

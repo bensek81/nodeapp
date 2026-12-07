@@ -1,0 +1,2 @@
+__code-examples__java__can_i_run_script_in_ubuntu_using_java__?
+    String[] cmd = { &quot;sh&quot;, &quot;MyFile.sh&quot;, &quot;\pathOfTheFile&quot;};     Runtime.getRuntime().exec(cmd);

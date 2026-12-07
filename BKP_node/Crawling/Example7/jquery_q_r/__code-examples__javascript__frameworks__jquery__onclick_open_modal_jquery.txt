@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__onclick_open_modal_jquery__?
+$('#myModal').modal('toggle');
+$('#myModal').modal('show');
+$('#myModal').modal('hide');__code-examples__javascript__frameworks__jquery__onclick_open_modal_jquery__?
+$('#myModal').modal('show'); __code-examples__javascript__frameworks__jquery__onclick_open_modal_jquery__?
+$(window).on('shown.bs.modal', function() { 
+    $('#code').modal('show');
+    alert('shown');
+});__code-examples__javascript__frameworks__jquery__onclick_open_modal_jquery__?
+$('#my-modal').modal({
+    show: 'false'
+}); 

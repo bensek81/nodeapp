@@ -1,0 +1,2 @@
+__code-examples__java__java_define_custom_exception__?
+public class CustomException extends Exception {      public CustomException(String errorMessage) {         super(errorMessage);     } }

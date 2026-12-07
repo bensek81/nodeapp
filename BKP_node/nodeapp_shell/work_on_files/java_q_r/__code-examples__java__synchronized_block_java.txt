@@ -1,0 +1,4 @@
+__code-examples__java__synchronized_block_java__?
+synchronized blocks the next thread's call to method   as long as the previous thread's execution is not finished.    Threads can access this method one at a time.    Without synchronized all threads can access this method simultaneously.
+The synchronized keyword is all about different threads reading and writing  to the same variables, objects and resources.
+public class MyCounter {    private int count = 0;    public synchronized void add(int value){       this.count += value;   } } 

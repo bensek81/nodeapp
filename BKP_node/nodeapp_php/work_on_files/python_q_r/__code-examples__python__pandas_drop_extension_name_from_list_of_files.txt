@@ -1,0 +1,2 @@
+__code-examples__python__pandas_drop_extension_name_from_list_of_files__?
+df.names = df.names.str.split('.').str.get(0)

@@ -1,0 +1,5 @@
+__code-examples__sql__MySQL_GROUP_BY__?
+SELECT      c1, c2,..., cn, aggregate_function(ci) FROM     table WHERE     where_conditions GROUP BY c1 , c2,...,cn;
+ SELECT column_name(s)   FROM table_name   WHERE condition   GROUP BY column_name(s)   HAVING condition   ORDER BY column_name(s); 
+SELECT Manufacturer, COUNT(*) AS ModelsCount FROM Products WHERE Price &gt; 30000 GROUP BY Manufacturer ORDER BY ModelsCount DESC 
+-- SELECT SUM(&lt;column_name&gt;) FROM &lt;table_name&gt; WHERE &lt;condition&gt; &lt;group by&gt;; SELECT SUM(amount) FROM invoices; SELECT client_name, SUM(amount) FROM invoices GROUP BY client_name;

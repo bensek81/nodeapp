@@ -1,0 +1,5 @@
+__code-examples__python__check_empty_dataframe__?
+newDF = pd.DataFrame() #creates a new dataframe that's empty newDF = newDF.append(oldDF, ignore_index = True) # ignoring index is optional # try printing some data from newDF print newDF.head() #again optional 
+df.empty == True
+df_empty = pd.DataFrame({'A' : []}) df_empty.empty # True
+# Create Empty DataFrame with column names df = pd.DataFrame(columns=['species','name','age']) df.loc[1] = ['dog','Fido','3']  # Populate Row at index 1 (row 1) df.loc[2] = ['cat','Felix','2'] # Populate Row at index 2 (row 2) print(df)  # Output: #   species   name age # 1     dog   Fido   3 # 2     cat  Felix   2

@@ -1,0 +1,2 @@
+__code-examples__php__wp%2Bget_custom_field_phpto__?
+&lt;div class=&quot;about_photo&quot;&gt; 		&lt;?php 		$value =get_field('about_photo'); 		 echo &quot;&lt;img src='&quot;.$value.&quot;' width='200px' height='200px'&gt;&quot;; 		 ?&gt; &lt;/div&gt;

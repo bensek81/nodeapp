@@ -1,0 +1,4 @@
+__code-examples__java__string_array_to_arraylist_android__?
+String [] strings = new String [] {&quot;1&quot;, &quot;2&quot; }; List&lt;String&gt; stringList = new ArrayList&lt;String&gt;(Arrays.asList(strings)); //new ArrayList is only needed if you absolutely need an ArrayList
+String [] strings = new String [] {&quot;1&quot;, &quot;2&quot; }; List&lt;String&gt; stringList = new ArrayList&lt;String&gt;(Arrays.asList(strings)); //new ArrayList is only needed if you absolutely need an ArrayList 
+new ArrayList( Arrays.asList( new String[]{&quot;abc&quot;, &quot;def&quot;} ) );

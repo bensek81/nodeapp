@@ -1,0 +1,2 @@
+__code-examples__cpp__operator_%2B%2B_overloading_c%2B%2B__?
+class Point { public: 	Point&amp; operator++() { ... }		// prefix 	Point operator++(int) { ... }	// postfix   	friend Point&amp; operator++(Point &amp;p);			// friend prefix   	friend Point operator++(Point &amp;p, int);		// friend postfix   	// in Microsoft Docs written &quot;friend Point&amp; operator++(Point &amp;p, int);&quot; }; 

@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__passing_data_another_screen_react_native_functional_components__?
+Screen 1:
+<Button title="Go Next"
+onPress={() => navigation.navigate('SecondPage', { paramKey: userName })} />
+
+Screen 2:
+const SecondPage = ({route}) => {
+	....
+    ....
+    <Text style={styles.textStyle}>
+    	Values passed from First page: {route.params.paramKey}
+  	</Text>
+  	....
+    ....
+}

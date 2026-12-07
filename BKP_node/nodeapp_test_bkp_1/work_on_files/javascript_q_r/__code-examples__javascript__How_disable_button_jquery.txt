@@ -1,0 +1,4 @@
+__code-examples__javascript__How_disable_button_jquery__?
+$(&quot;#button&quot;).attr(&quot;disabled&quot;, true);
+$( &quot;button&quot; ).prop( &quot;disabled&quot;, true );
+$('.class').prop(&quot;disabled&quot;, true); $('#id').prop(&quot;disabled&quot;, true);  // As function const disable = (id) =&gt; $(`#${id}`).prop(&quot;disabled&quot;, true);

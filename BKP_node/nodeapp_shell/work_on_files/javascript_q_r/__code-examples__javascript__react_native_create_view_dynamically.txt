@@ -1,0 +1,2 @@
+__code-examples__javascript__react_native_create_view_dynamically__?
+//you define a function to generate the view viewGenerator(isTrue){   if(isTrue){     return( //you return the view you want to generate       &lt;View&gt;       	&lt;Text&gt;Generated text&lt;/Text&gt;       &lt;/View&gt;     );   } }  render(){   return(     &lt;View&gt;       //then you use it inside your view like this       {this.viewGenerator(true)}     &lt;/View&gt;   ); }

@@ -1,0 +1,5 @@
+__code-examples__python__python_read_yaml__?
+# read_categories.py file  import yaml  with open(r'E:\data\categories.yaml') as file:     documents = yaml.full_load(file)      for item, doc in documents.items():         print(item, &quot;:&quot;, doc) 
+import yaml  dict_file = [{'sports' : ['soccer', 'football', 'basketball', 'cricket', 'hockey', 'table tennis']}, {'countries' : ['Pakistan', 'USA', 'India', 'China', 'Germany', 'France', 'Spain']}]  with open(r'E:\data\store_file.yaml', 'w') as file:     documents = yaml.dump(dict_file, file) 
+import yaml  # Read YAML file with open(&quot;data.yaml&quot;, 'r') as stream:     data_loaded = yaml.safe_load(stream)
+{'a_key': 'a_value', 'another_key': 'another_value', 'nested_dictionary': {'nested_key': 'nested_value'}}

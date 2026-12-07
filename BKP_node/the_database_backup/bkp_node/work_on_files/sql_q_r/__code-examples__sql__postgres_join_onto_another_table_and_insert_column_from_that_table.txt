@@ -1,0 +1,2 @@
+__code-examples__sql__postgres_join_onto_another_table_and_insert_column_from_that_table__?
+UPDATE student SET name = institute.inst_name FROM institute WHERE student.student_id = institute.inst_id;

@@ -1,0 +1,7 @@
+__code-examples__html__center_align_css__?
+/* this will center all children within the parent element. */ .parent {   display: flex;   justify-content: center; /* horizontal */   align-items: center; /* vertical */ }
+.parent {   display: flex;   justify-content: center;   align-items: center; }
+.parent {   position: relative; } .child {   position: absolute;   top: 50%;   left: 50%;   transform: translate(-50%, -50%); }
+.centre {     display: flex;     flex-direction: column;     align-items: center;     /* it center the item vertically */     justify-content: center;     /* it center the item horizontally */ }
+/* This works wonderfully when you know the size of the thing you are centering. If you don&rsquo;t know, or are  thinking it might change and want to be future proof, try this: */  .centered {    position: fixed;    top: 50%;    left: 50%;    /* bring your own prefixes */    transform: translate(-50%, -50%); }  /* The translate value for transform is based off the size of the element, so that will center nicely. */
+text-align: center;

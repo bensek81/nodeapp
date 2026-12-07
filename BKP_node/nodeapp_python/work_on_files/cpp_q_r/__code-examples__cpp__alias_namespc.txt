@@ -1,0 +1,2 @@
+__code-examples__cpp__alias_namespc__?
+#include &lt;iostream&gt;  using namespace std;  namespace verylargenamespacename{ int x; namespace nestednamespace{ void display(){ cout &lt;&lt; x; } } }  namespace one = verylargenamespacename; namespace nested = one :: nestednamespace; int main() { one ::x = 100; nested :: display(); return 0; }   

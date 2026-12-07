@@ -1,0 +1,2 @@
+__code-examples__php__laravel_random_column_with_limit__?
+Model::select('column')     -&gt;where('column','value')     -&gt;inRandomOrder()     -&gt;limit(2) // here is yours limit     -&gt;get();

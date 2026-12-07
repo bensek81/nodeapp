@@ -1,0 +1,3 @@
+__code-examples__php__laravel%2Fui_v3.0.0_requires_php_%5E7.3_-%3E_your_php_version_%288.0.2%29_does_not_satisfy_that_requirement.__?
+composer install --ignore-platform-reqs
+#It's becouse in your project in composer.json file you have: &quot;require&quot;: {     &quot;php&quot;: &quot;^7.3&quot;,     ..... },  #try this: &quot;require&quot;: {     &quot;php&quot;: &quot;^7.3|^8.0&quot;,     ..... },

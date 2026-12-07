@@ -1,0 +1,2 @@
+__code-examples__javascript__js_paste_event__?
+const target = document.querySelector('div.target');  target.addEventListener('paste', (event) =&gt; {     let paste = (event.clipboardData || window.clipboardData).getData('text');     paste = paste.toUpperCase();       const selection = window.getSelection();     if (!selection.rangeCount) return false;     selection.deleteFromDocument();     selection.getRangeAt(0).insertNode(document.createTextNode(paste));      event.preventDefault(); }); 

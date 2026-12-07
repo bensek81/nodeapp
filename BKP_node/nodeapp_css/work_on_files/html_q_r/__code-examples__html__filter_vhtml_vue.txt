@@ -1,0 +1,2 @@
+__code-examples__html__filter_vhtml_vue__?
+&lt;script src=&quot;https://unpkg.com/vue&quot;&gt;&lt;/script&gt;  &lt;div id=&quot;app&quot;&gt;   &lt;p v-html=&quot;$options.filters.json(message)&quot;&gt;&lt;/p&gt;      &lt;p :inner-html.prop=&quot;message | json&quot;&gt;&lt;/p&gt;      &lt;p v-html=&quot;jsonMethod(message)&quot;&gt;&lt;/p&gt; &lt;/div&gt;

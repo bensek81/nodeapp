@@ -1,0 +1,4 @@
+__code-examples__php__array_count_items__?
+&lt;?php 	$arr = [&quot;one&quot;, &quot;two&quot;, &quot;three&quot;, &quot;four&quot;]; 	echo count($arr);   ?&gt;
+// using count() we can get proper length of the array $names = array(&quot;Ankur&quot;,&quot;Raj&quot;,&quot;Ram&quot;,&quot;Suresh&quot;); // pass array into count() as parameter it will return array length echo count($names);  // output : 4
+//#Source https://bit.ly/2neWfJ2  const countOccurrences = (arr, val) =&gt; arr.reduce((a, v) =&gt; (v === val ? a + 1 : a), 0); console.log(countOccurrences([1, 1, 2, 1, 2, 3], 1)); console.log(countOccurrences([1, 1, 2, 1, 2, 3], 2)); console.log(countOccurrences([1, 1, 2, 1, 2, 3], 3));  

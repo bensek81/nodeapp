@@ -1,0 +1,5 @@
+__code-examples__php__composer_clear_cache__?
+composer clearcache //Then autoload composer composer dump-autoload
+composer clearcache  #You can also use   composer clear-cache  #which is an alias for clearcache.  
+$ composer clearcache 
+Route::get('/clear-cache', function() {     $exitCode = Artisan::call('cache:clear');     // return what you want });

@@ -1,0 +1,4 @@
+__code-examples__shell__npm_install_production__?
+# Set NODE_ENV=production # OR npm install --production
+// Install as a dependency npm install --save packageName // OR npm install --save package1 package2 // OR npm install --save package@version // OR npm i -s packageName  // Install as a dev-dependency npm install --save-dev package@version // OR npm i -D packageName  //Install globally npm install --global packageName //OR npm i -g packageName  // You might need SU access on macos/linux to install globally 
+{   &quot;scripts&quot;: {     &quot;start&quot;: &quot;NODE_ENV=development REACT_SERVER_CONFIGS=_configs/development/ react-server start&quot;,     &quot;start-beta&quot;: &quot;NODE_ENV=beta REACT_SERVER_CONFIGS=_configs/beta/ react-server start&quot;,     &quot;start-prod&quot;: &quot;NODE_ENV=production REACT_SERVER_CONFIGS=_configs/production/ react-server start&quot;   } } 

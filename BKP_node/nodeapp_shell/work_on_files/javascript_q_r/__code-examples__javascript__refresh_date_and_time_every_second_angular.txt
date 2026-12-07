@@ -1,0 +1,2 @@
+__code-examples__javascript__refresh_date_and_time_every_second_angular__?
+setInterval(() =&gt; {            //replaced function() by ()=&gt;   this.myDate = new Date();   console.log(this.myDate);    // just testing if it is working }, 1000);

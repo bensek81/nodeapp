@@ -1,0 +1,3 @@
+__code-examples__javascript__frameworks__react__reactjs_fix_ios_apostrophe_encoding__?
+//replace all ios/iphoneX weirdness ie:’‘”“ em dashes and ellipses
+str = str.replace("”", '"').replace("“", '"').replace("’","'").replace("‘","'").replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[\u2013\u2014]/g, '-').replace(/[\u2026]/g, '...');

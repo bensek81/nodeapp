@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_disable_enter_key_submit__?
+$(document).on('keyup keypress', 'input', function(e) {   if(e.which == 13) {     e.preventDefault();     return false;   } });

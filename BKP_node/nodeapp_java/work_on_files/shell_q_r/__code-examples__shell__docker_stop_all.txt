@@ -1,0 +1,4 @@
+__code-examples__shell__docker_stop_all__?
+docker stop $(docker ps -a -q) docker rm $(docker ps -a -q)
+docker stop $(docker ps -a -q)
+Stop All docker machines : docker-machine stop $(docker-machine ls --format &quot;{{.Name}}&quot;) (edited) Start All docker machines :: docker-machine start $(docker-machine ls --format &quot;{{.Name}}&quot;) (edited) Stop a machines : docker-machine stop &quot;&lt;machine-name&gt;&quot; (edited) Start a machines :: docker-machine start &quot;&lt;machine-name&gt;&quot; (edited)

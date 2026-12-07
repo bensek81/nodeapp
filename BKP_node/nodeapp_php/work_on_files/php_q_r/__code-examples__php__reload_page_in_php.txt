@@ -1,0 +1,3 @@
+__code-examples__php__reload_page_in_php__?
+//Refreshes your current page header(&quot;Refresh:0&quot;); header(&quot;Refresh:2&quot;); // Refreshes after 2 seconds  //If you need to redirect it to another page header(&quot;Refresh:0; url=page2.php&quot;);
+header(&quot;Refresh:0&quot;);

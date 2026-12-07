@@ -1,0 +1,5 @@
+__code-examples__cpp__remove_duplicates_from_vector_c%2B%2B__?
+sort( vec.begin(), vec.end() ); vec.erase( unique( vec.begin(), vec.end() ), vec.end() );
+sort( vec.begin(), vec.end() ); vec.erase( unique( vec.begin(), vec.end() ), vec.end() ); 
+sort( res.begin(), res.end() ); res.erase( unique( res.begin(), res.end() ), res.end() );  SYNTAX:  ForwardIterator unique (ForwardIterator first, ForwardIterator last);  first: Forward iterator to the first element in the container. last: forward iterator to the last element in the container.
+std::vector&lt;std::string&gt; name;  .... if (std::find(name.begin(), name.end(), someName) == name.end()) {   // someName not in name, add it   name.push_back(someName); } 

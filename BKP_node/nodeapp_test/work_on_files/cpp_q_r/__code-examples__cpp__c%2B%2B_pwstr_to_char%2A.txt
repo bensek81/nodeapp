@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_pwstr_to_char%2A__?
+PWSTR myPwstr;  std::wstring_convert&lt;std::codecvt_utf8&lt;wchar_t&gt;, wchar_t&gt; convert; std::string stringified = convert.to_bytes(myPwstr);  const char* result = stringified.cstr();

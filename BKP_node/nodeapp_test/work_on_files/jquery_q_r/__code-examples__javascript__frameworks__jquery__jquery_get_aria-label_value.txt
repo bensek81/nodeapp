@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_aria-label_value__?
+$(".togSubList").each(function () {
+        var bob = $(this).find(".parent_link").text();
+
+        $(this).find(".sub-expand_collapse[aria-expanded='false']").attr("aria-label","expand " + bob);
+         $(this).find(".sub-expand_collapse[aria-expanded='true']").attr("aria-label","close " + bob);
+            
+
+    });

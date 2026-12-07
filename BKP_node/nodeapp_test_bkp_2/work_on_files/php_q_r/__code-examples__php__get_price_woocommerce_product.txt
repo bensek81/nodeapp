@@ -1,0 +1,4 @@
+__code-examples__php__get_price_woocommerce_product__?
+$product = wc_get_product( $post_id );  $product-&gt;get_regular_price(); $product-&gt;get_sale_price(); $product-&gt;get_price(); 
+$product = wc_get_product( $post_id );  $product-&gt;get_regular_price(); $product-&gt;get_sale_price(); $product-&gt;get_price();
+function so_30165014_price_shortcode_callback( $atts ) {     $atts = shortcode_atts( array(         'id' =&gt; null,     ), $atts, 'bartag' );      $html = '';      if( intval( $atts['id'] ) &gt; 0 &amp;&amp; function_exists( 'wc_get_product' ) ){          $_product = wc_get_product( $atts['id'] );          $html = &quot;price = &quot; . $_product-&gt;get_price();     }     return $html; } add_shortcode( 'woocommerce_price', 'so_30165014_price_shortcode_callback' );

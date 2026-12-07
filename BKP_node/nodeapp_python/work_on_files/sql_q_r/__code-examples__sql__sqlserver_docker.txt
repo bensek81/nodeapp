@@ -1,0 +1,3 @@
+__code-examples__sql__sqlserver_docker__?
+# Run container docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=yourStrong(!)Password' -p 1433:1433 -d mcr.microsoft.com/mssql/server:2017-latest  # Connect to container docker exec -it [id] /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P &quot;&lt;YourStrong@Passw0rd&gt;&quot; 
+docker run -e &quot;ACCEPT_EULA=Y&quot; -e &quot;SA_PASSWORD=yourStrong(!)Password&quot; -p 1433:1433 -d mcr.microsoft.com/mssql/server:2017-latest

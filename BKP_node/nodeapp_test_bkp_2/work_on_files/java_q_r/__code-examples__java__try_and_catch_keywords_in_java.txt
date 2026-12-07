@@ -1,0 +1,3 @@
+__code-examples__java__try_and_catch_keywords_in_java__?
+try {   // Code that may have error } catch(ErrorName e){   // Another code }
+try block: code that is protected for any exceptions. and it is mandatory  (only try) catch block: if any exception happens during runtime in the try block,  the catch block will catch that exception. if any exception happens during runtime in the try block,  control will be given to catch block. An optional finally block gives us a chance to run the code which  we want to execute EVERYTIME a try-catch block is completed  &ndash; either with errors or without any error.

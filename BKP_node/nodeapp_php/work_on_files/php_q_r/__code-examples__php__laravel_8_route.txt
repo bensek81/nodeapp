@@ -1,0 +1,7 @@
+__code-examples__php__laravel_8_route__?
+Route::prefix('admin')-&gt;group(function () {     Route::get('/users', function () {         // Matches The &quot;/admin/users&quot; URL     }); });
+use App\Http\Controllers\PagesController;  // Create route for About Page Route::get('about-us', [PagesController::class, 'aboutPage'])-&gt;name('pages.about');
+Route::get(     '/user/profile',     [UserProfileController::class, 'show'] )-&gt;name('profile');
+ Route::group(['namespace' =&gt; 'App\Http\Controllers', 'prefix' =&gt; 'admin',  'as' =&gt; 'admin.', 'middleware' =&gt; ['auth:sanctum', 'verified']], function() {     Route::get('/dashboard', ['DashboardController', 'index']); });
+Route::get('user/{id}/profile', function ($id) {     // })-&gt;name('profile');  $url = route('profile', ['id' =&gt; 1, 'photos' =&gt; 'yes']);  // /user/1/profile?photos=yes
+Route::get('/novanoticia', 'HomeController@getNovaNoticia')-&gt;name('route_name'); Route::get('/novanoticia', ['as' =&gt; 'route_name', 'uses' =&gt; 'HomeController@getNovaNoticia']); 

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_add_unique_key_constraint_in_mysql__?
+-- Add a Unique constraint and deifine the constraint name ALTER TABLE TABLENAME ADD	CONSTRAINT UQ_tblPerson_Email UNIQUE(COLUMN_NAME)

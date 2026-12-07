@@ -1,0 +1,7 @@
+__code-examples__python__python_reverse_string__?
+'String'[::-1] #-&gt; 'gnirtS'
+'hello world'[::-1] 'dlrow olleh'
+# in order to make a string reversed in python  # you have to use the slicing as following  string = &quot;racecar&quot; print(string[::-1]) 
+str=&quot;Python&quot; # initial string stringlength=len(str) # calculate length of the list slicedString=str[stringlength::-1] # slicing  print (slicedString) # print the reversed string
+reversed_string = input_string[::-1]
+&gt;&gt;&gt; 'a string'[::-1] 'gnirts a'

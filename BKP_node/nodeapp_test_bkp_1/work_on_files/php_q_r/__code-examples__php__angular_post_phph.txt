@@ -1,0 +1,2 @@
+__code-examples__php__angular_post_phph__?
+$postdata = file_get_contents(&quot;php://input&quot;); $request = json_decode($postdata); $email = $request-&gt;email; $pass = $request-&gt;password; 

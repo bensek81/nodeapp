@@ -1,0 +1,4 @@
+__code-examples__python__pandas_dataframe_get_number_of_columns__?
+import pandas as pd df = pd.DataFrame({&quot;pear&quot;: [1,2,3], &quot;apple&quot;: [2,3,4], &quot;orange&quot;: [3,4,5]})  len(df.columns) 3
+# PANDAS: get column number from colomn name dataframe.columns.get_loc(&quot;&lt;col_name&gt;&quot;) 
+df.columns

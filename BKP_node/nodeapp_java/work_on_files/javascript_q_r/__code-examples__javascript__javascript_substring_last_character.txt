@@ -1,0 +1,5 @@
+__code-examples__javascript__javascript_substring_last_character__?
+var hello = &quot;Hello World&quot;;  var lastCharOfHello=hello.slice(-1);//d
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+const id = &quot;ctl03_Tabs1&quot;; console.log(id.slice(id.length - 5)); //Outputs: Tabs1 console.log(id.slice(id.length - 1)); //Outputs: 1
+'abc'.slice(-1); // c

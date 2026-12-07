@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_second_max__?
+Both options you find max as a subset and then exclude from main select sql&gt; SELECT MAX( col ) FROM table  	WHERE col &lt; ( SELECT MAX( col ) FROM table); sql&gt; SELECT MAX(col) FROM table  WHERE col NOT IN (SELECT MAX(col) FROM table);

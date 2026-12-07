@@ -1,0 +1,2 @@
+__code-examples__python__python_requests_force_ipv4__?
+import socket import requests.packages.urllib3.util.connection as urllib3_cn &nbsp; def allowed_gai_family(): &nbsp;&nbsp;&nbsp;&nbsp;family = socket.AF_INET&nbsp;&nbsp;&nbsp; # force IPv4 &nbsp;&nbsp;&nbsp;&nbsp;return family &nbsp; urllib3_cn.allowed_gai_family = allowed_gai_family

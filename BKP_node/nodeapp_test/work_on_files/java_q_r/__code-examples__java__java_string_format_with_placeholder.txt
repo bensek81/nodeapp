@@ -1,0 +1,2 @@
+__code-examples__java__java_string_format_with_placeholder__?
+String s = &quot;hello %s!&quot;; s = String.format(s, &quot;world&quot;); assertEquals(s, &quot;hello world!&quot;); // should be true

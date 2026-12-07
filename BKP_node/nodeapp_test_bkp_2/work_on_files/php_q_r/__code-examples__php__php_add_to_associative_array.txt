@@ -1,0 +1,6 @@
+__code-examples__php__php_add_to_associative_array__?
+// for php 5.4+ $data += [$key =&gt; $value];  // for php 5.4- $data += array($key =&gt; $value);
+&lt;?php  /*  There are 3 Types of array in php   1. Indexed arrays - Arrays with a numeric index 2. Associative arrays - Arrays with named keys 3. Multidimensional arrays - Arrays containing one or more arrays  This is the second one - Associative arrays */  $age = array(&quot;Samy&quot;=&gt;&quot;35&quot;, &quot;Naveen&quot;=&gt;&quot;37&quot;, &quot;Amit&quot;=&gt;&quot;43&quot;); echo &quot;Mr.Samy is &quot; . $age['Samy'] . &quot; years old.&quot;;  ?&gt;
+ $a1=['aa'=&gt;'123' , 'bb'=&gt;'454'];  $a1 = array_merge( $a1 , ['a'=&gt;1,'b'=&gt;2] ) ; 
+$a = array('foo' =&gt; 'bar'); // when you create $a['Title'] = 'blah'; // later 
+$data[$category][] = $item;

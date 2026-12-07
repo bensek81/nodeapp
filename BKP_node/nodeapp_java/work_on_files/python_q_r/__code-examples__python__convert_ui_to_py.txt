@@ -1,0 +1,7 @@
+__code-examples__python__convert_ui_to_py__?
+pyuic5 -x {your ui file.ui} -o {output py file.py}
+pyuic5 -x -o pyfilename.py design.ui
+ python -m PyQt5.uic.pyuic youruifile -o yourpyfile -x
+pyuic5 -x {your ui file} -o {output file}
+# To convert .ui file into .py file using pyside2 &gt;&gt; pyside2-uic main.ui -o main.py
+#The shortest? pyuic5 -xo pyfilename.py design.ui

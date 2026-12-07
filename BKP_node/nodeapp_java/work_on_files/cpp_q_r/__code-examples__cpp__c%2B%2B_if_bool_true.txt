@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_if_bool_true__?
+Consider : // where early is bool // where late is bool  if (!late &amp;&amp; early) { 	//RESULT   	return 0; }  is the same as:  if (late == false &amp;&amp; early == true) { 	//RESULT   	return 0; }

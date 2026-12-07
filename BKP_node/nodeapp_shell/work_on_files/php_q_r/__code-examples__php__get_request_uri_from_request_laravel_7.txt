@@ -1,0 +1,4 @@
+__code-examples__php__get_request_uri_from_request_laravel_7__?
+Try to use the following: \Request::getRequestUri()
+$request-&gt;input('name'); $request-&gt;input('user.name'); // fetch from user object
+$request-&gt;fullUrl() 

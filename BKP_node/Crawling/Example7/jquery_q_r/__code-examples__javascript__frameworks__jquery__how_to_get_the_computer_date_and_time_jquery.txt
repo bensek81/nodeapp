@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__how_to_get_the_computer_date_and_time_jquery__?
+var now = new Date(Date.now());
+var formatted = now.getHours() + ":" + now.getMinutes() + ":" + now.getSeconds();
+// 20:10:58__code-examples__javascript__frameworks__jquery__how_to_get_the_computer_date_and_time_jquery__?
+var dt = new Date();
+var time = dt.getHours() + ":" + dt.getMinutes() + ":" + dt.getSeconds();
+document.write(time);__code-examples__javascript__frameworks__jquery__how_to_get_the_computer_date_and_time_jquery__?
+new Date($.now());__code-examples__javascript__frameworks__jquery__how_to_get_the_computer_date_and_time_jquery__?
+new Date(Date.now())   // Mon Jan 19 2015 20:02:55 GMT-0500 (Eastern Standard Time)
+new Date($.now());     // Mon Jan 19 2015 20:02:55 GMT-0500 (Eastern Standard Time)

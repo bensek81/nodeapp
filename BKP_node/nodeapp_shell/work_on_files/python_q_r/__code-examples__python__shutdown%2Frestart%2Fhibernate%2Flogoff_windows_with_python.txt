@@ -1,0 +1,2 @@
+__code-examples__python__shutdown%2Frestart%2Fhibernate%2Flogoff_windows_with_python__?
+# This is for a windows operating system # We will use the os library import os  # os.system is basically running a cmd command  os.system(&quot;shutdown /s&quot;) #shutdown os.system(&quot;shutdown /r&quot;) #restart os.system(&quot;shutdown /l&quot;) #logoff os.system(&quot;shutdown /h&quot;) #hibernate  #for a full list of commands, go into Command Prompt and type &quot;shutdown&quot;

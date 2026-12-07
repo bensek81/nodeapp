@@ -1,0 +1,6 @@
+__code-examples__php__php_get_current_year__?
+// get current year using php &lt;?php echo date(&quot;Y&quot;); ?&gt;
+$currentYear=date(&quot;Y&quot;);//2019
+$year = date(&quot;y&quot;,strtotime($mydate));
+// current year &lt;?php echo date(&quot;Y&quot;); ?&gt; // current month &lt;?php echo date(&quot;m&quot;); ?&gt; // current day &lt;?php echo date(&quot;d&quot;); ?&gt;
+Get the current year using PHP:    &lt;?php  	echo date(&quot;Y&quot;);  ?&gt;

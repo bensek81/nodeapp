@@ -1,0 +1,2 @@
+__code-examples__java__how_to_iterate_hashset_in_java_8__?
+Set&lt;String&gt; set = new HashSet&lt;String&gt;(); for (String s : set) {     System.out.println(s); }  //Java 8: set.forEach(System.out::println);

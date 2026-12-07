@@ -1,0 +1,2 @@
+__code-examples__sql__sql_trying_to_delete_database_in_use__?
+ alter database [MyDatbase] set single_user with rollback immediate   drop database [MyDatabase]

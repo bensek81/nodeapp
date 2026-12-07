@@ -1,0 +1,2 @@
+__code-examples__sql__t-sql_find_object_by_name__?
+-- SEARCHING FOR A SPECIFIC OBJECT CROSS DATABASE SELECT 	* FROM 	Sys.Objects WHERE 1=1 	AND name = '%HERE_THE_NAME_OF_OBJECT%'

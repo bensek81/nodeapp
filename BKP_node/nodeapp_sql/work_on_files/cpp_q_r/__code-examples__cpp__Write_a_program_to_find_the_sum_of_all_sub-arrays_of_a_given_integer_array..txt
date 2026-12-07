@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_program_to_find_the_sum_of_all_sub-arrays_of_a_given_integer_array.__?
+long int SubArraySum( int arr[] , int n )  {      long int result = 0;         // computing sum of subarray using formula      for (int i=0; i&lt;n; i++)          result += (arr[i] * (i+1) * (n-i));         // return all subarray sum      return result ;  } 

@@ -1,0 +1,2 @@
+__code-examples__sql__create_duplicate_table_postgres__?
+create table dupe_users as (select * from users);  -- The `with no data` here means structure only, no actual rows create table dupe_users as (select * from users) with no data;

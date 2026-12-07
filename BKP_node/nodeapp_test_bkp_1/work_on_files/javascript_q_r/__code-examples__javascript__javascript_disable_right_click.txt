@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_disable_right_click__?
+document.addEventListener('contextmenu', event =&gt; event.preventDefault());
+//Disable mouse right click $(&quot;body&quot;).on(&quot;contextmenu&quot;, function(e) {   return false; });
+// for disabling right click use this as it is  document.addEventListener('contextmenu', event =&gt; event.preventDefault()); event.preventDefault()
+document.oncontextmenu = document.body.oncontextmenu = function() {return false;} 
+document.addEventListener('contextmenu', event =&gt; event.preventDefault());  // &dArr; Test it (fiddle) &dArr;
+document.addEventListener('contextmenu', event =&gt; event.preventDefault()); 

@@ -1,0 +1,5 @@
+__code-examples__shell__lsof_port__?
+sudo lsof -i:&lt;port_number&gt;
+$ lsof -i :port # ex. lsof -i :3000
+sudo ss -lptn 'sport = :80'
+lsof -i tcp:53 #Check what is listening on port 53 lsof -t -i tcp:53 #Return the process PID listening on port 53

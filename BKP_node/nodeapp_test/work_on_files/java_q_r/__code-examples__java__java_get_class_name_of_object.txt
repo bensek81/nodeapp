@@ -1,0 +1,5 @@
+__code-examples__java__java_get_class_name_of_object__?
+a.getClass().getName();
+String className = n.getClass().getName(); String name = className.substring(className.lastIndexOf('$')+1,className.length()-4); System.out.println(name);  
+//Just the name of the class myObject.getClass().getSimpleName();  //The name of the class with the package name myObject.getClass().getName();
+myObject.getClass().getName()

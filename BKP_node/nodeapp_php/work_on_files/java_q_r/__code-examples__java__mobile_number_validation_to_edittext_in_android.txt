@@ -1,0 +1,2 @@
+__code-examples__java__mobile_number_validation_to_edittext_in_android__?
+public boolean isValidPhone(CharSequence phone) { if (TextUtils.isEmpty(phone)) { return false; } else { return android.util.Patterns.PHONE.matcher(phone).matches(); } } 

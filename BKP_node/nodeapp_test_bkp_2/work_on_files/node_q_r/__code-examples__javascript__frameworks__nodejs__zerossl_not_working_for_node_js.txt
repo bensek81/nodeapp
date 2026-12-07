@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__zerossl_not_working_for_node_js__?
+// Make sure to include the certificate bundle as well
+const options = {
+  key: fs.readFileSync("/dir/key.key"),
+  cert: fs.readFileSync("/dir/crt.crt"),
+  ca: fs.readFileSync("/dir/ca.ca"),
+};

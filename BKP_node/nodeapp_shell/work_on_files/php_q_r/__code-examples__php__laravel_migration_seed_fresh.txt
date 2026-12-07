@@ -1,0 +1,4 @@
+__code-examples__php__laravel_migration_seed_fresh__?
+php artisan make:model MODEL_PATH\MODEL_NAME -mcrs or php artisan make:model MODEL_PATH\MODEL_NAME -a    -a, --all Generate a migration, factory, and resource controller for the model  -m, --migration Create a new migration file for the model. -c, --controller Create a new controller for the model. -r, --resource Indicates if the generated controller should be a resource controller -s, --seeder Create a new seeder file for the model.
+php artisan migrate:fresh --seed
+php artisan make:model MODEL_PATH\MODEL_NAME -ms    -m, --migration Create a new migration file for the model. -s, --seeder Create a new seeder file for the model.

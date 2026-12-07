@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__ng2_validations_angular_using_reactiveforms__?
+<form [formGroup]="form">
+  <input type="password" formControlName="password"/>
+  <p *ngIf="form.controls.password.errors?.required">required error</p>
+  <input type="password" formControlName="certainPassword"/>
+  <p *ngIf="form.controls.certainPassword.errors?.equalTo">equalTo error</p>
+</form>

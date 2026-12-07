@@ -1,0 +1,6 @@
+__code-examples__javascript__vertically_center_text_react_native__?
+  headline: {     textAlign: 'center', // &lt;-- the magic     fontWeight: 'bold',     fontSize: 18,     marginTop: 0,     width: 200,     backgroundColor: 'yellow',   }
+import React, { Component } from 'react'; import { Platform, StyleSheet, View, Text, } from 'react-native';  export default class App extends Component {    render() {      return (       &lt;View style={styles.container}&gt;         &lt;Text style={styles.headerText}&gt;Welcome to skptricks.com&lt;/Text&gt;       &lt;/View&gt;     );   } }   const styles = StyleSheet.create({   container: {     flex: 1,     justifyContent: 'center',     alignItems: 'center'   },   headerText: {     fontSize: 20,     textAlign: &quot;center&quot;,     margin: 10,     fontWeight: &quot;bold&quot;   },    });
+&lt;View style={{flex: 1,textAlign: 'center',alignItems: 'center', textAlignVertical: 'center' }}&gt; 
+style={{textAlignVertical: 'top'}} 
+&lt;View style={{justifyContent: 'center'}}&gt;    &lt;Text&gt;Vertically Centered Text&lt;/Text&gt; &lt;/View&gt; 

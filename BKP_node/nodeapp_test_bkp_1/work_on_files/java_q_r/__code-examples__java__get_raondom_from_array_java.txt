@@ -1,0 +1,3 @@
+__code-examples__java__get_raondom_from_array_java__?
+import java.util.Random;  public class RandomStringFromArray {       	public static void main(String[] args)         {               	String[] arr={&quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;};       	Random r=new Random();               	int randomNumber=r.nextInt(arr.length);       	System.out.println(arr[randomNumber]);     } }
+public static int getRandom(int[] array) {     int rnd = new Random().nextInt(array.length);     return array[rnd]; }

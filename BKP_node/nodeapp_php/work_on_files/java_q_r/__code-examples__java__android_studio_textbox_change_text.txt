@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_textbox_change_text__?
+XML: &lt;TextView         android:id=&quot;@+id/helloTxt&quot;         android:layout_width=&quot;wrap_content&quot;         android:layout_height=&quot;wrap_content&quot;/&gt;          Java: TextView msg = findViewById(R.id.helloTxt); msg.setText(&quot;Hello&quot;);

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_stop_delay__?
+function example(){ 	console.log(&quot;this is an example&quot;);  }  let functionID = setTimeout(example, 100); //the delay time is set to 100ms clearTimeout(functionID); //cancel the setTimeout()

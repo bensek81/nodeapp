@@ -1,0 +1,2 @@
+__code-examples__javascript__in_react_js_how_to_access_history_in_component__?
+import { useHistory } from &quot;react-router-dom&quot;;  function HomeButton() {   let history = useHistory();    function handleClick() {     history.push(&quot;/home&quot;);   }    return (     &lt;Button type=&quot;button&quot; onClick={handleClick}&gt;       Go home     &lt;/Button&gt;   ); }

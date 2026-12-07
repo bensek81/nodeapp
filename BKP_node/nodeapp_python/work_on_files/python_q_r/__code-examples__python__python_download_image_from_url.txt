@@ -1,0 +1,6 @@
+__code-examples__python__python_download_image_from_url__?
+import urllib.request  image_url = 'https://bit.ly/2XuVzB4' #the image on the web save_name = 'my_image.jpg' #local name to be saved urllib.request.urlretrieve(image_url, save_name)
+import urllib.request imgURL = &quot;http://site.meishij.net/r/58/25/3568808/a3568808_142682562777944.jpg&quot;  urllib.request.urlretrieve(imgURL, &quot;D:/abc/image/local-filename.jpg&quot;) 
+import urllib.request urllib.request.urlretrieve(url, filename)
+import urllib.request  #python 3 urllib.request.urlretrieve(url, filename)
+response = requests.get(&quot;https://i.imgur.com/ExdKOOz.png&quot;)

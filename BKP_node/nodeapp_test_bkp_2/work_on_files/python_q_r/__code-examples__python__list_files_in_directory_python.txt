@@ -1,0 +1,7 @@
+__code-examples__python__list_files_in_directory_python__?
+import os  files = os.listdir('.') print(files) for file in files:   # do something   
+import os  my_list = os.listdir('My_directory')
+from shutil import copyfile copyfile(src, dst)
+import os print(os.listdir('/path/to/folder/to/list'))
+from os import listdir from os.path import isfile, join onlyfiles = [f for f in listdir(mypath) if isfile(join(mypath, f))]
+import os def fn():       # 1.Get file names from directory     file_list=os.listdir(r&quot;C:\Users&quot;)     print (file_list)   #2.To rename files fn()

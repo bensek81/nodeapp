@@ -1,0 +1,3 @@
+__code-examples__java__start_fragment_from_activity__?
+FragmentManager manager = getFragmentManager(); FragmentTransaction transaction = manager.beginTransaction(); transaction.add(R.id.container,YOUR_FRAGMENT_NAME,YOUR_FRAGMENT_STRING_TAG); transaction.addToBackStack(null); transaction.commit(); 
+// put the following code in onClickListner // public void onClickListner(View view){ Navigation.findNavController(view).navigate(R.id.action_fromFragment_toFragment); // action_fromFragment_toFragment is the id of transformatino, look in fragment map. // }

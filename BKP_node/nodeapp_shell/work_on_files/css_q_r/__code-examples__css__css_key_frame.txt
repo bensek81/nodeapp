@@ -1,0 +1,4 @@
+__code-examples__css__css_key_frame__?
+div {   width: 100px;   height: 100px;   background: red;   position: relative;   animation: mymove 5s infinite; }  @keyframes mymove {   0% {top: 0px;}   50% {top: 50px;}   75% {top: 40px;}   100%{top: 0px;} }
+@keyframes mymove {   from {top: 0px;}   to {top: 200px;} }
+@keyframes mymove {   0% {top: 0px;}   50% {top: 50px;}   75% {top: 40px;}   100%{top: 0px;} }

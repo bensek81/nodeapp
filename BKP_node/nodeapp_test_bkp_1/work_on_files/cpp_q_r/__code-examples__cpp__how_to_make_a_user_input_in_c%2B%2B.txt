@@ -1,0 +1,3 @@
+__code-examples__cpp__how_to_make_a_user_input_in_c%2B%2B__?
+#include &lt;iostream&gt; int main(){   std::string firstname; //variable created as a string   std::cout &lt;&lt; &quot;What's your first name\n&quot;;   std::cin &gt;&gt; firstname;//asking for the users' first name   std:: cout &lt;&lt; &quot;Hello &quot; &lt;&lt; firstname } //Works for anyone, don't need any packages, just type this is in and run it.
+#include &lt;iostream&gt; using namespace std;  int main() {   int x, y;   int sum;   cout &lt;&lt; &quot;Type a number: &quot;;   cin &gt;&gt; x;   cout &lt;&lt; &quot;Type another number: &quot;;   cin &gt;&gt; y;   sum = x + y;   cout &lt;&lt; &quot;Sum is: &quot; &lt;&lt; sum;   return 0; } 

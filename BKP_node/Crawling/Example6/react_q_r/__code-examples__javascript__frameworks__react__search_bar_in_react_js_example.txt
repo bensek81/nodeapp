@@ -1,0 +1,70 @@
+__code-examples__javascript__frameworks__react__search_bar_in_react_js_example__?
+// App.js
+
+import React, { useState, Fragment } from "react";
+import List from "./List";
+
+const App = () => {
+  const [userInput, setUserInput] = useState("");
+  const [list, setList] = useState([
+    "walk the dog",
+    "buy the milk",
+    "learn some code"
+  ]);
+
+  // userinput is controlled by the App component
+  const handleChange = e => {
+    setUserInput(e.target.value);
+  };
+
+  const addItem = e => {
+    if (userInput !== "") {
+      setList([...list, userInput]);
+      setUserInput("");
+    }
+  };
+
+  const removeItem = item => {
+    const updatedList = list.filter(listItem => listItem !== item);
+    setList(updatedList);
+  };
+
+  return (
+    <Fragment>
+      <List list={list} removeItem={removeItem} />
+      <hr />
+      <form>
+        <input
+          placeholder="Something that needs to be done..."
+          value={userInput}
+          onChange={handleChange}
+        />
+        <button type="button" onClick={addItem}>
+          {'Add Item'}
+        </button>
+      </form>
+    </Fragment>
+  );
+}
+
+export default App;
+__code-examples__javascript__frameworks__react__search_bar_in_react_js_example__?
+import * as React from 'react';
+import { Searchbar } from 'react-native-paper';
+
+export default class MyComponent extends React.Component {
+  state = {
+    firstQuery: '',
+  };
+
+  render() {
+    const { firstQuery } = this.state;
+    return (
+      <Searchbar
+        placeholder="Search"
+        onChangeText={query => { this.setState({ firstQuery: query }); }}
+        value={firstQuery}
+      />
+    );
+  }
+}

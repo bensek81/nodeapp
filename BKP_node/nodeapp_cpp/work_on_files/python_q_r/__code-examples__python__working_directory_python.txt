@@ -1,0 +1,7 @@
+__code-examples__python__working_directory_python__?
+import os  path = os.getcwd()  print(path) # /Users/mbp/Documents/my-project/python-snippets/notebook  print(type(path)) # &lt;class 'str'&gt; 
+import os cwd = os.getcwd()
+import os  dir_path = os.path.dirname(os.path.realpath(__file__))
+import os os.getcwd() 
+# print current working directory in python import os cwd = os.getcwd() print(cwd)
+import os cwd = os.getcwd()  my_file='image.png' file_path = os.path.join(cwd, my_file) file_path

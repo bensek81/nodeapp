@@ -1,0 +1,7 @@
+__code-examples__html__how_to_make_button_link_to_other_page__?
+//To make button work like a tag do this: &lt;button type=&quot;button&quot; onclick=&quot;window.location.href='index.html'&quot;&gt;Go Back&lt;/button&gt;
+&lt;form action=&quot;https://google.com&quot;&gt;     &lt;input type=&quot;submit&quot; value=&quot;Go to Google&quot; /&gt; &lt;/form&gt; 
+&lt;input type=&quot;button&quot; onclick=&quot;location.href='https://google.com';&quot; value=&quot;Go to Google&quot; /&gt; 
+&lt;a href=&quot;https://google.com&quot; class=&quot;button&quot;&gt;Go to Google&lt;/a&gt; 
+&lt;button onclick=&quot;window.location.href='/page2'&quot;&gt;Continue&lt;/button&gt; 
+a.button {     -webkit-appearance: button;     -moz-appearance: button;     appearance: button;      text-decoration: none;     color: initial; } 

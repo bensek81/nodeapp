@@ -1,0 +1,6 @@
+__code-examples__php__php_forward_to_url__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+&lt;?php /* 	This will redirect  to facebook.com */ $url = &quot;https://facebook.com.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;
+header(&quot;Location: http://example.com/myOtherPage.php&quot;); die();
+//Write this in the Controller when working on Laravel.  header('Location:&nbsp;http://www.example.com/'); exit; 
+header(&quot;Location: http://example.com/redirect_page.php&quot;); die(); //Force the script to quit, or you would raise an error...

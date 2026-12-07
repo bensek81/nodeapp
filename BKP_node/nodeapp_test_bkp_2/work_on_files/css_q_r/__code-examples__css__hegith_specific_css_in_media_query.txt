@@ -1,0 +1,3 @@
+__code-examples__css__hegith_specific_css_in_media_query__?
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+/* Exact height */ @media (height: 360px) {   div {     color: red;   } }  /* Minimum height */ @media (min-height: 25rem) {   div {     background: yellow;   } }  /* Maximum height */ @media (max-height: 40rem) {   div {     border: 2px solid blue;   } } 

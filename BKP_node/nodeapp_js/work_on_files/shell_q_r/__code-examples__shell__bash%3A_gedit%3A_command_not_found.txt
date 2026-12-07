@@ -1,0 +1,2 @@
+__code-examples__shell__bash%3A_gedit%3A_command_not_found__?
+First, try this: sudo apt-get install gedit  or You can try this  sudo apt-get purge gedit gedit-common sudo apt-get clean  After this try reinstalling with  sudo apt-get install gedit 

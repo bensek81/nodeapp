@@ -1,0 +1,2 @@
+__code-examples__javascript__integer_or_double_javascript__?
+function isInt(n){     return Number(n) === n &amp;&amp; n % 1 === 0; }  function isFloat(n){     return Number(n) === n &amp;&amp; n % 1 !== 0; } 

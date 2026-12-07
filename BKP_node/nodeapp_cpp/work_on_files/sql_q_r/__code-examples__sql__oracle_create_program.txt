@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_create_program__?
+BEGIN   -- PL/SQL Block.   DBMS_SCHEDULER.create_program (     program_name   =&gt; 'test_plsql_block_prog',     program_type   =&gt; 'PLSQL_BLOCK',     program_action =&gt; 'BEGIN my_job_proc(''CREATE_PROGRAM (BLOCK)''); END;',     enabled        =&gt; TRUE,     comments       =&gt; 'CREATE_PROGRAM test using a PL/SQL block.'); END;

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__create_path_if_not_exist_node_js__?
+var fs = require('fs');
+var dir = './tmp';
+
+if (!fs.existsSync(dir)){
+    fs.mkdirSync(dir);
+}

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_override_save_method_in_django__?
+def save(self, *args, **kwargs): 	if not self.id: 	# Object is a new instance  	return super(Model, self).save(*args, **kwargs)

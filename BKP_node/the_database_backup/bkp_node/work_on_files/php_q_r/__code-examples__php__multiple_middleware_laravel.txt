@@ -1,0 +1,5 @@
+__code-examples__php__multiple_middleware_laravel__?
+Route::group(['middleware' =&gt; ['auth', 'web']], function() {   // uses 'auth' middleware plus all middleware from $middlewareGroups['web']   Route::resource('blog','BlogController'); //Make a CRUD controller });
+Route::get('/', function () { // })-&gt;middleware('first', 'second'); 
+Route::group(['middleware' =&gt; 'auth:admin,web'], function () {    Route::resource('blog','BlogController'); //Make a CRUD controller });
+Route::group(['middleware' =&gt; ['auth', 'web']], function() {   // uses 'auth' middleware plus all middleware from $middlewareGroups['web']   Route::resource('blog','BlogController'); //Make a CRUD controller }); 

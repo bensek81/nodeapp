@@ -1,0 +1,2 @@
+__code-examples__cpp__sort_a_vector_of_strings_according_to_their_length_c%2B%2B__?
+std::vector&lt;std::string&gt; v; std::sort(v.begin(), v.end(), []     (const std::string&amp; first, const std::string&amp; second){         return first.size() &lt; second.size();     });

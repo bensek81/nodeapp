@@ -1,0 +1,11 @@
+3639
+
+Tue Oct 12 2021 10:59:45 GMT+0100 (GMT+01:00)
+
+ set default today mysql
+
+ALTER TABLE
+  table
+ADD
+  column DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP;
+

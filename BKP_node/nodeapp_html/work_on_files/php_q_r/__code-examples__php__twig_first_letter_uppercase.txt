@@ -1,0 +1,4 @@
+__code-examples__php__twig_first_letter_uppercase__?
+use Illuminate\Support\Str;  ...  $string = Str::ucfirst('foo bar');
+{{ post.author.name | capitalize }}
+{{ 'welcome'|upper }}  {# outputs 'WELCOME' #}

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__e.preventdefault_is_not_a_function_react__?
+You need to pass the event object to handleDelete function when you make use of Arrow function as done in your implementation.
+
+You can think of an arrow function like a function that calls another function to which you need to pass the arguments. Event object is a parameter to the arrow function and you i

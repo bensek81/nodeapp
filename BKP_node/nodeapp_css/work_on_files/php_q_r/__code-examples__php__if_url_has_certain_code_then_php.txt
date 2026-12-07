@@ -1,0 +1,4 @@
+__code-examples__php__if_url_has_certain_code_then_php__?
+if(strpos($_SERVER['REQUEST_URI'], &quot;string&quot;)) {   ... }
+if (strpos($_SERVER['REQUEST_URI'], &quot;url word&quot;) !== false){ // code }
+$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];  if (!strpos($url,'mysql')) { echo 'No mysql.'; //swapped with other echo statement } else { echo 'Mysql exists.'; }

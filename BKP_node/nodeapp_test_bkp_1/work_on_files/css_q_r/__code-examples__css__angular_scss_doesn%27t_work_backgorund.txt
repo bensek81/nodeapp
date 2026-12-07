@@ -1,0 +1,2 @@
+__code-examples__css__angular_scss_doesn%27t_work_backgorund__?
+$header-img: '~src/assets/images/home-background.jpg'; //add relative path variable  background-image: linear-gradient(to right bottom , rgba(204, 137, 100, 0.8), rgba(40, 180, 133, 0.8)),url(&quot;#{$header-img}&quot;); //or add relative path /background-image: linear-gradient(to right bottom , rgba(204, 137, 100, 0.8), rgba(40, 180, 133, 0.8)), url('~src/assets/images/home-background.jpg');

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_trigger_events_when_the_document_loads_in_js__?
+document.addEventListener(&quot;DOMContentLoaded&quot;, ready); function ready() {     alert('DOM is ready');      // image is not yet loaded (unless it was cached), so the size is 0x0     alert(`Image size: ${img.offsetWidth}x${img.offsetHeight}`); }

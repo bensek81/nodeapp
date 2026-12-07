@@ -1,0 +1,4 @@
+__code-examples__cpp__sleep_in_c%2B%2B_linux__?
+#include &lt;unistd.h&gt;  sleep(10);
+#include &lt;time.h&gt;  int main(int argc, char const *argv[]) {     sleep(10);	// wait for 10s      return 0; }
+#if __WIN32 #include &lt;Windows.h&gt; #else #include &lt;unistd.h&gt; #endif

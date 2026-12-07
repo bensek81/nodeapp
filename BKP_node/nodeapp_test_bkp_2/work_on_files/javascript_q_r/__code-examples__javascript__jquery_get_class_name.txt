@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_get_class_name__?
+//jQuery get class name of element   var className=$('#myElementID').attr('class');  
+var className = $('#sidebar').attr('class'); 
+if ($(&quot;.Mandatory&quot;).length &gt; 0) {     // Do stuff with $(&quot;.Mandatory&quot;)     $(&quot;.Mandatory&quot;).each(function() {         // &quot;this&quot; points to current item in looping through all elements with         // class=&quot;Mandatory&quot;         $(this).doSomejQueryWithElement();     });  } 
+if ($('.Mandatory').length &gt; 0) {   //do your thing } 
+$(&quot;input[type='submit']&quot;).click(function() {     if ($(&quot;.Mandatory&quot;).length &gt; 0) {         // Do some code here     } }); 
+$('.Mandatory').each(function(){   //do your thing }); 

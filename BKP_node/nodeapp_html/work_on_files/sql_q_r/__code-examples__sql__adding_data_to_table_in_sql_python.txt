@@ -1,0 +1,2 @@
+__code-examples__sql__adding_data_to_table_in_sql_python__?
+import sqlite3  conn = sqlite3.connect('songs.db') c = conn.cursor() c.execute('INSERT INTO songs VALUES(&quot;Alone Pt II&quot;, &quot;Alan Walker &amp; Ava Max&quot;, 2020)') # here we have added Song to database

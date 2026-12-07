@@ -1,0 +1,2 @@
+__code-examples__cpp__use_of_strlen__in_C%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstring&gt; using namespace std;  int main() {    // initialize C-string   char song[] = &quot;We Will Rock You!&quot;;    // print the length of the song string   cout &lt;&lt; strlen(song);    return 0; }  // Output: 17

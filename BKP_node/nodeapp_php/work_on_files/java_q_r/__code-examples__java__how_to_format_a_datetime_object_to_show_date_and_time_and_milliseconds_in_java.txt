@@ -1,0 +1,2 @@
+__code-examples__java__how_to_format_a_datetime_object_to_show_date_and_time_and_milliseconds_in_java__?
+public String getCurrentTimeStamp() {     return new SimpleDateFormat(&quot;yyyy-MM-dd HH:mm:ss.SSS&quot;).format(new Date()); }

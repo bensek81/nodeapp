@@ -1,0 +1,2 @@
+__code-examples__html__input_onchange_continuously__?
+&lt;span id=&quot;valBox&quot;&gt;&lt;/span&gt; &lt;input type=&quot;range&quot; min=&quot;5&quot; max=&quot;10&quot; step=&quot;1&quot;     oninput=&quot;showVal(this.value)&quot; onchange=&quot;showVal(this.value)&quot;&gt;

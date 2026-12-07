@@ -1,0 +1,2 @@
+__code-examples__java__java_swing_button_on_click__?
+JButton b = new JButton(&quot;push me&quot;); b.addActionListener(new ActionListener() {      @Override     public void actionPerformed(ActionEvent e) {         //your actions     } });

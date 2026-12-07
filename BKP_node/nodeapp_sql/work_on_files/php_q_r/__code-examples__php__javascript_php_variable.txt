@@ -1,0 +1,3 @@
+__code-examples__php__javascript_php_variable__?
+&lt;script type=&quot;text/javascript&quot;&gt;    var php_var = &quot;&lt;?php echo $php_var; ?&gt;&quot;; &lt;/script&gt;
+&lt;script&gt;    var res = &quot;success&quot;; &lt;/script&gt; &lt;?php    echo &quot;&lt;script&gt;document.writeln(res);&lt;/script&gt;&quot;; ?&gt;

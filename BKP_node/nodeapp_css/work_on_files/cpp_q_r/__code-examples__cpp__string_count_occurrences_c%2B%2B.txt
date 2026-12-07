@@ -1,0 +1,3 @@
+__code-examples__cpp__string_count_occurrences_c%2B%2B__?
+std::string s = &quot;a_b_c&quot;; size_t n = std::count(s.begin(), s.end(), '_'); // n=2
+#include &lt;algorithm&gt;  std::string s = &quot;a_b_c&quot;; size_t n = std::count(s.begin(), s.end(), '_'); //n=2 

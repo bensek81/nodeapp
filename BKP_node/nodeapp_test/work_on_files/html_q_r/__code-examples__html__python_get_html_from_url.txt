@@ -1,0 +1,3 @@
+__code-examples__html__python_get_html_from_url__?
+import requests  url = requests.get(&quot;http://google.com&quot;) htmltext = url.text
+import urllib.request		#pip install concat(&quot;urllib&quot;, number of current version)  my_request = urllib.request.urlopen(&quot;INSERT URL HERE&quot;)  my_HTML = my_request.read().decode(&quot;utf8&quot;)  print(my_HTML)

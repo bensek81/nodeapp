@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_iterate_over_2d_vector_c%2B%2B__?
+#include&lt;iostream&gt; #include&lt;vector&gt; using namespace std; /* Iterate over vector of vectors and for each of the  nested vector print its contents */ template &lt;typename T&gt; void print_2d_vector(const vector&lt; vector&lt;T&gt; &gt; &amp; matrix) {     for(auto row_obj : matrix)     {         for (auto elem: row_obj)         {             cout&lt;&lt;elem&lt;&lt;&quot;, &quot;;         }         cout&lt;&lt;endl;     }     cout&lt;&lt;endl; }

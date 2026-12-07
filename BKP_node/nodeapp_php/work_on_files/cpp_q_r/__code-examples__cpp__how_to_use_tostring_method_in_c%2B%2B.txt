@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_use_tostring_method_in_c%2B%2B__?
+#include &lt;string&gt;  struct Student {     std::string name;     int age;     double finalGrade;      std::string toString() {         return &quot;Name: &quot; +              name +              &quot;\n Age: &quot; +              std::to_string(age) +              &quot;\n Final Grade: &quot; +              std::to_string(finalGrade);     } }; 

@@ -1,0 +1,7 @@
+__code-examples__shell__installing_pytorch__?
+pip install torch==1.8.1+cu102 torchvision==0.9.1+cu102 torchaudio===0.8.1 -f https://download.pytorch.org/whl/torch_stable.html
+conda install pytorch torchvision torchaudio cudatoolkit=10.2 -c pytorch
+conda install pytorch torchvision cudatoolkit=10.0 -c pytorch
+conda install pytorch torchvision -c pytorch 
+NOTE: Python 3.9 users will need to add '-c=conda-forge' for installationconda install pytorch torchvision torchaudio cudatoolkit=10.2 -c pytorch
+The best way is going to pytorch official website and coping the code presented since it gives the best version according to your systems requirements

@@ -1,0 +1,5 @@
+__code-examples__java__what_is_a_char_in_java__?
+Character ch = new Character('a'); 
+char ch=name.charAt(4);
+char ch = 'a';  // Unicode for uppercase Greek omega character char uniChar = '\u03A9'; // an array of chars char[] charArray = { 'a', 'b', 'c', 'd', 'e' }; 
+public class EsempioCharat {    public static void main(String args[]) { 	String str = &quot;informaticappunti.it&quot;; 	//Estraiamo il primo carattere della stringa 	char ch1 = str.charAt(0); 		 	//Estraiamo il sesto carattere della stringa 	char ch2 = str.charAt(5); 		 	System.out.println(&quot;Il carattere all'indice 0 &egrave;: &quot;+ch1); 	System.out.println(&quot; Il carattere all'indice 5 &egrave;: &quot;+ch2);    } }

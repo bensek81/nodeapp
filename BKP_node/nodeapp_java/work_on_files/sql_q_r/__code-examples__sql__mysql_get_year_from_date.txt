@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_get_year_from_date__?
+select *  from orders  where order_date &gt;= DATE_SUB(NOW(),INTERVAL 1 YEAR);
+YEAR(my_date)
+SELECT book_name,dt_of_pub,YEAR(dt_of_pub) FROM book_mast WHERE YEAR(dt_of_pub)&gt;2003;  

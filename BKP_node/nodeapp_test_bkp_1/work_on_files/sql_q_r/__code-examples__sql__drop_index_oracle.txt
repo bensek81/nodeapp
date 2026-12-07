@@ -1,0 +1,3 @@
+__code-examples__sql__drop_index_oracle__?
+DROP INDEX index_name;
+DECLARE    index_not_exists EXCEPTION;    PRAGMA EXCEPTION_INIT (index_not_exists, -1418); BEGIN    EXECUTE IMMEDIATE 'DROP INDEX index_name'; EXCEPTION    WHEN index_not_exists THEN NULL; END;

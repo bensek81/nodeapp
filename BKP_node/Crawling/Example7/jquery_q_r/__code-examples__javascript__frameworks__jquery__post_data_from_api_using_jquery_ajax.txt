@@ -1,0 +1,54 @@
+__code-examples__javascript__frameworks__jquery__post_data_from_api_using_jquery_ajax__?
+$.ajax({
+   url: 'ajaxfile.php',
+   type: 'post',
+   data: {name:'yogesh',salary: 35000,email: 'yogesh@makitweb.com'},
+   success: function(response){
+
+   }
+});__code-examples__javascript__frameworks__jquery__post_data_from_api_using_jquery_ajax__?
+function makeRequest (method, url, data) {
+  return new Promise(function (resolve, reject) {
+    var xhr = new XMLHttpRequest();
+    xhr.open(method, url);
+    xhr.onload = function () {
+      if (this.status >= 200 && this.status < 300) {
+        resolve(xhr.response);
+      } else {
+        reject({
+          status: this.status,
+          statusText: xhr.statusText
+        });
+      }
+    };
+    xhr.onerror = function () {
+      reject({
+        status: this.status,
+        statusText: xhr.statusText
+      });
+    };
+    if(method=="POST" && data){
+        xhr.send(data);
+    }else{
+        xhr.send();
+    }
+  });
+}
+
+//POST example
+var data={"person":"john","balance":1.23};
+makeRequest('POST', "https://www.codegrepper.com/endpoint.php?param1=yoyoma",data).then(function(data){
+              var results=JSON.parse(data);
+});__code-examples__javascript__frameworks__jquery__post_data_from_api_using_jquery_ajax__?
+var myKeyVals = { A1984 : 1, A9873 : 5, A1674 : 2, A8724 : 1, A3574 : 3, A1165 : 5 }
+
+
+
+var saveData = $.ajax({
+      type: 'POST',
+      url: "someaction.do?action=saveData",
+      data: myKeyVals,
+      dataType: "text",
+      success: function(resultData) { alert("Save Complete") }
+});
+saveData.error(function() { alert("Something went wrong"); });

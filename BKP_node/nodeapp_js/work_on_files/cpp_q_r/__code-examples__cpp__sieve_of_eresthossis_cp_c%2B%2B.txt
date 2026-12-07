@@ -1,0 +1,2 @@
+__code-examples__cpp__sieve_of_eresthossis_cp_c%2B%2B__?
+int n; vector&lt;char&gt; is_prime(n+1, true); is_prime[0] = is_prime[1] = false; for (int i = 2; i &lt;= n; i++) {     if (is_prime[i] &amp;&amp; (long long)i * i &lt;= n) {         for (int j = i * i; j &lt;= n; j += i)             is_prime[j] = false;     } } 

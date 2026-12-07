@@ -1,0 +1,4 @@
+__code-examples__cpp__online_c%2B%2B_graphics_compiler__?
+#include&lt;graphics.h&gt; #include &lt;conio.h&gt; int main() {     int gd = DETECT, gm;     initgraph(&amp;gd,&amp;gm, &quot;C:\\tc\\bgi&quot;);     circle(300,300,50);     closegraph();     getch(); }
+#include&lt;graphics.h&gt; #include &lt;conio.h&gt; int main() {     int gd = DETECT, gm;     initgraph(&amp;gd,&amp;gm, &quot;C:\\tc\\bgi&quot;);     circle(300,300,50);     closegraph();     getch(); }
+template &lt; class T, class Alloc = allocator&lt;T&gt; &gt; class vector; // generic template 

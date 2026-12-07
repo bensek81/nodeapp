@@ -1,0 +1,2 @@
+__code-examples__python__track_phone_number_location_using_python__?
+# install package: pip install phonenumbers  # code: import phonenumbers from phonenumbers import geocoder from phonenumbers import carrier  number = '+XXXXXXXXXX' ch_number = phonenumbers.parse(number, &quot;CH&quot;) print(geocoder.description_for_number(ch_number, &quot;en&quot;)) service_provider = phonenumbers.parse(number, &quot;RO&quot;) print(carrier.name_for_number(service_provider, &quot;en&quot;))

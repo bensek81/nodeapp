@@ -1,0 +1,2 @@
+__code-examples__html__vue_js_focus_ref__?
+&lt;input type=&quot;text&quot; ref=&quot;searchbar&quot;&gt;  &lt;script&gt; export default {   mounted() {     this.$refs.searchbar.$el.focus();   } }; &lt;/script&gt;

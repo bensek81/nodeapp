@@ -1,0 +1,6 @@
+__code-examples__css__centering_css_elements__?
+// add to the parent element .parent{   	height:100vh; 	display:flex;   	justify-content: center;   	align-items: center; } or you can use  // add to the parent element .parent{   	height:100vh; 	display:gird;   	place-item:center; }
+// add to the parent element .parent { 	display: grid;     place-items: center; }
+.container{	 	margin: 0;     position: absolute;     top: 50%;     left: 50%;     -ms-transform: translate(-50%, -50%);     transform: translate(-50%, -50%);   	width: /* Define the width here; */     height: /* Define the height here; */ }  /*You have to define the width and height! */
+&lt;style&gt; .container {   height: 200px;   position: relative;   border: 3px solid green; }  .center {   margin: 0;   position: absolute;   top: 50%;   left: 50%;   -ms-transform: translate(-50%, -50%);   transform: translate(-50%, -50%); } &lt;/style&gt;  &lt;div class=&quot;container&quot;&gt;   &lt;div class=&quot;center&quot;&gt;     &lt;p&gt;I am vertically and horizontally centered.&lt;/p&gt;   &lt;/div&gt; &lt;/div&gt;
+#inner {   width: 50%;   margin: 0 auto; }

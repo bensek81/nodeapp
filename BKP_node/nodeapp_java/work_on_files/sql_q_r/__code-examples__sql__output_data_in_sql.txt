@@ -1,0 +1,2 @@
+__code-examples__sql__output_data_in_sql__?
+&lt;?php 	/* Connect to your database */ 	$con = mysqli_query(&quot;hostname&quot;, &quot;username&quot;, &quot;pwd&quot;, &quot;database&quot;);     /* Select Columns from table*/     $sql = &quot;SELECT * FROM `TABLE`&quot;;     /* Query your SQL code to SQLDatabase */     $result = mysqli_query($con, $sql);     /* Find rows in table*/     $check = mysqli_num_rows($result);     if($check &gt; 0){     while($data= mysqli_fetch_assoc($result)){     /* Print all of your data*/     echo $data[&quot;ColName&quot;];     }     } ?&gt;

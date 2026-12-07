@@ -1,0 +1,28 @@
+__code-examples__javascript__frameworks__react__how_to_display_a_calender_in_react_native__?
+<Calendar
+  markingType={'custom'}
+  markedDates={{
+    '2018-03-28': {
+      customStyles: {
+        container: {
+          backgroundColor: 'green'
+        },
+        text: {
+          color: 'black',
+          fontWeight: 'bold'
+        }
+      }
+    },
+    '2018-03-29': {
+      customStyles: {
+        container: {
+          backgroundColor: 'white',
+          elevation: 2
+        },
+        text: {
+          color: 'blue'
+        }
+      }
+    }
+  }}
+/>

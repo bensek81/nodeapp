@@ -1,0 +1,7 @@
+__code-examples__shell__git_config_global_username__?
+git config --global user.name &quot;Your Name&quot; git config --global user.email &quot;youremail@yourdomain.com&quot;
+$ git config --global user.name &quot;John Doe&quot; $ git config --global user.email johndoe@example.com
+git config --global user.name &quot;John Smith&quot; git config --global user.email &quot;johnsmith@example.com&quot;
+git config --global user.name &quot;John Doe&quot; git config --global user.email johndoe@example.com
+$ git config --global user.name &quot;Mona Lisa&quot;
+$ git config --local user.name &quot;John Doe&quot; $ git config --local user.email johndoe@example.com

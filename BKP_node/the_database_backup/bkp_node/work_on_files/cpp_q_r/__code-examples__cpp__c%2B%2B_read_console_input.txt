@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_read_console_input__?
+// Include the library for console in-/outputs #include &lt;iostream&gt; // Include the libary for strings #include &lt;string&gt;  // Main function int main() {   // Initialize variable   std::string value;   // Read from console   std::getline(std::cin, value); }
+int age; cin &gt;&gt; age;

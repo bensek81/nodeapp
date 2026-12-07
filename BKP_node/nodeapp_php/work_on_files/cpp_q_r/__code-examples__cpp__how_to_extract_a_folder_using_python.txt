@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_extract_a_folder_using_python__?
+pip install patool import patoolib  #case 1 specific output path patoolib.extract_archive(&quot;filename.rar&quot;, outdir=&quot;outputpath&quot;)  #case 2 current working directory patoolib.extract_archive(&quot;filename.rar&quot;)  

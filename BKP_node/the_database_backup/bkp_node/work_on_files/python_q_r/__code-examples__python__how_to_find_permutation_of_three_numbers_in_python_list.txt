@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_permutation_of_three_numbers_in_python_list__?
+if __name__ == '__main__':     x = int(input())+1     y = int(input())+1     z = int(input())+1     n = int(input())     variable = []     for i in range(0,x):         for j in range(0,y):             for k in range(0,z):                 if ( i+j+k) != n:                     variable.append([i, j, k]) print(variable)

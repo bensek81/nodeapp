@@ -1,0 +1,4 @@
+__code-examples__html__html_datetime_format__?
+&lt;input type=&quot;date&quot; name=&quot;begin&quot;      placeholder=&quot;dd-mm-yyyy&quot; value=&quot;&quot;     min=&quot;1997-01-01&quot; max=&quot;2030-12-31&quot;&gt;
+&lt;time datetime=&quot;1914&quot;&gt;  &lt;!-- means the year 1914 --&gt; &lt;time datetime=&quot;1914-12&quot;&gt;  &lt;!-- means December 1914 --&gt; &lt;time datetime=&quot;1914-12-20&quot;&gt;  &lt;!-- means 20 December 1914 --&gt; &lt;time datetime=&quot;12-20&quot;&gt;  &lt;!-- means 20 December any year --&gt; &lt;time datetime=&quot;1914-W15&quot;&gt;  &lt;!-- means week 15 of year 1914 --&gt;
+&lt;p&gt;Open from &lt;time&gt;10:00&lt;/time&gt; to &lt;time&gt;21:00&lt;/time&gt; every weekday.&lt;/p&gt; &lt;p&gt;I have a date on &lt;time datetime=&quot;2008-02-14 20:00&quot;&gt;Valentines day&lt;/time&gt;.&lt;/p&gt;

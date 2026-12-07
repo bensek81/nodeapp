@@ -1,0 +1,4 @@
+__code-examples__css__hide_scroll_bar_when_not_needed__?
+html {   overflow:   scroll; } ::-webkit-scrollbar {     width: 0px;     background: transparent; /* make scrollbar transparent */ }
+// Sass Mixing @mixin hideScrollbar {   &amp;::-webkit-scrollbar {     width: 0 !important   }   -ms-overflow-style: none;   scrollbar-width: none; }
+    overflow: auto; 

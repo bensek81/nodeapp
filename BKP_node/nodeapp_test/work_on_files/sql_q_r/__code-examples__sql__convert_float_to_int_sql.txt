@@ -1,0 +1,2 @@
+__code-examples__sql__convert_float_to_int_sql__?
+Better to use CAST INT/CEILING/FLOOR:  SELECT CEILING(1235.53) SELECT FLOOR(1235.53) SELECT CAST(1235.53 AS INT)

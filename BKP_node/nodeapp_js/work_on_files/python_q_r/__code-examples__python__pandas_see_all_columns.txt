@@ -1,0 +1,7 @@
+__code-examples__python__pandas_see_all_columns__?
+pd.set_option('display.max_columns', None) movies.head()
+pd.set_option('display.max_columns', None) pd.set_option('display.max_rows', None)
+pd.set_option('max_columns', None)
+# This will print all columns and rows # 'display.max_colwidth', -1  will print entire row content  pd.set_option(&quot;display.max_rows&quot;, None, &quot;display.max_columns&quot;, None,'display.max_colwidth', -1)
+pd.options.display.max_columns = None pd.options.display.max_rows = None
+print(dataframe.columns)

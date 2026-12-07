@@ -1,0 +1,7 @@
+__code-examples__javascript__focus_js__?
+document.getElementById(&quot;ThingToSetFocusOn&quot;).focus();
+focusMethod = function getFocus() {             document.getElementById(&quot;myButton&quot;).focus(); }
+const form = document.getElementById('form');  form.addEventListener('focus', (event) =&gt; {   event.target.style.background = 'pink';     }, true);  form.addEventListener('blur', (event) =&gt; {   event.target.style.background = '';     }, true);
+focusMethod = function getFocus() {              document.getElementById(&quot;myTextField&quot;).focus(); }
+focusMethod = function getFocus() { document.getElementById(&quot;myButton&quot;).focus() }
+&lt;input type=&quot;text&quot; id=&quot;myTextField&quot; value=&quot;Text field.&quot;&gt; &lt;p&gt;&lt;/p&gt; &lt;button type=&quot;button&quot; onclick=&quot;focusMethod()&quot;&gt;Click me to focus on the text field!&lt;/button&gt; 

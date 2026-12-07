@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__react__react_native_whatsapp_integration__?
+import { Linking } from ‘react-native’; WhatsApp = (text) => { Linking.openURL(`whatsapp://send?text=${text}`);}

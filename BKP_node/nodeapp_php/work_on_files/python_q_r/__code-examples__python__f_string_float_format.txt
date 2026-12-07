@@ -1,0 +1,6 @@
+__code-examples__python__f_string_float_format__?
+&gt;&gt;&gt; a = 10.1234 &gt;&gt;&gt; f'{a:.2f}' '10.12'
+valor_hora_trabalho = float(input(&quot;Valor por hora trabalhada: &quot;)) horas_trabalhadas = float(input(&quot;Horas trabalhadas: &quot;))  salario  = valor_hora_trabalho * horas_trabalhadas  print(f&quot;Sal&aacute;rio do m&ecirc;s: R${salario:.2f}&quot;)
+&gt;&gt;&gt; a = 10.1234 &gt;&gt;&gt; f'{a:.2f}' '10.12' 
+#!/usr/bin/env python3  val = 12.3  print(f'{val:.2f}') print(f'{val:.5f}') 
+#!/usr/bin/env python3  name = 'Peter' age = 23  print('%s is %d years old' % (name, age)) print('{} is {} years old'.format(name, age)) print(f'{name} is {age} years old') 

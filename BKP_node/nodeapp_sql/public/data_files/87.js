@@ -1,0 +1,8 @@
+87
+
+Tue Oct 12 2021 09:53:41 GMT+0000 (temps universel coordonné)
+
+ EXTRACT MONTH
+
+SELECT EXTRACT(MONTH FROM "2017-06-15");
+

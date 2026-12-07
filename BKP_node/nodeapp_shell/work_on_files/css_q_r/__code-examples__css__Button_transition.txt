@@ -1,0 +1,4 @@
+__code-examples__css__Button_transition__?
+div {     font: 22px Arial;     display: inline-block;     padding: 1em 2em;     text-align: center;     color: white;     background: red; /* default color */      /* &quot;to left&quot; / &quot;to right&quot; - affects initial color */     background: linear-gradient(to left, salmon 50%, lightblue 50%) right;     background-size: 200%;     transition: .5s ease-out; } div:hover {     background-position: left; }
+/* Simple CSS color transition effect on selector */  div { 	color: white;   	background-color: black;  }  div:hover { 	background-color: red; }   /* Additional transition effects on selector */  div { 	background-color: black;   	color: white;   	height: 100px;   	transition: width 1.5s, height 3s;   	width: 100px;   	 }  div:hover { 	background-color: red;   	height: 300px;	   	width: 150px; }   
+a:hover {   color: #252525; }

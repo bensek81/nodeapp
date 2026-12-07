@@ -1,0 +1,4 @@
+__code-examples__php__laravel_eloquent_get_first__?
+// return first row by id $user = App\User::where('id',$id)-&gt;first(); // or return directly a field $userId = App\User::where(...)-&gt;pluck('id');
+$user = User::where('mobile', Input::get('mobile'))-&gt;get();  if (!$user-&gt;isEmpty()){     $firstUser = $user-&gt;first() }
+foreach (Flight::where('foo', 'bar')-&gt;cursor() as $flight) {     // }

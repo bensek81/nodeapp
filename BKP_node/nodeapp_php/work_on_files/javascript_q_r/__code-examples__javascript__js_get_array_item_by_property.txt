@@ -1,0 +1,5 @@
+__code-examples__javascript__js_get_array_item_by_property__?
+const jsObjects = [   {id: 1, displayName: &quot;First&quot;},    {id: 2, displayName: &quot;Second&quot;},    {id: 3, displayName: &quot;Third&quot;},    {id: 4, displayName: &quot;Fourth&quot;} ]  // You can use the arrow function expression: var result = jsObjects.find(obj =&gt; { 	// Returns the object where 	// the given property has some value    	return obj.id === 1 })  console.log(result)  // Output: {id: 1, displayName: &quot;First&quot;}
+const fruits = ['apple', 'banana', 'grapes', 'mango', 'orange'];  const filterItems = (needle, heystack) =&gt; {   let query = needle.toLowerCase();   return heystack.filter(item =&gt; item.toLowerCase().indexOf(query) &gt;= 0); }  console.log(filterItems('ap', fruits)); // ['apple', 'grapes'] console.log(filterItems('ang', fruits)); // ['mango', 'orange']
+var result = jsObjects.find(obj =&gt; {   return obj.b === 6 })
+// Find an object with a given property in an array const desiredObject = myArray.find(element =&gt; element.prop === desiredValue);

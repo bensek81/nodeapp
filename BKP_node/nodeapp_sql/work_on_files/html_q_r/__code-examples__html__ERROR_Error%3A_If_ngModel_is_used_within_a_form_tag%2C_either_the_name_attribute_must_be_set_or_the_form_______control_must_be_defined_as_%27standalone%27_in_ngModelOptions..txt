@@ -1,0 +1,3 @@
+__code-examples__html__ERROR_Error%3A_If_ngModel_is_used_within_a_form_tag%2C_either_the_name_attribute_must_be_set_or_the_form_______control_must_be_defined_as_%27standalone%27_in_ngModelOptions.__?
+&lt;!--Add the 'name' attribute--&gt; &lt;input [(ngModel)]=&quot;note&quot; name=&quot;something&quot;&gt;  &lt;!--Or--&gt; &lt;input [(ngModel)]=&quot;note&quot; [ngModelOptions]=&quot;{standalone: true}&quot;&gt;
+Example 2: &lt;input [(ngModel)]=&quot;person.myfirstName&quot; [ngModelOptions]=&quot;{standalone: true}&quot;&gt;

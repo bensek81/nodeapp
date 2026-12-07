@@ -1,0 +1,2 @@
+__code-examples__sql__key_validation_sql__?
+SELECT   constraint_name, table_name, column_name FROM   information_schema.key_column_usage WHERE   table_name = ' ';

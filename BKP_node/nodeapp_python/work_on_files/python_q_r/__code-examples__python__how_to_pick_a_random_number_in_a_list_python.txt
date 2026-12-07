@@ -1,0 +1,6 @@
+__code-examples__python__how_to_pick_a_random_number_in_a_list_python__?
+import random  #1.A single element random.choice(list)  #2.Multiple elements with replacement random.choices(list, k = 4)  #3.Multiple elements without replacement random.sample(list, 4)
+import random  foo = ['a', 'b', 'c', 'd', 'e'] print(random.choice(foo))
+import random choose = [&quot;Egg&quot;,&quot;Rat&quot;,&quot;Rabbit&quot;,&quot;Frog&quot;,&quot;Human&quot;] Choosen = random.choice(choose) print(Choosen)
+import random  # there are 2 ways for this listofnum = [1, 2, 3, 4, 5] # 1 print(random.choice(listofnum))  # 2 random.shuffle(listofnum) print(listofnum)
+import random  # with replacement = same item CAN be chosen more than once. # without replacement = same item CANNOT be chosen more then once.  # Randomly select 2 elements from list without replacement and return a list random.sample(list_name, 2)  # Randomly select 3 elements from list with replacement and return a list random.choices(set_name, k=3)  # Returns 1 random element from list random.choice(list_name)

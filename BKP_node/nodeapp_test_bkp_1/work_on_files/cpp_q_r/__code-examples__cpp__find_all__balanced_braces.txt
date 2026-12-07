@@ -1,0 +1,2 @@
+__code-examples__cpp__find_all__balanced_braces__?
+void  find_balanced_braces(size_t const &amp;n, size_t open, size_t close, size_t index, string &amp;s, vector&lt;string&gt; &amp;res){     if(open == n and close == n)         res.push_back(s);     else{         if(open &lt; n){             s[index] = '(';             find_balanced_braces(n, open+1, close, index+1, s, res);         }         if(close &lt; open){             s[index] = ')';             find_balanced_braces(n, open, close+1, index+1, s, res);         }     } }  find_balanced_braces(n, 0, 0, 0, s, res);

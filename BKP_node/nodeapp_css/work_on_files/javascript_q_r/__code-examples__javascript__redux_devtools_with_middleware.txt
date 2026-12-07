@@ -1,0 +1,2 @@
+__code-examples__javascript__redux_devtools_with_middleware__?
+import { applyMiddleware, compose, createStore } from &quot;redux&quot;; import thunk from &quot;redux-thunk&quot;; import rootReducer from &quot;./rootReducer&quot;;  // for this we'll use Redux &quot;compose&quot; function const enhancers = compose(   applyMiddleware(thunk), // your own middleware   window.devToolsExtension ? window.__REDUX_DEVTOOLS_EXTENSION__() : (f) =&gt; f );// devtools middleware  export const store = createStore(rootReducer, enhancers); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__axios_Cross_origin_http%3A%2F%2Flocalhost_forbidden__?
+// add the following to avoid axios cross origin issues when in test axios.defaults.adapter = require('axios/lib/adapters/http')

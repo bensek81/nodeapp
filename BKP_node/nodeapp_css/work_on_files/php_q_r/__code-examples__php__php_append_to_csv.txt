@@ -1,0 +1,2 @@
+__code-examples__php__php_append_to_csv__?
+$handle = fopen(&quot;test.csv&quot;, &quot;a&quot;); fputcsv($handle, $line); # $line is an array of strings (array|string[]) fclose($handle);

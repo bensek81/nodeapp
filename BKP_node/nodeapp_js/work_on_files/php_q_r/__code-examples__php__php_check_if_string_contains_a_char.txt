@@ -1,0 +1,6 @@
+__code-examples__php__php_check_if_string_contains_a_char__?
+$myString = 'Hello Bob how are you?';  if (strpos($myString, 'Bob') !== false) {      echo &quot;My string contains Bob&quot;;  }
+$result = strpos(&quot;haystack&quot;, &quot;needle&quot;);  if ($result != false) {   // text found }
+if (strpos($haystack,$needle) !== false) {     echo &quot;$haystack contains $needle&quot;; }
+$haystack = 'This is my haystack that we shall check' $has_A = strpos($haystack, 'A') !== false; $has_a = strpos($haystack, 'a') !== false; 
+// returns true if $needle is a substring of $haystack function contains($haystack, $needle){     return strpos($haystack, $needle) !== false; }

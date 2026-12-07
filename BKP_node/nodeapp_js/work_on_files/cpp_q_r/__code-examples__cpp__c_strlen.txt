@@ -1,0 +1,4 @@
+__code-examples__cpp__c_strlen__?
+#include &lt;stdio.h&gt; #include &lt;string.h&gt; int main() {     char a[20]=&quot;Program&quot;;     char b[20]={'P','r','o','g','r','a','m','\0'};      // using the %zu format specifier to print size_t     printf(&quot;Length of string a = %zu \n&quot;,strlen(a));     printf(&quot;Length of string b = %zu \n&quot;,strlen(b));      return 0; }
+#include &lt;string.h&gt; // Corrolary to below
+int my_strlen(char *str) {   int i = -1;      while (str &amp;&amp; str[++i]);   return (i); }

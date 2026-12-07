@@ -1,0 +1,2 @@
+__code-examples__cpp__write_a_c%2B%2B_program_that_reads_ten_strings_and_store_them_in_array_of_strings%2C_sort_them_and_finally_print_the_sorted_strings__?
+void sortString(string &amp;str)  {  &nbsp;&nbsp;&nbsp;sort(str.begin(), str.end());  &nbsp;&nbsp;&nbsp;cout &lt;&lt; str;  }  &nbsp;&nbsp; // Driver program to test above function  int main()  {  &nbsp;&nbsp;&nbsp;&nbsp;string s = &quot;geeksforgeeks&quot;;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;sortString(s);&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;return 0;  }  

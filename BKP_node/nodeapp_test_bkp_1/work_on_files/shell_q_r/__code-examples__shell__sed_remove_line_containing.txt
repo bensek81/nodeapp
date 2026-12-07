@@ -1,0 +1,7 @@
+__code-examples__shell__sed_remove_line_containing__?
+sed '/pattern to match/d' ./infile
+# Delete all lines starting with '#' $ sed -i '/^#/d' filepath
+Use d option at the end of sed command string for deleting line of matches. tac | sed -i &quot;&quot; &quot;s/matching_pattern/I+1 d&quot; file.txt | tac #
+# -i here update the file, try with and without -i,  sed -i -e &quot;/your_pattern/d&quot; file  sed -i -e &quot;/your_pattern/,+2 d&quot; file  # 2 lines after the pattern sed -i -e '5,5d&quot;  # remove 5th line
+$ sed 's|http://||' &lt;&lt;EOL http://url1.com http://url2.com http://url3.com EOL 
+Use d option at the end of sed command string for deleting line of matches. sed -i &quot;&quot; &quot;s/matching_pattern/d&quot; file.txt

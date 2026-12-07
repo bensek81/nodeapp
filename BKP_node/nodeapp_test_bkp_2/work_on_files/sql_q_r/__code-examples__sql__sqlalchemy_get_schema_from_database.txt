@@ -1,0 +1,2 @@
+__code-examples__sql__sqlalchemy_get_schema_from_database__?
+from sqlalchemy import MetaData, create_engine  CONN = create_engine(DB_URL, client_encoding=&quot;UTF-8&quot;)  META_DATA = MetaData(bind=CONN, reflect=True)  USERS_TABLE = META_DATA.tables['users']

@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_object_first_key__?
+var obj = { first: 'someVal' }; obj[Object.keys(obj)[0]]; //returns 'someVal' 
+var person = {&quot;name&quot;:&quot;Steve&quot;,&quot;age&quot;:43}; var firstKeyValue = person[Object.keys(person)[0]]; //&quot;Steve&quot;
+var example = {     foo1: { /* stuff1 */},     foo2: { /* stuff2 */},     foo3: { /* stuff3 */} };  let [first] = Object.keys(example)  console.log(first)

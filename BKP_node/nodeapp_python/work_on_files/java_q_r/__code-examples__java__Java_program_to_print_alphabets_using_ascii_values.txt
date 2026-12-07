@@ -1,0 +1,2 @@
+__code-examples__java__Java_program_to_print_alphabets_using_ascii_values__?
+// Java program to print alphabets using ascii values public class PrintAlphabetUsingAscii  {    public static void main(String[] args)     {       char ch = 'B';       int ascii = ch;       int castAscii = (int) ch;          System.out.println(&quot;ascii value of &quot; + ch + &quot; is: &quot; + ascii);       System.out.println(&quot;ascii value of &quot; + ch + &quot; is: &quot; + castAscii);    } }

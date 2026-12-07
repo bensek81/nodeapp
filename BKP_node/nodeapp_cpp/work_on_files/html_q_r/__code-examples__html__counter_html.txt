@@ -1,0 +1,2 @@
+__code-examples__html__counter_html__?
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;style&gt; body {   counter-reset: section; }  h2::before {   counter-increment: section;   content: &quot;Section &quot; counter(section) &quot;: &quot;; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;Using CSS Counters:&lt;/h1&gt; &lt;h2&gt;HTML Tutorial&lt;/h2&gt; &lt;h2&gt;CSS Tutorial&lt;/h2&gt; &lt;h2&gt;JavaScript Tutorial&lt;/h2&gt;  &lt;/body&gt; &lt;/html&gt; 

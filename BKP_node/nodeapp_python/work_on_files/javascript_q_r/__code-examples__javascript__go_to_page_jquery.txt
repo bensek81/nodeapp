@@ -1,0 +1,2 @@
+__code-examples__javascript__go_to_page_jquery__?
+&lt;!DOCTYPE html&gt; &lt;html&gt;  &lt;head&gt;   &lt;script&gt;     function goToURL() {       location.href = 'http://google.it';      }   &lt;/script&gt; &lt;/head&gt;  &lt;body&gt;   &lt;a href=&quot;javascript:void(0)&quot; onclick=&quot;goToURL(); return false;&quot;&gt;Go To URL&lt;/a&gt; &lt;/body&gt;  &lt;/html&gt;

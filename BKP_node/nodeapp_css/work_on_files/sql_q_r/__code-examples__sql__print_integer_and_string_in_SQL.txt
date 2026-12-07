@@ -1,0 +1,4 @@
+__code-examples__sql__print_integer_and_string_in_SQL__?
+declare @x INT = 1 /* Declares an integer variable named &quot;x&quot; with the value of 1 */      PRINT 'There are ' + CAST(@x AS VARCHAR) + ' alias combinations did not match a record' /* Prints a string concatenated with x casted as a varchar */ 
+print 'There are ' + cast(@Number as varchar) + ' alias combinations did not match a record'
+print 'There are ' + convert(varchar,@Number) + ' alias combinations did not match a record'

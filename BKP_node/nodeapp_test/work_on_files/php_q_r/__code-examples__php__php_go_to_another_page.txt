@@ -1,0 +1,3 @@
+__code-examples__php__php_go_to_another_page__?
+  &lt;?php header(&quot;Location: anotherDirectory/anotherFile.php&quot;); ?&gt;
+header(&quot;Location: http://example.com/redirect_page.php&quot;); die(); //Force the script to quit, or you would raise an error...

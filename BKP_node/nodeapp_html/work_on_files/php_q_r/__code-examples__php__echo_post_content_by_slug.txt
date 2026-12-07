@@ -1,0 +1,2 @@
+__code-examples__php__echo_post_content_by_slug__?
+$page = get_posts( array( 'name' =&gt; 'your-slug' ) );  if ( $page ) {     echo $page[0]-&gt;post_content; } 

@@ -1,0 +1,5 @@
+__code-examples__javascript__check_element_exist_in_jquery__?
+// Check if an element currently exists if ($('#element').length) {  }
+if ($('.element').length) {   // there is at least one element matching the selector }
+if ( $( &quot;#myDiv&quot; ).length ) {       $( &quot;#myDiv&quot; ).show();   }
+$(function() {     var $button = $(&quot;.the_button&quot;);     alert (isStale($button));     $button.remove();     alert (isStale($button)); });      function isStale($elem) {     return $elem.closest(&quot;body&quot;).length &gt; 0; };

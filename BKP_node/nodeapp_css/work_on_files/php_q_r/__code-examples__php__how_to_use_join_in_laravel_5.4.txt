@@ -1,0 +1,3 @@
+__code-examples__php__how_to_use_join_in_laravel_5.4__?
+Inner Join 	: -&gt;join('contacts', 'users.id', '=', 'contacts.user_id') Left Join 	: -&gt;leftJoin('posts', 'users.id', '=', 'posts.user_id') Right Join 	: -&gt;rightJoin('posts', 'users.id', '=', 'posts.user_id') Cross Join 	: -&gt;crossJoin('colors')  Advance Queries :  -----------------   		-&gt;join('contacts', function ($join) {             $join-&gt;on('users.id', '=', 'contacts.user_id')                  -&gt;where('contacts.user_id', '&gt;', 5);         })   
+DB::table('users')             -&gt;join('contacts', 'users.id', '=', 'contacts.user_id')             -&gt;join('orders', 'users.id', '=', 'orders.user_id')             -&gt;select('users.id', 'contacts.phone', 'orders.price')             -&gt;get();

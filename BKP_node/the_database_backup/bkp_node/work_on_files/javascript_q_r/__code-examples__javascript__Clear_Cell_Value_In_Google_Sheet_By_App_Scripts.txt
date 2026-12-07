@@ -1,0 +1,2 @@
+__code-examples__javascript__Clear_Cell_Value_In_Google_Sheet_By_App_Scripts__?
+var sheet = ss.getSheetByName(&quot;Question&aacute;rio DQSA&quot;);     var range = sheet.getRange(&quot;F1&quot;);   range.deleteCells(SpreadsheetApp.Dimension.COLUMNS);//F2 becomes the new F1 

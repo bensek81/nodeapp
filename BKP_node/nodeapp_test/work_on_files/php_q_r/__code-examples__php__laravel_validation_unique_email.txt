@@ -1,0 +1,6 @@
+__code-examples__php__laravel_validation_unique_email__?
+'email' =&gt; 'unique:users,email_address,'.$user-&gt;id 
+'email' =&gt; 'required|email|unique:users,email', //@sujay
+/**  * Store a new blog post.  *  * @param  Request  $request  * @return Response  */  public function store(Request $request) {     $validatedData = $request-&gt;validate([         'title' =&gt; 'required|unique:posts|max:255',         'body' =&gt; 'required',     ]);      // The blog post is valid... }
+unique:table,column,except,idColumn  ############## Example : ################  ############### For Updating   //rules 'email' =&gt; 'unique:users,email_address,' . $userId,  ############### For Creating  //rules 'email' =&gt; 'unique:users,email_address',
+'user.email' =&gt; 'required|email|unique:users,email,'.$user-&gt;id, //@sujay

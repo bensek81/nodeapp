@@ -1,0 +1,2 @@
+__code-examples__sql__postgresql_certain_first_4_characters_in_string__?
+SELECT employee_id,first_name, substring(first_name,1,4) FROM employees;

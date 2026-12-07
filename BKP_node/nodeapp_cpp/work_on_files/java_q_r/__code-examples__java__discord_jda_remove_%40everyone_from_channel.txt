@@ -1,0 +1,2 @@
+__code-examples__java__discord_jda_remove_%40everyone_from_channel__?
+channel.createPermissionOverride(guild.getPublicRole()) 	.setAllow(Permission.EMPTY_PERMISSIONS) 	.reason(&quot;Remove @everyone from the channel&quot;) 	.queue();

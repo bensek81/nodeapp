@@ -1,0 +1,7 @@
+__code-examples__php__laravel_8_authentication_tutorial__?
+1. composer create-project laravel/laravel laravel8 8.0 2. composer require laravel/ui 3. php artisan ui vue --auth 4. npm install 5. npm run dev   Now our Laravel 8 auth system is ready to use.  To check authentication is successfully installed or not.  Please browse the links given below.To login check example.com/login To registration check example.com/register  Disable Registration System If you want to disable the new user registration system.  Then go to the web.php route file and change the auth route.  Auth::routes(['register' =&gt; false]);
+Laravel's laravel/ui package provides a quick way to scaffold all of the routes and views you need for authentication using a few simple commands:  composer require laravel/ui  php artisan ui vue --auth
+composer require laravel/ui php artisan ui vue --auth php artisan migrate
+composer require laravel/ui --dev php artisan ui vue --auth 
+php artisan migrate npm install &amp;&amp; npm run dev 
+npm run devCopy

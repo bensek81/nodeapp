@@ -1,0 +1,6 @@
+__code-examples__python__python_append_to_file__?
+file = open(&quot;text.txt&quot;, &quot;w&quot;)  file.write(&quot;Your text goes here&quot;)  file.close()  'r' open for reading (default) 'w' open for writing, truncating the file first 'x' open for exclusive creation, failing if the file already exists 'a' open for writing, appending to the end of the file if it exists
+with open(filename, &quot;a+&quot;) as f:   f.write('Hello World')
+# Open a file with access mode 'a' file_object = open('sample.txt', 'a') &nbsp; # Append 'hello' at the end of file file_object.write('hello') &nbsp; # Close the file file_object.close() 
+f = open(filelocation/name, &quot;a&quot;) f.write(&quot;Now the file has more content!&quot;) f.close()  #open and read the file after the appending: f = open(&quot;C:/test/input.txt&quot;, &quot;r&quot;) print(f.read())
+file = open(&ldquo;testfile.txt&rdquo;, &ldquo;r+&rdquo;)&nbsp;

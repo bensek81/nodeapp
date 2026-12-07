@@ -1,0 +1,2 @@
+__code-examples__javascript__js_parse_string_to_html_elemen__?
+htmlString = &quot;&lt;body&gt;&lt;p&gt;Hello World&lt;/p&gt;&lt;/body&gt;&quot; var parser = new DOMParser(); var doc = parser.parseFromString(htmlString, &quot;text/html&quot;) doc.body

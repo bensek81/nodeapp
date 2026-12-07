@@ -1,0 +1,2 @@
+__code-examples__javascript__onclick_not_getting_called_from_dynamic_generated_data__?
+$(function() {     $(document).on(&quot;click&quot;, '#mydiv', function() {         alert(&quot;You have just clicked on &quot;);     }); });

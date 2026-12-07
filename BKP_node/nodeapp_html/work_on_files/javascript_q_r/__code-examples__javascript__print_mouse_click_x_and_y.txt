@@ -1,0 +1,2 @@
+__code-examples__javascript__print_mouse_click_x_and_y__?
+function printMousePos(event) {   document.body.textContent =     &quot;clientX: &quot; + event.clientX +     &quot; - clientY: &quot; + event.clientY; }  document.addEventListener(&quot;click&quot;, printMousePos);

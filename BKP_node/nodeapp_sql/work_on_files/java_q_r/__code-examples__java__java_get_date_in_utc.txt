@@ -1,0 +1,3 @@
+__code-examples__java__java_get_date_in_utc__?
+OffsetDateTime now = OffsetDateTime.now(ZoneOffset.UTC); System.out.println(now);
+private static Date getCurrentUtcTime() throws ParseException {     SimpleDateFormat simpleDateFormat = new SimpleDateFormat(&quot;yyyy-MMM-dd HH:mm:ss&quot;);     simpleDateFormat.setTimeZone(TimeZone.getTimeZone(&quot;UTC&quot;));     SimpleDateFormat localDateFormat = new SimpleDateFormat(&quot;yyyy-MMM-dd HH:mm:ss&quot;);     return localDateFormat.parse( simpleDateFormat.format(new Date()) ); }

@@ -1,0 +1,4 @@
+__code-examples__css__textarea_%7B_-webkit-box-sizing%3A_border-box%3B_-moz-box-sizing%3A_border-box%3B_box-sizing%3A_border-box%3B_width%3A_100%25%3B_%7D__?
+/* Always keep this code inside your css file*/ *{   box-sizing: border-box; } .div-1{   /* width: 100%; Default - Block Element*/   padding: 10px;   box-sizing: border-box;    /*      content-box is default for box-sizing     content-box will remove border-box effect.   */ } /*   after applying padding [border also will increase the width]   10px added to left and right from padding   the .div-1 width is now 100% + 20px, and that may cause errors in your layout   according to your work.   to solve the problem and force the width to be as i give to it   we use box-sizing =&gt; our div width will not be affected by padding or border */
+*{ box-sizing: border-box; }
+textarea {     -webkit-box-sizing: border-box;     -moz-box-sizing: border-box;     box-sizing: border-box;      width: 100%; } 

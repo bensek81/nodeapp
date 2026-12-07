@@ -1,0 +1,2 @@
+__code-examples__sql__unique_key_in_ms_sql_server__?
+/* To create the Unique Key. Unique Key constraint to enforce uniqueneess of a column i.e. the column  shouldn't allow duplicate values.*/ ALTER TABLE Table_Name ADD CONSTRAINT Constraint_Name UNIQUE (Column_Name)

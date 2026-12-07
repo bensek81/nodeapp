@@ -1,0 +1,2 @@
+__code-examples__javascript__scroll_to_top_in_javascript_duration__?
+scrollToPageTopWithSlowAniemation(){    var scrollToTop = window.setInterval(function() {     var pos = window.pageYOffset;     if ( pos &gt; 0 ) {       window.scrollTo( 0, pos - 20 ); // how far to scroll on each step     } else {       window.clearInterval( scrollToPageTopWithSlowAniemation );     }   }, 16);//16 is the duration }  just copy and call this scrollToPageTopWithSlowAniemation();    

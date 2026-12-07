@@ -1,0 +1,2 @@
+__code-examples__shell__vs_code_set_ubuntu_wsl_as_default_terminal__?
+- Go to vs code &gt; settings.json - Replaces &quot;terminal.integrated.shell.windows&quot; with:  { &quot;terminal.integrated.shell.windows&quot;: &quot;C:\\WINDOWS\\System32\\wsl.exe&quot;, }

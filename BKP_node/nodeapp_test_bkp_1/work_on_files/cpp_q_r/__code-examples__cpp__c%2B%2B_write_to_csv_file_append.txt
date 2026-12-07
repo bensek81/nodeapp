@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_write_to_csv_file_append__?
+// open for output in append mode (create a new file only if the file does not exist) std::ofstream file( file_name, std::ios::app ) ;

@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_shared_pointer__?
+#include &lt;memory&gt; std::shared_ptr&lt;int&gt; foo = std::make_shared&lt;int&gt; (10);
+#include &lt;iostream&gt; #include &lt;memory&gt; &nbsp; void report(std::shared_ptr&lt;int&gt; ptr) {     if (ptr) {         std::cout &lt;&lt; &quot;*ptr=&quot; &lt;&lt; *ptr &lt;&lt; &quot;\n&quot;;     } else {         std::cout &lt;&lt; &quot;ptr is not a valid pointer.\n&quot;;     } } &nbsp; int main() {     std::shared_ptr&lt;int&gt; ptr;     report(ptr); &nbsp;     ptr = std::make_shared&lt;int&gt;(7);     report(ptr); } //output: //ptr is not a valid pointer. //*ptr=7

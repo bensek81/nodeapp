@@ -1,0 +1,7 @@
+__code-examples__php__route_optional_parameter_laravel__?
+Route::get('user/{name?}', function ($name = null) {     return $name; });  Route::get('user/{name?}', function ($name = 'John') {     return $name; }); 
+Route::match(['get', 'post'], '/', function () {     // });  Route::any('/', function () {     // });
+Route::get('user/profile', [UserProfileController::class, 'show'])-&gt;name('profile');
+Route::get('/sample/{param?}', 'SampleController@index');
+// You can make a parameter optional by placing a '?' after the parameter name. // Make sure to give the route's corresponding variable a default value: Route::get('user/{name?}', function ($name = null) {     return $name; });  Route::get('user/{name?}', function ($name = 'John') {     return $name; });
+Route::get('user/{name?}', function ($name = null) {     return $name; });  Route::get('user/{name?}', function ($name = 'John') {     return $name; });

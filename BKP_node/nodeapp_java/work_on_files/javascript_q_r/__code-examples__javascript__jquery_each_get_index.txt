@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_each_get_index__?
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); });
+$( &quot;li&quot; ).each(function( index ) {   console.log( index + &quot;: &quot; + $( this ).text() ); }); 
+$('.testimonial').each(function(){     //if statement here      // use $(this) to reference the current div in the loop     //you can try something like...     if(condition){     }  });

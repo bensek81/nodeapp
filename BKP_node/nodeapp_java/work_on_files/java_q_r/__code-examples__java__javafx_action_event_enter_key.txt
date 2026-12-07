@@ -1,0 +1,2 @@
+__code-examples__java__javafx_action_event_enter_key__?
+import javafx.event.ActionEvent; import javafx.event.EventHandler; import javafx.scene.input.KeyEvent; import javafx.scene.input.KeyCode;  btn.setOnKeyPressed(new EventHandler&lt;KeyEvent&gt;() {         @Override         public void handle(KeyEvent k) {             if (k.getCode().equals(KeyCode.ENTER)) {                 doSomething();             }         } });

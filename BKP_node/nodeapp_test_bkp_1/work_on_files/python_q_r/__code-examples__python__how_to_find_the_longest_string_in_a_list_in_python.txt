@@ -1,0 +1,3 @@
+__code-examples__python__how_to_find_the_longest_string_in_a_list_in_python__?
+a_list = [&quot;a_string&quot;, &quot;the_longest_string&quot;, &quot;string&quot;] longest_string = max(a_list, key=len) print(longest_string)
+def longest(list1):     longest_list = max(len(elem) for elem in list1)     return longest_list

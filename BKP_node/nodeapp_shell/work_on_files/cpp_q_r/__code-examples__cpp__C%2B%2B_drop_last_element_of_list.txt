@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_drop_last_element_of_list__?
+  std::string res;  // sample // do things   if (res.size() &gt; 0 ) res.pop_back();   return res;  // typical next instruction // alternative   return res.substr(0, res.size() - 1);

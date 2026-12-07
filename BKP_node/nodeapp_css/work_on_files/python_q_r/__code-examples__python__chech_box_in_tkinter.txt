@@ -1,0 +1,2 @@
+__code-examples__python__chech_box_in_tkinter__?
+from tkinter import * master = Tk() var1 = IntVar() Checkbutton(master, text=&quot;male&quot;, variable=var1).grid(row=0, sticky=W) var2 = IntVar() Checkbutton(master, text=&quot;female&quot;, variable=var2).grid(row=1, sticky=W) mainloop() 

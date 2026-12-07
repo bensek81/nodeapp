@@ -1,0 +1,2 @@
+__code-examples__python__b12_vegetables_only__?
+for n in range(2,7000):     if not is_prime(n):         carmichael = True         for a in range(1,n):             if Mod(a,n)^n != Mod(a,n):                 carmichael = False                 break         if carmichael:             print n 

@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__nodejs__node_get_current_url__?
+var fullUrl = req.protocol + '://' + req.get('host') + req.originalUrl;const fullUrl = `${req.protocol}://${req.get("host")}${req.originalUrl}`;const https = require("https"); //First require the module 
+
+const url = https://url.com 
+//good practice is to assign the url to a const named url//
+
+app.get("/", function(req, res){
+    https.get(url, function(res){
+        console.log(res);//if you wish to console log the respone from the server
+    });

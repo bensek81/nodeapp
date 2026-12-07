@@ -1,0 +1,3 @@
+__code-examples__javascript__get_the_current_date_time_in_javascript_in_12_hour_format__?
+var time = new Date(); console.log(   time.toLocaleString('en-US', { hour: 'numeric', hour12: true }) );  
+//this will give you date object remove the outer new Date to have  //it as string const today = new Date(new Date().toLocaleString(&quot;en-US&quot;, {     day: '2-digit',     month: '2-digit',     year: 'numeric',     hour: '2-digit',     minute: '2-digit',     second: '2-digit',     hour12: true }));

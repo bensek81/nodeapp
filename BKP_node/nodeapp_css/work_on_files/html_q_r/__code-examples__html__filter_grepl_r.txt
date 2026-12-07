@@ -1,0 +1,3 @@
+__code-examples__html__filter_grepl_r__?
+df1 %&gt;% filter(!grepl(&quot;^x|xx$&quot;, fruit)) ###     fruit group 1   apple     A 2  orange     B 3 banxana     A 4 appxxle     B
+df1 %&gt;% filter(!grepl(&quot;^x|xx$&quot;, fruit))

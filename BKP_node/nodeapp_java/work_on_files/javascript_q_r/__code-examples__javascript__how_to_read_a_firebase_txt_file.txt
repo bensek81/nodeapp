@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_read_a_firebase_txt_file__?
+const ref = this.storage.ref('array.txt'); ref.getDownloadURL().subscribe(data =&gt; {   fetch(data)   .then(function(response) {     response.text().then(function(text) {       console.log(text);     });   }); }); 

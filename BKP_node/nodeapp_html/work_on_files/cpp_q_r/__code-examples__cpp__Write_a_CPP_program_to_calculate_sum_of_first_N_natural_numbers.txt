@@ -1,0 +1,3 @@
+__code-examples__cpp__Write_a_CPP_program_to_calculate_sum_of_first_N_natural_numbers__?
+// Method 1: Mathematical -&gt; Sum up numbers from 1 to n  int sum(int n){ 	return (n * (n+1)) / 2; }  // Method 2: Using a for-loop -&gt; Sum up numbers from 1 to n  int sum(int n){ 	int tempSum = 0;    	for (int i = n; i &gt; 0; i--){      	tempSum += i;       }   	return tempSum;  }  // Method 3: Using recursion -&gt; Sum up numbers from 1 to n  int sum(int n){ 	return n &gt; 0 ? n + sum(n-1) : 0;  }
+ #include &lt;iostream&gt;  using namespace std;  int main(){ 	int N,i,sum=0; 	cin&gt;&gt;N;      for(i=0;i&lt;=N;)      {          sum=sum+N;         N--;      }      cout&lt;&lt;sum; } 

@@ -1,0 +1,4 @@
+__code-examples__shell__vim_set_tab_size__?
+set tabstop=4 
+:set tabstop=2 shiftwidth=2 expandtab :retab  # tabstop		-&gt; Indentation width in spaces # shiftwidth	-&gt; Autoindentation width in spaces # expandtab		-&gt; Use actual spaces instead of tabs # retab			-&gt; Convert existing tabs to spaces
+set shiftwidth=0 set tabstop=4

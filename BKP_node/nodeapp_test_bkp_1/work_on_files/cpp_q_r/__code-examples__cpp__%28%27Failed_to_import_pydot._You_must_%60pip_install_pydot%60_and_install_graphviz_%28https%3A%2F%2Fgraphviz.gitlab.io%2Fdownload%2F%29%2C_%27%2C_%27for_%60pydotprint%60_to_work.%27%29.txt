@@ -1,0 +1,4 @@
+__code-examples__cpp__%28%27Failed_to_import_pydot._You_must_%60pip_install_pydot%60_and_install_graphviz_%28https%3A%2F%2Fgraphviz.gitlab.io%2Fdownload%2F%29%2C_%27%2C_%27for_%60pydotprint%60_to_work.%27%29__?
+pip install pydot==1.2.3
+from keras.models import Sequential from keras.layers import Dense from keras.utils.vis_utils import plot_model import os os.environ[&quot;PATH&quot;] += os.pathsep + 'C:/Program Files (x86)/Graphviz2.38/bin/' model = Sequential() model.add(Dense(2, input_dim=1, activation='relu')) model.add(Dense(1, activation='sigmoid')) plot_model(model, to_file='model_plot.png', show_shapes=True, show_layer_names=True)
+conda uninstall pydot conda uninstall pydotplus conda uninstall graphviz  and then  conda install pydot conda install pydotplus  p.s (graphviz get installed with pydot)

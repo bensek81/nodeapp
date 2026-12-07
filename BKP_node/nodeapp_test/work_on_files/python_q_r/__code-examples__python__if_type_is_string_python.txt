@@ -1,0 +1,4 @@
+__code-examples__python__if_type_is_string_python__?
+isinstance(s, str)
+# python 2 isinstance(s, basestring)  # python 3 isinstance(s, str)
+type('hello world') == str # output: True  type(10) == str # output: False

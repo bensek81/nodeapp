@@ -1,0 +1,2 @@
+__code-examples__html__toggle_font_awesome_icon__?
+&lt;!-- HTML --&gt;     &lt;button class=&quot;btn btn-warning&quot;&gt;       &lt;i id=&quot;tgl&quot; class=&quot;fas fa-star&quot;&gt;&lt;/i&gt;     &lt;/button&gt; &lt;!--  --&gt;  &lt;script&gt;       $('button').click(function () {         $('#tgl').toggleClass('fa-star fa-grin-stars');       });   &lt;/script&gt;

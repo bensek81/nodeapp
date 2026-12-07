@@ -1,0 +1,2 @@
+__code-examples__sql__change_filed_order_in_mysql__?
+ALTER TABLE Employees CHANGE COLUMN empName empName VARCHAR(50) AFTER department;

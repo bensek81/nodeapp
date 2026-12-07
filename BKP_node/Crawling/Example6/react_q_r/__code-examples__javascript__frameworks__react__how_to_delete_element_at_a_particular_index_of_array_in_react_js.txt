@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_delete_element_at_a_particular_index_of_array_in_react_js__?
+var array = [...this.state.people]; // make a separate copy of the array
+  var index = array.indexOf(e.target.value)
+  if (index !== -1) {
+    array.splice(index, 1);
+    this.setState({people: array});
+  }

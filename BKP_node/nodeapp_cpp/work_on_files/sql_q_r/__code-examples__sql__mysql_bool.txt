@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_bool__?
+-- In Mysql, BOOL and BOOLEAN are both aliases for TINYINT. -- zero is considered false. -- any non-zero value is considered true.
+                                     SELECT true, false, TRUE, FALSE, True, False; -- 1 0 1 0 1 0 

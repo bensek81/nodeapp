@@ -1,0 +1,2 @@
+__code-examples__sql__liquibase_update_row__?
+&lt;changeSet author=&quot;name&quot; id=&quot;123&quot;&gt;     &lt;update tableName=&quot;SomeTable&quot;&gt;         &lt;column name=&quot;PropertyToSet&quot; value=&quot;1&quot; /&gt;         &lt;where&gt;otherProperty = 'otherPropertyValue'&lt;/where&gt;     &lt;/update&gt; &lt;/changeSet&gt; 

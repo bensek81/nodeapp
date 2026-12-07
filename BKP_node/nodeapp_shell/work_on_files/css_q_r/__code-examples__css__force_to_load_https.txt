@@ -1,0 +1,2 @@
+__code-examples__css__force_to_load_https__?
+RewriteEngine On RewriteCond %{HTTPS} !=on RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]

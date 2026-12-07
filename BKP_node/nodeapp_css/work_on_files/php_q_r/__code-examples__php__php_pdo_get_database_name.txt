@@ -1,0 +1,2 @@
+__code-examples__php__php_pdo_get_database_name__?
+$pdo-&gt;query('select database()')-&gt;fetchColumn();

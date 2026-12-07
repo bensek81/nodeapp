@@ -1,0 +1,2 @@
+__code-examples__sql__sql_select_most_frequent_value_in_column__?
+SELECT col, COUNT(col) AS value_occurrence FROM m_table GROUP BY col ORDER BY value_occurrence DESC LIMIT 1;  -- Oracle &lt;= 11g SELECT * FROM (SELECT col, COUNT(col) AS value_occurrence FROM m_table GROUP BY col ORDER BY value_occurrence DESC) WHERE rownum = 1;

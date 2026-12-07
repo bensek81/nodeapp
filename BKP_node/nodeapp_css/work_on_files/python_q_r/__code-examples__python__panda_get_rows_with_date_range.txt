@@ -1,0 +1,2 @@
+__code-examples__python__panda_get_rows_with_date_range__?
+#greater than the start date and smaller than the end date mask = (df['date'] &gt; start_date) &amp; (df['date'] &lt;= end_date) df = df.loc[mask]

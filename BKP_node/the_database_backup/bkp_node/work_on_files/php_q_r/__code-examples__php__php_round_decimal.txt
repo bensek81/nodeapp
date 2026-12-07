@@ -1,0 +1,4 @@
+__code-examples__php__php_round_decimal__?
+$value = 1.23456789; $rounded_value = round($value, 2);  // 2 is the precision here we will get 1.23
+// using round() function we can roundoff float values in php $value = 58.24365; round($value, 2); //result 58.24
+&lt;?php  function cutAfterDot($number, $afterDot = 2){ $a = $number * pow(10, $afterDot); $b = floor($a); $c = pow(10, $afterDot); echo &quot;a $a, b $b, c $c&lt;br/&gt;&quot;; return $b/$c ; } echo cutAfterDot(2.05,2);  /* output =   a 205, b 204, c 100  2.04 */  ?&gt;

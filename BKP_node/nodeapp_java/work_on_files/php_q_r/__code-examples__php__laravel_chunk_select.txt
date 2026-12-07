@@ -1,0 +1,2 @@
+__code-examples__php__laravel_chunk_select__?
+DB::table('users')-&gt;chunk(100, function($users) {     foreach ($users as $user)     {         //     } });

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_check_if_cin_didn%27t_get_int__?
+while (std::cout &lt;&lt; &quot;Enter a number&quot; &amp;&amp; !(std::cin &gt;&gt; num)) {     std::cin.clear(); //clear bad input flag     std::cin.ignore(std::numeric_limits&lt;std::streamsize&gt;::max(), '\n'); //discard input     std::cout &lt;&lt; &quot;Invalid input; please re-enter.\n&quot;; } 

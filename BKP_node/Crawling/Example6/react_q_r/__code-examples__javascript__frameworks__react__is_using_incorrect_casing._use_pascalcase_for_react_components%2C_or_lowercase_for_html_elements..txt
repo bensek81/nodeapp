@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__react__is_using_incorrect_casing._use_pascalcase_for_react_components%2C_or_lowercase_for_html_elements.__?
+const GraphWidget = React.createElement(PieChart);
+const components = {
+    PieChart: PieChart
+    ...
+};
+
+const GraphWidget = React.createElement(components['PieChart']); 

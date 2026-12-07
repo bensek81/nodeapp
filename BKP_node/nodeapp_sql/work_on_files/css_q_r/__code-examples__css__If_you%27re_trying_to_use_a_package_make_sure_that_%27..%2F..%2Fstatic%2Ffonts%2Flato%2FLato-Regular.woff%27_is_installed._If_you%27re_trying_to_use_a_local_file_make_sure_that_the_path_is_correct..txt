@@ -1,0 +1,2 @@
+__code-examples__css__If_you%27re_trying_to_use_a_package_make_sure_that_%27..%2F..%2Fstatic%2Ffonts%2Flato%2FLato-Regular.woff%27_is_installed._If_you%27re_trying_to_use_a_local_file_make_sure_that_the_path_is_correct.__?
+/** Use intstead */ @font-face {   font-family: 'MyFont';   src: local('MyFont'), url(fonts/MyFont.woff) format('woff'); }

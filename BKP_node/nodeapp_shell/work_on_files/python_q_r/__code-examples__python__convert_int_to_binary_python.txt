@@ -1,0 +1,7 @@
+__code-examples__python__convert_int_to_binary_python__?
+# Python program to convert decimal to binary       # Function to convert Decimal number   # to Binary number   def decimalToBinary(n):       return bin(n).replace(&quot;0b&quot;, &quot;&quot;)        # Driver code   if __name__ == '__main__':       print(decimalToBinary(8))       print(decimalToBinary(18))       print(decimalToBinary(7))        Output: 1000 1001
+======= Convert Decimal to Binary in Python ======== my_int = 10; #Method 1: using bin n1 = bin(my_int).replace(&quot;0b&quot;, &quot;&quot;)   #1010 or n1 = bin(my_int)[2:]   #Method 2: using format n2 = &quot;{0:b}&quot;.format(my_int)        or n2 = format(my_int, 'b')        #1010 
+def convert_to_binary(number:int):     if number == None:         return &quot;Invalid input&quot;     elif type(number) == float:         return &quot;Float is not Handled&quot;     return format(number, &quot;010b&quot;)  print(convert_to_binary(None)) print(convert_to_binary(100)) print(convert_to_binary(6.5))
+a = 5 #this prints the value of &quot;a&quot; in binary print(bin(a))
+print('{0:b}'.format(3))        # '11' print('{0:8b}'.format(3))       # '      11' print('{0:08b}'.format(3))      # '00000011'  def int2bin(integer, digits):     if integer &gt;= 0:         return bin(integer)[2:].zfill(digits)     else:         return bin(2**digits + integer)[2:] print(int2bin(3, 6))            # '000011'
+ghtrs jh iklouy poiu;iou;oi

@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_Eloquent%2C_group_by_month%2Fyear__?
+$model-&gt;select(DB::raw('count(id) as `data`'), DB::raw(&quot;DATE_FORMAT(created_at, '%m-%Y') new_date&quot;),  DB::raw('YEAR(created_at) year, MONTH(created_at) month')) -&gt;groupby('year','month') -&gt;get();

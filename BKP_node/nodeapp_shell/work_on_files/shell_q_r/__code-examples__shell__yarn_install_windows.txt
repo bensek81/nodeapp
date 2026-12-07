@@ -1,0 +1,7 @@
+__code-examples__shell__yarn_install_windows__?
+npm install --global yarn 
+npm install --global yarn
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | sudo tee /etc/apt/sources.list.d/yarn.list sudo apt update &amp;&amp; sudo apt install yarn
+brew install yarn 
+brew install yarn
+npm install --global yarn   and   https://classic.yarnpkg.com/latest.msi

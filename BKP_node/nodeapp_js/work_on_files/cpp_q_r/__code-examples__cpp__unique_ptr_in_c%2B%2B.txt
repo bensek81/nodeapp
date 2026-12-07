@@ -1,0 +1,2 @@
+__code-examples__cpp__unique_ptr_in_c%2B%2B__?
+#include &lt;iostream&gt; class Entity { public: 	int b = 0; 	Entity() { std::cout &lt;&lt; &quot;[CREATED ENTITY]&quot; &lt;&lt; std::endl; }; 	~Entity() { std::cout &lt;&lt; &quot;[Destroyed ENTITY]&quot; &lt;&lt; std::endl; }; 	void Print() {}; }; int main() {  	{ 		std::unique_ptr&lt;Entity&gt; entity = std::make_unique&lt;Entity&gt;(); 		//std::unique_ptr&lt;Entity&gt; entity1 = entity;//can't copy 		 		entity-&gt;Print(); 		 	}  }

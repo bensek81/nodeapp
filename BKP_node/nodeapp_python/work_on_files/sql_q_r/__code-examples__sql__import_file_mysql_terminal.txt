@@ -1,0 +1,4 @@
+__code-examples__sql__import_file_mysql_terminal__?
+mysql -u&lt;username&gt; -p&lt;password&gt; databaseName &lt; /path/fileName.sql 
+mysql -u username -p new_database &lt; data-dump.sql 
+mysql -u&lt;user_name&gt; -puser_password&gt; &lt;database_name&gt; source /path/db.sql

@@ -1,0 +1,5 @@
+__code-examples__javascript__radio_button_checked_event_jquery__?
+$('#element').click(function() {    if($('#radio_button').is(':checked')) { alert(&quot;it's checked&quot;); } }); 
+$('#radio-button-id').click(function() {   if($('#radio-button-id').is(':checked'))    {      //input where you put a value     $('#program').val(&quot;radio-button-text&quot;);   }                       });
+$('input:radio[name=&quot;postage&quot;]').change(function(){          if ($(this).val() == 'Yes') {             //true         }         else {             //false         }     });
+$(document).ready(function(){   $('#submit_button').click(function() {     if (!$(&quot;input[name='name']:checked&quot;).val()) {        alert('Nothing is checked!');         return false;     }     else {       alert('One of the radio buttons is checked!');     }   }); });

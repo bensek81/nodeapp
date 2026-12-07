@@ -1,0 +1,2 @@
+__code-examples__java__java_stream_find_specific_element__?
+Customer james = customers.stream()   .filter(customer -&gt; &quot;James&quot;.equals(customer.getName()))   .findAny()   .orElse(null);

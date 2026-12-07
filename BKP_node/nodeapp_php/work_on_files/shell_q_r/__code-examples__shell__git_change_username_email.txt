@@ -1,0 +1,5 @@
+__code-examples__shell__git_change_username_email__?
+# FOR ALL REPOS ## change username git config --global user.name &quot;John Doe&quot; ## change email address git config --global user.email &quot;johndoe@example.com&quot;  # FOR CURRENT-DIRECTORY REPO ONLY ## change username git config user.name &quot;John Doe&quot; ## change email address git config user.email &quot;johndoe@example.com&quot;
+git config --global user.name &quot;John Smith&quot; git config --global user.email &quot;johnsmith@example.com&quot;
+git config --global user.email &quot;your_email@abc.com&quot; 
+$ git config --global user.email &quot;email@example.com&quot;

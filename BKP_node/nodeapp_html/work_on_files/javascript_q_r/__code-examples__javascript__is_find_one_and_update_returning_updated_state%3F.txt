@@ -1,0 +1,2 @@
+__code-examples__javascript__is_find_one_and_update_returning_updated_state%3F__?
+// Pass {new: true} if you want the updated result in the doc variable: Cat.findOneAndUpdate({age: 17}, {$set:{name:&quot;Naomi&quot;}}, {new: true}, (err, doc) =&gt; {     if (err) {         console.log(&quot;Something wrong when updating data!&quot;);     }      console.log(doc); });

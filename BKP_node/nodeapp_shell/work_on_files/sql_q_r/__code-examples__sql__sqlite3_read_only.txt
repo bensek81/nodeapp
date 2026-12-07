@@ -1,0 +1,2 @@
+__code-examples__sql__sqlite3_read_only__?
+sqlite3 -cmd &quot;.timeout 5000&quot; &quot;file:/pathto/mydb?mode=ro&quot;

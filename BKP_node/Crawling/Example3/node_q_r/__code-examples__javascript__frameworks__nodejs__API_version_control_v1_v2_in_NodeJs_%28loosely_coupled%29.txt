@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__API_version_control_v1_v2_in_NodeJs_%28loosely_coupled%29__?
+import * as express from 'express';
+
+// v1/get-ride.js
+const router = express.Router();
+router.post('/rides/:id', dep.verifyToken(), (req, res) => {
+    // Your code
+});
+app.use('/v1', router);
+
+
+// v2/get-ride.js
+const router = express.Router();
+router.post('/rides/:id', dep.verifyToken(), (req, res) => {
+    // Your code
+});
+app.use('/v2', router);

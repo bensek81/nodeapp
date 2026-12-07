@@ -1,0 +1,4 @@
+__code-examples__php__current_time_in_laravel_migration__?
+$table-&gt;timestamp('created_at')-&gt;default(DB::raw('CURRENT_TIMESTAMP'));
+$table-&gt;timestamp('created_at')-&gt;useCurrent();
+$table-&gt;timestamp('column_name')-&gt;useCurrent();

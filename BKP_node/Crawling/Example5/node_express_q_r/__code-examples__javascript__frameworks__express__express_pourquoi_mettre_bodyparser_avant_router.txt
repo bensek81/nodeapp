@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__express__express_pourquoi_mettre_bodyparser_avant_router__?
+// Vous devez vous assurer que vous définissez toutes les configurations 
+// AVANT de définir les itinéraires. Si vous le faites, 
+// vous pouvez continuer à utiliser express.bodyParser().
+
+var express = require('express'),
+    app     = express(),
+    port    = parseInt(process.env.PORT, 10) || 8080;
+
+app.configure(function(){
+  app.use(express.bodyParser());
+  app.use(app.router);
+});
+
+app.listen(port);
+
+app.post("/someRoute", function(req, res) {
+  console.log(req.body);
+  res.send({ status: 'SUCCESS' });
+});

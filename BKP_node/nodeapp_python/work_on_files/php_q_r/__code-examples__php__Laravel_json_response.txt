@@ -1,0 +1,6 @@
+__code-examples__php__Laravel_json_response__?
+return response()-&gt;json(['name' =&gt; 'Abigail', 'state' =&gt; 'CA']);
+return response()-&gt;json([     'name' =&gt; 'Abigail',     'state' =&gt; 'CA', ]);
+return Response::json([     'hello' =&gt; $value ], 201); // Status code here
+return response()-&gt;json($array);
+public function getOrgById(Request $request){     // do something here...     return response()-&gt;json(array('foo' =&gt; 'bar')); } 

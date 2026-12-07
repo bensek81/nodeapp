@@ -1,0 +1,5 @@
+__code-examples__cpp__string_c%2B%2B_if_letter_is_lowercase__?
+for(int i=0;i&lt;str.size();i++){ int c = str[i];          if (islower(c))               str[i] = toupper(c); }
+str[i] = toupper(str[i]);
+if (isupper(str[i])) { 	// str[i] is uppercase }
+char test='a'; cout&lt;&lt;isalpha(test);

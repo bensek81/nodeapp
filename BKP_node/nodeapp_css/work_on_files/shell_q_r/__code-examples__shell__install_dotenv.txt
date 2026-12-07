@@ -1,0 +1,7 @@
+__code-examples__shell__install_dotenv__?
+# Install dotenv via: pip3 install python-dotenv  # Load .env file using: from dotenv import load_dotenv load_dotenv()  # Use the variable with: import os os.getenv(&quot;ACCESS_KEY&quot;) 
+# For python users only pip install python-dotenv
+require('dotenv').config();  console.log(process.env.MY_ENV_VAR);
+# with npm  npm install dotenv   # or with Yarn  yarn add dotenv
+pip install python-dotenv
+# with npm npm install dotenv  # or with Yarn yarn add dotenv

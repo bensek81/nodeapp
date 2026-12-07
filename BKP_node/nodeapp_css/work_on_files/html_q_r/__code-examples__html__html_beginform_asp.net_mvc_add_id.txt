@@ -1,0 +1,3 @@
+__code-examples__html__html_beginform_asp.net_mvc_add_id__?
+&lt;% using (Html.BeginForm(null, null, FormMethod.Post, new { id = &quot;signupform&quot; }))    { } %&gt;
+&lt;form asp-controller=&quot;Account&quot; asp-action=&quot;Register&quot; method=&quot;post&quot; id=&quot;signupform&quot; role=&quot;form&quot;&gt;&lt;/form&gt;

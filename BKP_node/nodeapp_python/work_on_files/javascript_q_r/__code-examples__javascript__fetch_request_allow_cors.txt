@@ -1,0 +1,2 @@
+__code-examples__javascript__fetch_request_allow_cors__?
+// From http://foo.com/ fetch('http://bar.com/data.json', {      mode: 'no-cors' // 'cors' by default }).then(function(response) {     // Do something with response });

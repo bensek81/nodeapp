@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_detect_collision__?
+if (rect1.x &lt; rect2.x + rect2.width &amp;&amp;    rect1.x + rect1.width &gt; rect2.x &amp;&amp;    rect1.y &lt; rect2.y + rect2.height &amp;&amp;    rect1.y + rect1.height &gt; rect2.y) {     // collision detected! }

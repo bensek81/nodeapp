@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_keyboard_is_open_or_not_in_android__?
+KeyboardUtils.addKeyboardToggleListener(this, new KeyboardUtils.SoftKeyboardToggleListener() {     @Override     public void onToggleSoftKeyboard(boolean isVisible)     {         Log.d(&quot;keyboard&quot;, &quot;keyboard visible: &quot;+isVisible);     } }); 

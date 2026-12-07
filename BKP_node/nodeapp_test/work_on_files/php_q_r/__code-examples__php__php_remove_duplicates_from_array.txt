@@ -1,0 +1,7 @@
+__code-examples__php__php_remove_duplicates_from_array__?
+&lt;?php $fruits_list = array('Orange',  'Apple', ' Banana', 'Cherry', ' Banana'); $result = array_unique($fruits_list); print_r($result); ?&gt;    Output:  Array ( [0] =&gt; Orange [1] =&gt; Apple [2] =&gt; Banana [3] =&gt; Cherry ) 
+ &lt;?php $input&nbsp;=&nbsp;array(&quot;a&quot;&nbsp;=&gt;&nbsp;&quot;green&quot;,&nbsp;&quot;red&quot;,&nbsp;&quot;b&quot;&nbsp;=&gt;&nbsp;&quot;green&quot;,&nbsp;&quot;blue&quot;,&nbsp;&quot;red&quot;); $result&nbsp;=&nbsp;array_unique($input); print_r($result); ?&gt;  Array (     [a] =&gt; green     [0] =&gt; red     [1] =&gt; blue )
+&lt;?php $a=array(&quot;a&quot;=&gt;&quot;red&quot;,&quot;b&quot;=&gt;&quot;green&quot;,&quot;c&quot;=&gt;&quot;red&quot;); print_r(array_unique($a)); ?&gt; Output : Array ( [a] =&gt; red [b] =&gt; green )  Example 2:   $array = array(1, 2, 2, 3); $array = array_unique($array);  Output : Array is now (1, 2, 3)      
+&lt;?php $list_programming_language = array('C#',  'C++', 'PHP', 'C#', 'PHP'); $result = array_unique($list_programming_language); print_r($result); ?&gt;    // ==&gt; 'C#',  'C++', 'PHP'
+&lt;?php $input = array(&quot;a&quot; =&gt; &quot;green&quot;, &quot;red&quot;, &quot;b&quot; =&gt; &quot;green&quot;, &quot;blue&quot;, &quot;red&quot;); $result = array_unique($input); print_r($result); ?&gt;  Array (     [a] =&gt; green     [0] =&gt; red     [1] =&gt; blue )
+&lt;?php $fruits_list = array('Orange',  'Apple', ' Banana', 'Cherry', ' Banana'); $result = array_unique($fruits_list); print_r($result); ?&gt;

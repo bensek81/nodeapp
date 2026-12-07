@@ -1,0 +1,2 @@
+__code-examples__php__php_implode_multidimensional_array__?
+$users = [ 	'users' =&gt; ['user1@example.com','user2@example.com'], 	'admins' =&gt; ['admin1@example.com', 'admin2@example.com'] ];  // function to convert array of arrays to string function implodeArrayofArrays($array, $glue  = ', ') {         $output = '';         foreach ($array as $subarray) {             $output .= implode($separator, $subarray);         }         return $output; }  echo implodeArrayofArrays($users);  // &quot;user1@example.com, user2@example.com, admin1@example.com, admin2@example.com&quot;

@@ -1,0 +1,4 @@
+__code-examples__java__retrofit_android__?
+def retrofit_version = &quot;2.9.0&quot; implementation &quot;com.squareup.retrofit2:retrofit:$retrofit_version&quot; implementation &quot;com.squareup.retrofit2:converter-gson:$retrofit_version&quot;
+implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+public interface GitHubService {   @GET(&quot;users/{user}/repos&quot;)   Call&lt;List&lt;Repo&gt;&gt; listRepos(@Path(&quot;user&quot;) String user); }

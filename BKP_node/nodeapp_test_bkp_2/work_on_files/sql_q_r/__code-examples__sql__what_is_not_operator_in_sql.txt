@@ -1,0 +1,4 @@
+__code-examples__sql__what_is_not_operator_in_sql__?
+(NOT) operator excluding given For example: Select last_name, job_id From Employees Where &quot;Not&quot; job_id = 'ABC'; 
+Returns true if a record DOESN&rsquo;T meet the condition. Example: Returns true if the user&rsquo;s first_name doesn&rsquo;t end with &lsquo;son&rsquo;. SELECT * FROM users WHERE first_name NOT LIKE '%son';
+ (NOT) operator excluding given For example: Select last_name, job_id From Employees Where &quot;Not&quot; job_id = 'ABC'; 

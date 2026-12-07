@@ -1,0 +1,2 @@
+__code-examples__cpp__linq_select_where_string_equals_%22String%22__?
+AllApplications.Where(x =&gt; x.Name.ToUpperInvariant().Contains(txtSearch.Text.ToUpperInvariant()))).ToList(); 

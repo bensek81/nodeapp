@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_accessing_in_priority_queue__?
+/* Program to access an element of highest priority */ &nbsp; #include&lt;iostream&gt; #include&lt;queue&gt;&nbsp;&nbsp;&nbsp;&nbsp; //Header-file for queue using namespace std; &nbsp; &nbsp; int main() { priority_queue&lt;int&gt; p1; p1.push(35);&nbsp;&nbsp;&nbsp;  p1.push(40); p1.push(95); p1.push(25); &nbsp;&nbsp; cout&lt;&lt;p1.top();&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; //fetch element of highest priority(maximum element) i.e 95 } 

@@ -1,0 +1,2 @@
+__code-examples__css__sweetalert2_if_else__?
+swal({   title: 'Input something',   input: 'text',   showCancelButton: true,   inputValidator: function(value) {     return new Promise(function(resolve, reject) {       if (value) {         resolve();       } else {         reject('You need to write something!');       }     });   } }).then(function(result) {   swal({     type: 'success',     html: 'You entered: ' + result   }); })

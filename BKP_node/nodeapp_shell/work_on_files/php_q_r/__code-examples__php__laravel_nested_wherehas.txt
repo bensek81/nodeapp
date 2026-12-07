@@ -1,0 +1,2 @@
+__code-examples__php__laravel_nested_wherehas__?
+// given $user and $search: $packages = Package::where('alias','like',&quot;%$search%&quot;)   -&gt;whereHas('product.membership.club.user', function ($q) use ($user) {     $q-&gt;whereId($user-&gt;id);   })-&gt;get(); 

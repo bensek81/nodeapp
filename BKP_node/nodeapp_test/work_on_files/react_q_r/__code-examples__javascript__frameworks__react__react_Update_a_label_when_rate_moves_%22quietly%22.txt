@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react_Update_a_label_when_rate_moves_%22quietly%22__?
+<Rating
+  quiet
+  onHover={(rate) => document.getElementById('label-quiet-onrate').innerHTML = rate || ''}
+/>

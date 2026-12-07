@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__how_ot_send_user_agent_in_nodejs_https_header__?
+const options = {
+  hostname: 'www.panda.tv',
+  path: 'ajax_chatinfo?roomid=89757',
+  headers: { 'User-Agent': 'Mozilla/5.0' }
+};
+
+http.get(options, function(res) {
+  res.on('data', function(chunk) { console.log(chunk) });
+});http.get({ url: 'http://www.panda.tv/ajax_chatinfo?roomid=89757',
+    agent: 'Mozilla/5.0' }, function(res) {
+    res.on('data', function(chunk) {
+        doSomething();
+    });
+});

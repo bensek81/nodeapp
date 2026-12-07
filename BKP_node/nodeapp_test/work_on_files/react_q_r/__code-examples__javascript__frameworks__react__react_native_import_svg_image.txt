@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__react_native_import_svg_image__?
+yarn add react-native-svg         
+yarn add react-native-svg-uri
+npx react-native link react-native-svg
+...
+import * as React from 'react';
+import SvgUri from 'react-native-svg-uri'; // SVG Package
+import testSvg from './test.svg';          // SVG File
+export default () => (
+  <SvgUri width="200" height="200" svgXmlData={testSvg}/>
+);__code-examples__javascript__frameworks__react__react_native_import_svg_image__?
+npm add react-native-svg --save
+npm install react-native-svg-transformer --save
+
+
+//Add this this to metro.config.js
+const { getDefaultConfig } = require("metro-config");
+
+module.exports = (async () => { 
+	const {  
+		resolver: { 
+			sourceExts, 
+			assetExts 
+		}  
+	} = await getDefaultConfig(); 
+
+	return {
+		transformer: {      
+			babelTransformerPath: require.resolve("react-native-svg-transformer")    
+		},    
+		resolver: {
+			assetExts: assetExts.filter(ext => ext !== "svg"),
+			sourceExts: [...sourceExts, "svg"]    
+		}};
+})();

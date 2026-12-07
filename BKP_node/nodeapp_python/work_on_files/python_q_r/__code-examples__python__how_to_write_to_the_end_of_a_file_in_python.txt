@@ -1,0 +1,4 @@
+__code-examples__python__how_to_write_to_the_end_of_a_file_in_python__?
+with open(filename, &quot;a+&quot;) as f:   f.write('Hello World')
+# Open a file with access mode 'a' file_object = open('sample.txt', 'a') &nbsp; # Append 'hello' at the end of file file_object.write('hello') &nbsp; # Close the file file_object.close() 
+file = open('sample.txt', 'a') #the important part is to open it in mode 'a' #when you open a file in mode 'a' it start writing at the end of it file.write(&quot;yes you are&quot;)    #lets say the file contained this string &quot;i am a file &quot; #so after we executed line 3 the string will be &quot;i am a file yes you are&quot;

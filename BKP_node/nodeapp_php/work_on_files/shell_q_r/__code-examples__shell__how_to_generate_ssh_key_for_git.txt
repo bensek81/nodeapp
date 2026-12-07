@@ -1,0 +1,7 @@
+__code-examples__shell__how_to_generate_ssh_key_for_git__?
+Generate SSH Key: $ ssh-keygen -t rsa -C &quot;email@example.com&quot;  Add public key to git: $ cat ~/.ssh/id_rsa.pub (copy all) - Open web browser and paste the output on the client settings you use.  Start SSH agent: $ eval &quot;$(ssh-agent -s)&quot;  Add private key to SSH agent: $ ssh-add ~/.ssh/id_rsa
+$ ssh-keygen -t rsa -b 4096 -C &quot;your_email@example.com&quot;
+### ADD SSH key to Github  ###  # Check if you have a key? ssh-add -l  # If not? then follow steps to generate key ssh-keygen -t rsa -b 4096 -C your__gmail  # Now for copy the key use xclip tool or just goto file and copy sudo apt install xclip xclip -sel clip &lt; ~/.ssh/id_rsa.pub  # Now goto github.com and goto settings  # select  SSH and GPG keys # New SSH key # Enter &quot;your__choice__name&quot; in title field... # Paste your public key into the Key field # Click Add SSH key  DONE!!!     
+Step1: in git bash type this $ ssh-keygen -t ed25519 -C &quot;your_email@example.com&quot;  Step2: start the ssh-agent in the background $ eval &quot;$(ssh-agent -s)&quot;  Step3: Add your SSH private key to the ssh-agent. $ ssh-add ~/.ssh/id_ed25519  Step4: Generate public key  $ cat ~/.ssh/id_ed25519.pub  Step5: Copy and Paste the generate key to your github SSH key Done!
+$ ssh-add ~/.ssh/id_rsa
+$ ssh-keygen -t ed25519 -C &quot;your_email@example.com&quot;

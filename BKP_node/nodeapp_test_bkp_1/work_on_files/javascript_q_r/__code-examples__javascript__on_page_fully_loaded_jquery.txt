@@ -1,0 +1,2 @@
+__code-examples__javascript__on_page_fully_loaded_jquery__?
+$(window).load(function () {     .... });  If you have to wait for an iframe (and do not care about the assets, just the  DOM) - try this:  $(document).ready(function() {      $('iframe').load(function() {         // do something     }); });

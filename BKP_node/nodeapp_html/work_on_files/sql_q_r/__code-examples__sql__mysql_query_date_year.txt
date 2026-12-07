@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_query_date_year__?
+SELECT book_name,dt_of_pub,YEAR(dt_of_pub) FROM book_mast WHERE YEAR(dt_of_pub)&gt;2003;  

@@ -1,0 +1,2 @@
+__code-examples__python__python_displaying_the_time__?
+import datetime now = datetime.datetime.now() print (&quot;Current date and time : &quot;) print (now.strftime(&quot;%Y-%m-%d %H:%M:%S&quot;))  

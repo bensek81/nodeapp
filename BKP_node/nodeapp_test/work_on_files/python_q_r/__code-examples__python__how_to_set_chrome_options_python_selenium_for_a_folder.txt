@@ -1,0 +1,2 @@
+__code-examples__python__how_to_set_chrome_options_python_selenium_for_a_folder__?
+chromeOptions = webdriver.ChromeOptions() prefs = {&quot;download.default_directory&quot; : &quot;/some/path&quot;} chromeOptions.add_experimental_option(&quot;prefs&quot;,prefs) chromedriver = &quot;path/to/chromedriver.exe&quot; driver = webdriver.Chrome(executable_path=chromedriver, chrome_options=chromeOptions)

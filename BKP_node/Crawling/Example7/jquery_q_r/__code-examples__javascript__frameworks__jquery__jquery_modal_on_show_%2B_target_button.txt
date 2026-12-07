@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__jquery_modal_on_show_%2B_target_button__?
+$('#myModal').modal('toggle');
+$('#myModal').modal('show');
+$('#myModal').modal('hide');__code-examples__javascript__frameworks__jquery__jquery_modal_on_show_%2B_target_button__?
+$('#delete-file-modal').on('show.bs.modal', function (event) {
+    console.log(event.relatedTarget);
+});

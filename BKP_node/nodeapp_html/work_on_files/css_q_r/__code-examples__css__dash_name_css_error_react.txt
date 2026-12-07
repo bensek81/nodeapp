@@ -1,0 +1,2 @@
+__code-examples__css__dash_name_css_error_react__?
+import React from 'react' import styleable from 'react-styleable'  import css from './index.css'  class MyComponent extends React.Component {   render() { return (     //for this.props.css.product-image, for example, see the following     &lt;div className={this.props.css['product-image']}&gt;&lt;/div&gt;   ) } }  export styleable(css)(MyComponent)

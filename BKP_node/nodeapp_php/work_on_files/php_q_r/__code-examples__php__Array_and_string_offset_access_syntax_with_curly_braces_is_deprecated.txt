@@ -1,0 +1,2 @@
+__code-examples__php__Array_and_string_offset_access_syntax_with_curly_braces_is_deprecated__?
+Let's say you have something like this in your code:  $str = &quot;test&quot;; echo($str{0});  since PHP 7.4 curly braces method to get individual characters inside a string has been deprecated, so change the above syntax into this:  $str = &quot;test&quot;; echo($str[0]);

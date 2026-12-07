@@ -1,0 +1,18 @@
+3026
+
+Tue Oct 12 2021 10:58:43 GMT+0100 (GMT+01:00)
+
+ oracle user last connection date
+
+SELECT
+  max(TIMESTAMP),
+  A.USERNAME
+FROM
+  DBA_AUDIT_TRAIL A
+WHERE
+  ACTION_NAME = 'LOGON'
+GROUP BY
+  USERNAME
+ORDER BY
+  1 DESC;
+

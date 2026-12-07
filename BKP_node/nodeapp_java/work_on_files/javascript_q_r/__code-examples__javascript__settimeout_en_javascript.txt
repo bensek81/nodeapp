@@ -1,0 +1,7 @@
+__code-examples__javascript__settimeout_en_javascript__?
+setTimeout(function(){  	alert(&quot;Sup!&quot;);  }, 2000);//wait 2 seconds
+setTimeout(() =&gt; { alert('Hello') }, 1000)
+setTimeout(function(){  	console.log(&quot;hello&quot;); }, 3000); //wait for atleast  3 seconds before console logging
+console.log('hello'); setTimeout(() =&gt; {   console.log('async message that appears on the screen in 1 second') }, 1000); console.log('world');  // hello // world // async message that appears on the screen in 1 second
+// wait 1000ms and then run func() let myTimeout = setTimeout(func, 1000); // cancel the timeout clearTimeout(myTimeout);
+function doHomeWork(subject, callback){     setTimeout(callback,500);     console.log(&quot;doing my homework:&quot;, subject) }  doHomeWork(&quot;Maths&quot;, function(){console.log(&quot;finished my homework&quot;);}); 

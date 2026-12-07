@@ -1,0 +1,2 @@
+__code-examples__cpp__number_of_squares_with_odd_side_length_on_chessboard__?
+#include &lt;iostream&gt; using namespace std;  int main()  { 	ios_base::sync_with_stdio(false); 	cin.tie(NULL); 	int t;// no. of test cases 	cin&gt;&gt;t; 	while(t--) 	{ 	    int n; 	    cin&gt;&gt;n;// no. of square in a row or a coloumn of chess board 	    int i=1; 	    int ans=0; 	    while(i&lt;=n) 	    { 	        ans=pow((n-i+1),2); 	        i=i+2; 	    } 	    cout&lt;&lt;ans&lt;&lt;endl; 	} 	return 0; } 

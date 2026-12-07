@@ -1,0 +1,2 @@
+__code-examples__php__convert_comma_separated_number_to_number_in_php__?
+$number = '1,000.5669'; $number = (float) str_replace(',', '', $number); var_dump($number); 

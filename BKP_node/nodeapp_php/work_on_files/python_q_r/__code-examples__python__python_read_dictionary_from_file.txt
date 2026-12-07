@@ -1,0 +1,2 @@
+__code-examples__python__python_read_dictionary_from_file__?
+import ast  with open(&quot;/path/to/file&quot;, &quot;r&quot;) as data:     dictionary = ast.literal_eval(data.read())

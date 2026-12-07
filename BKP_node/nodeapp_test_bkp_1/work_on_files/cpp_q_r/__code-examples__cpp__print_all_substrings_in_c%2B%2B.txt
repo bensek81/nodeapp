@@ -1,0 +1,2 @@
+__code-examples__cpp__print_all_substrings_in_c%2B%2B__?
+void printsubstr(string s, int n){     for(int i=0;i&lt;n;i++){         for(int j=1;j&lt;=n-i;j++){             cout&lt;&lt;s.substr(i,j)&lt;&lt;endl;         }     } }

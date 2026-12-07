@@ -1,0 +1,2 @@
+__code-examples__python__how_to_do_collision_detection_in_pygame__?
+#making stuff to collide player=pygame.Rect(whatever you want) villian=pygame.Rect(whatever you want)  #making the detection if villian.colliderect(player): 	print (&quot;villian got you oh no!&quot;)#this can be something different     

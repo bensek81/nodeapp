@@ -1,0 +1,2 @@
+__code-examples__sql__pdo_mysql_insert__?
+&lt;?php $pdo = new PDO('mysql:host=localhost;dbname=test', 'username', 'password'); &nbsp; $statement = $pdo-&gt;prepare(&quot;INSERT INTO users (email, vorname, nachname) VALUES (?, ?, ?)&quot;); $statement-&gt;execute(array('info@php-einfach.de', 'Klaus', 'Neumann'));&nbsp;&nbsp;  ?&gt; 

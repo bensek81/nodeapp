@@ -1,0 +1,7 @@
+__code-examples__cpp__pow_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cmath&gt; using namespace std; int main () {   double base, exponent, result;		   base = 3.4;	   exponent = 4.4;	   result = pow(base, exponent);		   cout &lt;&lt; base &lt;&lt; &quot;^&quot; &lt;&lt; exponent &lt;&lt; &quot; = &quot; &lt;&lt; result;		   return 0; }
+pow(base, exponent); //must #include &lt;cmath&gt; to use pow()  example:   #include &lt;iostream&gt; #include &lt;cmath&gt; //must include this library  int main () {   	int y;  	int x =10;    	y = pow(x,2); // y = x^2 }
+#include &lt;cmath&gt; pow(base, exponent);
+#include&lt;cmath&gt; //header file for pow fun      pow(a,b)    // a^b   
+int base = 3; int power = 5; pow(double(base), double(power));
+template&lt;class T&gt;T Pow(T n,T p)  {    T res = n;    for(T i = 1; i &lt; p; i++)        res *= n;     return res;  } //Example: Pow(2,3) = 8

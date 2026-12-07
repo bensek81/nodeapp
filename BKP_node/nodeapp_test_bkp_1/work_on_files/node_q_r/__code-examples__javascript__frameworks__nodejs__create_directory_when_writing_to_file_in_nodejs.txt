@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__create_directory_when_writing_to_file_in_nodejs__?
+fs.mkdir now accepts a { recursive: true } option like so:
+
+// Creates /tmp/a/apple, regardless of whether `/tmp` and /tmp/a exist.
+fs.mkdir('/tmp/a/apple', { recursive: true }, (err) => {
+  if (err) throw err;
+});

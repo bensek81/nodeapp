@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_user_access_to_database__?
+GRANT ALL PRIVILEGES ON dbTest.* To 'user'@'hostname' IDENTIFIED BY 'password';
+mysql&gt; GRANT ALL PRIVILEGES ON database_name.* TO 'username'@'localhost'; 
+CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password'; 

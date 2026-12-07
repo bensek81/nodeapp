@@ -1,0 +1,4 @@
+__code-examples__php__choose_a_random_word_from_an_array_php__?
+$items = array(1, 2, 3, 4, 5); echo $items[array_rand($items)];
+&lt;?php //array_rand ( array $array [, int $num = 1 ] )  $input&nbsp;=&nbsp;array(&quot;Neo&quot;,&nbsp;&quot;Morpheus&quot;,&nbsp;&quot;Trinity&quot;,&nbsp;&quot;Cypher&quot;,&nbsp;&quot;Tank&quot;); $rand_keys&nbsp;=&nbsp;array_rand($input,&nbsp;2); echo&nbsp;$input[$rand_keys[0]]&nbsp;.&nbsp;&quot;\n&quot;; echo&nbsp;$input[$rand_keys[1]]&nbsp;.&nbsp;&quot;\n&quot;; ?&gt;  
+&lt;?php // array_rand() + shuffle $answers = Array('Hello!','Salut!','Vivat!','Chao!','Привет'); shuffle($answers); echo $answers[array_rand($answers)];  // I use it for BotMan: $botman-&gt;hears('Hi', function ($bot) {     $answers = Array('Hello!','Salut!','Vivat!','Chao!','Привет');     shuffle($answers);     $bot-&gt;reply($answers[array_rand($answers)]); });

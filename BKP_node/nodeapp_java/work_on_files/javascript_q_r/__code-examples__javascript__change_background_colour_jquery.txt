@@ -1,0 +1,2 @@
+__code-examples__javascript__change_background_colour_jquery__?
+$(document).ready(function() {   $(&quot;button&quot;).mouseover(function() {     var p = $(&quot;p#44.test&quot;).css(&quot;background-color&quot;, &quot;yellow&quot;);     p.hide(1500).show(1500);     p.queue(function() {       p.css(&quot;background-color&quot;, &quot;red&quot;);     });   }); }); 

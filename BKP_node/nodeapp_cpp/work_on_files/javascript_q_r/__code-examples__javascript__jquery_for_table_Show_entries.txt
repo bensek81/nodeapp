@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_for_table_Show_entries__?
+$(document).ready(function() { &nbsp;&nbsp;&nbsp;&nbsp;$('#example').DataTable( { &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&quot;lengthMenu&quot;: [[10, 25, 50, -1], [10, 25, 50, &quot;All&quot;]] &nbsp;&nbsp;&nbsp;&nbsp;} ); } ); 

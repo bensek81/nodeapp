@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__dynamic_select_option_dropdown_in_jquery__?
+var temp = "myValue";
+
+// Create New Option.
+var newOption = $('<option>');
+newOption.attr('value', temp).text(temp);
+
+// Append that to the DropDownList.
+$('#dptcentres_edit').append(newOption);
+
+// Select the Option.
+$("#dptcentres_edit > [value=" + temp + "]").attr("selected", "true");

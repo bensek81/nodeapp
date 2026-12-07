@@ -1,0 +1,2 @@
+__code-examples__sql__sql_server_stored_procedure_return_resultset__?
+CREATE PROC myproc AS  BEGIN      SELECT name FROM SYSOBJECTS END go  DECLARE @t TABLE (name varchar(100)) INSERT @t (name) exec myproc

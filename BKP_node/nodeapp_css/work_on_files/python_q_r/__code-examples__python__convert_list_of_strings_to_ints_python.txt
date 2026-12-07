@@ -1,0 +1,7 @@
+__code-examples__python__convert_list_of_strings_to_ints_python__?
+test_list = ['1', '4', '3', '6', '7']   int_list = [int(i) for i in test_list]
+Use the map function (in Python 2.x): results = map(int, results)  In Python 3, you will need to convert the result from map to a list: results = list(map(int, results))
+[int(s) for s in example_string.split(',')] 
+&gt;&gt;&gt; example_string = '0, 0, 0, 11, 0, 0, 0, 0, 0, 19, 0, 9, 0, 0, 0, 0, 0, 0, 11' &gt;&gt;&gt; list(map(int, example_string.split(',')))  # Python 3, in Python 2 the list() call is redundant [0, 0, 0, 11, 0, 0, 0, 0, 0, 19, 0, 9, 0, 0, 0, 0, 0, 0, 11] &gt;&gt;&gt; [int(s) for s in example_string.split(',')] [0, 0, 0, 11, 0, 0, 0, 0, 0, 19, 0, 9, 0, 0, 0, 0, 0, 0, 11] 
+# Example usage using list comprehension: # Say you have the following list of lists of strings and want integers x = [['565.0', '575.0'], ['1215.0', '245.0'], ['1740.0', '245.0']] list_of_integers = [[int(float(j)) for j in i] for i in x]  print(list_of_integers) --&gt; [[565, 575], [1215, 245], [1740, 245]]  # Note, if the strings don't have decimals, you can omit float()
+test_list = ['1', '4', '3', '6', '7']     # Printing original list  print (&quot;Original list is : &quot; + str(test_list))     # using naive method to  # perform conversion  for i in range(0, len(test_list)):      test_list[i] = int(test_list[i])            # Printing modified list   print (&quot;Modified list is : &quot; + str(test_list))  

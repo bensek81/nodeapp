@@ -1,0 +1,2 @@
+__code-examples__cpp__C%2B%2B_prime_number_check__?
+// 6k+-1 optimisation bool is_prime6(int num) {   int i;   if (num == 1)     return false;   if (num &lt;= 3)     return true;   if (num % 2 == 0 || num % 3 == 0)     return false;   if (num &lt; 25)     return true;   for (i = 5; i * i &lt;= num; i += 6)     if (num % i == 0 || num % (i + 2) == 0)       return false;   return true; }

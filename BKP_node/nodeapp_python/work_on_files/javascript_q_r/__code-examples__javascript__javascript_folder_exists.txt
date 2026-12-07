@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_folder_exists__?
+const fs = require('fs');  // directory to check if exists const dir = './uploads';  // check if directory exists fs.access(dir, (err) =&gt; {     console.log(`Directory ${err ? 'does not exist' : 'exists'}`); }); 

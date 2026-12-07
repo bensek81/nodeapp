@@ -1,0 +1,2 @@
+__code-examples__javascript__%24.post_jquery_beforesend_loader__?
+$(&quot;#loading&quot;).ajaxStart(function(){    $(this).show();  });  $(&quot;#loading&quot;).ajaxComplete(function(){    $(this).hide();  }); 

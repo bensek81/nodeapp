@@ -1,0 +1,2 @@
+__code-examples__java__update_query_jpa__?
+@Modifying @Transactional //helps with exception: Executing an update/delete query @Query(&quot;update User u set u.active = false where u.lastLoginDate &lt; :date&quot;) void deactivateUsersNotLoggedInSince(@Param(&quot;date&quot;) LocalDate date);

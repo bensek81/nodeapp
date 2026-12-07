@@ -1,0 +1,5 @@
+__code-examples__php__laravel_sum_relationship_column__?
+Product::where('id',$id)-&gt;sum('quantity');
+Auth::user()-&gt;products-&gt;sum('price'); 
+$balance = DB::table('data')-&gt;where('user_id' '=' $id)-&gt;sum('balance');
+Auth::user()-&gt;products-&gt;sum('price'); // And on your App/User.php you need someting like this: public function products(){   return Products::where('id_buyer', Auth::user()-&gt;id)-&gt;get(); }

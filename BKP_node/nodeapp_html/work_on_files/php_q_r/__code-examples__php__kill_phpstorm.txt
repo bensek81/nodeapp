@@ -1,0 +1,4 @@
+__code-examples__php__kill_phpstorm__?
+kill -9 $(pgrep -f phpstorm) 
+ps -ef | grep phpstorm 
+Commands

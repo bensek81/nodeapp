@@ -1,0 +1,4 @@
+__code-examples__css__css_brightness__?
+/*  In order to use CSS Brightness you need to use the Filter property  You can use a percent or a decimal or an integer */ filter: brightness(100%);  /* OR above 100% */ filter: brightness(200%);
+.mydiv { filter: grayscale(50%) }  /* Graut alle Bilder um 50% aus und macht sie um 10px unscharf */ img {   filter: grayscale(0.5) blur(10px); }
+brightness(0%)   /* Completely black */ brightness(0.4)  /* 40% brightness */ brightness(1)    /* No effect */ brightness(200%) /* Double brightness */

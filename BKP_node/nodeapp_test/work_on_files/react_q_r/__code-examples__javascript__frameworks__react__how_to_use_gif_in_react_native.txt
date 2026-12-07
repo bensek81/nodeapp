@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__how_to_use_gif_in_react_native__?
+// For animated GIF support add following line on android/app/build.gradle
+dependencies {
+	//  ...
+	implementation 'com.facebook.fresco:animated-gif:2.0.0'
+	//  ...
+}

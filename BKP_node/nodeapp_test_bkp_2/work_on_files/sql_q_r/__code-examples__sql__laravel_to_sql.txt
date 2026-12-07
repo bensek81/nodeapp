@@ -1,0 +1,6 @@
+__code-examples__sql__laravel_to_sql__?
+DB::enableQueryLog(); // Enable query log  // Your Eloquent query executed by using get()  dd(DB::getQueryLog()); // Show results of log
+DB::table('users')-&gt;toSql()
+use Illuminate\Support\Facades\DB;  $users = DB::select('select * from users');  foreach ($users as $user) {     echo $user-&gt;name; }
+/**  * Combines SQL and its bindings  *  * @param \Eloquent $query  * @return string  */ public static function getEloquentSqlWithBindings($query) {     return vsprintf(str_replace('?', '%s', $query-&gt;toSql()), collect($query-&gt;getBindings())-&gt;map(function ($binding) {         $binding = addslashes($binding);         return is_numeric($binding) ? $binding : &quot;'{$binding}'&quot;;     })-&gt;toArray()); }
+&lt;!DOCTYPE html&gt;  &lt;html&gt; &lt;head&gt; &lt;/head&gt;  &lt;body&gt; This should  &lt;/body&gt; &lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt; &lt;form method=&quot;post&quot;&gt; &lt;button type=&quot;button&quot;&gt; submit &lt;/button&gt; &lt;/form&gt; &lt;/html&gt; 

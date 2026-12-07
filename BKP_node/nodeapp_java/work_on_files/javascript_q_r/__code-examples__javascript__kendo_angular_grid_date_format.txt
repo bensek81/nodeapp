@@ -1,0 +1,2 @@
+__code-examples__javascript__kendo_angular_grid_date_format__?
+&lt;kendo-grid-column field=&quot;dateField&quot; width=&quot;220&quot; title=&quot;Open Date&quot;&gt;     &lt;ng-template kendoGridCellTemplate let-dataItem&gt;         {{dataItem.dateField | date: 'MM/dd/yyyy'}}     &lt;/ng-template&gt; &lt;/kendo-grid-column&gt;

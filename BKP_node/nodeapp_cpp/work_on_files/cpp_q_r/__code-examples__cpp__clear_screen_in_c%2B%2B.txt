@@ -1,0 +1,3 @@
+__code-examples__cpp__clear_screen_in_c%2B%2B__?
+enter code here void clrscr() {   system(&quot;cls&quot;); } 
+#ifdef __cplusplus__   #include &lt;cstdlib&gt; #else   #include &lt;stdlib.h&gt; #endif  if (system(&quot;CLS&quot;)) system(&quot;clear&quot;);

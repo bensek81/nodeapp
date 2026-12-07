@@ -1,0 +1,7 @@
+__code-examples__javascript__get_element_by_class__?
+var elementsArray = document.getElementsByClassName(&quot;someclassname&quot;);
+var selector = document.getElementsByClassName('class-name');
+var elements = document.getElementsByClassName(names); // or: var elements = rootElement.getElementsByClassName(names);
+var elements = document.querySelector(&quot;.class&quot;);
+var x = document.getElementsByClassName(&quot;example&quot;); var i; for (i = 0; i &lt; x.length; i++) {   x[i].style.backgroundColor = &quot;red&quot;; }
+document.getElementsByClassName(&quot;legend&quot;).style.display=&quot;none&quot;;

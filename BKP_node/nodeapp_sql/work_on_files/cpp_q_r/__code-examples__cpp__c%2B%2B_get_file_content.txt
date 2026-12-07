@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_get_file_content__?
+#include &lt;fstream&gt; #include &lt;string&gt;  int main(int argc, char** argv) {    std::ifstream ifs(&quot;myfile.txt&quot;);   std::string content( (std::istreambuf_iterator&lt;char&gt;(ifs) ),                        (std::istreambuf_iterator&lt;char&gt;()    ) );    return 0; } 

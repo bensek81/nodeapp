@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_custom_events_with_data__?
+//Listen for the event window.addEventListener(&quot;MyEventType&quot;, function(evt) {     alert(evt.detail); }, false);  //Dispatch an event var evt = new CustomEvent(&quot;MyEventType&quot;, {detail: &quot;Any Object Here&quot;}); window.dispatchEvent(evt);

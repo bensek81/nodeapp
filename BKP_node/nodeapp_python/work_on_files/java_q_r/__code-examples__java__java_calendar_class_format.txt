@@ -1,0 +1,2 @@
+__code-examples__java__java_calendar_class_format__?
+SimpleDateFormat dateFormat = new SimpleDateFormat(&quot;yyyy/MM/dd HH:mm:ss&quot;); Date date = new Date(); System.out.println(dateFormat.format(date)); //2013/10/15 16:16:39

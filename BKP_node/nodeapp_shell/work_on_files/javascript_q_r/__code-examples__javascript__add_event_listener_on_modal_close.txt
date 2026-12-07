@@ -1,0 +1,2 @@
+__code-examples__javascript__add_event_listener_on_modal_close__?
+$('#registration-exams-modal').on('hidden.bs.modal', function () {   alert('close'); })

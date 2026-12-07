@@ -1,0 +1,3 @@
+__code-examples__php__pass_parameter_to_view_laravel__?
+return view('home')-&gt;with('userName',$userName);
+Route::get('/', function () {     return view('greeting', ['name' =&gt; 'James']); });

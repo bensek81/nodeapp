@@ -1,0 +1,2 @@
+__code-examples__javascript__cordova_load_javascript_without_cache__?
+// download this plugin. it reset cache on internal browser cordova plugin add https://github.com/moderna/cordova-plugin-cache.git  // use this function in index.js or on main html document.addEventListener('deviceready', onDeviceReady); function onDeviceReady() {     var success = function(status) {         alert('Message: ' + status);     }      var error = function(status) {         alert('Error: ' + status);     }      window.cache.clear( success, error ); }

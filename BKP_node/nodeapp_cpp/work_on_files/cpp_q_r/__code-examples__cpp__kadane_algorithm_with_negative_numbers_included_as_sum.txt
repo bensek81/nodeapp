@@ -1,0 +1,2 @@
+__code-examples__cpp__kadane_algorithm_with_negative_numbers_included_as_sum__?
+//Usually Kadene's algorithm is not considered for negative numbers.      int ms,cs; 	    ms=cs=a[0];  	    for(int i=1;i&lt;n;i++) 	    { 	        cs=max(a[i],cs+a[i]); 	       ms=max(cs,ms); 	} return ms;

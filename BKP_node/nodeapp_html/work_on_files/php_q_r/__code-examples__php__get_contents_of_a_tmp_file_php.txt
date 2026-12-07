@@ -1,0 +1,2 @@
+__code-examples__php__get_contents_of_a_tmp_file_php__?
+$file = $_FILES['file']['tmp_name']; // It is the path to the file $data = file_get_contents($file);

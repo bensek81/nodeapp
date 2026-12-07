@@ -1,0 +1,4 @@
+__code-examples__php__count_with_left_join_in_laravel__?
+$areas = Area::select('areas.*', DB::raw('count(area_id) as connections')) 	-&gt;leftJoin('object_areas', 'object_areas.area_id', '=', 'areas.id') 	-&gt;groupBy('areas.id') 	-&gt;get();
+$areas = Area::select('areas.*', DB::raw('count(area_id) as connections')) 	-&gt;leftJoin('object_areas', 'object_areas.area_id', '=', 'areas.id') 	-&gt;groupBy('areas.id')     	-&gt;get();
+$areas = Area::select('areas.*', DB::raw('count(area_id) as connections')) 	-&gt;leftJoin('object_areas', 'object_areas.area_id', '=', 'areas.id') 	-&gt;groupBy('areas.id')gg 	-&gt;get();

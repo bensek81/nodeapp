@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_deny_string_input_in_c%2B%2B__?
+while( ! cin &gt;&gt; x){ //While cin failed to stream the data; Reads input then checks if cin has failed //Alternative: /* cin &gt;&gt; x; while(cin.fail()){ */    cin.clear(); //Reset the flags, so you can use cin again    cin.ignore(100, '\n'); //Empty the buffer    cout &lt;&lt; &quot;Please enter a number!\n&quot;; /* If alternative is used:    cin &gt;&gt; x; //Read input again */ }

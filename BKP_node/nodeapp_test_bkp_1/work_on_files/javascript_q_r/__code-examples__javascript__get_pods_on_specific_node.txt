@@ -1,0 +1,2 @@
+__code-examples__javascript__get_pods_on_specific_node__?
+kubectl get pods -n $namespace -o wide --field-selector spec.nodeName=$node

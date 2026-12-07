@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_selected_text_from_multiselect__?
+$('.select2-multi option').prop('selected','true').map(option => option.value).join(',');__code-examples__javascript__frameworks__jquery__jquery_get_selected_text_from_multiselect__?
+$("#fm_delivery_or_collection option:selected").each(function () {
+   var $this = $(this);
+   if ($this.length) {
+    var selText = $this.text();
+    console.log(selText);
+   }
+});
+__code-examples__javascript__frameworks__jquery__jquery_get_selected_text_from_multiselect__?
+ $("#id :selected").each(function (i,sel) {
+   alert($(sel).text());
+ });
+__code-examples__javascript__frameworks__jquery__jquery_get_selected_text_from_multiselect__?
+var text = $('#selector option:selected').toArray().map(item => item.text).join();

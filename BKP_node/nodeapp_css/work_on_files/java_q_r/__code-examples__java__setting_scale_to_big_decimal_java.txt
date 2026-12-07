@@ -1,0 +1,2 @@
+__code-examples__java__setting_scale_to_big_decimal_java__?
+// 1. new BigDecimal(&quot;35.3456&quot;).round(new MathContext(4, RoundingMode.HALF_UP)); //result = 35.35 // 2. new BigDecimal(&quot;35.3456&quot;).setScale(4, RoundingMode.HALF_UP); // result = 35.3456 

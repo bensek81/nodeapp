@@ -1,0 +1,2 @@
+__code-examples__python__read_tsv_file_column__?
+#for example you have 4 column age,gender,name,adress  #if you want to gender you should give &quot;line[1]&quot; for arraylist with open(&quot;train.tsv&quot;,encoding='utf8') as tsvfile:     tsvreader = csv.reader(tsvfile, delimiter=&quot;\t&quot;)     for line in tsvreader:         print(line[1])

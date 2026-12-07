@@ -1,0 +1,13 @@
+1208
+
+Tue Oct 12 2021 10:55:37 GMT+0100 (GMT+01:00)
+
+ how to add timestamp column in mysql
+
+ALTER TABLE
+  ` table1 `
+ADD
+  ` lastUpdated ` TIMESTAMP ON
+UPDATE
+  CURRENT_TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP;
+

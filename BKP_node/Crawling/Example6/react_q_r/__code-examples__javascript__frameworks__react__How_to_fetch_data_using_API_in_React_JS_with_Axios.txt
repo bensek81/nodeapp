@@ -1,0 +1,199 @@
+__code-examples__javascript__frameworks__react__How_to_fetch_data_using_API_in_React_JS_with_Axios__?
+import React, { Fragment, useState, useEffect } from 'react';
+import axios from 'axios';
+ 
+function App() {
+  const [data, setData] = useState({ hits: [] });
+  const [query, setQuery] = useState('redux');
+ 
+  useEffect(() => {
+    const fetchData = async () => {
+      const result = await axios(
+        'https://hn.algolia.com/api/v1/search?query=redux',
+      );
+ 
+      setData(result.data);
+    };
+ 
+    fetchData();
+  }, []);
+ 
+  return (
+    <Fragment>
+      <input
+        type="text"
+        value={query}
+        onChange={event => setQuery(event.target.value)}
+      />
+      <ul>
+        {data.hits.map(item => (
+          <li key={item.objectID}>
+            <a href={item.url}>{item.title}</a>
+          </li>
+        ))}
+      </ul>
+    </Fragment>
+  );
+}
+ 
+export default App;__code-examples__javascript__frameworks__react__How_to_fetch_data_using_API_in_React_JS_with_Axios__?
+const users = data.map(u =>
+                    <div>
+                    <p>{u.id}</p>
+                    <p>{u.name}</p>
+                    <p>{u.email}</p>
+                    <p>{u.website}</p>
+                    <p>{u.company.name}
+
+                    </div>
+                    )
+this.setState({users})
+
+
+import React, {Component} from 'react'
+import axios from '../../axios'
+
+export default class users extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            Users: []
+        };
+    }
+    getUsersData() {
+        axios
+            .get(`/users`, {})
+            .then(res => {
+                const data = res.data
+                console.log(data)
+                const users = data.map(u =>
+                    <div>
+                    <p>{u.id}</p>
+                    <p>{u.name}</p>
+                    <p>{u.email}</p>
+                    <p>{u.website}</p>
+                    <p>{u.company.name}</p>
+                    </div>
+                    )
+
+                    this.setState({
+                        users
+                    })
+
+            })
+            .catch((error) => {
+                console.log(error)
+            })
+
+    }
+    componentDidMount(){
+        this.getUsersData()
+    }
+    render() {
+
+        return (
+            <div>
+                {this.state.users}
+            </div>
+        )
+    }
+}__code-examples__javascript__frameworks__react__How_to_fetch_data_using_API_in_React_JS_with_Axios__?
+import React, { Fragment, useState, useEffect } from 'react';
+import axios from 'axios';
+ 
+function App() {
+  const [data, setData] = useState({ hits: [] });
+  const [query, setQuery] = useState('redux');
+ 
+  useEffect(() => {
+    const fetchData = async () => {
+      const result = await axios(
+        'https://hn.algolia.com/api/v1/search?query=redux',
+      );
+ 
+      setData(result.data);
+    };
+ 
+    fetchData();
+  }, []);
+ 
+  return (
+    <Fragment>
+      <input
+        type="text"
+        value={query}
+        onChange={event => setQuery(event.target.value)}
+      />
+      <ul>
+        {data.hits.map(item => (
+          <li key={item.objectID}>
+            <a href={item.url}>{item.title}</a>
+          </li>
+        ))}
+      </ul>
+    </Fragment>
+  );
+}
+ 
+export default App;__code-examples__javascript__frameworks__react__How_to_fetch_data_using_API_in_React_JS_with_Axios__?
+const users = data.map(u =>
+                    <div>
+                    <p>{u.id}</p>
+                    <p>{u.name}</p>
+                    <p>{u.email}</p>
+                    <p>{u.website}</p>
+                    <p>{u.company.name}
+
+                    </div>
+                    )
+this.setState({users})
+
+
+import React, {Component} from 'react'
+import axios from '../../axios'
+
+export default class users extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            Users: []
+        };
+    }
+    getUsersData() {
+        axios
+            .get(`/users`, {})
+            .then(res => {
+                const data = res.data
+                console.log(data)
+                const users = data.map(u =>
+                    <div>
+                    <p>{u.id}</p>
+                    <p>{u.name}</p>
+                    <p>{u.email}</p>
+                    <p>{u.website}</p>
+                    <p>{u.company.name}</p>
+                    </div>
+                    )
+
+                    this.setState({
+                        users
+                    })
+
+            })
+            .catch((error) => {
+                console.log(error)
+            })
+
+    }
+    componentDidMount(){
+        this.getUsersData()
+    }
+    render() {
+
+        return (
+            <div>
+                {this.state.users}
+            </div>
+        )
+    }
+}

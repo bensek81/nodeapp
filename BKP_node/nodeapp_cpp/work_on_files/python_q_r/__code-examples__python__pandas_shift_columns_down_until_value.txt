@@ -1,0 +1,3 @@
+__code-examples__python__pandas_shift_columns_down_until_value__?
+#We create a shift down method so that we can have all the preious summed values in the bottom index and hence #deleting them would be easy  def shift_down(data):     i=0     while(i&lt;len(data.columns)):         while(pd.isnull(data.iloc[len(data.index)-1,i])==True):             data.iloc[:,i] = data.iloc[:, i].shift(1)         i+=1     return data
+#We create a function to shift up the data of each column up until the first actual number def shift_up(data):     i=0     while(i&lt;len(data.columns)):         while(pd.isnull(data.iloc[0,i])==True):             data.iloc[:,i]=data.iloc[:,i].shift(-1)         i+=1     return data

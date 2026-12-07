@@ -1,0 +1,7 @@
+__code-examples__shell__git_remote_add_heroku__?
+git remote add heroku git@heroku.com:project.git 
+heroku git:remote -a project
+heroku git:remote -a name-of-app
+$ git add . $ git commit -m &quot;Added a Procfile.&quot; $ heroku login Enter your Heroku credentials. ... $ heroku create &lt;app-name&gt; Creating arcane-lowlands-8408... done, stack is cedar // now create procfile // //node app.js //  $ git push heroku master -----&gt; Node.js app detected ... -----&gt; Launching... done        http://arcane-lowlands-8408.herokuapp.com deployed to Heroku
+$ git push heroku master
+$ heroku git:remote -a thawing-inlet-61413 set git remote heroku to https://git.heroku.com/thawing-inlet-61413.git 

@@ -1,0 +1,2 @@
+__code-examples__css__css_change_ul_order__?
+&lt;ul&gt;   &lt;li&gt;1&lt;/li&gt;   &lt;li&gt;2&lt;/li&gt;   &lt;li&gt;3&lt;/li&gt;   &lt;li&gt;4&lt;/li&gt;   &lt;li&gt;5&lt;/li&gt; &lt;/ul&gt;  &lt;style&gt; ul {   display: flex;   flex-direction: column; } ul li:first-child {   order: 5; } ul li:nth-child(2) {   order: 4; } ul li:nth-child(3) {   order: 3; } ul li:nth-child(4) {   order: 2; } &lt;/style&gt;

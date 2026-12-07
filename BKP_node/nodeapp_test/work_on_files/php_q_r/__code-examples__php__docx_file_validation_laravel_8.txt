@@ -1,0 +1,2 @@
+__code-examples__php__docx_file_validation_laravel_8__?
+$validator = Validator::make($request-&gt;all(), [             'resume'   =&gt; 'mimes:doc,pdf,docx,zip'         ]);

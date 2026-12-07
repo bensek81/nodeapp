@@ -1,0 +1,2 @@
+__code-examples__php__how_to_remove_annoying_plugin_notification_in_wordpress__?
+/** This code may be used in functions.php, wp-config.php, or used to create an mu-plugin * The purpose of the code is to remove all the anoying popups in WordPress */  add_action('admin_enqueue_scripts', 'ds_admin_theme_style'); add_action('login_enqueue_scripts', 'ds_admin_theme_style'); function ds_admin_theme_style() { 	if (!current_user_can( 'manage_options' )) { 		echo '&lt;style&gt;.update-nag, .updated, .error, .is-dismissible { display: none; }&lt;/style&gt;'; 	} }

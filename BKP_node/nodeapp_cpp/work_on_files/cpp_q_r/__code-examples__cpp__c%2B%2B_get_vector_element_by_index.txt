@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_get_vector_element_by_index__?
+vectorName[5]; // Simple
+// vector::operator[] #include &lt;iostream&gt; #include &lt;vector&gt;  int main () {   std::vector&lt;int&gt; myvector (10);   // 10 zero-initialized elements    std::vector&lt;int&gt;::size_type sz = myvector.size();    // assign some values:   for (unsigned i=0; i&lt;sz; i++) myvector[i]=i;    // reverse vector using operator[]:   for (unsigned i=0; i&lt;sz/2; i++)   {     int temp;     temp = myvector[sz-1-i];     myvector[sz-1-i]=myvector[i];     myvector[i]=temp;   }    std::cout &lt;&lt; &quot;myvector contains:&quot;;   for (unsigned i=0; i&lt;sz; i++)     std::cout &lt;&lt; ' ' &lt;&lt; myvector[i];   std::cout &lt;&lt; '\n';    return 0; }
+std::vector&lt;int&gt; vecOfNums{ 1, 4, 5, 22, 33, 2, 11, 89, 49 }; // Access element at index 3 int &amp; element = vecOfNums[3];

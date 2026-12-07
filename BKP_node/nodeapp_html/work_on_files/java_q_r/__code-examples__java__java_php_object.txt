@@ -1,0 +1,2 @@
+__code-examples__java__java_php_object__?
+$a = array('foo' =&gt; 'bar'); $o = (object) $a; var_dump($o instanceof stdClass); // bool(true) var_dump($o-&gt;foo); // string(3) &quot;bar&quot;

@@ -1,0 +1,7 @@
+__code-examples__python__python_delete_key_from_dict__?
+del dictionary['key']
+# Basic syntax: del dictionary['key']  # Example usage: dictionary = {'a': 3, 'b': 2, 'c': 3, 'd': 4, 'e': 5} del dictionary['c'] # Remove the 'c' key:value pair from dictionary dictionary --&gt; {'a': 3, 'b': 2, 'd': 4, 'e': 5}
+&gt;&gt;&gt; # initialise a dictionary with the keys &ldquo;city&rdquo;, &ldquo;name&rdquo;, &ldquo;food&rdquo; &gt;&gt;&gt; person1_information = {'city': 'San Francisco', 'name': 'Sam', &quot;food&quot;: &quot;shrimps&quot;}  &gt;&gt;&gt; # delete the key, value pair with the key &ldquo;food&rdquo; &gt;&gt;&gt; del person1_information[&quot;food&quot;]  &gt;&gt;&gt; # print the present personal1_information. Note that the key, value pair &ldquo;food&rdquo;: &ldquo;shrimps&rdquo; is not there anymore. &gt;&gt;&gt; print(person1_information) {'city': 'San Francisco', 'name': 'Sam'}
+dictionary.pop(key)
+thisdict = {   &quot;brand&quot;: &quot;Ford&quot;,   &quot;model&quot;: &quot;Mustang&quot;,   &quot;year&quot;: 1964 } thisdict.pop(&quot;model&quot;)
+dict.pop(&quot;key&quot;)

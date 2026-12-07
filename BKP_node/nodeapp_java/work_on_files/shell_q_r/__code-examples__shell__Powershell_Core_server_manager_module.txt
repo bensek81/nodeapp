@@ -1,0 +1,2 @@
+__code-examples__shell__Powershell_Core_server_manager_module__?
+Install-Module -Name WindowsCompatibility -Scope CurrentUser -Force -AllowClobber  Import-WinModule -Name ServerManager  Get-Command -Module ServerManager

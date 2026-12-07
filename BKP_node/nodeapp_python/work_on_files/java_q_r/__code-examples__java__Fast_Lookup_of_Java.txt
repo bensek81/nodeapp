@@ -1,0 +1,2 @@
+__code-examples__java__Fast_Lookup_of_Java__?
+Set&lt;String&gt; animals = new HashSet&lt;String&gt;(                           Arrays.asList(&quot;cat&quot;, &quot;dog&quot;, &quot;squirrel&quot;, &quot;raccoon&quot;)); if (animals.contains(&quot;dog&quot;)) {     System.out.println(&quot;Yep, dog's here!&quot;); // prints } if (!animals.contains(&quot;aardvark&quot;)) {     System.out.println(&quot;Ah, aardvark's missing!&quot;); // prints }

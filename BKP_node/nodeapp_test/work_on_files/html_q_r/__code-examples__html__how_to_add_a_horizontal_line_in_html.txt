@@ -1,0 +1,7 @@
+__code-examples__html__how_to_add_a_horizontal_line_in_html__?
+&lt;!-- code --&gt;  &lt;hr&gt;  &lt;!-- code --&gt;
+var elem = document.createElement(&quot;hr&quot;); elem.setAttribute(&quot;width&quot;, &quot;100px&quot;); document.body.appendChild(elem);
+&lt;hr&gt; or &lt;hr/&gt;(in old tutorials)
+We can add a horizontal line through the hr tag  where you will put the hr tag it will create a hr tag  it doesnt have a closing tag &lt;hr&gt;
+&lt;!-- You can add a horizontal line in html by a &lt;hr&gt; tag.--&gt; &lt;!Doctype Html&gt;  &lt;html&gt;    &lt;head&gt;      	&lt;meta charset=&quot;UTF-8&quot;&gt;     &lt;title&gt;HR Tag&lt;/title&gt;        &lt;/head&gt;   &lt;body&gt;        &lt;h1&gt;Hello&lt;/h1&gt;     &lt;hr&gt;      &lt;/body&gt;    &lt;/html&gt;   &lt;hr&gt;
+&lt;hr&gt;&lt;hr&gt;

@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_turn_int_into_string_c%2B%2B__?
+#include &lt;string&gt;   std::string s = std::to_string(42);
+std::to_string(23213.123)
+int a = 10; char *intStr = itoa(a); string str = string(intStr);

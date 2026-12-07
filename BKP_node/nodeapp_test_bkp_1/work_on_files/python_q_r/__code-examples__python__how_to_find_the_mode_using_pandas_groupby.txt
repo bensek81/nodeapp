@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_the_mode_using_pandas_groupby__?
+source.groupby(['Country','City']).agg(lambda x:x.value_counts().index[0])

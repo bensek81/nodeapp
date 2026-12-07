@@ -1,0 +1,2 @@
+__code-examples__javascript__material_ui_jss_media_query__?
+const styles = theme =&gt; ({   root: {     backgroundColor: 'blue',     [theme.breakpoints.up('md')]: {       backgroundColor: 'red',     },   }, });

@@ -1,0 +1,6 @@
+__code-examples__php__wordpress_get_post_by_id__?
+// Retrieve the ID of the current item in the WordPress Loop. get_the_ID()
+get_post( $post_id )-&gt;post_title
+$post   = get_post( 123 ); // Where 123 is the ID $output =  apply_filters( 'the_content', $post-&gt;post_content );
+url_to_postid( site_url('the_slug') ); 
+//WordPress: Query a specific post by its post type &amp; ID //For example, query Case Study with ID #12345  &lt;?php query_posts('post_type=case_studies&amp;p=12345'); ?&gt;    /*To determine a post ID, refer to the URL of the post while editing it: http://localhost...wp-admin/post.php?post=12345...*/

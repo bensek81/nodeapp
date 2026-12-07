@@ -1,0 +1,6 @@
+__code-examples__java__get_first_character_of_string_java__?
+firstFourChars = input.substring(0, 4);
+var string = &quot;freeCodecamp&quot;;  string.charAt(0); // Returns &quot;f&quot;
+String words = &quot;Hi There&quot;; //creating a string var named 'words' char index = words.charAt(0); /* setting a variable 'index' to letter '0' of variable 'words'. In this case, index = 'H'.*/ System.out.println(index); //print var 'index' which will print &quot;H&quot;
+String str = &quot;Grepper&quot;; char ch = str.charAt(0); //ch is assigned the value of G
+char fourth = &quot;Banana&quot;.charAt(3);

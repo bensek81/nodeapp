@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+$( "#target" ).click(function() {
+  alert( "Handler for .click() called." );
+});__code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+$('#selector').on('click',function(){
+    //Your code here
+});                  __code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+$( "#other" ).click(function() {
+  $( "#target" ).click();
+});
+__code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+//1st way
+$(".searchCategory").click(function () {
+  //your code here
+});
+
+//2nd way
+$(".searchCategory").on( "click",getCategory);	// getCategory is a function but don't need the pharenthesis
+//if you write getCategory() instead of getCategory when getCategory is a function with no pharamenters it might not work__code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+$( "#dataTable tbody tr" ).on( "click", function() {
+  console.log( $( this ).text() );
+});
+__code-examples__javascript__frameworks__jquery__onclick_Event_jquery__?
+// Html
+<input type="text" onchange="MyFuction(this)" />
+  
+// Js  
+function MyFunction(item) {
+  var input = $(item);
+  console.log(input);
+}

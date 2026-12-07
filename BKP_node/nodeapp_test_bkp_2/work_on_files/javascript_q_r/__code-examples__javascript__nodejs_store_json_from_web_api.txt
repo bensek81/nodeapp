@@ -1,0 +1,2 @@
+__code-examples__javascript__nodejs_store_json_from_web_api__?
+// NodeJS const http = require(&quot;http&quot;); var url = 'https://example.com/file.json'; // Request URL  http.get(url, function(res){     var body = '';      res.on('data', function(chunk){         body += chunk;     });      res.on('end', function(){         var data = JSON.parse(body);          console.log(&quot;Got a response: &quot;, data.value);     }); }).on('error', function(e){       console.log(&quot;Got an error: &quot;, e); });

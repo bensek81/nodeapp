@@ -1,0 +1,3 @@
+__code-examples__shell__bash_search_file_in_directory__?
+grep -rnw '/path/to/somewhere/' -e 'pattern'
+# syntax  # find *&lt;/path/to/dir&gt; '(' *&lt;filter-1&gt; -o *&lt;filter-2&gt; ')'  # example  find . '(' -name '*ERR5312209.zip' -o -name '*ERR5312209.TXT' ')'

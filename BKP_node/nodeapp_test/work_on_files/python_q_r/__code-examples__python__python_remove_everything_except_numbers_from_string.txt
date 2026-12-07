@@ -1,0 +1,3 @@
+__code-examples__python__python_remove_everything_except_numbers_from_string__?
+&gt;&gt;&gt; import re &gt;&gt;&gt; re.sub('\D', '', 'aas30dsa20') '3020'
+def AdvancedIn(in_string):     res = ''.join(i for i in input(in_string) if i.isdigit())     return res

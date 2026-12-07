@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__react_js_image_path_src_from_local_folder__?
+// Assuming logo.png is in the same folder as JS file
+import logo from './logo.png';
+
+// ...later
+<img src={logo} alt="logo" />

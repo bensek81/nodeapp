@@ -1,0 +1,2 @@
+__code-examples__java__java_create_file_and_parent_directories__?
+if(!Files.exists(Path.of([PATH]))) { 	File f = new File([PATH]); 	f.getParentFile().mkdirs(); }

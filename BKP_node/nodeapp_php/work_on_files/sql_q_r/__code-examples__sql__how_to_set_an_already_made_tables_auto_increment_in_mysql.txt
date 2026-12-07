@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_set_an_already_made_tables_auto_increment_in_mysql__?
+# To Set the value of auto increment in an already existing table use: ALTER TABLE tables_name AUTO_INCREMENT=500; # Or whatever number you desire
+ALTER TABLE `users` ADD `id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY  ALTER TABLE `users` ADD `id` INT NOT NULL AUTO_INCREMENT UNIQUE FIRST 
+ALTER TABLE tbl_access ADD COLUMN `access_id` int(10) NOT NULL PRIMARY KEY AUTO_INCREMENT FIRST 

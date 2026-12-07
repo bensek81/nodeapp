@@ -1,0 +1,2 @@
+__code-examples__php__file_to_binary_php__?
+$data = fopen ($image, 'rb'); $size=filesize ($image); $contents= fread ($data, $size); fclose ($data); 

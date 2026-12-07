@@ -1,0 +1,4 @@
+__code-examples__css__how_to_render_css_in_flask__?
+&lt;link rel=&quot;stylesheet&quot; href=&quot;{{ url_for('static', filename='css/main.css') }}&quot;&gt;
+&lt;link rel= &quot;stylesheet&quot; type= &quot;text/css&quot; href= &quot;{{ url_for('static',filename='styles/mainpage.css') }}&quot;&gt; 
+/app     - app_runner.py     /services         - app.py      /templates         - mainpage.html     /static         /styles             - mainpage.css 

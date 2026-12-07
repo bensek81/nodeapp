@@ -1,0 +1,4 @@
+__code-examples__sql__sql_empty_table__?
+TRUNCATE TABLE  table_name; 
+TRUNCATE TABLE table;
+-- Quick, no possible rollback TRUNCATE TABLE my_table; -- With possible rollback DELETE FROM my_table; COMMIT;  -- or ROLLBACK;

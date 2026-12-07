@@ -1,0 +1,2 @@
+__code-examples__java__foreach_not_applicable_to_type_-_binary_tree_sort__?
+private static void iterateall(BinaryTree foo) {     Stack&lt;BinaryTree&gt; nodes = new Stack&lt;BinaryTree&gt;();     nodes.push(foo);     while (!nodes.isEmpty()) {         BinaryTree node = nodes.pop();         if (node == null)             continue;         System.out.println(node.node);         nodes.push(node.right);         nodes.push(node.left);     } }

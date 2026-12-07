@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__react_multiple_if_statement_in_style__?
+<button style={{
+    ...(hasFocus && {
+      outline: '1px solid #13b3a4',
+      backgroundColor: '#e7fefc',
+    }),
+    ...(isHovered && {
+      borderColor: brColour,
+      backgroundColor: bgColour,
+      outline: 'none',
+    }),
+  }}
+>
+	add
+ </button>

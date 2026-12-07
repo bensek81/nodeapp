@@ -1,0 +1,72 @@
+__code-examples__javascript__frameworks__jquery__how_to_add_class_on_the_base_of_has_class_in_jquery__?
+$( "p" ).addClass( "myClass yourClass" );
+__code-examples__javascript__frameworks__jquery__how_to_add_class_on_the_base_of_has_class_in_jquery__?
+$( "p" ).removeClass( "myClass noClass" ).addClass( "yourClass" );
+__code-examples__javascript__frameworks__jquery__how_to_add_class_on_the_base_of_has_class_in_jquery__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>addClass demo</title>
+  <style>
+  p {
+    margin: 8px;
+    font-size: 16px;
+  }
+  .selected {
+    color: red;
+  }
+  .highlight {
+    background: yellow;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<p>Hello</p>
+<p>and</p>
+<p>Goodbye</p>
+ 
+<script>
+$( "p" ).last().addClass( "selected highlight" );
+</script>
+ 
+</body>
+</html>
+__code-examples__javascript__frameworks__jquery__how_to_add_class_on_the_base_of_has_class_in_jquery__?
+$( "ul li" ).addClass(function( index ) {
+  return "item-" + index;
+});
+__code-examples__javascript__frameworks__jquery__how_to_add_class_on_the_base_of_has_class_in_jquery__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>addClass demo</title>
+  <style>
+  p {
+    margin: 8px;
+    font-size: 16px;
+  }
+  .selected {
+    color: blue;
+  }
+  .highlight {
+    background: yellow;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<p>Hello</p>
+<p>and</p>
+<p>Goodbye</p>
+ 
+<script>
+$( "p" ).last().addClass( "selected" );
+</script>
+ 
+</body>
+</html>

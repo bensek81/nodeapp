@@ -1,0 +1,7 @@
+__code-examples__php__php_header_redirect__?
+&lt;?php // This will just redirect you to example.com header(&quot;Location: https://example.com&quot;);   ?&gt;
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt; 
+&lt;?php   header('Location: http://www.aaaa/index.php');   exit();		// useless to let script running ?&gt;  &lt;?php   // permanent redirection (default is 302, 303 for most robots)   header('Location: http://www.aaaa/index.php', true, 301);   exit();		// useless to let script running ?&gt;  // or a meta in html header (if html generation is initiated)  &lt;head&gt; 	&lt;meta http-equiv=&quot;Location&quot; content=&quot;http://www.aaaa/index.php&quot;&gt; &lt;/head&gt; // or waits 15s before redirection &lt;head&gt;   	&lt;meta http-equiv=&quot;refresh&quot; content=&quot;15;URL=http://www.aaaa/index.php&quot;&gt; &lt;/head&gt;  // or via javascript &lt;script&gt; 	window.location.replace('http://www.aaaa/index.php'); &lt;/script&gt;
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt;
+&lt;?php // This will just redirect you to example.com $url = &quot;https://example.com&quot;; header(&quot;Location: $url&quot;);   ?&gt;
+&lt;?php /* 	This will redirect  to facebook.com */ $url = &quot;https://facebook.com.com&quot;; header(&quot;Location: $url&quot;);   exit; ?&gt;

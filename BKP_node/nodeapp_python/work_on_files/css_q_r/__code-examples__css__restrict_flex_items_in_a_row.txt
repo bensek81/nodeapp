@@ -1,0 +1,2 @@
+__code-examples__css__restrict_flex_items_in_a_row__?
+.parent {     display: flex;     flex-wrap: wrap;   }    .child {     /* percent per item in row.      33% = limit to 3 per row. */     flex: 1 0 33%;      margin: 5px;     height: 100px;     background-color: blue;   }

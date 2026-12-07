@@ -1,0 +1,7 @@
+__code-examples__php__laravel_return_validation_errors__?
+@if($errors-&gt;any())     &lt;div class=&quot;alert alert-danger&quot;&gt;         &lt;p&gt;&lt;strong&gt;Opps Something went wrong&lt;/strong&gt;&lt;/p&gt;         &lt;ul&gt;         @foreach ($errors-&gt;all() as $error)             &lt;li&gt;{{ $error }}&lt;/li&gt;         @endforeach         &lt;/ul&gt;     &lt;/div&gt; @endif  @if(session('success'))     &lt;div class=&quot;alert alert-success&quot;&gt;{{session('success')}}&lt;/div&gt; @endif  @if(session('error'))     &lt;div class=&quot;alert alert-danger&quot;&gt;{{session('error')}}&lt;/div&gt; @endif 
+@if($errors-&gt;has())    @foreach ($errors-&gt;all() as $error)       &lt;div&gt;{{ $error }}&lt;/div&gt;   @endforeach @endif
+ @if ($errors-&gt;any())      @foreach ($errors-&gt;all() as $error)          &lt;div&gt;{{$error}}&lt;/div&gt;      @endforeach  @endif 
+if (request('event') == null) {     $validator-&gt;errors()-&gt;add('event', 'Please select an event'); }
+public function testAjax(Request $request)   {     $name = $request-&gt;input('name');     $validator = Validator::make($request-&gt;all(), ['name' =&gt; 'required']);      if ($validator-&gt;fails()){         $errors = $validator-&gt;errors();         echo $errors;     }     else{       echo &quot;welcome &quot;. $name;     }    } 
+@if($errors-&gt;any())    @foreach ($errors-&gt;all() as $error)       &lt;div&gt;{{ $error }}&lt;/div&gt;   @endforeach @endif

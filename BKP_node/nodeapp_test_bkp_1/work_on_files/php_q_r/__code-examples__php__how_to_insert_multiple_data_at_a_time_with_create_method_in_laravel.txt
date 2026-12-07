@@ -1,0 +1,2 @@
+__code-examples__php__how_to_insert_multiple_data_at_a_time_with_create_method_in_laravel__?
+$data = [     ['user_id'=&gt;'Coder 1', 'subject_id'=&gt; 4096],     ['user_id'=&gt;'Coder 2', 'subject_id'=&gt; 2048],     //... ];  Model::insert($data); // Eloquent approach DB::table('table')-&gt;insert($data); // Query Builder approach

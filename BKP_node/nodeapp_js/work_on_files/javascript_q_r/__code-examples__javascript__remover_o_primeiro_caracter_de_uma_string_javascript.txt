@@ -1,0 +1,2 @@
+__code-examples__javascript__remover_o_primeiro_caracter_de_uma_string_javascript__?
+var string1 = &quot;foobar&quot;; var string2 = string1.substr(1); console.log(string2); // shows &quot;oobar&quot;  var string = &quot;//www.pipi.com&quot;; while(string.charAt(0) === '/') { //take character position 0    string = string.substr(1); }

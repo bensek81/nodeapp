@@ -1,0 +1,4 @@
+__code-examples__javascript__find_div_height_in_javascript__?
+var width = document.getElementById('myID').offsetWidth;//includes margin,border,padding  var height = document.getElementById('myID'). offsetHeight;//includes margin,border,padding
+//includes margin and padding document.getElementById('myDiv').offsetHeight; //without margin and padding document.getElementById('myDiv').clientHeight;
+var intElemOffsetHeight = element.offsetHeight;

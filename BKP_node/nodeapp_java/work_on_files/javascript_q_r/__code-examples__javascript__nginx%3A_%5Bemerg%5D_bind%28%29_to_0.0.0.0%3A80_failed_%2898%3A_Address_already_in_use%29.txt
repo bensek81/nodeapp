@@ -1,0 +1,2 @@
+__code-examples__javascript__nginx%3A_%5Bemerg%5D_bind%28%29_to_0.0.0.0%3A80_failed_%2898%3A_Address_already_in_use%29__?
+sudo pkill -f nginx &amp; wait $! sudo systemctl start nginx 

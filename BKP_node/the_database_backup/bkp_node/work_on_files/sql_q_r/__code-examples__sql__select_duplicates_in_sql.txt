@@ -1,0 +1,5 @@
+__code-examples__sql__select_duplicates_in_sql__?
+SELECT username, email, COUNT(*) FROM users GROUP BY username, email HAVING COUNT(*) &gt; 1 
+SELECT name, COUNT(email)  FROM users GROUP BY email HAVING COUNT(email) &gt; 1
+/* Gets reps */ SELECT fieldA, COUNT(*) FROM tableA GROUP BY fieldA HAVING COUNT(*) &gt; 1  /* Use reps to filter results */ SELECT a.* FROM tableA a JOIN ( 	SELECT fieldA, COUNT(*) as 'count' 	FROM tableA 	GROUP BY fieldA 	HAVING COUNT(*) &gt; 1 ) b ON a.fieldA = b.fieldA 
+&bull; SELECT first_name, COUNT (first_name) FROM employees GROUP BY first_name HAVING (COUNT(first_name) &gt; 1);

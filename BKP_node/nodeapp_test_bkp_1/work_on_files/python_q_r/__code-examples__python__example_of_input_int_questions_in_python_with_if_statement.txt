@@ -1,0 +1,2 @@
+__code-examples__python__example_of_input_int_questions_in_python_with_if_statement__?
+print &quot;Enter quantity&quot; quantity = input() if quantity*100 &gt; 1000:   print &quot;Cost is&quot;,((quantity*100)-(.1*quantity*100)) else:   print &quot;Cost is&quot;,quantity*100 

@@ -1,0 +1,4 @@
+__code-examples__javascript__axios_send_post_to_php__?
+var params = new URLSearchParams(); params.append('param1', 'value1'); params.append('param2', 'value2'); axios.post('/foo', params);  
+&lt;?php     $rp = json_decode(file_get_contents('php://input'), true); 
+// JS axios.post(url, JSON.stringify({ name: &quot;this.name&quot;, email: &quot;this.psswrd&quot; }))    // PHP $_POST = json_decode(array_keys($_POST)[0], true);

@@ -1,0 +1,2 @@
+__code-examples__java__java_read_integer_from_text_file_into_array_scanner__?
+Scanner scanner = new Scanner(new File(&quot;input.txt&quot;)); int [] tall = new int [100]; int i = 0; while(scanner.hasNextInt()) {      tall[i++] = scanner.nextInt(); }

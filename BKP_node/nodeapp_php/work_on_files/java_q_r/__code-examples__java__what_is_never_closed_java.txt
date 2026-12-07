@@ -1,0 +1,2 @@
+__code-examples__java__what_is_never_closed_java__?
+public void readShapeData() throws IOException {     Scanner in = new Scanner(System.in);     try {         System.out.println(&quot;Enter the width of the Rectangle: &quot;);         width = in.nextDouble();         System.out.println(&quot;Enter the height of the Rectangle: &quot;);         height = in.nextDouble();     } finally {         in.close();     } }

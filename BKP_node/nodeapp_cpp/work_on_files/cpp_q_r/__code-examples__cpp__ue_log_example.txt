@@ -1,0 +1,4 @@
+__code-examples__cpp__ue_log_example__?
+UE_LOG(LogTemp, Warning, TEXT(&quot;Some warning message&quot;) ); 
+UE_LOG(LogTemp, Warning, TEXT(&quot;Some warning message&quot;) );
+// if you need to log a FString, this is the way to go: UE_LOG(LogTemp, Warning, TEXT(&quot;%s&quot;), *YourFString);

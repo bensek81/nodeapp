@@ -1,0 +1,49 @@
+__code-examples__javascript__frameworks__react__react-router-dom_redirect_on_click__?
+import React from 'react';
+import { useHistory } from "react-router-dom";
+
+function Home() {
+  const history = useHistory();
+  
+  const handleRoute = () =>{ 
+    history.push("/about");
+  }
+  
+  return (                     
+          <Button
+            onClick={handleRoute}>
+              About
+          </Button>
+  );
+}
+export default Home;__code-examples__javascript__frameworks__react__react-router-dom_redirect_on_click__?
+import { useHistory } from 'react-router-dom';
+
+function app() {
+  let history = useHistory();
+
+  const redirect = () => {
+    history.push('/your-path')
+  }
+
+  return (
+    <div>
+      <button onClick={redirect}>Redirect</button>
+    </div>
+  )
+}__code-examples__javascript__frameworks__react__react-router-dom_redirect_on_click__?
+import { useHistory } from 'react-router-dom';
+
+function app() {
+  let history = useHistory();
+
+  const redirect = () => {
+    history.push('/your-path')
+  }
+
+  return (
+    <div>
+      <button onClick={redirect}>Redirect</button>
+    </div>
+  )
+}

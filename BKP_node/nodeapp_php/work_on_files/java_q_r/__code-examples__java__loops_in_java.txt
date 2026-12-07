@@ -1,0 +1,7 @@
+__code-examples__java__loops_in_java__?
+for(int i = 0; i &lt; 10; i++) {   //do something      //NOTE: the integer name does not need to be i, and the loop   //doesn't need to start at 0. In addition, the 10 can be replaced   //with any value. In this case, the loop will run 10 times.   //Finally, the incrementation of i can be any value, in this case,   //i increments by one. To increment by 2, for example, you would   //use &quot;i += 2&quot;, or &quot;i = i+2&quot; }
+// Starting on 0: for(int i = 0; i &lt; 5; i++) {   System.out.println(i + 1); }  // Starting on 1: for(int i = 1; i &lt;= 5; i++) {   System.out.println(i); }   // Both for loops will iterate 5 times, // printing the numbers 1 - 5.
+int values[] = {1,2,3,4}; for(int i = 0; i &lt; values.length; i++) {  	System.out.println(values[i]);  }
+String[] cars = {&quot;Volvo&quot;, &quot;BMW&quot;, &quot;Ford&quot;, &quot;Mazda&quot;}; for (String i : cars) {   System.out.println(i); }
+for(int i=0; i&lt;10; i++){	//creates a counting vatiable i set to 0   							//as long as i is &lt; 10 (as long the condition is true)   							// i is increased by one every cycle //do some stuff }
+1-For (for each)    2-While Loop  3-Do-While loop

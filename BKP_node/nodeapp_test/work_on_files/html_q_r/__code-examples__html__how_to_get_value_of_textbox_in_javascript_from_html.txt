@@ -1,0 +1,3 @@
+__code-examples__html__how_to_get_value_of_textbox_in_javascript_from_html__?
+let link = document.getElementById(&quot;link_box&quot;).value     console.log(link)     document.getElementById(&quot;link_box&quot;).value = &quot;&quot;;
+&lt;!-- This is example is with a number... But you can do it with whatever input type you want --&gt; &lt;input type=&quot;number&quot; name=&quot;numberInput&quot; id=&quot;numberInput&quot; max=&quot;20&quot; min=&quot;1&quot; step=&quot;1&quot;&gt; &lt;button type=&quot;button&quot; onclick=&quot;myFunction()&quot;&gt;sumbit&lt;/button&gt;  &lt;script&gt;   function myFunction() {     let tokenAmount = document.getElementById(&quot;numberInput&quot;).value;     return // whatever you want to do with it   } &lt;/script&gt;

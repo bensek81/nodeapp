@@ -1,0 +1,4 @@
+__code-examples__css__cant_read_pdf_file_in_python__?
+import textract text = textract.process('path/to/pdf/file', method='pdfminer')
+#read file as rb mode  file_path = f&quot;E:\Project\ezzytrace\media\Invoices\Fedex_invoices\{file_name}&quot;     with open(file_path,'rb' ) as f:         file_data = f.read()         response = HttpResponse(file_data, content_type='application/pdf')         response['Content-Disposition'] = f'attachment; filename=&quot;{file_name}&quot;'       return  response
+&gt;&gt; pip install textract  import textract text = textract.process('path/to/pdf/file', method='pdfminer')

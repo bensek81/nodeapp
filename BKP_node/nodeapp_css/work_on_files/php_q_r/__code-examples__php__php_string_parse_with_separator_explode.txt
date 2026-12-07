@@ -1,0 +1,3 @@
+__code-examples__php__php_string_parse_with_separator_explode__?
+$myString = &quot;9,admin@example.com,8&quot;; $myArray = explode(',', $myString); print_r($myArray);
+ &lt;?php //&nbsp;1.&nbsp;&ouml;rnek $pizza&nbsp;&nbsp;=&nbsp;&quot;dilim1&nbsp;dilim2&nbsp;dilim3&nbsp;dilim4&nbsp;dilim5&nbsp;dilim6&quot;; $dilimler&nbsp;=&nbsp;explode(&quot;&nbsp;&quot;,&nbsp;$pizza); echo&nbsp;$dilimler[0];&nbsp;//&nbsp;dilim1 echo&nbsp;$dilimler[1];&nbsp;//&nbsp;dilim2  //&nbsp;2.&nbsp;&ouml;rnek $data&nbsp;=&nbsp;&quot;foo:*:1023:1000::/home/foo:/bin/sh&quot;; list($user,&nbsp;$pass,&nbsp;$uid,&nbsp;$gid,&nbsp;$gecos,&nbsp;$home,&nbsp;$shell)&nbsp;=&nbsp;explode(&quot;:&quot;,&nbsp;$data); echo&nbsp;$user;&nbsp;//&nbsp;foo echo&nbsp;$pass;&nbsp;//&nbsp;*  ?&gt;  

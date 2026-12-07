@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_filter_by_date_mount__?
+SELECT DATE_FORMAT(test_date,'%Y%m') AS date FROM test_table;
+SELECT *  FROM customers  WHERE birthday LIKE &quot;2015/04/%&quot;; 

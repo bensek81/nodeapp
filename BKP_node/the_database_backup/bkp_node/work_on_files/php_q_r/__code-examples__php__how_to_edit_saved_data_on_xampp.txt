@@ -1,0 +1,2 @@
+__code-examples__php__how_to_edit_saved_data_on_xampp__?
+//open your table and click on edit and then click update  UPDATE `books` //where books is table name SET `bookid`=newvalue,//write what you want to change and new value `bookname`=newvalue1//write only those value what you want to change  WHERE  bookid='oldvalue' //write any value so that xamp found what row want to chnage //.........OR..........// authorsname='oldvalue' //write any value so that xamp found what row want to chnage           //And press Go

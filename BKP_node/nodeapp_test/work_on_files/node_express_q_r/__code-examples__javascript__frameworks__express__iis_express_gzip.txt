@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__express__iis_express_gzip__?
+//Start command prompt 
+//Go to IIS Express installation folder (%PROGRAMFILES%\IIS Express)
+//Run following command:
+appcmd set config -section:urlCompression /doDynamicCompression:true

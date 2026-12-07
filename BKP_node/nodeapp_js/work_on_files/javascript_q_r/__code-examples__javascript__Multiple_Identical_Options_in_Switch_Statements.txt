@@ -1,0 +1,2 @@
+__code-examples__javascript__Multiple_Identical_Options_in_Switch_Statements__?
+function sequentialSizes(val) {   var answer = &quot;&quot;;      switch(val) {     case 1:     case 2:     case 3:       answer = &quot;Low&quot;;       break;     case 4:     case 5:     case 6:       answer = &quot;Mid&quot;;       break;     case 7:     case 8:     case 9:       answer = &quot;High&quot;;       break;   }    return answer; } 

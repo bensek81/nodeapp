@@ -1,0 +1,5 @@
+__code-examples__php__use_resource_in_laravel_8__?
+Verb          Path                        Action  Route Name GET           /users                      index   users.index GET           /users/create               create  users.create POST          /users                      store   users.store GET           /users/{user}               show    users.show GET           /users/{user}/edit          edit    users.edit PUT|PATCH     /users/{user}               update  users.update DELETE        /users/{user}               destroy users.destroy
+php artisan make:controller PhotoController --resource --model=Photo
+Route::resource('my/path/to/whereever/I/like', 'MyController', [     'names' =&gt; [         'index' =&gt; 'my_route_base_name.index',         'edit' =&gt; 'my_route_base_name.edit',         'create' =&gt; 'my_route_base_name.create',         etc...     ], ])
+Resource Controller:This controller will create all CRUD methods php artisan make:controller nameOfController --resource

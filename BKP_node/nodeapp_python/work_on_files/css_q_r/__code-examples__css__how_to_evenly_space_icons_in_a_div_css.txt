@@ -1,0 +1,3 @@
+__code-examples__css__how_to_evenly_space_icons_in_a_div_css__?
+&lt;style&gt;     .menu { display: flex; justify-content: space-between; } &lt;/style&gt; 
+.test {     display: flex;     flex-flow: row wrap;     justify-content: space-around; } .test &gt; div {     margin-top: 10px;     padding: 20px;     background-color: #FF0000; } 

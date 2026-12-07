@@ -1,0 +1,7 @@
+__code-examples__php__blade_comment__?
+// Example blade (out)comment: {{-- [YOUR CODE/TEXT HERE] --}}
+{{-- Form Section 1 --}} 
+@php     // @endphp
+{{ request()-&gt;has('faq') ? request()-&gt;get('faq') : '' }}
+1{{-- This comment will not be present in the rendered HTML --}}
+&lt;x-inputs.button/&gt;

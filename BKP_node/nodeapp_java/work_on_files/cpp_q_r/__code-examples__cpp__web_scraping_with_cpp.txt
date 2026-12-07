@@ -1,0 +1,2 @@
+__code-examples__cpp__web_scraping_with_cpp__?
+#include &lt;webdriverxx/webdriverxx.h&gt; using namespace webdriverxx;  int main() {    WebDriver firefox = Start(Firefox());    firefox        .Navigate(&quot;http://google.com&quot;)        .FindElement(ByClass(&quot;class_name&quot;))        .SendKeys(&quot;Hello, world!&quot;)        .Submit();    return 0;     } 

@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_router_with_wuery_param__?
+goProducts() {   this.router.navigate(['/products'], { queryParams: { order: 'popular' } }); }  http://localhost:4200/products?order=popular   constructor(private route: ActivatedRoute) { }    ngOnInit() {     this.route.queryParams       .filter(params =&gt; params.order)       .subscribe(params =&gt; {         console.log(params); // { order: &quot;popular&quot; }          this.order = params.order;         console.log(this.order); // popular       }     );   }

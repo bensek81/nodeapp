@@ -1,0 +1,50 @@
+__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+//using plane javascript 
+if(document.getElementById('on_or_off_checkbox').checked) {
+    //I am checked
+} 
+
+//using jQuery
+if($('#on_or_off_checkbox').is(':checked')){
+    //I am checked
+}__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+$('.myCheckbox').prop('checked', true);
+$('.myCheckbox').prop('checked', false);__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+$(document).ready(function() {
+    //set initial state.
+    $('#textbox1').val($(this).is(':checked'));
+
+    $('#checkbox1').change(function() {
+        if($(this).is(":checked")) {
+            var returnVal = confirm("Are you sure?");
+            $(this).attr("checked", returnVal);
+        }
+        $('#textbox1').val($(this).is(':checked'));        
+    });
+});__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+$('#grepperRocks').prop('checked', true);__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+$('input[type="checkbox"]').click(function(){
+  if($(this).is(":checked")){
+    //input element where you put value
+    $("#isClicked").val("Yes");
+    // console.log($("#isClicked").val());              
+  }
+  else if($(this).is(":not(:checked)")){
+    $("#isClicked").val("");
+    //  console.log( $("#isClicked").val());
+  }
+});__code-examples__javascript__frameworks__jquery__checkbox_click_event_jquery__?
+$(document).ready(function() {
+  //set initial state.
+  $('#textbox1').val($(this).is(':checked'));
+
+  $('#checkbox1').change(function() {
+    $('#textbox1').val($(this).is(':checked'));
+  });
+
+  $('#checkbox1').click(function() {
+    if (!$(this).is(':checked')) {
+      return confirm("Are you sure?");
+    }
+  });
+});

@@ -1,0 +1,2 @@
+__code-examples__cpp__const_pointer_c%2B%2B__?
+int *p;										// pointer to int const int *p == int const *p;				// pointer to const int int * const p;								// const pointer to int const int * const p == int const * const p;	// const pointer to const int 

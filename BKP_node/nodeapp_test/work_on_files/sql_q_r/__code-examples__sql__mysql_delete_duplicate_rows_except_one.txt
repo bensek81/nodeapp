@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_delete_duplicate_rows_except_one__?
+DELETE FROM NAMES  WHERE id NOT IN (SELECT *                      FROM (SELECT MIN(n.id)                             FROM NAMES n                         GROUP BY n.name) x)

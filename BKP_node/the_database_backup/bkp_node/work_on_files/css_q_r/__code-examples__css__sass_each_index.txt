@@ -1,0 +1,2 @@
+__code-examples__css__sass_each_index__?
+$i: 0; @each $food in $top-foods {   $i: $i + 1;   &amp;:nth-child(#{$i}){     display: block;   } } 

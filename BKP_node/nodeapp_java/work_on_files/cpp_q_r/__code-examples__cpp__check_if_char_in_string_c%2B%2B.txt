@@ -1,0 +1,3 @@
+__code-examples__cpp__check_if_char_in_string_c%2B%2B__?
+std::string s = &quot;Hello&quot;; if (s.find('e') != std::string::npos)     cout &lt;&lt; &quot;Found&quot;; else     cout &lt;&lt; &quot;Not Found&quot;; 
+std::string s = &quot;hell[o&quot;; if (s.find('[') != std::string::npos)     ; // found else     ; //

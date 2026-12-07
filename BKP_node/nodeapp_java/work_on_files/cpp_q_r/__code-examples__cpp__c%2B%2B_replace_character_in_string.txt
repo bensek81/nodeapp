@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_replace_character_in_string__?
+#include &lt;algorithm&gt; #include &lt;string&gt;  void some_func() {   std::string s = &quot;example string&quot;;   std::replace( s.begin(), s.end(), 'x', 'y'); // replace all 'x' to 'y' } 

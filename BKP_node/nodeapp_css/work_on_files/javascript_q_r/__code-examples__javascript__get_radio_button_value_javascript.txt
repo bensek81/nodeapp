@@ -1,0 +1,5 @@
+__code-examples__javascript__get_radio_button_value_javascript__?
+document.querySelector('input[name=&quot;rate&quot;]:checked').value;
+document.getElementById('submit').onclick = function() {     var radios = document.getElementsByName('contact');     for (var radio of radios)     {         if (radio.checked) {             alert(radio.value);         }     } }
+    var elements = document.getElementsByName('radioButton');     var checkedButton;     console.log(elements);     elements.forEach(e =&gt; {         if (e.checked) {             //if radio button is checked, set sort style             checkedButton = e.value;         }     });
+if (document.getElementById('r1').checked) {   rate_value = document.getElementById('r1').value; } 

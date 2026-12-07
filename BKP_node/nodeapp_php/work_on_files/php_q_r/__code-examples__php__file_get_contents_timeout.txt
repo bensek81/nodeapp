@@ -1,0 +1,2 @@
+__code-examples__php__file_get_contents_timeout__?
+$ctx = stream_context_create(array('http'=&gt;     array(         'timeout' =&gt; 1200,  //1200 Seconds is 20 Minutes     ) ));  echo file_get_contents('http://example.com/', false, $ctx);

@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__autocomplete_data_selected_validation_jquery__?
+$(function () {
+    $("#auto").autocomplete({
+        source: ['Afghanistan', 'Australia', 'Denmark', 'Sweden', 'France', 'Greece', 'Iraq'],
+        change: function (event, ui) {
+            if (!ui.item) {
+                this.value = '';
+            }
+        }
+    });
+});

@@ -1,0 +1,2 @@
+__code-examples__css__add_image_%3A%3Abefore_css__?
+element::after{   content:url('blackCarrot.png');    position:relative; /*or absolute*/   z-index:100000;    left:-50px;   top:10px; } 

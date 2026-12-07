@@ -1,0 +1,2 @@
+__code-examples__javascript__angular_mat_select_open_programmatically__?
+&lt;mat-form-field appearance=&quot;fill&quot; class=&quot;myfilter&quot;&gt;   &lt;mat-label&gt;Toppings&lt;/mat-label&gt;   &lt;mat-select multiple #filter&gt;     &lt;mat-option *ngFor=&quot;let topping of toppingList&quot; [value]=&quot;topping&quot;&gt;{{topping}}&lt;/mat-option&gt;   &lt;/mat-select&gt; &lt;/mat-form-field&gt; &lt;button mat-raised-button color=&quot;primary&quot; (click)=&quot;filter.open()&quot;&gt;check&lt;/button&gt;

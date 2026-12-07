@@ -1,0 +1,7 @@
+__code-examples__shell__django-cors-headers__?
+$ pipenv install django-cors-headers # or $ pip install django-cors-headers
+MIDDLEWARE = [     ...     'corsheaders.middleware.CorsMiddleware',     'django.middleware.common.CommonMiddleware',     ... ]
+CORS_ALLOWED_ORIGINS = [     &quot;https://example.com&quot;,     &quot;https://sub.example.com&quot;,     &quot;http://localhost:8080&quot;,     &quot;http://127.0.0.1:9000&quot; ]
+python -m pip install django-cors-headers
+CORS_ORIGIN_WHITELIST = (     'google.com',     'hostname.example.com' )
+INSTALLED_APPS = [     ...     'corsheaders',     ... ]

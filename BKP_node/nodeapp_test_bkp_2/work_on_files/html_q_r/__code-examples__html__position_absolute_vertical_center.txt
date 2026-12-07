@@ -1,0 +1,3 @@
+__code-examples__html__position_absolute_vertical_center__?
+&lt;style&gt; .parent { position: relative; } .centered-element {   position: absolute;   left: 50%;   transform: translateX(-50%); }    &lt;/style&gt;  &lt;div class=&quot;parent&quot;&gt;  &lt;div class=&quot;centered-element&quot;&gt;I'm Centered!&lt;/div&gt; &lt;/div&gt;
+#child {   position: absolute;   width: 70px;   height: 70px;   background-color: blue;   left: 50%;   top: 50%;   border-radius: 50%;   transform: translate(-50%, -50%); }

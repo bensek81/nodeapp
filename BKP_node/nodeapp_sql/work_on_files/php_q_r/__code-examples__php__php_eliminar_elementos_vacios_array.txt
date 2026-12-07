@@ -1,0 +1,2 @@
+__code-examples__php__php_eliminar_elementos_vacios_array__?
+// La funci&oacute;n array_filter permite eliminar los valores vac&iacute;os en un array. // Sintaxis: array array_filter ( array $input [, callback $callback ] ) // Si no se pasa el callback, elimina todos los valores iguales a FALSE.  $array = array(&quot;&quot;,2,0,&quot;huelva&quot;,&quot;&quot;); print_r(array_filter($array));  // Resultado: // Array ( [1] =&gt; 2 [3] =&gt; huelva )

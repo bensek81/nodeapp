@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_map_iterate_over_keys__?
+#include &lt;iostream&gt; #include &lt;map&gt;  int main() {     std::map&lt;std::string, int&gt; myMap;      myMap[&quot;one&quot;] = 1;     myMap[&quot;two&quot;] = 2;     myMap[&quot;three&quot;] = 3;      for ( const auto &amp;myPair : myMap ) {         std::cout &lt;&lt; myPair.first &lt;&lt; &quot;\n&quot;;     } } 

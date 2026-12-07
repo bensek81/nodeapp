@@ -1,0 +1,4 @@
+__code-examples__css__change_color_of_bullet_points_css__?
+li::before {content: &quot;&bull;&quot;; color: red;   display: inline-block; width: 1em;   margin-left: -1em} 
+li::marker { 	color: red; } /* ^ just set the color of the marker pseudo element */
+li::before {content: counter(li); color: red;   display: inline-block; width: 1em;   margin-left: -1em} 

@@ -1,0 +1,2 @@
+__code-examples__html__html_onclick_not_working__?
+Note to other developers coming across this, you can run into this if you use a reserved method names e.g. clear. &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;body&gt;   &lt;button onclick=&quot;clear()&quot;&gt;Clear&lt;/button&gt;   &lt;button onclick=&quot;clear2()&quot;&gt;Clear2&lt;/button&gt;   &lt;script&gt;   function clear() {     alert('clear');   }   function clear2() {     alert('clear2');   }   &lt;/script&gt; &lt;/body&gt; &lt;/html&gt;

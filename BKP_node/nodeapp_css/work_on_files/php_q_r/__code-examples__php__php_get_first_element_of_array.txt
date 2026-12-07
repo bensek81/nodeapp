@@ -1,0 +1,7 @@
+__code-examples__php__php_get_first_element_of_array__?
+$firstKey = array_key_first($array);
+$sliced_array = array_slice($array, 0, 5) 
+$colors = array(2=&gt;&quot;blue&quot;,3 =&gt;&quot;green&quot;,1=&gt;&quot;red&quot;); $firstValue = reset($colors); //blue $firstKey = key($colors); //2
+&lt;?php $stack&nbsp;=&nbsp;array(&quot;orange&quot;,&nbsp;&quot;banana&quot;,&nbsp;&quot;apple&quot;,&nbsp;&quot;raspberry&quot;); $fruit&nbsp;=&nbsp;array_shift($stack); //Remove &quot;orange&quot; from array and return it print_r($stack); /** OUTPUT: Array (     [0] =&gt; banana     [1] =&gt; apple     [2] =&gt; raspberry ) */ ?&gt;
+array_shift(array_values($array)); 
+array_pop(array_reverse($array)); 

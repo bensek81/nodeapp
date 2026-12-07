@@ -1,0 +1,19 @@
+__code-examples__javascript__frameworks__jquery__jquery_slider_get_value_on_change__?
+$(function() {
+  $( "#slider" ).slider({
+  range:"min",
+  min: 0,
+  max: 100,
+  value: 10,
+  slide: function wynik( event, ui ) {
+     $( "#price" ).val("$" + ui.value);
+  }
+  });
+  $( "#price" ).val( "$" + $( "#slider" ).slider( "value") );
+    var val = $('#slider').slider("value");
+    if ( val >= 20 ) {
+       $("#priceText").text("first text");
+    } else {
+       $("#priceText").text("second text");
+    }
+});

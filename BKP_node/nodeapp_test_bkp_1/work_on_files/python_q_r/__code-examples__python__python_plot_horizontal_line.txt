@@ -1,0 +1,4 @@
+__code-examples__python__python_plot_horizontal_line__?
+import matplotlib.pyplot as plt plt.axhline(0)
+import matplotlib.pyplot as plt series.plot(kind='barh') plt.show()
+[ax.axhiline(y=i, linestyle='--') for i in [150,100,200,300]]

@@ -1,0 +1,2 @@
+__code-examples__java__write_a_java_program_to_ReverseNumber__?
+public class ReverseNumber {     public static void main(String[] args) {         int num = 1234, reversed = 0;          while(num != 0) {             int digit = num % 10;             reversed = reversed * 10 + digit;             num = num / 10;         }         System.out.println(&quot;Reversed Number: &quot; + reversed); }}

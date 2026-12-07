@@ -1,0 +1,7 @@
+__code-examples__shell__mongodb_install_in_ubuntu__?
+sudo apt update sudo apt install -y mongodb //checking service and db sudo systemctl status mongodb or service mongodb status //start service sudo systemctl start mongod or service mongodb start //stop service sudo systemctl stop mongod  or service mongodb stop 
+sudo systemctl start mongod sudo systemctl stop mongod
+wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add - echo &quot;deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse&quot; | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list sudo apt-get update sudo apt-get install -y mongodb-org 
+ How To Install MongoDB on Ubuntu 18.04 through command line :  Step 1 &mdash; Installing MongoDB  $ curl -fsSL https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -  $ apt-key list  $ sudo apt update  $ sudo apt install mongodb-org    Step 2 &mdash; Starting the MongoDB Service and Testing the Database  Run the following systemctl command to start the MongoDB service:  $ sudo systemctl start mongod.service  $ sudo systemctl status mongod             $ sudo systemctl enable mongod  $ mongo --eval 'db.runCommand({ connectionStatus: 1 })' 
+follow the steps from the below link  https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+echo &quot;deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse&quot; | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list 

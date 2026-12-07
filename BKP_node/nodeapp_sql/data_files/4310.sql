@@ -1,0 +1,8 @@
+4310
+
+Tue Oct 12 2021 11:00:54 GMT+0100 (GMT+01:00)
+
+ sql track modification
+
+SQLALCHEMY_TRACK_MODIFICATIONS = False
+

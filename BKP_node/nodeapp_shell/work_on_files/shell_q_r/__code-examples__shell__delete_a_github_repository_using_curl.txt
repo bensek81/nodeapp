@@ -1,0 +1,2 @@
+__code-examples__shell__delete_a_github_repository_using_curl__?
+winpty curl -X DELETE -H 'Authorization: token [GENERATED_TOKEN]' https://api.github.com/repos/[USER]/[REPO_NAME]  # follow steps here to generate token: https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line

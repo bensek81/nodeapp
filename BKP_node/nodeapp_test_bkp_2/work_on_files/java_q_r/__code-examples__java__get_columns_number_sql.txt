@@ -1,0 +1,4 @@
+__code-examples__java__get_columns_number_sql__?
+#With SQL  SELECT count(*) FROM information_schema.columns WHERE table_name = 'Your_table_name'; 
+//With JAVA  String quer=&quot;SELECT * FROM sample2 where 1=2&quot;;  Statement st=con.createStatement(); ResultSet rs=st.executeQuery(quer); ResultSetMetaData rsmd = rs.getMetaData(); int NumOfCol=0; NumOfCol=rsmd.getColumnCount(); System.out.println(&quot;Query Executed!! No of Colm=&quot;+NumOfCol);
+SELECT TABLE_NAME , count(COLUMN_NAME) FROM information_schema.columns GROUP BY TABLE_NAME;  -- Oracle (depending on schema grants): SELECT count(*) FROM USER_TAB_COLS WHERE TABLE_NAME = 'my_table'; SELECT count(*) FROM ALL_TAB_COLS WHERE TABLE_NAME = 'my_table'; SELECT count(*) FROM DBA_TAB_COLS WHERE TABLE_NAME = 'my_table';

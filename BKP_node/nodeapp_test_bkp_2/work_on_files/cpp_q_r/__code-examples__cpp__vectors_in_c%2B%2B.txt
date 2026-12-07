@@ -1,0 +1,4 @@
+__code-examples__cpp__vectors_in_c%2B%2B__?
+ vector&lt;int&gt; vec; //Creates an empty (size 0) vector    vector&lt;int&gt; vec(4); //Creates a vector with 4 elements.  /*Each element is initialised to zero. If this were a vector of strings, each string would be empty. */  vector&lt;int&gt; vec(4, 42);  /*Creates a vector with 4 elements. Each element is initialised to 42. */   vector&lt;int&gt; vec(4, 42); vector&lt;int&gt; vec2(vec);  /*The second line creates a new vector, copying each element from the vec into vec2. */
+#include &lt;iostream&gt; #include &lt;vector&gt; using namespace std;  int main() {   //vector element size   const int size = 4;    //vector with int data type   //all elements are equal to 4   vector&lt;int&gt; myVect (size, 4);    for (int i=0; i&lt;size; i++) {     cout &lt;&lt; &quot;Vector index(&quot; &lt;&lt; i &lt;&lt;&quot;) is: &quot;&lt;&lt; myVect[i] &lt;&lt; endl;    }   return 0; }
+vector &lt;int&gt; vc;

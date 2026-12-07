@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+$('select').on('change', function() {
+  alert( this.value );
+});__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+$('select option[value=8272]').attr('selected', '');__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+$('#ddlID').val('New_OptionValue').change()__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+$("#mySelectElementID").val("my_new_value"); //change selected option/value with jQuery
+__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+    $('#choose').change(function(event) {
+        $.post('info.php', { selected: $('#choose').val() },
+            function(data) {
+                $('#update').html(data);
+            }
+        );            
+    });__code-examples__javascript__frameworks__jquery__jQuery_change_select_value__?
+$("div.id_100 select").val("val2");

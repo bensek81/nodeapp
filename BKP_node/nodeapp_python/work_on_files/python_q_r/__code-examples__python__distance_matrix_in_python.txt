@@ -1,0 +1,2 @@
+__code-examples__python__distance_matrix_in_python__?
+&gt;&gt;&gt; from scipy.spatial import distance_matrix &gt;&gt;&gt; distance_matrix([[0,0],[0,1]], [[1,0],[1,1]]) array([[ 1.        ,  1.41421356],        [ 1.41421356,  1.        ]]) 

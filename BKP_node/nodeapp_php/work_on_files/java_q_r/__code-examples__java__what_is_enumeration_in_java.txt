@@ -1,0 +1,3 @@
+__code-examples__java__what_is_enumeration_in_java__?
+public class DaysOfTheWeek {      public enum Days {m, t, w, r, f, sat, s};   	    public static void main(String[] args) {           Days d = Days.t;            System.out.println(d);           //the output would be t         } }
+public enum Feu {      VERT(0), ORANGE(1), ROUGE(2);       private int value;      private Feu( int value ) {         this.value = value;     }      public int toInt() {         return value;        }          public static Feu fromInt( int value ) {         switch( value ) {             case 0: return VERT;             case 1: return ORANGE;             default: return ROUGE;         }     }      } 

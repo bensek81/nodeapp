@@ -1,0 +1,2 @@
+__code-examples__python__remove_single_and_double_quotes_from_string_python__?
+a_string = '&quot;ab&quot;cd&quot;' stripped_string = a_string.strip('&quot;') # Only removes quote marks at each end 									  # of the string. print(stripped_string)  #Output: ab&quot;cd  replaced_string = a_string.replace('&quot;',&quot;&quot;) #Removes al quote marks from  										   # string. print(replaced_string) #Output: abcd

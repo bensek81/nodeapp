@@ -1,0 +1,2 @@
+__code-examples__php__laravel_check_if_relation_is_null__?
+// filter models that do not have any related items: 1. Model::has('relation')-&gt;get()  // Once you have a model, if you already have loaded the collection,  //  you can check the count of the collection: 2. $model-&gt;relation-&gt;count();  // If you want to check without loading the relation,  // you can run a query on the relation: 3. $model-&gt;relation()-&gt;exists();  4. count($model-&gt;relation)    5. is_null($model-&gt;relation)

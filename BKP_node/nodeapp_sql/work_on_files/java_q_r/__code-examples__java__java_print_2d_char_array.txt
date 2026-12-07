@@ -1,0 +1,2 @@
+__code-examples__java__java_print_2d_char_array__?
+public static void printGrid(char arr[][]) {         for (int row = 0; row &lt; arr.length; row++) {             for (int col = 0; col &lt; arr[row].length; col++) {                 System.out.printf(arr[row][col] + &quot;&quot;);             }             System.out.println();         }     }

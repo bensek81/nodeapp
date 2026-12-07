@@ -1,0 +1,2 @@
+__code-examples__shell__gitignore_doesnt_delte_remote_files__?
+git rm -r --cached some-directory git commit -m 'Remove the now ignored directory &quot;some-directory&quot;' git push origin master

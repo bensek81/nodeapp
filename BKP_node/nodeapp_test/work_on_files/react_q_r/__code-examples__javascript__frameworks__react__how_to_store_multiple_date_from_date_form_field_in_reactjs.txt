@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__react__how_to_store_multiple_date_from_date_form_field_in_reactjs__?
+handleChange = (e, date) => {
+    const value = moment(date);
+    const chargeId = e.target.name;
+    console.log(chargeId);
+    this.setState({[chargeId]: value}, () => console.log(this.state[chargeId]));
+}
+__code-examples__javascript__frameworks__react__how_to_store_multiple_date_from_date_form_field_in_reactjs__?
+handleChange = (e, date) => {
+    const value = moment(date);
+    const chargeId = e.target.name;
+    console.log(chargeId);
+    this.setState({[chargeId]: value}, () => console.log(this.state[chargeId]));
+}

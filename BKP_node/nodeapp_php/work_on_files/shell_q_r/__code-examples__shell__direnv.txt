@@ -1,0 +1,2 @@
+__code-examples__shell__direnv__?
+# Install # Debian apt-get install direnv  # Hooks # Bash echo 'eval &quot;$(direnv hook bash)&quot;' &gt;&gt; ~/.bashrc # ZSH echo 'eval &quot;$(direnv hook zsh)&quot;' &gt;&gt; ~/.zshrc

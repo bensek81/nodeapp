@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_query_with_sql_to_get_the_next_row__?
+SELECT * FROM foo WHERE id = (SELECT MIN(id) FROM foo WHERE id &gt; 4)

@@ -1,0 +1,4 @@
+__code-examples__php__foreach_date_php__?
+$begin = new DateTime( &quot;2015-07-03&quot; ); $end   = new DateTime( &quot;2015-07-09&quot; );  for($i = $begin; $i &lt;= $end; $i-&gt;modify('+1 day')){     echo $i-&gt;format(&quot;Y-m-d&quot;); }
+$begin = new DateTime( &quot;2015-07-03&quot; ); $end   = new DateTime( &quot;2015-07-09&quot; );  for($i = $begin; $i &lt;= $end; $i-&gt;modify('+1 day')){     echo $i-&gt;format(&quot;Y-m-d&quot;); } 
+$begin = new DateTime('2010-05-01'); $end = new DateTime('2010-05-10');  $interval = DateInterval::createFromDateString('1 day'); $period = new DatePeriod($begin, $interval, $end);  foreach ($period as $dt) {     echo $dt-&gt;format(&quot;l Y-m-d H:i:s\n&quot;); } 

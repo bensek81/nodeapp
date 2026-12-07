@@ -1,0 +1,3 @@
+__code-examples__php__laravel_get_session_variable_in_controller__?
+$value = Session::get('variableSetOnPageA'); 
+$request-&gt;session()-&gt;put('key','value'); 

@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_to_change_the_text_using_jquery_on_click__?
+$(document).ready(function () {
+    $("#fold").click(function () {
+        $("#fold_p").fadeOut(function () {
+            $("#fold_p").text(($("#fold_p").text() == 'Fold it') ? 'Expand it' : 'Fold it').fadeIn();
+        })
+    })
+});

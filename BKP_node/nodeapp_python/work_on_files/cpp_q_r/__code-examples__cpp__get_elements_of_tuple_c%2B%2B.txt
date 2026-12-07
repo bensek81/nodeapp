@@ -1,0 +1,2 @@
+__code-examples__cpp__get_elements_of_tuple_c%2B%2B__?
+#include &lt;tuple&gt; #include &lt;iostream&gt; int main() {     auto t = std::make_tuple(1, &quot;Foo&quot;, 3.14);     // index-based access     std::cout &lt;&lt; &quot;(&quot; &lt;&lt; std::get&lt;0&gt;(t) &lt;&lt; &quot;, &quot; &lt;&lt; std::get&lt;1&gt;(t)               &lt;&lt; &quot;, &quot; &lt;&lt; std::get&lt;2&gt;(t) &lt;&lt; &quot;)\n&quot;; }

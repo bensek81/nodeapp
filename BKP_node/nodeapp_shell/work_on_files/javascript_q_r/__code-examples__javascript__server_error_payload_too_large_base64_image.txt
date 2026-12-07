@@ -1,0 +1,2 @@
+__code-examples__javascript__server_error_payload_too_large_base64_image__?
+app.use(bodyParser.json({     extended: true,     limit: '50mb' }));

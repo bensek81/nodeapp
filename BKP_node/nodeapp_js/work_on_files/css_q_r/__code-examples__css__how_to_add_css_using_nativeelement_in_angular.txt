@@ -1,0 +1,2 @@
+__code-examples__css__how_to_add_css_using_nativeelement_in_angular__?
+import { ..., AfterViewInit, ElementRef, ViewChild, Renderer2, ... } from '@angular/core'; ... export class AdvertisementDirective implements AfterViewInit {    @ViewChild('templateRefName') el: ElementRef;    constructor(     private renderer: Renderer2   ) {   }    ngAfterViewInit() {     this.renderer.setStyle(this.el.nativeElement, 'background', 'yellow');     this.renderer.setProperty(this.el.nativeElement, 'innerHTML', '&lt;p&gt;Hello World&lt;p&gt;');   }  } 

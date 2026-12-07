@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__how_to_read_file_extension_in_a_folder_in_node_js__?
+fs.readdir('./', (err, files) => {
+        files.forEach(file => {
+        //   console.log(file);
+         // read extension
+          const extension = file.split(".").pop();
+          });
+      })

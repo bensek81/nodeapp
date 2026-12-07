@@ -1,0 +1,7 @@
+__code-examples__python__how_to_read_multiple_worksheet_from_a_single_workbook_in_column_in_python__?
+import pandas as pd  def read_excel_sheets(xls_path):     &quot;&quot;&quot;Read all sheets of an Excel workbook and return a single DataFrame&quot;&quot;&quot;     print(f'Loading {xls_path} into pandas')     xl = pd.ExcelFile(xls_path)     df = pd.DataFrame()     columns = None     for idx, name in enumerate(xl.sheet_names):         print(f'Reading sheet #{idx}: {name}')         sheet = xl.parse(name)         if idx == 0:             # Save column names from the first sheet to match for append             columns = sheet.columns         sheet.columns = columns         # Assume index of existing data frame when appended         df = df.append(sheet, ignore_index=True)     return df 
+xls = pd.ExcelFile('path_to_file.xls') df1 = pd.read_excel(xls, 'Sheet1') df2 = pd.read_excel(xls, 'Sheet2')
+import pandas as pd  df = pd.read_excel(excel_file_path, sheetname=&quot;sheet_name&quot;) 
+stops = read_excel_sheets(&quot;data/PIALog_through-20171231.xlsx&quot;) 
+stops2 = read_excel_sheets(&quot;data/PIANorthCarolina_02152019.xlsx&quot;) stops2.to_csv(&quot;data/stops.01end.csv&quot;, mode=&quot;a&quot;, header=False, index=False) 
+stops.to_csv(&quot;data/stops.01end.csv&quot;, index=False) 

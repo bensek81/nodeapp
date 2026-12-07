@@ -1,0 +1,5 @@
+__code-examples__php__php_sort_by_associative_array_value__?
+//php 7+ usort($inventory, function ($item1, $item2) {     return $item1['price'] &lt;=&gt; $item2['price']; });
+$price = array(); foreach ($inventory as $key =&gt; $row) {     $price[$key] = $row['price']; } array_multisort($price, SORT_DESC, $inventory);
+$inventory = [ 	['price' =&gt; 10.99, 'product' =&gt; 'foo 1'],     ['price' =&gt; 5.99, 'product' =&gt; 'foo 2'],   	['price' =&gt; 100, 'product' =&gt; 'foo 3'],    ];  $price = array_column($inventory, 'price');  array_multisort($price, SORT_DESC, $inventory);
+// take an array with some elements $array = array('a','z','c','b'); // get the size of array $count = count($array); echo &quot;&lt;pre&gt;&quot;; // Print array elements before sorting print_r($array); for ($i = 0; $i &lt; $count; $i++) {     for ($j = $i + 1; $j &lt; $count; $j++) {         if ($array[$i] &gt; $array[$j]) {             $temp = $array[$i];             $array[$i] = $array[$j];             $array[$j] = $temp;         }     } } echo &quot;Sorted Array:&quot; . &quot;&lt;br/&gt;&quot;; print_r($array); 

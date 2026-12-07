@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_find_absolute_value_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; using namespace std;  int main() { 	int x = -5; 	long y = -2371041;  	int a = abs(x); 	long b = abs(y);  	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; x &lt;&lt; &quot;) = |&quot; &lt;&lt; x &lt;&lt; &quot;| = &quot; &lt;&lt; a &lt;&lt; endl; 	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; y &lt;&lt; &quot;) = |&quot; &lt;&lt; y &lt;&lt; &quot;| = &quot; &lt;&lt; b &lt;&lt; endl; }  /* output abs(-5) = |-5| = 5 abs(-2371041) = |-2371041| = 2371041*/
+[Mathematics] |x| = abs(x) [C++ Programming]
+#include &lt;iostream&gt;#include &lt;conio.h&gt;using namespace std;int main (){    int Number;    Number=34;    int absoulteval;    if (Number&lt;0)    absoulteval=-absoulteval;    else     absoulteval=Number;    cout&lt;&lt;&quot;The Absolute value of &quot;&lt;&lt;Number&lt;&lt;&quot; is &quot; absoultevalue:    return 0;}

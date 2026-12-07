@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_get_state_from_store_in__action_redux__?
+import store from '../store';  export const SOME_ACTION = 'SOME_ACTION'; export function someAction() {   let items = store.getState().items;   return {     type: SOME_ACTION,     items: items,   } }

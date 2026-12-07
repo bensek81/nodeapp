@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_hours_minutes_seconds__?
+int seconds, hours, minutes; cin &gt;&gt; seconds; minutes = seconds / 60; hours = minutes / 60; cout &lt;&lt; seconds &lt;&lt; &quot; seconds is equivalent to &quot; &lt;&lt; int(hours) &lt;&lt; &quot; hours &quot; &lt;&lt; int(minutes%60)       &lt;&lt; &quot; minutes &quot; &lt;&lt; int(seconds%60) &lt;&lt; &quot; seconds.&quot;;

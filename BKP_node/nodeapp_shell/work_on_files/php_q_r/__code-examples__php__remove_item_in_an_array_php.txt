@@ -1,0 +1,5 @@
+__code-examples__php__remove_item_in_an_array_php__?
+$colors = array(&quot;blue&quot;,&quot;green&quot;,&quot;red&quot;);  //delete element in array by value &quot;green&quot; if (($key = array_search(&quot;green&quot;, $colors)) !== false) {     unset($colors[$key]); }
+//Delete array items with unset(no re-index) or array_splice(re-index)  $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);                               unset($colors[1]);//remove second element, do not re-index array    $colors = array(&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;);  array_splice($colors, 1, 1); //remove second element, re-index array
+//NO KEY supplied $message array(&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;); $del_val = &quot;b&quot;; if (($key = array_search($del_val, $messages)) !== false) {     unset($messages[$key]); }
+$array = [0 =&gt; &quot;a&quot;, 1 =&gt; &quot;b&quot;, 2 =&gt; &quot;c&quot;]; unset($array[1]);
