@@ -1,0 +1,3 @@
+__code-examples__php__Laravel_required_if_it_meet_some_value_from_another_field__?
+//Laravel required if it meet some value from another field            'booking_type' =&gt; [                 'integer',                 'required',             ],             'booking_flight_description' =&gt; [               'required_if:booking_type,==,1' // you can use multi value by using ,             ], 
+'last_name' =&gt; 'required_if:another_field,value'

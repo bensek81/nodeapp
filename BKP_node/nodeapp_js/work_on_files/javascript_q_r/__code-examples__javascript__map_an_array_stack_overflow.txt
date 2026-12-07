@@ -1,0 +1,4 @@
+__code-examples__javascript__map_an_array_stack_overflow__?
+var myObject = { 'a': 1, 'b': 2, 'c': 3 };  Object.keys(myObject).map(function(key, index) {   myObject[key] *= 2; });  console.log(myObject); // =&gt; { 'a': 2, 'b': 4, 'c': 6 }
+[ {     &quot;column&quot;: &quot;parties&quot;,     &quot;value&quot;: [cell value] }, {     &quot;column&quot;: &quot;star-speak&quot;,     &quot;value&quot;: [cell value] } ]
+var mapCell = function (row) {   return columns.map(     function(column) {       return {          column : column,          value : getColumnCell(row, column)       }     }   ) }

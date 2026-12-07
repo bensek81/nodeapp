@@ -1,0 +1,5 @@
+__code-examples__python__pandas_sort_values_by_multiple_columns__?
+df.sort_values(['a', 'b'], ascending=[True, False])
+df = df.sort_values([&quot;b&quot;, &quot;c&quot;], ascending = (False, True))
+sorted_array = an_array[numpy.argsort(an_array[:, 1])]
+result = df1.merge(df2, how='outer').sort_index(axis=1) 

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_random_number_generator_uniform_distribution__?
+#include&lt;bits/stdc++.h&gt; using namespace std ; default_random_engine seed; int main() {           for(int i= 10;i&gt;0;i--)      cout&lt;&lt;uniform_int_distribution&lt;int&gt;(0, i)(seed)&lt;&lt;&quot; &quot;;     return 0 ; }

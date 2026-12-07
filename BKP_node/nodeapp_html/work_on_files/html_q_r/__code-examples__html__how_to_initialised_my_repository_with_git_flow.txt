@@ -1,0 +1,4 @@
+__code-examples__html__how_to_initialised_my_repository_with_git_flow__?
+#basic git flow init #with default to not be promted git flow init -d #with force to re-run init and edit data git flow init -f
+how to initialised my repository with git flow
+#Start hotfix git flow hotfix start VERSION #Finish hotfix, Remember to increase your app version! git flow hotfix finish VERSION #Remember to push all branches and tags git push --all --follow-tags

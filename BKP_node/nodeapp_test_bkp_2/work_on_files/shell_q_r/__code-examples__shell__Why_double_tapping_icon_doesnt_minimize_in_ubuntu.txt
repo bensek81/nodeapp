@@ -1,0 +1,3 @@
+__code-examples__shell__Why_double_tapping_icon_doesnt_minimize_in_ubuntu__?
+gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'minimize'
+gsettings reset org.gnome.shell.extensions.dash-to-dock click-action

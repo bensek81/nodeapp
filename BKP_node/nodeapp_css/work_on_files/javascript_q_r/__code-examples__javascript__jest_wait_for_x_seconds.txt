@@ -1,0 +1,2 @@
+__code-examples__javascript__jest_wait_for_x_seconds__?
+jest.setTimeout(30000);  test('some test title', async () =&gt; {   const foo = true;   await new Promise((r) =&gt; setTimeout(r, 2000));   expect(foo).toBeDefined(); }); 

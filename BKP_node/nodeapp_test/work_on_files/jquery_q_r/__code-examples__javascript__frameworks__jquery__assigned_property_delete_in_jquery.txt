@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__assigned_property_delete_in_jquery__?
+We can use removeAttr() to delete the assigned property of the element.
+
+Example:
+<p class="element_name" id="element_id" name="element_name">
+  
+js: $("p").removeAttr("name");
+output: <p class="element_name" id="element_id">

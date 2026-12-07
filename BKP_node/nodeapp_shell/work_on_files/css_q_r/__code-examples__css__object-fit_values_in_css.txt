@@ -1,0 +1,4 @@
+__code-examples__css__object-fit_values_in_css__?
+/* Valeurs avec un mot-cl&eacute; */ object-fit: fill; object-fit: contain; object-fit: cover; object-fit: none; object-fit: scale-down;  /* Valeurs globales */ object-fit: inherit; object-fit: initial; object-fit: unset; 
+img{   object-fit: cover|contain|fill|none|scale-down; }
+ img {   width: 200px;   height:    400px;   object-fit: cover; } 

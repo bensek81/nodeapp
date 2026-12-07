@@ -1,0 +1,5 @@
+__code-examples__javascript__json_encode_js__?
+// To encode an object (This produces a string) var json_str = JSON.stringify(myobject);   // To decode (This produces an object) var obj = JSON.parse(json_str);
+var person={&quot;first_name&quot;:&quot;Tony&quot;,&quot;last_name&quot;:&quot;Hawk&quot;,&quot;age&quot;:31};  var personJSONString=JSON.stringify(person); 
+Use the JavaScript function JSON.parse() to convert text into a JavaScript object: var obj = JSON.parse('{ &quot;name&quot;:&quot;John&quot;, &quot;age&quot;:30, &quot;city&quot;:&quot;New York&quot;}');
+var obj = JSON.parse(&quot;{no:'u',my:'sql'}&quot;);//returnes {no:'u',my:'sql'}

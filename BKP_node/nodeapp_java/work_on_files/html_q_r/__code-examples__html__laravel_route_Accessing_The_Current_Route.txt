@@ -1,0 +1,4 @@
+__code-examples__html__laravel_route_Accessing_The_Current_Route__?
+Route::currentRouteName()
+$route = Route::current();  $name = Route::currentRouteName();  $action = Route::currentRouteAction();
+&lt;p&gt; Path: {{ Request::path() }} &lt;/p&gt;

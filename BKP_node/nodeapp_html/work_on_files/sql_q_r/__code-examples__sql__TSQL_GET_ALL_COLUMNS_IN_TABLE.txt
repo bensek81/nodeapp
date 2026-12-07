@@ -1,0 +1,4 @@
+__code-examples__sql__TSQL_GET_ALL_COLUMNS_IN_TABLE__?
+/*Get all columns from a table (sql server)*/ SELECT * FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'table name';
+/* To retreive the column names of table using sql */  SELECT COLUMN_NAME. FROM INFORMATION_SCHEMA. COLUMNS. WHERE TABLE_NAME = 'Your Table Name'
+SELECT   	TABLE_NAME FROM   	INFORMATION_SCHEMA.TABLES 

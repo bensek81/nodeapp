@@ -1,0 +1,7 @@
+__code-examples__html__phone_number_regex__?
+^[+]*[(]{0,1}[0-9]{1,4}[)]{0,1}[-\s\./0-9]*$
+/^(\+\d{1,3}[- ]?)?\d{10}$/
+^\+*[0-9]+$
+^(\+\d{1,2}\s)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}$ 
+^[+0]{0,2}(91)?[0-9]{10}$
+  &lt;!-- html form tag --&gt;   &lt;form&gt;     &lt;label&gt;Phone Number Format ((7|8|9)xxxxxxxx)&lt;/label&gt;     &lt;!-- html input type=tel for phone number which contain a pattern --&gt;     &lt;input type=&quot;tel&quot;            name=&quot;phone_number&quot;            id=&quot;phone_number&quot;            pattern=&quot;[789][0-9]{9}&quot;            required=&quot;required&quot;           /&gt;                &lt;!-- html input type=submit for submit a form --&gt;      &lt;input type=&quot;submit&quot; /&gt;        &lt;/form&gt;

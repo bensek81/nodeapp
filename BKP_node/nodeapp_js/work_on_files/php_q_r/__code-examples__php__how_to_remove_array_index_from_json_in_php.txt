@@ -1,0 +1,2 @@
+__code-examples__php__how_to_remove_array_index_from_json_in_php__?
+&lt;?php  // numeric array keys with no gaps $a = ['a', 'b', 'c']; echo json_encode($a); // [&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]  // filter out the 'b' element to introduce a gap in the keys $a = array_filter($a, function ($v) {     return $v !== 'b'; }); echo json_encode($a); // {&quot;0&quot;:&quot;a&quot;,&quot;2&quot;:&quot;c&quot;}  // re-index the array to remove gaps $a = array_values($a); echo json_encode($a); // [&quot;a&quot;,&quot;c&quot;]

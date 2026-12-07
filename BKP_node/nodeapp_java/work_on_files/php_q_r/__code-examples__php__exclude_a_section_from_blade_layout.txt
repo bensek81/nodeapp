@@ -1,0 +1,2 @@
+__code-examples__php__exclude_a_section_from_blade_layout__?
+// Try something like this: // In your master layout...  @section('header') &lt;header&gt;Default Header&lt;/header&gt; @show  // In your dashboard template (which extends master)...  @section('header') @endsection

@@ -1,0 +1,4 @@
+__code-examples__javascript__get_child_element_by_class_javascript__?
+var element = document.querySelector('#Element'); var elementChildren = element.querySelectorAll('.Element-child');
+// get child element of #test with class my-class var testContainer = document.querySelector('#test'); var childNodeByClass = testContainer.querySelector('.my-class'); 
+var doc = document.getElementById(&quot;test&quot;); var notes = null; for (var i = 0; i &lt; doc.childNodes.length; i++) {     if (doc.childNodes[i].className == &quot;4&quot;) {       notes = doc.childNodes[i];       break;     }         }

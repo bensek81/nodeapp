@@ -1,0 +1,4 @@
+__code-examples__sql__oracle_limit_rows__?
+-- Oracle &lt;= 11g  SELECT * FROM ( SELECT * FROM emp ORDER BY sal DESC ) WHERE ROWNUM &lt;= 5; 	 -- Oracle 12c + SELECT * FROM emp ORDER BY sal DESC FETCH FIRST 5 ROWS ONLY;	
+SELECT *  FROM   sometable ORDER BY name OFFSET 20 ROWS FETCH NEXT 10 ROWS ONLY;
+oracle limit rows

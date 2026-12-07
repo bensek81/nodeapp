@@ -1,0 +1,3 @@
+__code-examples__cpp__ascii_cpp__?
+#include&lt;iostream&gt; using namespace std; int main () {     char c;     cout &lt;&lt; &quot;Enter a character : &quot;;     cin &gt;&gt; c;     cout &lt;&lt; &quot;ASCII value of &quot; &lt;&lt; c &lt;&lt;&quot; is :  &quot; &lt;&lt; (int)c;     return 0; }
+#include &lt;iostream&gt; using namespace std;  int main() {  char c;  cout &lt;&lt; &quot;Enter a character: &quot;;  cin &gt;&gt; c;  cout &lt;&lt; &quot;ASCII Value of &quot; &lt;&lt; c &lt;&lt; &quot; is &quot; &lt;&lt; int(c);  return 0; }

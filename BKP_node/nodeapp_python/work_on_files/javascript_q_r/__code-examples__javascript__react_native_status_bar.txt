@@ -1,0 +1,6 @@
+__code-examples__javascript__react_native_status_bar__?
+&lt;StatusBar hidden /&gt;
+&lt;StatusBar animated={true} backgroundColor=&quot;#fff&quot;  barStyle=&quot;dark-content&quot; /&gt;
+&lt;View&gt;   &lt;StatusBar backgroundColor=&quot;blue&quot; barStyle=&quot;light-content&quot; /&gt;   &lt;View&gt;     &lt;StatusBar hidden={route.statusBarHidden} /&gt;     ...   &lt;/View&gt; &lt;/View&gt; 
+import React from 'react'; import { Text, View } from 'react-native'; import { StatusBar } from 'expo-status-bar';  export default class App extends React.Component {   render() {     return (       &lt;View         style={{           flex: 1,           backgroundColor: '#000',           alignItems: 'center',           justifyContent: 'center',         }}&gt;         &lt;Text style={{ color: '#fff' }}&gt;Notice that the status bar has light text!&lt;/Text&gt;         &lt;StatusBar style=&quot;light&quot; /&gt;       &lt;/View&gt;     );   } } 
+adding following code to the root view tag of your component =&gt; paddingTop:StatusBar.currentHeight 

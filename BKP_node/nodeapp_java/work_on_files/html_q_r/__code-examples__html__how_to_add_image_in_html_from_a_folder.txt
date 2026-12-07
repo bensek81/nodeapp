@@ -1,0 +1,4 @@
+__code-examples__html__how_to_add_image_in_html_from_a_folder__?
+&lt;img src=&quot;/images/flowers.jpg&quot; alt=&quot;A Flower Bouquet&quot;/&gt; &lt;img src= &quot;./flowers.jpg&quot; alt=&quot;A Flower Bouquet&quot;/&gt; &lt;img src=&quot;../otherImages/flowers.jpg&quot; alt=&quot;A Flower Bouquet&quot;/&gt;
+|-&gt; myhtmlfiles       |-&gt; index.html |-&gt; images       |-&gt; my_image.jpg  &lt;img src=&quot;../images/my_image.jpg&quot;&gt;
+$conn = mysqli_connect(&quot;localhost&quot;, &quot;root&quot;, &quot;&quot;, &quot;customer&quot;); 	$image_details  = mysqli_query($conn, &quot;SELECT * FROM customer_table&quot;);      while ($row = mysqli_fetch_array($image_details)) {      		       	echo &quot;&lt;img src='images/&quot;.$row['imagename'].&quot;' &gt;&quot;;               }     

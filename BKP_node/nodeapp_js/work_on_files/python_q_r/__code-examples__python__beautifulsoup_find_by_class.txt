@@ -1,0 +1,3 @@
+__code-examples__python__beautifulsoup_find_by_class__?
+soup.find_all(&quot;a&quot;, class_=&quot;sister&quot;)
+mydivs = soup.findAll(&quot;div&quot;, {&quot;class&quot;: &quot;stylelistrow&quot;})

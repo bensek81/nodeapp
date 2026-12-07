@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_argument_list_for_class_template_is_missing__?
+#include &quot;LinkedArrayList.h&quot;  template&lt;typename ItemType&gt; void LinkedArrayList&lt;ItemType&gt;::insert (int index, const ItemType&amp; item) {}  template&lt;typename ItemType&gt; ItemType LinkedArrayList&lt;ItemType&gt;::remove (int index) {return ItemType();}  template&lt;typename ItemType&gt; int LinkedArrayList&lt;ItemType&gt;::find (const ItemType&amp; item) {return -1;} 

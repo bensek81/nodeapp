@@ -1,0 +1,7 @@
+__code-examples__python__how_to_replace_nan_with_0_in_pandas__?
+df['DataFrame Column'] = df['DataFrame Column'].fillna(0) 
+df['product']=df['product'].fillna(0) df['context']=df['context'].fillna(0) df
+data[&quot;Gender&quot;].fillna(&quot;No Gender&quot;, inplace = True) 
+pandas.DataFrame.fillna(0)
+df.fillna('', inplace=True)
+df.fillna(0)

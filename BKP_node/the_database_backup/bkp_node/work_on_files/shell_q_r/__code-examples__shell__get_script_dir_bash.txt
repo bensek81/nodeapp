@@ -1,0 +1,4 @@
+__code-examples__shell__get_script_dir_bash__?
+SCRIPT_DIR=&quot;$(dirname &quot;$(readlink -f &quot;$0&quot;)&quot;)&quot;
+#!/bin/bash  SCRIPT_DIR=&quot;$( cd &quot;$( dirname &quot;${BASH_SOURCE[0]}&quot; )&quot; &amp;&gt; /dev/null &amp;&amp; pwd )&quot; 
+DIR=&quot;$( cd &quot;$( dirname &quot;${BASH_SOURCE[0]}&quot; )&quot; &gt;/dev/null 2&gt;&amp;1 &amp;&amp; pwd )&quot; 

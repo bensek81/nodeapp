@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_std%3A%3Afmin__?
+#include &lt;iostream&gt; #include &lt;cmath&gt; &nbsp; int main() {     std::cout &lt;&lt; &quot;fmin(2,1)    = &quot; &lt;&lt; std::fmin(2,1) &lt;&lt; '\n'               &lt;&lt; &quot;fmin(-Inf,0) = &quot; &lt;&lt; std::fmin(-INFINITY,0) &lt;&lt; '\n'               &lt;&lt; &quot;fmin(NaN,-1) = &quot; &lt;&lt; std::fmin(NAN,-1) &lt;&lt; '\n'; }

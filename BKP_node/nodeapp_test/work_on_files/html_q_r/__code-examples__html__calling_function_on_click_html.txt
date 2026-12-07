@@ -1,0 +1,4 @@
+__code-examples__html__calling_function_on_click_html__?
+var myElem = document.getElementByID('ElemID'); myElem.onclick = function() { 	//do stuff }
+&lt;button onclick=&quot;myFunction()&quot;&gt;Click me&lt;/button&gt;  &lt;p id=&quot;demo&quot;&gt;&lt;/p&gt;  &lt;script&gt; function myFunction() {   document.getElementById(&quot;demo&quot;).innerHTML = &quot;Hello World&quot;; } &lt;/script&gt;
+  &lt;img src=&quot;hospital.png&quot; id=&quot;hospitals&quot; onclick=&quot;damarkers();&quot;&gt;

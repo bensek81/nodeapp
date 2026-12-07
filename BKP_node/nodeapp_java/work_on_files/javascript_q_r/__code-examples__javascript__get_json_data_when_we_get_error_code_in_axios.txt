@@ -1,0 +1,4 @@
+__code-examples__javascript__get_json_data_when_we_get_error_code_in_axios__?
+axios.post('/formulas/create', { 	name: &quot;&quot;, 	parts: &quot;&quot; }) .then(response =&gt; {  	console.log(response) }) .catch(error =&gt; {     console.log(error.response) }); 
+if(params.has_key?(:one) &amp;&amp; params.has_key?(:two))
+// Send the variables myNumber=1 and myFruit=&quot;orange&quot; to the new PHP page... &lt;a href=&quot;page2.php?myNumber=1&amp;myFruit=orange&quot;&gt;Next page&lt;/a&gt;  

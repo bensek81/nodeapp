@@ -1,0 +1,2 @@
+__code-examples__cpp__true%2Ffalse%3A_the_ampersand_%28_%26%29_is_used_to_dereference_a_pointer_variable_in_c%2B%2B.__?
+//The ampersand is used to dereference a pointer variable int a = 10 int *ptr = &amp;a //points to the location in memory instead of the value (10)  //Additionally, the ampersand can be used to point to another variable like so: int&amp; b = a // points to the value of a, which is 10  //Run the following code to test cout &lt;&lt; a &lt;&lt; endl; cout &lt;&lt; ptr &lt;&lt; endl; cout &lt;&lt; b &lt;&lt; endl;

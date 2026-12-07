@@ -1,0 +1,4 @@
+__code-examples__css__move_css_background_image__?
+ background-image: url('w3css.gif');  background-repeat: no-repeat;  background-attachment: fixed;  background-position: center; 
+   .background-image-position{   background-position: center; /* Center the image */   background-repeat: no-repeat; /* Do not repeat the image */   background-size: cover; /* Resize the background image to cover the entire container */ }   
+.right-align-background {     background-position: center right; }

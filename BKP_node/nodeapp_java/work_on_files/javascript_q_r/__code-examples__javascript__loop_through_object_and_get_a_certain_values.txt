@@ -1,0 +1,2 @@
+__code-examples__javascript__loop_through_object_and_get_a_certain_values__?
+var myObj = {foo: &quot;bar&quot;, baz: &quot;baz&quot;}; Object.values(myObj).map((val) =&gt; { console.log(val); }) // &quot;bar&quot; &quot;baz&quot;

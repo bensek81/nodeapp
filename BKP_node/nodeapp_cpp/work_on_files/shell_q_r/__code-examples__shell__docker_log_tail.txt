@@ -1,0 +1,5 @@
+__code-examples__shell__docker_log_tail__?
+docker logs -f --tail 100 container-name
+docker logs -f --tail 10 container_name 
+docker logs -f container-id
+docker logs -f --tail &lt;N&gt; &lt;container_name&gt;

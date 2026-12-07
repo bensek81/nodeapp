@@ -1,0 +1,4 @@
+__code-examples__javascript__jquery_delay__?
+setTimeout(   function()    {     //do something special   }, 5000);
+$( &quot;#foo&quot; ).slideUp( 300 ).delay( 800 ).fadeIn( 400 ); 
+ $(this).delay(1000).queue(function() {       // your Code | Function here            $(this).dequeue();      });

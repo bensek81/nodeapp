@@ -1,0 +1,6 @@
+__code-examples__java__how_to_make_an_arraylist_java__?
+ArrayList&lt;Integer&gt; integerArray = new ArrayList&lt;Integer&gt;(); ArrayList&lt;String&gt; integerArray = new ArrayList&lt;String&gt;(); ArrayList&lt;Double&gt; integerArray = new ArrayList&lt;Double&gt;(); //... keep replacing what is inside the &lt;&gt; with the appropriate //data type 
+ArrayList&lt;Integer&gt; integerArray = new ArrayList&lt;Integer&gt;(); ArrayList&lt;String&gt; stringArray = new ArrayList&lt;String&gt;(); ArrayList&lt;Double&gt; doubleArray = new ArrayList&lt;Double&gt;(); //... keep replacing what is inside the &lt;&gt; with the appropriate //data type
+ArrayList&lt;Type&gt; name = new ArrayList&lt;Type&gt;();
+List&lt;Integer&gt; list = new ArrayList&lt;&gt;();
+//Create the Arraylist variable: . Replace the T with the type of  //data to be stored in the list. ArrayList&lt;T&gt; exampleList = new ArrayList&lt;&gt;(); //You can now perform operations on this ArrayList

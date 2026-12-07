@@ -1,0 +1,2 @@
+__code-examples__php__Cross-site_request_forgery_validation_failed._Required_param_%22state%22_missing_from_persistent_data__?
+//At the top of both scripts (Facebook and login_page.php) add the follow: if(!session_id()) {     session_start(); } 

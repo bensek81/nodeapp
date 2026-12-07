@@ -1,0 +1,4 @@
+__code-examples__php__laravel_unique_validation_on_multiple_columns__?
+$table-&gt;unique(['mytext', 'user_id']);
+'name' =&gt; 'unique:table,field,NULL,id,field1,value1,field2,value2,field3,value3'
+'mobile_no'    =&gt; 'unique:users,mobile_no,NULL,id,country_id,'.request('country_id');

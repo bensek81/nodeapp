@@ -1,0 +1,24 @@
+__code-examples__javascript__frameworks__react__react_check_if_browser_is_in_dark_mode__?
+if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    // dark mode
+}
+
+//To watch for changes:
+
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+    const newColorScheme = e.matches ? "dark" : "light";
+});
+
+//Or in React Hooks:
+
+const [mode, setMode] = useState<"light" | "dark" | undefined>(
+    window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? "dark" :"light"
+);
+
+useEffect(() => {
+  const modeMe = (e: any) => {
+    setMode(e.matches ? "dark" : "light");
+  }  
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', modeMe);
+  return window.matchMedia('(prefers-color-scheme: dark)').removeListener(modeMe);
+}, []);

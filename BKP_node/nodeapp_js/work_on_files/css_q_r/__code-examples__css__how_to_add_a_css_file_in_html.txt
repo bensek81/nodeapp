@@ -1,0 +1,7 @@
+__code-examples__css__how_to_add_a_css_file_in_html__?
+&lt;html&gt;   &lt;head&gt;     &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;mystyle.css&quot;&gt;&lt;/link&gt;   &lt;/head&gt;    &lt;body&gt;
+&lt;link rel=&ldquo;stylesheet&rdquo; type=&ldquo;text/css&rdquo; href=&ldquo;style.css&rdquo; /&gt;
+&lt;head&gt; 	&lt;link rel='stylesheet' href='style.css'&gt; &lt;/head&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt;    &lt;link rel=&quot;stylesheet&quot; href=&quot;styles.css&quot;&gt;  &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;This is a heading&lt;/h1&gt; &lt;p&gt;This is a paragraph.&lt;/p&gt;  &lt;/body&gt; &lt;/html&gt; 
+&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;stylesheet.css&quot; media=&quot;screen&quot;/&gt;
+/* adding css without a css file */  /* in head add */  &lt;style&gt; 	/* put in your normal css*/ &lt;/style&gt;

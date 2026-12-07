@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_select_data_attribute_in_javascript__?
+const link = document.querySelector('[data-link=&quot;1&quot;]');
+//javascript get html data attribute &lt;button data-id=&quot;1&quot; &gt;Click&lt;/button&gt; &lt;button data-id=&quot;2&quot; &gt;Click&lt;/button&gt; &lt;button data-id=&quot;3&quot; &gt;Click&lt;/button&gt; const btns=document.querySelectorAll('button[data-id]'); [...btns].forEach(btn =&gt; console.log(btn.getAttribute('data-id')))
+const article = document.querySelector('#electric-cars');   article.dataset.columns // &quot;3&quot; article.dataset.indexNumber // &quot;12314&quot; article.dataset.parent // &quot;cars&quot;
+$(&quot;[attribute=value]&quot;)

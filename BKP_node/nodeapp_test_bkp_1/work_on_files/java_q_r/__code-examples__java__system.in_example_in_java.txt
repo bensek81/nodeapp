@@ -1,0 +1,2 @@
+__code-examples__java__system.in_example_in_java__?
+package com.mkyong.io;  import java.util.Scanner;  public class JavaScanner {      public static void main(String[] args) {          Scanner scanner = new Scanner(System.in);          String input = &quot;&quot;;         while (!&quot;q&quot;.equalsIgnoreCase(input)) {              System.out.print(&quot;Enter something (q to quite): &quot;);              input = scanner.nextLine();             System.out.println(&quot;input : &quot; + input);         }          System.out.println(&quot;bye bye!&quot;);     }  }

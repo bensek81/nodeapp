@@ -1,0 +1,2 @@
+__code-examples__css__set_margin_to_none_inside_print__?
+body{   margin: 25mm 25mm 25mm 25mm; } @media print {   body {     margin: 0;     box-shadow: none;   } }

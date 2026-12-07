@@ -1,0 +1,6 @@
+__code-examples__javascript__js_wait_for_time__?
+//code before the pause setTimeout(function(){     //do what you need here }, 2000);
+function sleep(milliseconds) {   const start = Date.now();   while (Date.now() - start &lt; milliseconds); }  console.log(&quot;Hello&quot;); sleep(2000); console.log(&quot;World!&quot;); 
+function sleep(ms) {   return new Promise(resolve =&gt; setTimeout(resolve, ms)); }
+function sleep(ms) {   return new Promise(resolve =&gt; setTimeout(resolve, ms)); }  console.log(&quot;Hello&quot;); sleep(2000).then(() =&gt; { console.log(&quot;World!&quot;); }); 
+timeout(ms) { //pass a time in milliseconds to this function     return new Promise(resolve =&gt; setTimeout(resolve, ms));   }

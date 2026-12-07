@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__nodejs__create_a_web_server_node_js_w_socket.io__?
+var app = require('express')();
+var http = require('http').createServer(app);
+var io = require('socket.io')(http);
+
+app.get('/', (req, res) => {
+  // Ran when a GET request to path '/'
+  res.sendFile(__dirname + '/index.html');
+});
+
+io.on('connection', (socket) => {
+  // Ran when a socket connected
+});
+
+http.listen(3000, () => {
+  // Ran when server is ready to take requestes
+});

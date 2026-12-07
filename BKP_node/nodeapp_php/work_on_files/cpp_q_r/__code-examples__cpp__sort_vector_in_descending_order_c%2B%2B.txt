@@ -1,0 +1,7 @@
+__code-examples__cpp__sort_vector_in_descending_order_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;vector&gt; #include &lt;algorithm&gt; using namespace std; int main() { &nbsp; &nbsp;vector&lt;int&gt; v = { 10, 9, 8, 6, 7, 2, 5, 1 }; &nbsp; &nbsp;sort(v.begin(), v.end(), greater &lt;&gt;()); }
+int arr[10]; int length = sizeof(arr)/sizeof(arr[0]);  sort(arr, arr+length, greater&lt;int&gt;());
+int main()  {      // Get the vector      vector&lt;int&gt; a = { 1, 45, 54, 71, 76, 12 };         // Print the vector      cout &lt;&lt; &quot;Vector: &quot;;      for (int i = 0; i &lt; a.size(); i++)          cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;      cout &lt;&lt; endl;         // Sort the vector in descending order      sort(a.begin(), a.end(), greater&lt;int&gt;());         // Print the reversed vector      cout &lt;&lt; &quot;Sorted Vector in descendiing order:n&quot;;      for (int i = 0; i &lt; a.size(); i++)          cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;      cout &lt;&lt; endl;         return 0;  } 
+struct data{     string word;     int number; };   bool my_cmp(const data&amp; a, const data&amp; b) {     // smallest comes first     return a.number &lt; b.number; }  std::sort(A.begin(), A.end(), my_cmp);
+sort(a.begin(), a.end(), greater&lt;int&gt;()); 
+1325995623

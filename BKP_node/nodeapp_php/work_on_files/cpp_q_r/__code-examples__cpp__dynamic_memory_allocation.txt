@@ -1,0 +1,7 @@
+__code-examples__cpp__dynamic_memory_allocation__?
+int *array = malloc(10 * sizeof(int));
+// Use malloc to allocate memory ptr = (castType*) malloc(size); int *exampl = (int*) malloc(sizeof(int)); // Use calloc to allocate and inizialize n contiguous blocks of memory ptr = (castType*) calloc(n, size); char *exampl = (char*) calloc(20, sizeof(char));
+#include &lt;stdlib.h&gt;  void *malloc(size_t size);  void exemple(void) {   char *string;      string = malloc(sizeof(char) * 5);   if (string == NULL)     return;   string[0] = 'H';   string[1] = 'e';   string[2] = 'y';   string[3] = '!';   string[4] = '\0';   printf(&quot;%s\n&quot;, string);   free(string); }  /// output : &quot;Hey!&quot;
+ // declare a pointer variable to point to allocated heap space int    *p_array; double *d_array;  // call malloc to allocate that appropriate number of bytes for the array  p_array = (int *)malloc(sizeof(int)*50);      // allocate 50 ints d_array = (int *)malloc(sizeof(double)*100);  // allocate 100 doubles   // use [] notation to access array buckets  // (THIS IS THE PREFERED WAY TO DO IT) for(i=0; i &lt; 50; i++) {   p_array[i] = 0; }  // you can use pointer arithmetic (but in general don't) double *dptr = d_array;    // the value of d_array is equivalent to &amp;(d_array[0]) for(i=0; i &lt; 50; i++) {   *dptr = 0;   dptr++; } 
+int *p = new int; // request memory *p = 5; // store value  cout &lt;&lt; *p &lt;&lt; endl; // Output is 5  delete p; // free up the memory  cout &lt;&lt; *p &lt;&lt; endl; // Output is 0
+int* a =(int*)malloc(sizeof(int))

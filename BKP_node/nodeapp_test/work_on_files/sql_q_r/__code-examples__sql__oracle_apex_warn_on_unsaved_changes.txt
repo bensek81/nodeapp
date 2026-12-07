@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_apex_warn_on_unsaved_changes__?
+SELECT APPLICATION_ID, PAGE_ID, WARN_ON_UNSAVED_CHANGES  FROM APEX_APPLICATION_PAGES WHERE APPLICATION_ID = &lt;application_id&gt;;  SELECT APPLICATION_ID, PAGE_ID, ITEM_NAME, WARN_ON_UNSAVED_CHANGES FROM APEX_APPLICATION_PAGE_ITEMS WHERE ITEM_NAME = &lt;item_name&gt;; -- Page Designer &gt; Page &gt; Warn on Unsaved Changes

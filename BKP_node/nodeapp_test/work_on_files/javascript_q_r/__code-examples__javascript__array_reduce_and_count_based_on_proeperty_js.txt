@@ -1,0 +1,2 @@
+__code-examples__javascript__array_reduce_and_count_based_on_proeperty_js__?
+const array = [   {id: 12, name: 'toto'},   {id: 12, name: 'toto'},   {id: 42, name: 'tutu'},   {id: 12, name: 'toto'}, ];  const id = 12; const count = array.filter((obj) =&gt; obj.id === id).length;  console.log(count);

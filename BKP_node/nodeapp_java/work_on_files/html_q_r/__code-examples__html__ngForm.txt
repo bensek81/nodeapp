@@ -1,0 +1,2 @@
+__code-examples__html__ngForm__?
+&lt;form #f=&quot;ngForm&quot; (ngSubmit)=&quot;onSubmit(f)&quot; novalidate&gt;   &lt;input name=&quot;first&quot; ngModel required #first=&quot;ngModel&quot;&gt;   &lt;input name=&quot;last&quot; ngModel&gt;   &lt;button&gt;Submit&lt;/button&gt; &lt;/form&gt;  &lt;p&gt;First name value: {{ first.value }}&lt;/p&gt; &lt;p&gt;First name valid: {{ first.valid }}&lt;/p&gt; &lt;p&gt;Form value: {{ f.value | json }}&lt;/p&gt; &lt;p&gt;Form valid: {{ f.valid }}&lt;/p&gt;

@@ -1,0 +1,4 @@
+__code-examples__python__pandas_to_csv_without_header__?
+file = pd.read_csv(file_name, header=None) 
+df = pd.read_csv(train_file_path,sep=&quot;\t&quot;, header=None)
+import pandas as pd  pd.read_csv(FILE_PATH, header=None)

@@ -1,0 +1,11 @@
+__code-examples__python__print_in_python__?
+print(&quot;Hello World&quot;)
+print(&quot;Hey! How are you doing?&quot;)  ## formatted string literal answer = &quot;Well!&quot; print(f&quot;Hey! How are you doing? {answer}&quot;)
+# Simple Print: print(&quot;Hello World!&quot;)  # Formatting message in python3.6- : name = &quot;World&quot; print(&quot;Hello {}!&quot;.format(name))  # Formatting message in python3.7+ : name = &quot;World&quot; print(f&quot;Hello {name}!&quot;)
+#('') a string, to indicate it is a string you can use (&quot;&quot;) or ('') print(&quot;hello world&quot;) #a integer  print(19) # a float: print(4.5) # a bool: print (True) print (False)
+# the print commmand will write anything in your out put box print(&quot;hello world&quot;)
+words = 'Hello', 'World', 'Python', 'makes', 'life', 'easier' print(*words, sep='\n')
+print(&quot;wathever you want!&quot;)
+print(&quot;Text&quot;)    # Prints Text a = 54 print(a)   # Prints 54
+a = 5 print('The value of a is', a)
+def i_will_print_with_a_diffrent_function(x):   print(x) i_will_print_with_a_diffrent_function(&quot;my name&quot;)

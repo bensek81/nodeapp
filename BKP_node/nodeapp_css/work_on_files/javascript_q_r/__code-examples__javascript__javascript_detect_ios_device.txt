@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_detect_ios_device__?
+function isIOSDevice(){     return !!navigator.platform &amp;&amp; /iPad|iPhone|iPod/.test(navigator.platform);  }  if(isIOSDevice()){      console.log(&quot;I am an IOS device!&quot;);  }

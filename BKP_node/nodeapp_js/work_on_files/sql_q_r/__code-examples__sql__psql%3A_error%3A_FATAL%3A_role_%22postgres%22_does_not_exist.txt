@@ -1,0 +1,3 @@
+__code-examples__sql__psql%3A_error%3A_FATAL%3A_role_%22postgres%22_does_not_exist__?
+createuser -U postgres -s YOURUSERNAME createdb YOURUSERNAME
+template1=# CREATE USER username WITH PASSWORD 'user_password'; template1=# GRANT ALL PRIVILEGES ON DATABASE &quot;user_database&quot; to username;

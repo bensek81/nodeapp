@@ -1,0 +1,2 @@
+__code-examples__css__scss_second_div_child__?
+&lt;section&gt;    &lt;p&gt;Little&lt;/p&gt;    &lt;p&gt;Piggy&lt;/p&gt;    &lt;!-- Want this one --&gt; &lt;/section&gt; These will do the exact same thing:  p:nth-child(2) { color: red; } p:nth-of-type(2) { color: red; } There is a difference though of course.    Our :nth-child selector, in &ldquo;Plain English,&rdquo; means select an element if:  It is a paragraph element It is the second child of a parent Our :nth-of-type selector, in &ldquo;Plain English,&rdquo; means:  Select the second paragraph child of a parent 

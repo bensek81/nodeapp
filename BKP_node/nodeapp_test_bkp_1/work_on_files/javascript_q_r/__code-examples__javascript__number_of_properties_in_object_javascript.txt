@@ -1,0 +1,4 @@
+__code-examples__javascript__number_of_properties_in_object_javascript__?
+let count = Object.keys(myobj).length
+//To count objects own enumarable properties const objectName={example:10} console.log(Object.keys(objectName).length)
+let count = 0; for (let k in myobj) if (myobj.hasOwnProperty(k)) count++;

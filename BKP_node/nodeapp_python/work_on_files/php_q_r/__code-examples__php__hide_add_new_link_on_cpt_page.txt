@@ -1,0 +1,2 @@
+__code-examples__php__hide_add_new_link_on_cpt_page__?
+// Simply pass the the parameter 'create_posts' =&gt; 'do_not_allow', // in the capabilities array when calling register_post_type.  'capabilities' =&gt; array(     'create_posts' =&gt; 'do_not_allow' )

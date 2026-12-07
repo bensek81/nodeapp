@@ -1,0 +1,13 @@
+__code-examples__javascript__frameworks__react__casl_react_redux__?
+import { AbilityBuilder } from 'casl'
+
+function subjectName(item) { 
+if (!item || typeof item === 'string') {
+    return item  
+    }  
+return item.__type
+}
+export default AbilityBuilder.define({ subjectName }, can => {
+    can(['read', 'create'], 'Todo') 
+    can(['update', 'delete'], 'Todo', { assignee: 'me' })
+});

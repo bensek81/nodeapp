@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_rank%28%29_over_%28partition%29__?
+-- Employees per department, ranked in salary order SELECT EMPNO,        DEPTNO,        SAL,        rank() OVER (PARTITION BY DEPTNO ORDER BY SAL) AS MYRANK FROM EMP;

@@ -1,0 +1,4 @@
+__code-examples__shell__package_android.support.v4.content_does_not_exist__?
+import androidx.core.content.FileProvider; 
+npm install jetifier npx jetify npx cap sync android
+This is likely happening because one of your dependencies is now using AndroidX instead of the support library. This means all dependencies need to use it, but this one hasn't been upgraded yet.  There is a tool which can handle the conversion for you, but it's currently  experimental.  https://github.com/mikehardy/jetifier#usage-for-source-files

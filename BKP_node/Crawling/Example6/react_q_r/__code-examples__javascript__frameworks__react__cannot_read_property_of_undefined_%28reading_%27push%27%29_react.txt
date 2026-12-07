@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__cannot_read_property_of_undefined_%28reading_%27push%27%29_react__?
+import { useHistory } from "react-router-dom";
+
+  let history = useHistory();
+
+history.push('/asdfg')
+
+It will Work Now!
+  __code-examples__javascript__frameworks__react__cannot_read_property_of_undefined_%28reading_%27push%27%29_react__?
+const router = express.Router();
+// 'express.Router()' must have parenthesis, will throw errors w/o

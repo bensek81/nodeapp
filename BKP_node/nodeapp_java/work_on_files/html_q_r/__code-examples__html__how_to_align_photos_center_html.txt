@@ -1,0 +1,4 @@
+__code-examples__html__how_to_align_photos_center_html__?
+/* Here is the CSS code! */ img {   display: block;   margin-left: auto;   margin-right: auto; }
+.centered {   position: fixed;   top: 50%;   left: 50%;   transform: translate(-50%, -50%);   -webkit-transform: translate(-50%, -50%);   -moz-transform: translate(-50%, -50%);   -o-transform: translate(-50%, -50%);   -ms-transform: translate(-50%, -50%);      font-size: 20px;   background-color: cyan;   border: darkgreen 5px solid;   padding: 5px;   z-index: 100; }
+&lt;!-- HTML here not CSS! --&gt; &lt;!DOCTYPE html&gt; &lt;head&gt;&lt;!-- Title goes here --&gt;&lt;/head&gt; &lt;body&gt;   &lt;center&gt;&lt;!-- Center's anythings --&gt;     &lt;img src&quot;&quot;&gt;&lt;!-- Put image name (e.g example.jpeg) --&gt;   &lt;/center&gt; &lt;/body&gt; &lt;/html&gt;

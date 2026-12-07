@@ -1,0 +1,4 @@
+__code-examples__css__css_transition_all__?
+-webkit-transition: all .3s ease-in-out; -moz-transition:    all .3s ease-in-out; -o-transition:      all .3s ease-in-out; -ms-transition:     all .3s ease-in-out; transition:         all .3s ease-in-out;
+div {   transition: all 0.5s ease;   background: red;   padding: 10px; } div:hover {   background: green;   padding: 20px; }
+/* Answer to: &quot;css background color transition&quot; */  /*   Transitions currently work in Safari, Chrome, Firefox, Opera and   Internet Explorer 10+.    The following should produce a fade effect for you on the browsers   mentioned above: */  a {     background-color: #FF0; }  a:hover {     background-color: #AD310B;     -webkit-transition: background-color 1000ms linear;     -ms-transition: background-color 1000ms linear;     transition: background-color 1000ms linear; }

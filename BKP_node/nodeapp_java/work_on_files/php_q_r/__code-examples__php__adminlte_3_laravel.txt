@@ -1,0 +1,3 @@
+__code-examples__php__adminlte_3_laravel__?
+composer require jeroennoten/laravel-adminlte
+Route::get('admin', function () {     return view('admin_template'); });

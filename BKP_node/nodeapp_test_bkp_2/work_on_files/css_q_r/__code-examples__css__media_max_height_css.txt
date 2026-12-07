@@ -1,0 +1,3 @@
+__code-examples__css__media_max_height_css__?
+@media only screen and (max-height: 500px) {   /* place here CSS for when the screen is less than 500px tall */   .card {     width: 100%;   } }
+@media only screen and (min-height: 500px) {   /* place here CSS for when the screen is more than 500px tall */   .card {     background: #111;   } }

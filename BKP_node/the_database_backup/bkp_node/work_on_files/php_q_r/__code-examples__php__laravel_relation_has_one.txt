@@ -1,0 +1,2 @@
+__code-examples__php__laravel_relation_has_one__?
+// User model public function phone() {   return $this-&gt;hasOne(Phone::class); }  // User controller $phone = User::find(1)-&gt;phone;

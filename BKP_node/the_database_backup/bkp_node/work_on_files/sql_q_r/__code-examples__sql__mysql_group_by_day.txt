@@ -1,0 +1,5 @@
+__code-examples__sql__mysql_group_by_day__?
+GROUP BY DATE_FORMAT(record_date, '%Y%m')
+select count(*), DATE_FORMAT(timestamp, &quot;%Y-%m-01&quot;) from title group by DATE_FORMAT(timestamp, &quot;%Y-%m-01&quot;)
+GROUP BY DATE_FORMAT(created_at, '%Y%m%d')
+SELECT SUM(foo), DATE(mydate) FROM a_table GROUP BY DATE(a_table.mydate);

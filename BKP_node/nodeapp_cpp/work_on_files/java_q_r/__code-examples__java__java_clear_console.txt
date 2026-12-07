@@ -1,0 +1,4 @@
+__code-examples__java__java_clear_console__?
+// in JDK 11 you can do:  // It can be better than exec(&quot;cls&quot;) because it even works in intellij. // Also, putting println() in a for loop is worse because there is a // noticable delay between calls. This code does a single call, but // stacks a ton of '\n's.  private void clearConsole() { 	System.out.println(System.lineSeparator().repeat(100)); }
+Runtime.getRuntime().exec(&quot;cls&quot;);
+public static void clearScreen() {         System.out.print(&quot;\033[H\033[2J&quot;);         System.out.flush();     }

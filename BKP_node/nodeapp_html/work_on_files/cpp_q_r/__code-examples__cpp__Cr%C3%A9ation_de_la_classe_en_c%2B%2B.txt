@@ -1,0 +1,2 @@
+__code-examples__cpp__Cr%C3%A9ation_de_la_classe_en_c%2B%2B__?
+class Personnage {     // M&eacute;thodes     void recevoirDegats(int nbDegats)     {       }       void attaquer(Personnage &amp;cible)     {       }       void boirePotionDeVie(int quantitePotion)     {       }       void changerArme(string nomNouvelleArme, int degatsNouvelleArme)     {       }       bool estVivant()     {       }       // Attributs     int m_vie;     int m_mana;     string m_nomArme;     int m_degatsArme; }; 

@@ -1,0 +1,2 @@
+__code-examples__java__maven_import_jars_in_local_repository__?
+mvn install:install-file  -Dfile=&lt;path-to-file&gt;  -DgroupId=&lt;group-id&gt;  -DartifactId=&lt;artifact-id&gt;  -Dversion=&lt;version&gt;  -Dpackaging=&lt;packaging&gt;  -DgeneratePom=true&nbsp;Where: &lt;path-to-file&gt;  the path to the file to load       &lt;group-id&gt;      the group that the file should be registered under       &lt;artifact-id&gt;   the artifact name for the file       &lt;version&gt;       the version of the file       &lt;packaging&gt;     the packaging of the file e.g. jar     

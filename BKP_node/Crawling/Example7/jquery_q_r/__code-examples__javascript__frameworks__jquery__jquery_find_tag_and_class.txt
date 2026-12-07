@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__jquery_find_tag_and_class__?
+var myVar = $("#start").find('.myClass').val();__code-examples__javascript__frameworks__jquery__jquery_find_tag_and_class__?
+$( "li.item-ii" ).find( "li" ).css( "background-color", "red" );
+__code-examples__javascript__frameworks__jquery__jquery_find_tag_and_class__?
+$(".txtClass")                  =>  getElementsByClassName()
+
+$("#childDiv2 .txtClass")       =>  getElementById(),
+                                    then getElementsByClassName()
+
+$("#childDiv2 > .txtClass")     =>  getElementById(),
+                                    then iterate over children and check class
+
+$("input.txtClass")             =>  getElementsByTagName(),
+                                    then iterate over results and check class
+
+$("#childDiv2 input.txtClass")  =>  getElementById(),
+                                    then getElementsByTagName(),
+                                    then iterate over results and check class

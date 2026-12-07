@@ -1,0 +1,2 @@
+__code-examples__python__pandas_new_df_from_groupby__?
+df = pd.DataFrame(old_df.groupby(['groupby_attribute'])['mean_attribute'].mean()) df = df.reset_index() df

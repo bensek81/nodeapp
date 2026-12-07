@@ -1,0 +1,2 @@
+__code-examples__python__pyspark_take_random_sample__?
+#if replacement=true to allow duplicate entries in the sample &amp; false otherwise. #0.5 = sample size #5 =seed df.sample(true, 0.5, 5)

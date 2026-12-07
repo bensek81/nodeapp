@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__export_socket_io_connection_in_react__?
+// service/socket.js
+export const socket = socketio.connect(SOCKET_URL);
+// elsewhere
+import {socket} from "service/socket";

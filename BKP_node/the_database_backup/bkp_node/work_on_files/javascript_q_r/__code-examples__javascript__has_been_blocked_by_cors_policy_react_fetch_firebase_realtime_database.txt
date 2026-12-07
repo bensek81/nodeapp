@@ -1,0 +1,2 @@
+__code-examples__javascript__has_been_blocked_by_cors_policy_react_fetch_firebase_realtime_database__?
+likely error that arise to  cors blocked when using firebase is when you initiate a put or get request with an incomplete firebase url e.g // wrong form  this.http.get('https://******.firebaseio.com/data')   //this will throw an exception  // correct form                                                       this.http.get('https://******.firebaseio.com/data.json') 

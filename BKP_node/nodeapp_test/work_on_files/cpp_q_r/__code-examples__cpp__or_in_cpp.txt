@@ -1,0 +1,6 @@
+__code-examples__cpp__or_in_cpp__?
+a || b = a or b
+The .* operator is used to dereference pointers to class members.
+section .text    global main extern printf  main:    mov ebx,10 ; moving the intial time to ebx loop:   push ebx ; value of first parameter    push message ; value of second parameter    call printf ; to outpur the result    dec ebx ; decrementing the value stored in ebx by 1    jnz loop ; if not equal to zero then a go to loop would be triggered    add esp,80   ;clearing the stack    ret  message   db   &quot;Value = %d&quot;,10,0     Here's the solution to your question, please provide it a 100% rating. Thanks for asking and happy learning!!
+class Entity{   public:    	~Destructor();   	//This is a destructor, which destroys instances and can free up memory. };  //Source for answer: // https://stackoverflow.com/questions/1395506/in-c-what-does-a-tilde-before-a-function-name-signify  //Other Sources: // https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_74/rzarg/cplr380.htm
+packet &gt;&gt; rec1.getPosition().x &gt;&gt; rec1.getPosition().y; 

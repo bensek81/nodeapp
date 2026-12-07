@@ -1,0 +1,4 @@
+__code-examples__html__svelte_if_block__?
+{#if loaded}     &lt;h1&gt;Hello World!&lt;/h1&gt;   {:else}     &lt;h1&gt;Loading...&lt;/h1&gt; {/if}   example 2: {#if status == 200}     &lt;h1&gt;Hello World!&lt;/h1&gt;   {:else if status == 401}     &lt;h1&gt;Not Authorized&lt;/h1&gt;   {:else}     &lt;h1&gt;Don't know what happened in there&lt;/h1&gt; {/if}
+{#if x &gt; 10} 	&lt;p&gt;{x} is greater than 10&lt;/p&gt; {:else if 5 &gt; x} 	&lt;p&gt;{x} is less than 5&lt;/p&gt; {:else} 	&lt;p&gt;{x} is between 5 and 10&lt;/p&gt; {/if}
+&lt;script&gt; 	let user = { loggedIn: false }; 	let toggle = () =&gt; user.loggedIn = !user.loggedIn; &lt;/script&gt;  {#if user.loggedIn} 	&lt;button on:click={toggle}&gt;Log out&lt;/button&gt; {/if}  {#if !user.loggedIn} 	&lt;button on:click={toggle}&gt;Log in&lt;/button&gt; {/if}

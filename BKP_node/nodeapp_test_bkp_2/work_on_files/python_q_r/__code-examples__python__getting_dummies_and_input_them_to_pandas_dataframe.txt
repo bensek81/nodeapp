@@ -1,0 +1,2 @@
+__code-examples__python__getting_dummies_and_input_them_to_pandas_dataframe__?
+note: dummies = pd.get_dummies(df[['column_1']], drop_first=True) df = pd.concat([df.drop(['column_1'],axis=1), dummies],axis=1)   note:for more that one coloum keep ading in the list  dummies = pd.get_dummies(df[['column_1', 'column_2','column_3']], drop_first=True) df = pd.concat([df.drop(['column_1', 'column_1'],axis=1), dummies],axis=1) 

@@ -1,0 +1,7 @@
+__code-examples__cpp__memset_in_cpp__?
+#include &lt;iostream&gt; using namespace std; int main(){    //Pointer declaration    int *p, var=101;      //Assignment    p = &amp;var;     cout&lt;&lt;&quot;Address of var: &quot;&lt;&lt;&amp;var&lt;&lt;endl;    cout&lt;&lt;&quot;Address of var: &quot;&lt;&lt;p&lt;&lt;endl;    cout&lt;&lt;&quot;Address of p: &quot;&lt;&lt;&amp;p&lt;&lt;endl;    cout&lt;&lt;&quot;Value of var: &quot;&lt;&lt;*p;    return 0; }
+#include &lt;cstring&gt; memset(a, 0, sizeof(a));
+memset(a, 0, sizeof(a))  memset(str, '#', sizeof(str)); 
+/* memset example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;almost every programmer should know memset!&quot;;   memset (str,'-',6);   puts (str);   return 0; }  Output: ------ every programmer should know memset!
+asdad
+/* memset example */ #include &lt;stdio.h&gt; #include &lt;string.h&gt;  int main () {   char str[] = &quot;almost every programmer should know memset!&quot;;   memset (str,'-',6);   puts (str);   return 0; }

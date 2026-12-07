@@ -1,0 +1,3 @@
+__code-examples__html__html_onclick_stop_propagation__?
+&lt;span onclick=&quot;event.stopPropagation(); alert('you clicked inside the header');&quot;&gt;something inside the header&lt;/span&gt;
+// &quot;event&quot; is not universally supported, so instead grab the first // argument passed through the onclick handler and call // &quot;stopPropagation()&quot; on it &lt;div onclick=&quot;(arguments[0] ? arguments[0].stopPropagation() : false);&quot;&gt;...&lt;/div&gt;

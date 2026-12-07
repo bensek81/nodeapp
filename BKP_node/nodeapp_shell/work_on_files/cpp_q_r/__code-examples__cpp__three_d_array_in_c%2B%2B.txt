@@ -1,0 +1,2 @@
+__code-examples__cpp__three_d_array_in_c%2B%2B__?
+//[2] is elements; [3] is rows in elements; [4] is column in elemnents  int a[2][3][2]= {         //Element 0         { {1, 2},            {2, 3},            {4, 5}                       },                           // Element 1         { {6, 7},            {8, 9},            {10, 11}                       }     };          cout &lt;&lt; a[0][1][1]; // Prints 3

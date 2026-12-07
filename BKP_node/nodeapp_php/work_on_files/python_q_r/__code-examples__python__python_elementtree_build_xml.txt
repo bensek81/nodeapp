@@ -1,0 +1,2 @@
+__code-examples__python__python_elementtree_build_xml__?
+import xml.etree.cElementTree as ET  root = ET.Element(&quot;root&quot;) doc = ET.SubElement(root, &quot;doc&quot;)  ET.SubElement(doc, &quot;field1&quot;, name=&quot;blah&quot;).text = &quot;some value1&quot; ET.SubElement(doc, &quot;field2&quot;, name=&quot;asdfasd&quot;).text = &quot;some vlaue2&quot;  tree = ET.ElementTree(root) tree.write(&quot;filename.xml&quot;) 

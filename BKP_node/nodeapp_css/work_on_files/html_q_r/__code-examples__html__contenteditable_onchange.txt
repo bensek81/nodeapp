@@ -1,0 +1,2 @@
+__code-examples__html__contenteditable_onchange__?
+&lt;!-- Use an &quot;input&quot; event listener --&gt; &lt;div contenteditable=&quot;true&quot; id=&quot;editor&quot;&gt;Please type something in here&lt;/div&gt; &lt;script&gt;   document.getElementById(&quot;editor&quot;).addEventListener(&quot;input&quot;, inputEvt =&gt; {     console.log(&quot;input event fired&quot;);   }, false); &lt;/script&gt;

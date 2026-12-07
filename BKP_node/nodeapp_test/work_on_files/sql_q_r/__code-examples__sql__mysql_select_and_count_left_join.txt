@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_select_and_count_left_join__?
+select   t.Topic,   t.Title,   count(distinct s.starID) as StarCount,   count(distinct m.User) as UserCount,   count(distinct m.messageID) as MessageCount from   Topics t   left join Messages m ON m.Topic = t.Topic   left join Stars_Given s ON s.Topic = t.Topic group by   t.Topic,   t.Title

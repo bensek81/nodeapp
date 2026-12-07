@@ -1,0 +1,2 @@
+__code-examples__sql__order_by_ip_address_sql__?
+SELECT ip_address FROM ip ORDER BY INET_ATON(ip_address)

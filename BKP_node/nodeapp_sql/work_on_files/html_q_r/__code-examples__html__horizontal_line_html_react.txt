@@ -1,0 +1,2 @@
+__code-examples__html__horizontal_line_html_react__?
+const ColoredLine = ({ color }) =&gt; (     &lt;hr         style={{             color: color,             backgroundColor: color,             height: 5         }}     /&gt; );

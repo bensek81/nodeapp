@@ -1,0 +1,7 @@
+__code-examples__shell__windows_kill_port__?
+sudo kill -9 `sudo lsof -t -i:9001` 
+netstat -ano | findstr :3001 taskkill /PID &lt;yourid&gt; /F
+kill -9 $(sudo lsof -t -i:8080) 
+netstat -ano | findstr &quot;PORT_NUMBER&quot;  taskkill /PID PORT_NUMBER /f
+netstat -ano | findstr :8080 taskkill /PID &lt;yourid&gt; /F
+netstat -ano | findstr &quot;PORT_NUMBER&quot;  taskkill /PID &lt;ID_HERE&gt; /f  //can be found on the last column next to LISTENING ____________________________________________________________________________  TCP    0.0.0.0:3000           0.0.0.0:0              LISTENING       24660 ____________________________________________________________________________  !! taskkill /PID 24660 /f 

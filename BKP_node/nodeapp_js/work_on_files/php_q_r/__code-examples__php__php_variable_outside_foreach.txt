@@ -1,0 +1,3 @@
+__code-examples__php__php_variable_outside_foreach__?
+$categorySize = array();  &lt;?php  $categories = Mage::getModel('catalog/category')-&gt;getCollection()-&gt;addAttributeToSelect('*');           foreach ($categories as $category):           $categorySize = $category-&gt;getSize_chart();           print_r ($categorySize);           endforeach;     ?&gt;  print_r($categorySize) //Now you can get it outside the loop  
+$pages = get_pages(); $pagee = array(); foreach ($pages as $page) {   $pagee[] = $page-&gt;post_title; } echo implode(&quot;,&quot;,$pagee); 

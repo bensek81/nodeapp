@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_set_time__?
+#include &lt;time.h&gt;  struct tm time = { 0 };  time.tm_year = Year - 1900; time.tm_mon  = Month - 1; time.tm_mday = Day; time.tm_hour = Hour; time.tm_min  = Minute; time.tm_sec  = Second;  if (time.tm_year &lt; 0) {     time.tm_year = 0; }  time_t t = mktime(&amp;time);  if (t != (time_t) -1) {     stime(&amp;t); } 

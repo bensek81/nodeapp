@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__nodejs__nodejs_check_if_file_is_running_on_server_or_client__?
+const fs = require("fs"); // Or `import fs from "fs";` with ESM
+if (fs.existsSync(path)) {
+    // Do something
+}function is_server() {
+   return ! (typeof window != 'undefined' && window.document);
+}

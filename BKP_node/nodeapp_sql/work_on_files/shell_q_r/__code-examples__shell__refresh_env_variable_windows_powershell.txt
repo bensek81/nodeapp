@@ -1,0 +1,2 @@
+__code-examples__shell__refresh_env_variable_windows_powershell__?
+$env:Path = [System.Environment]::GetEnvironmentVariable(&quot;Path&quot;,&quot;Machine&quot;) + &quot;;&quot; + [System.Environment]::GetEnvironmentVariable(&quot;Path&quot;,&quot;User&quot;) 

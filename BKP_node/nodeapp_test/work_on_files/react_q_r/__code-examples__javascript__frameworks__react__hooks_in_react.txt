@@ -1,0 +1,82 @@
+__code-examples__javascript__frameworks__react__hooks_in_react__?
+import React, { useState, useEffect } from "react";
+export default props => {
+  console.log("componentWillMount");
+  console.log("componentWillReceiveProps", props);
+  const [x, setX] = useState(0);
+  const [y, setY] = useState(0);
+  const [moveCount, setMoveCount] = useState(0);
+  const [cross, setCross] = useState(0);
+  const mouseMoveHandler = event => {
+    setX(event.clientX);
+    setY(event.clientY);
+  };
+  useEffect(() => {
+    console.log("componentDidMount");
+    document.addEventListener("mousemove", mouseMoveHandler);
+    return () => {
+      console.log("componentWillUnmount");
+      document.removeEventListener("mousemove", mouseMoveHandler);
+    };
+  }, []); // empty-array means don't watch for any updates
+  useEffect(
+    () => {
+      // if (componentDidUpdate & (x or y changed))
+      setMoveCount(moveCount + 1);
+    },
+    [x, y]
+  );
+useEffect(() => {
+    // if componentDidUpdate or componentDidMount
+    if (x === y) {
+      setCross(x);
+    }
+  });
+  return (
+    <div>
+      <p style={{ color: props.color }}>
+        Your mouse is at {x}, {y} position.
+      </p>
+      <p>Your mouse has moved {moveCount} times</p>
+      <p>
+        X and Y positions were last equal at {cross}, {cross}
+      </p>
+    </div>
+  );
+};__code-examples__javascript__frameworks__react__hooks_in_react__?
+const [state, setState] = useState(initialState);__code-examples__javascript__frameworks__react__hooks_in_react__?
+import React, { useState, useEffect } from 'react';
+
+function FriendStatus(props) {
+  const [isOnline, setIsOnline] = useState(null);  useEffect(() => {    function handleStatusChange(status) {      setIsOnline(status.isOnline);    }    ChatAPI.subscribeToFriendStatus(props.friend.id, handleStatusChange);    return () => {      ChatAPI.unsubscribeFromFriendStatus(props.friend.id, handleStatusChange);    };  });
+  if (isOnline === null) {
+    return 'Loading...';
+  }
+  return isOnline ? 'Online' : 'Offline';
+}__code-examples__javascript__frameworks__react__hooks_in_react__?
+function ExampleWithManyStates() {
+  // Declare multiple state variables!
+  const [age, setAge] = useState(42);
+  const [fruit, setFruit] = useState('banana');
+  const [todos, setTodos] = useState([{ text: 'Learn Hooks' }]);
+  // ...
+}__code-examples__javascript__frameworks__react__hooks_in_react__?
+import React, { useState } from 'react';
+function Example() {
+  // Declare a new state variable, which we'll call "count"  const [count, setCount] = useState(0);
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}__code-examples__javascript__frameworks__react__hooks_in_react__?
+const App = () => {
+const [students , setStudents] = useState([]);
+  
+  return (
+// put in the jsx code here
+  )
+}

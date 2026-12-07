@@ -1,0 +1,2 @@
+__code-examples__python__formula_for_compounding_interest_in_python__?
+P = int(input(&quot;Enter starting principle please. &quot;)) n = int(input(&quot;Enter number of compounding periods per year. &quot;)) r = float(input(&quot;Enter annual interest rate. e.g. 15 for 15% &quot;)) y = int(input(&quot;Enter the amount of years. &quot;))  FV = P * (((1 + ((r/100.0)/n)) ** (n*y)))  print (&quot;The final amount after&quot;, y, &quot;years is&quot;, FV) 

@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__nodejs__node_server_start_using_pm2__?
+pm2 start npm --name "app name" -- start
+# only start will make it
+pm2 start app.jspm2 start app.js -o "/dev/null" -e "/dev/null"

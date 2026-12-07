@@ -1,0 +1,2 @@
+__code-examples__python__read_csv_as_list_python__?
+import csv  with open('file.csv', newline='') as f:     reader = csv.reader(f)     data = list(reader)  print(data) 

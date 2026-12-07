@@ -1,0 +1,3 @@
+__code-examples__javascript__moment_check_valid_date__?
+var date = moment(&quot;2016-10-19&quot;); var check = date.isValid(); console.log(check);
+function check() {   var now = moment();   var hourToCheck = (now.day() !== 0)?17:15;   var dateToCheck = now.hour(hourToCheck).minute(30);      return moment().isAfter(dateToCheck); }  console.log(check())

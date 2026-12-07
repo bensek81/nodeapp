@@ -1,0 +1,2 @@
+__code-examples__html__how_to_leave_an_empty_row_in_html_table__?
+  .blank_row {     height: 10px !important; /* overwrites any other rules */     background-color: #FFFFFF; }    &lt;tr class=&quot;blank_row&quot;&gt;     &lt;td colspan=&quot;3&quot;&gt;&lt;/td&gt; &lt;/tr&gt;

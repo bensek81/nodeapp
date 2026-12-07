@@ -1,0 +1,5 @@
+__code-examples__python__change_the_default_python_version_mac__?
+#install or update brew $ brew install pyenv #install $ pyenv install 3.7.3 #make default $ pyenv global 3.7.3 # and verify $ pyenv version 3.7.3 (set by /Users/mbbroberg/.pyenv/version) $ echo -e 'if command -v pyenv 1&gt;/dev/null 2&gt;&amp;1; then\n &nbsp;eval &quot;$(pyenv init -)&quot;\nfi' &gt;&gt; ~/.bash_profile #reset the current shell $ exec $0  $ which python #/Users/mbbroberg/.pyenv/shims/python $ python -V $ pip -V #pip 19.0.3 from /Users/mbbroberg/.pyenv/versions/3.7.3/lib/python3.7/site-packages/pip (python 3.7)
+ln -s -f /usr/local/bin/python3.7 /usr/local/bin/python 
+# it is said not to do but I used it anyway, because of the conveniency $ echo &quot;alias python=/usr/local/bin/python3.7&quot; &gt;&gt; ~/.zshrc 
+[ -e ~/.profile ] &amp;&amp; . ~/.profile 

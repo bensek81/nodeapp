@@ -1,0 +1,4 @@
+__code-examples__python__add_conda_env_to_jupyter__?
+source activate myenv python -m ipykernel install --user --name myenv --display-name &quot;Python (myenv)&quot; 
+python -m ipykernel install --user --name=firstEnv
+source activate myenv python -m ipykernel install --user --name myenv --display-name &quot;Python (myenv)&quot;

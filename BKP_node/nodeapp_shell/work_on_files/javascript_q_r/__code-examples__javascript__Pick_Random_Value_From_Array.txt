@@ -1,0 +1,6 @@
+__code-examples__javascript__Pick_Random_Value_From_Array__?
+var groceries = [ 'milk', 'coriander', 'cucumber', 'eggplant' ] let mygroceries = groceries[Math.floor(Math.random() * groceries.length)] console.log(mygroceries)//This gives you any string from groceries   
+var myArray = [   &quot;Apples&quot;,   &quot;Bananas&quot;,   &quot;Pears&quot; ];  var randomItem = myArray[Math.floor(Math.random()*myArray.length)];
+ javascriptCopyvar myArray = ['one', 'two', 'three', 'four', 'five']; var rand = Math.floor(Math.random()*myArray.length); var rValue = myArray[rand]; console.log(rValue) 
+const months = [&quot;January&quot;, &quot;February&quot;, &quot;March&quot;, &quot;April&quot;, &quot;May&quot;, &quot;June&quot;, &quot;July&quot;];  const random = Math.floor(Math.random() * months.length); console.log(random, months[random]);
+//Function to make it easier Array.prototype.random = function() {     return this[Math.floor((Math.random() * this.length))]; };  var colors = [&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;,&quot;yellow&quot;]; var randomColor = colors.random();

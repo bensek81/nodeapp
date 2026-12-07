@@ -1,0 +1,7 @@
+__code-examples__javascript__document_ready_without_jquery__?
+// jQuery document ready $(document).ready(function() {      });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    //do work });
+$(function(){  	//jQuery code here  });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+The .ready() method is typically used with an anonymous function: $( document ).ready(function() {   // Handler for .ready() called. });  Which is equivalent to the recommended way of calling: $(function() {   // Handler for .ready() called. });
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {    //do work }); 

@@ -1,0 +1,6 @@
+__code-examples__shell__git_change_https_to_ssh__?
+# Overwriting an existing git url: git remote set-url origin &lt;git_url&gt;
+git remote remove origin &amp;&amp; git remote add origin git@github.com
+$ git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
+git remote add origin git@github.com:nikhilbhardwaj/abc.git
+git remote add origin &lt;git_url&gt;

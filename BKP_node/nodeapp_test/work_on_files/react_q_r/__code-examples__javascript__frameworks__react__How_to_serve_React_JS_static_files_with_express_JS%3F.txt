@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__How_to_serve_React_JS_static_files_with_express_JS%3F__?
+//on your react app run
+npm run build
+//The insert the following code on your server
+const path = require("path");
+app.use(express.static(path.join(__dirname,"nameOfYourReactApp","build")))
+
+//Replace nameOfYourReactApp with the name of your app
+__code-examples__javascript__frameworks__react__How_to_serve_React_JS_static_files_with_express_JS%3F__?
+//on your react app run 
+npm run build
+
+//Then insert the following code on your server
+
+const path = require("path");
+app.use(express.static(path.join(__dirname,"nameOfYourReactApp","build")))
+//Replace nameOfYourReactApp with the name of your app__code-examples__javascript__frameworks__react__How_to_serve_React_JS_static_files_with_express_JS%3F__?
+const path = require("path");
+app.use(express.static(path.join(__dirname,"nameOfYourReactApp","build")))
+
+//Replace nameOfYourReactApp with the name of your app

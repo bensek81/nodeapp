@@ -1,0 +1,5 @@
+__code-examples__python__how_to_get_all_links_from_a_website_python_beautifulsoup__?
+from bs4 import BeautifulSoup import requests  response = requests.get('url') all_links = response.find_all('a')  # this will return all links+text
+from BeautifulSoup import BeautifulSoupimport urllib2import redef getLinks(url):    html_page = urllib2.urlopen(url)    soup = BeautifulSoup(html_page)    links = []    for link in soup.findAll('a', attrs={'href': re.compile(&quot;^http://&quot;)}):        links.append(link.get('href'))    return linksprint( getLinks(&quot;https://arstechnica.com&quot;) )
+from BeautifulSoup import BeautifulSoupimport urllib2import rehtml_page = urllib2.urlopen(&quot;https://arstechnica.com&quot;)soup = BeautifulSoup(html_page)for link in soup.findAll('a', attrs={'href': re.compile(&quot;^http://&quot;)}):    print link.get('href')
+from BeautifulSoup import BeautifulSoupimport urllib2import rehtml_page = urllib2.urlopen(&quot;https://arstechnica.com&quot;)soup = BeautifulSoup(html_page)links = []for link in soup.findAll('a', attrs={'href': re.compile(&quot;^http://&quot;)}):    links.append(link.get('href'))print(links)

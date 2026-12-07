@@ -1,0 +1,2 @@
+__code-examples__cpp__powers_of_2_in_cpp__?
+// If not using any extra libraries // Powers of 2. If finding 2^n int main() {   int ans = 1 &gt;&gt; n; } // Suppose we want to find x ^ y void power(int x, int y) {   int ans = 1;   for (int i = 0; i &lt; y; i++) {     ans *= x;   }   return ans; }

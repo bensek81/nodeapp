@@ -1,0 +1,2 @@
+__code-examples__php__why_pusher_not_working_in_laravel__?
+//Actually for me the issue was having the option encrypted set to //true (as in the example code from Pusher).  //I've changed it to false, and it worked.  'encrypted' =&gt; false

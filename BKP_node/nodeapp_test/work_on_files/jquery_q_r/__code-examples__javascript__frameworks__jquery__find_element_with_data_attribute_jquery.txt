@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+/* html */
+<a data-id="123">link</a>
+
+/* js */
+$(this).attr("data-id") // returns string "123"
+
+$(this).data("id") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+$('div[data-key=value]');__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+$("ul").find(`[data-slide='${current}']`)__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+/* html */
+<a data-number="123">link</a>
+
+/* js */
+$(this).attr("data-number") // returns string "123"
+
+$(this).data("number") // returns number 123 (jQuery >= 1.4.3 only)__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+<a data-id="123">link</a>
+
+
+var id = $(this).data("id"); // Will set id to 123__code-examples__javascript__frameworks__jquery__find_element_with_data_attribute_jquery__?
+$("body").find("[data-searchme='" + var_value + "']"); 

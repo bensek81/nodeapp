@@ -1,0 +1,4 @@
+__code-examples__cpp__cpp_get_last_element_of_vector__?
+vector&lt;int&gt; v; cout &lt;&lt; v[v.size() - 1]; cout &lt;&lt; *(v.end() - 1); cout &lt;&lt; *v.rbegin(); // all three of them work
+#include&lt;iostream&gt; /*To get the last element of the array we first get the size      of the array by using sizeof().  Unfortunately, this gives      us the size of the array in bytes.  To fix this, we divide     the size (in bytes) by the size of the data type in the array.     In our case, this would be int, so we divide sizeof(array)      by sizeof(int).  Since arrays  start from 0 and not 1 we      subtract one to get the last element.     -yegor*/ int array[5] = { 1, 2, 3, 4, 5 }; printf(&quot;Last Element of Array: %d&quot;, array[(sizeof(array)/sizeof(int))-1]);
+vector&lt;int&gt; vec; vec.push_back(0); vec.push_back(1); int last_element = vec.back(); int also_last_element = vec[vec.size() - 1]; 

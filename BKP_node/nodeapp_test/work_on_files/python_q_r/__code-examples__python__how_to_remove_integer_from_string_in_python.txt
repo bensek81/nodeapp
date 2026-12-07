@@ -1,0 +1,2 @@
+__code-examples__python__how_to_remove_integer_from_string_in_python__?
+&gt;&gt;&gt; s = '12abcd405' &gt;&gt;&gt; result = ''.join([i for i in s if not i.isdigit()]) &gt;&gt;&gt; result 'abcd'

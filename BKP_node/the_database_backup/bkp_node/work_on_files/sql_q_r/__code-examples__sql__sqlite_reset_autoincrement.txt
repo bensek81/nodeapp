@@ -1,0 +1,4 @@
+__code-examples__sql__sqlite_reset_autoincrement__?
+delete from your_table;     delete from sqlite_sequence where name='your_table';
+db.delete(&quot;SQLITE_SEQUENCE&quot;,&quot;NAME = ?&quot;,new String[]{TABLE_NAME}); /* when deleting or adding rows with AUTOINCREMENT used to reset counter  to biggest primary key in table Author Akhilesh Dhar Dubey */
+UPDATE `sqlite_sequence` SET `seq` = 0 WHERE `name` = 'table_name';

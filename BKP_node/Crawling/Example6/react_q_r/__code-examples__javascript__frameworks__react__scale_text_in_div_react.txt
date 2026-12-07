@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__react__scale_text_in_div_react__?
+import useFitText from "use-fit-text";
+
+function name(){
+  const { fontSize, ref } = useFitText({maxFontSize: 240, minFontSize: 181});
+
+  return (
+    <div ref={ref} style={{ fontSize, height: 72, width: 240 }}>
+      <div id="someId">Your Text</div>
+    </div>
+  );
+}

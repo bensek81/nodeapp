@@ -1,0 +1,4 @@
+__code-examples__html__chrome_clear_cache_for_one_site__?
+chrome://settings/siteData
+CTRL+F5 : to refresh the page by clearing GG chrome cache.
+ChromeDriver chromeDriver = new ChromeDriver();      chromeDriver.manage().deleteAllCookies();     chromeDriver.get(&quot;chrome://settings/clearBrowserData&quot;);     chromeDriver.findElementByXPath(&quot;//settings-ui&quot;).sendKeys(Keys.ENTER);      return chromeDriver;

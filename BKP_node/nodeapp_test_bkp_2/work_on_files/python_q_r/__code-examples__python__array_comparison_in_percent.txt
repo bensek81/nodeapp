@@ -1,0 +1,2 @@
+__code-examples__python__array_comparison_in_percent__?
+import difflib pr=difflib.SequenceMatcher(None,array1,array2) print(pr.ratio())

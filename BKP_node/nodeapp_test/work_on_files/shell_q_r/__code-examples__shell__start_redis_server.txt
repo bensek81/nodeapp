@@ -1,0 +1,7 @@
+__code-examples__shell__start_redis_server__?
+$ redis-cli ping PONG 
+$ redis-server
+sudo /etc/init.d/redis_6379 start 
+sudo systemctl restart redis.service 
+redis-cli 
+brew install redis

@@ -1,0 +1,2 @@
+__code-examples__php__cannot_use_object_of_type_stdclass_as_array__?
+$obj_user = json_decode($user, true);  use json_decode($obj, true); 	// add true

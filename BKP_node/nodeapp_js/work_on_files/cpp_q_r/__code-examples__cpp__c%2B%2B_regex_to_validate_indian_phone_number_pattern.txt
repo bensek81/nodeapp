@@ -1,0 +1,3 @@
+__code-examples__cpp__c%2B%2B_regex_to_validate_indian_phone_number_pattern__?
+std::regex r(&quot;\\(\\d{3}\\) \\d{3}-\\d{4}&quot;); // e.g. &quot;(012) 345-6789&quot;  auto isValidPhoneNumber = std::regex_match(phone_num_str, r);
+Copy Code^([+][9][1]|[9][1]|[0]){0,1}([7-9]{1})([0-9]{9})$

@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__react__how_to_skip_the_undefined_values_from_the_list_and_filter_the_rest_of_the_data_in_react_js__?
+let array = [0, 1, null, 2, 3];
+
+function removeNull(array) {
+return array.filter(x => x !== null)
+};__code-examples__javascript__frameworks__react__how_to_skip_the_undefined_values_from_the_list_and_filter_the_rest_of_the_data_in_react_js__?
+let shops = [
+  {
+    name: 'shop1',
+    tags: ['s', 'd', 'f'],
+    country: 'rda'
+  },
+  {
+    name: 'shop2',
+    tags: ['e', 'd', 'r'],
+    country: 'ke'
+  },
+  {
+    name: 'shop3',
+    tags: ['p', 'u', 'i'],
+    country: 'rda'
+  },
+  {
+    name: 'shop4',
+    tags: ['a', 'k', 'l'],
+    country: 'bu'
+  }
+]
+
+function getRdaShops(){
+  retun shops.map(sh=>{
+    if(sh.name && sh.country==='rda') return sh.name
+  }).filter(sh=>sh!==undefined)
+}
+
+//Answer: ['shop1', 'shop3']

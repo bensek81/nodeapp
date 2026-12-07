@@ -1,0 +1,2 @@
+__code-examples__css__how_mto_change_the_label_font_style_in_css__?
+.swap {   position: relative;   padding-left: 80px; } .swap + .swap {   margin-top: 5px; } .swap label {   position: absolute;   left: 0; }  input:focus+label {   font-family: 'Roboto Medium', sans-serif;   font-size: 16px;   color: #000;   font-weight: 100; }

@@ -1,0 +1,3 @@
+__code-examples__php__php_title__?
+function set_page_title(){   global $page_title;    /*     you should make the variable global so the function can access it and set it to the page title     otherwise you will get an error.   */   if(isset($page_title)){ /*Check if my code has that variable*/     echo $page_title;   }   else{     echo &quot;Page Title&quot;;   } } /*   HTML Layout   &lt;!DOCTYPE html&gt;   &lt;head&gt;     &lt;title&gt;&lt;?php set_page_title() ?&gt;&lt;/title&gt;   &lt;/head&gt;   ... */
+//1. Simply add $title variable before require function &lt;?php  $title = &quot;Your title goes here&quot;; require(&quot;header.php&quot;);  ?&gt;       //2. Add following code into header.php  &lt;title&gt;&lt;?php echo $title; ?&gt;&lt;/title&gt; 

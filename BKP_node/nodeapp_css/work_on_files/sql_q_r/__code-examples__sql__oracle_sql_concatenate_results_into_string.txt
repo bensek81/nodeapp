@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_sql_concatenate_results_into_string__?
+-- Concatenates results into one single varchar with separator SELECT LISTAGG(column_name, ',') WITHIN GROUP (ORDER BY column_name) FROM YOUR_TABLE;

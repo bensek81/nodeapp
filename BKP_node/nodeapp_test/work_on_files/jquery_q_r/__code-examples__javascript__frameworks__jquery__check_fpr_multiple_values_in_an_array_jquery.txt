@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__jquery__check_fpr_multiple_values_in_an_array_jquery__?
+function containsAll(needles, haystack){ 
+  for(var i = 0; i < needles.length; i++){
+     if($.inArray(needles[i], haystack) == -1) return false;
+  }
+  return true;
+}
+
+containsAll([34, 78, 89], [78, 67, 34, 99, 56, 89]); // true
+containsAll([34, 78, 89], [78, 67, 99, 56, 89]); // false
+containsAll([34, 78, 89], [78, 89]); // false

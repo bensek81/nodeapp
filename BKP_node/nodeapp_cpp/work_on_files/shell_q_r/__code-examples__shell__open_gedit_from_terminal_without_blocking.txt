@@ -1,0 +1,2 @@
+__code-examples__shell__open_gedit_from_terminal_without_blocking__?
+# &amp; is used to run the file in the background # Warning: this command will close the gedit if you close terminal gedit filename &amp;  # to stop gedit from closing even after you closed the terminal  # add disown gedit filename &amp; disown

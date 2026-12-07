@@ -1,0 +1,2 @@
+__code-examples__php__php_check_how_much_time_each_instruction_takes_to_complete__?
+$start = microtime(true); while (...) {  } $time_elapsed_secs = microtime(true) - $start;

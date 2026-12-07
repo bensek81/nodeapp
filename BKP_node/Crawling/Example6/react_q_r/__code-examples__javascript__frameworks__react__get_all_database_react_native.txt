@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__react__get_all_database_react_native__?
+var recentPostsRef = firebase.database().ref('/store');
+recentPostsRef.once('value').then(snapshot => {
+  // snapshot.val() is the dictionary with all your keys/values from the '/store' path
+  this.setState({ stores: snapshot.val() })
+})

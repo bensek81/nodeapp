@@ -1,0 +1,6 @@
+__code-examples__html__make_a_circle_in_javascript__?
+ellipse(x,y,x,y); //x and y represnt number value not string
+function draw()   { var canvas = document.getElementById('circle'); if (canvas.getContext) { var ctx = canvas.getContext('2d');  var X = canvas.width / 2; var Y = canvas.height / 2; var R = 45; ctx.beginPath(); ctx.arc(X, Y, R, 0, 2 * Math.PI, false); ctx.lineWidth = 3; ctx.strokeStyle = '#FF0000'; ctx.stroke(); } }
+&lt;!DOCTYPE html&gt;   &lt;html&gt;   &lt;head&gt;   &lt;meta charset=utf-8 /&gt;   &lt;title&gt;Draw a circle&lt;/title&gt;   &lt;/head&gt;   &lt;body onload=&quot;draw();&quot;&gt;   &lt;canvas id=&quot;circle&quot; width=&quot;150&quot; height=&quot;150&quot;&gt;&lt;/canvas&gt;   &lt;/body&gt;   &lt;/html&gt;
+ctx.beginPath(); /* ctx.arc(x, y, radius, startAngle, endAngle[, counterclockwise] */ ctx.arc(20, 50, 10, 0, 2*Math.PI) ctx.stroke();  // or ctx.fill();
+nction draw()   { var canvas = document.getElementById('circle'); if (canvas.getContext) { var ctx = canvas.getContext('2d');  var X = canvas.width / 2; var Y = canvas.height / 2; var R = 45; ctx.beginPath(); ctx.arc(X, Y, R, 0, 2 * Math.PI, false); ctx.lineWidth = 3; ctx.strokeStyle = '#FF0000'; ctx.stroke(); } }

@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__navigate_to_another_page_onPress_button_react_native__?
+import { useNavigation } from '@react-navigation/native';
+
+const navigation = useNavigation();
+navigation.navigate('WallScreen')__code-examples__javascript__frameworks__react__navigate_to_another_page_onPress_button_react_native__?
+const navigation = useNavigation();
+navigation.navigate('WallScreen')

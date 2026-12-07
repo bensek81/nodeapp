@@ -1,0 +1,2 @@
+__code-examples__html__javascript_inline_onclick_get_event__?
+&lt;div onclick=&quot;doSomething(event,this)&quot;&gt;&lt;/div&gt; &lt;script&gt;      function doSomething(e,el){          e = e || window.event;          console.log(e); //will be the event          console.log(el); //we be the dom element       } &lt;/script&gt;

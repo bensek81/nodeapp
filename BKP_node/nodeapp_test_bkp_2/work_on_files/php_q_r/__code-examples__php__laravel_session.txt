@@ -1,0 +1,7 @@
+__code-examples__php__laravel_session__?
+/**   * Static method  */ Session::put('key', $value);	// Set session variable Session::get('key')				// Get session variable  /**  * Instance method  */ session(['key' =&gt; $value]);		// Set session variable session('key');					// Get session variable
+use Illuminate\Support\Facades\Session;  Session::flash('message','This is a message!');   then in your view::  @if(Session::has('message'))  &lt;p class=&quot;alert {{ Session::get('alert-class', 'alert-info') }}&quot;&gt;{{Session::get('message') }}&lt;/p&gt;  @endif
+Session::put('key', 'value');  session(['key' =&gt; 'value']);
+use Illuminate\Support\Facades\Session;
+// Via a request instance... $request-&gt;session()-&gt;put('key', 'value');  // Via the global &quot;session&quot; helper... session(['key' =&gt; 'value']);
+'for make session: syntax: session(key =&gt; value), ex. session('user1'=&gt;'kinjal') session can remove using foreget() perticular user; syntax: session().forget(key); To delete all users from session: syntax: session()-&gt;flush();   To fetch all session data: syntax: session()-&gt;all();

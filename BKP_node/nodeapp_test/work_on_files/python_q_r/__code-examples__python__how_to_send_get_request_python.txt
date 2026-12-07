@@ -1,0 +1,3 @@
+__code-examples__python__how_to_send_get_request_python__?
+import requests requests.get(&quot;https://www.google.com/&quot;)
+import socket  target_host = &quot;www.google.com&quot;  target_port = 80  # create a socket object  client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)     # connect the client  client.connect((target_host,target_port))    # receive some data  response = client.recv(4096) print(f'Source Code: {response}') http_response = repr(response)

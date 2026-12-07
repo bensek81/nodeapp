@@ -1,0 +1,3 @@
+__code-examples__php__remove_every_whitespace_php__?
+$string = preg_replace('/\s+/', '', $string);
+//remove all white spaces from a string $whatonearth=preg_replace('/\s/','',&quot;what o n   ear th&quot;);

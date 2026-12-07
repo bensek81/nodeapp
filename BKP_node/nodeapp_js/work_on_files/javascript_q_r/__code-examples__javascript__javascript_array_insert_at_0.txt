@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_array_insert_at_0__?
+var colors = [&quot;white&quot;,&quot;blue&quot;];  colors.unshift(&quot;red&quot;); //add red to beginning of colors  // colors = [&quot;red&quot;,&quot;white&quot;,&quot;blue&quot;]
+let myArray = [1,2,3]; myArray.unshift(0); console.log(myArray); // [0,1,2,3]
+// Build an array of test data. var data = [ &quot;X&quot; ];  // Unshift data onto the array. Unshift() prepends elements to // the beginning of the given array. Note that it can take more // than one argument. In the output, notice that when unshift() // takes multiple arguments, they are prepended in a right-to-left // order (mimicing their appearence in the arguments list). data.unshift( &quot;A&quot; ); data.unshift( &quot;B&quot;, &quot;C&quot; );  // Output resultant array. console.log( data );
+ let array = [&quot;A&quot;, &quot;B&quot;];  let variable = &quot;what you want to add&quot;;  //Add the variable to the beginning of the array  array.unshift(variable);  //===========================  console.log(array); //output =&gt; //[&quot;what you want to add&quot; ,&quot;A&quot;, &quot;B&quot;]
+var a = [23, 45, 12, 67]; a.unshift(34); console.log(a); // [34, 23, 45, 12, 67]

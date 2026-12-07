@@ -1,0 +1,2 @@
+__code-examples__java__how_to_shuffle_string_java__?
+public static String shuffleString(String string) {   List&lt;String&gt; letters = Arrays.asList(string.split(&quot;&quot;));   Collections.shuffle(letters);   String shuffled = &quot;&quot;;   for (String letter : letters) {     shuffled += letter;   }   return shuffled; } 

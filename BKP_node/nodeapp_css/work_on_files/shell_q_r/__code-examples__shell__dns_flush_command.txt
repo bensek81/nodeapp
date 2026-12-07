@@ -1,0 +1,7 @@
+__code-examples__shell__dns_flush_command__?
+sudo systemd-resolve --flush-caches
+ipconfig /flushdns
+sudo systemd-resolve --flush-caches sudo systemd-resolve --statistics sudo /etc/init.d/dns-clean start
+Dont flush your dns too much, or your wifi might get worse
+/etc/init.d/nscd restart
+sudo lookupd -flushcache

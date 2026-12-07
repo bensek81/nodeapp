@@ -1,0 +1,4 @@
+__code-examples__php__specified_key_was_too_long_max_key_length_is_767_bytes__?
+use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 
+# AppServiceProvider.php  use Illuminate\Support\Facades\Schema;  public function boot() {     Schema::defaultStringLength(191); } 
+In app\Providers\AppServiceProvider.php File  // Add  use Illuminate\Support\Facades\Schema;  public function boot() { 	// Add In boot function 	 	Schema::defaultStringLength(191); } 

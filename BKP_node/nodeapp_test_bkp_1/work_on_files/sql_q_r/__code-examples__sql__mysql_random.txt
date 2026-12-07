@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_random__?
+SELECT name   FROM random AS r1 JOIN        (SELECT CEIL(RAND() *                      (SELECT MAX(id)                         FROM random)) AS id)         AS r2  WHERE r1.id &gt;= r2.id  ORDER BY r1.id ASC  LIMIT 1

@@ -1,0 +1,2 @@
+__code-examples__php__how_to_create_object_in_php_wihtout_class__?
+//You can use stdClass which is sort of empty template    $object = new stdClass();  //Assign property $object-&gt;property = 'Here we go';  //Now if we dump it  var_dump($object);    /*    outputs:    object(stdClass)#2 (1) {       [&quot;property&quot;]=&gt;       string(10) &quot;Here we go&quot;     }    */ //Even shorter $object = (object) ['property' =&gt; 'Here we go'];

@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_open_closed_port_mysql_in_ubuntu__?
+sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf #hash (#) at the beginning of following line #bind-address = 127.0.0.1

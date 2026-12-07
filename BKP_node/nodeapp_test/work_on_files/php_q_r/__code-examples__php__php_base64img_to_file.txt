@@ -1,0 +1,2 @@
+__code-examples__php__php_base64img_to_file__?
+function base64_to_jpeg($base64_string, $output_file) {     // open the output file for writing     $ifp = fopen( $output_file, 'wb' );       // split the string on commas     // $data[ 0 ] == &quot;data:image/png;base64&quot;     // $data[ 1 ] == &lt;actual base64 string&gt;     $data = explode( ',', $base64_string );      // we could add validation here with ensuring count( $data ) &gt; 1     fwrite( $ifp, base64_decode( $data[ 1 ] ) );      // clean up the file resource     fclose( $ifp );       return $output_file;  }

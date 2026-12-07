@@ -1,0 +1,3 @@
+__code-examples__javascript__delete_dir_nodejs__?
+fs.rmdirSync(dir, { recursive: true });
+fs.unlink('./node/myText.txt',function(){     fs.rmdir('node'); });

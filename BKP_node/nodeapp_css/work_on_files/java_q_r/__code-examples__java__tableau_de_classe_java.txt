@@ -1,0 +1,2 @@
+__code-examples__java__tableau_de_classe_java__?
+// d&eacute;clarer un tableau de classe Forme[] tabForme; // Construire le tableau (tableau de taille 2) tabForme = new Forme[2]; // D&eacute;clarer et construire le tableau sur une ligne Forme[] tabForme = new Forme[2]; // Changer la classe d'une case du tableau ( Triangle est une classe enfant de Forme) tabForme[0] = new Triangle(); // Afficher le nom de la classe d'une case du tableau tabForme[0].getClass().getName();

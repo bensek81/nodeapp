@@ -1,0 +1,2 @@
+__code-examples__cpp__Temporary_file_using_MSFT_API_in_cpp__?
+using namespace System::Security;using namespace System::IO;&nbsp;...&nbsp;String tempFolder;try {  tempFolder = Path::GetTempPath();}catch(SecurityException* ex){  // probably means that you don't have the required permissions}catch(Exception* ex){  // handle all other exceptions}

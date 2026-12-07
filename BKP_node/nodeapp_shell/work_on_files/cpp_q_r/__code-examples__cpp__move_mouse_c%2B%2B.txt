@@ -1,0 +1,2 @@
+__code-examples__cpp__move_mouse_c%2B%2B__?
+#include &lt;Windows.h&gt; int main() {   int x = 3; int y = 4;   SetCursorPos(x, y); //set cursor position   return 0; }

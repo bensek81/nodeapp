@@ -1,0 +1,2 @@
+__code-examples__cpp__two_elements_with_difference_K_in_c%2B%2B__?
+bool diffK(int A[], int N, int K) {     sort(A, A+N);     int i = 0, j = 0;     while (i &lt; N &amp;&amp; j &lt; N) {         if (A[i] == A[j] + K) return true;         else if (A[i] &lt; A[j] + K) i++;         else j++;     }     return false; }

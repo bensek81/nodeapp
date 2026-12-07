@@ -1,0 +1,35 @@
+__code-examples__javascript__frameworks__react__get_option_value_in_react_by_usestate__?
+const [addrtype, setAddrType] = useState('Home')
+
+function handleAddrTypeChange(e) {
+    setAddrType(e.target.value);
+    console.log(addrtype)
+}
+
+
+                            <select
+                                defaultValue={addrtype}
+                                onChange={handleAddrTypeChange}
+                                className="browser-default custom-select">
+                                <option selected value="1">Home</option>
+                                <option value="2">Marketing</option>
+                                <option value="3">Work</option>
+                                <option value="3">Head Office</option>
+                            </select>__code-examples__javascript__frameworks__react__get_option_value_in_react_by_usestate__?
+const [addrtype, setAddrType] = useState('Home')
+
+function handleAddrTypeChange(e) {
+    setAddrType(e.target.value);
+    console.log(addrtype)
+}
+
+
+                            <select
+                                defaultValue={addrtype}
+                                onChange={handleAddrTypeChange}
+                                className="browser-default custom-select">
+                                <option selected value="1">Home</option>
+                                <option value="2">Marketing</option>
+                                <option value="3">Work</option>
+                                <option value="3">Head Office</option>
+                            </select>

@@ -1,0 +1,2 @@
+__code-examples__sql__cannot_drop_database_because_it_is_currently_in_use__?
+Someone connected to the database. Try to switch to another database and then, to drop it:  Try  SP_WHO to see who connected  and KILL if needed

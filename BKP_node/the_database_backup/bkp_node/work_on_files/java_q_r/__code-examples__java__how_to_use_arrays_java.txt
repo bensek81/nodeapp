@@ -1,0 +1,6 @@
+__code-examples__java__how_to_use_arrays_java__?
+// Accessing array elements using for loop public class AccessingArrayElements {    public static void main(String[] args)    {       int[] arrNum = {25, 23, 15, 20, 24};       for(int a = 0; a &lt; arrNum.length; a++)       {          System.out.println(arrNum[a]);       }    } }
+int[] intArray = new int[20]; String[] cars = {&quot;Volvo&quot;, &quot;BMW&quot;, &quot;Ford&quot;, &quot;Mazda&quot;};
+For example: int[ ] num = new int[6]; public class AccessingArrayElements {    public static void main(String[] args)    {       int[] arrNum = {25, 23, 15, 20, 24};       for(int a = 0; a &lt; arrNum.length; a++)       {          System.out.println(arrNum[a]);       }    } }
+// How to use arrays  // Julian  public static void main(String[] args)    {    // Initialize array       int[] arrNum = {25, 23, 15, 20, 24};    // Recorrerlo       for(int a = 0; a &lt; arrNum.length; a++)       {          System.out.println(arrNum[a]);       }    }
+new String[] { &quot;A&quot;, &quot;B&quot;}

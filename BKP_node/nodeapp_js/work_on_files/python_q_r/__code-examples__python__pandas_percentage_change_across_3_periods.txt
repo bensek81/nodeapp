@@ -1,0 +1,2 @@
+__code-examples__python__pandas_percentage_change_across_3_periods__?
+data['return 3yr'] = data.Shareholder_Equity.pct_change(periods=3).mul(100) data

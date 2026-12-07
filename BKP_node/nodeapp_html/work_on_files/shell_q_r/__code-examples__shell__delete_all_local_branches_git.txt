@@ -1,0 +1,4 @@
+__code-examples__shell__delete_all_local_branches_git__?
+$ git branch | grep -v &quot;master&quot; | xargs git branch -D 
+git branch | grep -v &quot;master&quot; | xargs git branch -D
+// hard delete  git branch -D $(git branch) 

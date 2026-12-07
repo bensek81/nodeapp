@@ -1,0 +1,2 @@
+__code-examples__python__python_reference_script_directory__?
+&gt;&gt;&gt; import os &gt;&gt;&gt; print(os.path.dirname(os.path.realpath(__file__)))  C:\File\Location # Does not contain filename

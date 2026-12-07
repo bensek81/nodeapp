@@ -1,0 +1,3 @@
+__code-examples__php__how_to_trim_white_space_array_in_php__?
+$fruit = array('  apple ','banana   ', ' , ',     '            cranberry '); $trimmed_array = array_map('trim', $fruit); print_r($trimmed_array);
+$string = preg_replace('/\s+/', '', $string);

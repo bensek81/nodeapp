@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__react__react_bootstrap_hide_toggle_menu_when_scrolling_down__?
+  import React, { Component } from 'react';
+
+   class App extends Component {
+
+   constructor(props) {
+    super(props);
+
+      this.state = {  scrollBackground: 'nav-bg' };
+      this.handleScroll = this.handleScroll.bind(this);
+   }
+
+
+   handleScroll(){
+      this.setState ({
+         scrollBackground: !this.state.scrollBackground
+       })
+    }
+
+ render() {
+ const scrollBg = this.scrollBackground ? 'nav-bg scrolling' : 'nav-bg';
+
+ return (
+   <div>
+
+       <Navbar inverse toggleable className={this.state.scrollBackground} 
+                                  onScroll={this.handleScroll}>
+        ...
+      </Navbar>
+
+    </div>
+   );
+  }
+}
+
+export default App;

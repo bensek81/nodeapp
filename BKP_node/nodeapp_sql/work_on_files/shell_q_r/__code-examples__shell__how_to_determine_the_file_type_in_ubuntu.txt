@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_determine_the_file_type_in_ubuntu__?
+find ~/ -type f -name &quot;postgis-2.0.0&quot;
+#run the following command file &lt;file_name.type_of_file&gt; #for example:-  file biggner.py #output biggner.py : ASCII text
+$ find /path/to/file/ -iname filename

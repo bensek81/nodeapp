@@ -1,0 +1,5 @@
+__code-examples__php__php_strip_tags__?
+echo strip_tags(&quot;Hello &lt;b&gt;world!&lt;/b&gt;&quot;);
+&lt;?php $text = '&lt;p&gt;Test paragraph.&lt;/p&gt;&lt;!-- Comment --&gt; &lt;a href=&quot;#fragment&quot;&gt;Other text&lt;/a&gt;'; echo strip_tags($text); //Test paragraph. Other text  // Allow &lt;p&gt; and &lt;a&gt; echo strip_tags($text, '&lt;p&gt;&lt;a&gt;'); //&lt;p&gt;Test paragraph.&lt;/p&gt; &lt;a href=&quot;#fragment&quot;&gt;Other text&lt;/a&gt; // as of PHP 7.4.0 the line above can be written as: // echo strip_tags($text, ['p', 'a']); ?&gt;  
+$text = '&lt;a href=&quot;https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed2438b9-d7f4-45be-b3d8-8c924068c18a&amp;amp;ccId=2036080543_6069&amp;amp;jobId=329838&amp;amp;source=CC2&amp;amp;lang=en_US&quot;&gt;https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed2438b9-d7f4-45be-b3d8-8c924068c18a&amp;amp;ccId=2036080543_6069&amp;amp;jobId=329838&amp;amp;source=CC2&amp;amp;lang=en_US&lt;/a&gt;'; 
+$text = '&lt;p&gt;Test paraagraph.&lt;/p&gt;&lt;!-- Comment --&gt; &lt;a href=&quot;#fragment&quot;&gt;Other text&lt;/a&gt;';

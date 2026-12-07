@@ -1,0 +1,2 @@
+__code-examples__python__convert_dtype_of_column_cudf__?
+# convert just columns &quot;a&quot; and &quot;b&quot; of dataframe(df) df[&quot;a&quot;,&quot;b&quot;] = cudf.to_numeric(df[&quot;a&quot;,&quot;b&quot;])  # convert ALL columns of DataFrame df = cudf.to_numeric(df) # convert all columns of DataFrame,   #dont try `cudf.apply` as it is not supported in cudf API

@@ -1,0 +1,7 @@
+__code-examples__javascript__form_reset_jquery__?
+$('#form_id').trigger(&quot;reset&quot;);
+$('.login-form').trigger(&quot;reset&quot;);
+$('#form').get(0).reset()
+&lt;td&gt;&lt;input type=&quot;reset&quot; id=&quot;configreset&quot; value=&quot;Reset&quot;&gt;&lt;/td&gt; 
+$('#form_id')[0].reset();
+&lt;script type=&quot;text/javascript&quot;&gt; if (window.jQuery) {   jQuery(function ($) {     $(&quot;form#myForm&quot;).ResetFormFields();   } } &lt;/script&gt;

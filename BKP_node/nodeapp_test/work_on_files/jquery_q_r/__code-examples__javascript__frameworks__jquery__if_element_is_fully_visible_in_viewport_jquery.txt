@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__jquery__if_element_is_fully_visible_in_viewport_jquery__?
+$.fn.isInViewport = function() {var elementTop = $(this).offset().top;var elementBottom = elementTop + $(this).outerHeight();var viewportTop = $(window).scrollTop();var viewportBottom = viewportTop + $(window).height();return elementBottom > viewportTop && elementTop < viewportBottom;};

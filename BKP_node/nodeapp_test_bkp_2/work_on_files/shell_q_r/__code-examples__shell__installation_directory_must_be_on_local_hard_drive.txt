@@ -1,0 +1,3 @@
+__code-examples__shell__installation_directory_must_be_on_local_hard_drive__?
+msiexec /i &quot;c:\AnyPath\YourInstaller.msi&quot;
+msiexec /i &quot;c:\AnyPath\YourInstaller.msi&quot; WIXUI_DONTVALIDATEPATH=&quot;1&quot;

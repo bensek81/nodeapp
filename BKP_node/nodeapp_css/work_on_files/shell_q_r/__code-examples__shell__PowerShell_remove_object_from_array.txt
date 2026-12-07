@@ -1,0 +1,2 @@
+__code-examples__shell__PowerShell_remove_object_from_array__?
+$VarWithArray | Where-Object { $_ &ndash;ne &quot;String to search for and remove&quot; }

@@ -1,0 +1,2 @@
+__code-examples__shell__bash_for_stdin__?
+while read line ; do  echo &quot;$line&quot; ; done &lt; &quot;${1:-/dev/stdin}&quot; 

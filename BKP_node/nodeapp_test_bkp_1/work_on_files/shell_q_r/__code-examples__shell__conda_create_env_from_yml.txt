@@ -1,0 +1,7 @@
+__code-examples__shell__conda_create_env_from_yml__?
+conda env create -f environment.yml
+# Basic syntax: conda create --name environment_name --file environment.yml
+# save conda env to .yml  conda env export &gt; environment.yml
+conda env export &gt; environment_droplet.yml
+# Basic syntax: conda activate environment_to_export # Activate environment, can be base conda env export &gt; environment.yml # Export the environment to .yml
+conda env list 

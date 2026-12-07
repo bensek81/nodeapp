@@ -1,0 +1,3 @@
+__code-examples__php__read_file_data_using_php__?
+/* In php to read file first you have to use 'fopen' method to open the file after that you perform different operation on it. Like Reading file, Writing file etc.    TO read file data we have to use 'fread' method. */  &lt;?php $myfile = fopen(&quot;read_text_file.txt&quot;, &quot;r&quot;) or die(&quot;Unable to open file!&quot;); echo fread($myfile,filesize(&quot;read_text_file.txt&quot;)); fclose($myfile); ?&gt;    /* I hope it will help you. Namaste Stay Home Stay Safe */
+&lt;?php  $fh = fopen('filename.txt','r'); while ($line = fgets($fh)) {   // &lt;... Do your work with the line ...&gt;   // echo($line); } fclose($fh); ?&gt;

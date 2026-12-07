@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__how_to_reset_form_values_in_jquery__?
+$('#form_id').trigger("reset");__code-examples__javascript__frameworks__jquery__how_to_reset_form_values_in_jquery__?
+$('.login-form').trigger("reset");__code-examples__javascript__frameworks__jquery__how_to_reset_form_values_in_jquery__?
+$('#form').get(0).reset()__code-examples__javascript__frameworks__jquery__how_to_reset_form_values_in_jquery__?
+$('#form_id')[0].reset();__code-examples__javascript__frameworks__jquery__how_to_reset_form_values_in_jquery__?
+$('yourdiv').find('form')[0].reset();

@@ -1,0 +1,2 @@
+__code-examples__python__python_convert_list_to_dict_with_index__?
+&gt;&gt;&gt; lst = ['A','B','C'] &gt;&gt;&gt; {k: v for v, k in enumerate(lst)} {'A': 0, 'C': 2, 'B': 1} 

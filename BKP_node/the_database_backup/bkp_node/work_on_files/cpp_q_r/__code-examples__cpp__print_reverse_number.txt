@@ -1,0 +1,3 @@
+__code-examples__cpp__print_reverse_number__?
+#include &lt;stdio.h&gt; int main() {     int n, rev = 0, remainder;     printf(&quot;Enter an integer: &quot;);     scanf(&quot;%d&quot;, &amp;n);     while (n != 0) {         remainder = n % 10;         rev = rev * 10 + remainder;         n /= 10;     }     printf(&quot;Reversed number = %d&quot;, rev);     return 0; }  
+void printReverse(int n) {   if (n &lt; 1) return;   cout &lt;&lt; n &lt;&lt; endl;   printReverse(n - 1); }  printReverse(10);  /// 10 9 8 7 6 5 4 3 2 1

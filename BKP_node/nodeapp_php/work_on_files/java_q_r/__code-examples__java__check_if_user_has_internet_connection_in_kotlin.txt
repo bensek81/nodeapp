@@ -1,0 +1,2 @@
+__code-examples__java__check_if_user_has_internet_connection_in_kotlin__?
+InternetCheck(object : InternetCheck.Consumer {   override fun accept(internet: Boolean?) {     Log.d(&quot;test&quot;, &quot;asdasdas&quot;)     } })

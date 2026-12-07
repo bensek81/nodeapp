@@ -1,0 +1,7 @@
+__code-examples__python__timestamp_to_date_python__?
+from datetime import datetime  timestamp = 1586507536367 dt_object = datetime.fromtimestamp(timestamp) 
+import datetime date = '18/05/2020 - 18:05:12'  # convert string to datetimeformat date = datetime.datetime.strptime(date, &quot;%d %m %Y - %H:%M:%S&quot;&quot;)  # convert datetime to timestamp date = datetime.datetime.timestamp(date)
+import time timestamp = 1547281745 datetime = time.strftime('%A, %Y-%m-%d %H:%M:%S', time.localtime(timestamp)) print(datetime)
+from datetime import datetime  timestamp = 1545730073 dt_object = datetime.fromtimestamp(timestamp)  print(&quot;dt_object =&quot;, dt_object) print(&quot;type(dt_object) =&quot;, type(dt_object))
+import datetime now = datetime.datetime.today() timestamp = datetime.datetime.timestamp(now)
+from datetime import datetime  timestamp = 1545730073 dt_object = datetime.fromtimestamp(timestamp)  print(&quot;dt_object =&quot;, dt_object) print(&quot;type(dt_object) =&quot;, type(dt_object))  # Output  dt_object = &quot;2018-12-25 09:27:53&quot; type(dt_object) = &lt;class 'datetime.datetime'&gt;

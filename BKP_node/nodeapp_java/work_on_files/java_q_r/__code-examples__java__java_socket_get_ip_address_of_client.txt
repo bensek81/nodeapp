@@ -1,0 +1,2 @@
+__code-examples__java__java_socket_get_ip_address_of_client__?
+String ip=(((InetSocketAddress) socket.getRemoteSocketAddress()).getAddress()).toString().replace(&quot;/&quot;,&quot;&quot;); 

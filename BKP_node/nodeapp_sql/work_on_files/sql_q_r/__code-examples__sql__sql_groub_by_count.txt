@@ -1,0 +1,3 @@
+__code-examples__sql__sql_groub_by_count__?
+SELECT COUNT(DISTINCT program_name) AS Count,   program_type AS [Type]  FROM cm_production  WHERE push_number=@push_number  GROUP BY program_type
+SELECT COUNT(Id), Country    FROM Customer  GROUP BY Country

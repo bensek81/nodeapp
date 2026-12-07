@@ -1,0 +1,2 @@
+__code-examples__javascript__mask_date_of_birth%2F_dob_in__javascript__?
+  maskDate(date) {     // console.log(date);     var dateVar = new Date(date);     // console.log(&quot;XX/XX/&quot;+ dateVar.getFullYear().toString().substr(-2));     return &quot;XX/XX/&quot;+ dateVar.getFullYear().toString().substr(-2);   }

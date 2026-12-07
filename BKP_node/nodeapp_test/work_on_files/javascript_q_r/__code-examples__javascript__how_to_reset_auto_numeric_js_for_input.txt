@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_reset_auto_numeric_js_for_input__?
+                $this.closest('form').on('reset.autoNumeric', function () {                     holder = getHolder($this);                     if (holder) {                         $this.autoNumeric('wipe');                         var reSet = function() {                             $this.autoNumeric('set', $this.val());                         };                         setTimeout(reSet, 100);                     }                 }); 

@@ -1,0 +1,2 @@
+__code-examples__java__java_take_screenshot__?
+BufferedImage image = new Robot().createScreenCapture(new Rectangle(Toolkit.getDefaultToolkit().getScreenSize())); ImageIO.write(image, &quot;png&quot;, new File(&quot;/screenshot.png&quot;)); 

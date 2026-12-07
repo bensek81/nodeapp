@@ -1,0 +1,3 @@
+__code-examples__php__laravel_relationship_with_for_single_data__?
+User::with('user_profile')-&gt;where('id',$user_id)-&gt;first(); 
+User::with('user_profile')-&gt;get(); 

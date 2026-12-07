@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_detect_touch_screen_device__?
+function isTouchScreendevice() {      return 'ontouchstart' in window || navigator.maxTouchPoints;        };    if(isTouchScreendevice()){      alert(&quot;I am a touch screen device&quot;)  }

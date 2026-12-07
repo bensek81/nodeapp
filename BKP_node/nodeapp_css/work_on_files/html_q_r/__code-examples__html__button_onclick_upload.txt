@@ -1,0 +1,2 @@
+__code-examples__html__button_onclick_upload__?
+&lt;input type=&quot;file&quot; id=&quot;file&quot; style=&quot;display:none;&quot; /&gt; &lt;button id=&quot;button&quot; name=&quot;button&quot; value=&quot;Upload&quot; onclick=&quot;thisFileUpload();&quot;&gt;Upload&lt;/button&gt;  &lt;script&gt;   function thisFileUpload() {     document.getElementById(&quot;file&quot;).click();   }; &lt;/script&gt;

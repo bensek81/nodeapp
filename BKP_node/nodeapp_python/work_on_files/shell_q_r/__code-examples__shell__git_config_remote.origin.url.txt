@@ -1,0 +1,7 @@
+__code-examples__shell__git_config_remote.origin.url__?
+# change remote url git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+git remote -v # View existing remotes # origin  https://github.com/user/repo.git (fetch) # origin  https://github.com/user/repo.git (push)  git remote set-url origin https://github.com/user/repo2.git # Change the 'origin' remote's URL  git remote -v # Verify new remote URL # origin  https://github.com/user/repo2.git (fetch) # origin  https://github.com/user/repo2.git (push) 
+git remote set-url origin new.git.url/here 
+git remote add origin git@github.com:nikhilbhardwaj/abc.git
+git remote add origin &lt;git_url&gt;

@@ -1,0 +1,2 @@
+__code-examples__sql__sql_limit_decimal_places__?
+SELECT CAST(ROUND(125.025000, 2) AS NUMERIC(36,2)) returns: 125.03

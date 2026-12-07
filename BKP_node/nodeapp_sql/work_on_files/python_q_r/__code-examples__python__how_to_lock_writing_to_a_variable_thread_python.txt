@@ -1,0 +1,2 @@
+__code-examples__python__how_to_lock_writing_to_a_variable_thread_python__?
+from threading import Lock, Thread lock = Lock() g = 0 lock.acquire() g += 1 lock.release()

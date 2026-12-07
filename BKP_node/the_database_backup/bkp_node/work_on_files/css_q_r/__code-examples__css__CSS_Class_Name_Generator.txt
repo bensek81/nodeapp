@@ -1,0 +1,4 @@
+__code-examples__css__CSS_Class_Name_Generator__?
+&lt;div class='submit'/&gt; &lt;!-- Wooot ? --&gt; 
+&lt;main class='mainly'&gt;   &lt;p&gt;Lorem ipsum&lt;/p&gt; &lt;!-- I'd like to style this paragraph--&gt; &lt;/main&gt; 
+main.mainly p { /* DON'T DO THIS */ }  /* Instead, assign a class name to p : &lt;p class='paragraphly' /&gt; */ .paragraphly { } 

@@ -1,0 +1,6 @@
+__code-examples__javascript__get_parameter_from_the_actual_url_javascript__?
+// https://testsite.com/users?page=10&amp;pagesize=25&amp;order=asc const urlParams = new URLSearchParams(window.location.search); const pageSize = urlParams.get('pageSize');
+www.test.com/t.html?a=1&amp;b=3&amp;c=m2-m3-m4-m5 
+__code-examples__javascript__get_parameter_from_the_actual_url_javascript__?
+// https://testsite.com/users?page=10&amp;pagesize=25&amp;order=asc const urlParams = new URLSearchParams(window.location.search); const pageSize = urlParams.get('pageSize');
+www.test.com/t.html?a=1&amp;b=3&amp;c=m2-m3-m4-m5 

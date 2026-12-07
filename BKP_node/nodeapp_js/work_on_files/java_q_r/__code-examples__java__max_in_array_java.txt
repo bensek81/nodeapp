@@ -1,0 +1,7 @@
+__code-examples__java__max_in_array_java__?
+ // Initializing array of integers          Integer[] num = { 2, 4, 7, 5, 9 };  // using Collections.min() to find minimum element          // using only 1 line.          int min = Collections.min(Arrays.asList(num));             // using Collections.max() to find maximum element          // using only 1 line.          int max = Collections.max(Arrays.asList(num)); 
+public static double max(double[] arr) {   double result = arr[0];   for (int i = 1; i &lt; arr.length; ++i) {     if (result &lt; arr[i]) result = arr[i];   }   return result; }
+public static String max(String[] arr) {   String result = arr[0];   for (int i = 1; i &lt; arr.length; ++i) {     if (result.compareTo(arr[i]) &lt; 0) result = arr[i];   }   return result; }
+public static double arrayMax(double[] arr) {     double max = Double.NEGATIVE_INFINITY;      for(double cur: arr)         max = Math.max(max, cur);      return max; }
+public static double max(double[] arr) {   double result = Double.NEGATIVE_INFINITY;   for (int i = 0; i &lt; arr.length; ++i) {     if (result &lt; arr[i]) result = arr[i];   }   return result; }
+Integer[] num = { 2, 4, 7, 5, 9 };         // using Collections.min() to find minimum element         // using only 1 line.         int min1 = Collections.min(Arrays.asList(num));          // using Collections.max() to find maximum element         // using only 1 line.         int max1 = Collections.max(Arrays.asList(num));          System.out.println(min1); // 2          System.out.println(max1); // 9

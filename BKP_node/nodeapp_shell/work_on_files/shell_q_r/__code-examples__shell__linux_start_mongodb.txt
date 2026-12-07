@@ -1,0 +1,4 @@
+__code-examples__shell__linux_start_mongodb__?
+sudo systemctl start mongod 
+sudo systemctl start mongod sudo systemctl stop mongod
+sudo mongod --fork --config /etc/mongod.conf

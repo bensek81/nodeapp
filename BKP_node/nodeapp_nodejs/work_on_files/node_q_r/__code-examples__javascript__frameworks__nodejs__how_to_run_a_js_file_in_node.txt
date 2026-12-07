@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__nodejs__how_to_run_a_js_file_in_node__?
+Save your .js file in the same folder as node.js,
+For windows , Usually location is- "C:\Program Files\nodejs"
+Open 'Command prompt and locate node.js folder' OR directly open 'Node.js command prompt' and type 
+>> node (file_name).js  C:\Users\Your Name>node myfirst.js
+const inNode = new Function('try{return this===global;}catch(err){return false;}')();

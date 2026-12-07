@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__adding_media_queries_in_makeStyle_material_react__?
+const styles = theme => ({
+  root: {
+    backgroundColor: 'blue',
+    [theme.breakpoints.up('md')]: {
+      backgroundColor: 'red',
+    },
+  },
+});

@@ -1,0 +1,4 @@
+__code-examples__javascript__vue_watch_deep_property__?
+watch: {   item: {      handler(val){        // do stuff      },      deep: true   } } 
+export default {   name: 'ColorChange',   props: {     colors: {       type: Array,       required: true,     },   },   watch: {     colors: {       // This will let Vue know to look inside the array       deep: true,        // We have to move our method to a handler field       handler(value) {         console.log('The list of colors has changed!', value);       }     }   } }
+... watch:{     'item.someOtherProp'(newVal){         //to work with changes in &quot;myArray&quot;     },     'item.prop'(newVal){         //to work with changes in prop     } }

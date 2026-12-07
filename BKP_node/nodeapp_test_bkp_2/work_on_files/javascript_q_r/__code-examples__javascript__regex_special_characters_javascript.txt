@@ -1,0 +1,5 @@
+__code-examples__javascript__regex_special_characters_javascript__?
+var regex = /^[a-zA-Z0-9!@#\$%\^\&amp;*\)\(+=._-]+$/g
+function escapeRegExp(input) { 	const source = typeof input === 'string' || input instanceof String ? input : ''; 	return source.replace(/[-[/\]{}()*+?.,\\^$|#\s]/g, '\\$&amp;'); } 
+// Tests website Regular Expression against document.location (current page url) if (/^https\:\/\/example\.com\/$/.exec(document.location)){ 	console.log(&quot;Look mam, I can regex!&quot;); }
+var format = /[ `!@#$%^&amp;*()_+\-=\[\]{};':&quot;\\|,.&lt;&gt;\/?~]/; //            ^                                       ^    document.write(format.test(&quot;My@string-with(some%text)&quot;) + &quot;&lt;br/&gt;&quot;); document.write(format.test(&quot;My string with spaces&quot;) + &quot;&lt;br/&gt;&quot;); document.write(format.test(&quot;MyStringContainingNoSpecialChars&quot;));

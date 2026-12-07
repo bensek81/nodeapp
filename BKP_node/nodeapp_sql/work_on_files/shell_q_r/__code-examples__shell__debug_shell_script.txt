@@ -1,0 +1,2 @@
+__code-examples__shell__debug_shell_script__?
+ set -x #Just use this command to activate debugging within your code ## some code ... ## set +x #Deactivate debugging  #Alternatively do bash -x code.sh

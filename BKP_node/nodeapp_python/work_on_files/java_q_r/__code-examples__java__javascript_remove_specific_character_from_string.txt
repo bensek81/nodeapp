@@ -1,0 +1,2 @@
+__code-examples__java__javascript_remove_specific_character_from_string__?
+var newString = oldString.replaceAll(&quot;character/string goes here&quot;, &quot;&quot;);  // Example var oldString = &quot;Hello World!&quot;; var newString = oldString.replaceAll(&quot;o&quot;, &quot;&quot;); console.log(newString); // Prints 'Hell Wrld!' to console.

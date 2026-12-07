@@ -1,0 +1,3 @@
+__code-examples__html__space_between_buttons_css__?
+&lt;style&gt; /* Added to highlight spacing */ .is-grouped {        display: inline-block;     background-color: yellow; }  .is-grouped &gt; .button:not(:last-child) {     margin-right: 10px; } &lt;/style&gt;  Spacing shown in yellow&lt;br&gt;&lt;br&gt;  &lt;div class='is-grouped'&gt;     &lt;button class='button'&gt;Save&lt;/button&gt;     &lt;button class='button'&gt;Save As...&lt;/button&gt;     &lt;button class='button'&gt;Delete&lt;/button&gt; &lt;/div&gt;
+.yourClass{margin-left:100px;}

@@ -1,0 +1,2 @@
+__code-examples__cpp__templates_of_templates_c%2B%2B__?
+namespace std {   template&lt;typename t&gt; struct hash&lt;MyClass&lt;t&gt;&gt;   {   	size_t operator() (const MyClass&lt;t&gt;&amp; c) const;   } }  // You can also do things like  template&lt;template&lt;typename t&gt; class type&gt; func_name&lt;type&lt;t&gt;&gt;();

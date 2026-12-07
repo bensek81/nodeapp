@@ -1,0 +1,2 @@
+__code-examples__shell__sudo%3A_%2Fusr%2Flocal%2Fbin%2Fsudo_must_be_owned_by_uid_0_and_have_the_setuid_bit_set__?
+mount -o remount,rw /  mount --all  chown root:root /usr/bin/sudo  chmod 4755 /usr/bin/sudo  restart 

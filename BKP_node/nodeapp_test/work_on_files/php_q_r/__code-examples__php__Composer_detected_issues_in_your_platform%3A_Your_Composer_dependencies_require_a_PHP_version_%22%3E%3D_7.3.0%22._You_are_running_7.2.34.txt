@@ -1,0 +1,4 @@
+__code-examples__php__Composer_detected_issues_in_your_platform%3A_Your_Composer_dependencies_require_a_PHP_version_%22%3E%3D_7.3.0%22._You_are_running_7.2.34__?
+composer install --ignore-platform-reqs
+#add to composer.json &gt; config &quot;platform-check&quot;: false,  composer autoload-dump
+composer install --ignore-platform-reqs  or   #add to composer.json &gt; config &quot;platform-check&quot;: false,  composer autoload-dump 

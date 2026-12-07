@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_all_checkbox_is_not_checked__?
+if (!$("#checkboxID").is(":checked")) {
+    // do something if the checkbox is NOT checked
+}__code-examples__javascript__frameworks__jquery__jquery_check_if_all_checkbox_is_not_checked__?
+<form id="form1" action="/controller/action" method="post">
+   <input type="checkbox" name="box1" class="cBox" />
+   <input type="checkbox" name="box2" class="cBox" />
+   <input type="checkbox" name="box3" class="cBox" />
+  <input type="submit" value="Submit" />
+</form>
+<script>
+$('#form1').submit(function() {
+   if ($('input:checkbox', this).length == $('input:checked', this).length ) {
+            // everything's fine...
+   } else {
+            alert('Please tick all checkboxes!');
+            return false;
+   }
+});
+</script>__code-examples__javascript__frameworks__jquery__jquery_check_if_all_checkbox_is_not_checked__?
+ $('#checkAll').click(function () {    
+     $('input:checkbox').prop('checked', this.checked);    
+ });

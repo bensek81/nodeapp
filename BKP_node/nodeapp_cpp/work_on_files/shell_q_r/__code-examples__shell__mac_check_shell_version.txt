@@ -1,0 +1,2 @@
+__code-examples__shell__mac_check_shell_version__?
+To see what shell is currently running (which may or may not be your default shell), use: ps -o comm= $$  To see what shell is your default shell, run: echo &quot;$SHELL&quot;

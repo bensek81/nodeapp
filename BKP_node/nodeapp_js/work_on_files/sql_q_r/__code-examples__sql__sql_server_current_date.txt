@@ -1,0 +1,7 @@
+__code-examples__sql__sql_server_current_date__?
+GETDATE() 
+SELECT CAST( GETDATE() AS Date ) ;
+SELECT getdate(); -- Get Current date in SQL Server
+INSERT INTO my_table (last_updated) VALUES(NOW()); INSERT INTO my_table (last_updated) VALUES(sysdate);	-- Oracle INSERT INTO my_table (last_updated) VALUES(getdate());	-- SQL Server
+GETDATE()
+Add GETDATE() in sql query where you want to pass current timestamp.  Example Return the current database system date and time:  SELECT GETDATE();

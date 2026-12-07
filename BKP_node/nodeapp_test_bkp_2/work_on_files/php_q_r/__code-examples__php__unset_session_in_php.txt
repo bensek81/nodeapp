@@ -1,0 +1,7 @@
+__code-examples__php__unset_session_in_php__?
+// Destroy a sesion variable name 'variable_name'  &lt;?php unset($_SESSION['variable_name']); ?&gt;
+session_destroy(); // To delete whole session // OR unset($_SESSION['myVar']); // To delete a session var
+&lt;?php   session_start(); // start session  session_destroy();  // Delete whole session // OR unset($_SESSION['username']); // delete any specific session only ?&gt;
+session_unset();    //Destrol all session variables
+&lt;?php session_destroy(); ?&gt;  
+ All of a sudden neither session_destroy() nor $_SESSION=[] were sufficient to log out. I found the next to work: &lt;?php setcookie(session_name(), session_id(), 1); // to expire the session $_SESSION = []; ?&gt;  

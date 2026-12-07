@@ -1,0 +1,2 @@
+__code-examples__python__webbrowser_python_could_not_locate_runnable_browser__?
+import webbrowser     urL='https://www.google.com' chrome_path=&quot;C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe&quot; webbrowser.register('chrome', None,webbrowser.BackgroundBrowser(chrome_path)) webbrowser.get('chrome').open_new_tab(urL)

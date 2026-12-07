@@ -1,0 +1,4 @@
+__code-examples__cpp__draw_rectangle_opencv_c%2B%2B__?
+// just some valid rectangle arguments int x = 0; int y = 0; int width = 10; int height = 20; // our rectangle... cv::Rect rect(x, y, width, height); // and its top left corner... cv::Point pt1(x, y); // and its bottom right corner. cv::Point pt2(x + width, y + height); // These two calls... cv::rectangle(img, pt1, pt2, cv::Scalar(0, 255, 0)); // essentially do the same thing cv::rectangle(img, rect, cv::Scalar(0, 255, 0)) 
+cv2.circle(img, center, radius, color[, thickness[, lineType[, shift]]])
+hstr1782@gmail.

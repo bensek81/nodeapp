@@ -1,0 +1,7 @@
+__code-examples__php__new_line_in_php__?
+&lt;?php echo &quot;If you view the page source \r\n you will find a newline in this string.&quot;; echo &quot;&lt;br&gt;&quot;; echo nl2br(&quot;You will find the \n newlines in this string \r\n on the browser window.&quot;); ?&gt;   // 2 Way   &lt;?php echo $clientid, ' ', $lastname, PHP_EOL;?&gt;
+&lt;?php echo &quot;Hello world this is example \r\n in php.&quot;; echo &quot;&lt;br&gt;&quot;; echo nl2br(&quot;You will find the \n newlines in this string \r\n on the browser window.&quot;); ?&gt;
+&quot;\r\n&quot;
+&lt;?php  echo nl2br(&quot;If you want that '\n' works. \n Then use nl2br() function!&quot;);  echo &quot;&lt;br&gt; can also be used.&quot;;  echo &quot;nl2br() is in-built function whereas &lt;br&gt; is html tag&quot;; ?&gt;
+echo &quot;&lt;br&gt;&quot;;
+echo &quot;\n&quot;;

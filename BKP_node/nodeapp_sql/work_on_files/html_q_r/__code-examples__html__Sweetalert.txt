@@ -1,0 +1,11 @@
+__code-examples__html__Sweetalert__?
+&lt;script src=&quot;https://unpkg.com/sweetalert/dist/sweetalert.min.js&quot;&gt;&lt;/script&gt; &lt;script&gt;swal(&quot;My title&quot;, &quot;My description&quot;, &quot;success&quot;);&lt;/script&gt;
+swal({&nbsp;&nbsp;title:&nbsp;&quot;Good&nbsp;job!&quot;,&nbsp;&nbsp;text:&nbsp;&quot;You&nbsp;clicked&nbsp;the&nbsp;button!&quot;,&nbsp;&nbsp;icon:&nbsp;&quot;success&quot;,&nbsp;&nbsp;button:&nbsp;&quot;Aww&nbsp;yiss!&quot;,});
+Swal.fire({  title: '&lt;strong&gt;HTML &lt;u&gt;example&lt;/u&gt;&lt;/strong&gt;',  icon: 'info',  html:    'You can use &lt;b&gt;bold text&lt;/b&gt;, ' +    '&lt;a href=&quot;//sweetalert2.github.io&quot;&gt;links&lt;/a&gt; ' +    'and other HTML tags',  showCloseButton: true,  showCancelButton: true,  focusConfirm: false,  confirmButtonText:    '&lt;i class=&quot;fa fa-thumbs-up&quot;&gt;&lt;/i&gt; Great!',  confirmButtonAriaLabel: 'Thumbs up, great!',  cancelButtonText:    '&lt;i class=&quot;fa fa-thumbs-down&quot;&gt;&lt;/i&gt;',  cancelButtonAriaLabel: 'Thumbs down'})
+&lt;script src=&quot;//cdn.jsdelivr.net/npm/sweetalert2@11&quot;&gt;&lt;/script&gt;
+swal(&quot;Error!&quot;,&nbsp;&quot;You&nbsp;clicked&nbsp;the&nbsp;button!&quot;,&nbsp;&quot;error&quot;);
+swal({&nbsp;&nbsp;icon:&nbsp;&quot;success&quot;,});
+swal(&quot;Good&nbsp;job!&quot;,&nbsp;&quot;You&nbsp;clicked&nbsp;the&nbsp;button!&quot;,&nbsp;&quot;error&quot;);
+swal(&quot;Hello&nbsp;world!&quot;);
+Swal.fire({  title: 'Do you want to save the changes?',  showDenyButton: true,  showCancelButton: true,  confirmButtonText: `Save`,  denyButtonText: `Don't save`,}).then((result) =&gt; {  /* Read more about isConfirmed, isDenied below */  if (result.isConfirmed) {    Swal.fire('Saved!', '', 'success')  } else if (result.isDenied) {    Swal.fire('Changes are not saved', '', 'info')  }})
+&lt;script src=&quot;//cdn.jsdelivr.net/npm/sweetalert2@10&quot;&gt;&lt;/script&gt;

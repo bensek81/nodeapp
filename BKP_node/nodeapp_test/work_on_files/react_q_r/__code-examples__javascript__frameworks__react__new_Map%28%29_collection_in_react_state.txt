@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__new_Map%28%29_collection_in_react_state__?
+{this.state.data.map((person) => <TableRow key = {shortid.generate()} data = {person} />)}__code-examples__javascript__frameworks__react__new_Map%28%29_collection_in_react_state__?
+function MapComponent(){
+  const [myMap, setMyMap] = useState(new Map());
+  const updateMap = (k,v) => {
+    setMyMap(new Map(myMap.set(k,v)));
+  }
+  return(
+    <ul>
+      {[...myMap.keys()].map(k => (
+        <li key={k}>myMap.get(k)</li>
+      ))}
+    </ul>
+  );
+}

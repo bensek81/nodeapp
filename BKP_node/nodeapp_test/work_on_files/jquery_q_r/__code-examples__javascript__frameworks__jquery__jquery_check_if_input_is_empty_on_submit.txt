@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__jquery_check_if_input_is_empty_on_submit__?
+var empty = true;
+$('input[type="text"]').each(function() {
+   if ($(this).val() != "") {
+      empty = false;
+      return false;
+   }
+});

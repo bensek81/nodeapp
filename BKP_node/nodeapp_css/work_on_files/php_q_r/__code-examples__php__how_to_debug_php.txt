@@ -1,0 +1,4 @@
+__code-examples__php__how_to_debug_php__?
+phpinfo();
+ini_set('display_errors', 'On'); error_reporting(E_ALL);
+// ------ string ------- // use echo, exit for output $a = 123 echo ($a); exit;   // ------ array ------- $array = array( 	1 =&gt; 'apple',   	2 =&gt; 'banana', )  // Method 1 echo &quot;&lt;pre&gt;&quot;; print_r($array); echo &quot;&lt;/pre&gt;&quot;;  // Method 2  echo &quot;&lt;pre&gt;&quot;; var_dump($array); echo &quot;&lt;/pre&gt;&quot;;  // Method 3 (no need exit) beacause of dd is already exit dd($array)    // Method 4 (cakephp) pr ($array);   // ------ json ------- $json = {&quot;a&quot;:&quot;123&quot;}  pr (json_encode($json)); exit;  print_r (json_encode($json)); exit;

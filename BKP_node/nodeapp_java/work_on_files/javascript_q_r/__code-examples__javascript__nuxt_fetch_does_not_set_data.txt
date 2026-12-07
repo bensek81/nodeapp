@@ -1,0 +1,2 @@
+__code-examples__javascript__nuxt_fetch_does_not_set_data__?
+import { Vue, Component } from 'nuxt-property-decorator'    export default class App extends Vue {   something = ''        // The problem is the context    async fetch({ params }: Context) {     this.something = 'john doe'   } }  // This will work (without using the context) export default class App extends Vue {   something = ''      async fetch() {     this.something = 'john doe'   } } 

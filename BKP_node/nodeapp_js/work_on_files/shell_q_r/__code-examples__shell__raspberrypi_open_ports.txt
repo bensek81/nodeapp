@@ -1,0 +1,4 @@
+__code-examples__shell__raspberrypi_open_ports__?
+sudo ufw allow 9999 
+netstat -lptn
+netstat --tcp --listening --programs --numeric

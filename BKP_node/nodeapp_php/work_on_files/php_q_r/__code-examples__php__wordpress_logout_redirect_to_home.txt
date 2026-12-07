@@ -1,0 +1,2 @@
+__code-examples__php__wordpress_logout_redirect_to_home__?
+// On functions.php of your child theme or in a code snippet: add_action('wp_logout','auto_redirect_after_logout'); function auto_redirect_after_logout(){   wp_redirect( home_url() );   exit(); }

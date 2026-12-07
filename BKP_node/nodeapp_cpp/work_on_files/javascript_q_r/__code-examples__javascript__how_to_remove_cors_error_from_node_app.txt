@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_remove_cors_error_from_node_app__?
+app.use(function(req, res, next) {     res.setHeader('Access-Control-Allow-Origin', '*');     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');     res.setHeader('Access-Control-Allow-Headers', 'Content-Type');     res.setHeader('Access-Control-Allow-Credentials', true);     next(); }); 

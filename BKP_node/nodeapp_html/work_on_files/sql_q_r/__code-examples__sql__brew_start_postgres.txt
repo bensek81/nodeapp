@@ -1,0 +1,7 @@
+__code-examples__sql__brew_start_postgres__?
+brew install postgresql
+If you want to manually start and stop PostgreSQL (installed via Homebrew), the easiest way is:  brew services start postgresql  and  brew services stop postgresql  If you have a specific version, make sure to suffix the version. For example:  brew services start postgresql@10
+pg_ctl -D /usr/local/var/postgres start 
+brew services start postgresql 
+brew services stop postgresql 
+brew services start postgresql@10 

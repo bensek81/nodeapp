@@ -1,0 +1,3 @@
+__code-examples__php__insert_batch_in_laravel__?
+$data = [   ['name' =&gt; 'John', 'age' =&gt; 25],   ['name' =&gt; 'Maria', 'age' =&gt; 31],   ['name' =&gt; 'Julia', 'age' =&gt; 55], ]; DB::table('table_name')-&gt;insert($data);
+$data = array(     array('name'=&gt;'Coder 1', 'rep'=&gt;'4096'),     array('name'=&gt;'Coder 2', 'rep'=&gt;'2048'),     //... );  Coder::insert($data);

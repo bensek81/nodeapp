@@ -1,0 +1,7 @@
+__code-examples__shell__pygame_install__?
+python3 -m pip install pygame &lt;&lt;&lt;(mac)&gt;&gt;&gt; or python -m pip install pygame &lt;&lt;&lt;(windows)&gt;&gt;&gt; or sudo apt install python3-pygame &lt;&lt;&lt;(ubuntu)&gt;&gt;&gt;
+# on your terminal :  pip install pygame   # check if pygame run :  py -m pygame.examples.aliens  # if a window is open -&gt; pygame is correctly installed 
+pip install pygame
+try: pip install pygame else: pip3 install pygame else: python -m pip install pygame else: python3 -m pip install pygame else: py -m pip install pygame(this is my method) (this is only for windows)
+for windows users:  press windows+r type cmd  type py -m pip install pygame
+import pygame pygame.init()  win = pygame.display.set_mode((500,500)) pygame.display.set_caption(&quot;First Game&quot;)  x = 50 y = 50 width = 40 height = 60 vel = 5  run = True  while run:     pygame.time.delay(100) # This will delay the game the given amount of milliseconds. In our casee 0.1 seconds will be the delay      for event in pygame.event.get():  # This will loop through a list of any keyboard or mouse events.         if event.type == pygame.QUIT: # Checks if the red button in the corner of the window is clicked             run = False  # Ends the game loop  pygame.quit()  # If we exit the loop this will execute and close our game     

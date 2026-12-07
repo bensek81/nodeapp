@@ -1,0 +1,2 @@
+__code-examples__python__python_filter_None_dictionary__?
+d = dict(a = 1, b = None, c = 3)  filtered = dict(filter(lambda item: item[1] is not None, d.items()))  print(filtered) {'a': 1, 'c': 3}

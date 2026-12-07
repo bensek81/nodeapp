@@ -1,0 +1,7 @@
+__code-examples__php__php_random_number_generator__?
+you can use rand() function for that in php. Example: Generate random numbers between 1 to 50 &lt;?php   echo rand(1,50); ?&gt;
+// $min and $max are optional rand($min,$max);
+echo random_int(0,50);
+&lt;?php   echo rand(1,50); ?&gt;
+rand(0,10); or random_int(0,10)
+echo (rand()); echo(rand(10, 100));//random number with range 

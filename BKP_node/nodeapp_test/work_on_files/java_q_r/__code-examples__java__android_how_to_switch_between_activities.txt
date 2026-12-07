@@ -1,0 +1,2 @@
+__code-examples__java__android_how_to_switch_between_activities__?
+Intent intent = new Intent(getApplicationContext(), ActivityToBeOpened.class); startActivity(intent);

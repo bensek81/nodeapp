@@ -1,0 +1,41 @@
+__code-examples__javascript__frameworks__react__clear_textinput_react_native__?
+ "CLEAR TEXT FROM INPUT FIELD IN REACT NATIVE, WHEN CLICK SUBMIT BUTTON" 
+
+ const [textInput, setTextInput] = useState() //this state always holds the text
+ const submitHandler = () => { //runs on submit and sets the state to nothing.
+	setTextInput("") 
+ }
+ const changeHandler = (value) => { //grabs textinput value and puts it in state
+ 	setTextInput(value);
+ }
+ return(
+ 
+	<TextInput
+    onSubmitEditing={submitHandler} //when click on "done" button on keyboard
+    onChangeText={changeHandler} //when text is changed, add it to the state.
+    value={textInput} //text inside is always the same as in our state.
+
+	/>
+ )
+    
+    __code-examples__javascript__frameworks__react__clear_textinput_react_native__?
+const [text, setText] = useState('');
+ const anotherFunc = (val) =>{
+        setText('');
+    }
+
+
+    return (
+        <View>
+            <TextInput 
+            value ={text}
+            onChangeText ={changeHander}
+            placeholder = 'Add '
+           />
+            <Button 
+            title = "Add Something "
+            onPress = {()=>  {submitHandler(text) , anotherFunc(text)}}
+            />
+
+        </View>
+    )

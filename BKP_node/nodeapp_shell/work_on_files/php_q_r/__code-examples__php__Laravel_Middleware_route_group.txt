@@ -1,0 +1,2 @@
+__code-examples__php__Laravel_Middleware_route_group__?
+Route::middleware(['first', 'second'])-&gt;group(function () {     Route::get('/', function () {         // Uses first &amp; second middleware...     });      Route::get('/user/profile', function () {         // Uses first &amp; second middleware...     }); });

@@ -1,0 +1,4 @@
+__code-examples__php__last_day_of_previous_month_in_php__?
+$lastDay = date('t',strtotime('last month'));  print_r($lastDay);
+$lastDateOfNextMonth =strtotime('last day of next month') ;  $lastDay = date('d/m/Y', $lastDateOfNextMonth);     print_r($lastDay);
+$tgl = '25 january 2012';  $prevmonth = date(&quot;M Y&quot;,mktime(0,0,0,date(&quot;m&quot;, strtotime($tgl))-1,1,date(&quot;Y&quot;, strtotime($tgl)))); echo $prevmonth;

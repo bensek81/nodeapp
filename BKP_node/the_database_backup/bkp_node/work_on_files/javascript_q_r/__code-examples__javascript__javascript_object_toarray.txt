@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_object_toarray__?
+var obj = {&quot;1&quot;:5,&quot;2&quot;:7,&quot;3&quot;:0,&quot;4&quot;:0,&quot;5&quot;:0,&quot;6&quot;:0,&quot;7&quot;:0,&quot;8&quot;:0,&quot;9&quot;:0,&quot;10&quot;:0,&quot;11&quot;:0,&quot;12&quot;:0} var result = Object.keys(obj).map(function(key) {   return [Number(key), obj[key]]; });  console.log(result);
+//ES6 Object to Array  const numbers = {   one: 1,   two: 2, };  console.log(Object.values(numbers)); // [ 1, 2 ]  console.log(Object.entries(numbers)); // [ ['one', 1], ['two', 2] ]
+//Supposing fooObj to be an object  fooArray = Object.entries(fooObj);  fooArray.forEach(([key, value]) =&gt; {   console.log(key); // 'one'   console.log(value); // 1 }) 
+var object = {'Apple':1,'Banana':8,'Pineapple':null}; //convert object keys to array var k = Object.keys(object); //convert object values to array var v = Object.values(object);
+const numbers = {   one: 1, };  const objectArray = Object.entries(numbers);  objectArray.forEach(([key, value]) =&gt; {   console.log(key); // 'one'   console.log(value); // 1 }); 

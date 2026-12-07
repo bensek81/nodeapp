@@ -1,0 +1,5 @@
+__code-examples__javascript__remove_commas_from_string_javascript__?
+var stringWithCommas = 'a,b,c,d'; var stringWithoutCommas = stringWithCommas.replace(/,/g, ''); console.log(stringWithoutCommas);
+var purpose = &quot;I, Just, want, a, quick, answer!&quot;;  // Removing the first occurrence of a comma var result = purpose.replace(&quot;,&quot;, &quot;&quot;);  // Removing all the commas var result = purpose.replace(/,/g, &quot;&quot;);
+parseFloat('$148,326.00'.replace(/\$|,/g, ''))
+/[,\s]+|[,\s]+/g  var str= &quot;your string here&quot;; //this will be new string after replace str = str.replace(/[,\s]+|[,\s]+/g, 'your string here'); 

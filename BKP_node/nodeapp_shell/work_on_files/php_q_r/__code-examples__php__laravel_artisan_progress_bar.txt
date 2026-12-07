@@ -1,0 +1,2 @@
+__code-examples__php__laravel_artisan_progress_bar__?
+public function handle() {     $this-&gt;output-&gt;progressStart(10);      for ($i = 0; $i &lt; 10; $i++) {         sleep(1);          $this-&gt;output-&gt;progressAdvance();     }      $this-&gt;output-&gt;progressFinish(); }

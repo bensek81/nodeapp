@@ -1,0 +1,5 @@
+__code-examples__javascript__get_day_js__?
+switch (new Date().getDay()) {   case 0:     day = &quot;Sunday&quot;;     break;   case 1:     day = &quot;Monday&quot;;     break;   case 2:     day = &quot;Tuesday&quot;;     break;   case 3:     day = &quot;Wednesday&quot;;     break;   case 4:     day = &quot;Thursday&quot;;     break;   case 5:     day = &quot;Friday&quot;;     break;   case 6:     day = &quot;Saturday&quot;; } 
+var d = new Date(); var n = d.toLocaleString(&quot;en-US&quot;, { &quot;weekday&quot;: &quot;long&quot; }); // Monday n += &quot;\n&quot; + d.toLocaleString(&quot;en-US&quot;, { &quot;weekday&quot;: &quot;short&quot; }); // Mon n += &quot;\n&quot; + d.toLocaleString(&quot;en-US&quot;, { &quot;weekday&quot;: &quot;narrow&quot; }); // M
+var d = new Date(); var n = d.getDay();
+Date.getDay() // Javascript date getDay() method returns the day of the week for the specified // date according to local time. The value returned by getDay() is an integer  // corresponding to the day of the week: 0 for Sunday, 1 for Monday, 2 for Tuesday, and so on.

@@ -1,0 +1,3 @@
+__code-examples__php__upload_max_filesize_in_wordpress__?
+Open the php.ini file  Locate the following line: upload_max_filesize = 100M    Replace 100M with a higher value in megabytes. (256 MB for example) This file allows you to configure other settings as well:  memory_limit 256M &ndash; Sets the max amount of memory a script can use. post_max_size 32M &ndash; Sets the max size for the total of the POST body data. max_execution_time 600 &ndash; Max time, in seconds, that a script is allowed to run. max_input_time 900 &ndash; Max time, in seconds, that a script is allowed to parse input data.  Save the file and exit.    /* I hope it will help you. Namaste Stay Home Stay Safe */
+@ini_set('upload_max_size' , '128M' );

@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_over_load_oprator_to_print_variable_of_clas__?
+ostream&amp; operator&lt;&lt; (ostream&amp; out, graph g) {         for (int i = 0; i &lt; g.size; ++i) {             for (int j = 0; j &lt; g.size; ++j)                  out &lt;&lt; (g.grph[i][j] ? &quot;true&quot; : &quot;false&quot;) &lt;&lt; &quot;\t&quot;;             out &lt;&lt; endl;         }         return out;     }

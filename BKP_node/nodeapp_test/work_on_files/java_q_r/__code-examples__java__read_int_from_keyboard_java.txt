@@ -1,0 +1,2 @@
+__code-examples__java__read_int_from_keyboard_java__?
+  import java.util.Scanner;  public class Main{     public static void main(String args[]){      Scanner scan= new Scanner(System.in);      //For string      String text= scan.nextLine();      System.out.println(text);      //for int      int num= scan.nextInt();      System.out.println(num);     }   /*Is better to create another instance of Scanner if you have to use both nextline    	and nextInt because they can conflict each other   */    }

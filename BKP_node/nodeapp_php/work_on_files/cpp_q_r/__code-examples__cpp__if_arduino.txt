@@ -1,0 +1,7 @@
+__code-examples__cpp__if_arduino__?
+if (condition1) {   // Tue Task 1 } else if (condition2) {   // Tue Task 2 } else {   // Tue Task 3 }
+if (x &gt; 120) {   digitalWrite(LEDpin, HIGH); }  if (x &gt; 120) {   digitalWrite(LEDpin, HIGH); }  if (x &gt; 120) {   digitalWrite(LEDpin, HIGH); }  if (x &gt; 120) {   digitalWrite(LEDpin1, HIGH);   digitalWrite(LEDpin2, HIGH); } // Alle Anweisungen sind korrekt
+The #if condition is evaluated only at compile time. The &quot;if&quot; is evaluated at run time.
+if (condition) {   //statement(s) }
+pinMode(LED_BUILTIN, OUTPUT);
+if   

@@ -1,0 +1,2 @@
+__code-examples__python__django_model_specify_table_name__?
+class TempUser(models.Model):     first_name = models.CharField(max_length=100)     // ....     class Meta:         db_table = &quot;tbl_temp_users&quot;

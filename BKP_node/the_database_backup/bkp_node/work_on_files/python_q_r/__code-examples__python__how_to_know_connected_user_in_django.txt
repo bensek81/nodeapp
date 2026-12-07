@@ -1,0 +1,2 @@
+__code-examples__python__how_to_know_connected_user_in_django__?
+#First make sure you have SessionMiddleware and AuthenticationMiddleware middlewares added to your MIDDLEWARE_CLASSES setting.  #The current user is in request object, you can get it by:  def sample_view(request):     current_user = request.user     print current_user.id 

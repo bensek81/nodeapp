@@ -1,0 +1,6 @@
+__code-examples__python__Import_numpy__?
+import numpy as np
+&gt;&gt;&gt; import numpy as np &gt;&gt;&gt; a = np.array([0, 1, 2, 3]) &gt;&gt;&gt; a array([0, 1, 2, 3]) 
+import numpy  #or import numpy as np
+x = 3 print(type(x)) # Prints &quot;&lt;class 'int'&gt;&quot; print(x)       # Prints &quot;3&quot; print(x + 1)   # Addition; prints &quot;4&quot; print(x - 1)   # Subtraction; prints &quot;2&quot; print(x * 2)   # Multiplication; prints &quot;6&quot; print(x ** 2)  # Exponentiation; prints &quot;9&quot; x += 1 print(x)  # Prints &quot;4&quot; x *= 2 print(x)  # Prints &quot;8&quot; y = 2.5 print(type(y)) # Prints &quot;&lt;class 'float'&gt;&quot; print(y, y + 1, y * 2, y ** 2) # Prints &quot;2.5 3.5 5.0 6.25&quot; 
+t = True f = False print(type(t)) # Prints &quot;&lt;class 'bool'&gt;&quot; print(t and f) # Logical AND; prints &quot;False&quot; print(t or f)  # Logical OR; prints &quot;True&quot; print(not t)   # Logical NOT; prints &quot;False&quot; print(t != f)  # Logical XOR; prints &quot;True&quot; 

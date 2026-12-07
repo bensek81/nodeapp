@@ -1,0 +1,4 @@
+__code-examples__sql__zsh%3A_command_not_found%3A_mysq__?
+echo 'export PATH=${PATH}:/usr/local/mysql/bin/' &gt;.zshrc source ~/.zshrc 
+vi ~/.zshrc                                 // open the zsh config and edite export PATH=${PATH}:/usr/local/mysql/bin/   // to add these words source ~/.zshrc                            // make it work
+/usr/local/mysql/bin

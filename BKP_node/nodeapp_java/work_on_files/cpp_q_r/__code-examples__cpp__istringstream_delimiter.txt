@@ -1,0 +1,2 @@
+__code-examples__cpp__istringstream_delimiter__?
+// istringstream constructors. #include &lt;iostream&gt;     // std::cout #include &lt;sstream&gt;      // std::istringstream #include &lt;string&gt;       // std::string  int main () {    std::string stringvalues = &quot;125 320 512 750 333&quot;;   std::istringstream iss (stringvalues);    for (int n=0; n&lt;5; n++)   {     int val;     iss &gt;&gt; val;     std::cout &lt;&lt; val*2 &lt;&lt; '\n';   }    return 0; }

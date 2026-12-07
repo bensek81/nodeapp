@@ -1,0 +1,3 @@
+__code-examples__php__wp_get_post_content_by_id__?
+$post_id = 5// example post id $post_content = get_post($post_id); $content = $post_content-&gt;post_content; echo apply_filters('the_content',$content);
+$my_postid = 12;//This is page id or post id $content_post = get_post($my_postid); $content = $content_post-&gt;post_content; $content = apply_filters('the_content', $content); $content = str_replace(']]&gt;', ']]&amp;gt;', $content); echo $content;

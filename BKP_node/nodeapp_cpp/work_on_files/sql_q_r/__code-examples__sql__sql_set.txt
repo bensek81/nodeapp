@@ -1,0 +1,5 @@
+__code-examples__sql__sql_set__?
+--update query example  UPDATE table_name  SET column1 = value1, column2 = value2, ...  WHERE condition; 
+UPDATE table SET nom_colonne_1 = 'nouvelle valeur' WHERE condition
+SQL&gt; UPDATE CUSTOMERS SET ADDRESS = 'Pune' WHERE ID = 6;
+Used alongside UPDATE to update existing data in a table. Example: Updates the value and quantity values for an order with an id of 642 in the orders table. UPDATE orders SET value = 19.49, quantity = 2 WHERE id = 642;

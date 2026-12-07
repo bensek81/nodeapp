@@ -1,0 +1,3 @@
+__code-examples__php__how_to_get_the_index_in_foreach_loop_in_laravel__?
+@foreach ($items as  $item) {{ $loop-&gt;index }} @endforeach
+@foreach ($teams as $key =&gt; $team) {{ str_ordinal($key + 1) }} @endforeach 

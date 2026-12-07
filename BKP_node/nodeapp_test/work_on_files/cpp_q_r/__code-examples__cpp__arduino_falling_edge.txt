@@ -1,0 +1,2 @@
+__code-examples__cpp__arduino_falling_edge__?
+int button = 2; int flag; int readbutton; void setup(){} void loop(){   readbutton = digitalRead(button);   if(readbutton&gt;flag){   //your code here   flag=readbutton; } if(readbutton==0){ flag=0; }

@@ -1,0 +1,2 @@
+__code-examples__php__eloquent_get_only_some_columns__?
+Table::select('name','surname')-&gt;where('id', 1)-&gt;get();

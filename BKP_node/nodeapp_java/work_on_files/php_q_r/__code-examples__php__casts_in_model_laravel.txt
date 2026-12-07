@@ -1,0 +1,2 @@
+__code-examples__php__casts_in_model_laravel__?
+Once the cast is defined, you may access   the options attribute and    it will automatically be deserialized    from JSON into a PHP array. When you set    the value of the options attribute, the given    array will automatically be serialized back into    JSON for storage:   use App\Models\User;  $user = User::find(1);  $options = $user-&gt;options;  $options['key'] = 'value';  $user-&gt;options = $options;  $user-&gt;save();

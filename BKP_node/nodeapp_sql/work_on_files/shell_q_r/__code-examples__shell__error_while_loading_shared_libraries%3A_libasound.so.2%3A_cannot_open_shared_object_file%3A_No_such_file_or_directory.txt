@@ -1,0 +1,4 @@
+__code-examples__shell__error_while_loading_shared_libraries%3A_libasound.so.2%3A_cannot_open_shared_object_file%3A_No_such_file_or_directory__?
+sudo apt-get update sudo apt-get install libglib2.0-0
+sudo apt-get install libasound2 
+cd /etc/apt/ sudo gedit sources.list  #add following lines to end of the file and save it  #Bionic support  deb http://ca.archive.ubuntu.com/ubuntu/ bionic main restricted deb http://ca.archive.ubuntu.com/ubuntu/ bionic universe deb http://ca.archive.ubuntu.com/ubuntu/ bionic multiverse  run: sudo apt update sudo apt install libssl1.0.0

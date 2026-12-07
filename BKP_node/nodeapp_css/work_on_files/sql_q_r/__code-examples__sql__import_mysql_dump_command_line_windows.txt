@@ -1,0 +1,5 @@
+__code-examples__sql__import_mysql_dump_command_line_windows__?
+mysql -u username -p database_name &lt; file.sql
+mysql -u username -p database_name &lt; file.sql 
+mysql&gt; use db_name; mysql&gt; source backup-file.sql; 
+C:\wamp\bin\mysql\mysql5.0.51b\bin&gt;mysql -u root -p YourDatabaseName &lt; YourFileName.sql

@@ -1,0 +1,5 @@
+__code-examples__python__df.drop_index__?
+df.drop(a_dataframe.columns[0], axis=1, inplace=True)
+&gt;&gt;&gt; df.reset_index(drop=True)     class  max_speed 0    bird      389.0 1    bird       24.0 2  mammal       80.5 3  mammal        NaN 
+df = df.reset_index(drop=True)
+df.reset_index(drop=True, inplace=True)

@@ -1,0 +1,7 @@
+__code-examples__css__scroll_css__?
+body::-webkit-scrollbar {   width: 12px;               /* width of the entire scrollbar */ } body::-webkit-scrollbar-track {   background: orange;        /* color of the tracking area */ } body::-webkit-scrollbar-thumb {   background-color: blue;    /* color of the scroll thumb */   border-radius: 20px;       /* roundness of the scroll thumb */   border: 3px solid orange;  /* creates padding around scroll thumb */ }
+html {   scroll-behavior: smooth; }  /* No support in IE, or Safari You can use this JS polyfill for those */ http://iamdustan.com/smoothscroll/ 
+::-webkit-scrollbar {     width: 12px; }   ::-webkit-scrollbar-track {     -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);      border-radius: 10px; }   ::-webkit-scrollbar-thumb {     border-radius: 10px;     -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5);  }
+div.ex1 {   overflow: scroll; }  div.ex2 {   overflow: hidden; }  div.ex3 {   overflow: auto; }  div.ex4 {   overflow: visible; }
+&lt;div style=&quot;overflow: scroll;&quot;&gt; 	&lt;?php echo $this-&gt;element('menu/left_sidebar'); ?&gt; &lt;/div&gt;  // overflow: scroll;
+/* To solve overflow issue in IE, always use properties separately, do not use short hand */  div {   overflow-x: hidden;   overflow-y: auto; }

@@ -1,0 +1,23 @@
+__code-examples__javascript__frameworks__jquery__click_outside_box_jquery__?
+$(document).click(function(){
+ $("#try").hide(); 
+});
+
+$("#try").click(function(e){
+  e.stopPropagation(); 
+});__code-examples__javascript__frameworks__jquery__click_outside_box_jquery__?
+<script>
+$(document).mouseup(function(e){
+    var container = $("#elementID");
+
+    // If the target of the click isn't the container
+    if(!container.is(e.target) && container.has(e.target).length === 0){
+        container.hide();
+    }
+});
+</script>__code-examples__javascript__frameworks__jquery__click_outside_box_jquery__?
+<body>
+  <p id="try">Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.
+
+</p>
+</body>

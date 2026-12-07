@@ -1,0 +1,3 @@
+__code-examples__java__processing_load_font_from_file__?
+PFont font = createFont(&quot;PressStart2P.ttf&quot;, 32); textFont(font);
+PFont font = loadFont(&quot;LetterGothicStd-32.vlw&quot;); textFont(font, 32);

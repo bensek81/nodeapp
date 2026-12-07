@@ -1,0 +1,2 @@
+__code-examples__python__DtypeWarning%3A_Columns_%2847%29_have_mixed_types.Specify_dtype_option_on_import_or_set_low_memory%3DFalse__?
+dashboard_df = pd.read_csv(p_file, sep=',', error_bad_lines=False, index_col=False, dtype='unicode')

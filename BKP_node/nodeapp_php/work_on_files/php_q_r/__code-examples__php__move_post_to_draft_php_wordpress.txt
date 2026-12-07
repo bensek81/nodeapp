@@ -1,0 +1,2 @@
+__code-examples__php__move_post_to_draft_php_wordpress__?
+$post = array( 'ID' =&gt; $post_id, 'post_status' =&gt; $status ); wp_update_post($post);

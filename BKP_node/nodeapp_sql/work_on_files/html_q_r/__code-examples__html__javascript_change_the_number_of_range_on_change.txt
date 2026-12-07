@@ -1,0 +1,2 @@
+__code-examples__html__javascript_change_the_number_of_range_on_change__?
+&lt;span id=&quot;valBox&quot;&gt;&lt;/span&gt; &lt;input type=&quot;range&quot; min=&quot;5&quot; max=&quot;10&quot; step=&quot;1&quot; onchange=&quot;showVal(this.value)&quot;&gt; &lt;script&gt; const showVal = (newVal) =&gt; {     document.getElementById(&quot;valBox&quot;).innerHTML=newVal; }; &lt;/script&gt; 

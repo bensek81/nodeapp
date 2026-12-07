@@ -1,0 +1,2 @@
+__code-examples__css__how_to_serve_css_through_go__?
+http.Handle(&quot;/&quot;, http.FileServer(http.Dir(&quot;css/&quot;)))

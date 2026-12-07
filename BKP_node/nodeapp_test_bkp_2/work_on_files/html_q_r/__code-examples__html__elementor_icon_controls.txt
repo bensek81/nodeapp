@@ -1,0 +1,2 @@
+__code-examples__html__elementor_icon_controls__?
+$this-&gt;add_control( 			'icon', 			[ 				'label' =&gt; __( 'Icon', 'text-domain' ), 				'type' =&gt; \Elementor\Controls_Manager::ICONS, 				'default' =&gt; [ 					'value' =&gt; 'fas fa-star', 					'library' =&gt; 'solid', 				], 			] 		);

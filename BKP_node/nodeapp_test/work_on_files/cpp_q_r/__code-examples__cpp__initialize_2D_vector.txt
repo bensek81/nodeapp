@@ -1,0 +1,6 @@
+__code-examples__cpp__initialize_2D_vector__?
+auto M = 4;	// num of rows auto N = 3; // num of cols in each row auto default_value = 1; // default value of all int elements std::vector&lt;std::vector&lt;int&gt;&gt; matrix(M, std::vector&lt;int&gt;(N, default_value));
+vector&lt;vector&lt;int&gt; &gt; vec( n , vector&lt;int&gt; (m, 0));
+// Initializing 2D vector &quot;vect&quot; with  // values  vector&lt;vector&lt;int&gt; &gt; vect{ { 1, 2, 3 },                             { 4, 5, 6 },                             { 7, 8, 9 } }; 
+vector&lt;vector&lt;int&gt; &gt;    v2(8, vector&lt;int&gt;(5)); 
+std::vector&lt;vector&lt;int&gt;&gt; d; //std::vector&lt;int&gt; d; cout&lt;&lt;&quot;Enter the N number of ship and port:&quot;&lt;&lt;endl; cin&gt;&gt;in; cout&lt;&lt;&quot;\Enter preference etc..:\n&quot;; for(i=0; i&lt;in; i++){  cout&lt;&lt;&quot;ship&quot;&lt;&lt;i+1&lt;&lt;&quot;:&quot;&lt;&lt;' ';     for(j=0; j&lt;in; j++){     cin&gt;&gt;temp;     d.push_back(temp);// I don't know how to push_back here!!     } }

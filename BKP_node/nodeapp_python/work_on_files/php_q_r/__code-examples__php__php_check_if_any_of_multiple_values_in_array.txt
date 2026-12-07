@@ -1,0 +1,5 @@
+__code-examples__php__php_check_if_any_of_multiple_values_in_array__?
+function in_array_any($needles, $haystack) {    return !empty(array_intersect($needles, $haystack)); }  echo in_array_any( [3,9], [5,8,3,1,2] ); // true, since 3 is present echo in_array_any( [4,9], [5,8,3,1,2] ); // false, neither 4 nor 9 is present 
+// All values are equal if (count(array_unique($allvalues)) === 1 &amp;&amp; end($allvalues) === 'true') {  }  // Check the thing you don't want if (in_array('false', $allvalues, true)) {  }
+if(count(array_unique($array, SORT_REGULAR)) &lt; count($array)) {     // $array has duplicates } else {     // $array does not have duplicates }
+$uniqueKeys = array_unique($list[0])  foreach ($uniqueKeys as $uniqueKey) {   $v = array_keys($list[0], $uniqueKey);    if (count($v) &gt; 1)   {     foreach ($v as $key)     {       // Work with $list[0][$key]     }    } } 

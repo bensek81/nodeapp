@@ -1,0 +1,6 @@
+trysql.asp?filename=trysql_insert_into_select_where__?
+INSERT INTO Customers (CustomerName, City, Country)
+SELECT SupplierName, City, Country FROM Suppliers
+WHERE Country='Germany';
+
+        

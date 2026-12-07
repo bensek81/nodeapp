@@ -1,0 +1,7 @@
+__code-examples__cpp__change_int_to_string_c%2B%2B__?
+#include &lt;string&gt;   std::string s = std::to_string(42);
+#include &lt;iostream&gt; #include&lt;string&gt; using namespace std; int main() { int i = 11; float f = 12.3; string str = to_string(i); strinf fstr = to_string(f); }
+int x = 5; string str = to_string(x);
+string str_val = to_string(int_val);
+#include &lt;iostream&gt;   #include&lt;string&gt;   using namespace std;   int main()   {    int i=11;      string str= to_string(i);      cout&lt;&lt;&quot;string value of integer i is :&quot;&lt;&lt;str&lt;&lt;&quot;\n&quot;;    return 0; }  
+#include &lt;string&gt; string str = to_string(value);

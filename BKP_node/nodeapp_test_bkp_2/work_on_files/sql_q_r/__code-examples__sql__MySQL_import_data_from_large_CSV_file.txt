@@ -1,0 +1,2 @@
+__code-examples__sql__MySQL_import_data_from_large_CSV_file__?
+LOAD DATA INFILE 'data.csv' INTO TABLE tbl_name  FIELDS TERMINATED BY ','  ENCLOSED BY '&quot;'  LINES TERMINATED BY '\r\n'  IGNORE 1 LINES;

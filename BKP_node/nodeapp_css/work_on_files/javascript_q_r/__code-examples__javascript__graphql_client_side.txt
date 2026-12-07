@@ -1,0 +1,2 @@
+__code-examples__javascript__graphql_client_side__?
+fetch('/graphql', {  method: 'POST',  headers: {    'Content-Type': 'application/json',    'Accept': 'application/json',  },  body: JSON.stringify({query: &quot;{ hello }&quot;})})  .then(r =&gt; r.json())  .then(data =&gt; console.log('data returned:', data));

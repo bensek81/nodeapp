@@ -1,0 +1,2 @@
+__code-examples__shell__powershell_delete_files_older_than_15_days__?
+Get-ChildItem &quot;C:\temp&quot; -Recurse -File | Where CreationTime -lt  (Get-Date).AddDays(-15)  | Remove-Item -Force 

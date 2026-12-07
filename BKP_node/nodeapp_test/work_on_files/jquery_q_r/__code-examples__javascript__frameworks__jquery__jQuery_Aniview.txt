@@ -1,0 +1,20 @@
+__code-examples__javascript__frameworks__jquery__jQuery_Aniview__?
+<div class="aniview" data-av-animation="slideInRight"></div>__code-examples__javascript__frameworks__jquery__jQuery_Aniview__?
+$('.aniview').AniView();__code-examples__javascript__frameworks__jquery__jQuery_Aniview__?
+.fast {
+    -vendor-animation-duration: 1s;
+    -vendor-animation-delay: 0s;
+}
+.slow {
+    -vendor-animation-duration: 3s;
+    -vendor-animation-delay: 1s;
+}
+.reallyslow {
+    -vendor-animation-duration: 6s;
+    -vendor-animation-delay: 3s;
+}__code-examples__javascript__frameworks__jquery__jQuery_Aniview__?
+var options = {
+    animateThreshold: 100,
+    scrollPollInterval: 20
+}
+$('.aniview').AniView(options);

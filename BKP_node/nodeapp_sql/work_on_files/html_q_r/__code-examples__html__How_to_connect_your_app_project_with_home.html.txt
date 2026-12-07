@@ -1,0 +1,2 @@
+__code-examples__html__How_to_connect_your_app_project_with_home.html__?
+from flask import Flask, render_template  app = Flask(__name__)  @app.route(&quot;/&quot;) def home():     return render_template(&quot;home.html&quot;)      @app.route(&quot;/about) def about():     return render_template(&quot;about.html&quot;)      if __name__ == &quot;__main__&quot;:     app.run(debug=True)

@@ -1,0 +1,6 @@
+__code-examples__html__html_button_remove_border_on_click__?
+.btnName{ 	outline: none; }
+outline:none;
+.x-btn:focus, .button:focus, [type=&quot;submit&quot;]:focus {    outline: none; }
+&lt;button style=&quot;outline: none;&quot;&gt;&lt;/button&gt;
+&lt;style&gt; input[type=&quot;button&quot;] {     width:120px;     height:60px;     margin-left:35px;     display:block;     background-color:gray;     color:white;     border: none;     outline:none; } &lt;/style&gt;

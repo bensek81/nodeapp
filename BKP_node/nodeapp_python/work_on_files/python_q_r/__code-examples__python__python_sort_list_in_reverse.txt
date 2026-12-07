@@ -1,0 +1,4 @@
+__code-examples__python__python_sort_list_in_reverse__?
+#1 Changes list list.sort(reverse=True) #2 Returns sorted list sorted(list, reverse=True)
+languages = ['C++', 'Python', 'Scratch'] #Method1: languages.reverse() print(languages) #Method2: lang = languages[::-1] print(lang)
+sorted(list, key=..., reverse=...)

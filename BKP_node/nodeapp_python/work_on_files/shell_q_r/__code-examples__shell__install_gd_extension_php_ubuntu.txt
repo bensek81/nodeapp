@@ -1,0 +1,2 @@
+__code-examples__shell__install_gd_extension_php_ubuntu__?
+#install gd extension, 7.4 replace it with your version sudo apt-get install php7.4-gd #check if installed php -m | grep gd #restart your web server  sudo service apache2 restart or sudo service nginx restart

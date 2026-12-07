@@ -1,0 +1,4 @@
+__code-examples__java__java_get_screen_size__?
+Dimension screenSize = Toolkit.getDefaultToolkit().getScreenSize();  // the screen height screenSize.getHeight();  // the screen width screenSize.getWidth();
+int screenHeight = screenSize.height; int screenWidth = screenSize.width; 
+Dimension screenSize = Toolkit.getDefaultToolkit().getScreenSize();

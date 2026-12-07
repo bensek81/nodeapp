@@ -1,0 +1,5 @@
+__code-examples__shell__get_ip_of_running_docker_container__?
+docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id
+The --format option of inspect comes to the rescue.  Modern Docker client syntax is:  docker inspect -f '{{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id  Old Docker client syntax is:  docker inspect --format '{{ .NetworkSettings.IPAddress }}' container_name_or_id
+docker inspect some-rabbit you will get the ip address and port number from hear. http://172.17.0.2:15672/
+docker inspect -f '{{.Name}} - {{.NetworkSettings.IPAddress }}' $(docker ps -aq) 

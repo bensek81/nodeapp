@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_selected_value_in_multiselect_dropdown_using_jquery__?
+I hope this will help you:
+
+Demo
+
+$(document).ready(function() {
+$("select").multiselect({
+   selectedText: "# of # selected"
+});
+var hidValue = $("#hidSelectedOptions").val();
+alert(hidValue);
+var selectedOptions = hidValue.split(",");
+for(var i in selectedOptions) {
+    var optionVal = selectedOptions[i];
+    $("select").find("option[value="+optionVal+"]").prop("selected", "selected");
+}
+$("select").multiselect('reload');
+});
+EDIT
+
+refresh has been removed from latest jQuery-MultiSelect. Using reload will solve the question now.

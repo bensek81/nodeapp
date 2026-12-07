@@ -1,0 +1,4 @@
+__code-examples__shell__git_remove_all_tags_from_remote__?
+Delete a remote Git tag  $ git push --delete origin tagname
+git tag -d $(git tag -l) 
+git fetch git tag -l | xargs -n 1 git push --delete origin

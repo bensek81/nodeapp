@@ -1,0 +1,31 @@
+__code-examples__javascript__frameworks__react__how_to_upload_image_in_react_js__?
+/* Answer to: "react image upload" */
+
+/*
+  "react-images-upload" is a simple component for upload and
+  validate (client side) images with preview built with React.js.
+  This package use "react-flip-move [1]" for animate the file preview
+  images.
+  
+  Download it here:
+  https://www.npmjs.com/package/react-images-upload
+  
+  or if you need help or don't want to use packages,
+  you can watch this video:
+  https://www.youtube.com/watch?v=XeiOnkEI7XI
+
+  [1] Link to "react-flip-move", mentioned in the 
+  "react-images-upload" summary:
+  https://github.com/joshwcomeau/react-flip-move
+*/__code-examples__javascript__frameworks__react__how_to_upload_image_in_react_js__?
+import FileBase64 from "react-file-base64";
+// FileBase64 <- use as component
+
+<FileBase64 
+	type="file"
+    multiple={false} <- if want to upload multiple images set "true"
+    onDone={} <- take callback function
+/>
+
+// onDone return an object of: filename, fileType, base64 data
+// use the setState or function of useState to grap the base64 data

@@ -1,0 +1,4 @@
+__code-examples__php__check_table_exists_in_db_laravel__?
+if (!Schema::hasTable('table_name')) {     // Code to create table }
+if (Schema::hasTable('users')) {     // The &quot;users&quot; table exists... }  if (Schema::hasColumn('users', 'email')) {     // The &quot;users&quot; table exists and has an &quot;email&quot; column... }
+FOR LUMEN FOR migrate job  BOOTSTRAP/APP.PHP       if(\Illuminate\Support\Facades\Schema::hasTable(&quot;jobs&quot;)) Queue::push(new ProcessCenterJob());

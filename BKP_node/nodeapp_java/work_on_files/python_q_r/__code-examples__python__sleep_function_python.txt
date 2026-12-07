@@ -1,0 +1,5 @@
+__code-examples__python__sleep_function_python__?
+import time  print(&quot;Printed immediately.&quot;) time.sleep(2.4) print(&quot;Printed after 2.4 seconds.&quot;)
+import time  print(&quot;Print now&quot;) time.sleep(4.2) print(&quot;Printing after 4.2 seconds&quot;)
+#!/usr/bin/python3 import time  print (&quot;Start : %s&quot; % time.ctime()) time.sleep( 5 ) print (&quot;End : %s&quot; % time.ctime())  # Start : Mon Feb 15 12:08:42 2016 # End : Mon Feb 15 12:08:47 2016
+import time  start = time.time() print(&quot;sleeping...&quot;) time.sleep(0.5) print(&quot;woke up...&quot;) elapsed_time = time.time() - start  print(&quot;elapsed time:&quot;, elapsed_time * 1000, &quot;milliseconds&quot;)

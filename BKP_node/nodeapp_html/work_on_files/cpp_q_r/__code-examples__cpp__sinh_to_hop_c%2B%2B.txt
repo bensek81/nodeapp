@@ -1,0 +1,2 @@
+__code-examples__cpp__sinh_to_hop_c%2B%2B__?
+OK = false ; while(!OK) { 	in(); 	int t = k; 	while(a[t] == n + t - k) t--; 	if(t&gt;0) { 		a[t]++; 		for(int i = t+1; i&lt;= k ; i++) { 			a[i] = a[i-1] +1; 		} 	} else OK = true; }	

@@ -1,0 +1,7 @@
+__code-examples__shell__kill_port_in_mac_terminal__?
+sudo lsof -i :3000  kill -9 &lt;PID&gt;
+npx kill-port 8080
+sudo lsof -i :3000 
+sudo lsof -i :5955 
+kill -9 port
+kill $(lsof -ti:3000,3001,8080)

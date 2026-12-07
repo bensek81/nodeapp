@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_sql.gz__?
+pv mydump.sql.gz | gunzip | mysql -u root -p &lt;database name&gt; 

@@ -1,0 +1,6 @@
+__code-examples__java__java_enum__?
+public enum AlertLevel { 	Undefined(0), 	Ok(1), 	Warning(2), 	Alarm(3); }
+public class DaysOfTheWeek {      public enum Days {m, t, w, r, f, sat, s};   	    public static void main(String[] args) {           Days d = Days.t;            System.out.println(d);           //the output would be t         } }
+private enum VarState { 	INIT,  	TRUE,    	FALSE, 	UNSATISFIABLE  }
+enum Level {   LOW,   MEDIUM,   HIGH } 
+Enum in Java

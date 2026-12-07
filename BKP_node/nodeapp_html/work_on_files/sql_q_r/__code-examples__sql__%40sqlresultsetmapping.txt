@@ -1,0 +1,3 @@
+__code-examples__sql__%40sqlresultsetmapping__?
+@NamedNativeQuery(name = &quot;Schedules&quot;,   query = &quot;SELECT * FROM schedule_days WHERE employeeId = 8&quot;,   resultSetMapping = &quot;ScheduleResult&quot;)
+@SqlResultSetMapping(     name=&quot;ScheduleResult&quot;,     classes={       @ConstructorResult(         targetClass=com.baeldung.sqlresultsetmapping.ScheduledDay.class,         columns={           @ColumnResult(name=&quot;id&quot;, type=Long.class),           @ColumnResult(name=&quot;employeeId&quot;, type=Long.class),           @ColumnResult(name=&quot;dayOfWeek&quot;)})})

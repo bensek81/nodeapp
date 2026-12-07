@@ -1,0 +1,2 @@
+__code-examples__javascript__open_route_in_new_tab_vue_router__?
+let routeData = this.$router.resolve({name: 'routeName', query: {data: &quot;someData&quot;}}); window.open(routeData.href, '_blank');

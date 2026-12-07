@@ -1,0 +1,4 @@
+__code-examples__php__str_replace_php_variable__?
+&lt;?php //str_replace(&quot;Original Value&quot;, &quot;Value to be replaced&quot;, &quot;String&quot;); $result = str_replace(&quot;1&quot;, &quot;2&quot;, &quot;This is number 1&quot;); // Output: This is number 2 ?&gt;
+$var1 = 'hello.world'; $var2 = str_replace(&quot;.&quot;, &quot;-&quot;, $var1); echo $var2; // hello-world 
+$var1 = 'hello_john'; $var2 = str_replace(&quot;_&quot;, &quot;-&quot;, $var1); echo $var2; // hello-john

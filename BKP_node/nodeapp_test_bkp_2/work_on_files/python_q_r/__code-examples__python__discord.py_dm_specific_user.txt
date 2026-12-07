@@ -1,0 +1,2 @@
+__code-examples__python__discord.py_dm_specific_user__?
+    if message.content == &quot;dm&quot;:         await message.channel.send(&quot;Dming user&quot;)         dm = await message.author.create_dm()  # Creates a dm channel with the user         await dm.send(&quot;What you want to send&quot;)  # Sends the user the message

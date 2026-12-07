@@ -1,0 +1,7 @@
+__code-examples__css__css_background_full_width__?
+html {     height: 100% } body {     background-image:url(&quot;../images/myImage.jpg&quot;);     background-repeat: no-repeat;     background-size: 100% 100%; }
+html {    background: url(images/bg.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }
+html {     height: 100%; } body {     color: #999;     background: url('../images/background/main_bg.jpg') no-repeat center center fixed;     font-family: 'Roboto', sans-serif;     -webkit-background-size: cover;     -moz-background-size: cover;     -o-background-size: cover;     background-size: cover; }
+body {   background-position: center;   background-repeat: no-repeat;   background-size: contain; }
+&lt;head&gt; &lt;style&gt; #example1{   border: 2px solid black;   padding: 100px;   background: url(mountain.jpg);   background-repeat: no-repeat;   background-size: 100% 100%; } &lt;/style&gt; &lt;/head&gt; &lt;body&gt; &lt;div id=&quot;example1&quot;&gt; &lt;/div&gt; &lt;/body&gt;
+body {    background: url(img/bg-image.jpg) no-repeat center center fixed;    -webkit-background-size: cover;   -moz-background-size: cover;   -o-background-size: cover;   background-size: cover; }

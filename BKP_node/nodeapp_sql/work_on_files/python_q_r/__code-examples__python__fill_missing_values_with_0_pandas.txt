@@ -1,0 +1,7 @@
+__code-examples__python__fill_missing_values_with_0_pandas__?
+df.fillna(df.mean(), inplace=True)
+df['product']=df['product'].fillna(0) df['context']=df['context'].fillna(0) df
+sub2['income'].fillna((sub2['income'].mean()), inplace=True)
+df.fillna(0, inplace=True)
+df.replace(np.nan,0) 
+df.reindex(list(range(df.index.min(),df.index.max()+1)),fill_value=0)

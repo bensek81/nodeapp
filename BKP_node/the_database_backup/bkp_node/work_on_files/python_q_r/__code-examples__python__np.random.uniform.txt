@@ -1,0 +1,4 @@
+__code-examples__python__np.random.uniform__?
+numpy.random.uniform(low=0.0, high=1.0, size=None)
+#In contrast to randInt .random.uniform generates a floating number between two variables # imports random import random # randint generates a random integar between the first parameter and the second print(random.randint(1, 100))
+&gt;&gt;&gt; 2.5 * np.random.randn(2, 4) + 3 array([[-4.49401501,  4.00950034, -1.81814867,  7.29718677],  #random        [ 0.39924804,  4.68456316,  4.99394529,  4.84057254]]) #random 

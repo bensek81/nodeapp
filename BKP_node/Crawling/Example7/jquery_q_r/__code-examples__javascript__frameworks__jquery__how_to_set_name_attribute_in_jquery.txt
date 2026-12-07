@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__jquery__how_to_set_name_attribute_in_jquery__?
+$('#resetPrompt').click(function(){
+    $('#input1').attr('name', 'other_amount');
+});

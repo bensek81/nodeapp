@@ -1,0 +1,2 @@
+__code-examples__java__java_for_range_loop__?
+import java.util.stream.IntStream;   IntStream.range(0, 3).forEachOrdered(n -&gt; {     System.out.println(n); });

@@ -1,0 +1,7 @@
+__code-examples__css__css_flex_center__?
+display: flex; align-items: center; justify-content: center;
+/* Answer to: &quot;css flex vertical align&quot; */  .box {   display: flex;   align-items: center; /* Vertical */   justify-content: center; /* Horizontal */ }  .box div {   width: 100px;   height: 100px; }  /*   For more information go to:   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Aligning_Items_in_a_Flex_Container */
+.primary-nav {     display:-webkit-flex;     display:flex;     list-style-type:none;     padding:0;     justify-content:flex-end; }  .left {     margin-right:auto; }
+/* HORIZONTAL */ justify-content: center;  /* VERTICAL */ align-items: center;
+	display: flex;     width: 60%;     justify-content: center;     margin: 0 auto;
+align-items: flex-start | flex-end | center | baseline | stretch  .container {   display: flex;   align-items: flex-start; }

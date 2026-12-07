@@ -1,0 +1,2 @@
+__code-examples__javascript__%40editorjs%2Flist_window_not_defined__?
+import dynamic from 'next/dynamic'; const List = dynamic(() =&gt; import(&quot;@editorjs/list&quot;), { ssr: false });

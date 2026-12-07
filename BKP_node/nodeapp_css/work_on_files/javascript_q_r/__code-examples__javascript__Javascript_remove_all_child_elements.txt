@@ -1,0 +1,6 @@
+__code-examples__javascript__Javascript_remove_all_child_elements__?
+var myDiv = document.getElementById(&quot;myDivID&quot;);      myDiv.innerHTML = &quot;&quot;;//remove all child elements inside of myDiv
+// Get the &lt;ul&gt; element with id=&quot;myList&quot; let list = document.getElementById(&quot;myList&quot;);  // As long as &lt;ul&gt; has a child node, remove it while (list.hasChildNodes()) {     list.removeChild(list.firstChild); }
+function deleteChild() {          let e = document.querySelector(&quot;ul&quot;);                   //e.firstElementChild can be used.          let child = e.lastElementChild;           while (child) {              e.removeChild(child);              child = e.lastElementChild;          }      }      let btn = document.getElementById(      &quot;btn&quot;).onclick = function() {          deleteChild();      } 
+document.getElementById(&quot;myDivID&quot;).innerHTML = &quot;&quot;;
+document.getElementById(&quot;myId&quot;).innerHTML = '';

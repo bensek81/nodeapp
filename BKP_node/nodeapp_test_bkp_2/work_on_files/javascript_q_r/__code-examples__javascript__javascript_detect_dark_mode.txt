@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_detect_dark_mode__?
+const isDarkMode = window.matchMedia &amp;&amp; window.matchMedia('(prefers-color-scheme: dark)').matches;
+if (window.matchMedia &amp;&amp; window.matchMedia('(prefers-color-scheme: dark)').matches) {     // dark mode } 
+const isDarkMode = window.matchMedia &amp;&amp; window.matchMedia('(prefers-color-scheme: dark)').matches  console.log(isDarkMode) // Result: True or False 

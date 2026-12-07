@@ -1,0 +1,2 @@
+__code-examples__cpp__multiple_words_C%2B%2B_in_same__?
+#include &lt;iostream&gt; #include &lt;string&gt; using namespace std; int main() {     string name[6];     cout &lt;&lt; &quot;\nEnter your name : &quot;;     for(int i = 0; i &lt; 6; i++)     {         getline(cin, name[i]);     }     for(int i = 0; i &lt; 6; i++)     {         cout &lt;&lt; &quot;\nYou entered : &quot; &lt;&lt; name[i];     }     return 0; }

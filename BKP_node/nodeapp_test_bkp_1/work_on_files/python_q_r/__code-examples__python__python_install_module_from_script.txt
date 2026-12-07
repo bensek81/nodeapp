@@ -1,0 +1,2 @@
+__code-examples__python__python_install_module_from_script__?
+import subprocess import sys  def install(package):     subprocess.check_call([sys.executable, &quot;-m&quot;, &quot;pip&quot;, &quot;install&quot;, package])

@@ -1,0 +1,2 @@
+__code-examples__shell__vim_comment_out_mutiple_lines__?
+# To comment Press ESC hit V Move the cursor until desired lines to comment hit : '&lt;,'&gt;s/^/#/g  # To uncomment Do the same, but command is: '&lt;,'&gt;s/^#//g  # '&lt;,'&gt; indicates the range you've selected with VISUAL MODE.

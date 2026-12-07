@@ -1,0 +1,4 @@
+__code-examples__javascript__javascript_sort_on_objects_date__?
+array = [{   			id: 1, name: &quot;test1&quot;, date: &quot;2020-01-05&quot;, 			id: 2, name: &quot;test2&quot;, date: &quot;2020-01-02&quot; 		}]  array.sort(function (a, b) { 	var dateA = new Date(a.date), dateB = new Date(b.date) 	return dateA - dateB });  console.log(array) //array is now sorted by date
+const sortedActivities = activities.sort((a, b) =&gt; b.date - a.date) 
+array.sort(function(a,b){   // Turn your strings into dates, and then subtract them   // to get a value that is either negative, positive, or zero.   return new Date(b.date) - new Date(a.date); });

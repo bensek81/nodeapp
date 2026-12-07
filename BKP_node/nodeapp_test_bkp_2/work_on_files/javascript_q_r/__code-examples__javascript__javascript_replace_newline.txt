@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_replace_newline__?
+function nl2br(str){   return str.replace(/(?:\r\n|\r|\n)/g, '&lt;br&gt;');  }  var stringWithNewLines= `Well this is a  a very broken  sentance`;  var stringWithBrs=nl2br(stringWithNewLines);  // stringWithBrs= &quot;Well this is a&lt;br&gt;a very &lt;br&gt;broken&lt;br&gt;sentance&quot;

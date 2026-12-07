@@ -1,0 +1,3 @@
+__code-examples__javascript__datatables_responsive__?
+Javascript123$('#myTable').DataTable( {&nbsp;&nbsp;&nbsp;&nbsp;responsive: true} );
+You need to include responsive css and js  https://cdn.datatables.net/responsive/2.2.3/css/responsive.bootstrap.css https://cdn.datatables.net/responsive/2.2.3/js/dataTables.responsive.js  &lt;table class=&quot;table table-striped table-bordered dataTable display&quot; cellspacing=&quot;0&quot; width=&quot;100%&quot;&gt; &lt;/table&gt;  This is working for me. One thing always keep in mind that you have to include  jquery and datatable css and js.  $('.dataTable').dataTable({ 	.... 	&quot;responsive&quot;: true,     .... });

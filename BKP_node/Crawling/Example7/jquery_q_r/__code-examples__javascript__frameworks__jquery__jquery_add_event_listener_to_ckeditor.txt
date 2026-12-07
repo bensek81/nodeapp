@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__jquery_add_event_listener_to_ckeditor__?
+CKEDITOR.instances['emailBody'].on('blur', function(e) {
+    if (e.editor.checkDirty()) {
+        var emailValChanged=true; // The action that you would like to call onChange
+    }
+});

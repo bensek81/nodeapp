@@ -1,0 +1,2 @@
+__code-examples__cpp__check_if_a_string_is_palindrome_cpp__?
+// Check whether the string is a palindrome or not. #include &lt;bits/stdc++.h&gt;  using namespace std;  int main(){     string s;     cin &gt;&gt; s;          int l = 0;     int h = s.length()-1;      while(h &gt; l){         if(s[l++] != s[h--]){             cout &lt;&lt; &quot;Not a palindrome&quot; &lt;&lt; endl;             return 0;         }     }     cout &lt;&lt; &quot;Is a palindrome&quot; &lt;&lt; endl;     return 0;  }

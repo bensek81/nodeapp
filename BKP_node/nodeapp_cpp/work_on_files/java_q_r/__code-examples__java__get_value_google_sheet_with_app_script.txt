@@ -1,0 +1,2 @@
+__code-examples__java__get_value_google_sheet_with_app_script__?
+var value = SpreadsheetApp.getActiveSheet().getRange('B12').getValue(); 

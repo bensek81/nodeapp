@@ -1,0 +1,2 @@
+__code-examples__python__if_dir_not_exist_mkdir_python__?
+import os if not os.path.exists('my_folder'): &nbsp; &nbsp; os.makedirs('my_folder')

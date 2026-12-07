@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_check_if_a_string_contains_only_spaces_in_javascript__?
+let str = &quot;    &quot;; if (!str.replace(/\s/g, &quot;&quot;).length) {   console.log(&quot;string only contains whitespace (ie. spaces, tabs or line breaks)&quot;); }

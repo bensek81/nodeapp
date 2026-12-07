@@ -1,0 +1,2 @@
+__code-examples__python__python_querystring_parse__?
+from urllib.parse import urlparse, parse_qs URL='https://someurl.com/with/query_string?i=main&amp;mode=front&amp;sid=12ab&amp;enc=+Hello' parsed_url = urlparse(URL) parse_qs(parsed_url.query)

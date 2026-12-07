@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__get_height_webview_from_url_video_react_native__?
+<WebView
+    originWhitelist={['*']}
+    scrollEnabled={false}
+    onMessage={onMessage}
+    onNavigationStateChange={navigationChanged}
+injectedJavaScript="window.ReactNativeWebView.postMessage(Math.max(document.body.offsetHeight, document.body.scrollHeight));"
+source={{html: htmlCode}}
+ />

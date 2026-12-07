@@ -1,0 +1,6 @@
+__code-examples__python__change_column_order_dataframe_python__?
+# create a dataframe df = pd.DataFrame({'B':[1,2],'A':[0,0],'C':[1,1]}) # reorder columns as ['A','B','C'] df = df.reindex(columns = ['A','B','C'])
+df = df.reindex(columns=column_names)
+cols = df.columns.tolist() cols = cols[-1:] + cols[:-1] #bring last element to 1st position df = df.reindex(cols, axis=1)
+cols = df.columns.tolist() # Rearrange the list any way you want cols = cols[-1:] + cols[:-1] df = df[cols]
+You could also do something like this:  df = df[['mean', '0', '1', '2', '3']] You can get the list of columns with:  cols = list(df.columns.values) The output will produce:  ['0', '1', '2', '3', 'mean']

@@ -1,0 +1,2 @@
+__code-examples__javascript__react_props.children_proptype__?
+import PropTypes from 'prop-types'  ...  static propTypes = {     children: PropTypes.oneOfType([         PropTypes.arrayOf(PropTypes.node),         PropTypes.node     ]).isRequired } 

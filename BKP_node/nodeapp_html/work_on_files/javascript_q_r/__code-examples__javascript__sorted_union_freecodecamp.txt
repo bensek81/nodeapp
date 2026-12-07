@@ -1,0 +1,2 @@
+__code-examples__javascript__sorted_union_freecodecamp__?
+function uniteUnique(arr) {   let newArr = arr;      for ( let i = 0; i &lt; arguments.length; i++ ) {      arguments[i].forEach( function( value ) {        if ( arr.indexOf( value ) &lt; 0 ) {         newArr.push(value);       }            } );        }    return newArr;   }  uniteUnique([1, 2, 3], [5, 2, 1, 4], [2, 1], [6, 7, 8])

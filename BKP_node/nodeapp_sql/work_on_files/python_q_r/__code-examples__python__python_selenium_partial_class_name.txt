@@ -1,0 +1,2 @@
+__code-examples__python__python_selenium_partial_class_name__?
+# If you want to find element by partial class name you have to use css_selector  element = driver.find_element_by_css_selector(&quot;div[class^='dx-close-button']&quot;) element.click() # You don't need to specify the tag

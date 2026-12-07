@@ -1,0 +1,4 @@
+__code-examples__php__php_file_put_content__?
+$data[] = $_POST['data'];  $inp = file_get_contents('results.json'); $tempArray = json_decode($inp); array_push($tempArray, $data); $jsonData = json_encode($tempArray); file_put_contents('results.json', $jsonData);
+&lt;?php $data = [&quot;a@gmail2.com&quot; =&gt; [&quot;more&quot; =&gt; [&quot;yes&quot; =&gt; &quot;More&quot;]]];  $inp = file_get_contents('results.json'); $tempArray = json_decode($inp); array_push($tempArray, $data); $jsonData = json_encode($tempArray); file_put_contents('results.json', $jsonData);
+file_put_contents ($filename, $data, $flags = 0, $context = null): int

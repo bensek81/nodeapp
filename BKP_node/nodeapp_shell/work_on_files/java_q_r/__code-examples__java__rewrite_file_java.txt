@@ -1,0 +1,2 @@
+__code-examples__java__rewrite_file_java__?
+Writer fileWriter = new FileWriter(&quot;c:\\data\\output.txt&quot;, true);  //appends to file  Writer fileWriter = new FileWriter(&quot;c:\\data\\output.txt&quot;, false); //overwrites file 

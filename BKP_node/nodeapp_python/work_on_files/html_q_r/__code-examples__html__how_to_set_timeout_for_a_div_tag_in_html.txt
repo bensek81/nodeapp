@@ -1,0 +1,2 @@
+__code-examples__html__how_to_set_timeout_for_a_div_tag_in_html__?
+&lt;script&gt;   const timeout = document.getElementsByClassName('classname')   setTimeout(hideElement, 1000) //milliseconds until timeout//   function hideElement() {     timeout.style.display = 'none' &lt;/script&gt; &lt;div class=&quot;classname&quot;&gt;   &lt;span&gt; &amp;times; &lt;/span&gt;

@@ -1,0 +1,2 @@
+__code-examples__python__making_constructor_in_python__?
+class User:     def __init__(self, user_id, user_name):         self.user_id = user_id         self.user_name = user_name User1 = User(4383,&quot;Empire of programmers&quot;) print(User1.user_id) print(User1.user_name)

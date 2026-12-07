@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_select_only_a_certain_date_sql__?
+SELECT *  FROM sales  WHERE salesDate BETWEEN '11/11/2010 00:00:00.00' AND '11/11/2010 23:59:59.999'

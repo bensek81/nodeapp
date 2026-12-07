@@ -1,0 +1,7 @@
+__code-examples__php__include_php__?
+&lt;?php 	include 'archive.php'; ?&gt;
+// Include a file, if it can't be found: continue. &lt;?php include 'mainfile.php'; ?&gt;    // Alternatively: Require a file to be imported or quit if it can't be found &lt;?php  require 'requiredfile.php'; ?&gt;
+&lt;body&gt; &lt;?php      define('ROOT_PATH', dirname(__DIR__).'/');     include ROOT_PATH.'header.php';     include ROOT_PATH.'main.php';     include ROOT_PATH.'footer.php'; ?&gt; &lt;/body&gt;
+// Require a file to be imported or quit if it can't be found &lt;?php  require 'requiredfile.php'; ?&gt;
+// Require a file to be imported or quit if it can't be found &lt;?php  require 'somefile.php'; ?&gt;    // Alternatively: Include a file, if it can't be found: continue. &lt;?php include&nbsp;'vars.php'; ?&gt;
+include 'docName.php';

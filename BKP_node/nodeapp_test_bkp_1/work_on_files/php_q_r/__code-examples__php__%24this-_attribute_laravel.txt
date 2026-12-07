@@ -1,0 +1,2 @@
+__code-examples__php__%24this-_attribute_laravel__?
+To define a mutator, define a setFooAttribute method on your model where Foo   is the &quot;studly&quot; cased name of the column you wish to access. So, again, lets define a mutator for the first_name attribute. This mutator will be automatically called when we attempt to set the value of the first_name attribute on the model:  class User extends Model {     public function setFirstNameAttribute($value)     {         $this-&gt;attributes['first_name'] = strtolower($value);     } }

@@ -1,0 +1,3 @@
+__code-examples__html__sudo%3A_%2Fopt%2Flampp%2Flampp%3A_command_not_found__?
+if you are facing this issue than it means that lampp file which is  actually a shortcut has just got deleted located at /opt/lampp/lampp !  because of which the apache won't be getting started neither will be sql or ftp. so you just need to install a new apache instance and copy paste the lampp  from there to your prev lampp folder ! then it will work ! it took me the hole day to understand this bug !
+/opt/lampp/lampp start 

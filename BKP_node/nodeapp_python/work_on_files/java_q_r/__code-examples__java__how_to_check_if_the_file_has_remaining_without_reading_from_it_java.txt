@@ -1,0 +1,2 @@
+__code-examples__java__how_to_check_if_the_file_has_remaining_without_reading_from_it_java__?
+Scanner scanner = new Scanner(new File(&quot;filename&quot;)); while (scanner.hasNextLine()) {    String line = scanner.nextLine();    // process the line } 

@@ -1,0 +1,4 @@
+__code-examples__javascript__font_weight_react_native__?
+&lt;Text style={styles.bold}&gt;I'm bold!&lt;/Text&gt; &lt;Text style={styles.italic}&gt;I'm italic!&lt;/Text&gt; &lt;Text style={styles.underline}&gt;I'm underlined!&lt;/Text&gt;  const styles = StyleSheet.create({     bold: {fontWeight: 'bold'},     italic: {fontStyle: 'italic'},     underline: {textDecorationLine: 'underline'} }) 
+&lt;View     style={{ flexDirection: 'row' }} &gt;     &lt;Text style={{ flexShrink: 1 }}&gt;        Really really long text...    &lt;/Text&gt; &lt;/View&gt;
+  subWarningText: {     color: '#5460C8',     fontWeight: Platform.OS === 'android' ? 'normal' : '400',     fontSize: 14 / fontScale,     marginLeft: scaleWidth(24),     marginRight: scaleWidth(10),     marginBottom: scaleHeight(276),   },

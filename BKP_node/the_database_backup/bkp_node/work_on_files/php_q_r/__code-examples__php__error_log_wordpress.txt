@@ -1,0 +1,4 @@
+__code-examples__php__error_log_wordpress__?
+//You can enable WordPress logging adding this to wp-config.php file // Enable WP_DEBUG mode define( 'WP_DEBUG', true );  // Enable Debug logging to the /wp-content/debug.log file define( 'WP_DEBUG_LOG', true );
+error_log( print_r( 'Hello World!', true ) );
+error_log( 'Hello World!' );

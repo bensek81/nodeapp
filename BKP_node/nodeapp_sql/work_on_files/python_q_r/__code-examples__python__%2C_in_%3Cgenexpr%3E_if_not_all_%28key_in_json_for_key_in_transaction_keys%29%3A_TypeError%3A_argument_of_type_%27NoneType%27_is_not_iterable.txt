@@ -1,0 +1,2 @@
+__code-examples__python__%2C_in_%3Cgenexpr%3E_if_not_all_%28key_in_json_for_key_in_transaction_keys%29%3A_TypeError%3A_argument_of_type_%27NoneType%27_is_not_iterable__?
+try: js = json.loads(str(data)) except: js = None  print(&quot;TRACE: js=&quot;, js) if 'status' not in js or js['status'] != 'OK':

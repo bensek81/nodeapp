@@ -1,0 +1,3 @@
+__code-examples__sql__FIND_OUT_THE_NAME_HIGHEST_SALARY_SQL__?
+SELECT FIRST_NAME FROM EMPLOYEES WHERE SALARY = (SELECT MAX(SALARY) FROM EMPLOYEES);
+/*  Highest salary by Department/Location   */ SELECT e.ename, e.sal, e.deptno, d.loc FROM emp e JOIN dept d ON e.deptno = d.deptno WHERE e.sal in ( 	   	select max(sal)    	from emp    	group by deptno )

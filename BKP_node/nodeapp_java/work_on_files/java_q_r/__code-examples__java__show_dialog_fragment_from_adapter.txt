@@ -1,0 +1,2 @@
+__code-examples__java__show_dialog_fragment_from_adapter__?
+public class YourPagerAdapter extends PagerAdapter{     private Context context;     public YourPagerAdapter(Context c) {           this.context = c;    }     @Override       public void onClick(View v) {             FragmentActivity activity = (FragmentActivity)(context);             FragmentManager fm = activity.getSupportFragmentManager();             YourDialogFragment alertDialog = new YourDialogFragment();             alertDialog.show(fm, &quot;fragment_alert&quot;);       } } 

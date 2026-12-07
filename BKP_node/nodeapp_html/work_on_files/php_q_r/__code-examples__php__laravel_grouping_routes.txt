@@ -1,0 +1,4 @@
+__code-examples__php__laravel_grouping_routes__?
+Route::middleware(['first', 'second'])-&gt;group(function () {     Route::get('/', function () {         // Uses first &amp; second middleware...     });      Route::get('/user/profile', function () {         // Uses first &amp; second middleware...     }); });
+Route::group(['prefix' =&gt; 'admin'], function () {     Route::get('users', function ()    {         // Matches The &quot;/admin/users&quot; URL     }); });
+Route::prefix('admin')-&gt;group(function () {     Route::get('/users', function () {         // Matches The &quot;/admin/users&quot; URL     }); });

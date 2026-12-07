@@ -1,0 +1,2 @@
+__code-examples__javascript__youtube_skip__?
+const clear = (() =&gt; { const defined = v =&gt; v !== null &amp;&amp; v !== undefined; const timeout = setInterval(() =&gt; { const ad = [...document.querySelectorAll('.ad-showing')][0]; if (defined(ad)) { const video = document.querySelector('video'); if (defined(video)) { video.currentTime = video.duration; } } }, 500); return function() { clearTimeout(timeout); } })();

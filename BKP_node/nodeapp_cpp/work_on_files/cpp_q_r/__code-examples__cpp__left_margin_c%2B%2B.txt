@@ -1,0 +1,2 @@
+__code-examples__cpp__left_margin_c%2B%2B__?
+// modify adjustfield using manipulators #include &lt;iostream&gt;     // std::cout, std::internal, std::left, std::right  int main () {   int n = -77;   std::cout.width(6); std::cout &lt;&lt; std::internal &lt;&lt; n &lt;&lt; '\n';   std::cout.width(6); std::cout &lt;&lt; std::left &lt;&lt; n &lt;&lt; '\n';   std::cout.width(6); std::cout &lt;&lt; std::right &lt;&lt; n &lt;&lt; '\n';   return 0; }

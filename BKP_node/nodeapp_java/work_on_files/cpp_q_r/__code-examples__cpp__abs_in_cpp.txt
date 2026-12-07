@@ -1,0 +1,6 @@
+__code-examples__cpp__abs_in_cpp__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; using namespace std;  int main() { 	int x = -5; 	long y = -2371041;  	int a = abs(x); 	long b = abs(y);  	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; x &lt;&lt; &quot;) = |&quot; &lt;&lt; x &lt;&lt; &quot;| = &quot; &lt;&lt; a &lt;&lt; endl; 	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; y &lt;&lt; &quot;) = |&quot; &lt;&lt; y &lt;&lt; &quot;| = &quot; &lt;&lt; b &lt;&lt; endl; }  /* output abs(-5) = |-5| = 5 abs(-2371041) = |-2371041| = 2371041*/
+#include &lt;stdlib.h&gt;     /* abs */  int main () {   int n,m;   n=abs(23); // n=23   m=abs(-11); // m=11   return 0; }
+[Mathematics] |x| = abs(x) [C++ Programming]
+int a =4; int b =5;  int ans = abs(a-b); //ALWAYS RETURN POSITIVE NUMBER.
+#include &lt;cmath&gt; abs(number); Ex: abs(-10) = |-10| = 10

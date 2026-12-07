@@ -1,0 +1,4 @@
+__code-examples__css__text_gradient_css3__?
+h1 {   font-size: 72px;   background: -webkit-linear-gradient(#eee, #333);   -webkit-background-clip: text;   -webkit-text-fill-color: transparent; }
+h1 {   font-size: 72px;   background-image: linear-gradient(     110deg,     #463f64,     #463f64,     #e2285c   );   -webkit-background-clip: text;   -webkit-text-fill-color: transparent; }
+selector h2 {     background-image: linear-gradient(to right,#463f64,#463f64, #e2285c, #e2285c);     -webkit-background-clip: text;     display: inline-block;     padding: 14px;     -webkit-text-fill-color: #00000000;     font-family: 'Stay Out Regular'; }   

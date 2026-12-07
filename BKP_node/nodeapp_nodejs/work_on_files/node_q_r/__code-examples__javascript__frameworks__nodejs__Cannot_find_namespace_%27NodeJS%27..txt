@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__nodejs__Cannot_find_namespace_%27NodeJS%27.__?
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../out-tsc/app",
+    "module": "es6",
+    "baseUrl": "",
+    "types": ["node"] --> ADD THIS
+  },
+  "exclude": [
+    "test.ts",
+    "**/*.spec.ts"
+  ]
+} in tsconfig file which should be:
+"module": "commonjs"

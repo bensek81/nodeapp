@@ -1,0 +1,3 @@
+__code-examples__html__Column_count_of_mysql.proc_is_wrong._Expected_21%2C_found_20._Created_with_MariaDB_100108%2C_now_running_100419._Please_use_mysql_upgrade_to_fix_this_error_xampp__?
+mysql_upgrade -u root -p service mysqld restart
+These are the steps you need to follow(linux/xampp) 1) go to terminal and type /opt/lampp/bin/mysql -u root -p 2) after that enter the mysql user password if it worked well  then type exit (if it doesn't have password hit enter without typing anything) 3)after that type cd /opt/lampp/bin and now type        sudo ./mysql_upgrade -u root -p  , enter your password and tadam , here is your mysql upgraded

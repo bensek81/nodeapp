@@ -1,0 +1,3 @@
+__code-examples__php__remove_empty_array_elements_php__?
+&lt;?php $arr = array('1', '', '2', '3', '0'); // Incorrect: print_r(array_filter($arr)); // Correct: print_r(array_filter($arr, 'strlen')); //Custom print_r(array_filter($arr, function ($val) {if ($val &gt; 0) {return true;} else {return false;}}));
+$colors = array(&quot;red&quot;,&quot;&quot;,&quot;blue&quot;,NULL);  $colorsNoEmptyOrNull = array_filter($colors, function($v){   return !is_null($v) &amp;&amp; $v !== '';  }); //$colorsNoEmptyOrNull is now [&quot;red&quot;,&quot;blue&quot;]

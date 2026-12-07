@@ -1,0 +1,3 @@
+__code-examples__python__python_config_file__?
+''' config.cfg [whatever] key=qwerertyertywert2345 secret=sadfgwertgrtujdfgh '''  from configparser import ConfigParser  config = ConfigParser() config.read('config.cfg')  my_key = config['whatever']['key'] my_secret = config['whatever']['secret']
+from ConfigParser import SafeConfigParser  parser = SafeConfigParser() parser.read('simple.ini')  print parser.get('bug_tracker', 'url') 

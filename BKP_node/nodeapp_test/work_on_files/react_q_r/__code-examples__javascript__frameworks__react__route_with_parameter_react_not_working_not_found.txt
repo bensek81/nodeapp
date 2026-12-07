@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__route_with_parameter_react_not_working_not_found__?
+<div>
+    <Router history={browserHistory}>
+        <Route path="/" component={NewCustomerContainer} />
+        <Route path="/newCustomer" component={NewCustomerContainer} />
+        <Route path="/search" component={SearchPageContainer} />
+        <Route path="/network" component={NetworkMetaContainer}>
+            <Route path="/:id" component={NetworkContainer}/>
+        </Route>
+    </Router>
+</div>

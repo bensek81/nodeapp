@@ -1,0 +1,4 @@
+__code-examples__php__upgrade_php_7.3_centos_7__?
+sudo yum -y install http://rpms.remirepo.net/enterprise/remi-release-7.rpm  sudo yum -y install epel-release yum-utils  sudo yum-config-manager --disable remi-php54 sudo yum-config-manager --enable remi-php73    sudo yum update    chmod -R 777 vendor php artisan view:clear php artisan config:cache  sudo chgrp www-data storage -R (Note: www-data is apache on Centos 7) sudo chmod g+rwx storage -R   if still doesn't work try: sudo setfacl -R -d -m g::rwx storage
+# yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm # yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm 
+$ wget -q http://rpms.remirepo.net/enterprise/remi-release-7.rpm $ wget -q https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm 

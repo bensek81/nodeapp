@@ -1,0 +1,7 @@
+__code-examples__python__matplotlib_legend__?
+import numpy as np import matplotlib.pyplot as plt  x = np.linspace(0, 20, 1000) y1 = np.sin(x) y2 = np.cos(x)  plt.plot(x, y1, &quot;-b&quot;, label=&quot;sine&quot;) plt.plot(x, y2, &quot;-r&quot;, label=&quot;cosine&quot;) plt.legend(loc=&quot;upper left&quot;) plt.ylim(-1.5, 2.0) plt.show()
+ax.legend(loc='upper center', bbox_to_anchor=(0.5, 1.05),           ncol=3, fancybox=True, shadow=True)
+plt.legend(loc='upper right')
+plt.legend(['first', 'second']);
+ import matplotlib.pyplot as plt  #define x and ysin plt.plot(x,ysin,label='sin(x)') plt.legend() plt.show() 
+# Short answer: # matplotlib.pyplot places the legend in the &quot;best&quot; location by default # To add a legend to your plot, call plt.legend()  # Example usage: import matplotlib.pyplot as plt x1 = [1, 2, 3] # Invent x and y data to be plotted y1 = [4, 5, 6] x2 = [1, 3, 5] y2 = [6, 5, 4]  plt.plot(x1, y1, label=&quot;Dataset_1&quot;) # Use label=&quot;data_name&quot; so that the  									# legend is easy to interpret plt.plot(x2, y2, label=&quot;Dataset_2&quot;) plt.legend(loc='best') plt.show()  # Other legend locations you can specify: Location String		Location Code (e.g. loc=1) 'best'				0 'upper right'		1 'upper left'		2 'lower left'		3 'lower right'		4 'right'				5 'center left'		6 'center right'		7 'lower center'		8 'upper center'		9 'center'			10

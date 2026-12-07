@@ -1,0 +1,2 @@
+__code-examples__python__xlabel_seaborn__?
+import pandas as pd import seaborn as sns import matplotlib.pyplot as plt  fake = pd.DataFrame({'cat': ['red', 'green', 'blue'], 'val': [1, 2, 3]}) ax = sns.barplot(x = 'val', y = 'cat',                data = fake,                color = 'black') ax.set(xlabel='common xlabel', ylabel='common ylabel') plt.show()

@@ -1,0 +1,4 @@
+__code-examples__css__stick_menu_bar_in_css__?
+.navigation {    /* fixed keyword is fine too */    position: sticky;    top: 0;    z-index: 100;    /* z-index works pretty much like a layer:    the higher the z-index value, the greater    it will allow the navigation tag to stay on top    of other tags */ }
+overflowe
+control of overflow

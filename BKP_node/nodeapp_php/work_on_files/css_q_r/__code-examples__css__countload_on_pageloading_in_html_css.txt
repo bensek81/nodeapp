@@ -1,0 +1,2 @@
+__code-examples__css__countload_on_pageloading_in_html_css__?
+function timeout_trigger() {     $(&quot;.progress&quot;).css(&quot;max-width&quot;, p + &quot;%&quot;);     $(&quot;.progress-view&quot;).text(p + &quot;%&quot;);     if (p != 100) {         setTimeout('timeout_trigger()', 50);     }     p++; } timeout_trigger(); 

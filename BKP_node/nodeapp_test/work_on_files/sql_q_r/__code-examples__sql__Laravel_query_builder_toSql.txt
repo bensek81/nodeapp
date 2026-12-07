@@ -1,0 +1,3 @@
+__code-examples__sql__Laravel_query_builder_toSql__?
+$query = DB::table('table')-&gt;whereIn('some_field', [1,2,30]);  $sql = $query-&gt;toSql();  $bindings = $query-&gt;getBindings(); 
+use Illuminate\Database\Eloquent\Builder;  public function scopeFakePersons(Builder $query): Builder {   return $query-&gt;where('is_fake', 1); }

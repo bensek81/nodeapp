@@ -1,0 +1,5 @@
+__code-examples__html__jquery_in_html__?
+&lt;script type=&quot;text/javascript&quot; src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js&quot;&gt;&lt;/script&gt;
+var content = document.getElementById(&quot;id&quot;).innerHTML; 
+var itemtoReplaceContentOf = $('#regTitle'); itemtoReplaceContentOf.html(''); newcontent.appendTo(itemtoReplaceContentOf);
+this.$fixture = $([   &quot;&lt;div&gt;&quot;,   &quot;  &lt;div class='js-alert-box'&gt;&lt;/div&gt;&quot;,   &quot;  &lt;form id='my-form-to-validate'&gt;&quot;,   &quot;    &lt;input id='login-username' name='login-username'&gt;&quot;,   &quot;  &lt;/form&gt;&quot;,   &quot;&lt;/div&gt;&quot; ].join(&quot;\n&quot;)); 

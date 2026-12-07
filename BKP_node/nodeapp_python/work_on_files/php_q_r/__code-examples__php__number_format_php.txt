@@ -1,0 +1,6 @@
+__code-examples__php__number_format_php__?
+$num = 12345.6789; echo number_format($num, 2, '.', '') //12345.67 echo number_format($num, 3, ',', '.') //12.345,678
+&lt;?php echo number_format(&quot;1000000&quot;).&quot;&lt;br&gt;&quot;; echo number_format(&quot;1000000&quot;,2).&quot;&lt;br&gt;&quot;; echo number_format(&quot;1000000&quot;,2,&quot;,&quot;,&quot;.&quot;); ?&gt;
+// string number_format ($number, $decimals, $decimalpoint, $seperator)  // Enter the number you wish to format using decimals // to set the number of decimal places // You can replace the '.' with your own string // with the decimalpoint parameter. // With seperator, you can specify a string to be used // to seperate thousands.  $num = 123456.789; echo number_format($num); // 123,456 echo number_format($num, 4); // 123,456.7890 echo number_format($num, 4, '#'); // 123,456#7890 echo number_format($num, 5, '#', 'T'); // 123T456#78900
+ $num = 12345.6789; echo number_format($num, 2, '.', '') //12345.67 echo number_format($num, 3, ',', '.') //12.345,678
+number_format($number);

@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_detect_click_outside_of_element__?
+var ignoreClickOnMeElement = document.getElementById('someElementID');    document.addEventListener('click', function(event) {      var isClickInsideElement = ignoreClickOnMeElement.contains(event.target);      if (!isClickInsideElement) {          //Do something click is outside specified element      }  });

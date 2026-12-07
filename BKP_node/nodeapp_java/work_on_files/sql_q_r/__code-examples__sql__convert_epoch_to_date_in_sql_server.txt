@@ -1,0 +1,2 @@
+__code-examples__sql__convert_epoch_to_date_in_sql_server__?
+SELECT FROM_UNIXTIME(FLOOR(EPOCH_TIMESTAMP/1000)) FROM table; --if milliseconds SELECT FROM_UNIXTIME(FLOOR(EPOCH_TIMESTAMP)) FROM table; --no milliseconds

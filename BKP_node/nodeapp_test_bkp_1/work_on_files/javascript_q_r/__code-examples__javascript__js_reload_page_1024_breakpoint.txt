@@ -1,0 +1,2 @@
+__code-examples__javascript__js_reload_page_1024_breakpoint__?
+var ww = window.innerWidth, limit = 1025; var refresh = function() {   ww = window.innerWidth;   var w = ww &lt; limit ? (location.reload(true)) :  ( ww &gt; limit ? (location.reload(true)) : ww=limit ); } var tOut; window.onresize = function() {   var resW = window.innerWidth;   clearTimeout(tOut);   if ( (ww &gt; limit &amp;&amp; resW &lt; limit) || (ww &lt; limit &amp;&amp; resW &gt; limit) ) {     tOut = setTimeout(refresh, 100);   } };

@@ -1,0 +1,5 @@
+__code-examples__java__split_on_._in_java__?
+String string = &quot;004-034556&quot;; String[] parts = string.split(&quot;-&quot;); String part1 = parts[0]; // 004 String part2 = parts[1]; // 034556 
+public class SplitExample2 {      public static void main(String args[])      {          String str = &quot;My name is Chaitanya&quot;;         //regular expression is a whitespace here          String[] arr = str.split(&quot; &quot;);             for (String s : arr)              System.out.println(s);      }  }
+String textfile = &quot;ReadMe.txt&quot;; String filename = textfile.split(&quot;.&quot;)[0]; String extension = textfile.split(&quot;.&quot;)[1];
+String textfile = &quot;ReadMe.txt&quot;; String filename = textfile.split(&quot;\\.&quot;)[0]; String extension = textfile.split(&quot;\\.&quot;)[1];

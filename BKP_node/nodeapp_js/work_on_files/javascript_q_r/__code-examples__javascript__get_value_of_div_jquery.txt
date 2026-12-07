@@ -1,0 +1,5 @@
+__code-examples__javascript__get_value_of_div_jquery__?
+//for imput field given in HTML  &lt;input type=&quot;text&quot; id=&quot;myid&quot; class=&quot;myclass&quot; &gt;    // Using ID to find value    $(&quot;#myid&quot;).val();  // Using Class to find value  $(&quot;.myclass&quot;).val();  
+--- DIV --- &lt;div class=&quot;none product-id&quot;&gt; 4 &lt;/div&gt; =&gt; $('.product-id').text().trim();  --- INPUT --- &lt;input type=&quot;text&quot; class=&quot;form-control product-number&quot; value=&quot;1&quot;&gt; =&gt; $('.product-number').val(); 
+.text()
+// Get the value from id thisElement $(&quot;#thisElement&quot;). val();

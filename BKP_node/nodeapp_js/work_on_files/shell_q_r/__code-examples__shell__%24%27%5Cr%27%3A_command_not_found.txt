@@ -1,0 +1,4 @@
+__code-examples__shell__%24%27%5Cr%27%3A_command_not_found__?
+sed -i 's/\r$//' filename
+Inside WSL:  sudo apt-get install dos2unix  Then,  dos2unix [file]  Full documentation:  man dos2unix #mdem dos2unix test.sh
+sed -i 's/\r$//' filename 

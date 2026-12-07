@@ -1,0 +1,6 @@
+__code-examples__shell__git_config_all_users__?
+$ git config --global user.name &quot;John Doe&quot; $ git config --global user.email johndoe@example.com
+$ git config --get-all user.name or  $ git config --list
+git config --global --list
+git config --global user.name &quot;John Doe&quot; git config --global user.email johndoe@example.com
+$ git config --local user.name &quot;John Doe&quot; $ git config --local user.email johndoe@example.com

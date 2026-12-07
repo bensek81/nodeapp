@@ -1,0 +1,2 @@
+__code-examples__python__how_to_read_a_file_into_array_in_python__?
+def readFile(fileName):         fileObj = open(fileName, &quot;r&quot;) #opens the file in read mode         words = fileObj.read().splitlines() #puts the file into an array         fileObj.close()         return words

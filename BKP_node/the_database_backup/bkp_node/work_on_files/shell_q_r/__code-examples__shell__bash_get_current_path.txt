@@ -1,0 +1,7 @@
+__code-examples__shell__bash_get_current_path__?
+import os os.path.dirname(os.path.abspath(__file__))
+request.url # =&gt; &quot;http://localhost:3000/lists/7/items&quot; request.path # =&gt; &quot;/lists/7/items&quot;
+echo $PWD
+scriptdir = CreateObject(&quot;Scripting.FileSystemObject&quot;).GetParentFolderName(WScript.ScriptFullName)
+#Will generate the current directory pwd
+type -a &lt;command&gt; 

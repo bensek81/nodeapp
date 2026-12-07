@@ -1,0 +1,5 @@
+__code-examples__python__python_sort_list_in_reverse_order__?
+# there are two types of lists # returns new list sorted(list_name, reverse=True)  # changes list in place list_name.sort(reverse=True)
+#1 Changes list list.sort(reverse=True) #2 Returns sorted list sorted(list, reverse=True)
+# defning A as a list A.sort(reverse = True)
+&gt;&gt;&gt; names = ['Harry', 'Suzy', 'Al', 'Mark'] &gt;&gt;&gt; sorted(names) ['Al', 'Harry', 'Mark', 'Suzy'] &gt;&gt;&gt; sorted(names, reverse=True) ['Suzy', 'Mark', 'Harry', 'Al'] 

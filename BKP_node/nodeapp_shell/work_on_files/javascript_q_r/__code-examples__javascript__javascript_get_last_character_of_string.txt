@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_get_last_character_of_string__?
+var hello = &quot;Hello World&quot;;  var lastCharOfHello=hello.slice(-1);//d
+var str = &quot;Hello&quot;;  var newString = str.substring(0, str.length - 1); //newString = Hell
+var lastChar = myString[myString.length -1];
+function test(words) {     var n = words.split(&quot; &quot;);     return n[n.length - 1]; }
+'abc'.slice(-1); // c
+'abc'.slice(-2);

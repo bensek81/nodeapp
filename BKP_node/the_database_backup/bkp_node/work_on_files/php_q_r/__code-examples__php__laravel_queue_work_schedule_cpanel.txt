@@ -1,0 +1,2 @@
+__code-examples__php__laravel_queue_work_schedule_cpanel__?
+// step 1 /usr/local/bin/php /home/USERNAME/public_html/PROJECT_FOLDER/artisan schedule:run &gt;&gt; /dev/null 2&gt;&amp;1 // step 2   in kernel.php $schedule-&gt;command('queue:work', [ '--max-time' =&gt; 300 ])-&gt;withoutOverlapping(); // step 3 test it. ;)

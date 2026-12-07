@@ -1,0 +1,2 @@
+__code-examples__cpp__abs_val_of_a_number_in_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; using namespace std;  int main() { 	int x = -5; 	long y = -2371041;  	int a = abs(x); 	long b = abs(y);  	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; x &lt;&lt; &quot;) = |&quot; &lt;&lt; x &lt;&lt; &quot;| = &quot; &lt;&lt; a &lt;&lt; endl; 	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; y &lt;&lt; &quot;) = |&quot; &lt;&lt; y &lt;&lt; &quot;| = &quot; &lt;&lt; b &lt;&lt; endl; }

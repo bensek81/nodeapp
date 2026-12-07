@@ -1,0 +1,3 @@
+__code-examples__html__router_link_%40click__?
+&lt;router-link :to=&quot;{name: 'landing'}&quot; tag=&quot;li&quot; exact v-on:click.native=&quot;close()&quot;&gt;Home&lt;/router-link&gt; &lt;!-- Use the .native modifier --&gt;
+&lt;router-link @click.native=&quot;remove&quot; to=&quot;/remove&quot;&gt;Remove&lt;/router-link&gt;

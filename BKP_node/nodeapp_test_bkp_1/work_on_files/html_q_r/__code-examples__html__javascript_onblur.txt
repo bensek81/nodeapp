@@ -1,0 +1,3 @@
+__code-examples__html__javascript_onblur__?
+&lt;input type=&quot;text&quot; id=&quot;fname&quot; onblur=&quot;onBlurFuntion()&quot;&gt;    &lt;script&gt;   onBlurFuntion() { 	console.log(&quot;Input Focus Lost&quot;)	 } &lt;/script&gt;
+document.getElementById(&quot;id&quot;).addEventListener(&quot;blur&quot;, function() {   alert(&quot;Hello World&quot;) }); 

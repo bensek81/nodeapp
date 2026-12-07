@@ -1,0 +1,6 @@
+__code-examples__php__laravel_print_query_with_parameters__?
+DB::enableQueryLog(); $users = User::select(&quot;*&quot;)-&gt;get(); $quries = DB::getQueryLog(); dd($quries); DB::table('users')-&gt;toSql(); dd($query);
+$query = str_replace(array('?'), array('\'%s\''), $builder-&gt;toSql()); $query = vsprintf($query, $builder-&gt;getBindings()); dump($query);
+DB::enableQueryLog(); // Enable query log  // Your Eloquent query executed by using get()  dd(DB::getQueryLog()); // Show results of log 
+/**  * Combines SQL and its bindings  *  * @param \Eloquent $query  * @return string  */ public static function getEloquentSqlWithBindings($query) {     return vsprintf(str_replace('?', '%s', $query-&gt;toSql()), collect($query-&gt;getBindings())-&gt;map(function ($binding) {         $binding = addslashes($binding);         return is_numeric($binding) ? $binding : &quot;'{$binding}'&quot;;     })-&gt;toArray()); }
+Print Query in Laravel

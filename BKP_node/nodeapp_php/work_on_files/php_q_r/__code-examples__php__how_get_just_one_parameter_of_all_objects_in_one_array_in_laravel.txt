@@ -1,0 +1,2 @@
+__code-examples__php__how_get_just_one_parameter_of_all_objects_in_one_array_in_laravel__?
+$patients_id = FollowUpQuestionsAfterSurgery:: orderBy('id' , 'desc') -&gt;pluck(&quot;patient_id&quot;);  $patients = Paitent::whereIn(&quot;id&quot; , $patients_id)-&gt;get()-&gt;-&gt;toArray();   return array_column($patients , &quot;follow_up&quot;); 

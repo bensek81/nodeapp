@@ -1,0 +1,2 @@
+__code-examples__java__java_create_directory_if_not_exists__?
+String path = ... File pathAsFile = new File(path);  if (!Files.exists(Paths.get(path))) { 	pathAsFile.mkdir(); }

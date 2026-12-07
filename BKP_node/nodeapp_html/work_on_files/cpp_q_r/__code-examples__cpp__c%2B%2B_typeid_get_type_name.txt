@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_typeid_get_type_name__?
+const std::type_info&amp; ti1 = typeid(A); const std::type_info&amp; ti2 = typeid(A); &nbsp; assert(&amp;ti1 == &amp;ti2); // not guaranteed assert(ti1.hash_code() == ti2.hash_code()); // guaranteed assert(std::type_index(ti1) == std::type_index(ti2)); // guaranteed

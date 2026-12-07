@@ -1,0 +1,2 @@
+__code-examples__sql__default_column_value_in_sql_same_as_another_column_laravel__?
+Schema::table('users', function(Blueprint $table) {     $table-&gt;dateTime('last_activity'); });  \DB::statement('UPDATE users SET last_activity = updated_at');

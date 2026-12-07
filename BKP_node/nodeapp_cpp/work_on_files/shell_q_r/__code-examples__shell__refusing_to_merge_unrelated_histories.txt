@@ -1,0 +1,7 @@
+__code-examples__shell__refusing_to_merge_unrelated_histories__?
+git pull origin master --allow-unrelated-histories
+git pull --allow-unrelated-histories origin master
+fatal: refusing to merge unrelated histories solution: git pull --allow-unrelated-histories
+git pull origin branchname --allow-unrelated-histories 
+git pull origin main --allow-unrelated-histories
+git pull origin master --allow-unrelated-histories #IF THAT DOESN'T WORK, REPLACE 'origin master' WITH THE REPO YOU WANT TO PULL FROM

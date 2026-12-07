@@ -1,0 +1,4 @@
+__code-examples__sql__order_by_desc_postgres__?
+SELECT TOP 1 	* FROM 	users ORDER BY 	id desc;
+                                     SELECT 	select_list FROM 	table_name ORDER BY 	sort_expression1 [ASC | DESC],         ... 	sort_expressionN [ASC | DESC];Code language: SQL (Structured Query Language) (sql)
+SELECT 	select_list FROM 	table_name ORDER BY 	sort_expression1 [ASC | DESC],         ... 	sort_expressionN [ASC | DESC];

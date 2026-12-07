@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_show_column_data_types__?
+SELECT DATA_TYPE from INFORMATION_SCHEMA.COLUMNS where table_schema = &rsquo;yourDatabaseName&rsquo; and table_name = &rsquo;yourTableName&rsquo;.

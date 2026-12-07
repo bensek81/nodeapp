@@ -1,0 +1,2 @@
+__code-examples__php__php_parse_html__?
+$dom = new DOMDocument(); $dom-&gt;loadHTMLFile('path/to/htmlfile.html');    // or loadHTML($str) $dom-&gt;load('path/to/xmlfile.xml');              // or loadXML($str)  $table = $dom-&gt;getElementById('mytable-id');    // DOMElement $lines = $table-&gt;getElementsByTagName('tr');    // DOMNodeList $links = $dom-&gt;getElementsByTagName('a');  $xpath = new DOMXpath($dom); $tables = $xpath-&gt;query(&quot;//table[contains(@class,'mytables-class')]&quot;);

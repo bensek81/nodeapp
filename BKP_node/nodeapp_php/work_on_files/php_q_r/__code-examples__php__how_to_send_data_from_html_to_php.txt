@@ -1,0 +1,2 @@
+__code-examples__php__how_to_send_data_from_html_to_php__?
+&lt;form action=&quot;welcome_get.php&quot; method=&quot;get&quot;&gt; Name: &lt;input type=&quot;text&quot; name=&quot;name&quot;&gt;&lt;br&gt; E-mail: &lt;input type=&quot;text&quot; name=&quot;email&quot;&gt;&lt;br&gt; &lt;input type=&quot;submit&quot;&gt; &lt;/form&gt; // in welcome_get.php: Welcome &lt;?php echo $_POST[&quot;name&quot;]; ?&gt;&lt;br&gt; Your email address is: &lt;?php echo $_POST[&quot;email&quot;]; ?&gt;

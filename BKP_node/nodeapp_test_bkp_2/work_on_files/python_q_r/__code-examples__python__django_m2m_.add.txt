@@ -1,0 +1,2 @@
+__code-examples__python__django_m2m_.add__?
+p1 = Publication(title='The Python Journal') p1.save() a1 = Article(headline='Django lets you build Web apps easily') a1.save()  a1.publications.add(p1)  # Adding a second time is OK, it will not duplicate the relation: a1.publications.add(p1)

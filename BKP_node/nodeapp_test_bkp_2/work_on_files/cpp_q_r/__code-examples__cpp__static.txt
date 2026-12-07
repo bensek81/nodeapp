@@ -1,0 +1,5 @@
+__code-examples__cpp__static__?
+A static method belongs to the class rather than the object. There is no need to create the object to call the static methods. A static method can access and change the value of the static variable
+Static is a keyword in C++ used to give special characteristics to an element. Static elements are allocated storage only once in a program lifetime in static storage area. And they have a scope till the program lifetime. Static Keyword can be used with following,  Static variable in functions Static Class Objects Static member Variable in class Static Methods in class
+from django.conf.urls.static import static
+$ sudo nmcli connection show enp0s3...connection.id: enp0s3connection.uuid: a6fc257b-5894-4437-a35e-382c06b27e46connection.stable-id: --connection.type: 802-3-ethernetconnection.interface-name: enp0s3connection.autoconnect: yes...ipv4.method: auto...IP4.ADDRESS[1]: 10.0.2.15/24IP4.GATEWAY: 10.0.2.2IP4.ROUTE[1]: dst = 0.0.0.0/0, nh = 10.0.2.2, mt = 100IP4.ROUTE[2]: dst = 10.0.2.0/24, nh = 0.0.0.0, mt = 100IP4.DNS[1]: 10.0.1.1

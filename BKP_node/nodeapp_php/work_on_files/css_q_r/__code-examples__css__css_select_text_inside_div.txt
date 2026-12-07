@@ -1,0 +1,2 @@
+__code-examples__css__css_select_text_inside_div__?
+CSS doesn't work this way. As biziclop says in the comments, text nodes can't be selected with CSS. You'll either have to wrap your text in a &lt;span&gt; and use  .test span {     cursor: pointer; } With  &lt;div class=&quot;test&quot;&gt;     &lt;span&gt;Text&lt;/span&gt; &lt;/div&gt; Or set .test to display: inline, but that won't let you give it a width, which is not the behaviour you want. &lt;span&gt;s are fine, in this case.

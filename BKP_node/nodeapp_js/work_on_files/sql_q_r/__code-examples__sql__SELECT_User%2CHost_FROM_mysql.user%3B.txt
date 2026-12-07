@@ -1,0 +1,3 @@
+__code-examples__sql__SELECT_User%2CHost_FROM_mysql.user%3B__?
+mysql&gt; select host, user, password from mysql.user; 
+SELECT User,Host FROM mysql.user; DROP USER 'testuser'@'localhost';

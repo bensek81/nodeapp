@@ -1,0 +1,3 @@
+__code-examples__python__return_count_of_unique_values_pandas__?
+#TO count repetition of each unique values(to find How many times the same- # unique value is appearing in the data)  item_counts = df[&quot;Your_Column&quot;].value_counts() #Returns Dictionary =&gt; {&quot;Value_name&quot; : number_of_appearences} 
+data = df.groupby('ColumnName')['IDColumnName'].nunique() print(data)

@@ -1,0 +1,3 @@
+__code-examples__sql__drop_table__?
+DROP TABLE table_name;
+-- Drop, but no space gain DROP TABLE table_name; -- Really frees space (Oracle) DROP TABLE table_name PURGE;

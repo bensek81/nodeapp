@@ -1,0 +1,3 @@
+__code-examples__php__laravel_model_exists_id__?
+if (DB::table('orders')-&gt;where('finalized', 1)-&gt;doesntExist()) {     // ... }
+if (User::where('email', '=', Input::get('email'))-&gt;exists()) {    // user found }

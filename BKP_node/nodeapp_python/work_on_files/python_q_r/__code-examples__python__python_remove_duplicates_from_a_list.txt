@@ -1,0 +1,2 @@
+__code-examples__python__python_remove_duplicates_from_a_list__?
+# HOW TO REMOVE DUPLICATES FROM A LIST: # 1) CREATE A LIST my_list = [1, 2, 3, 4, 5, 5, 5, 1] # 2) CONVERT IT TO A SET AND THEN BACK INTO A LIST my_list = list(set(my_list)) # 3) DONE!  print(my_list) #WILL PRINT: [1, 2, 3, 4, 5]

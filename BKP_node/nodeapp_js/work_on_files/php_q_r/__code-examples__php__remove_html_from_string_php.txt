@@ -1,0 +1,4 @@
+__code-examples__php__remove_html_from_string_php__?
+&lt;?php 	echo strip_tags(&quot;Hello &lt;b&gt;world!&lt;/b&gt;&quot;);
+echo strip_tags(&quot;Hello &lt;b&gt;world!&lt;/b&gt;&quot;);
+&lt;?php $text = '&lt;p&gt;Test paragraph.&lt;/p&gt;&lt;!-- Comment --&gt; &lt;a href=&quot;#fragment&quot;&gt;Other text&lt;/a&gt;'; echo strip_tags($text); //Test paragraph. Other text  // Allow &lt;p&gt; and &lt;a&gt; echo strip_tags($text, '&lt;p&gt;&lt;a&gt;'); //&lt;p&gt;Test paragraph.&lt;/p&gt; &lt;a href=&quot;#fragment&quot;&gt;Other text&lt;/a&gt; // as of PHP 7.4.0 the line above can be written as: // echo strip_tags($text, ['p', 'a']); ?&gt;  

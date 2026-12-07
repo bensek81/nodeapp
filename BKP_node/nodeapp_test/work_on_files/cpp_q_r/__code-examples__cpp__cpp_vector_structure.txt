@@ -1,0 +1,2 @@
+__code-examples__cpp__cpp_vector_structure__?
+#include &lt;vector&gt;  typedef struct test1 {   int a;   char b; } TOTO;  std::vector&lt;TOTO&gt; _v;  _v.push_back((TOTO){10, 'a'}); _v[0].a = 101;

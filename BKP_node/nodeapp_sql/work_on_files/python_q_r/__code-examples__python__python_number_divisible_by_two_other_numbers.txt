@@ -1,0 +1,2 @@
+__code-examples__python__python_number_divisible_by_two_other_numbers__?
+def is_divisible(n,x,y):     divisible_one = n % x     divisible_two = n % y     if divisible_one == 0 and divisible_two ==0:         return print(True)     else:         return print(False)

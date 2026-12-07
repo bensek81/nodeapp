@@ -1,0 +1,2 @@
+__code-examples__python__drop_the_last_row_of_a_dataframe__?
+df.drop(df.tail(n).index,inplace=True) # drop last n rows

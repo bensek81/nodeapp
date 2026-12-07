@@ -1,0 +1,11 @@
+__code-examples__java__kjk%3Bok__?
+sudo update-alternatives --config java 
+postgresql:// postgresql://localhost postgresql://localhost:5433 postgresql://localhost/mydb postgresql://user@localhost postgresql://user:secret@localhost postgresql://other@localhost/otherdb?connect_timeout=10&amp;application_name=myapp postgresql://host1:123,host2:456/somedb?target_session_attrs=any&amp;application_name=myapp 
+PQconninfoOption *PQconninfo(PGconn *conn); 
+PGconn *PQsetdbLogin(const char *pghost,                      const char *pgport,                      const char *pgoptions,                      const char *pgtty,                      const char *dbName,                      const char *login,                      const char *pwd); 
+int PQresetStart(PGconn *conn);  PostgresPollingStatusType PQresetPoll(PGconn *conn); 
+switch(PQstatus(conn)) {         case CONNECTION_STARTED:             feedback = &quot;Connecting...&quot;;             break;          case CONNECTION_MADE:             feedback = &quot;Connected to server...&quot;;             break; . . .         default:             feedback = &quot;Connecting...&quot;; } 
+OutputThere are 2 choices for the alternative java (providing /usr/bin/java).    Selection    Path                                         Priority   Status ------------------------------------------------------------   0            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      auto mode   1            /usr/lib/jvm/java-11-openjdk-amd64/bin/java   1111      manual mode * 2            /usr/lib/jvm/java-11-oracle/bin/java          1091      manual mode  Press &lt;enter&gt; to keep the current choice[*], or type selection number: 
+PQconninfoOption *PQconninfoParse(const char *conninfo, char **errmsg); 
+PGconn *PQconnectdbParams(const char * const *keywords,                           const char * const *values,                           int expand_dbname); 
+void PQfinish(PGconn *conn); 

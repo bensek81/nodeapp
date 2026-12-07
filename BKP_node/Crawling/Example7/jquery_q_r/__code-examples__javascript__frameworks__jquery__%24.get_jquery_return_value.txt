@@ -1,0 +1,16 @@
+__code-examples__javascript__frameworks__jquery__%24.get_jquery_return_value__?
+function showGetResult( name )
+{
+     var result = null;
+     var scriptUrl = "somefile.php?name=" + name;
+     $.ajax({
+        url: scriptUrl,
+        type: 'get',
+        dataType: 'html',
+        async: false,
+        success: function(data) {
+            result = data;
+        } 
+     });
+     return result;
+}

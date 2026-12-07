@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_store_a_6_digit_number_as_6_separate_integers__?
+int number; // = some int  while (number &gt; 0) {     print( number % 10);     number = number / 10; } 

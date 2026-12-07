@@ -1,0 +1,3 @@
+__code-examples__php__update_query_in_codeigniter_using_where_condition__?
+$data = array(         'title' =&gt; $title,         'name' =&gt; $name,         'date' =&gt; $date );  $this-&gt;db-&gt;where('id', $id); $this-&gt;db-&gt;update('mytable', $data); // Produces: // //      UPDATE mytable //      SET title = '{$title}', name = '{$name}', date = '{$date}' //      WHERE id = $id 
+public function update_row(){ 		 		$update_rows = array('field-name' =&gt; 'field-data',); 		$this-&gt;db-&gt;where('id', 1 ); 		$this-&gt;db-&gt;update('table-name', $update_rows);	  	}	

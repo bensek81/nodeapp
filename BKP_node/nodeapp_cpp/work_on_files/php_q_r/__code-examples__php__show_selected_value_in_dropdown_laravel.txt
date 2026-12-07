@@ -1,0 +1,2 @@
+__code-examples__php__show_selected_value_in_dropdown_laravel__?
+&lt;select class=&quot;js-states browser-default select2&quot; name=&quot;shopping_id&quot; required id=&quot;shopping_id&quot;&gt;         &lt;option value=&quot;option_select&quot; disabled selected&gt;Shoppings&lt;/option&gt;         @foreach($shoppings as $shopping)             &lt;option value=&quot;{{ $shopping-&gt;id }}&quot; {{$company-&gt;shopping_id == $shopping-&gt;id  ? 'selected' : ''}}&gt;{{ $shopping-&gt;fantasyname}}&lt;/option&gt;         @endforeach     &lt;/select&gt; 

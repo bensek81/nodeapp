@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__receiving_big_response_node_js__?
+const https = require("https");const url = "https://my-json-server.typicode.com/edurekaDemo/noderequest/db";https.get(url, res => {res.setEncoding("utf8");let body = "";res.on("data", data => {body += data;});res.on("end", () => {body = JSON.parse(body);console.log(body);});});

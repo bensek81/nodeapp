@@ -1,0 +1,52 @@
+__code-examples__javascript__frameworks__react__image_border_shadow_react_native__?
+shadowColor: "#000",
+shadowOffset: {
+	width: 0,
+	height: 11,
+},
+shadowOpacity: 0.55,
+shadowRadius: 14.78,
+
+elevation: 22,__code-examples__javascript__frameworks__react__image_border_shadow_react_native__?
+shadowColor: "#000",
+shadowOffset: {
+	width: 0,
+	height: 7,
+},
+shadowOpacity: 0.43,
+shadowRadius: 25,
+
+elevation: 15,__code-examples__javascript__frameworks__react__image_border_shadow_react_native__?
+<View
+	style={{
+       flexGrow: 1,
+       backgroundColor: Colors.white,
+       borderTopLeftRadius: 40,
+       borderTopRightRadius: 40,
+      }}
+>
+          <View
+            style={[
+              Theme.center,
+              Theme.dropShadow,
+              {
+                top: -100,
+                width: 190,
+                height: 190,
+                borderRadius: 190 / 2,
+                backgroundColor: Colors.white,
+              },
+            ]}
+          >
+            <Image
+              source={require("../../assets/resto/chef_jude.png")}
+              style={[
+                {
+                  width: 180,
+                  height: 180,
+                  borderRadius: 180 / 2,
+                },
+              ]}
+            />
+          </View>
+        </View>

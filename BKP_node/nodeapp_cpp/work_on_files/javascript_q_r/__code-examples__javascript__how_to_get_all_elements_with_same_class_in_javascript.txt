@@ -1,0 +1,5 @@
+__code-examples__javascript__how_to_get_all_elements_with_same_class_in_javascript__?
+var elements = document.getElementsByClassName(&quot;class-1&quot;); for (var i = 0, len = elements.length; i &lt; len; i++) {     // elements[i].style ... }
+var allHiddenElements = document.getElementsByClassName(&quot;hidden&quot;);
+document.getElementsByClassName('test')
+document.querySelectorAll(&quot;[class^=page]&quot;)

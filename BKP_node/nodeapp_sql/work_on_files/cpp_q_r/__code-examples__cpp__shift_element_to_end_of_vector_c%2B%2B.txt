@@ -1,0 +1,2 @@
+__code-examples__cpp__shift_element_to_end_of_vector_c%2B%2B__?
+template &lt;typename t&gt; void move(std::vector&lt;t&gt;&amp; v, size_t oldIndex, size_t newIndex) {     if (oldIndex &gt; newIndex)         std::rotate(v.rend() - oldIndex - 1, v.rend() - oldIndex, v.rend() - newIndex);     else                 std::rotate(v.begin() + oldIndex, v.begin() + oldIndex + 1, v.begin() + newIndex + 1); }  auto initial_pos = 1; auto final_pos = 4; move(some_vector, initial_pos, final_pos);

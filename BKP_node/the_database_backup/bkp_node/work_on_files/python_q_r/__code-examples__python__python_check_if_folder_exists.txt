@@ -1,0 +1,6 @@
+__code-examples__python__python_check_if_folder_exists__?
+import os  os.path.exists(&quot;file.txt&quot;) # Or folder, will return true or false
+import os print(os.path.isdir(&quot;/home/el&quot;)) print(os.path.exists(&quot;/home/el/myfile.txt&quot;))
+import os.path  if os.path.isfile('filename.txt'):     print (&quot;File exist&quot;) else:     print (&quot;File not exist&quot;) 
+os.path.isdir(&quot;/home/el&quot;)
+import os.path from os import path  def main():     print (&quot;File exists:&quot;+str(path.exists('guru99.txt')))    print (&quot;File exists:&quot; + str(path.exists('career.guru99.txt')))    print (&quot;directory exists:&quot; + str(path.exists('myDirectory')))  if __name__== &quot;__main__&quot;:    main()

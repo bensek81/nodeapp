@@ -1,0 +1,2 @@
+__code-examples__java__org.mockito.exceptions.misusing.WrongTypeOfReturnValue__?
+//use  	doReturn(fooBar).when(bar).getFoo()      //instead of 	when(bar.getFoo()).thenReturn(fooBar)

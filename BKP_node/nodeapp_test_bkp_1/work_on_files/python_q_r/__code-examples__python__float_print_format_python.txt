@@ -1,0 +1,4 @@
+__code-examples__python__float_print_format_python__?
+print(&quot;x = {:.2f}&quot;.format(x))
+&gt;&gt;&gt; x = 13.949999999999999999 &gt;&gt;&gt; x 13.95 &gt;&gt;&gt; g = float(&quot;{:.2f}&quot;.format(x)) &gt;&gt;&gt; g 13.95 &gt;&gt;&gt; x == g True &gt;&gt;&gt; h = round(x, 2) &gt;&gt;&gt; h 13.95 &gt;&gt;&gt; x == h True
+numbers = [23.23, 0.123334987, 1, 4.223, 9887.2]  for number in numbers:     print(f'{number:.4f}') 

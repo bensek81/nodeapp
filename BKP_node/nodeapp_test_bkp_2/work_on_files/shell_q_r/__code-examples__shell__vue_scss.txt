@@ -1,0 +1,6 @@
+__code-examples__shell__vue_scss__?
+npm install sass-loader node-sass style-loader --save-dev   
+// in terminal // If you use npm npm install sass-loader node-sass --save-dev // If you use yarn  yarn add sass-loader node-sass  // In your component &lt;style lang=&quot;scss&quot;&gt;   // ... &lt;/style&gt;
+npm i node-sass sass-loader  // create the path: styles/main.scss in your src directory &ndash;src   |&ndash;&ndash;styles   |&ndash;&ndash;main.scss  // add this to your vue.config.js file in the root directory module.exports = {   css: {     loaderOptions: {       sass: {         prependData: `@import &quot;@/styles/_variables.scss&quot;;`       }     }   } };
+# /!\ if you work with vue@2.6.12, it seems sass-loader@11.0.0 doesn't work # So, in terminal: yarn add node-sass sass-loader@10.1.1
+&lt;style lang=&quot;scss&quot;&gt; /* write SCSS here */ &lt;/style&gt;

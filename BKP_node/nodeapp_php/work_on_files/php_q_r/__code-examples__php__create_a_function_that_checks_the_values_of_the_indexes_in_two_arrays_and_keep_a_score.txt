@@ -1,0 +1,2 @@
+__code-examples__php__create_a_function_that_checks_the_values_of_the_indexes_in_two_arrays_and_keep_a_score__?
+ const triplets = (arr1,arr2) =&gt; {   let score1 = 0;   let score2 = 0;   let resultArr = [0,0]   for (let i = 0; i &lt; arr1.length; i++){     if(arr1[i] === arr2[i]) {       resultArr[0] = score1       resultArr[1] = score2     } else if (arr1[i] &gt; arr2[i]) {       score1++       resultArr[0] = score1     } else if (arr1[i] &lt; arr2[i]) {       score2++       resultArr[1] = score2     }   }   return resultArr }

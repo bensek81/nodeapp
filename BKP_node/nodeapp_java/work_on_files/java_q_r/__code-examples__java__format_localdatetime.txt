@@ -1,0 +1,3 @@
+__code-examples__java__format_localdatetime__?
+String str = &quot;1986-04-08 12:30&quot;; DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm&quot;); LocalDateTime dateTime = LocalDateTime.parse(str, formatter); 
+String dateTime = &quot;1995-07-25 15:03:45&quot;; DateTimeFormatter dateTimeFormatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd HH:mm:ss&quot;); LocalDateTime date = LocalDateTime.parse(dateTime, dateTimeFormatter);

@@ -1,0 +1,6 @@
+__code-examples__java__android_java_get_current_time__?
+import java.time.*; LocalDateTime datetime = LocalDateTime.now(); 
+import java.time.*; LocalDate date = LocalDate.now();
+String currentTime = new SimpleDateFormat(&quot;HH:mm:ss&quot;, Locale.getDefault()).format(new Date());
+import java.time.*; LocalTime time = LocalTime.now(); 
+import java.util.Calendar  Date currentTime = Calendar.getInstance().getTime();

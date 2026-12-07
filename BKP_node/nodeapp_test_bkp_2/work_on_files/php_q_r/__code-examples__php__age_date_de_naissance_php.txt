@@ -1,0 +1,2 @@
+__code-examples__php__age_date_de_naissance_php__?
+function age($date) {           $age = date('Y') - $date;          if (date('md') &lt; date('md', strtotime($date))) {              return $age - 1;          }          return $age;      } 

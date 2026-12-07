@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__undefined_is_not_a_function_%28near_%27...%280%2C__reactNative.createStackNavigator%29...%27%29__?
+import { createStackNavigator, createAppContainer } from 'react-navigation';
+import HomeScreen from './yourScreenPath';
+
+const AppNavigator = createStackNavigator({
+  Home: { screen: HomeScreen }
+});
+
+export default createAppContainer(AppNavigator);
+__code-examples__javascript__frameworks__react__undefined_is_not_a_function_%28near_%27...%280%2C__reactNative.createStackNavigator%29...%27%29__?
+import { createStackNavigator, createAppContainer } from 'react-navigation';
+import HomeScreen from './yourScreenPath';
+
+const AppNavigator = createStackNavigator({
+  Home: { screen: HomeScreen }
+});
+
+export default createAppContainer(AppNavigator);

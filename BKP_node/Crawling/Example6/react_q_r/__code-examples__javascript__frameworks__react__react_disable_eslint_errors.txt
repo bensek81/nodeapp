@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__react__react_disable_eslint_errors__?
+alert('foo'); // eslint-disable-line
+
+// eslint-disable-next-line
+alert('foo');
+__code-examples__javascript__frameworks__react__react_disable_eslint_errors__?
+ /* eslint-disable */__code-examples__javascript__frameworks__react__react_disable_eslint_errors__?
+To disable eslint you could add a file .eslintignore with the content:
+
+*

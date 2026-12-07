@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_deploy_to_netlify_from_cli__?
+npm i -g netlify-cli netlify init netlify deploy
+netlify deploy --open 
+git clone https://github.com/netlify/create-react-app-lambda.git cd create-react-app-lambda npm install

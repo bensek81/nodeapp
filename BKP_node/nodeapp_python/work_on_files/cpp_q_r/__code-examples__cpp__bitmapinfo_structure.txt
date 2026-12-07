@@ -1,0 +1,2 @@
+__code-examples__cpp__bitmapinfo_structure__?
+typedef struct tagBITMAPINFOHEADER {   DWORD biSize;   LONG &nbsp;biWidth;   LONG &nbsp;biHeight;   WORD &nbsp;biPlanes;   WORD &nbsp;biBitCount;   DWORD biCompression;   DWORD biSizeImage;   LONG &nbsp;biXPelsPerMeter;   LONG &nbsp;biYPelsPerMeter;   DWORD biClrUsed;   DWORD biClrImportant; } BITMAPINFOHEADER, *PBITMAPINFOHEADER; 

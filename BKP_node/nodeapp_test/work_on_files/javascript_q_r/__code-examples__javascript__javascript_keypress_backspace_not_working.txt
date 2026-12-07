@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_keypress_backspace_not_working__?
+Try &quot;onkeydown&quot; instead of &quot;onkeypress&quot;.  KeyPress event is invoked only for character (printable) keys,  KeyDown event is raised for all including nonprintable such as Control,  Shift, Alt, BackSpace, etc.

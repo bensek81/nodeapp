@@ -1,0 +1,2 @@
+__code-examples__sql__oracle_active_transactions__?
+-- Active transactions (generating UNDO) SELECT s.SID, s.SERIAL#, s.CLIENT_INFO, t.ADDR, sum(t.USED_UBLK) FROM V$TRANSACTION t,      V$SESSION s WHERE t.ADDR = s.TADDR GROUP BY s.SID, s.SERIAL#, s.CLIENT_INFO, t.ADDR;

@@ -1,0 +1,2 @@
+__code-examples__python__how_to_clear_a_command_line_python__?
+import os  def clearConsole():     command = 'clear'     if os.name in ('nt', 'dos'):  # If Machine is running on Windows, use cls         command = 'cls'     os.system(command)  clearConsole() 

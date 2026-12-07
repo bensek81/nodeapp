@@ -1,0 +1,107 @@
+__code-examples__javascript__frameworks__jquery__jquery_animation__?
+$( "#clickme" ).click(function() {
+  $( "#book" ).animate({
+    opacity: 0.25,
+    left: "+=50",
+    height: "toggle"
+  }, 5000, function() {
+    // Animation complete.
+  });
+});
+__code-examples__javascript__frameworks__jquery__jquery_animation__?
+$("#Friends").animate({ 
+        top: "-=30px",
+      }, duration );__code-examples__javascript__frameworks__jquery__jquery_animation__?
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+  $("button").click(function(){
+    $("div").animate({left: '250px'});
+  });
+});
+</script> 
+</head>
+<body>
+
+<button>Start Animation</button>
+
+<p>By default, all HTML elements have a static position, and cannot be moved. To manipulate the position, remember to first set the CSS position property of the element to relative, fixed, or absolute!</p>
+
+<div style="background:#98bf21;height:100px;width:100px;position:absolute;"></div>
+
+</body>
+</html>__code-examples__javascript__frameworks__jquery__jquery_animation__?
+(selector).animate({styles},{options})__code-examples__javascript__frameworks__jquery__jquery_animation__?
+$( "p" ).animate({
+  left: 50,
+  opacity: 1
+}, 500 );
+__code-examples__javascript__frameworks__jquery__jquery_animation__?
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>animate demo</title>
+  <style>
+  div {
+    background-color: #bca;
+    width: 200px;
+    height: 1.1em;
+    text-align: center;
+    border: 2px solid green;
+    margin: 3px;
+    font-size: 14px;
+  }
+  button {
+    font-size: 14px;
+  }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+</head>
+<body>
+ 
+<button id="go1">» Animate Block1</button>
+<button id="go2">» Animate Block2</button>
+<button id="go3">» Animate Both</button>
+<button id="go4">» Reset</button>
+<div id="block1">Block1</div>
+<div id="block2">Block2</div>
+ 
+<script>
+$( "#go1" ).click(function() {
+  $( "#block1" )
+    .animate({
+      width: "90%"
+    }, {
+      queue: false,
+      duration: 3000
+    })
+    .animate({ fontSize: "24px" }, 1500 )
+    .animate({ borderRightWidth: "15px" }, 1500 );
+});
+ 
+$( "#go2" ).click(function() {
+  $( "#block2" )
+    .animate({ width: "90%" }, 1000 )
+    .animate({ fontSize: "24px" }, 1000 )
+    .animate({ borderLeftWidth: "15px" }, 1000 );
+});
+ 
+$( "#go3" ).click(function() {
+  $( "#go1" ).add( "#go2" ).click();
+});
+ 
+$( "#go4" ).click(function() {
+  $( "div" ).css({
+    width: "",
+    fontSize: "",
+    borderWidth: ""
+  });
+});
+</script>
+ 
+</body>
+</html>

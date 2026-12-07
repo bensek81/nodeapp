@@ -1,0 +1,4 @@
+__code-examples__php__get_url_with_php__?
+$fullURL = 'http://'.$_SERVER['HTTP_HOST'].$_SERVER['REQUEST_URI'];
+$full_url = 'http://'.$_SERVER[HTTP_HOST].$_SERVER[REQUEST_URI];
+$actual_link = (isset($_SERVER['HTTPS']) &amp;&amp; $_SERVER['HTTPS'] === 'on' ? &quot;https&quot; : &quot;http&quot;) . &quot;://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]&quot;; 

@@ -1,0 +1,2 @@
+__code-examples__html__mat-tooltip_on_disabled_button__?
+This doesn't work because it is triggered by mouseenter event which doesn't get fired by most browsers for disabled elements. A workaround is to add matTooltip to a parent element: &lt;div matTooltip=&quot;You cannot delete that&quot; [matTooltipDisabled]=&quot;!isButtonDisabled()&quot;&gt;     &lt;button mat-raised-button [disabled]=&quot;isButtonDisabled()&quot;&gt;         &lt;mat-icon&gt;delete&lt;/mat-icon&gt;     &lt;/button&gt; &lt;/div&gt;

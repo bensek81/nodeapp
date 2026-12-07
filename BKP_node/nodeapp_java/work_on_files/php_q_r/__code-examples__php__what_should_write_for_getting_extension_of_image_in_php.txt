@@ -1,0 +1,3 @@
+__code-examples__php__what_should_write_for_getting_extension_of_image_in_php__?
+//get image extension of uploaded file in php $imagetype = $_FILES['image']['name']; $ext = pathinfo($imagetype, PATHINFO_EXTENSION);// get file extension
+ $image_name = $_FILES['image']['name'];         $ext = explode('.',$image_name);

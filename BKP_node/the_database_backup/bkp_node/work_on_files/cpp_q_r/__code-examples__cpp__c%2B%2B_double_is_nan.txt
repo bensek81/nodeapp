@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_double_is_nan__?
+/* isnan example */ #include &lt;stdio.h&gt;      /* printf */ #include &lt;math.h&gt;       /* isnan, sqrt */  int main() {   printf (&quot;isnan(0.0)       : %d\n&quot;,isnan(0.0));   printf (&quot;isnan(1.0/0.0)   : %d\n&quot;,isnan(1.0/0.0));   printf (&quot;isnan(-1.0/0.0)  : %d\n&quot;,isnan(-1.0/0.0));   printf (&quot;isnan(sqrt(-1.0)): %d\n&quot;,isnan(sqrt(-1.0)));   return 0; }

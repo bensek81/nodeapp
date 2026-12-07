@@ -1,0 +1,3 @@
+__code-examples__html__fill_color_behid_text_in_html__?
+Put the text in an inline element, such as a &lt;span&gt;.  &lt;h1&gt;&lt;span&gt;The Last Will and Testament of Eric Jones&lt;/span&gt;&lt;/h1&gt; And then apply the background color on the inline element.  h1 {     text-align: center;  } h1 span {      background-color: green;  } An inline element is as big as its contents is, so that should do it for you.
+Option 1 display: table;  no parent required h1 {     display: table; /* keep the background color wrapped tight */     margin: 0px auto 0px auto; /* keep the table centered */     padding:5px;font-size:20px;background-color:green;color:#ffffff; } &lt;h1&gt;The Last Will and Testament of Eric Jones&lt;/h1&gt;

@@ -1,0 +1,4 @@
+__code-examples__php__php_get_filename_without_extension__?
+$ext = pathinfo($filename, PATHINFO_EXTENSION);
+// Here is a quick way of fetching only the filename (without extension) regardless of what suffix the file has.  // your file $file = 'image.jpg'; $info = pathinfo($file); // Before PHP 5.2 $file_name =&nbsp; basename($file, '.'.$info['extension']); // After PHP 5.2 $file_name =  $info['filename'];
+// your file $file = 'image.jpg'; $info = pathinfo($file); // Before PHP 5.2 $file_name =  basename($file, '.'.$info['extension']); // After PHP 5.2 $file_name =  $info['filename'];

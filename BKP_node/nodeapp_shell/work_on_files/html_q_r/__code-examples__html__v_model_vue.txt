@@ -1,0 +1,3 @@
+__code-examples__html__v_model_vue__?
+&lt;input v-model=&quot;message&quot; placeholder=&quot;edit me&quot;&gt; &lt;p&gt;Message is: {{ message }}&lt;/p&gt;
+Although a bit magical, v-model is essentially syntax sugar for updating  data on user input events, plus special care for some edge cases.

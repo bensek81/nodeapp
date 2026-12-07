@@ -1,0 +1,5 @@
+__code-examples__css__flexbox_stretch__?
+.flex-container { 	display: flex; 	align-items: stretch; }
+justify-content: space-between;
+.container {   justify-items: center; }
+/* Flex */ .anyclass { 	display:flex; } /* row is the Default, if you want to change choose */ .anyclass { 	display:flex;  	flex-direction: row | row-reverse | column | column-reverse; }  .anyclass {   /* Alignment along the main axis */   justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly | start | end | left | right ... + safe | unsafe; }

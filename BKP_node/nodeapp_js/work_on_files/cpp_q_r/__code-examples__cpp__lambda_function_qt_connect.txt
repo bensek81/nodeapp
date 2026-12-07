@@ -1,0 +1,2 @@
+__code-examples__cpp__lambda_function_qt_connect__?
+connect(     sender, &amp;Sender::valueChanged,     [=]( const QString &amp;newValue ) { receiver-&gt;updateValue( &quot;senderValue&quot;, newValue ); } ); 

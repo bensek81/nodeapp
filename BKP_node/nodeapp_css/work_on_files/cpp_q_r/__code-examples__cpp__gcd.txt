@@ -1,0 +1,8 @@
+__code-examples__cpp__gcd__?
+static int gcd(int a, int b)     {       if (b == 0)         return a;       return gcd(b, a % b);      }      
+int gcd(int a,int b) { 	while (a&amp;&amp;b) a&gt;b?a%=b:b%=a; 	return a+b; }
+import math  a = 10 b = 8 answer = math.gcd(10, 8) print(answer)
+//using euclid's theorem to find gcd #include &lt;iostream&gt;  using namespace std; int gcd(int x,int y) {     if(y==0)     {         return x;     }     return gcd(y,x%y); }  int main() {     ios_base::sync_with_stdio(false);     cin.tie(NULL);     int t;     cin&gt;&gt;t;     while(t--)     {         int a,b;         cin&gt;&gt;a&gt;&gt;b;         int ans=gcd(a,b);         cout&lt;&lt;ans&lt;&lt;endl;     }     return 0; } 
+int gcd(int a,int b){     if(b==0) return a;     return gcd(b,a%b); }
+int gcd(int a, int b) {     while (b) b ^= a ^= b ^= a %= b;     return a; }
+import java.util.Scanner; public class   Euclid {     static public void main(String[] argh){         System.out.print(&quot;Enter two numbers: &quot;);         Scanner input = new Scanner(System.in);         int a = input.nextInt();         int b = input.nextInt();         int TEMP = 0 ;         int GCD = 0;         int max = a&gt;b?a:b;         int min = a&lt;b?a:b;         while(min!=0){             TEMP=(max%min);             GCD = min ;             min = TEMP;         }         System.out.print(&quot;(&quot;+GCD+&quot;)&quot;);     } }  

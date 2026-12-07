@@ -1,0 +1,2 @@
+__code-examples__css__open_applications_bat_start__?
+REM Open multiple programs using a batch file REM Open first application @echo off cd &quot;C:\Program Files\CCleaner&quot; start CCleaner64.exe  REM Open second application cd &quot;C:\Program Files (x86)\Wunderlist2&quot; start Wunderlist.exe  exit

@@ -1,0 +1,3 @@
+__code-examples__php__laravel_eloquent_search_query_2020__?
+$result = Marriage::where('name','LIKE','%'.$email_or_name.'%')                 -&gt;orWhere('email','LIKE','%'.$email_or_name.'%')                 -&gt;get();
+$searchTerm ='milad zamir Abc'; $reservedSymbols = ['-', '+', '&lt;', '&gt;', '@', '(', ')', '~']; $searchTerm = str_replace($reservedSymbols, ' ', $searchTerm);  $searchValues = preg_split('/\s+/', $searchTerm, -1, PREG_SPLIT_NO_EMPTY);  $res = User::where(function ($q) use ($searchValues) { 	foreach ($searchValues as $value) {     $q-&gt;orWhere('name', 'like', &quot;%{$value}%&quot;);     $q-&gt;orWhere('family_name', 'like', &quot;%{$value}%&quot;);     } })-&gt;get();

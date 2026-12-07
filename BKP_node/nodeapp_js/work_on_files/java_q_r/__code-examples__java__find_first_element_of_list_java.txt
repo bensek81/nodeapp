@@ -1,0 +1,2 @@
+__code-examples__java__find_first_element_of_list_java__?
+final Object firstElement = list.stream()   .findFirst()   .orElse(new Object()) //Give a default value if there are no elements    final Object firstElement = list.stream()   .findFirst()   .orElseThrow(() -&gt; new Exception()) //Throw an exception if there are no elements  

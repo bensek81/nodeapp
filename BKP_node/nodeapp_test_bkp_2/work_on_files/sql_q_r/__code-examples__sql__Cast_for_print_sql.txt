@@ -1,0 +1,2 @@
+__code-examples__sql__Cast_for_print_sql__?
+declare @x INT = 1   PRINT 'There are ' + CAST(@x AS VARCHAR) + ' alias combinations did not match a record'

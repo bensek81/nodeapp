@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_voice_reader__?
+var msg = new SpeechSynthesisUtterance(); msg.text = &quot;Hello World&quot;; window.speechSynthesis.speak(msg); 

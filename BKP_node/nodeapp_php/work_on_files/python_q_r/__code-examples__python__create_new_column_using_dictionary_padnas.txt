@@ -1,0 +1,2 @@
+__code-examples__python__create_new_column_using_dictionary_padnas__?
+U 111 112 112  d = {112: 'a', 111: 'b'} df['B'] = df['A'].map(d) df Out[248]:      A    B 0  111    a 1  112    b

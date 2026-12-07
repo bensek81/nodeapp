@@ -1,0 +1,25 @@
+__code-examples__javascript__frameworks__react__how_to_get_custom_attribute_value_in_react__?
+const removeId = e.target.getAttribute("data-remove");__code-examples__javascript__frameworks__react__how_to_get_custom_attribute_value_in_react__?
+//To Define the Custom attribute
+// start with data- Like: data-remove={someValue}
+<button onClick={this.removeItem} data-remove={item.id}>Remove</button>
+
+//To Get Custom Attribute value
+// Method 1:
+const removeId = e.target.dataset.remove;
+// Method 2:
+const removeId = e.target.getAttribute("data-remove");
+// Method 3:
+const removeId = e.target.attributes.getNamedItem("data-remove").value;__code-examples__javascript__frameworks__react__how_to_get_custom_attribute_value_in_react__?
+const removeId = e.target.getAttribute("data-remove");__code-examples__javascript__frameworks__react__how_to_get_custom_attribute_value_in_react__?
+//To Define the Custom attribute
+// start with data- Like: data-remove={someValue}
+<button onClick={this.removeItem} data-remove={item.id}>Remove</button>
+
+//To Get Custom Attribute value
+// Method 1:
+const removeId = e.target.dataset.remove;
+// Method 2:
+const removeId = e.target.getAttribute("data-remove");
+// Method 3:
+const removeId = e.target.attributes.getNamedItem("data-remove").value;

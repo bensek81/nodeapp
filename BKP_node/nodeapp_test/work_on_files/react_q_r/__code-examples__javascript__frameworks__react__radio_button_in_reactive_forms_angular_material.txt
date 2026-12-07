@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__radio_button_in_reactive_forms_angular_material__?
+<mat-radio-group formControlName="options">
+  <mat-radio-button value="1">Option 01</mat-radio-button>
+  <mat-radio-button  value="2">Option 02</mat-radio-button>
+</mat-radio-group>
+__code-examples__javascript__frameworks__react__radio_button_in_reactive_forms_angular_material__?
+constructor(private fb: FormBuilder) { 
+  this.myForm = this.fb.group({
+    options: ['1']
+  })
+}

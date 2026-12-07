@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_change_text_of_div__?
+$('#dialog_title_span').text(&quot;new dialog title&quot;); 
+$(yourElement).html(&quot;New text&quot;); //sets yourElement innerHTML to &quot;New text&quot; var text = $(yourElement).html(); //html() returns the text inside yourElement if you pass no parameters
+const copiedText = $('#element').text();
+$('#one span').text('Hi I am replace');
+.text(&quot;new text&quot;)
+&lt;!doctype html&gt; &lt;html lang=&quot;en&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;utf-8&quot;&gt;   &lt;title&gt;text demo&lt;/title&gt;   &lt;style&gt;   p {     color: blue;     margin: 8px;   }   &lt;/style&gt;   &lt;script src=&quot;https://code.jquery.com/jquery-3.5.0.js&quot;&gt;&lt;/script&gt; &lt;/head&gt; &lt;body&gt;   &lt;p&gt;Test Paragraph.&lt;/p&gt;   &lt;script&gt; $( &quot;p&quot; ).text( &quot;&lt;b&gt;Some&lt;/b&gt; new text.&quot; ); &lt;/script&gt;   &lt;/body&gt; &lt;/html&gt; 

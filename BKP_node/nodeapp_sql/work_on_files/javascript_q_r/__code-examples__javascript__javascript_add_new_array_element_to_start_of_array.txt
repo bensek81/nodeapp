@@ -1,0 +1,3 @@
+__code-examples__javascript__javascript_add_new_array_element_to_start_of_array__?
+var colors = [&quot;white&quot;,&quot;blue&quot;];  colors.unshift(&quot;red&quot;); //add red to beginning of colors  // colors = [&quot;red&quot;,&quot;white&quot;,&quot;blue&quot;]
+// Use unshift method if you don't mind mutating issue // If you want to avoid mutating issue const array = [3, 2, 1]  const newFirstElement = 4  const newArray = [newFirstElement].concat(array) // [ 4, 3, 2, 1 ]  console.log(newArray); 

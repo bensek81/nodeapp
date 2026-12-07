@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_use_sleep_function_in_c%2B%2B_windows__?
+#include &lt;chrono&gt; #include &lt;thread&gt;  std::this_thread::sleep_for(std::chrono::milliseconds(x));
+#include &lt;Windows.h&gt;  Sleep(number of milliseconds);
+// to use sleep function on windows with c++ #include &lt;Windows.h&gt; Sleep(3000) // based on milliseconds

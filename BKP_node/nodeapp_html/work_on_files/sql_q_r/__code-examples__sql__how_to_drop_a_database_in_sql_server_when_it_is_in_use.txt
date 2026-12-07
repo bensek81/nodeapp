@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_drop_a_database_in_sql_server_when_it_is_in_use__?
+BY LOVE SINGH  USE master; GO ALTER DATABASE OnlineRestaurant2  SET SINGLE_USER  WITH ROLLBACK IMMEDIATE; GO DROP DATABASE OnlineRestaurant2;

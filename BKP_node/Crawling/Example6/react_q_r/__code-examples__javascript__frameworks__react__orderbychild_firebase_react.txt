@@ -1,0 +1,4 @@
+__code-examples__javascript__frameworks__react__orderbychild_firebase_react__?
+firebase.database().ref('items/').orderByChild('letter').on('value', snapshot => {
+    snapshot.forEach(c => { i = c.val(); console.log(i.number, i.letter, i.date) })
+})

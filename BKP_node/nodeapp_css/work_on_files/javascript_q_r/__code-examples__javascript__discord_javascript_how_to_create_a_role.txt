@@ -1,0 +1,2 @@
+__code-examples__javascript__discord_javascript_how_to_create_a_role__?
+// Create a new role with data and a reason guild.roles.create({   data: {     name: 'Super Cool People',     color: 'BLUE',   },   reason: 'we needed a role for Super Cool People', })   .then(console.log)   .catch(console.error);

@@ -1,0 +1,2 @@
+__code-examples__cpp__ascii_allowed_in_c%2B%2B__?
+#include &lt;iostream&gt; int main() {   std::cout &lt;&lt; &quot;Printable ASCII [32..126]:\n&quot;;   for (char i = ' '; i &lt;= '~'; ++i) {     std::cout &lt;&lt; i &lt;&lt; ((i % 16 == 15) ? '\n' : ' ');   } }

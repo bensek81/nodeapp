@@ -1,0 +1,6 @@
+__code-examples__html__run_a_function_when_a_button_has_the_onclick__?
+var element = document.getElementById(&quot;elem&quot;); element.onclick = function(event) {   console.log(event); }
+&lt;script&gt; function myFunction() {   alert(&quot;ALERT THIS FUNCTION HAS RUNNED&quot;); } &lt;/script&gt; &lt;button onclick=&quot;myFunction&quot;&gt;click to run function&lt;/button&gt;
+&lt;script&gt;  function myFunction() {    alert(&quot;ALERT&quot;);  } &lt;/script&gt; &lt;button onclick=&quot;myFunction&quot;&gt;Click&lt;/button&gt;
+ document.getElementById(&quot;Save&quot;).onclick = function ()     {      alert(&quot;hello&quot;);      //validation code to see State field is mandatory.       }
+  &lt;img src=&quot;hospital.png&quot; id=&quot;hospitals&quot; onclick=&quot;damarkers();&quot;&gt;

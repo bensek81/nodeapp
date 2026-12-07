@@ -1,0 +1,7 @@
+__code-examples__php__php_int_to_string__?
+return strval($integer);
+$number = 11; // This echo strval($number); // Or This echo (String) $number; // Output // &quot;11&quot; // &quot;11&quot;
+$var = 5;  // Inline variable parsing echo &quot;I'd like {$var} waffles&quot;; // = &quot;I'd like 5 waffles  // String concatenation  echo &quot;I'd like &quot;.$var.&quot; waffles&quot;; // I'd like 5 waffles  // Explicit cast  $items = (string)$var; // $items === &quot;5&quot;;  // Function call $items = strval($var); // $items === &quot;5&quot;; 
+$num = &quot;3.14&quot;;  $int = (int)$num;//string to int $float = (float)$num;//string to float
+$myintvariable = intval($myvariable);
+phpCopy&lt;?php   $variable = 10; $string1 = strval($variable); echo &quot;The variable is converted to a string and its value is $string1.&quot;;   ?&gt; 

@@ -1,0 +1,4 @@
+__code-examples__css__em__?
+/*1em = 16*/ /*Best solution*/ body /*THis will set the body font to default size which is commonly 16px*/ {   font-size: 100% } /*Now you adjust element font-size according to the body*/ p {   font-size: .8em }
+$ brew cask install emacs
+$ elm diff Microsoft/elm-json-tree-view 1.0.0 2.0.0 This is a MAJOR change.  ---- JsonTree - MAJOR ----      Changed:       - parseString : String -&gt; Result String Node       + parseString : String -&gt; Result Error Node        - parseValue : Value -&gt; Result String Node       + parseValue : Value -&gt; Result Error Node  

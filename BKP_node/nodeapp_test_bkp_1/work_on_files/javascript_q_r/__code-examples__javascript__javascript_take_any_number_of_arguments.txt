@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_take_any_number_of_arguments__?
+function sum() {   // &quot;arguments&quot; is an object that can be converted to an Array   const args = Array.from(arguments);   return args.reduce((acc, next) =&gt; acc + next); }  sum(1, 2);       // 3 sum(1, 2, 3);    // 6 sum(1, 2, 3, 4); // 10

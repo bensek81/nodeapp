@@ -1,0 +1,4 @@
+__code-examples__java__java_shorthand_if__?
+//Clear example with good readabilty String var = &quot;Text&quot;; String shortHand = (var.equals(&quot;Text&quot;) ? &quot;Returns this if true&quot; : &quot;Returns this if false&quot;);  //Other example that is less readable int var = 9; int shortHand = var == 9 ? 1 : var++;  //Pseudo code // CONDITION ? returns when true : returns when false
+statement ? true 	: 	false   ^		  |	 ^			  ^ condition |   (instruction)   		  |  If the statement:     		  |	is true | is false --------------------------------------------------------------------------------  Example: int i = 10;  String out = i &gt; 8 ? &quot;Bigger than Eight!&quot; : &quot;Smaller than Eight!&quot;; System.out.println(out); 
+statement ? true : false

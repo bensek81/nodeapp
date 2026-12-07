@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__jquery__keyup__?
+var inputs = $('#formID').find('input[type="text"]');
+inputs.keyup(function() {
+   console.log($(this));
+});__code-examples__javascript__frameworks__jquery__jquery__keyup__?
+<input type="text" class="form-control" placeholder="Search" id="search_id"/>
+<script type="text/javascript">
+const log = document.getElementById('search_id');
+document.addEventListener('keyup', logKey);
+function logKey(e) {
+	const value=log.value;
+	if (e.key === 'Enter' || e.keyCode === 13) {
+		transmit({search: value});
+	}
+};
+</script>__code-examples__javascript__frameworks__jquery__jquery__keyup__?
+  // Similar to KeyUp but just called on input change (optimal for AJAX calls)
+  var input = $('#formID').find('input[type="text"]');
+  input.on('input',
+    function(){
+      console.log (input.val());
+    });

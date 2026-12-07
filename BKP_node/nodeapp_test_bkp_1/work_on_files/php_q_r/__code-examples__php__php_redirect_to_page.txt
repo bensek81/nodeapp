@@ -1,0 +1,7 @@
+__code-examples__php__php_redirect_to_page__?
+//PHP redirect  header(&quot;Location: https://www.codegrepper.com/my-redirect-page.php&quot;);  die();  
+&lt;?php   header(&quot;Location: (redirect url)&quot;); ?&gt;
+&lt;?php   header('Location: http://www.aaaa/index.php');   exit();		// useless to let script running ?&gt;  &lt;?php   // permanent redirection (default is 302, 303 for most robots)   header('Location: http://www.aaaa/index.php', true, 301);   exit();		// useless to let script running ?&gt;  // or a meta in html header (if html generation is initiated)  &lt;head&gt; 	&lt;meta http-equiv=&quot;Location&quot; content=&quot;http://www.aaaa/index.php&quot;&gt; &lt;/head&gt; // or waits 15s before redirection &lt;head&gt;   	&lt;meta http-equiv=&quot;refresh&quot; content=&quot;15;URL=http://www.aaaa/index.php&quot;&gt; &lt;/head&gt;  // or via javascript &lt;script&gt; 	window.location.replace('http://www.aaaa/index.php'); &lt;/script&gt;
+&lt; ?php header(&quot;Location: http://www.redirect.to.url.com/&quot;); ?&gt;
+header(&quot;Location: http://example.com&quot;); die();
+header(&quot;Location: /&quot;); exit();

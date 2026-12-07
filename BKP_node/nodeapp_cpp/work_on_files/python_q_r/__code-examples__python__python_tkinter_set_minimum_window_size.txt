@@ -1,0 +1,4 @@
+__code-examples__python__python_tkinter_set_minimum_window_size__?
+# Change window_name to the name of the window object, i.e. root window_name.geometry(&quot;500x500&quot;) # To ensure widgets resize: widget_name.pack(fill=&quot;both&quot;, expand=True)
+# Set min window size root = Tk() root.minsize(500, 500)
+window = Tk() #set window size window.geometry(&quot;widthxheight&quot;)

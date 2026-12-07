@@ -1,0 +1,4 @@
+__code-examples__php__wordpress_get_permalink__?
+// Get post permalink (you can use it inside a wp_query loop) &lt;?php the_permalink(); ?&gt; // or &lt;?php $link = get_the_permalink(); ?&gt;
+get_permalink();
+&lt;a href=&quot;&lt;?php the_permalink(); ?&gt;&quot;&gt;permalink&lt;/a&gt; 

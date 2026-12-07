@@ -1,0 +1,2 @@
+__code-examples__python__get_length_of_csv_file_with_python__?
+input_file = open(&quot;nameOfFile.csv&quot;,&quot;r+&quot;) reader_file = csv.reader(input_file) value = len(list(reader_file)) 

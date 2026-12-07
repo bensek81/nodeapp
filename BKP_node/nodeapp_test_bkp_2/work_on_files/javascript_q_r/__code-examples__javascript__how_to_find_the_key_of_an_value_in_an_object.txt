@@ -1,0 +1,3 @@
+__code-examples__javascript__how_to_find_the_key_of_an_value_in_an_object__?
+function getKeyByValue(object, value) {   return Object.keys(object).find(key =&gt; object[key] === value); }   const map = {&quot;first&quot; : &quot;1&quot;, &quot;second&quot; : &quot;2&quot;}; console.log(getKeyByValue(map,&quot;2&quot;));
+Object.keys(object).find(key =&gt; object[key] === value)

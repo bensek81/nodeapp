@@ -1,0 +1,3 @@
+__code-examples__sql__how_to_use_lower_case_in_mysql__?
++--------------------+ | LOWER('ATTENTION') | +--------------------+ | attention          | +--------------------+
+UPDATE my_table SET my_column = LOWER(my_column)

@@ -1,0 +1,2 @@
+__code-examples__html__javascript_onclick_parameters__?
+&lt;button onclick=&quot;myfunctionName('John')&quot;&gt;Click&lt;/button&gt;  &lt;script type=&quot;text/javascript&quot;&gt; 	function myfunctionName(String){ 		alert(String); 	} &lt;/script&gt; &lt;!-- Will Show an Alert Box Saying &quot;John&quot; --&gt;

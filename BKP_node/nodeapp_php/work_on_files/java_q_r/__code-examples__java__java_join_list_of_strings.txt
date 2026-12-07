@@ -1,0 +1,4 @@
+__code-examples__java__java_join_list_of_strings__?
+String string = list.stream().map(Object::toString).collect(Collectors.joining(&quot;&quot;));
+String result = String.join(&quot;,&quot;, list);
+List&lt;String&gt; list = Arrays.asList(&quot;a&quot;,&quot;b&quot;,&quot;c&quot;); String result = String.join(&quot;,&quot;, list);  System.out.println(result);		//prints a,b,c

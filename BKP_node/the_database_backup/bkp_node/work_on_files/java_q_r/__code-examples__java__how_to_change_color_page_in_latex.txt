@@ -1,0 +1,2 @@
+__code-examples__java__how_to_change_color_page_in_latex__?
+\documentclass{article} \usepackage{lipsum}% for auto generating text \usepackage{afterpage} \usepackage{xcolor} \begin{document} \lipsum[1-12] \pagecolor{yellow}\afterpage{\nopagecolor} \lipsum[22-30] \end{document} 

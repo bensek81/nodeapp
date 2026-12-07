@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_mouse_position_on_window_sfm%3B__?
+sf::Vector2i position = sf::Mouse::getPosition(window);  // position will contain the x and y of your mouse  position.x &gt;&gt; 0 position.y &gt;&gt; 0

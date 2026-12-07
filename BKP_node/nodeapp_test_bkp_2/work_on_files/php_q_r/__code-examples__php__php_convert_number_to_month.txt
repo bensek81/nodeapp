@@ -1,0 +1,4 @@
+__code-examples__php__php_convert_number_to_month__?
+$month = date(&quot;m&quot;,strtotime($mydate));
+$monthNum  = 3; $monthName = date('F', mktime(0, 0, 0, $monthNum, 10)); // March
+$monthNum  = 3; $dateObj   = DateTime::createFromFormat('!m', $monthNum); $monthName = $dateObj-&gt;format('F'); // March

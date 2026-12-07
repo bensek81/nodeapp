@@ -1,0 +1,6 @@
+__code-examples__javascript__frameworks__jquery__get_last_part_of_url_jquery__?
+// use this
+var part = [];
+var url = window.location.href;
+    part = (url.toString()).split('/') // this will give an array then choose your part by calling this array!! 
+// Hope this will help you!!!

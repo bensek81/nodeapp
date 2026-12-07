@@ -1,0 +1,6 @@
+__code-examples__java__android_date_time__?
+import java.time.*; LocalDateTime datetime = LocalDateTime.now(); 
+SimpleDateFormat.getDateInstance().format(Date())
+SimpleDateFormat.getDateTimeInstance().format(Date())
+SimpleDateFormat.getTimeInstance().format(Date())
+String dateStr = &quot;04/05/2010&quot;;   SimpleDateFormat curFormater = new SimpleDateFormat(&quot;dd/MM/yyyy&quot;);  Date dateObj = curFormater.parse(dateStr);  SimpleDateFormat postFormater = new SimpleDateFormat(&quot;MMMM dd, yyyy&quot;);   String newDateStr = postFormater.format(dateObj); 

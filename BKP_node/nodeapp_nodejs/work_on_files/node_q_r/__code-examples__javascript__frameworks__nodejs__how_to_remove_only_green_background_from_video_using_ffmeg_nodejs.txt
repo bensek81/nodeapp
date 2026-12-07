@@ -1,0 +1,2 @@
+__code-examples__javascript__frameworks__nodejs__how_to_remove_only_green_background_from_video_using_ffmeg_nodejs__?
+ffmpeg -i bg.jpg -i input.mp4 -filter_complex "[1:v]chromakey=0x3BBD1E:0.1:0.2[ckout];[0:v][ckout]overlay[o]" -map [o] -map 1:a output.mp4

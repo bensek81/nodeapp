@@ -1,0 +1,2 @@
+__code-examples__css__how_to_set_border_length_in_css_without_div__?
+div {   width   : 200px;   height  : 50px;      position: relative;   z-index : 1;   background: #eee; }  div:before {   content : &quot;&quot;;   position: absolute;   left    : 0;   bottom  : 0;   height  : 1px;   width   : 50%;  /* or 100px */   border-bottom:1px solid magenta; }

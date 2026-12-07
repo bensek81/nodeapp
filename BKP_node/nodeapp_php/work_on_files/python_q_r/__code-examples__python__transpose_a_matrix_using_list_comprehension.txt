@@ -1,0 +1,2 @@
+__code-examples__python__transpose_a_matrix_using_list_comprehension__?
+MT = [[0,0,0], [0,0,0], [0,0,0]] for ir in range(3):     for ic in range(3):         MT[ic][ir] = M[ir][ic] 

@@ -1,0 +1,7 @@
+__code-examples__php__php_array_join__?
+$arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot;, &quot;,$arr);
+$arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot;,&quot;,$arr);
+Definition and Usage The join() function returns a string from the elements of an array.  The join() function is an alias of the implode() function.  Note: The join() function accept its parameters in either order. However, for consistency with explode(), you should use the documented order of arguments.  Note: The separator parameter of join() is optional. However, it is recommended to always use two parameters for backwards compatibility.  Syntax join(separator,array)    Example Join array elements with a string:  &lt;?php $arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot; &quot;,$arr); ?&gt;    Output: Hello World! Beautiful Day!
+&lt;?php $arr = array('Hello','World!','Beautiful','Day!'); echo join(&quot; &quot;,$arr); ?&gt;
+// from PHP 8.0 (order parameters has been changed) $arr = array('Hello','World!','Beautiful','Day!'); echo join($arr, &quot;, &quot;);
+ $array1 = [1, 5, 64, 2, 6]; $array2 = [2, 1, 8, 3];  //Method 1: array_filter($array1, function($_){     global $array2;   return in_array($_, $array2); }); // Output: [0 =&gt; 1, 3 =&gt; 2]  //Method 2: array_intersect($array1, $array2); //Output: [0 =&gt; 1, 3 =&gt; 2] 

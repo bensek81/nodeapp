@@ -1,0 +1,5 @@
+__code-examples__python__python_clone_object__?
+import copy  new_ob = copy.deepcopy(old_ob)
+&gt;&gt;&gt; import copy &gt;&gt;&gt; nums = [1, 2, 3] &gt;&gt;&gt; data = {'a': 10, 'b': nums} &gt;&gt;&gt; data {'a': 10, 'b': [1, 2, 3]} &gt;&gt;&gt; data_copy = copy.copy(data) &gt;&gt;&gt; data_deep = copy.deepcopy(data) &gt;&gt;&gt; data_copy {'a': 10, 'b': [1, 2, 3]} &gt;&gt;&gt; data_deep {'a': 10, 'b': [1, 2, 3]} &gt;&gt;&gt; data_copy['a'] += 2 &gt;&gt;&gt; nums[1:1] = [254] &gt;&gt;&gt; data {'a': 10, 'b': [1, 254, 2, 3]} &gt;&gt;&gt; data_copy {'a': 12, 'b': [1, 254, 2, 3]} &gt;&gt;&gt; data_deep {'a': 10, 'b': [1, 2, 3]}
+&gt;&gt;&gt; import copy &gt;&gt;&gt; a = 0 &gt;&gt;&gt; b = 2 &gt;&gt;&gt; a = copy.copy(b) &gt;&gt;&gt; b += 1 &gt;&gt;&gt; a 2 &gt;&gt;&gt; b 3
+new_list = list.copy()  # returns a new list without modifying the orginal list. 

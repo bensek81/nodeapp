@@ -1,0 +1,5 @@
+__code-examples__shell__linux_find_text_in_files_recursively_-include__?
+grep -rnw '/path/to/somewhere/' -e 'pattern'
+# look for airflow Variable usage recursively in it's homepath # include only python and sql files in the search grep --include=\*.{py,sql} -rnw /home/airflow -e 'Variable'  # shows how to use exclude... it'll skip data or log files grep --exclude=\*.{data,log} -rnw . -e 'Variable'
+$ grep -r &quot;String to be searched goes here&quot; *
+grep --include=\*.{c,h} -rnw '/path/to/somewhere/' -e &quot;pattern&quot;

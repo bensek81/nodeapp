@@ -1,0 +1,2 @@
+__code-examples__html__css_padding_in_grid__?
+/* HTML */ &lt;div class=&quot;grid&quot;&gt; 	&lt;div class=&quot;grid-item&quot;&gt; 	&lt;div class=&quot;grid-item&quot;&gt; 	&lt;div class=&quot;grid-item&quot;&gt; &lt;/div&gt;  &lt;style&gt; /* CSS */ 	.grid { 		display: grid; 		grid-template-columns: 1fr 1fr; 		column-gap: 20px; /* this will put a gap of 20px between the columns of the grid */ 	} &lt;/style&gt;

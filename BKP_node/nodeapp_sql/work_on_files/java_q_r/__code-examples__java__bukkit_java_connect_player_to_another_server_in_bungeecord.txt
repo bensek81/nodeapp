@@ -1,0 +1,2 @@
+__code-examples__java__bukkit_java_connect_player_to_another_server_in_bungeecord__?
+//onEnable in Main class getServer().getMessenger().registerOutgoingPluginChannel(this, &quot;BungeeCord&quot;);  //When you want to connect the player //&quot;server&quot; is the server name the player should connect to //the variable &quot;player&quot; is the player you want to connect ByteArrayDataOutput out = ByteStreams.newDataOutput(); out.writeUTF(&quot;Connect&quot;); out.writeUTF(&quot;server&quot;); player.sendPluginMessage(main, &quot;BungeeCord&quot;, out.toByteArray());

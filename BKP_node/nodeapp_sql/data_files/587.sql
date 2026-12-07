@@ -1,0 +1,14 @@
+587
+
+Tue Oct 12 2021 10:54:33 GMT+0100 (GMT+01:00)
+
+ convert float to int sql
+
+Better to use CAST INT / CEILING / FLOOR:
+SELECT
+  CEILING(1235.53)
+SELECT
+  FLOOR(1235.53)
+SELECT
+  CAST(1235.53 AS INT)
+

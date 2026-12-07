@@ -1,0 +1,2 @@
+__code-examples__php__laravel_validation_unique_if_this_field_is_changed__?
+use Illuminate\Validation\Rule;  $request-&gt;validate([     'phone' =&gt; [         'required',         Rule::unique('table_name', 'column_name')-&gt;ignore($request-&gt;id),     ], ]);

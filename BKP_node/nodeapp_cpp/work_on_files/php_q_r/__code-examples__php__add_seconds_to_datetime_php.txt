@@ -1,0 +1,4 @@
+__code-examples__php__add_seconds_to_datetime_php__?
+date('Y-m-d H:i',strtotime('+1 hour +20 minutes',strtotime($start)));
+function seconds2human($ss) { $s = $ss%60; $m = floor(($ss%3600)/60); $h = floor(($ss%86400)/3600); $d = floor(($ss%2592000)/86400); $M = floor($ss/2592000);  return &quot;$M months, $d days, $h hours, $m minutes, $s seconds&quot;; }
+&lt;?php  $date = new DateTime(); echo $date-&gt;getTimestamp(). &quot;&lt;br&gt;&quot;; $date-&gt;add(new DateInterval('PT674165S')); // adds 674165 secs echo $date-&gt;getTimestamp(); ?&gt;

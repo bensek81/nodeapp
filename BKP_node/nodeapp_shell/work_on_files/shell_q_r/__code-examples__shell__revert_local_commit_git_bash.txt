@@ -1,0 +1,6 @@
+__code-examples__shell__revert_local_commit_git_bash__?
+git reset --soft HEAD~1
+$ git reset --soft HEAD~1
+$ git reset --hard HEAD~1 
+git revert &lt;the_commit_hash&gt;
+git reset &lt;commitId&gt; # Exemple git reset 5310517

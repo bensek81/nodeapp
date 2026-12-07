@@ -1,0 +1,2 @@
+__code-examples__sql__check_if_string_is_a_number_sql__?
+Select CASE WHEN isnumeric([fieldname]) THEN 'Valid' ELSE 'Invalid&quot; END 

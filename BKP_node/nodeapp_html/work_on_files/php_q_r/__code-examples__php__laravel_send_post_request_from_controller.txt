@@ -1,0 +1,2 @@
+__code-examples__php__laravel_send_post_request_from_controller__?
+use Illuminate\Support\Facades\Http;  $response = Http::post('http://example.com/users', [     'name' =&gt; 'Steve',     'role' =&gt; 'Network Administrator', ]);  // By default, data will be sent using the application/json content type

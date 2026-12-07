@@ -1,0 +1,2 @@
+__code-examples__php__php_timer__?
+$time_pre = microtime(true); exec(...); $time_post = microtime(true); $exec_time = $time_post - $time_pre;

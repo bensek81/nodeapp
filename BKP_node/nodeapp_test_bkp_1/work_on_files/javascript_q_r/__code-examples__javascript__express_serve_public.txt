@@ -1,0 +1,4 @@
+__code-examples__javascript__express_serve_public__?
+app.use('/', express.static('public'));
+ app.use('/static', express.static(__dirname + '/public'));  
+app.use(express.static('public')) 

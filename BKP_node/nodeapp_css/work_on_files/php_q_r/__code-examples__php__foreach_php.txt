@@ -1,0 +1,7 @@
+__code-examples__php__foreach_php__?
+$clothes = array(&quot;hat&quot;,&quot;shoe&quot;,&quot;shirt&quot;); foreach ($clothes as $item) { 	echo $item; }
+$arr&nbsp;=&nbsp;array(1,&nbsp;2,&nbsp;3,&nbsp;4); foreach&nbsp;($arr&nbsp;as&nbsp;&amp;$value)&nbsp;{ &nbsp;&nbsp;&nbsp;&nbsp;$value&nbsp;=&nbsp;$value&nbsp;*&nbsp;2; }
+for ($i = 0; $i &lt; count($array); $i++) {     echo $array[$i]['filename'];     echo $array[$i]['filepath']; }
+$arr = ['Item 1', 'Item 2', 'Item 3'];  foreach ($arr as $item) {   var_dump($item); }
+foreach (array_expression as $value)     statement foreach (array_expression as $key =&gt; $value)     statement 
+ $userDetails = array(     &quot;name&quot; =&gt; &quot;Salam Ali Ahasan&quot;,     &quot;education&quot; =&gt; &quot;MSC&quot;,     &quot;email&quot; =&gt; &quot;oti.007@gmail.com&quot;,    &quot;skills&quot; =&gt; &quot;Php&quot;,    &quot;experience&quot; =&gt; &quot;7 years&quot;,    &quot;location&quot; =&gt; &quot;Dhaka, Bangladesh&quot;,     &quot;profession&quot; =&gt; &quot;Programmer&quot; );   if(isset($userDetails)){               foreach ($userDetails as $userDetailsValue) {           echo $name=$userDetailsValue['name'];           echo $education=$userDetailsValue['education'];           echo $email=$userDetailsValue['email'];           echo $skills=$userDetailsValue['skills'];           echo $experience=$userDetailsValue['experience'];           echo $location=$userDetailsValue['location'];           echo $profession=$userDetailsValue['profession'];               }             }

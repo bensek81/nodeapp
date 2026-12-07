@@ -1,0 +1,30 @@
+__code-examples__javascript__frameworks__react__how_to_get_code_suggestions_for_react_components__?
+    import React, { Component } from 'react';
+    import PropTypes from 'prop-types';
+    import UiStore from './store';
+
+    /**
+     * @typedef Props
+     * @prop {UiStore} uiStore
+     */
+
+    /**
+     * @extends {Component<Props, {}>}}
+     */
+    export default class DeviceMirror extends Component {
+        static propTypes = {
+            // not needed for intellisense but prop validation does not hurt
+            uiStore: PropTypes.instanceOf(UiStore),
+        }
+        /**
+         * @param {Props} props - needed only when you don't write this.props....
+         */
+        constructor(props) {
+            super(props);
+            this.s = props.uiStore.str;
+        }
+        render() {
+            const { uiStore } = this.props;
+            return <p>{uiStore.str}</p>;
+        }
+    }

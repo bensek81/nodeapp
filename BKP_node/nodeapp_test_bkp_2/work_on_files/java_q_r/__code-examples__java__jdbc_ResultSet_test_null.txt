@@ -1,0 +1,2 @@
+__code-examples__java__jdbc_ResultSet_test_null__?
+int iVal = 0; ResultSet rs = magicallyAppearingStmt.executeQuery(query); if (rs.next()) {     iVal = rs.getInt(&quot;ID_PARENT&quot;);     if (rs.wasNull()) {         // handle NULL field value     } }

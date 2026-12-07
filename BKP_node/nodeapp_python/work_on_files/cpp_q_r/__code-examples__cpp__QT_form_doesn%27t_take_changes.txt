@@ -1,0 +1,2 @@
+__code-examples__cpp__QT_form_doesn%27t_take_changes__?
+delete your ui_nameOfUi.h then rebuild your whole project if(not_working){ 	close QT; 	delete projectName.pro.user;     delete ui_nameOfUi.h;     relaunch QT on your project;     reconfigure your project;     rebuild your whole project; }

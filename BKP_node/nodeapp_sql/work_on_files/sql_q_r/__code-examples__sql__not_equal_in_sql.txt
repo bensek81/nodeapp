@@ -1,0 +1,5 @@
+__code-examples__sql__not_equal_in_sql__?
+Equal to						=		= A1 = B1	The formula returns TRUE if a value in cell A1 is equal to the values in cell B1; FALSE otherwise. Not equal to				    &lt;&gt;		= A1 &lt;&gt; B1	The formula returns TRUE if a value in cell A1 is not equal to the value in cell B1; FALSE otherwise. Greater than					&gt;		= A1 &gt; B1	The formula returns TRUE if a value in cell A1 is greater than a value in cell B1; otherwise it returns FALSE. Less than						&lt;		= A1 &lt; B1	The formula returns TRUE if a value in cell A1 is less than in cell B1; FALSE otherwise. Greater than or equal to	   &gt;=		= A1 &gt;= B1	The formula returns TRUE if a value in cell A1 is greater than or equal to the values in cell B1; FALSE otherwise. Less than or equal to		   &lt;=		= A1 &lt;= B1	The formula returns TRUE if a value in cell A1 is less than or equal to the values in cell B1; FALSE otherwise.
+&lt;&gt;	Not equal. Note: In some versions of SQL this operator may be written as !=  Example sql query:  1) Selecting groceries where price is not 20 SELECT * FROM Grocery WHERE Price &lt;&gt; 20;
+&lt;&gt; Not Equal  != Not Equal
+row &lt;&gt; value

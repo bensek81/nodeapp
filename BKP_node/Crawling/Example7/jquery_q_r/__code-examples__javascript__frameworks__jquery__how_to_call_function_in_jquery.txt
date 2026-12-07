@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__jquery__how_to_call_function_in_jquery__?
+$(document).ready(function() {
+  $('#btnSun').click(myFunction);
+});
+
+function myFunction() {
+  alert('hi');
+}

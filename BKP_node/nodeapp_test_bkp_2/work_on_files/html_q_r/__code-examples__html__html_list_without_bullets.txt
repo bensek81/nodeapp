@@ -1,0 +1,7 @@
+__code-examples__html__html_list_without_bullets__?
+ul {   list-style-type: none; } /* if you want to remove indentation , set padding: 0 and margin: 0 */  /* if you want inline code*/ &lt;ul style=&quot;list-style: none;&quot;&gt;     &lt;li&gt;...&lt;/li&gt; &lt;/ul&gt;
+list-style-type: none;
+#my-list-element {   list-style-type: none;   padding-left: 0px; }
+style=&quot;list-style-type:none;&quot;
+ul {   list-style-type: none;   padding: 0;   margin: 0; } 
+/* Manually Add Bullets to Elements in HTML Page*/ ul{   position: relative; } ul li{   list-style: none; } ul li::after{   content: &quot;&quot;;   position: absolute;   width: 10px;   height: 10px;   border-radius: 50%;   background-color: #f00;   top: 2px;   left: -8px;   /* + or - top and left according to your style, so that they look perfect*/ }

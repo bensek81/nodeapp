@@ -1,0 +1,4 @@
+__code-examples__javascript__how_to_check_whether_a_string_contains_a_substring_in_typescript_online__?
+const string = &quot;foo&quot;; const substring = &quot;oo&quot;;  console.log(string.includes(substring));
+const test = 'Hello World'; if (test.includes('World')) {    // Found world }
+const string = &quot;https://dmzlgw-bhdcdev.test.att.com&quot;; const substring = &quot;att.com&quot;;  console.log(string.includes(substring));

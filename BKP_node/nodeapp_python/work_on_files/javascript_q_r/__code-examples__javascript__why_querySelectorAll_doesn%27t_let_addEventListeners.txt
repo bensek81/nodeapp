@@ -1,0 +1,2 @@
+__code-examples__javascript__why_querySelectorAll_doesn%27t_let_addEventListeners__?
+/* Adding animation to a class called home */  const home= document.querySelector('.home') const animate= document.querySelectorAll('.class_name');  animate.forEach(any_name =&gt;     any_name.addEventListener('click', function () {         home.style.animation = &quot;your animation&quot;; }));

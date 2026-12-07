@@ -1,0 +1,4 @@
+__code-examples__php__laravel%2Fui_for_laravel_7__?
+composer require laravel/ui    // Generate basic scaffolding... php artisan ui bootstrap php artisan ui vue php artisan ui react  // Generate login / registration scaffolding... php artisan ui bootstrap --auth php artisan ui vue --auth php artisan ui react --auth
+composer require laravel/ui			// install laravel/ui  // **optional** php artisan ui bootstrap --auth		// login-reg scaffolinding 
+composer require laravel/ui:^2.4

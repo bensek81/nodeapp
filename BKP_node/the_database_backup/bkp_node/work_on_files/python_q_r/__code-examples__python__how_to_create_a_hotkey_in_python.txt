@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_a_hotkey_in_python__?
+import keyboard import time # Using time.sleep, we can dramatically decrease the amount of CPU our program # uses.  hotkey = &quot;shift + ctrl + F2&quot; # Remember that the order in which the hotkey is set up is the order you # need to press the keys.  while True:   if keyboard.is_pressed(hotkey):     print(&quot;Hotkey is being pressed&quot;)     time.sleep(0.05)   time.sleep(0.01)

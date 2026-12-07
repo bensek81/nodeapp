@@ -1,0 +1,4 @@
+__code-examples__python__python_pip_not_working__?
+Correct command: python -m pip install modulename Alternative(if it doesn't work): py.exe -m pip install modulename
+If youre in windows, try: python -m pip install &lt;lib&gt;
+Make sure pip is added to the PATH variable

@@ -1,0 +1,2 @@
+__code-examples__java__jaxb_exclude_field__?
+import javax.xml.bind.annotation.XmlTransient;   @XmlTransient private String somefield; //field to be excluded

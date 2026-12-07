@@ -1,0 +1,7 @@
+__code-examples__javascript__change_image_src_jquery__?
+//change image src with jquery  $(&quot;#myImageID&quot;).attr(&quot;src&quot;,&quot;images/my_other_image.png&quot;);    //change image src plain javascript  document.getElementById('myImageID').src=&quot;images/my_other_image.png&quot;;  
+$(document).ready(function () {     $('img').click(function(){         $(this).attr('src','images/download.jpeg')       }) })
+$(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;);
+&lt;img id=&quot;my_image&quot; src=&quot;first.jpg&quot;/&gt; &lt;script&gt; //Then you can change the src of your image with jQuery like this: $(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;); &lt;/script&gt;
+$(&quot;#my_image&quot;).attr(&quot;src&quot;,&quot;second.jpg&quot;); 
+//img is the attribute tag you can use #id if you want  $(&quot;img&quot;).click(function () {                     // Change src attribute of image                     $(this).attr(&quot;src&quot;, &quot;images/card-front.jpg&quot;);                 });

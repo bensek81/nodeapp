@@ -1,0 +1,4 @@
+__code-examples__shell__case_syntax_shell__?
+case word in    pattern1)       # Statement(s) to be executed if pattern1 matches       ;;    pattern2)       # Statement(s) to be executed if pattern2 matches       ;;    pattern3)       # Statement(s) to be executed if pattern3 matches       ;;    *)      # Default condition to be executed      ;; esac 
+case &quot;$1&quot; in         start)             start ;;         stop)             stop ;;         restart)             stop; start ;;         *)             echo $&quot;Usage: $0 {start|stop|restart}&quot;             exit 1 esac
+#!/bin/sh  echo &quot;Please talk to me ...&quot; while : do   read INPUT_STRING   case $INPUT_STRING in 	hello) 		echo &quot;Hello yourself!&quot; 		;; 	bye) 		echo &quot;See you again!&quot; 		break 		;; 	*) 		echo &quot;Sorry, I don't understand&quot; 		;;   esac done echo  echo &quot;That's all folks!&quot;

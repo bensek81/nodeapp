@@ -1,0 +1,3 @@
+__code-examples__html__css_100%25_height__?
+&lt;!DOCTYPE html&gt; &lt;html&gt;   &lt;head&gt;     &lt;title&gt;100% height&lt;/title&gt;     &lt;style&gt;       html,       body {         height: 100%;         margin: 0;       }       .container {         height: 100%;         background: #000; /* to see the effect */       }     &lt;/style&gt;   &lt;/head&gt;   &lt;body&gt;     &lt;div class=&quot;container&quot;&gt;&lt;/div&gt;   &lt;/body&gt; &lt;/html&gt; 
+.left {   height: 100vh;   width: 50%;   background-color: grey;   float: left; }  .right {   height: 100vh;   width: 50%;   background-color: red;   float: right; }

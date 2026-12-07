@@ -1,0 +1,7 @@
+__code-examples__python__python_list_files_in_current_directory__?
+import os  files = os.listdir('.') print(files) for file in files:   # do something   
+from shutil import copyfile copyfile(src, dst)
+import os def fn():       # 1.Get file names from directory     file_list=os.listdir(r&quot;C:\Users&quot;)     print (file_list)   #2.To rename files fn()
+lstJson = [f for f in os.listdir(str(self.pathJson)) if f.endswith('.json')]         return lstJson
+import os #this command will store all .txt files in same directories ALL_FILES_IN_DIR = [ELEM for ELEM in os.listdir() if &quot;txt&quot; in ELEM]  #ALL DIRETORIES  ALL_DIR = [ELEM for ELEM in os.listdir() if &quot;.&quot; not in ELEM] 
+from os import listdir file_list = listdir(folder_path)

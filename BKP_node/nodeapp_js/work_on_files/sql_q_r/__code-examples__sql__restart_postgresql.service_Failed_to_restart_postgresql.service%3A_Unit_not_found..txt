@@ -1,0 +1,2 @@
+__code-examples__sql__restart_postgresql.service_Failed_to_restart_postgresql.service%3A_Unit_not_found.__?
+systemctl list-units|grep postgresql service postgresql-12.service restart

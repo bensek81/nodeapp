@@ -1,0 +1,5 @@
+__code-examples__php__when_to_use_pluck_method_in_laravel__?
+$users = User::all()-&gt;pluck('field_name'); //for keys instead of [User::all()-&gt;pluck('id');] use $user_ids = User::all()-&gt;modelKeys();
+// QUESTION When We should use Pluck method in laravel???  // ANSWER You might often run into a situation where you have to  extract certain values (excluding the keys) from a collection  then you should use pluck(). i.e (when you only need value, not the key)    //Example 1 let we have a list of results and we only need the value of one colum  $attendees = collect([     ['name' =&gt; 'Bradmen', 'email' =&gt; 'bradmen@gmail.com', 'city' =&gt; 'London'],     ['name' =&gt; 'Jhon Doe', 'email' =&gt; 'doe@gmail.com', 'city' =&gt; 'paris'],     ['name' =&gt; 'Martin', 'email' =&gt; 'martin@gmail.com', 'city' =&gt; 'washington'], ]);  $names = $attendees-&gt;pluck('name') //Reult ['Bradmen', 'Jhon Doe', 'Martin'];  //Example 2 OR You can use like this    $users = User::all(); $usernames = $users-&gt;pluck('username'); 
+$name = DB::table('users')-&gt;where('name', 'John')-&gt;pluck('name');
+$users = Users::pluck('name','email'); dd($users);

@@ -1,0 +1,3 @@
+__code-examples__javascript__query_params_in_next_js__?
+Consider the following page: pages/post/[pid].js:  import { useRouter } from 'next/router'  const Post = () =&gt; {   const router = useRouter()   const { pid } = router.query    return &lt;p&gt;Post: {pid}&lt;/p&gt; }  export default Post  https://stackoverflow.com/questions/43862600/how-can-i-get-query-string-parameters-from-the-url-in-next-js
+import { useRouter } from 'next/router'; const { query } = useRouter(); console.log(query.search) // for www.abc.com?search=xyz

@@ -1,0 +1,3 @@
+__code-examples__java__how_does_multiplication_works_in_Java__?
+Java provides several arithmetic operations that you can use in your programs.   In order to multiply numbers in Java, we will use the asterisk (*) between each number or variable
+public class SumOfElements {      public static void main(String[] args){          int[] a = {1,2,3,4,5};               int sum = sumArray(a);         int result = multiply(5,10);   }      private static int multiply(int i , int j) {          int k = 1;     int sum = 0;          while(k &lt;= j)     {       sum = sum + i;       k++;     }          

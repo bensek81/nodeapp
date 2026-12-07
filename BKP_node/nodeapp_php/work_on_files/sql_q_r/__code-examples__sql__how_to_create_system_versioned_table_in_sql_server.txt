@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_create_system_versioned_table_in_sql_server__?
+CREATE TABLE Department (     DeptID INT NOT NULL PRIMARY KEY CLUSTERED   , DeptName VARCHAR(50) NOT NULL   , ManagerID INT NULL   , ParentDeptID INT NULL   , SysStartTime DATETIME2 GENERATED ALWAYS AS ROW START NOT NULL   , SysEndTime DATETIME2 GENERATED ALWAYS AS ROW END NOT NULL   , PERIOD FOR SYSTEM_TIME (SysStartTime,SysEndTime) ) WITH (SYSTEM_VERSIONING = ON); 

@@ -1,0 +1,2 @@
+__code-examples__javascript__next_js_script_tag__?
+import Head from &quot;next/head&quot;;  // Add this wherever you render your code... &lt;Head&gt;     &lt;script dangerouslySetInnerHTML={{ __html: `YOUR SCRIPT CODE GOES HERE` }} /&gt; &lt;/Head&gt;

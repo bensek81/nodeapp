@@ -1,0 +1,2 @@
+__code-examples__javascript__simple_node_rest__?
+const express = require('express') const router = express.Router()  const handleGetService = require('../myservice')  router.get('/', handleGetService);

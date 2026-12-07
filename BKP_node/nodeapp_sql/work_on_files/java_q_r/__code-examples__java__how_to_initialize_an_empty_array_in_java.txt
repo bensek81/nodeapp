@@ -1,0 +1,5 @@
+__code-examples__java__how_to_initialize_an_empty_array_in_java__?
+int[] numbers = new int[5]; /* Empty array of type int and size 5 */ String[] names = new String[10]; /* Empty array of type string and size 10 */
+//where n is the length you want the array to be // for integer array int[] intArray = new int[n]; // for String array String[] strArray = new String[n];
+String [] names = new String[0];  // or   int [] ages = {} 
+public static void main(String args[]) {     int array[] = new int[4];     int number = 5, i = 0,j = 0;     while (i&lt;4){         array[i]=number;         i=i+1;     }     while (j&lt;4){         System.out.println(array[j]);         j++;     } }

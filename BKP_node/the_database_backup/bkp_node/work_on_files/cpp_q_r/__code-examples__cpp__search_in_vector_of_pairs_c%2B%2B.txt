@@ -1,0 +1,3 @@
+__code-examples__cpp__search_in_vector_of_pairs_c%2B%2B__?
+bool isEqual(const std::pair&lt;std::string, int&gt;&amp; element) {     return element.first ==  User.name; } it = std::find_if( sortList.begin(), sortList.end(), isEqual ); 
+auto it = std::find_if( sortList.begin(), sortList.end(),     [&amp;User](const std::pair&lt;std::string, int&gt;&amp; element){ return element.first == User.name;} ); 

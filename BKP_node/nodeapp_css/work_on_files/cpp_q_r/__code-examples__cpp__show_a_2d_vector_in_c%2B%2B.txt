@@ -1,0 +1,2 @@
+__code-examples__cpp__show_a_2d_vector_in_c%2B%2B__?
+// A recursive function able to print a vector // of an arbitrary amount of dimensions. template&lt;typename T&gt; static void show(T vec) {   std::cout &lt;&lt; vec; }   template&lt;typename T&gt; static void show(std::vector&lt;T&gt; vec) {   int size = vec.size();   if (size &lt;= 0) {     std::cout &lt;&lt; &quot;invalid vector&quot;;     return;   }   std::cout &lt;&lt; '{';   for (int l = 0; l &lt; size - 1; l++) {     show(vec[l]);     std::cout &lt;&lt; ',';   }   show(vec[size - 1]);   std::cout &lt;&lt; '}'; }

@@ -1,0 +1,2 @@
+__code-examples__cpp__insert_elements_in_array_in_c%2B%2B11__?
+int main() {     int array[10];     for(int &amp;i : array){         std::cin &gt;&gt; i;     } } 

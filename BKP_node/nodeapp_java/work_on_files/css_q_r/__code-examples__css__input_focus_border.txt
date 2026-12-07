@@ -1,0 +1,7 @@
+__code-examples__css__input_focus_border__?
+textarea:focus, input:focus{     outline: none; }
+input:focus {     outline: none !important; }
+input:focus{ 	border-color: inherit;     -webkit-box-shadow: none; 	box-shadow: none; }
+//SCSS format  input{   &amp;:focus {      outline: none !important;     } } textarea{   &amp;:focus {      outline: none !important;     } }  
+input:focus, textarea:focus {     background-color: #FFFF66;     border: 1px solid #F47E58; }                 
+.input:focus {     outline: none !important;     border:1px solid red;     box-shadow: 0 0 10px #719ECE; }

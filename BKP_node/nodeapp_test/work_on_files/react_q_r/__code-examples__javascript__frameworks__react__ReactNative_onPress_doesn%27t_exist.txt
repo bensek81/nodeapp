@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__react__ReactNative_onPress_doesn%27t_exist__?
+<TouchableOpacity style={{backgroundColor: "red", padding: 20}} onPress={()=> {
+    console.log('does not work');
+    }
+  }>
+  <Text>X</Text>
+</TouchableOpacity>

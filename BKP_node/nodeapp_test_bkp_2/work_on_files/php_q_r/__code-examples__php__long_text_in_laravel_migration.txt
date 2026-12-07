@@ -1,0 +1,3 @@
+__code-examples__php__long_text_in_laravel_migration__?
+Schema::table('posts', function (Blueprint $table) {     $table-&gt;unsignedBigInteger('user_id');      $table-&gt;foreign('user_id')-&gt;references('id')-&gt;on('users'); }); OR Schema::table('posts', function (Blueprint $table) {     $table-&gt;foreignId('user_id')-&gt;constrained(); });
+Schema::create('posts', function ($table) {     $table-&gt;increments('id');     $table-&gt;integer('user_id');     // ...     $table-&gt;longText('description');     // ... } 

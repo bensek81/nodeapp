@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            <%= title %>
+            </title>
+            <link rel='stylesheet' href='/stylesheets/style.css' />
+        </head>
+        <body>
+        <a href="/file/checkData/" target="_parent"  class="btn btn-sm btn-success float-right">Check files registred data</a>
+<a href="/file/files/" target="_parent"  class="btn btn-sm btn-success float-right">Show available files list</a>
+<a href="/links/links-list/" target="_parent"  class="btn btn-sm btn-success float-right">Links list</a>
+<a href="/read/" target="_parent"  class="btn btn-sm btn-success float-right">Datatable listing</a>
+<a href="/form/" target="_parent"  class="btn btn-sm btn-success float-right">Add a new record</a>    
+        <% include partials/address_port_value.ejs %>
+            <h1>
+                <%= title %>
+                </h1>
+                <p>
+                    Welcome to 
+                    <%= title %>
+                    </p>
+                </body>
+            </html>

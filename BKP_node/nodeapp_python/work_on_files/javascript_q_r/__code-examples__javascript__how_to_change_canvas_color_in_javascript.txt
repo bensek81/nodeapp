@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_change_canvas_color_in_javascript__?
+let canvas = document.getElementById(&quot;canvas&quot;); let ctx = canvas.getContext(&quot;2d&quot;);  ctx.fillStyle = &quot;#ff0000&quot;; ctx.fillRect(20, 20, 150, 100);  

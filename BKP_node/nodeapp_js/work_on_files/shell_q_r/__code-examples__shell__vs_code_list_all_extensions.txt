@@ -1,0 +1,3 @@
+__code-examples__shell__vs_code_list_all_extensions__?
+code --list-extensions | % { &quot;code --install-extension $_&quot; } 
+code --list-extensions

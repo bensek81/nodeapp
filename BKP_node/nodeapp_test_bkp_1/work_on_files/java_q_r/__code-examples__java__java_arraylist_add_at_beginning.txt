@@ -1,0 +1,3 @@
+__code-examples__java__java_arraylist_add_at_beginning__?
+list.add(0, yourObject);
+//create an ArrayList   ArrayList&lt;String&gt; myList                  = new ArrayList&lt;String&gt;();          //some items to ArrayList myList.add(&quot;One&quot;); myList.add(&quot;Two&quot;); myList.add(&quot;Three&quot;);  /* * To insert element at beginning of ArrayList * use add method of ArrayList class with index 0 */  myList.add(0, &quot;Zero&quot;);

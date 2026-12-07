@@ -1,0 +1,2 @@
+__code-examples__cpp__composition_namespaces_c%2B%2B__?
+namespace foo {     int var = 0;     // more declarations }  namespace bar {     int var = 1;     // more declarations }  namespace baz {     // composition of namespaces foo and bar     using namespace foo;     using namespace bar;  }

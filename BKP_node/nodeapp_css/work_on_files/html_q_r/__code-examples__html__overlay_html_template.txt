@@ -1,0 +1,3 @@
+__code-examples__html__overlay_html_template__?
+&lt;div class=&quot;imagebg&quot; data-overlay=&quot;5&quot;&gt; 	&lt;div class=&quot;background-image-holder&quot;&gt; 		&lt;img alt=&quot;background&quot; src=&quot;img/file.jpg&quot; /&gt; 	&lt;/div&gt; 	&lt;div class=&quot;container&quot;&gt; 		Content 	&lt;/div&gt; &lt;/div&gt; 					
+{% for instance in object_list %}     &lt;div align=&quot;center&quot;&gt;         &lt;a href=&quot;#overlay{{ instance.pk }}&quot;&gt;{{ instance.international_title }}&lt;/a&gt;     &lt;/div&gt;     &lt;div id=&quot;overlay{{ instance.pk }}&quot;&gt;     &lt;p&gt;{{ instance.international_short_description }}&lt;p&gt;     &lt;/div&gt; {% endfor %}

@@ -1,0 +1,4 @@
+__code-examples__cpp__absolute_difference_c%2B%2B__?
+#include &lt;iostream&gt; #include &lt;cstdlib&gt; using namespace std;  int main() { 	int x = -5; 	long y = -2371041;  	int a = abs(x); 	long b = abs(y);  	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; x &lt;&lt; &quot;) = |&quot; &lt;&lt; x &lt;&lt; &quot;| = &quot; &lt;&lt; a &lt;&lt; endl; 	cout &lt;&lt; &quot;abs(&quot; &lt;&lt; y &lt;&lt; &quot;) = |&quot; &lt;&lt; y &lt;&lt; &quot;| = &quot; &lt;&lt; b &lt;&lt; endl; }  /* output abs(-5) = |-5| = 5 abs(-2371041) = |-2371041| = 2371041*/
+[Mathematics] |x| = abs(x) [C++ Programming]
+val1 = abs(22);  val2 = abs(-43);     cout &lt;&lt; &quot;abs(22) = &quot; &lt;&lt; val1 &lt;&lt; &quot;\n&quot;;  cout &lt;&lt; &quot;abs(-43) = &quot; &lt;&lt; val2 &lt;&lt; &quot;\n&quot;;

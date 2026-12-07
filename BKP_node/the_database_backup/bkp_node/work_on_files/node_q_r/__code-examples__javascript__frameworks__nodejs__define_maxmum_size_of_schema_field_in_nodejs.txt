@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__nodejs__define_maxmum_size_of_schema_field_in_nodejs__?
+db.createCollection("people", {
+   validator: {
+      $jsonSchema: {
+         bsonType: "object",
+         required: [ "name" ],
+         properties: {
+            name: {
+               bsonType: ["string"],
+               description: "must be a string"
+            },
+            friends: {
+               bsonType: ["array"],
+               items : { bsonType: ["string"] },
+               minItems: 0,
+               maxItems: 10,
+               description: "must be a array of string and max is 10"
+            }
+         }
+      }
+   }
+});

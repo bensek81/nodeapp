@@ -1,0 +1,5 @@
+__code-examples__php__%3F%3F_ternary_operator_in_php__?
+(Condition) ? (Statement1) : (Statement2); 
+&lt;?php $marks=40; print ($marks&gt;=40) ? &quot;pass&quot; : &quot;Fail&quot;; ?&gt;
+echo $color = $color ?? 'red';	//if value not exists then assign to them.
+&lt;?php  $is_user_logged_in = false;  $title = $is_user_logged_in ? 'Logout' : 'Login';Code language: HTML, XML (xml)

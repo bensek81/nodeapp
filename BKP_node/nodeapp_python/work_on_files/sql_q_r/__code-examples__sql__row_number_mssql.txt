@@ -1,0 +1,6 @@
+__code-examples__sql__row_number_mssql__?
+USE AdventureWorks2012;   GO   SELECT FirstName, LastName, TerritoryName, ROUND(SalesYTD,2,1) AS SalesYTD,   ROW_NUMBER() OVER(PARTITION BY TerritoryName ORDER BY SalesYTD DESC)    AS Row   FROM Sales.vSalesPerson   WHERE TerritoryName IS NOT NULL AND SalesYTD &lt;&gt; 0   ORDER BY TerritoryName;   
+SELECT  &nbsp;&nbsp; ROW_NUMBER() OVER (  ORDER BY first_name &nbsp;&nbsp; ) row_num, &nbsp;&nbsp; first_name,  &nbsp;&nbsp; last_name,  &nbsp;&nbsp; city FROM  &nbsp;&nbsp; sales.customers; 
+ROW_NUMBER() OVER (ORDER BY 'Column_Name' DESC) as ROW_NUMBER   select ROW_NUMBER() OVER(PARTITION BY WorkOrderID ORDER BY WorkOrderID ASC)      AS Row#, * from TableName
+                                     SELECT     ROW_NUMBER() OVER ( 	ORDER BY first_name    ) row_num,    first_name,     last_name,     city FROM     sales.customers;
+USE AdventureWorks2012;   GO   WITH OrderedOrders AS   (       SELECT SalesOrderID, OrderDate,       ROW_NUMBER() OVER (ORDER BY OrderDate) AS RowNumber       FROM Sales.SalesOrderHeader    )    SELECT SalesOrderID, OrderDate, RowNumber     FROM OrderedOrders    WHERE RowNumber BETWEEN 50 AND 60;   

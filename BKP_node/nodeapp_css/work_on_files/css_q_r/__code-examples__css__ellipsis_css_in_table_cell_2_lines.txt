@@ -1,0 +1,2 @@
+__code-examples__css__ellipsis_css_in_table_cell_2_lines__?
+&lt;p className=&quot;text-bold-500 mb-0&quot;&gt;{row.BusinessDescription.length &gt; 100 ? `${row.BusinessDescription.slice(0, 100)}...` : row.BusinessDescription}&lt;/p&gt; 

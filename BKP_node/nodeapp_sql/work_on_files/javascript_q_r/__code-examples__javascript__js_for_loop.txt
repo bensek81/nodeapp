@@ -1,0 +1,7 @@
+__code-examples__javascript__js_for_loop__?
+var colors=[&quot;red&quot;,&quot;blue&quot;,&quot;green&quot;]; for (let i = 0; i &lt; colors.length; i++) {    console.log(colors[i]); }
+var i; //defines i for (i = 0; i &lt; 5; i++) { //starts loop   console.log(&quot;The Number Is: &quot; + i); //What ever you want }; //ends loop //Or: console.log(&quot;The Number Is: &quot; + 0); console.log(&quot;The Number Is: &quot; + 1); console.log(&quot;The Number Is: &quot; + 2); console.log(&quot;The Number Is: &quot; + 3); console.log(&quot;The Number Is: &quot; + 4); //They do the same thing! //Hope I helped!
+for (var i; i &lt; 10; i++) {    }
+let array = ['Item 1', 'Item 2', 'Item 3'];  array.forEach(item =&gt; { 	console.log(item); // Logs each 'Item #' });
+/* The for loop is very useful in JavaScript syntax: for (initialiser; condition; increment) { 	code } */ // print each number between 0 and 9 for (let i = 0; i &lt; 10; i++) { 	console.log(i); }  // for loops are useful when working with arrays let array = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]; // print each element in the array for (let i = 0; i &lt; array.length; i++) { 	console.log(array[i]); }  /* Often for loops start at 0 rather than 1 because they are so commonly used with arrays. */
+i = 20 for (var n = 0;n == i;n++){  	console.log(&quot;20 Times&quot;);  }

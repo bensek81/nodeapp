@@ -1,0 +1,2 @@
+__code-examples__java__get_device_id_programmatically_android__?
+//first add this to mainfirst &lt;uses-permission android:name=&quot;android.permission.READ_PHONE_STATE&quot;/&gt;  //and this in java TelephonyManager telephonyManager = (TelephonyManager)getSystemService(Context.TELEPHONY_SERVICE); telephonyManager.getDeviceId();

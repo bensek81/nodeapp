@@ -1,0 +1,6 @@
+__code-examples__shell__tar_directory__?
+# gzip my-folder-name # # flags: # 	z = filter the archive through gzip # 	c = create a new archive # 	v = verbosely list files processed # 	f = use archive file or device ARCHIVE # # Example: tar -zcvf my-filename.tar.gz my-folder-name
+tar -czvf name-of-archive.tar.gz&nbsp;/path/to/directory-or-file
+tar -czvf archive.tar.gz stuff
+tar cf ostechnix.tar ostechnix/ # Here, c flag refers create new archive and f refers the file name.
+tar a directory linux

@@ -1,0 +1,6 @@
+__code-examples__css__font_face_html__?
+@font-face {   // Defining what the font will be called   font-family: thisSpecialFont;   // Linking to the font file   src: url(linkToFontFile.woff); } body {   font-family: thisSpecialFont; }
+@font-face { font-family: 'PacificoRegular'; src: url('Pacifico-webfont.eot'); src: url('Pacifico-webfont.eot?#iefix') format('embedded-opentype'), url('Pacifico-webfont.woff') format('woff'), url('Pacifico-webfont.ttf') format('truetype'), url('Pacifico-webfont.svg#PacificoRegular') format('svg'); font-weight: normal; font-style: normal; }
+@font-face {  font-family: &quot;The name of your font for your file&quot;;  src: url(&quot;The link to your .ttf or .otf file&quot;); }
+@font-face {   font-family: &quot;Open Sans&quot;;   src: url(&quot;/fonts/OpenSans-Regular-webfont.woff2&quot;) format(&quot;woff2&quot;),        url(&quot;/fonts/OpenSans-Regular-webfont.woff&quot;) format(&quot;woff&quot;); } 
+@font-face { font-family: 'meine-schrift';              src: url('pfad/zu/meinerschrift.ttf') format('truetype'); }  

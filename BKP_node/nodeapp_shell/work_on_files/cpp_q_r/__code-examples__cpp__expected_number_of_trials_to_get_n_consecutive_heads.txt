@@ -1,0 +1,2 @@
+__code-examples__cpp__expected_number_of_trials_to_get_n_consecutive_heads__?
+#include &quot;bits/stdc++.h&quot; using namespace std;    // Driver Code int main() {     int N = 3;        // Formula for number of trails for     // N consecutive heads     cout &lt;&lt; pow(2, N + 1) - 2;     return 0; }

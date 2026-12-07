@@ -1,0 +1,2 @@
+__code-examples__shell__bash_add_chr_to_beginning_of_vcf__?
+# Example usage: awk '{if($0 !~ /^#/) print &quot;chr&quot;$0; else print $0}' input.vcf # This converts a vcf file with numeric genome coordinates to one with  # chr in front of the chromosome number.   # Note, this command does the opposite operation, if needed: awk '{gsub(/^chr/,&quot;&quot;); print}' input.vcf

@@ -1,0 +1,4 @@
+__code-examples__python__python_copy_paste_file__?
+#shutil module has many methods you can use from shutil import copyfile copyfile(source, destination) # Copy the contents of the file named src to a file named dst. Both src and dst need to be the entire filename of the files, including path. # The destination location must be writable; otherwise, an IOError exception will be raised. # If dst already exists, it will be replaced. # Special files such as character or block devices and pipes cannot be copied with this function. # With copy, src and dst are path names given as strs.
+from shutil import copyfile copyfile(src, dst)
+import shutil  original = r'original path where the file is currently stored\file name.file extension' target = r'target path where the file will be copied\file name.file extension'  shutil.copyfile(original, target) 

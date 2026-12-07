@@ -1,0 +1,4 @@
+__code-examples__python__taking_String_input_from_user_in_python__?
+name = input(&quot;What is your name?\n&quot;) # Asks the user 'What is your name?' and stores it in the 'name' variable  print(&quot;You said your name was &quot; + name)  number = int(input(&quot;Please select a random number:\n&quot;)) # Will get input as a number # Will error if the value entered is not a number  # You can use any type of conversion (int(), bool(), float(), etc.) to modify your input  
+User_Name = str(input(&quot;What is your name:- &quot;)) print(&quot;Hi &quot;+User_Name+&quot; It's me python&quot;)
+# Store input numbers num1 = input('Enter first number: ') num2 = input('Enter second number: ')  # Add two numbers sum = float(num1) + float(num2)  # Display the sum print('The sum of {0} and {1} is {2}'.format(num1, num2, sum))

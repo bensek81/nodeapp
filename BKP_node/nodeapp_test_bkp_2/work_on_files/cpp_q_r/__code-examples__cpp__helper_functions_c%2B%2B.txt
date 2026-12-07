@@ -1,0 +1,2 @@
+__code-examples__cpp__helper_functions_c%2B%2B__?
+[helper.hpp] std::string myReplace(const std::string&amp; s);  [helper.cpp] std::string myReplace(const std::string&amp; s) {    ... }  [somefile.cpp] #include &quot;helper.hpp&quot; otherString3 = myReplace(myString3); 

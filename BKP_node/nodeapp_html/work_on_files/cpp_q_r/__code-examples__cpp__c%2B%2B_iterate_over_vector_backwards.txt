@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_iterate_over_vector_backwards__?
+#include &lt;iostream&gt; #include &lt;vector&gt;  using namespace std;  int main(void) {    vector&lt;int&gt; v = {1, 2, 3, 4, 5};     /* Iterate vector in reverse order */    for (auto it =  v.rbegin(); it != v.rend(); ++it)       cout &lt;&lt; *it &lt;&lt; endl;       /* Iterate vector in reverse order */     for(int i = v.size() - 1; i &gt;= 0; i--)         std::cout &lt;&lt; v[i] &lt;&lt; endl;     return 0; }

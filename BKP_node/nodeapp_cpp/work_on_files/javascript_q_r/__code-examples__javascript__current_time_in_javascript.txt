@@ -1,0 +1,7 @@
+__code-examples__javascript__current_time_in_javascript__?
+var today = new Date(); var date = today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate(); var time = today.getHours() + &quot;:&quot; + today.getMinutes() + &quot;:&quot; + today.getSeconds(); var dateTime = date+' '+time; 
+var today = new Date(); var time = today.getHours() + &quot;:&quot; + today.getMinutes() + &quot;:&quot; + today.getSeconds(); 
+var today = new Date(); var date = today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate(); 
+var today = new Date(); var date = today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate(); //var time = today.getHours() + &quot;:&quot; + today.getMinutes() + &quot;:&quot; + today.getSeconds(); var dateTime = date+' '+time; The dateTime variable contains result as:  2018-8-3 //11:12:40
+    new Date().toLocaleString();  &gt;&gt; &quot;09/08/2014, 2:35:56 AM&quot; 
+var today = new Date().toLocaleDateString(undefined, {     day: '2-digit',     month: '2-digit',     year: 'numeric',     hour: '2-digit',     minute: '2-digit',     second: '2-digit' }) 

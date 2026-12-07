@@ -1,0 +1,2 @@
+__code-examples__php__messed_up_pagination_laravel__?
+just make sure you have this in your AppServiceProvider:  use Illuminate\Pagination\Paginator;  public function boot() {      Paginator::useBootstrap(); } 

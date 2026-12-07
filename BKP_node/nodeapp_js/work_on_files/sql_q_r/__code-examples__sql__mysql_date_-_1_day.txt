@@ -1,0 +1,4 @@
+__code-examples__sql__mysql_date_-_1_day__?
+select *  from orders  where order_date &gt;= DATE_SUB(NOW(),INTERVAL 1 YEAR);
+SELECT * FROM FOO WHERE MY_DATE_FIELD &gt;= NOW() - INTERVAL 1 DAY
+...WHERE DATE_FIELD &gt;= DATE_SUB(NOW(), INTERVAL 1 DAY) 

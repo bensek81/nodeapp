@@ -1,0 +1,2 @@
+__code-examples__cpp__arrays_left_rotation_hackerrank_solution__?
+int n,d;     cin&gt;&gt;n;     int a[n];     cin&gt;&gt;d;     for(int i=0;i&lt;n;cin&gt;&gt;a[i],i++);     d=d%n;     for(int i=d;i&lt;n;i++)         cout&lt;&lt;a[i]&lt;&lt;&quot; &quot;;          for(int i=0;i&lt;d;i++)          cout&lt;&lt;a[i]&lt;&lt;&quot; &quot;;     return 0; 

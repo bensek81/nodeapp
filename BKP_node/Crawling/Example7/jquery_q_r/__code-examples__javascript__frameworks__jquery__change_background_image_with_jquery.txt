@@ -1,0 +1,17 @@
+__code-examples__javascript__frameworks__jquery__change_background_image_with_jquery__?
+jQuery(document).ready(function($) {
+    $('.bg-image').css("background-image", "url('myurl.jpg')");
+});__code-examples__javascript__frameworks__jquery__change_background_image_with_jquery__?
+$(document).ready(function() {
+  $("button").mouseover(function() {
+    var p = $("p#44.test").css("background-color", "yellow");
+    p.hide(1500).show(1500);
+    p.queue(function() {
+      p.css("background-color", "red");
+    });
+  });
+});
+__code-examples__javascript__frameworks__jquery__change_background_image_with_jquery__?
+var imageUrl = "images/sky.jpg";
+$(".div_with_class").css("background-image", "url(" + imageUrl + ")");__code-examples__javascript__frameworks__jquery__change_background_image_with_jquery__?
+$('myObject').css('background-image', 'url(' + imageUrl + ')');

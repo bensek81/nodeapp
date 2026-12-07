@@ -1,0 +1,2 @@
+__code-examples__css__css_animate_flashing__?
+.blink_me {   animation: blinker 1s linear infinite; }  @keyframes blinker {   50% {     opacity: 0;   } }  &lt;div class=&quot;blink_me&quot;&gt;BLINK ME&lt;/div&gt;

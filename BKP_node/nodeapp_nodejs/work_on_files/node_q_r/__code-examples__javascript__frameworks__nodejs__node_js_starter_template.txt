@@ -1,0 +1,14 @@
+__code-examples__javascript__frameworks__nodejs__node_js_starter_template__?
+const http = require("http");
+const port = 4040;
+
+const server = http.createServer((req, res) => {
+  if (req.url === "/") {
+    res.end("hello worrld");
+  } else {
+    res.end("404 not found");
+  }
+});
+server.listen(port, function () {
+  console.log(`http://localhost:${port}`);
+});

@@ -1,0 +1,36 @@
+__code-examples__javascript__frameworks__nodejs__write_json_file_in_node_js__?
+'use strict';
+
+const fs = require('fs');
+
+let student = { 
+    name: 'Mike',
+    age: 23, 
+    gender: 'Male',
+    department: 'English',
+    car: 'Honda' 
+};
+ 
+let data = JSON.stringify(student, null, 2);
+
+fs.writeFile('student-3.json', data, (err) => {
+    if (err) throw err;
+    console.log('Data written to file');
+});
+
+console.log('This is after the write call');
+function writeJsonFile(file, content) {
+  let jsonData = JSON.stringify(content)
+  fs.writeFileSync(file, jsonData)
+}const fs = require('fs');
+const path = require('path');
+
+let student = { 
+    name: 'Mike',
+    age: 23, 
+    gender: 'Male',
+    department: 'English',
+    car: 'Honda' 
+};
+ 
+fs.writeFileSync(path.resolve(__dirname, 'student.json'), JSON.stringify(student));

@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_remove_first_character_from_string__?
+let str = &quot; hello&quot;; str = str.substring(1);
+var newStr = str.substring(1);
+var oldStr =&quot;Hello&quot;;  var newStr = oldStr.substring(1); //remove first character &quot;ello&quot;  
+let str = 'ass';  str = str.split(''); // (3) [&quot;a&quot;, &quot;s&quot;, &quot;s&quot;] str.shift(); // (2) [&quot;s&quot;, &quot;s&quot;] str = str.join(''); // &quot;ss&quot;
+let str = 'ss';  str = new RegExp('^.(.*)').exec(str)[1]; // &quot;s&quot;
+let str = 's';  str = (function f(s) { // don't use on large strings   		return s.length&lt;=1?'':f(s.slice(0, -1))+s[s.length-1] 	})(str); // &quot;&quot;

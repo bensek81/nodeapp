@@ -1,0 +1,5 @@
+__code-examples__javascript__frameworks__react__react_native_add_link_to_text__?
+<Text style={{color: 'blue'}}
+      onPress={() => Linking.openURL('http://google.com')}>
+  Google
+</Text>

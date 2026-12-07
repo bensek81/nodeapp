@@ -1,0 +1,3 @@
+__code-examples__java__iterating_over_a_hashmap__?
+for (Map.Entry&lt;String, String&gt; entry : yourHashMap.entrySet()) { 	System.out.println(entry.getKey() + &quot; = &quot; + entry.getValue()); }
+for(Map.Entry&lt;String, Integer&gt; entry : hashMap.entrySet()) {     String key = entry.getKey();     Integer value =  entry.getValue();     //do something with the key and value }

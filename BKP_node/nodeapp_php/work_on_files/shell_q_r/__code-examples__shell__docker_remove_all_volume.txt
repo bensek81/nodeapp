@@ -1,0 +1,6 @@
+__code-examples__shell__docker_remove_all_volume__?
+docker-compose down docker rm -f $(docker ps -a -q) docker volume rm $(docker volume ls -q) docker-compose up -d
+docker volume rm $(docker volume ls -q)
+docker rm -f [containerid]
+docker container rm [container id]
+docker system prune

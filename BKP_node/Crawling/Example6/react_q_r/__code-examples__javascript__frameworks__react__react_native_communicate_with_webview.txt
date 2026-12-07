@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_native_communicate_with_webview__?
+<WebView
+    source={{uri: "myweb.com/webview.php"}}
+    injectedJavaScript={injectedJs}
+    startInLoadingState
+    javaScriptEnabledAndroid={true}
+    javaScriptEnabled={true}
+    onMessage={event => {
+      alert('MESSAGE >>>>' + event.nativeEvent.data);
+    }}
+/>

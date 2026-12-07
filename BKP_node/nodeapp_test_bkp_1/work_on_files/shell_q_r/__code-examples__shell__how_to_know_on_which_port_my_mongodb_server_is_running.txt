@@ -1,0 +1,2 @@
+__code-examples__shell__how_to_know_on_which_port_my_mongodb_server_is_running__?
+sudo lsof -iTCP -sTCP:LISTEN | grep mongo

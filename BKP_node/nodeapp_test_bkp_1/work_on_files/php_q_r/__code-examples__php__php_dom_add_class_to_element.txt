@@ -1,0 +1,2 @@
+__code-examples__php__php_dom_add_class_to_element__?
+$dom = new DOMDocument; $dom-&gt;loadHTML($html); $divs = $dom-&gt;getElementsByTagName('div'); foreach ($divs as $div) {         $div-&gt;setAttribute('class', $div-&gt;getAttribute('class').' myclass'); } $html = $dom-&gt;saveHTML(); 

@@ -1,0 +1,2 @@
+__code-examples__java__Unhandled_exception%3A_java.lang.InterruptedException__?
+try {     Thread.sleep(1500); } catch(InterruptedException e) {     System.out.println(&quot;got interrupted!&quot;); }

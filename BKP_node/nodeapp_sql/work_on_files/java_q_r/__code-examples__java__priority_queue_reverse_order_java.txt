@@ -1,0 +1,3 @@
+__code-examples__java__priority_queue_reverse_order_java__?
+PriorityQueue&lt;Integer&gt; pQueue = new PriorityQueue&lt;Integer&gt;(Collections.reverseOrder()); 
+PriorityQueue&lt;Integer&gt; pq =new PriorityQueue&lt;&gt;((x, y) -&gt; Integer.compare(y, x));  pq.add(10); pq.add(5); System.out.println(pq.peek());

@@ -1,0 +1,5 @@
+__code-examples__php__import_session_laravel__?
+use Illuminate\Support\Facades\Session;
+$request-&gt;session()-&gt;put('key','value'); 
+//store multipal data Session::put('user', ['first_name' =&gt; $request-&gt;get('first_name'), 'user_role' =&gt; Auth::user()-&gt;user_role, 'city' =&gt; Auth::user()-&gt;city]);  //in blade template &lt;p&gt;   {{Session::get('user')['city']}} &lt;/p&gt;  @foreach (Session::get('user') as $user) 	{{$user}} @endforeach  //condtion check @if(Session::has('user'))   @foreach (Session::get('user') as $user)   	{{ $user }}   @endforeach @endif // condition check using ternary operator {{ (Session::has('user')) ? 45 : 55}}  //delete session Session::forget('customer'); //@sujay
+session(['name' =&gt; 'data']);

@@ -1,0 +1,2 @@
+__code-examples__javascript__generate_schema_from_json_python__?
+#Example usage of generating python code from jsonschemacodegen import python as pygen import json  with open('schema.json') as fp:     generator = pygen.GeneratorFromSchema('output_dir')     generator.Generate(json.load(fp), 'Example', 'example')  #using the generated code looks like  import example import json  jsonText = '[&quot;an example string in an array&quot;]'  obj = example.Example(json.loads(jsonText))  print(json.dumps(obj, default=lambda x: x.Serializable()))

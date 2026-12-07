@@ -1,0 +1,2 @@
+__code-examples__python__how_to_add_row_in_spark_dataframe__?
+# Create hard coded row unknown_list = [[&lsquo;0&rsquo;, &lsquo;Unknown&rsquo;]] # turn row into dataframe unknown_df = spark.createDataFrame(unknown_list) # union with existing dataframe df = df.union(unknown_df)

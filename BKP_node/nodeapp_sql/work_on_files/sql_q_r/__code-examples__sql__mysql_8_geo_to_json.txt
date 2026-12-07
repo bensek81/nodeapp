@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_8_geo_to_json__?
+// second argument is max decimal degits mysql&gt; SELECT ST_AsGeoJSON(ST_GeomFromText('POINT(11.11111 12.22222)'),2);  +-------------------------------------------------------------+ | ST_AsGeoJSON(ST_GeomFromText('POINT(11.11111 12.22222)'),2) | +-------------------------------------------------------------+ | {&quot;type&quot;: &quot;Point&quot;, &quot;coordinates&quot;: [11.11, 12.22]}            | +-------------------------------------------------------------+

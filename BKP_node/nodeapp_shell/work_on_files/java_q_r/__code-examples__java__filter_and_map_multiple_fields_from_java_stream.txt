@@ -1,0 +1,2 @@
+__code-examples__java__filter_and_map_multiple_fields_from_java_stream__?
+// Note that you shouldn't normally use == on objects Predicate&lt;Detail&gt; itemPredicate = d-&gt; item.equals(d.getItem()); Predicate&lt;Detail&gt; namePredicate = d-&gt; name.equals(d.getName());  details.stream()     .filter(itemPredicate.and(namePredicate))     .collect(Collectors.toList());

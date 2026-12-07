@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_outputstream_to_bytearrayoutputstream_in_java__?
+ByteArrayOutputStream bos = new ByteArrayOutputStream();      //Write the data to the byte array output stream here 	 byte[] arr = bos.toByteArray(); //write the byte stream to the output stream os.write(arr);

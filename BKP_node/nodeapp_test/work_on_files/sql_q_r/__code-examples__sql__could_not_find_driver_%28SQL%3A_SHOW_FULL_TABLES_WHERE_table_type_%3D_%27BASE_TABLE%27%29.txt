@@ -1,0 +1,3 @@
+__code-examples__sql__could_not_find_driver_%28SQL%3A_SHOW_FULL_TABLES_WHERE_table_type_%3D_%27BASE_TABLE%27%29__?
+You might need to comment out the following in your php.ini file. ;extension=pdo_mysql.so  ############# OR ############## Other solution might be you may have a missing dependency  If you can, run : composer update  composer require doctrine/dbal 
+sudo apt-get install php-sqlite3 

@@ -1,0 +1,2 @@
+__code-examples__java__android_studio_reg_get_float_from_numeric_string__?
+float f = Float.valueOf(&quot;25.5sp.&quot;.replaceAll(&quot;[^\\d.]+|\\.(?!\\d)&quot;, &quot;&quot;)); // f = 25.5 

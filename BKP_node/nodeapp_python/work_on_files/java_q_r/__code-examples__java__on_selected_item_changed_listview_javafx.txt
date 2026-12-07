@@ -1,0 +1,2 @@
+__code-examples__java__on_selected_item_changed_listview_javafx__?
+myListView.getSelectionModel().selectedItemProperty().addListener(new ChangeListener&lt;MyDataModel&gt;() {      @Override     public void changed(ObservableValue&lt;? extends MyDataModel&gt; observable, MyDataModel oldValue, MyDataModel newValue) {         // Your action here         System.out.println(&quot;Selected item: &quot; + newValue);     } }); 

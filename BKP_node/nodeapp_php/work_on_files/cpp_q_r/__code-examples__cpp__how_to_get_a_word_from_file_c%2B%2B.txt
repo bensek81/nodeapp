@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_get_a_word_from_file_c%2B%2B__?
+void readFile() {     ifstream file;     file.open (&quot;program.txt&quot;);     if (!file.is_open()) return;      string word;     while (file &gt;&gt; word)     {         cout&lt;&lt; word &lt;&lt; '\n';     } } 

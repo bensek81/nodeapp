@@ -1,0 +1,2 @@
+__code-examples__javascript__change_firebase_region__?
+//by default all functions will be deployed on US servers //to change that for example for europe: exports.api = functions.region('europe-west3').https.onRequest(app)

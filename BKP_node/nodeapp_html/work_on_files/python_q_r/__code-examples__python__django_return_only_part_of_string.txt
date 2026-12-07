@@ -1,0 +1,2 @@
+__code-examples__python__django_return_only_part_of_string__?
+{{ model.field|truncatewords:30 }} # Example below returns just the first 30 words of the text_summary column  # (for each line/book in the books table) &lt;ul&gt; {% for book in books.all %} 	&lt;li&gt;{{ book.text_summary|truncatewords:30 }}&lt;/li&gt; {% endfor %} &lt;/ul&gt;

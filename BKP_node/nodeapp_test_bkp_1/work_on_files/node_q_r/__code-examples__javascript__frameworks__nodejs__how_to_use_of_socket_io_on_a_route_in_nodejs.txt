@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__nodejs__how_to_use_of_socket_io_on_a_route_in_nodejs__?
+//Using Express 4, in your app.js file you can use
+app.set('socketio', io);
+
+//then in your router you can access it like this
+router.post('/getRides', function(req, res, next) {
+    var io = req.app.get('socketio');
+
+    io.to(//socket.id//).emit("message", data);
+
+    db.rides.find(function(err, docs) {
+        res.json(docs);
+    });
+};router.post('/getRides', function(req, res, next) {
+    var io = req.app.get('socketio');
+
+    io.to(//socket.id//).emit("message", data);
+
+    db.rides.find(function(err, docs) {
+        res.json(docs);
+    });
+};

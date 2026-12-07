@@ -1,0 +1,2 @@
+__code-examples__java__java_8_filter_first__?
+return dataSource.getParkingLots()                  .stream()                  .filter(parkingLot -&gt; Objects.equals(parkingLot.getId(), id))                  .findFirst()                  .orElse(null);

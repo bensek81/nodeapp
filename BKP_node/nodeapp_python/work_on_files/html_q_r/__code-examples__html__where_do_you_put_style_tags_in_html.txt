@@ -1,0 +1,7 @@
+__code-examples__html__where_do_you_put_style_tags_in_html__?
+&lt;!-- add this line into the head tag --&gt; &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;yourstylesheetname.css&quot;&gt; &lt;!-- remember to change the irl in href --&gt;
+&lt;style type=&quot;text/css&quot;&gt; p {   color: #26b72b; } &lt;/style&gt;
+&lt;html&gt; &lt;head&gt; &lt;style&gt;   h1 {color:red;}   p {color:blue;} &lt;/style&gt; &lt;/head&gt; &lt;body&gt;  &lt;h1&gt;A heading&lt;/h1&gt; &lt;p&gt;A paragraph.&lt;/p&gt;  &lt;/body&gt;
+// Style tags belong in &lt;head&gt;
+&lt;html&gt;   &lt;body&gt;     &lt;!-- BODY HTML --&gt;   &lt;/body&gt;   &lt;head&gt;     &lt;!-- HEAD HTML --&gt;   &lt;/head&gt;   &lt;style&gt;     /* CSS */   &lt;/style&gt;
+&lt;style&gt;   /* Put in CSS */ &lt;/style&gt;

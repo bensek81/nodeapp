@@ -1,0 +1,2 @@
+__code-examples__python__how_to_create_chess_board_numpy__?
+import numpy as np  a=np.array(([1,0]*4+[0,1]*4)*4).reshape((8,8)) print(a)  # [[1 0 1 0 1 0 1 0]  [0 1 0 1 0 1 0 1]  [1 0 1 0 1 0 1 0]  [0 1 0 1 0 1 0 1]  [1 0 1 0 1 0 1 0]  [0 1 0 1 0 1 0 1]  [1 0 1 0 1 0 1 0]  [0 1 0 1 0 1 0 1]] 

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_convert_an_object_into_string_with_different_fields_in_java__?
+String convertedToString = String.valueOf(Object);  //method 1  String convertedToString = &quot;&quot; + Object;   //method 2  String convertedToString = Object.toString();  //method 3

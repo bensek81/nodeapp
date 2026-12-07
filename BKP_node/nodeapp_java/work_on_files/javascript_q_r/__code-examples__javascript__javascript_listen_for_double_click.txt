@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_listen_for_double_click__?
+const div = document.querySelector('div');  div.addEventListener('dblclick', () =&gt; { 	alert('You just double clicked the div!'); });

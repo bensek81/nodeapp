@@ -1,0 +1,2 @@
+__code-examples__python__how_to_find_ip_address_of_website_using_python__?
+import socket #module for gethostbyname website = 'www.google.com'# you can put any website ip = socket.gethostbyname(website) print(ip)   'Output' '142.250.182.36'#ip of google.com

@@ -1,0 +1,3 @@
+__code-examples__php__typo3_debug__?
+\TYPO3\CMS\Core\Utility\DebugUtility::debug($var);
+\TYPO3\CMS\Core\Utility\DebugUtility::debug($var, 'Debug: ' . __FILE__ . ' in Line: ' . __LINE__);

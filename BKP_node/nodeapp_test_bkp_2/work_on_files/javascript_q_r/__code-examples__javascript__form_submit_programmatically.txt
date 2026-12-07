@@ -1,0 +1,2 @@
+__code-examples__javascript__form_submit_programmatically__?
+if (typeof document.getElementById('ss-form').submit === &quot;object&quot;) {     document.getElementById('ss-form').submit.remove(); } document.getElementById('ss-form').submit();

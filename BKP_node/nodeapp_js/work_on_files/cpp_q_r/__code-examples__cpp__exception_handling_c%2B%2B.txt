@@ -1,0 +1,4 @@
+__code-examples__cpp__exception_handling_c%2B%2B__?
+try {    //do something } catch (const std::exception&amp; e) {      std::cout &lt;&lt; e.what(); // information from error printed }
+try { 	//do } catch (...){ 	//if error do }
+// exceptions #include &lt;iostream&gt; using namespace std;  int main () {   try   {     throw 20;   }   catch (int e)   {     cout &lt;&lt; &quot;An exception occurred. Exception Nr. &quot; &lt;&lt; e &lt;&lt; '\n';   }   return 0; }

@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__how_to_disable_time_option_in_select_jquery__?
+$('#fromtime').on('change', function(){
+    var totimeValues = [];
+    
+    var fromTime = $(this).val();
+
+    $('#totime option').filter(function() {
+        return $(this).val() <= fromTime;
+    }).prop('disabled', true);
+
+    
+});

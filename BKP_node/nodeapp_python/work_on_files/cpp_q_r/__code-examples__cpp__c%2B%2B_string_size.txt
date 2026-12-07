@@ -1,0 +1,7 @@
+__code-examples__cpp__c%2B%2B_string_size__?
+// string::length #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;Test string&quot;);   std::cout &lt;&lt; &quot;The size of str is &quot; &lt;&lt; str.length() &lt;&lt; &quot; bytes.\n&quot;;   return 0; }
+// C++ string size str.length(); str.size();			// synonym
+str.length();
+#include &lt;string&gt; #include &lt;iostream&gt;  int main() {     std::string s(21, '*');      std::cout &lt;&lt; s &lt;&lt; std::endl;      return 0; } 
+string str =&quot;hello world&quot;;  //different ways to find length of a string:  str.length();  str.size();  
+// string::size #include &lt;iostream&gt; #include &lt;string&gt;  int main () {   std::string str (&quot;Test string&quot;);   std::cout &lt;&lt; &quot;The size of str is &quot; &lt;&lt; str.size() &lt;&lt; &quot; bytes.\n&quot;;   return 0; }

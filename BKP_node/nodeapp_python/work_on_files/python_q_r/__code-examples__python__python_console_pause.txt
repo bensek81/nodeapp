@@ -1,0 +1,4 @@
+__code-examples__python__python_console_pause__?
+def pause(massage = 'press any key to continue'):  # this function will pause the script with a default massage or a custome one.     print(massage)     os.system('pause &gt;NULL')  # this will pause untill any key is pressed.     return 0    # example usage: print('hello')  # prints hello. pause()  # waits untill the user presses a key. print('world!')  # then prints world!
+# To delay excusion use the time library import time  time.sleep(secs)
+# Don't use os.system(&quot;pause&quot;), it is very slow because it needs to create # an entire shell process. Use this instead:  import getch  def pause():   print(&quot;Press any key to continue . . . &quot;)   getch.getch()

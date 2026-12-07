@@ -1,0 +1,13 @@
+164
+
+Tue Oct 12 2021 09:53:49 GMT+0000 (temps universel coordonné)
+
+ MySql get primary keys of table
+
+SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = 'Your Database'
+AND TABLE_NAME = 'Your Table name'
+AND COLUMN_KEY = 'PRI';
+SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = 'Your Database'
+AND TABLE_NAME = 'Your Table name'
+AND COLUMN_KEY = 'UNI';
+

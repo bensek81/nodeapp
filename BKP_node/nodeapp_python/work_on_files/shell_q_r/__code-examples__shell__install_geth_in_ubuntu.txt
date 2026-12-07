@@ -1,0 +1,2 @@
+__code-examples__shell__install_geth_in_ubuntu__?
+Add PPA first  sudo add-apt-repository -y ppa:ethereum/ethereum Then install the stable version of go-ethereum:  sudo apt-get update sudo apt-get install ethereum  Or the develop version via:  sudo apt-get update sudo apt-get install ethereum-unstable

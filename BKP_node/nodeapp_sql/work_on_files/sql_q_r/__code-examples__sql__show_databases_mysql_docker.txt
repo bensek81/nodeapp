@@ -1,0 +1,2 @@
+__code-examples__sql__show_databases_mysql_docker__?
+First, go inside docker container, run below command docker exec -it mysql_container_name mysql -uroot -p where &ldquo;root&rdquo; is the username for MySQL database. After running above command it will ask you a password.  Then Select Database, run below command USE Name-Of-The-Database  get the list of all tables. show tables;

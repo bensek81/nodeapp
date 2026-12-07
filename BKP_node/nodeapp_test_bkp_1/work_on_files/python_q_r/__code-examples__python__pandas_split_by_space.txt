@@ -1,0 +1,2 @@
+__code-examples__python__pandas_split_by_space__?
+# importing pandas module   import pandas as pd   # new data frame with split value columns  data[&quot;Team&quot;]= data[&quot;Team&quot;].str.split(&quot; &quot;, n = 1, expand = True)   # df display  data 

@@ -1,0 +1,2 @@
+__code-examples__php__complete_url_php__?
+//Get complete URL with http/https and GET parameters $complete_url = (isset($_SERVER['HTTPS']) &amp;&amp; $_SERVER['HTTPS'] === 'on' ? &quot;https&quot; : &quot;http&quot;) . &quot;://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]&quot;;

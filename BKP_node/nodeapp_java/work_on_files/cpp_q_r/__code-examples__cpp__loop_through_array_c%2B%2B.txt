@@ -1,0 +1,7 @@
+__code-examples__cpp__loop_through_array_c%2B%2B__?
+string texts[] = {&quot;Apple&quot;, &quot;Banana&quot;, &quot;Orange&quot;}; for( unsigned int a = 0; a &lt; sizeof(texts); a = a + 1 ) {     cout &lt;&lt; &quot;value of a: &quot; &lt;&lt; texts[a] &lt;&lt; endl; }
+for (int i = 0; i &lt; arr.size(); ++i){ //use if we explicitly need the value of i cout &lt;&lt; i &lt;&lt; &quot;:\t&quot; &lt;&lt; arr[i] &lt;&lt; endl; } for (int element : arr){ //modifying element will not affect the array cout &lt;&lt; element &lt;&lt; endl; } for (int &amp;element : arr){ //modifying element will affect the array cout &lt;&lt; element &lt;&lt; endl; }
+#include &lt;iostream&gt; #include &lt;array&gt;  int main() { 	int aNumbers[] = { 0, 1, 2, 3, 4, 5 }; 	int count = 0;	 	 	for (int aNumber : aNumbers) 	{		 		std::cout &lt;&lt; &quot;Element &quot;&lt;&lt; count &lt;&lt; &quot; : &quot; &lt;&lt; aNumber &lt;&lt; std::endl; 		count++; 	} }
+for(int i = 0; i &lt; 4; i++) {   cout &lt;&lt; cars[i] &lt;&lt; &quot;\n&quot;; }
+int v[] = {1,2,3,4,5}; for (int n : v)   cout &lt;&lt; n &lt;&lt; endl; //make sure to compile with -std=c++11
+/*sizeof(array_scores) is a pointer to array_scores[],  and has to be divided by each first-object[0]*/ for(int a = 0; a &lt; sizeof(array_scores)/sizeof(array_scores[0]); a = a + 1 ){ 	cout &lt;&lt; &quot;for loop, a = &quot; &lt;&lt; array_scores[a] &lt;&lt; &quot; at position &quot; &lt;&lt; a &lt;&lt; &quot;\n&quot;; } //https://stackoverflow.com/questions/20234898/correct-way-of-looping-through-c-arrays

@@ -1,0 +1,4 @@
+__code-examples__javascript__document_ready_javacsript__?
+$( document ).ready(function() {     console.log( &quot;ready!&quot; ); }); 
+document.addEventListener(&quot;DOMContentLoaded&quot;, function(event) {     //we ready baby  });
+$(document).ready(function(){   $(&quot;button&quot;).click(function(){     $(&quot;p&quot;).slideToggle();   }); });

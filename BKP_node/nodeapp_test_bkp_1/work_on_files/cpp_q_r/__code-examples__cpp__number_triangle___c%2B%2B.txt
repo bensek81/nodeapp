@@ -1,0 +1,3 @@
+__code-examples__cpp__number_triangle___c%2B%2B__?
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	cin&gt;&gt;n;	 	for(int i=1;i&lt;=n;i++){ 		for(int j=1;j&lt;=n;j++){ 			if(j&lt;=n-i) 			{ 				cout&lt;&lt;&quot; &quot;; 			}else{ 				cout&lt;&lt;&quot;*&quot;; 			} 			 		}cout&lt;&lt;endl; 	} }

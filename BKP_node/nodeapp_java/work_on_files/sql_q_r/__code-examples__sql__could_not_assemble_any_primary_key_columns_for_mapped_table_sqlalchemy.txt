@@ -1,0 +1,2 @@
+__code-examples__sql__could_not_assemble_any_primary_key_columns_for_mapped_table_sqlalchemy__?
+1. Make sure all your tables have a primary key and you set the __table__ = 'name' 2. execute the following underneath declared table models with Session(engine) as session:         Base.metadata.create_all(engine)         session.commit()

@@ -1,0 +1,2 @@
+__code-examples__cpp__Random_number_in_set_range__?
+#include &lt;iostream&gt;  #include &lt;ctime&gt;  #include &lt;cstdlib&gt;  using namespace std;  int main()  {      srand((unsigned)time(0));      int random_integer;      int lowest=1, highest=10;      int range=(highest-lowest)+1;      for(int index=0; index&lt;20; index++){          random_integer = lowest+int(range*rand()/(RAND_MAX + 1.0));          cout &lt;&lt; random_integer &lt;&lt; endl;      }  }

@@ -1,0 +1,2 @@
+__code-examples__java__take_string_until_%2F__?
+String filename = &quot;abc.def.ghi&quot;;  String start = StringUtils.substringBefore(filename, &quot;.&quot;); // returns &quot;abc&quot;

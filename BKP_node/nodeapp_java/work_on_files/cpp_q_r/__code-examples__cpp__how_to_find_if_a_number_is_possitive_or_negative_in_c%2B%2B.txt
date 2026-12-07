@@ -1,0 +1,2 @@
+__code-examples__cpp__how_to_find_if_a_number_is_possitive_or_negative_in_c%2B%2B__?
+#include&lt;iostream&gt;  using namespace std;  int main ()  {      int num;      cout &lt;&lt; &quot;Enter the number to be checked : &quot;;      cin &gt;&gt; num;      if (num &gt;= 0)          cout &lt;&lt; num &lt;&lt; &quot; is a positive number.&quot;;      else           cout &lt;&lt; num &lt;&lt; &quot; is a negative number.&quot;;      return 0;  }

@@ -1,0 +1,4 @@
+__code-examples__cpp__initialising_2d_vector__?
+auto M = 4;	// num of rows auto N = 3; // num of cols in each row auto default_value = 1; // default value of all int elements std::vector&lt;std::vector&lt;int&gt;&gt; matrix(M, std::vector&lt;int&gt;(N, default_value));
+  // Create a vector containing n row and m columns   vector&lt;vector&lt;int&gt; &gt; vec( n , vector&lt;int&gt; (m, 0));  
+// Initializing 2D vector &quot;vect&quot; with  // values  vector&lt;vector&lt;int&gt; &gt; vect{ { 1, 2, 3 },                             { 4, 5, 6 },                             { 7, 8, 9 } }; 

@@ -1,0 +1,12 @@
+__code-examples__javascript__collection.ensureIndex_is_deprecated__?
+mongoose.connect(dbURI, {     useNewUrlParser: true,     useUnifiedTopology: true,     useCreateIndex: true,     useFindAndModify: true, })
+mongoose.set('useCreateIndex', true);
+/*As of this edit, Mongoose is now at v5.4.13. Per their docs, these are the fixes for the deprecation warnings..*/ mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);
+mongoose.connect(   url,   {useCreateIndex: true },   () =&gt; {     console.log(&quot;MongoDB is connected!&quot;);   } );
+mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);
+__code-examples__javascript__collection.ensureIndex_is_deprecated__?
+mongoose.connect(dbURI, {     useNewUrlParser: true,     useUnifiedTopology: true,     useCreateIndex: true,     useFindAndModify: true, })
+mongoose.set('useCreateIndex', true);
+/*As of this edit, Mongoose is now at v5.4.13. Per their docs, these are the fixes for the deprecation warnings..*/ mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);
+mongoose.connect(   url,   {useCreateIndex: true },   () =&gt; {     console.log(&quot;MongoDB is connected!&quot;);   } );
+mongoose.set('useNewUrlParser', true); mongoose.set('useFindAndModify', false); mongoose.set('useCreateIndex', true);

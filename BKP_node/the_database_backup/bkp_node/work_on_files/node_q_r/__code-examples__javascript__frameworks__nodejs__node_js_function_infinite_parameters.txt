@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__node_js_function_infinite_parameters__?
+function print(...args) {
+  args.forEach((arg, index) => {
+    console.log(arg);
+  });
+}
+
+print('hello', true, new Date());

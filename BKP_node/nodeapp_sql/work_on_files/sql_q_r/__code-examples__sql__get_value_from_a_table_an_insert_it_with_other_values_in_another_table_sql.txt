@@ -1,0 +1,4 @@
+__code-examples__sql__get_value_from_a_table_an_insert_it_with_other_values_in_another_table_sql__?
+INSERT INTO table1 ( column1, column2, someInt, someVarChar ) SELECT  table2.column1, table2.column2, 8, 'some string etc.' FROM    table2 WHERE   table2.ID = 7; 
+INSERT INTO column_1 ( val_1, val_from_other_table )  VALUES('val_1', (SELECT  val_2 FROM table_2 WHERE val_2 = something)) 
+CREATE TABLE new_table AS SELECT *  FROM   old_table; 

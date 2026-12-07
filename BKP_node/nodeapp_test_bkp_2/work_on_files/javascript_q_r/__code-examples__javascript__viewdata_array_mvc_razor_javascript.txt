@@ -1,0 +1,2 @@
+__code-examples__javascript__viewdata_array_mvc_razor_javascript__?
+// For ASP.NET   var monthLists = @Html.Raw(Json.Encode(ViewData[&quot;months&quot;]));  // For ASP.NET CORE var monthLists = @Html.Raw(Json.Serialize(ViewData[&quot;months&quot;]));

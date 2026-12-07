@@ -1,0 +1,2 @@
+__code-examples__sql__partition_by_in_mysql__?
+select challenge_id, h_id, h_name, score,     dense_rank() over ( partition by challenge_id order by score desc )         as &quot;rank&quot;, from hacker; 

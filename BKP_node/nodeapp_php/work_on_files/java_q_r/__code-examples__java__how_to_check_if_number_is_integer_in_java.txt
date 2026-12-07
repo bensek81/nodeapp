@@ -1,0 +1,3 @@
+__code-examples__java__how_to_check_if_number_is_integer_in_java__?
+if(x == (int)x){  println(&quot;x is an integer&quot;); }
+//&quot;% (modulo)&quot; calulates the remainder when the value on the left is divided by the value on the right  float number = 20;  if(number%1 == 0){ 	println(&quot;It is an integer&quot;); } else { 	println(&quot;It is not an integer&quot;); }

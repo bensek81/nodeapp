@@ -1,0 +1,2 @@
+__code-examples__cpp__intlen_in_c%2B%2B__?
+// getting the legth of an int by turning it into a string // works with double and float too  #include &lt;iostream&gt;  int num = 0;  // turning num into a string using std::string std::string temp = std::to_string(num);  // getting the length using .length() int len = temp.length(); 

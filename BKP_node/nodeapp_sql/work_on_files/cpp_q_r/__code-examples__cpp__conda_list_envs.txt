@@ -1,0 +1,7 @@
+__code-examples__cpp__conda_list_envs__?
+conda info --envs  conda env list
+conda create --clone py35 --name py35-2
+# using pip pip install -r requirements.txt  # using Conda conda create --name &lt;env_name&gt; --file requirements.txt
+conda create -n myenv python=3.6 
+conda env list
+conda create --name myenv 

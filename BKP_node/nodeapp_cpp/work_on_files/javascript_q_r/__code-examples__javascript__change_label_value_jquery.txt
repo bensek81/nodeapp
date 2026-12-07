@@ -1,0 +1,6 @@
+__code-examples__javascript__change_label_value_jquery__?
+ // change label value $(&quot;#labelName&quot;).text($value);  // display label html $(&quot;#labelName&quot;).text('&lt;font class=&quot;red&quot;&gt; * &lt;/font&gt; label'); // reset combobox value var html_options = &quot;&lt;option value=''&gt;&quot; + $('#eform_id').find(&quot;option&quot;).first().text() + &quot;&lt;/option&gt;&quot;; $('#eform_id').html(html_options); $('#eform_id').selectpicker('refresh');  
+BY LOVE $(&quot;#lblCustomerName&quot;).text('LOVE SINGH');
+$(&quot;#labelName&quot;).text($value);
+// change label valie $(&quot;#labelName&quot;).text($val);  // reset combobox value var html_options = &quot;&lt;option value=''&gt;&quot; + $('#eform_id').find(&quot;option&quot;).first().text() + &quot;&lt;/option&gt;&quot;; $('#eform_id').html(html_options); $('#eform_id').selectpicker('refresh');
+$('#lblName').text('New Text');

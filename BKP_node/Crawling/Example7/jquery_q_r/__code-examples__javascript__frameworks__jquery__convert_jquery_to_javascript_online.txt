@@ -1,0 +1,131 @@
+__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+// this worked for me
+https://www.workversatile.com/jquery-to-javascript-converter/__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+There is no i guess:D__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+//it works for small pieces of code, you still have to do most by hand. Just like you do at night
+https://properprogramming.com/tools/jquery-to-javascript-converter/__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+ $(document).ready(function(){ 
+      
+
+      var $content, $modal, $apnData, $modalCon; 
+
+      $content = $(".min");   
+
+
+      //To fire modal
+      $(".mdlFire").click(function(e){
+
+          e.preventDefault();
+
+          var $id = $(this).attr("data-target"); 
+
+          $($id).modal({backdrop: false, keyboard: false}); 
+
+        }); 
+ 
+
+      $(".modalMinimize").on("click", function(){
+
+                  $modalCon = $(this).closest(".mymodal").attr("id");  
+
+                  $apnData = $(this).closest(".mymodal");
+
+                  $modal = "#" + $modalCon;
+
+                  $(".modal-backdrop").addClass("display-none");   
+
+                  $($modal).toggleClass("min");  
+
+                    if ( $($modal).hasClass("min") ){ 
+
+                        $(".minmaxCon").append($apnData);  
+
+                        $(this).find("i").toggleClass( 'fa-minus').toggleClass( 'fa-clone');
+
+                      } 
+                      else { 
+
+                              $(".container").append($apnData); 
+
+                              $(this).find("i").toggleClass( 'fa-clone').toggleClass( 'fa-minus');
+
+                            };
+
+                  });
+
+        $("button[data-dismiss='modal']").click(function(){   
+
+                $(this).closest(".mymodal").removeClass("min");
+
+                $(".container").removeClass($apnData);   
+
+                $(this).next('.modalMinimize').find("i").removeClass('fa fa-clone').addClass( 'fa fa-minus');
+
+              }); 
+
+  });__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+// this worked for me
+https://www.workversatile.com/jquery-to-javascript-converter/__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+There is no i guess:D__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+//it works for small pieces of code, you still have to do most by hand. Just like you do at night
+https://properprogramming.com/tools/jquery-to-javascript-converter/__code-examples__javascript__frameworks__jquery__convert_jquery_to_javascript_online__?
+ $(document).ready(function(){ 
+      
+
+      var $content, $modal, $apnData, $modalCon; 
+
+      $content = $(".min");   
+
+
+      //To fire modal
+      $(".mdlFire").click(function(e){
+
+          e.preventDefault();
+
+          var $id = $(this).attr("data-target"); 
+
+          $($id).modal({backdrop: false, keyboard: false}); 
+
+        }); 
+ 
+
+      $(".modalMinimize").on("click", function(){
+
+                  $modalCon = $(this).closest(".mymodal").attr("id");  
+
+                  $apnData = $(this).closest(".mymodal");
+
+                  $modal = "#" + $modalCon;
+
+                  $(".modal-backdrop").addClass("display-none");   
+
+                  $($modal).toggleClass("min");  
+
+                    if ( $($modal).hasClass("min") ){ 
+
+                        $(".minmaxCon").append($apnData);  
+
+                        $(this).find("i").toggleClass( 'fa-minus').toggleClass( 'fa-clone');
+
+                      } 
+                      else { 
+
+                              $(".container").append($apnData); 
+
+                              $(this).find("i").toggleClass( 'fa-clone').toggleClass( 'fa-minus');
+
+                            };
+
+                  });
+
+        $("button[data-dismiss='modal']").click(function(){   
+
+                $(this).closest(".mymodal").removeClass("min");
+
+                $(".container").removeClass($apnData);   
+
+                $(this).next('.modalMinimize').find("i").removeClass('fa fa-clone').addClass( 'fa fa-minus');
+
+              }); 
+
+  });

@@ -1,0 +1,2 @@
+__code-examples__php__laravel_get_header_from_request__?
+public function yourControllerFunction(\Illuminate\Http\Request $request) {     $header = $request-&gt;header('Authorization');      // do some stuff }

@@ -1,0 +1,3 @@
+__code-examples__javascript__alert_input_js__?
+var person = prompt(&quot;Please enter your name&quot;, &quot;Harry Potter&quot;); 
+var person = prompt(&quot;Please enter your name&quot;, &quot;Harry Potter&quot;);  if (person != null) {   document.getElementById(&quot;demo&quot;).innerHTML =   &quot;Hello &quot; + person + &quot;! How are you today?&quot;; }

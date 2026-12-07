@@ -1,0 +1,2 @@
+__code-examples__python__python_repeating_scheduler__?
+import schedule import time  def job():    print(&quot;I'm working...&quot;)  schedule.every(10).minutes.do(job) schedule.every().hour.do(job) schedule.every().day.at(&quot;10:30&quot;).do(job)  while 1:    schedule.run_pending()    time.sleep(1) 

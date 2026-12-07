@@ -1,0 +1,3 @@
+__code-examples__java__how_to_remove_all_special_characters_from_a_string_in_java__?
+String&nbsp;str=&nbsp;&quot;This#string%contains^special*characters&amp;.&quot;;&nbsp;&nbsp;&nbsp; str&nbsp;=&nbsp;str.replaceAll(&quot;[^a-zA-Z0-9]&quot;,&nbsp;&quot;&nbsp;&quot;);&nbsp;&nbsp; System.out.println(str);&nbsp;&nbsp;
+var outString = sourceString.replace(/[`~!@#$%^&amp;*()_|+\-=?;:'&quot;,.&lt;&gt;\{\}\[\]\\\/]/gi, ''); 

@@ -1,0 +1,7 @@
+__code-examples__php__validator_laravel__?
+'item' =&gt; 'required|integer|between:1,10',
+'email' =&gt; 'required|email|unique:users,email', //@sujay
+public function store(Request $request) {     $validator = Validator::make($request-&gt;all(), [         'title' =&gt; 'bail|required|max:255',         'body' =&gt; 'required',     ]);      // Check validation failure     if ($validator-&gt;fails()) {        // [...]              foreach($validator-&gt;messages()-&gt;getMessages() as $field_name =&gt; $messages) {                  // Go through each message for this field.                 foreach($messages AS $message) {                     echo '***********'.$message.'***********&lt;br&gt;';                 }             }     }      // Check validation success     if ($validator-&gt;passes()) {        // [...]     }      // Retrieve errors message bag     $errors = $validator-&gt;errors(); }
+ @if ($errors-&gt;any())      @foreach ($errors-&gt;all() as $error)          &lt;div&gt;{{$error}}&lt;/div&gt;      @endforeach  @endif 
+$validatedData = $request-&gt;validate([     'title' =&gt; ['required', 'unique:posts', 'max:255'],     'body' =&gt; ['required'], ]);
+if (request('event') == null) {     $validator-&gt;errors()-&gt;add('event', 'Please select an event'); }

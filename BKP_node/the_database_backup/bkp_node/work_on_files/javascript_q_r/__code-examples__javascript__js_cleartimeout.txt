@@ -1,0 +1,4 @@
+__code-examples__javascript__js_cleartimeout__?
+var myVar;  function myFunction() {   myVar = setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000); }  function myStopFunction() {   clearTimeout(myVar); }
+var timer; function endAndStartTimer() {   window.clearTimeout(timer);   var millisecBeforeRedirect = 10000;    timer = window.setTimeout(function() {     alert('Hello!');   }, millisecBeforeRedirect);  }
+The clearTimeout() method of the WindowOrWorkerGlobalScope mixin cancels a timeout previously established by calling setTimeout().

@@ -1,0 +1,2 @@
+__code-examples__shell__cut_last_field_delimiter__?
+Use rev command altogether with cut command as follows: echo &quot;1 2 3 4 5&quot; | rev | cut -d ' ' -f '2-' | rev #rev reverses string, then you cut from 2th field to end and reverse back

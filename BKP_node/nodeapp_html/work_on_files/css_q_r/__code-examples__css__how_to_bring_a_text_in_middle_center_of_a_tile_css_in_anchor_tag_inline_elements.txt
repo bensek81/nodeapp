@@ -1,0 +1,3 @@
+__code-examples__css__how_to_bring_a_text_in_middle_center_of_a_tile_css_in_anchor_tag_inline_elements__?
+a,button {   display: inline-block;   -moz-box-sizing: border-box;   width: 150px;   height: 150px;   vertical-align: middle;   border: 1px solid #000;   text-align: center; } 
+a,button {     width: 150px;     height: 150px;     border: 1px solid #000;     text-align: center; }  a {     display: table;     -moz-box-sizing: border-box; }  a span, button span {     vertical-align: middle;     text-align: center; }  a span {     display: table-cell;  } 

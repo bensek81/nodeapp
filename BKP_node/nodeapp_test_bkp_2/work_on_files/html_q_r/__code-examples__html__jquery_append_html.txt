@@ -1,0 +1,7 @@
+__code-examples__html__jquery_append_html__?
+$('#someParent').append('&lt;div&gt;I am new here&lt;/div&gt;');    
+$(&quot;p&quot;).append(`&lt;b&gt;Some Bold&lt;/b&gt;.`);
+$(&quot;p&quot;).append(&quot; &lt;b&gt;Appended text&lt;/b&gt;.&quot;);
+	$('#div_id').append(       $('&lt;div/&gt;', {'id': 'child_div',  'class': 'className','style':'width: 100%; height: 100%;'})     );
+$('#box').append(   $('&lt;div/&gt;')     .attr(&quot;id&quot;, &quot;newDiv1&quot;)     .addClass(&quot;newDiv purple bloated&quot;)     .append(&quot;&lt;span/&gt;&quot;)       .text(&quot;hello world&quot;) );
+$(&quot;p&quot;).append(&quot; &lt;b&gt;You can write your Text Here &lt;/b&gt;.&quot;);

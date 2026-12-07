@@ -1,0 +1,2 @@
+__code-examples__javascript__Setting_object_properties_in_C%23_from_Javascript_code__?
+(async function foo () {   const api = chrome.webview.hostObjects.api   await api.setHostProperty('Username', 'whoever');   const user = await api.Username   alert (user) })();

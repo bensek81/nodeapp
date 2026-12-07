@@ -1,0 +1,3 @@
+__code-examples__java__java_generic_array__?
+public &lt;T&gt; T[] getArray(int size) {     T[] genericArray = (T[]) new Object[size];     return genericArray; }
+Node&lt;T&gt;[] arr = new Node[0];

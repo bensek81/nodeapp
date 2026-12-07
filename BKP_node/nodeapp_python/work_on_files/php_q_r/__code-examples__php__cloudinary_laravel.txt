@@ -1,0 +1,2 @@
+__code-examples__php__cloudinary_laravel__?
+composer require cloudinary-labs/cloudinary-laravel php artisan vendor:publish --provider=&quot;CloudinaryLabs\CloudinaryLaravel\CloudinaryServiceProvider&quot; --tag=&quot;cloudinary-laravel-config&quot;  #Open your .env file and add your API Environment variable, upload_preset (this is optional, until you need to use the widget) like so: //CLOUDINARY_URL=xxxxxxxxxxxxx //CLOUDINARY_UPLOAD_PRESET=xxxxxxxxxxxxx //CLOUDINARY_NOTIFICATION_URL=

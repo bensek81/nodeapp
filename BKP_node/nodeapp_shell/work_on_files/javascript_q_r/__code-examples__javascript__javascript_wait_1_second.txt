@@ -1,0 +1,7 @@
+__code-examples__javascript__javascript_wait_1_second__?
+import time &nbsp; # Wait for 5 seconds time.sleep(5) &nbsp; # Wait for 300 milliseconds # .3 can also be used time.sleep(.300) 
+setTimeout(function(){  	alert(&quot;Sup!&quot;);  }, 2000);//wait 2 seconds
+  setTimeout(function(){ alert(&quot;Hello&quot;); }, 3000);  
+  setTimeout(function(){      console.log(&quot;Ready&quot;) }, 1000);
+setTimeout(() =&gt; {console.log('1 second finished!')}, 1000);
+setTimeout(() =&gt; { alert('Hello') }, 1000)

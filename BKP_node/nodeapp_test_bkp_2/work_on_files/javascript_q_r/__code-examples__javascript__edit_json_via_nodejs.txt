@@ -1,0 +1,2 @@
+__code-examples__javascript__edit_json_via_nodejs__?
+//Using edit-json-file for NodeJS, based off the NPM documentation for edit-file-json const editJsonFile = require(&quot;edit-json-file&quot;); let file = editJsonFile(`${__dirname}/filename.json`); file.set(&quot;name&quot;, &quot;value&quot;); file.save(); file = editJsonFile(`${__dirname}/filename.json`, {     autosave: true });

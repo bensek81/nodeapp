@@ -1,0 +1,22 @@
+__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+$('#myModal').modal('toggle');
+$('#myModal').modal('show');
+$('#myModal').modal('hide');__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+$('#modal').modal('hide');__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+$(document).ready(function(){
+        // Open modal on page load
+        $("#myModal").modal('show');
+ 
+        // Close modal on button click
+        $(".btn").click(function(){
+            $("#myModal").modal('hide');
+        });
+    });__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+$('#myModal').on('hidden.bs.modal', function () {
+  // do something…
+})__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+jQuery('#modal_ajax').modal('show', {backdrop: 'static', keyboard: false});
+__code-examples__javascript__frameworks__jquery__close_modal_jquery__?
+$('#myModal').on('hidden.bs.modal', function () {
+  // do something…
+})

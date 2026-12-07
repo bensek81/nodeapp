@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__jquery__append_after_an_element_jquery__?
+$( "<p>Test</p>" ).insertAfter( $( ".container" ) );__code-examples__javascript__frameworks__jquery__append_after_an_element_jquery__?
+$( "<p>Test</p>" ).insertAfter( ".inner" );__code-examples__javascript__frameworks__jquery__append_after_an_element_jquery__?
+$("p").after(" <b>You can write your Text Here </b>.");__code-examples__javascript__frameworks__jquery__append_after_an_element_jquery__?
+Suppose you have to append as below scenario
+
+<select name="username">
+  <option>Select name</option>
+------	i wants my array data gets iterate here  ------
+</select>
+
+Js:
+$("select option").after(data);
+
+/*
+I hope it will help you.
+Namaste _/\_
+*/

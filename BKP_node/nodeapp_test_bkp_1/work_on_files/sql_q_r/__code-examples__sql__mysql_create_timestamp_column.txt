@@ -1,0 +1,3 @@
+__code-examples__sql__mysql_create_timestamp_column__?
+CURRENT_TIMESTAMP()
+ALTER TABLE `table1` ADD `lastUpdated` TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ; 

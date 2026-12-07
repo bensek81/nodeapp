@@ -1,0 +1,4 @@
+__code-examples__python__prime_number_in_python__?
+def prime(num):     if num&gt;1:         s=int(num/2)         for i in range(2,s+1):             if num%i==0:                 return(&quot;not prime&quot;)                 break         return(&quot;prime&quot;) print(prime(239)) 
+import math a=[i for i in range(2,int(input('prime number range'))) if 0 not in [i%n for n in range(2,int(math.sqrt(i)))]] print(a)
+# Python program to display all the prime numbers within an interval  lower = 900 upper = 1000  print(&quot;Prime numbers between&quot;, lower, &quot;and&quot;, upper, &quot;are:&quot;)  for num in range(lower, upper + 1):    # all prime numbers are greater than 1    if num &gt; 1:        for i in range(2, num):            if (num % i) == 0:                break        else:            print(num)Copied

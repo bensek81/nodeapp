@@ -1,0 +1,2 @@
+__code-examples__cpp__cin_statement_c%2B%2B__?
+#include &lt;iostream&gt; using namespace std;  int main() {   string nameEntered;   cout &lt;&lt; &quot;Enter your name: \n&quot;;   cin &gt;&gt; nameEntered;   cout &lt;&lt; &quot;So, your name is &quot; &lt;&lt; nameEntered;   return 0; }

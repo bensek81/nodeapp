@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__react__how_to_take_100%25_width_in_react_native__?
+import { Dimensions } from 'react-native';
+
+width: ${(Dimensions.get('window').width)}px;__code-examples__javascript__frameworks__react__how_to_take_100%25_width_in_react_native__?
+header : {
+	height : 100,
+  	backgroundColor: "favorite color",
+    alignSelf: "stretch",
+}

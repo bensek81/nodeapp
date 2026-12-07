@@ -1,0 +1,2 @@
+__code-examples__php__php_preg_replace_whitespace__?
+$id = &quot;aa aa&quot;; echo $id; preg_replace('/\s+/', '_', $id); echo $id; 

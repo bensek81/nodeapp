@@ -1,0 +1,2 @@
+__code-examples__javascript__javascript_regex_french_phone_number__?
+function regexPhoneNumber(str) { 	const regexPhoneNumber = /^((\+)33|0)[1-9](\d{2}){4}$/;     	if (str.match(regexPhoneNumber)) { 		return true; 	} else { 		return false; 	} }  let phoneNumber = &quot;+33777777777&quot;; console.log(regexPhoneNumber(phoneNumber));

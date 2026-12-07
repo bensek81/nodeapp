@@ -1,0 +1,3 @@
+__code-examples__javascript__before_send_ajax_loading__?
+$(&quot;#loading&quot;).ajaxStart(function(){    $(this).show();  });  $(&quot;#loading&quot;).ajaxComplete(function(){    $(this).hide();  }); 
+$.ajax({    url : dle_root + 'engine/ajax/fast.php',    data: { text: response, action: action },    beforeSend: function(){      $(&quot;#loading&quot;).show();    },    complete: function(){      $(&quot;#loading&quot;).hide();    },    success:  function (data) {         if (data == 'ok') {             DLEalert(dle_p_send_ok, dle_info);         }         else { DLEalert(data, dle_info); }     });  }); 

@@ -1,0 +1,2 @@
+__code-examples__shell__linux_get_uuid_of_partition__?
+sudo blkid -o value -s UUID &lt;/dev/sdXN&gt;

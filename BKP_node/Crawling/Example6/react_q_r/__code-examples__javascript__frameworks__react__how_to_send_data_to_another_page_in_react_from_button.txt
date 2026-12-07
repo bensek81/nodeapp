@@ -1,0 +1,15 @@
+__code-examples__javascript__frameworks__react__how_to_send_data_to_another_page_in_react_from_button__?
+<Link
+  to={{
+    pathname: "/page",
+    data: data // your data array of objects
+  }}
+>
+  
+//in /page
+  render() {
+  const { data } = this.props.location
+  return (
+    // render logic here
+  )
+}

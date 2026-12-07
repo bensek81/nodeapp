@@ -1,0 +1,2 @@
+__code-examples__html__Rotate_an_image_on_hover_CSS__?
+&lt;input class = &quot;spin&quot; type=&quot;image&quot; src=&quot;(IMAGE URL)&quot; width=&quot;42&quot; height=&quot;42&quot; alt=&quot;a&quot; title&quot;Transform 360 deg. image!&quot;&gt;  &lt;style&gt; .spin:hover { height: 60px; width: 60px; transition: .5s; transform: rotate(360deg); } &lt;/style&gt;  &lt;!-- You can remove the height and width elements in the CSS style tag if you wish. --&gt;

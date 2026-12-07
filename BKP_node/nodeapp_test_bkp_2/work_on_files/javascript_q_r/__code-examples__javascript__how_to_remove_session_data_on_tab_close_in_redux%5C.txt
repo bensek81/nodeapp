@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_remove_session_data_on_tab_close_in_redux%5C__?
+window.onbeforeunload = function() {    localStorage.clear(); }

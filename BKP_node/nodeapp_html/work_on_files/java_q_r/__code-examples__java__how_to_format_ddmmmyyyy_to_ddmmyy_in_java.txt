@@ -1,0 +1,2 @@
+__code-examples__java__how_to_format_ddmmmyyyy_to_ddmmyy_in_java__?
+    SimpleDateFormat format1 = new SimpleDateFormat(&quot;MM/dd/yyyy&quot;);     SimpleDateFormat format2 = new SimpleDateFormat(&quot;dd-MMM-yy&quot;);     Date date = format1.parse(&quot;05/01/1999&quot;);     System.out.println(format2.format(date));

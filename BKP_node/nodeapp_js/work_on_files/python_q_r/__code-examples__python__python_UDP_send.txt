@@ -1,0 +1,2 @@
+__code-examples__python__python_UDP_send__?
+import socket  SOURCE_IP = &quot;192.168.1.123&quot; SOURCE_PORT = 5678 DESTINATION_IP = &quot;192.168.1.124 DESTINATION_PORT = 5679  # create the socket udp_socket = socket.socket(socket.AF_INET,socket.SOCK_DGRAM) udp_socket.bind((SOURCE_IP,SOURCE_PORT))  # prepare the payload payload_hex_string = &quot;68656c6c6f5f776f726c64&quot; #hello_world payload = bytes.fromhex(payload_hex_string)  #send out the packet udp_socket.sendto(payload,(DESTINATION_IP,DESTINATION_PORT))

@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_differentiate_latitude_and_longitude_from_same_value_in_different_textbox__?
+   infoWindow.setContent(         JSON.stringify(mapsMouseEvent.latLng.toJSON(), null, 2)       );       infoWindow.open(map);        const data = JSON.stringify(mapsMouseEvent.latLng.toJSON(), null, 2);       const obj = JSON.parse(data);       console.log(obj);        // display in textbox       document.getElementById(&quot;latitude&quot;).value = obj['lat'];       document.getElementById(&quot;longitude&quot;).value = obj['lng'];       

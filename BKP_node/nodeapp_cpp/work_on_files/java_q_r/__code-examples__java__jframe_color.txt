@@ -1,0 +1,5 @@
+__code-examples__java__jframe_color__?
+getContentPane().setBackground(Color.YELLOW);  //Whatever color
+package Exaple;  import java.awt.Color;  import javax.swing.JFrame;  public class Window {  	public static void main(String[] args) { 		 		JFrame frame = new JFrame();  		frame.setExtendedState(JFrame.MAXIMIZED_BOTH);  		frame.setVisible(true); 		frame.setTitle(&quot;Expaple&quot;); 		frame.setBackground(Color.BLUE); 	}  }
+private JFrame frame; frame.getContentPane().setBackground(Color.BLACK);
+import java.awt.Color; import java.awt.Dimension; import javax.swing.JFrame; public class SwingDemo { &nbsp; &nbsp;public static void main(String[] args) { &nbsp; &nbsp; &nbsp; JFrame frame = new JFrame(); &nbsp; &nbsp; &nbsp; frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); &nbsp; &nbsp; &nbsp; frame.setPreferredSize(new Dimension(550, 300)); &nbsp; &nbsp; &nbsp; frame.getContentPane().setBackground(Color.BLUE); &nbsp; &nbsp; &nbsp; frame.pack(); &nbsp; &nbsp; &nbsp; frame.setVisible(true); &nbsp; &nbsp;} }

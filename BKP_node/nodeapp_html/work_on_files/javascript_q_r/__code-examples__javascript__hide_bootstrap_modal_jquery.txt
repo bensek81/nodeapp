@@ -1,0 +1,5 @@
+__code-examples__javascript__hide_bootstrap_modal_jquery__?
+$('#myModal').on('hidden.bs.modal', function (e) {   // do something... });
+$(document).ready(function(){         $(&quot;.btn&quot;).click(function(){             $(&quot;#myModal&quot;).modal('hide');         }); }); 
+$(() =&gt; {   $(&quot;.btn&quot;).on('click', function(){     $(&quot;#myModal&quot;).modal('hide');   }); });
+$('#myModal').modal('toggle'); $('#myModal').modal('show'); $('#myModal').modal('hide'); 

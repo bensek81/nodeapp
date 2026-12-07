@@ -1,0 +1,32 @@
+269
+
+Thu Oct 14 2021 20:40:30 GMT+0100 (GMT+01:00)
+
+ frameworks  nodejs  how to get input from user in nodejs
+
+const readline = require('readline').createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+readline.question('who are you: ', name => {
+    console.log(`hello, hi there ${name}`);
+    readline.close();
+}) const readline = require('readline').createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+readline.question('Who are you?', name => {
+    console.log(`Hey there ${name}!`);
+    readline.close();
+});
+const readline = require('readline').createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+readline.question('Who are you?', name => {
+    console.log(`Hey there ${name}!`);
+    readline.close();
+});
+

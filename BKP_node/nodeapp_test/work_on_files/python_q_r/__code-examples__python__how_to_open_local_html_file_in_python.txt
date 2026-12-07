@@ -1,0 +1,2 @@
+__code-examples__python__how_to_open_local_html_file_in_python__?
+import codecs file = codecs.open(&quot;sample.html&quot;, &quot;r&quot;, &quot;utf-8&quot;) print(file.read())

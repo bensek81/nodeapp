@@ -1,0 +1,2 @@
+__code-examples__php__php_auto_scoll_page_with_output__?
+&lt;script&gt; var scroller = setInterval(function() {       window.scrollTo(0,document.body.scrollHeight); }, 10); // update every 10 ms, change at will &lt;/script&gt; &lt;?php // generate 1000 lines of html code for($i=0; $i&lt;1000; $i++){     echo $i . &quot;&lt;br&gt;&quot;;     ob_flush(); // flush out the output as we go     flush(); // same     usleep(10000); // add some delay to see it in action   }  ?&gt;  &lt;script&gt; clearInterval(scroller); // stop updating so that you can scroll up  &lt;/script&gt; 

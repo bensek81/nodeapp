@@ -1,0 +1,2 @@
+__code-examples__javascript__jquery_detect_if_element_has_overflow__?
+if ($(&quot;#myoverflowingelement&quot;).prop('scrollWidth') &gt; $(&quot;#myoverflowingelement&quot;).width() ) { 	//this element is overflowing on the x axis }  if ($(&quot;#myoverflowingelement&quot;).prop('scrollHeight') &gt; $(&quot;#myoverflowingelement&quot;).height() ) { 	//this element is overflowing on the y axis }

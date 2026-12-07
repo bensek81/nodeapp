@@ -1,0 +1,2 @@
+__code-examples__java__java_Iterable_to_list__?
+@Test public void whenConvertIterableToListUsingJava8_thenSuccess() {     List&lt;String&gt; result = new ArrayList&lt;String&gt;();     iterable.forEach(result::add);      assertThat(result, contains(&quot;john&quot;, &quot;tom&quot;, &quot;jane&quot;)); }

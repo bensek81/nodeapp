@@ -1,0 +1,7 @@
+__code-examples__javascript__frameworks__jquery__append_string_in_variable_using_jquery_in_each_loop__?
+var gethtml ='';
+$('.nav li').each(function(){
+    var img_link = $(this).attr('data-menu');
+    gethtml += '<img src="'+img_link+'">';
+});
+$('.main-img').html(gethtml);

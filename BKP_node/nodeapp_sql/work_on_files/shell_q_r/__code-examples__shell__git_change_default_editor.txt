@@ -1,0 +1,6 @@
+__code-examples__shell__git_change_default_editor__?
+git config --global core.editor vim
+$ git config --global core.editor vim
+git config --global core.editor &quot;/bin/nano&quot;
+# Set Emacs as the default editor $ git config --global core.editor emacs    # Set Visual Studio Code as the default editor $ git config --global core.editor code
+git config --global core.editor nano

@@ -1,0 +1,4 @@
+__code-examples__php__laravel_query_builder_get_data_as_array_of_array__?
+$array = get_object_vars($result); 
+$array = json_decode(json_encode($result), true); 
+$result = array_map(function ($value) {     return (array)$value; }, $result);

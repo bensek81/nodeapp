@@ -1,0 +1,3 @@
+__code-examples__python__python_append_vs_extend__?
+my_list = [23, 11, 42, 24523]  # append will add it as if you're adding a new list to it my_list.append([34523, 76979]) print(my_list)  # extend will go over each item in the new source list and add each # element as part of the target list (my_list) my_list.extend([12, 99]) print(my_list)  &quot;&quot;&quot;  Output: [23, 11, 42, 24523, [34523, 76979]] [23, 11, 42, 24523, [34523, 76979], 12, 99] &quot;&quot;&quot;
+The extend() method adds the specified list elements (or any iterable) to the end of the current list.

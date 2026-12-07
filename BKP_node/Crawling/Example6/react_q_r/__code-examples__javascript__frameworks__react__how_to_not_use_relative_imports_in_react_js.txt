@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__how_to_not_use_relative_imports_in_react_js__?
+// create a jsconfig.json file in your root dir(where package.json is located) and add this:
+{
+  "compilerOptions": {
+    "baseUrl": "src"
+  }
+}__code-examples__javascript__frameworks__react__how_to_not_use_relative_imports_in_react_js__?
+// create an .env file in the project's root dir(where package.json is located) and add
+NODE_PATH=src
+// and if this does not work try
+NODE_PATH=./src

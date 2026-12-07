@@ -1,0 +1,77 @@
+__code-examples__javascript__frameworks__react__loop_inside__react_js__?
+render: function() {
+  const elements = ['one', 'two', 'three'];
+  return (
+    <ul>
+      {elements.map((value, index) => {
+        return <li key={index}>{value}</li>
+      })}
+    </ul>
+  )
+}
+__code-examples__javascript__frameworks__react__loop_inside__react_js__?
+<tbody>
+  {[...Array(10)].map((x, i) =>
+    <ObjectRow key={i} />
+  )}
+</tbody>
+__code-examples__javascript__frameworks__react__loop_inside__react_js__?
+<div>
+  {items.map((item,index) => <ObjectRow key={index} name={item} />)} 
+</div>__code-examples__javascript__frameworks__react__loop_inside__react_js__?
+    
+Count wiil be my number value = 10;
+
+
+
+const {Count} = props;
+    let list =  Count=== undefined?10:Count;
+    let jsx = [];
+    for (let index = 0; index < list; index++) {
+        jsx.push('index'+index)
+    }
+
+  return (
+        <View>
+            <Text>{jsx.length}</Text>
+        {jsx.map(()=>(
+        <Text>{index}</Text>
+         ))
+        }
+        </View>
+
+    )
+    
+==========================
+  
+  
+if you try like this 
+jsx = new Array(list);
+
+this will create array but jsx is not working
+
+try your self 
+__code-examples__javascript__frameworks__react__loop_inside__react_js__?
+import React from 'react';
+import './App.css';
+
+
+let items=['Item 1','Item 2','Item 3','Item 4','Item 5'];
+let itemList=[];
+items.forEach((item,index)=>{
+  itemList.push( <li key={index}>{item}</li>)
+})
+function App() {
+  
+  return (
+    <>
+   
+      <h2>This is a simple list of items</h2>
+      <ul>
+        {itemList}
+      </ul>
+    </>
+  );
+}
+
+export default App;

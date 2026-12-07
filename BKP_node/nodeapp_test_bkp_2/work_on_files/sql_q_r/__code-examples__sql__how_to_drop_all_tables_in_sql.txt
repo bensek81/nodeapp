@@ -1,0 +1,4 @@
+__code-examples__sql__how_to_drop_all_tables_in_sql__?
+USE Databasename  SELECT  'DROP TABLE [' + name + '];' FROM    sys.tables 
+BY LOVE  EXEC sp_msforeachtable &quot;ALTER TABLE ? NOCHECK CONSTRAINT all&quot; DECLARE @sql NVARCHAR(max)=''  SELECT @sql += ' Drop table ' + QUOTENAME(TABLE_SCHEMA) + '.'+ QUOTENAME(TABLE_NAME) + '; ' FROM   INFORMATION_SCHEMA.TABLES WHERE  TABLE_TYPE = 'BASE TABLE' Exec Sp_executesql @sql 
+DELETE FROM my_table;			-- all rows, needs a COMMIT to validate TUNCATE TABLE my_table;			-- all rows, quicker, no possible roolback

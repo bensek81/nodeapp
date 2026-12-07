@@ -1,0 +1,7 @@
+__code-examples__shell__show_ip_in_docker__?
+docker-ip YOUR_CONTAINER_ID 
+docker inspect &lt;container_ID Or container_name&gt; |grep 'IPAddress' 
+docker inspect &lt;container_ID Or container_name&gt; |grep 'Port' 
+docker inspect -f '{{.Name}} - {{.NetworkSettings.IPAddress }}' $(docker ps -aq) 
+docker inspect --format='{{.Name}} - {{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' $(docker ps -aq) 
+docker exec [container-id or container-name] cat /etc/hosts 172.17.0.26 d8bc98fa4088 127.0.0.1   localhost ::1 localhost ip6-localhost ip6-loopback fe00::0 ip6-localnet ff00::0 ip6-mcastprefix ff02::1 ip6-allnodes ff02::2 ip6-allrouters 172.17.0.17 mysql 

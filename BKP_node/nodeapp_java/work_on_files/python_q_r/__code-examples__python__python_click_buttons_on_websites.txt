@@ -1,0 +1,2 @@
+__code-examples__python__python_click_buttons_on_websites__?
+from selenium import webdriver import webbrowser  driver = webdriver.Chrome() driver.get(&quot;example.com&quot;) button = driver.find_element_by_id('idofbutton') button.click()

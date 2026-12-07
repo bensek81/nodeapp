@@ -1,0 +1,2 @@
+__code-examples__cpp__implemetation_of_priority_queue_in_c%2B%2B__?
+// Implementation of priority_queue in c++  //queue with elements in decreasing order priority_queue&lt;int&gt; pq;  // queue with elements in increasing order  using compare function inside declaration priority_queue &lt;int, vector&lt;int&gt;, greater&lt;int&gt; &gt; pq;  //priority_queue of type pair&lt;int, int&gt; #define pp pair&lt;int, int&gt; priority_queue &lt;pp, vector&lt;pp&gt;, greater&lt;pp&gt; &gt; pq; 

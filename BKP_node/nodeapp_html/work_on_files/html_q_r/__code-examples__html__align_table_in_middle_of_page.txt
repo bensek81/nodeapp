@@ -1,0 +1,2 @@
+__code-examples__html__align_table_in_middle_of_page__?
+table#yourTable {     position: fixed;     left: 50%;     top: 50%;     margin: -(H/2)px -(W/2)px;     width: Wpx;     height: Hpx; }

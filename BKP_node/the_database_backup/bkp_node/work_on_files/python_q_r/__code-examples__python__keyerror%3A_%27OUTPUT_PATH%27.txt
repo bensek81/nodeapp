@@ -1,0 +1,2 @@
+__code-examples__python__keyerror%3A_%27OUTPUT_PATH%27__?
+fptr = sys.stdout   # stdout is already an open stream   #or os.environ['OUTPUT_PATH'] = 'junk.txt'  # before you open the fptr!  

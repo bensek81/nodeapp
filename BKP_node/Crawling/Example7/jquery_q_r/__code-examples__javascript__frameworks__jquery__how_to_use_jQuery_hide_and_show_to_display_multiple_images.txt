@@ -1,0 +1,33 @@
+__code-examples__javascript__frameworks__jquery__how_to_use_jQuery_hide_and_show_to_display_multiple_images__?
+jQuery(document).ready(function($){
+
+
+    $( ".show1" ).click(function(e) {
+        e.preventDefault();
+            $(".row").not(".row1").slideUp();
+            $( ".row1" ).slideToggle( "slow", function() {
+    	});
+     });
+     
+    $( ".show2" ).click(function(e) {
+        e.preventDefault();
+            $(".row").not(".row2").slideUp();
+            $( ".row2" ).slideToggle( "slow", function() {
+    	});
+    });
+    
+    $( ".show3" ).click(function(e) {
+        e.preventDefault();
+            $(".row").not(".row3").slideUp();
+            $( ".row3" ).slideToggle( "slow", function() {
+    	});
+     });
+
+    $( ".show4" ).click(function(e) {
+        e.preventDefault();
+            $(".row").not(".row4").slideUp();
+            $( ".row4" ).slideToggle( "slow", function() {
+    	});
+    });
+
+});

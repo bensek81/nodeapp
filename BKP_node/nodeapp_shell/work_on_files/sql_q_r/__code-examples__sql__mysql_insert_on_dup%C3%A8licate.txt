@@ -1,0 +1,2 @@
+__code-examples__sql__mysql_insert_on_dup%C3%A8licate__?
+INSERT INTO table_name(c1) VALUES(c1) ON DUPLICATE KEY UPDATE c1 = VALUES(c1) + 1;

@@ -1,0 +1,6 @@
+__code-examples__python__python_remove_empty_string_from_list__?
+def compact(lst):     return list(filter(None, lst))  compact([0, 1, False, 2, '', 3, 'a', 's', 34])     # [ 1, 2, 3, 'a', 's', 34 ]
+without_empty_strings = [string for string in a_list if string != &quot;&quot;]
+list2 = filter(None, list1)
+[name for name in starring if name.strip()]
+''' This is a classic python3 doh!.  A filter is a special iterable object you can iterate over. However, much like a generator, you can iterate over it only once. So, by calling list(people2), you are iterating over each element of the filter object to generate the list. At this point, you've reached the end of the iterable and nothing more to return. '''

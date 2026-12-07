@@ -1,0 +1,3 @@
+__code-examples__sql__postgres_select_duplicate_columns__?
+select Column1, Column2, count(*) from yourTable group by Column1, Column2 HAVING count(*) &gt; 1
+select * from yourTable ou where (select count(*) from yourTable inr where inr.sid = ou.sid) &gt; 1

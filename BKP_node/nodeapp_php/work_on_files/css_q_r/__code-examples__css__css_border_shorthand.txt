@@ -1,0 +1,4 @@
+__code-examples__css__css_border_shorthand__?
+#selector{     /*The format is border:width style color;*/     border:2px solid grey; }
+hr {   border:none;   border-top:1px dashed #f00;   color:#fff;   background-color:#fff;   height:1px;   width:50%; }
+a quick note on border-style shorthand:    border-style: none none dotted; --&gt; this means:        One value: it applies the same style to all four sides.    Two values: applies to top and bottom, the second to the left and right.    Three values: applies to the top, the second to the left and right, the third to the bottom.    Four values: applies to all four sides following clockwise. 

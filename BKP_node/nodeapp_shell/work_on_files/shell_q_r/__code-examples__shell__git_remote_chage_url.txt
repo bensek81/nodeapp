@@ -1,0 +1,5 @@
+__code-examples__shell__git_remote_chage_url__?
+git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+git remote set-url origin git@accountname.git.beanstalkapp.com:/your-repository.git
+git remote -v # View existing remotes # origin  https://github.com/user/repo.git (fetch) # origin  https://github.com/user/repo.git (push)  git remote set-url origin https://github.com/user/repo2.git # Change the 'origin' remote's URL  git remote -v # Verify new remote URL # origin  https://github.com/user/repo2.git (fetch) # origin  https://github.com/user/repo2.git (push) 
+$ git remote set-url &lt;remote_name&gt; &lt;remote_url&gt;

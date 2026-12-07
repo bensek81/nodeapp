@@ -1,0 +1,2 @@
+__code-examples__shell__vscode_give_music_permissions__?
+#Run this in vscode: #!/bin/bash osascript &lt;&lt;EOD   tell application &quot;Music&quot;       next track       play   end tell

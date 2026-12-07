@@ -1,0 +1,4 @@
+__code-examples__python__pandas_groupby_count_as_new_column__?
+In [12]: df.groupby([&quot;item&quot;, &quot;color&quot;])[&quot;id&quot;].count().reset_index(name=&quot;count&quot;) Out[12]:     item  color  count 0    car  black      2 1  truck   blue      1 2  truck    red      2
+df.groupby(['col1', 'col2']).size().reset_index(name='counts')
+df.groupby(['col1','col2']).size()

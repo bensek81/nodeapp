@@ -1,0 +1,7 @@
+__code-examples__python__pickle_dump__?
+import pickle #credits to stack overflow user= blender  a = {'hello': 'world'}  with open('filename.pkl', 'wb') as handle:     pickle.dump(a, handle, protocol=pickle.HIGHEST_PROTOCOL)  with open('filename.pkl', 'rb') as handle:     b = pickle.load(handle)  print (a == b)
+import pickle file_name='my_file.pkl' f = open(file_name,'wb') pickle.dump(my_data,f) f.close()
+import pickle  pickle.dump( favorite_color, open( &quot;save.p&quot;, &quot;wb&quot; ) ) favorite_color = pickle.load( open( &quot;save.p&quot;, &quot;rb&quot; ) )
+import pickle with open('Fruits.obj', 'wb') as fp: 	pickle.dump(banana, fp) 
+import pickle # load : get the data from file data = pickle.load(open(file_path, &quot;rb&quot;)) # loads : get the data from var data = pickle.load(var)
+with open('filename', 'rb') as f:     x = pickle.load(f) 

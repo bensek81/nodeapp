@@ -1,0 +1,2 @@
+__code-examples__java__how_to_make_plugin_wait_spigot__?
+Bukkit.getScheduler().runTaskLater(plugin, () -&gt; {     // code }, 20L); // amount to wait in ticks , 20 ticks = 1 second

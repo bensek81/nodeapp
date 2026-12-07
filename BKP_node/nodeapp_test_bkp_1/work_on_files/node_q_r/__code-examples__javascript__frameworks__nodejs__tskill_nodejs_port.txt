@@ -1,0 +1,8 @@
+__code-examples__javascript__frameworks__nodejs__tskill_nodejs_port__?
+For Linux/Mac OS:
+$ lsof -i tcp:3000
+$ kill -9 PID
+
+On Windows:
+netstat -ano | findstr :3000
+tskill typeyourPIDhere

@@ -1,0 +1,5 @@
+__code-examples__php__codeigniter_count_rows__?
+$this-&gt;db-&gt;where('EmpID &gt;=', 5); $query = $this-&gt;db-&gt;get('Employees'); echo $query-&gt;num_rows();  // Outputs, 4 
+$this-&gt;db   -&gt;where(['field'=&gt;'foo'])   -&gt;from(&quot;tablename&quot;)   -&gt;count_all_results();  //OR  $this-&gt;db   -&gt;where(['field'=&gt;'foo'])   -&gt;count_all_results(&quot;tablename&quot;);
+public function record_count() {    return $this-&gt;db-&gt;count_all(&quot;tablename&quot;); }
+$this-&gt;db-&gt;select('id'); $this-&gt;db-&gt;from('table'); $this-&gt;db-&gt;where($your_conditions); $num_results = $this-&gt;db-&gt;count_all_results();

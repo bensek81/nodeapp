@@ -1,0 +1,2 @@
+__code-examples__python__python_index_where_true__?
+&gt;&gt;&gt; import numpy as np &gt;&gt;&gt; states = [False, False, False, False, True, True, False, True, False, False, False, False, False, False, False, False] &gt;&gt;&gt; np.where(states)[0] array([4, 5, 7])

@@ -1,0 +1,5 @@
+__code-examples__css__how_to_remove_link_blue_color_from_a_tag_using_css__?
+ a, a:hover, a:focus, a:active {       text-decoration: none;       color: inherit;  }
+a, a:hover, a:focus, a:active {       text-decoration: none;       color: inherit; }
+a { color: inherit; } 
+/* its a style option */ a { 	text-decoration: none; /* remove underline */ 	color: inherit; /* remove blue */ }

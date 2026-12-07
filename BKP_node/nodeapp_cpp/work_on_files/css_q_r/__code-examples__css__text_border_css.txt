@@ -1,0 +1,7 @@
+__code-examples__css__text_border_css__?
+/* You have 2 options    The first is experimental */  /* text-stroke */ #example { 	font-size: 1em; 	-webkit-text-stroke: 1px #000000; }  /* Use 4 shadows    Probably best to use this until the above is standardised */ #example { 	font-size: 1em; 	text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; }
+h1 {     /* 1 pixel black shadow to left, top, right and bottom */     text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;      font-family: sans; color: yellow; }
+h1 {   -webkit-text-stroke: 1px black; }
+h1 {   text-shadow: 1px 1px #ffffff; }
+/* Written for h4 tag, modify as required */ .black-outline{     -webkit-text-stroke: 1.11px black; /* stroke width and color */     color: rgb(255, 255, 255);     -webkit-font-smoothing: antialiased;     font-weight: bold; }
+h1 {   color: white;   text-shadow:    -1px -1px 0 #000,       1px -1px 0 #000,     -1px 1px 0 #000,      1px 1px 0 #000; }

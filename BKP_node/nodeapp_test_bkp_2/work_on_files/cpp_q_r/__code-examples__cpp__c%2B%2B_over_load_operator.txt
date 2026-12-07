@@ -1,0 +1,4 @@
+__code-examples__cpp__c%2B%2B_over_load_operator__?
+// money.h -- define the prototype class Money {    public:       Money &amp; operator += (const Money &amp;rhs); }  // money.cpp -- define the implementation Money&amp; Money :: operator += (const Money &amp;rhs) {    // Yadda Yadda       return *this; }
+// This will substract one vector (math vector) from another // Good example of how to use operator overloading  vec2 operator - (vec2 const &amp;other) {     return vec2(x - other.x, y - other.y); }
+class Point { public: 	Point&amp; operator++() { ... }		// prefix 	Point operator++(int) { ... }	// postfix   	friend Point&amp; operator++(Point &amp;p);			// friend prefix   	friend Point operator++(Point &amp;p, int);		// friend postfix   	// in Microsoft Docs written &quot;friend Point&amp; operator++(Point &amp;p, int);&quot; }; 

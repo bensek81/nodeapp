@@ -1,0 +1,2 @@
+__code-examples__javascript__how_to_dynamically_add_mp3_files_in_jquery_player__?
+ var src = $('#&lt;%= hidModalMsg.ClientID%&gt;').val();  console.log(src);  $('#audio_element').attr('src', src);

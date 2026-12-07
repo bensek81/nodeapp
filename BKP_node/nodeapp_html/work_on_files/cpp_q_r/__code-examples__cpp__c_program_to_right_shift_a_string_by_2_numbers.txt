@@ -1,0 +1,2 @@
+__code-examples__cpp__c_program_to_right_shift_a_string_by_2_numbers__?
+/*c,cpp program to right shift a string by n positions (may be 1right, 2right, etc.)*/ #include &lt;string&gt; using namespace std; void main() { 	string str=&quot;apple&quot;;     int shift;     cout&lt;&lt;&quot;Enter the number of shifts for the string to get shifted: &quot;;     cin&gt;&gt;shfit;     int n=str.length();     for(int i=n+2;i&gt;=shift;i--){         str[i]=str[i-shift];     }     //now the string is shifted by 'shift' positions &quot;right&quot;. }               

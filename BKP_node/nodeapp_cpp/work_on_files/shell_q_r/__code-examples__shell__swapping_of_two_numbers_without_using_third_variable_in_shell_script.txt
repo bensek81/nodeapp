@@ -1,0 +1,2 @@
+__code-examples__shell__swapping_of_two_numbers_without_using_third_variable_in_shell_script__?
+#!/bin/bash echo &quot;enter first number&quot; read a echo &quot;enter second number&quot; read b echo &quot;a before swapping is $a and b is $b&quot; #swapping a=$((a+b)) b=$((a - b)) a=$((a-b)) echo &quot;a after swapping is  $a and b is $b&quot; 

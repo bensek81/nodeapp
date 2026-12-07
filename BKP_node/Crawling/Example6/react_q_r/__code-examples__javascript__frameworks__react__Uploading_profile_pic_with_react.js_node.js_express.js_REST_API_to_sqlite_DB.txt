@@ -1,0 +1,18 @@
+__code-examples__javascript__frameworks__react__Uploading_profile_pic_with_react.js_node.js_express.js_REST_API_to_sqlite_DB__?
+handleSubmit = e => {
+    e.preventDefault();
+    const formData = new FormData();
+    formData.append('name', this.state.name);
+    formData.append('nickname', this.state.nickname);
+    formData.append('profileImg', this.state.profileImg);
+
+    axios
+      .post(`${process.env.API_URL}/player`, formData, {
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'multipart/form-data'
+        }
+      })
+      .then(() => this.props.onCreate())
+      .catch(err => console.log(err));
+  };

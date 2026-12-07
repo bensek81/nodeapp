@@ -1,0 +1,7 @@
+__code-examples__html__file_input_html__?
+&lt;input type=&quot;file&quot; name=&quot;myImage&quot; accept=&quot;image/x-png,image/gif,image/jpeg&quot; /&gt;
+&lt;form action=&quot;{% url 'submit' %}&quot; method=&quot;POST&quot; enctype=&quot;multipart/form-data&quot;&gt;         {% csrf_token %}   		&lt;div class=&quot;mb-3&quot;&gt;             &lt;label for=&quot;formFile&quot; class=&quot;form-label&quot;&gt;Image&lt;/label&gt;             &lt;input class=&quot;form-control&quot; type=&quot;file&quot; id=&quot;formFile&quot; name=&quot;image&quot; accept=&quot;image/*&quot;&gt;         &lt;/div&gt;          &lt;button class=&quot;btn btn-outline-info&quot; type=&quot;submit&quot;&gt;Submit&lt;/button&gt; &lt;/form&gt;
+&lt;input type=&quot;file&quot; accept=&quot;.gif,.jpg,.jpeg,.png,.doc,.docx&quot;&gt;
+&lt;input type=&quot;file&quot;&gt; 
+&lt;input type=&quot;file&quot; accept=&quot; video/*&quot; /&gt;
+&lt;!-- Right approach: Use both file extensions and corresponding MIME-types. --&gt; &lt;!-- (IE 10+, Edge (EdgeHTML), Edge (Chromium), Chrome, Firefox) --&gt; &lt;input type=&quot;file&quot;  accept=&quot;.xls,.xlsx, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel&quot; /&gt; 

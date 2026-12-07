@@ -1,0 +1,2 @@
+__code-examples__php__php_regex_test__?
+* Lets suppose, we want to test a string variable that contain exactly &quot;Abc&quot; in it. So we can do it using .......  &lt;?php $str = &quot;I am Abc.&quot;; $pattern = &quot;/Abc/i&quot;; if (preg_match($pattern, $str)) { 	echo &quot;True.&quot;; } else { 	echo &quot;False.&quot;; } ?&gt;

@@ -1,0 +1,2 @@
+__code-examples__javascript__js_clamp__?
+function clamp(n, min, max) {   if(n &gt; max){   	return max;   } else if(n &lt; min){     return min   } else{   	return n;   } } //clamp(202, 1,100); //returns 100 //clamp(50,1,100); //returns 50 //clamp(-3,1,100); //returns 1

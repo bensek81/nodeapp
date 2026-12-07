@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_make_insert_script_from_table_in_SQL_server__?
+Right-click on the database and go to Tasks &gt; Generate Scripts. Select the tables (or objects) that you want to generate the script against. Go to Set scripting options tab and click on the Advanced button. In the General category, go to Type of data to script There are 3 options: Schema Only, Data Only, and Schema and Data. Select the appropriate option and click on OK.

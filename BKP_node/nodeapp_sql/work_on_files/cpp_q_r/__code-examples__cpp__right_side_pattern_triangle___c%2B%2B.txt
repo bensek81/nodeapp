@@ -1,0 +1,3 @@
+__code-examples__cpp__right_side_pattern_triangle___c%2B%2B__?
+output-        *      **     ***    ****   *****
+#include&lt;bits/stdc++.h&gt; using namespace std; int main() { 	int n; 	cin&gt;&gt;n;	 	for(int i=1;i&lt;=n;i++){ 		for(int j=1;j&lt;=n;j++){ 			if(j&lt;=n-i) 			{ 				cout&lt;&lt;&quot; &quot;; 			}else{ 				cout&lt;&lt;&quot;*&quot;; 			} 			 		}cout&lt;&lt;endl; 	} }

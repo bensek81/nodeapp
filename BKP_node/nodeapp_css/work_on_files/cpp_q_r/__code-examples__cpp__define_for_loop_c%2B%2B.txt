@@ -1,0 +1,6 @@
+__code-examples__cpp__define_for_loop_c%2B%2B__?
+//'i' can be any number //Can be any comparison operater  //can be any number compared //can be any mathmatic operater  for (int i = 0; i&lt;100; i++){ //Do thing }  //more info on operaters //https://www.w3schools.com/cpp/cpp_operators.asp
+for(initialization; condition ; increment/decrement) {    statement(s); }
+#define FOR(x,a,b) for(int x = a; x &lt;= b; x++) #define FOD(x,a,b) for(int x = a; x &gt;= b; x--) #define REP(x,a,b) for(int x = a; x &lt; b; x++) #define RED(x,a,b) for(int x = a; x &gt; b; x--)
+#include &lt;iostream&gt; #define FOR(i,a) for (int i = 0; i &lt; a; i++)  FOR(i, 3) cout &lt;&lt; i &lt;&lt; endl;
+for ( init; condition; increment ) {    statement(s); }

@@ -1,0 +1,4 @@
+__code-examples__html__basic_video_player_html__?
+&lt;video width=&quot;320&quot; height=&quot;240&quot; controls&gt;   &lt;source src=&quot;movie.mp4&quot; type=&quot;video/mp4&quot;&gt;   &lt;source src=&quot;movie.ogg&quot; type=&quot;video/ogg&quot;&gt; Your browser does not support the video tag. &lt;!-- Text to be shown incase browser doesnt support html5 --&gt; &lt;/video&gt;
+&lt;video width=&quot;320&quot; height=&quot;240&quot; controls&gt;   &lt;source src=&quot;movie.mp4&quot; type=&quot;video/mp4&quot;&gt;   &lt;source src=&quot;movie.ogg&quot; type=&quot;video/ogg&quot;&gt; &lt;/video&gt;
+// basic video player html &lt;video class=&quot;video-container&quot; controls muted autoplay loop&gt;   &lt;source src=&quot;./video.mp4&quot; type=&quot;video/mp4&quot;/&gt; &lt;/video&gt;

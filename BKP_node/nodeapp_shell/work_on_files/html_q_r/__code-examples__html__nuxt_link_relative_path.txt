@@ -1,0 +1,2 @@
+__code-examples__html__nuxt_link_relative_path__?
+&lt;!-- Before I was doing this --&gt; &lt;nuxt-link :to=&quot;/newPath&quot; append&gt;&lt;/nuxt-link&gt;  &lt;!-- After removing the slash in the path, append works as expected.--&gt; &lt;nuxt-link :to=&quot;newPath&quot; append&gt;&lt;/nuxt-link&gt;

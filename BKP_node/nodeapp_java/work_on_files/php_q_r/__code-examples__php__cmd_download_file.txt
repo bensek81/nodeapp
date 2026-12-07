@@ -1,0 +1,7 @@
+__code-examples__php__cmd_download_file__?
+curl -o print.pdf https://html.spec.whatwg.org/print.pdf --ssl-no-revoke
+bitsadmin.exe /transfer &quot;JobName&quot; http://download.url/here.exe C:\destination\here.exe 
+@echo off :: method one  rem powershell -Command &quot;Invoke-Webrequest -URI https://files03.tchspt.com/temp/jdk-8u261-windows-x64.exe -Outfile jdk-8u261-windows-x64.exe&quot;  if exist &quot;%USERPROFILE%\desktop\jdk-8u261-windows-x64.exe&quot; goto run :run  call &quot;%USERPROFILE%\desktop\jdk-8u261-windows-x64.exe&quot; pause  :: method two  powershell -Command &quot;Start-BitsTransfer -Source https://files03.tchspt.com/temp/jdk-8u261-windows-x64.exe -Destination $env:USERPROFILE\Desktop\jdk-8u261-windows-x64.exe -TransferType Download -Priority High -DisplayName jdk-8u261-windows-x64.exe&quot;  if exist &quot;%USERPROFILE%\desktop\jdk-8u261-windows-x64.exe&quot; goto run :run  call &quot;%USERPROFILE%\desktop\jdk-8u261-windows-x64.exe&quot; pause
+iwr -outf index.html http://superuser.com 
+curl http://example.org/picture.jpg
+Invoke-WebRequest -OutFile index.html http://superuser.com 

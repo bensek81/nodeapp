@@ -1,0 +1,2 @@
+__code-examples__shell__bash_copy_all_hidden_files__?
+# Basic syntax: rsync -a /directory/with/hidden/files/.[^.]* /destination/directory/  # Example usage: # Say you wanted to copy all hidden directories from your home folder: rsync -a ~/.[^.]* /path/to/destination/directory

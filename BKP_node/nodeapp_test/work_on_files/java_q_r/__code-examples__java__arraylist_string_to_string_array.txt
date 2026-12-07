@@ -1,0 +1,6 @@
+__code-examples__java__arraylist_string_to_string_array__?
+String[] arr = list.toArray(new String[list.size()]);
+ArrayList&lt;String&gt; al = new ArrayList&lt;String&gt;();       al.add(&quot;Hello&quot;);       al.add(&quot;Wor&quot;);       al.add(&quot;ld&quot;);       StringBuffer sb = new StringBuffer();              for (String s : al) {          sb.append(s);          sb.append(&quot; &quot;);       }       String str = sb.toString();       System.out.println(str);//&quot;Hello wor ld&quot; 
+String [] strings = new String [] {&quot;1&quot;, &quot;2&quot; }; List&lt;String&gt; stringList = new ArrayList&lt;String&gt;(Arrays.asList(strings)); //new ArrayList is only needed if you absolutely need an ArrayList 
+new ArrayList( Arrays.asList( new String[]{&quot;abc&quot;, &quot;def&quot;} ) );
+String listString = String.join(&quot;, &quot;, list); //Java 8 or later

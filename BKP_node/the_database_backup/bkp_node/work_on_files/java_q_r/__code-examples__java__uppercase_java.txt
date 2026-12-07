@@ -1,0 +1,6 @@
+__code-examples__java__uppercase_java__?
+string s=&quot;hello&quot;; s = Character.toUpperCase(s.charAt(0)) + s.substring(1); The output will be: Hello
+&quot;Hello World&quot;.toUpperCase()
+public class Guru99 {&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;public static void main(String args[]) {&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String S1 = new String(&quot;min&uacute;sculas convertidas en may&uacute;sculas&quot;);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Convertir a UpperCase&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(S1.toUpperCase());&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;} } 
+public class StringToUppercaseDemo {    public static void main(String[] args)    {       String str = &quot;flower brackets&quot;;       String strUpper = str.toUpperCase();       System.out.println(strUpper);    } }
+String var_name = &quot;Jerry&quot;; System.out.println(var_name.toUpperCase()); //JERRY

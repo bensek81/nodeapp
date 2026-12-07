@@ -1,0 +1,2 @@
+__code-examples__html__blade_loop_index__?
+@foreach ($teams as  $team) {{ $loop-&gt;index }} @endforeach 

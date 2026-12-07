@@ -1,0 +1,4 @@
+__code-examples__php__php_ternary_shorthand__?
+(Condition) ? (Statement1) : (Statement2); 
+&lt;?php  #Syntex   (if Condition) ? (stat1) : (stat2);  #example $var1 = 5; $var2 = 2;  echo $check = ($var1 &gt; $var2) ? &quot;right&quot; : &quot;wrong&quot;;  #output : right /* explination : if condition is true then display the stat1 and if condition is  worng then display stat2 */ ?&gt;
+$y = $x ? &quot;true&quot; : &quot;false&quot;;

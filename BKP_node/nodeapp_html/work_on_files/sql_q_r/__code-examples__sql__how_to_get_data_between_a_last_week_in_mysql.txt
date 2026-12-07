@@ -1,0 +1,2 @@
+__code-examples__sql__how_to_get_data_between_a_last_week_in_mysql__?
+SELECT id FROM tbl WHERE date &gt;= curdate() - INTERVAL DAYOFWEEK(curdate())+6 DAY AND date &lt; curdate() - INTERVAL DAYOFWEEK(curdate())-1 DAY 

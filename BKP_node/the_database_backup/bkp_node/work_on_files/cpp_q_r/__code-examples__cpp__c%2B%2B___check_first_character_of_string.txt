@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B___check_first_character_of_string__?
+#include &lt;iostream&gt; #include &lt;string&gt;  int main()  {   string str{};     // creating string   getline(cin, str);// using getline for user input   std::cout &lt;&lt; str; // output string namePerson   if (str[0] &gt;= 'a' || str[0] &lt;= 'z')     str[0] -= 32;   return (0); }

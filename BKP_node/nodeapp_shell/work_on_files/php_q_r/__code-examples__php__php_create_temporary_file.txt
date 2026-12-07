@@ -1,0 +1,2 @@
+__code-examples__php__php_create_temporary_file__?
+// Works on Native Server // $tmp = tmpfile(); // $newfilename = 'newfile.txt'; // fwrite($tmp, &quot;This is a sample string as a content.&quot;); // fseek($tmp, 0);  // Works on Google App Engine $dir = sys_get_temp_dir(); $tmp = tempnam($dir, &quot;foo&quot;); file_put_contents($tmp, &quot;hello&quot;); //$f = fopen($tmp, &quot;a&quot;); //fwrite($f, &quot; world&quot;); //fclose($f); //echo file_get_contents($tmp);

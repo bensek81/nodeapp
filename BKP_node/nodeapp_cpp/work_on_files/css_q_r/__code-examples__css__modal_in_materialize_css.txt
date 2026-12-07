@@ -1,0 +1,3 @@
+__code-examples__css__modal_in_materialize_css__?
+   &lt;!-- Modal Trigger --&gt;   &lt;a class=&quot;waves-effect waves-light btn modal-trigger&quot; href=&quot;#modal1&quot;&gt;Modal&lt;/a&gt;    &lt;!-- Modal Structure --&gt;   &lt;div id=&quot;modal1&quot; class=&quot;modal&quot;&gt;     &lt;div class=&quot;modal-content&quot;&gt;       &lt;h4&gt;Modal Header&lt;/h4&gt;       &lt;p&gt;A bunch of text&lt;/p&gt;     &lt;/div&gt;     &lt;div class=&quot;modal-footer&quot;&gt;       &lt;a href=&quot;#!&quot; class=&quot;modal-close waves-effect waves-green btn-flat&quot;&gt;Agree&lt;/a&gt;     &lt;/div&gt;   &lt;/div&gt;           
+$(&quot;.MyModal&quot;).closeModal()

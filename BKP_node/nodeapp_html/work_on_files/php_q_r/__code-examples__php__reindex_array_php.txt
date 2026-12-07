@@ -1,0 +1,2 @@
+__code-examples__php__reindex_array_php__?
+# starts from 0 $iZero = array_values($arr); # starts from 1 $iOne = array_combine(range(1, count($arr)), array_values($arr)); 

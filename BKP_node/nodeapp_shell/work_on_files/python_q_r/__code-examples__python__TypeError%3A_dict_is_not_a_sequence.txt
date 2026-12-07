@@ -1,0 +1,3 @@
+__code-examples__python__TypeError%3A_dict_is_not_a_sequence__?
+# If you're using SQLAlchemy: # Use &quot;%%&quot; instead of &quot;%&quot; in your queries, because # a single &quot;%&quot; is used in Python string formatting.  # Alternatively escape the SQL properly with sqlalchemy.text(...): engine.execute(sqlalchemy.text(sql_query))
+you need to use %% in python for % you are using in your like statements. % in python is used for string formatting

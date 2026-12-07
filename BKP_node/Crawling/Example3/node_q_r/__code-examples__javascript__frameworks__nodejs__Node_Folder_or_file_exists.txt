@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__nodejs__Node_Folder_or_file_exists__?
+const { exists } = require("fs");  
+var fs = require( 'fs' ),
+    path = require( 'path' ),
+    expect = require( 'expect' ),
+
+  exists(path.join(__dirname, "\\node_modules\\.bin\\"), (e) => {
+    console.log(e ? "\\node_modules\\.bin\\ exists" : "\nInstall missing packages\n");
+  });

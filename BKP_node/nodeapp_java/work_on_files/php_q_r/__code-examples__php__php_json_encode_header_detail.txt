@@ -1,0 +1,2 @@
+__code-examples__php__php_json_encode_header_detail__?
+ $array = array();  $array['Name'] = 'Alex'; $array['Age'] = 37; $array['Admin'] = TRUE;  $array['Contact'] = array (   'Site' =&gt; &quot;alexwebdevelop.com&quot;,   'Phone' =&gt; 123456789,   'Address' =&gt; NULL );  $array['Tags'] = array('php', 'web', 'dev');  $json = json_encode($array, JSON_PRETTY_PRINT);  echo '&lt;pre&gt;'; echo $json; echo '&lt;/pre&gt;';  

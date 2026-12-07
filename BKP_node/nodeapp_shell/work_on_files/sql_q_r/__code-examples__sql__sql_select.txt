@@ -1,0 +1,7 @@
+__code-examples__sql__sql_select__?
+Used to select data from a database, which is then returned in a results set. Example 1: Selects all columns from all users. SELECT * FROM users; Example 2: Selects the first_name and surname columns from all users.xx SELECT first_name, surname FROM users;
+select [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; from &lt;TABLE_NAME&gt; [join &lt;JOIN_CONDITION&gt;] [where &lt;CONDITION&gt;] [group by &lt;COLUMN_NAME&gt;] [having &lt;SEARCH_CONDITION&gt;] [order by &lt;SORT_SPECIFICATION&gt;]   /* Specifically for SQL -&gt; Oracle  LEGEND:  [...]   :   optional entries &lt;...&gt;   :   your specific entry */
+SELECT * FROM TABLE_NAME;
+Everything in brackets is optional. SELECT [all/distinct] &lt;COL1&gt;, &lt;COL2&gt;, &lt;COL3&gt; FROM &lt;TABLE_NAME&gt; [JOIN &lt;JOIN_CONDITION&gt;] [WHERE &lt;CONDITION&gt;] [GROUP BY &lt;COLUMN_NAME&gt;] [HAVING &lt;SEARCH_CONDITION&gt;] [ORDER BY &lt;SORT_SPECIFICATION&gt;]
+SELECT * FROM products WHERE stock_count &lt;= 10 ORDER BY stock_count ASC;
+Mit SELECT k&ouml;nnen Daten aus der Datenbank abgefragt werden. Es ist die am  meissten verbreitete Art.    SELECT name   FROM country   WHERE region = (       SELECT region       FROM country       WHERE name = 'Brasilien'       ) 

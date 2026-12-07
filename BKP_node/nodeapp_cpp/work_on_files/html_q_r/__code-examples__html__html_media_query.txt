@@ -1,0 +1,7 @@
+__code-examples__html__html_media_query__?
+@media only screen and (max-width: 1200px){     /*Tablets [601px -&gt; 1200px]*/ } @media only screen and (max-width: 600px){ 	/*Big smartphones [426px -&gt; 600px]*/ } @media only screen and (max-width: 425px){ 	/*Small smartphones [325px -&gt; 425px]*/ }
+@media only screen and (max-width: 600px) {   body {     background-color: lightblue;   } }
+/* BOOSTRAP MEDIA BREAKPOINTS */ /* Small devices (landscape phones, 576px and up) */ @media (min-width: 576px) {     .selector {   	background-color:#f00;   } } /* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */ @media (min-width: 768px) {} /* Large devices (desktops, 992px and up) */ @media (min-width: 992px) {} /* Extra large devices (large desktops, 1200px and up) */ @media (min-width: 1200px) {}
+body {   background: white;     }  @media screen and (min-width: 980px) /* Desktop */ {   body {     background: red;   } }  @media screen  and (max-width: 979px) /* Tablet */ {   body {     background: blue;   } }  @media screen and (max-width: 500px) /* Mobile */ {   body {     background: green;   } }
+@media only screen and (max-width: 768px) { }
+&lt;style&gt;   .example1 {margin:10px auto; background:deepskyblue} @media (max-width:600px) {   .example1 {width:70px; height:50px} } @media (min-width:600px) {   .example1 {width:100px; height:50px} } &lt;/style&gt; &lt;div id=&quot;example1&quot;&gt;Hi&lt;/div&gt;

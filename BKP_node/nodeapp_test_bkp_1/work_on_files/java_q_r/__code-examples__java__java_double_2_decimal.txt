@@ -1,0 +1,4 @@
+__code-examples__java__java_double_2_decimal__?
+String result = String.format(&quot;%.2f&quot;, value);
+package com.mkyong;  import java.math.RoundingMode; import java.text.DecimalFormat;  public class DecimalExample {      private static DecimalFormat df2 = new DecimalFormat(&quot;#.##&quot;);      public static void main(String[] args) {          double input = 3.14159265359;         System.out.println(&quot;double : &quot; + input);         System.out.println(&quot;double : &quot; + df2.format(input));    //3.14          // DecimalFormat, default is RoundingMode.HALF_EVEN         df2.setRoundingMode(RoundingMode.DOWN);         System.out.println(&quot;\ndouble : &quot; + df2.format(input));  //3.14          df2.setRoundingMode(RoundingMode.UP);         System.out.println(&quot;double : &quot; + df2.format(input));    //3.15      }  } Copy
+double res = Math.round(a * 100) / 100;

@@ -1,0 +1,2 @@
+__code-examples__javascript__join_last_element_of_array_javascript_with_different_value__?
+['tom', 'dick', 'harry'].join(', ').replace(/, ([^,]*)$/, ' and $1') &gt; &quot;tom, dick and harry&quot;

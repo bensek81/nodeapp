@@ -1,0 +1,59 @@
+__code-examples__javascript__frameworks__react__draw_a__line_with_title_in_react__?
+<html>
+  <head>
+    <style>
+      .draw-line:before {
+        content: "";
+        display: block;
+        background-color: black;
+        height: 1px;
+        width: 10px;
+        margin-right: 10px;
+      }
+      .draw-line:after {
+        content: "";
+        display: block;
+        background-color: black;
+        height: 1px;
+        flex-grow: 1;
+        margin-left: 10px;
+      }
+      .draw-line {
+        display: flex;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="draw-line">Title</div>
+  </body>
+</html>__code-examples__javascript__frameworks__react__draw_a__line_with_title_in_react__?
+<html>
+  <head>
+    <style>
+      .draw-line:before {
+        content: "";
+        display: block;
+        background-color: black;
+        height: 1px;
+        width: 10px;
+        margin-right: 10px;
+      }
+      .draw-line:after {
+        content: "";
+        display: block;
+        background-color: black;
+        height: 1px;
+        flex-grow: 1;
+        margin-left: 10px;
+      }
+      .draw-line {
+        display: flex;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="draw-line">Title</div>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+__code-examples__javascript__DeprecationWarning%3A_current_URL_string_parser_is_deprecated%2C_and_will_be_removed_in_a_future_version._To_use_the_new_parser%2C_pass_option_%7B_useNewUrlParser%3A_true_%7D_to_MongoClient.connect.__?
+mongoose.connect(&quot;mongodb://localhost:27017/YourDB&quot;, { useNewUrlParser: true }); 
+mongoose.connect(&quot;mongodb://localhost:27017/YourDB&quot;, { useNewUrlParser: true });
+mongoose   .connect(DB, {     useNewUrlParser: true,     useCreateIndex: true,     useUnifiedTopology: true,     useFindAndModify: false,   })
+MongoClient.connect(&quot;mongodb://localhost:27017/YourDB&quot;, { useNewUrlParser: true })
+const mongoose = require('mongoose');  mongoose   .connect(connection_string, {     useNewUrlParser: true,     useUnifiedTopology: true,     useCreateIndex: true,     useFindAndModify: false,   })   .then((con) =&gt; {     console.log(&quot;connected to db&quot;);   }); 

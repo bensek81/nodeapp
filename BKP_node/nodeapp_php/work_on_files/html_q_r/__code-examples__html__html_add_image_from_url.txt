@@ -1,0 +1,5 @@
+__code-examples__html__html_add_image_from_url__?
+&lt;img src=&quot;img_girl.jpg&quot; alt=&quot;Image Load Error&quot; width=&quot;500&quot; height=&quot;600&quot;&gt;
+&lt;!--When the image is in the same folder as your html file--&gt; &lt;img src=&quot;example.jpg&quot;&gt; &lt;!--When the image is in a image folder--&gt; &lt;img src=&quot;./image/example.jpg&quot;&gt;
+&lt;!DOCTYPE html&gt; &lt;html&gt; &nbsp; &nbsp;&lt;head&gt; &nbsp; &nbsp; &nbsp; &lt;title&gt;HTML Image as link&lt;/title&gt; &nbsp; &nbsp;&lt;/head&gt; &nbsp; &nbsp;&lt;body&gt; &nbsp; &nbsp; &nbsp; The following image works as a link:&lt;br&gt; &nbsp; &nbsp; &nbsp; &lt;a href=&quot;https://www.qries.com/&quot;&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&lt;img alt=&quot;Qries&quot; src=&quot;https://www.qries.com/images/banner_logo.png&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;width=150&quot; height=&quot;70&quot;&gt; &nbsp; &nbsp; &nbsp; &lt;/a&gt; &nbsp; &nbsp;&lt;/body&gt; &lt;/html&gt;
+&lt;img src=&quot;https://learn.coderslang.com/js-test-8.png&quot; alt=&quot;JavaScript test&quot;/&gt;

@@ -1,0 +1,2 @@
+__code-examples__css__scss_multiple_classes__?
+.container {     background:red;     &amp;.desc{        background:blue;     } }  /* compiles to: */ .container {     background: red; } .container.desc {     background: blue; }

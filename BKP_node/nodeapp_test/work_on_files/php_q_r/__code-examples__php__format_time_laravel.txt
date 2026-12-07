@@ -1,0 +1,5 @@
+__code-examples__php__format_time_laravel__?
+//laravel method 1 {{ $data-&gt;created_at-&gt;isoFormat('dddd D') }}  //laravel method 2  {!! date('d/M/y', strtotime($data-&gt;created_at)) !!}
+date('d-m-Y', strtotime($user-&gt;from_date)); /** or **/ date_format($user-&gt;from_date,'D M Y')
+{{\Carbon\Carbon::createFromFormat('H:i:s',$time)-&gt;format('h:i')}}  {{$item-&gt;date_seance-&gt;format('d/m/Y') }}  {{date('H:i', strtotime($item-&gt;start_time)) }}  
+{{ $post-&gt;created_at-&gt;diffForHumans() }}   /*   	//Output   Arya Stuck 14 minutes ago   Post something       Mizan Khan 23 hours ago   Post something   */

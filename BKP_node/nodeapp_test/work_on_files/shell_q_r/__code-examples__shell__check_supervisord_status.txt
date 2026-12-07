@@ -1,0 +1,3 @@
+__code-examples__shell__check_supervisord_status__?
+sudo supervisorctl status 
+$ ps aux | grep supervisor root      1751  0.0  2.4  53668 12364 ?        Ss   01:41   0:00 /usr/bin/python /usr/bin/supervisord -c /etc/supervisor/supervisord.conf 

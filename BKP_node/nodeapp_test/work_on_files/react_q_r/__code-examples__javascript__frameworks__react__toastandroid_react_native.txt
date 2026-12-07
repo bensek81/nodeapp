@@ -1,0 +1,21 @@
+__code-examples__javascript__frameworks__react__toastandroid_react_native__?
+ToastAndroid.showWithGravity(
+	"All Your Base Are Belong To Us",
+    ToastAndroid.SHORT,
+    ToastAndroid.BOTTOM
+);
+__code-examples__javascript__frameworks__react__toastandroid_react_native__?
+import {ToastAndroid} from 'react-native' ;
+
+.... 
+
+ToastAndroid.showWithGravity(
+	"All Your Base Are Belong To Us",
+    ToastAndroid.SHORT,
+    ToastAndroid.CENTER
+);
+
+....__code-examples__javascript__frameworks__react__toastandroid_react_native__?
+npm install react-native-simple-toast --save
+react-native link react-native-simple-toast // only RN < 0.60
+cd ios && pod install

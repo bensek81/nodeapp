@@ -1,0 +1,4 @@
+__code-examples__php__Root_composer.json_requires_php_%5E7.2.5_but_your_php_version_%288.0.3%29_does_not_satisfy_that_require__?
+composer install --ignore-platform-reqs
+It's becouse in your project in composer.json file you have:  &quot;require&quot;: {     &quot;php&quot;: &quot;&gt;=7.3&quot;,     ..... }, Try to update this requirement to:  &quot;require&quot;: {     &quot;php&quot;: &quot;^7.3|^8.0&quot;,     ..... },
+ It's becouse in your project in composer.json file you have:  &quot;require&quot;: {     &quot;php&quot;: &quot;&gt;=7.3&quot;,     ..... }, Try to update this requirement to:  &quot;require&quot;: {     &quot;php&quot;: &quot;^7.3|^8.0&quot;,     ..... },

@@ -1,0 +1,2 @@
+__code-examples__java__how_to_detect_operating_system_in_java__?
+String os = System.getProperty(&quot;os.name&quot;).toLowerCase(); if (os.contains(&quot;win&quot;)){     //Operating system is based on Windows } else if (os.contains(&quot;osx&quot;)){     //Operating system is Apple OSX based }       else if (os.contains(&quot;nix&quot;) || os.contains(&quot;aix&quot;) || os.contains(&quot;nux&quot;)){     //Operating system is based on Linux/Unix/*AIX }

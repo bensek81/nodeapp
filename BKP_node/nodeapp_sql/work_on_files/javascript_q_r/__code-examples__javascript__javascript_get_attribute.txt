@@ -1,0 +1,6 @@
+__code-examples__javascript__javascript_get_attribute__?
+//HTML //&lt;div id=&quot;elem&quot; data-id=&quot;4hJ3s&quot;&gt;&lt;/div&gt;  var elem = document.getElementById(&quot;elem&quot;); elem.getAttribute(&quot;data-id&quot;); // &quot;4hJ3s&quot;
+document.querySelectorAll('[data-foo=&quot;value&quot;]');
+document.getElementById('id1').getAttribute('attribute');
+&lt;div id=&quot;id_of_the_element&quot; data-attribute_name=&quot;foo&quot;&gt;&lt;/div&gt;  var elem = document.getElementById(&quot;id_of_the_element&quot;); var attribute_value = elem.getAttribute(&quot;data-attribute_name&quot;);  //OR with jquery... var attribute_value = $('#id_of_the_element').attr('data-attribute_name'); //OR... var attribute_value = $('#id_of_the_element').data('attribute_name'); 
+element.getAttribute('id')

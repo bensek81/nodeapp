@@ -1,0 +1,7 @@
+__code-examples__cpp__How_to_make_a_function_in_C%2B%2B__?
+// function example #include &lt;iostream&gt; using namespace std;  int addition (int a, int b) {   int r;   r=a+b;   return r; }
+#include &lt;iostream&gt;  using namespace std;  void function(){     cout &lt;&lt; &quot;I am a function!&quot; &lt;&lt; endl; }  int main() {     function();      return 0; }
+void Hello() {   std::cout &lt;&lt; &quot;Hello&quot;; }  int main () {   Hello(); }
+//first lets create a function /*void is for starting something, anything after void will be the name of your function which will be followed by () */ void yourFunction() { //your code will be here, anything here will be the code in the yourFunction   cout &lt;&lt; &quot;Functions&quot; } //now we have to go to our main function, the only function the compiler reads int main() {   myFunction(); //you call the function, the code we put in it earlier will be executed   return 0; }
+// function returning the max between two numbers   int max(int num1, int num2) {    // local variable declaration    int result;      if (num1 &gt; num2)       result = num1;    else       result = num2;      return result;  } 
+#include &lt;iostream&gt; #include &lt;stdlib.h&gt; #include &lt;iomanip&gt; #include &lt;fstream&gt; using namespace std;  void function_one(double, double, double);  int main() {   double r1 = 1.0;   double r2 = 2.0;   double x = 0.0;   function_one(r1, r2, x);   return 0; }  void function_one(double rmin, double rmax, double x0) {   cout &lt;&lt; &quot;Function got called&quot; &lt;&lt; endl; }

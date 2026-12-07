@@ -1,0 +1,4 @@
+__code-examples__php__php_stdclass_to_array__?
+// The manual specifies the second argument of json_decode as: //	 assoc //		When TRUE, returned objects will be converted into associative arrays.   $array = json_decode(json_encode($booking), true);
+$person = new stdClass(); $person-&gt;firstName = &quot;Taylor&quot;; $person-&gt;age = 32;  //Convert Single-Dimention Object to array $personArray = (array) $person;  //Convert Multi-Dimentional Object to Array $personArray = objectToArray($person); function objectToArray ($object) {     if(!is_object($object) &amp;&amp; !is_array($object)){     	return $object;     }     return array_map('objectToArray', (array) $object); }
+$array = json_decode(json_encode($object), true); 

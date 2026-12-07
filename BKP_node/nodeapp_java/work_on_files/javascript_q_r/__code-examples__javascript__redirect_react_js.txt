@@ -1,0 +1,7 @@
+__code-examples__javascript__redirect_react_js__?
+window.location.href = &quot;http://mywebsite.com/home.html&quot;;
+import { Route, Redirect } from 'react-router'  &lt;Route exact path=&quot;/&quot; render={() =&gt; (   loggedIn ? (     &lt;Redirect to=&quot;/dashboard&quot;/&gt;   ) : (     &lt;PublicHomePage/&gt;   ) )}/&gt;
+&lt;Route exact path=&quot;/&quot;&gt;   {loggedIn ? &lt;Redirect to=&quot;/profile&quot; /&gt; : &lt;HomePage /&gt;} &lt;/Route&gt;
+&lt;Route exact path=&quot;/&quot;&gt;   {loggedIn ? &lt;Redirect to=&quot;/dashboard&quot; /&gt; : &lt;PublicHomePage /&gt;} &lt;/Route&gt;
+&lt;Route exact path=&quot;/&quot;&gt;   {loggedIn ? &lt;Redirect to=&quot;/dashboard&quot; /&gt; : &lt;PublicHomePage /&gt;} &lt;/Route&gt; 
+state = { redirect: null }; render() {   if (this.state.redirect) {     return &lt;Redirect to={this.state.redirect} /&gt;   }   return(   // Your Code goes here   ) } 

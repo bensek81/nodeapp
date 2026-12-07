@@ -1,0 +1,7 @@
+__code-examples__python__pandas_delete_spaces__?
+df.columns = df.columns.str.replace(' ', '') 
+df.columns = df.columns.str.rstrip() 
+'     hello world!    '.strip() 'hello world!'   '     hello world!    '.lstrip() 'hello world!    '  '     hello world!    '.rstrip() '    hello world!'
+df.columns = df.columns.str.lstrip() 
+df.columns = df.columns.str.strip() 
+str.strip() method

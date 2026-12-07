@@ -1,0 +1,2 @@
+__code-examples__javascript__deep_clone_array_in_javascript__?
+const numbers = [1, [2], [3, [4]], 5];  // Using JavaScript JSON.parse(JSON.stringify(numbers));  // Using Lodash _.cloneDeep(numbers); 

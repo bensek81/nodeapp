@@ -1,0 +1,6 @@
+__code-examples__python__python_rename_file__?
+import os   os.rename('guru99.txt','career.guru99.txt') 
+import os   os.rename('old_name.txt','new_name.txt') 
+os.rename(src, dst)
+import os os.rename(r'C:\Users\Ron\Desktop\Test\Products.txt',r'C:\Users\Ron\Desktop\Test\Shipped Products.txt') 
+import os  old_file_name = &quot;/home/career_karma/raw_data.csv&quot; new_file_name = &quot;/home/career_karma/old_data.csv&quot;  os.rename(old_file_name, new_file_name)  print(&quot;File renamed!&quot;)

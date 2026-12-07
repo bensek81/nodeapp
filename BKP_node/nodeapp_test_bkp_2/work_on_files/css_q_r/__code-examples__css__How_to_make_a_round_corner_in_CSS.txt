@@ -1,0 +1,4 @@
+__code-examples__css__How_to_make_a_round_corner_in_CSS__?
+/* Set rounded corners with border-radius property */  .class {   border-radius: 4px; }  .circle {   border-radius: 50%; }
+#roundCornerID {     border-radius: 30%;     width: 200px;     height: 150px;    }
+/* I find it best to use pixels*/     border-radius: 5px;  /* Percents don't work well with elements that aren't square*/     border-radius: 10%;

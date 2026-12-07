@@ -1,0 +1,4 @@
+__code-examples__cpp__log_base_c%2B%2B__?
+int intlog(double base, double x) {     return (int)(log(x) / log(base)); }
+#include &lt;math.h&gt;       /* log */   double param, result;   param = 10;   result = log (param);   printf (&quot;log(%f) = %f\n&quot;, param, result );
+double log10(double x) 

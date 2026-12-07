@@ -1,0 +1,2 @@
+__code-examples__python__retrieve_data_from_firebase_python__?
+import pyrebase  config = {   &quot;apiKey&quot;: &quot;apiKey&quot;,   &quot;authDomain&quot;: &quot;projectId.firebaseapp.com&quot;,   &quot;databaseURL&quot;: &quot;https://databaseName.firebaseio.com&quot;,   &quot;storageBucket&quot;: &quot;projectId.appspot.com&quot; }  firebase = pyrebase.initialize_app(config) storage=firebase.storage()  users = storage.child(&quot;users&quot;).get() print(users.val()) 

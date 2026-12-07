@@ -1,0 +1,2 @@
+__code-examples__cpp__c%2B%2B_compare_strings_ignore_case__?
+#include &lt;boost/algorithm/string.hpp&gt; // Or, for fewer header dependencies: //#include &lt;boost/algorithm/string/predicate.hpp&gt;  std::string str1 = &quot;hello, world!&quot;; std::string str2 = &quot;HELLO, WORLD!&quot;;  if (boost::iequals(str1, str2)) {     // Strings are identical } 

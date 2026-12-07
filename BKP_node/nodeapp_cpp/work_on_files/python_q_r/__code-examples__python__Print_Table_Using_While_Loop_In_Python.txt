@@ -1,0 +1,3 @@
+__code-examples__python__Print_Table_Using_While_Loop_In_Python__?
+number = int(input(&quot;Enter A Number : &quot;))  num = 1 while num &lt;= 10:     total = num * number     print(total)     num = num +1
+a=int(input(&quot;enter table number&quot;)) b=int(input(&quot;enter the number to which table is to printed&quot;)) i=1 while i&lt;=b:     print(a,&quot;x&quot;,i,&quot;=&quot;,a*i)     i=i+1 

@@ -1,0 +1,4 @@
+__code-examples__cpp__how_to_write_a_template_c%2B%2B__?
+template &lt;class T&gt; void swap(T &amp; lhs, T &amp; rhs) {  T tmp = lhs;  lhs = rhs;  rhs = tmp; }  void main() {   int a = 6;   int b = 42;   swap&lt;int&gt;(a, b);   printf(&quot;a=%d, b=%d\n&quot;, a, b);      // Implicit template parameter deduction   double f = 5.5;   double g = 42.0;   swap(f, g);   printf(&quot;f=%f, g=%f\n&quot;, f, g); }  /* Output: a=42, b=6 f=42.0, g=5.5 */
+template class  Graph&lt;string&gt;;
+template &lt;class myType&gt; myType GetMax (myType a, myType b) {  return (a&gt;b?a:b); }

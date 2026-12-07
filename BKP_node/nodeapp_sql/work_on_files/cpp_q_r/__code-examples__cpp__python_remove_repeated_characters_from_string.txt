@@ -1,0 +1,4 @@
+__code-examples__cpp__python_remove_repeated_characters_from_string__?
+&gt;&gt;&gt; foo = 'mppmt' &gt;&gt;&gt; ''.join(sorted(set(foo), key=foo.index)) 'mpt'
+def unique_list(l):     ulist = []     [ulist.append(x) for x in l if x not in ulist]     return ulist  a=&quot;calvin klein design dress calvin klein&quot; a=' '.join(unique_list(a.split()))
+''.join(list(dict.fromkeys(list(messagel))))

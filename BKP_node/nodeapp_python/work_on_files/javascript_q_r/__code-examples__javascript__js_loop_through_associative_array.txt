@@ -1,0 +1,2 @@
+__code-examples__javascript__js_loop_through_associative_array__?
+var months = []; months[&quot;jan&quot;] = &quot;January&quot;; months[&quot;feb&quot;] = &quot;February&quot;; months[&quot;mar&quot;] = &quot;march&quot;;  for (var key in months) {     var value = months[key];     console.log(key, value); }

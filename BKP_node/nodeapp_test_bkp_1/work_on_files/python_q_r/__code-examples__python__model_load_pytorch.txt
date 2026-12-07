@@ -1,0 +1,3 @@
+__code-examples__python__model_load_pytorch__?
+model = TheModelClass(*args, **kwargs) model.load_state_dict(torch.load(PATH)) model.eval() 
+Saving: 	torch.save(model, PATH)   Loading:  	model = torch.load(PATH) 	model.eval()

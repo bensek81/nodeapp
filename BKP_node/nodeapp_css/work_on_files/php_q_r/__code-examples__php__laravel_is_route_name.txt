@@ -1,0 +1,5 @@
+__code-examples__php__laravel_is_route_name__?
+Route::currentRouteName()
+request()-&gt;route()-&gt;getName()
+Route::getCurrentRoute()-&gt;getActionName();
+// Check if route is *** Request::route()-&gt;named(&quot;YourRouteNameView&quot;)

@@ -1,0 +1,5 @@
+__code-examples__css__css_django__?
+STATICFILES_DIRS = [     BASE_DIR / &quot;static&quot;,     '/var/www/static/', ] 
+{% load static %}  &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;{% static 'polls/style.css' %}&quot;&gt; 
+{% load static %} {% load i18n %} {% load widget_tweaks %}  &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt;     &lt;style&gt;         {% include &quot;path/to/custom_styles_1.css&quot; %}     &lt;/style&gt;     &lt;link rel=&quot;stylesheet&quot; href=&quot;{% static 'css/custom_styles_2.css' %}&quot;&gt; &lt;/head&gt; &lt;body&gt; &lt;!-- Your HTML body --&gt; &lt;/body&gt; &lt;/html&gt;
+STATIC_URL = '/static/' 

@@ -1,0 +1,2 @@
+__code-examples__cpp__Write_a_program_to_print_following_pattern%3B_1_1_2_1_2_3_1_2_3_4__?
+#include &lt;stdio.h&gt; int main() {    int i, j, rows;    printf(&quot;Enter the number of rows: &quot;);    scanf(&quot;%d&quot;, &amp;rows);    for (i = 1; i &lt;= rows; ++i) {       for (j = 1; j &lt;= i; ++j) {          printf(&quot;%d &quot;, j);       }       printf(&quot;\n&quot;);    }    return 0; } 

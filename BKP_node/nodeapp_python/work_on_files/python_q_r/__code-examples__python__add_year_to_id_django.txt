@@ -1,0 +1,2 @@
+__code-examples__python__add_year_to_id_django__?
+import datetime from uuid import uuid4 def create_id():     now = datetime.datetime.now()     return str(now.year)+str(now.month)+str(now.day)+str(uuid4())[:7]    # in your model: id = models.CharField(primary_key=True, default=create_id, editable=False)

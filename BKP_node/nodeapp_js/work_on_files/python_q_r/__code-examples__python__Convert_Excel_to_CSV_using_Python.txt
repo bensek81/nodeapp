@@ -1,0 +1,3 @@
+__code-examples__python__Convert_Excel_to_CSV_using_Python__?
+import pandas as pd data_xls = pd.read_excel('excelfile.xlsx', 'Sheet2', dtype=str, index_col=None) data_xls.to_csv('csvfile.csv', encoding='utf-8', index=False) 
+import pandas as pd import os import glob   source=&quot;D:\\source\\&quot; dest='D:\\dest\\' os.chdir(source)  for file in glob.glob(&quot;*.xls&quot;):        df = pd.read_excel(file)        df.to_csv(dest+file+'.csv', index=False)        os.remove(file) for file in glob.glob(&quot;*.xlsx&quot;):        df = pd.read_excel(file)        df.to_csv(dest+file+'.csv', index=False)        os.remove(file)

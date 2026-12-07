@@ -1,0 +1,2 @@
+__code-examples__css__base_rem_as_vw__?
+html {   font-size: 16px; }  @media only screen and (max-width: 600) {   html {     font-size: 2.66vw; /* font-size=(16*100)/600; Onde 600 &eacute; a largura em px do prot&oacute;tipo*/   }      .div-exemplo {     width: 10rem;     height: 5rem;   } } 

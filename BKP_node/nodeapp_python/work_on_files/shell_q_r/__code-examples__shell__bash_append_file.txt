@@ -1,0 +1,2 @@
+__code-examples__shell__bash_append_file__?
+# syntax (note: the -e switch is to allow for backslash escapes) echo -e &quot;&lt;string-to-append&gt;&quot; &gt;&gt; &lt;file-to-append-to&gt;  # example  echo -e &quot;Hello there, new line!&quot; &gt;&gt; RandomWorld.txt  # ----------------------------------------------- # In order to see the effect of -e, append the following string: &quot;Hello there,\n new line!&quot; 

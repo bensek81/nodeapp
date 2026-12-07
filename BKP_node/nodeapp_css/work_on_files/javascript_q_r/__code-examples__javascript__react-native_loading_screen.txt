@@ -1,0 +1,2 @@
+__code-examples__javascript__react-native_loading_screen__?
+import React from 'react'; import { View, ActivityIndicator } from &quot;react-native&quot;;  const MyActivityIndicator = () =&gt; { 	return (       	&lt;View style={{ flex: 1, justifyContent: &quot;center&quot;}}&gt;       		//size can be &quot;small&quot; or &quot;large&quot; 			&lt;ActivityIndicator size=&quot;large&quot; color=&quot;#00ff00&quot; /&gt;       	&lt;/View&gt;     ); }  export default MyActivityIndicator;

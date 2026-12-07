@@ -1,0 +1,2 @@
+__code-examples__sql__sql_group_by_and_select_all_columns__?
+select t1.* from sch.mytable t1 join (     SELECT min(id) as id     FROM sch.mytable      GROUP BY key ) t2 on t1.id = t2.id 

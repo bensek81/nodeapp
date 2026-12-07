@@ -1,0 +1,11 @@
+__code-examples__javascript__frameworks__react__react_center_a_text__?
+ Add textAlign: 'center' and it will center the text horizontally.
+
+  headline: {
+    textAlign: 'center', // <-- the magic
+    fontWeight: 'bold',
+    fontSize: 18,
+    marginTop: 0,
+    width: 200,
+    backgroundColor: 'yellow',
+  }

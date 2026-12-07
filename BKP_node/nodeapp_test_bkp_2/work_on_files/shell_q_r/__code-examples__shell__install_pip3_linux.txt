@@ -1,0 +1,6 @@
+__code-examples__shell__install_pip3_linux__?
+sudo&nbsp;apt-get&nbsp;-y&nbsp;install&nbsp;python3-pip
+apt-get install python-pip	#python 2 apt-get install python3-pip	#python 3
+sudo apt install python3-pip  on Fedora sudo yum install python3-pip
+sudo apt install python3-pip
+cd /tmp curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py python get-pip.py

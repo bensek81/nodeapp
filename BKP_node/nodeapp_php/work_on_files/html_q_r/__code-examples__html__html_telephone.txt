@@ -1,0 +1,7 @@
+__code-examples__html__html_telephone__?
+One click should open the phone dialler and input the number to be called. &lt;a href=&quot;tel:5551234567&quot;&gt;Call (555)123-4567&lt;/a&gt;
+&lt;a href=&quot;tel:0123456789&quot;&gt;Click to call&lt;/a&gt; &lt;!-- Adds country code with + --&gt; &lt;a href=&quot;tel:+0123456789&quot;&gt;Click to call&lt;/a&gt;  &lt;!-- Adds a 1 second pause (p) then dial 123 after phone number --&gt; &lt;a href=&quot;tel:0123456789p123&quot;&gt;Click to call&lt;/a&gt; 
+&lt;a href=&quot;tel:0612345678&quot;&gt;Call me!&lt;/a&gt;
+&lt;!-- To create a link to a telephone number, use tel: inside the href  attribute --&gt; &lt;a href=&quot;tel:+880123456789&quot;&gt; Call: 0123456789 &lt;/a&gt;
+&lt;!--We can use the HTML tel: and then the browser   will send a call to the provided number after tel: (Structure below)--&gt; &lt;a href=&quot;tel:&lt;Your-Phone-Number&gt;&quot;&gt;Call Me&lt;/a&gt;
+Add this tag in your HTML file  &lt;a href=&quot;tel:5554280940&quot;&gt;&lt;/a&gt;

@@ -1,0 +1,2 @@
+__code-examples__java__java_windowlistener_close_window__?
+thisWindow.addWindowListener(new WindowAdapter() {                     @Override                     public void windowClosing(WindowEvent we) {                         //Do stuff                     }                 } );

@@ -1,0 +1,2 @@
+__code-examples__shell__firewall-cmd_remove_port__?
+# [sudo] firewall-cmd [--zone=zone_name] --permanent --remove-port=&lt;port_number&gt;/tcp  $firewall-cmd --zone=public --permanent --remove-port=3306/tcp  $firewall-cmd --reload  

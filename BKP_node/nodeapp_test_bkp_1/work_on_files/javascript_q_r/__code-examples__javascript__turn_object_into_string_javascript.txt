@@ -1,0 +1,6 @@
+__code-examples__javascript__turn_object_into_string_javascript__?
+var obj = {a: &quot;a&quot;, b: &quot;b&quot; /*...*/}; var string = JSON.stringify(obj); // OUTPUT: // &quot;{'a':'a', 'b':'b'}&quot;
+const myObj = {   name: 'Skip',   age: 2,   favoriteFood: 'Steak' };  const myObjStr = JSON.stringify(myObj);  console.log(myObjStr); // &quot;{&quot;name&quot;:&quot;Skip&quot;,&quot;age&quot;:2,&quot;favoriteFood&quot;:&quot;Steak&quot;}&quot;  console.log(JSON.parse(myObjStr)); // Object {name:&quot;Skip&quot;,age:2,favoriteFood:&quot;Steak&quot;}
+var myJSON = JSON.stringify(obj);
+String(yourobject); //r
+ const obj = {name: &quot;John&quot;, age: 30, city: &quot;New York&quot;};  

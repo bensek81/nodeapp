@@ -1,0 +1,2 @@
+__code-examples__javascript__imagen_de_url_a_base64__?
+toDataURL('/images/Negativo_Leve.svg', function(dataUrl) { 	console.log('RESULT:', dataUrl) });  function toDataURL(url, callback) { 	var xhr = new XMLHttpRequest(); 	xhr.onload = function() { 		var reader = new FileReader(); 		reader.onloadend = function() { 			callback(reader.result); 		} 		reader.readAsDataURL(xhr.response); 	}; 	xhr.open('GET', url); 	xhr.responseType = 'blob'; 	xhr.send(); }

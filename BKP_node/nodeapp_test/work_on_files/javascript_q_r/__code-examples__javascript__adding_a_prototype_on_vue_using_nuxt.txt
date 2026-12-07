@@ -1,0 +1,2 @@
+__code-examples__javascript__adding_a_prototype_on_vue_using_nuxt__?
+// create in plugins/hello export default ({ app }, inject) =&gt; {   // Inject $hello(msg) in Vue, context and store.   inject('hello', msg =&gt; console.log(`Hello ${msg}!`)) }  // add in nuxt.config.js export default {   plugins: ['~/plugins/hello.js'] }

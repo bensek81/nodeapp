@@ -1,0 +1,5 @@
+__code-examples__javascript__react_native_background_image__?
+return (   &lt;ImageBackground source={...} style={{width: '100%', height: '100%'}}&gt;     &lt;Text&gt;Inside&lt;/Text&gt;   &lt;/ImageBackground&gt; );
+return (   &lt;ImageBackground source={...} style={{width: '100%', height: '100%'}}&gt;     &lt;Text&gt;Inside&lt;/Text&gt;   &lt;/ImageBackground&gt; ); 
+&lt;ImageBackground source={require('../design/postsbg1.png')} style={styles.image}&gt;   ...children tags &lt;/ImageBackground&gt;
+return (   &lt;ImageBackground source={...} style={{width: '100%', height: '100%'}}&gt;     ......All Children tags   &lt;/ImageBackground&gt; );

@@ -1,0 +1,9 @@
+__code-examples__javascript__frameworks__express__expressjs_post_endpoint__?
+const express = require('express')
+const app = express()
+
+// POST method route
+app.post('/', function (req, res) {
+  // req.body
+  res.send('POST request to the homepage')
+})

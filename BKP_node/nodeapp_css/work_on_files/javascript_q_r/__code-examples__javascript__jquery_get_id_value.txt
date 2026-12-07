@@ -1,0 +1,7 @@
+__code-examples__javascript__jquery_get_id_value__?
+$(this).attr('id')
+var myId = $(this).attr('id'); alert( myId );
+	var rid = $(this).attr('id');	//for dynamically created elements
+alert($(this).attr('id'))
+var myId = $(&quot;#test&quot;).prop(&quot;id&quot;); 
+$(&quot;#YourElementId&quot;).val();

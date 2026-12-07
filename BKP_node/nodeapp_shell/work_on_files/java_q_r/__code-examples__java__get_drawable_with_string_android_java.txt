@@ -1,0 +1,2 @@
+__code-examples__java__get_drawable_with_string_android_java__?
+Context context = imageView.getContext(); int id = context.getResources().getIdentifier(&quot;picture0001&quot;, &quot;drawable&quot;, context.getPackageName()); imageView.setImageResource(id); 

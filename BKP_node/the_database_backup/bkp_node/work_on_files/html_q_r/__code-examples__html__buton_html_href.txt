@@ -1,0 +1,4 @@
+__code-examples__html__buton_html_href__?
+&lt;button onclick=&quot;window.location.href='/page2'&quot;&gt;Continue&lt;/button&gt;
+&lt;button&gt;&lt;a href='https://google.com' alt='Broken Link'&gt;This is a button&lt;/a&gt;&lt;/button&gt;
+&lt;!-- if you are on Window : --&gt;  &lt;button onclick=&quot;window.location.href='page2.html'&quot;&gt;   Button &lt;/button&gt;  &lt;!-- if you are on linux or macOS : --&gt; &lt;button onclick=&quot;location.href='page2.html'&quot;&gt;   Button &lt;/button&gt;

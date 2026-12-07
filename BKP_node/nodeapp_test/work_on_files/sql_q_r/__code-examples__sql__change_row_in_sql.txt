@@ -1,0 +1,4 @@
+__code-examples__sql__change_row_in_sql__?
+                                                     UPDATE employees  SET      lastname = 'Hill' WHERE     employeeID = 3;
+UPDATE employees  SET  &nbsp;&nbsp;&nbsp;&nbsp;address = '1300 Carter St', &nbsp;&nbsp;&nbsp;&nbsp;city = 'San Jose', &nbsp;&nbsp;&nbsp;&nbsp;postalcode = 95125, &nbsp;&nbsp;&nbsp;&nbsp;region = 'CA' WHERE &nbsp;&nbsp;&nbsp;&nbsp;employeeID = 3; 
+UPDATING ROW Update TableName set ColumnName = value where condition; update scrumteam set firstname =&lsquo;Martin' where EmployeeID='1'; update scrumteam set lastname =&lsquo;Murtin' where firstname='Tom&rsquo;; 

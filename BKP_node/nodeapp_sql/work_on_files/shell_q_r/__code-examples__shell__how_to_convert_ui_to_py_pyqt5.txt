@@ -1,0 +1,4 @@
+__code-examples__shell__how_to_convert_ui_to_py_pyqt5__?
+# To convert .ui file to .py using pyqt5 module &gt;&gt; pyuic5 -x main.ui -o main.py # pyQt5 version &gt;&gt; pyuic4 -x main.ui -o main.py # pyQt4 version
+# To convert pyqt5 file(.ui) to python file(.py) &gt;&gt; pyuic5 -x file.ui -o file.py
+pyside6-uic UIFILENAME.ui &gt; PYHTON_FILENAME.py

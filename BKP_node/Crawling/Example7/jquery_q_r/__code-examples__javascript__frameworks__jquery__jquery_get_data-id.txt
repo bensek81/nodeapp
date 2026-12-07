@@ -1,0 +1,12 @@
+__code-examples__javascript__frameworks__jquery__jquery_get_data-id__?
+const dataId = $('#elementId').attr("data-id");__code-examples__javascript__frameworks__jquery__jquery_get_data-id__?
+$(this).data("id") // will return the number 123
+__code-examples__javascript__frameworks__jquery__jquery_get_data-id__?
+//get data-id attribute in plain Javascript
+var element = document.getElementById('myDivID');
+var dataID = element.getAttribute('data-id');
+
+//get data-id using jQuery
+var dataID = $('myDivID').data('data-id');
+__code-examples__javascript__frameworks__jquery__jquery_get_data-id__?
+var dataId = $(this).attr("data-id");

@@ -1,0 +1,2 @@
+__code-examples__javascript__sort_divs_alphabetically_jquery__?
+$('.sortme').sort(function(a, b) {   if (a.textContent &lt; b.textContent) {     return -1;   } else {     return 1;   } }).appendTo('body');

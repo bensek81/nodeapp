@@ -1,0 +1,2 @@
+__code-examples__java__flutterwave_bvn_api__?
+var request = require('request'); var options = {   'method': 'POST',   'url': 'https://rave-api-v2.herokuapp.com/v3/kyc/bvns/12345678019',   'headers': {     'Authorization': 'Bearer {{SEC_KEY}}'   } }; request(options, function (error, response) {    if (error) throw new Error(error);   console.log(response.body); }); 

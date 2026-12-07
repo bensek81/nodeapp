@@ -1,0 +1,2 @@
+__code-examples__javascript__loopback_before_save__?
+module.exports = function (model) {     model.observe('before save', async function(ctx, next) {     }); };

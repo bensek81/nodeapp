@@ -1,0 +1,10 @@
+__code-examples__javascript__frameworks__jquery__error_message_remove_after_checkbox_fill_in_jquery__?
+   function click() {
+var checked = $("input[name='C4']").is(':checked');
+if ( checked == true){
+      $("input[name='Name']").prop("disabled", true);
+      $("input[name='Name']").valid();
+    }       
+else
+{     $("input[name='Name']").prop("disabled", false);
+     } }
