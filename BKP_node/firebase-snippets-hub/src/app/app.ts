@@ -1,4 +1,11 @@
-import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  HostListener,
+  OnInit,
+  inject,
+  signal,
+} from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { SnippetStoreService } from './services/snippet-store.service';
@@ -25,12 +32,24 @@ export class App implements OnInit {
     void this.store.loadCategories();
   }
 
+  @HostListener('document:keydown.escape')
+  closeSidebarOnEscape(): void {
+    if (this.sidebarOpen()) {
+      this.sidebarOpen.set(false);
+    }
+  }
+
   selectCategory(categoryId: string): void {
     this.sidebarOpen.set(false);
     void this.router.navigate(['/c', categoryId]);
   }
 
+  closeSidebar(): void {
+    this.sidebarOpen.set(false);
+  }
+
   async logout(): Promise<void> {
+    this.sidebarOpen.set(false);
     await this.auth.logout();
     void this.router.navigateByUrl('/');
   }

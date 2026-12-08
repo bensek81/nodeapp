@@ -1,6 +1,9 @@
 import {
+  AfterViewInit,
   ChangeDetectionStrategy,
   Component,
+  ElementRef,
+  OnDestroy,
   SecurityContext,
   computed,
   inject,
@@ -36,6 +39,15 @@ function ensureLanguagesRegistered(): void {
   registered = true;
 }
 
+function escapeHtml(raw: string): string {
+  return raw
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+const MAX_HIGHLIGHT_CHARS = 25000;
+
 @Component({
   selector: 'app-code-block',
   standalone: true,
@@ -53,16 +65,27 @@ function ensureLanguagesRegistered(): void {
           {{ copied() ? '✓ Copied' : 'Copy Code' }}
         </button>
       </div>
-      <pre class="code-pre" [class.compact]="compact()"><code class="hljs" [innerHTML]="highlightedHtml()"></code></pre>
+      @if (highlightedHtml(); as html) {
+        <pre class="code-pre" [class.compact]="compact()"><code class="hljs" [innerHTML]="html"></code></pre>
+      } @else {
+        <pre class="code-pre" [class.compact]="compact()"><code class="hljs">{{ code() }}</code></pre>
+      }
     </div>
   `,
   styles: [
     `
+      :host {
+        display: block;
+        min-width: 0;
+        max-width: 100%;
+      }
       .code-shell {
         border: 1px solid var(--border-color);
         border-radius: 8px;
         overflow: hidden;
         background: var(--code-bg);
+        min-width: 0;
+        max-width: 100%;
       }
       .code-toolbar {
         display: flex;
@@ -102,10 +125,12 @@ function ensureLanguagesRegistered(): void {
         margin: 0;
         padding: 0.85rem 1rem;
         overflow-x: auto;
+        max-width: 100%;
         font-family: var(--font-mono);
         font-size: 0.84rem;
         line-height: 1.5;
         max-height: 460px;
+        white-space: pre;
       }
       .code-pre.compact {
         max-height: 240px;
@@ -117,17 +142,30 @@ function ensureLanguagesRegistered(): void {
     `,
   ],
 })
-export class CodeBlockComponent {
+export class CodeBlockComponent implements AfterViewInit, OnDestroy {
   private readonly sanitizer = inject(DomSanitizer);
+  private readonly hostRef = inject(ElementRef<HTMLElement>);
+  private observer: IntersectionObserver | null = null;
 
   readonly code = input<string>('');
   readonly language = input<string>('javascript');
   readonly compact = input<boolean>(false);
-  readonly copied = signal<boolean>(false);
+  readonly eager = input<boolean>(false);
 
-  readonly highlightedHtml = computed<SafeHtml>(() => {
-    ensureLanguagesRegistered();
+  readonly copied = signal<boolean>(false);
+  readonly visible = signal<boolean>(
+    typeof IntersectionObserver === 'undefined'
+  );
+
+  readonly highlightedHtml = computed<SafeHtml | null>(() => {
+    if (!this.visible() && !this.eager()) {
+      return null;
+    }
     const raw = this.code() || '';
+    if (!raw || raw.length > MAX_HIGHLIGHT_CHARS) {
+      return null;
+    }
+    ensureLanguagesRegistered();
     const lang = this.language();
     let html = '';
     try {
@@ -137,13 +175,33 @@ export class CodeBlockComponent {
         html = hljs.highlightAuto(raw).value;
       }
     } catch {
-      html = raw
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
+      html = escapeHtml(raw);
     }
     return this.sanitizer.sanitize(SecurityContext.HTML, html) ?? '';
   });
+
+  ngAfterViewInit(): void {
+    if (this.eager() || this.visible() || typeof IntersectionObserver === 'undefined') {
+      this.visible.set(true);
+      return;
+    }
+    this.observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          this.visible.set(true);
+          this.observer?.disconnect();
+          this.observer = null;
+        }
+      },
+      { rootMargin: '250px 0px' }
+    );
+    this.observer.observe(this.hostRef.nativeElement);
+  }
+
+  ngOnDestroy(): void {
+    this.observer?.disconnect();
+    this.observer = null;
+  }
 
   async copyCode(): Promise<void> {
     const raw = this.code() || '';
@@ -152,7 +210,6 @@ export class CodeBlockComponent {
       this.copied.set(true);
       setTimeout(() => this.copied.set(false), 1800);
     } catch {
-      // Fallback copy
       const area = document.createElement('textarea');
       area.value = raw;
       area.style.position = 'fixed';

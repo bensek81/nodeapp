@@ -8,14 +8,15 @@ import {
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { LEGACY_CATEGORIES } from '../../models/snippet.model';
+import { LEGACY_CATEGORIES, SavedLink } from '../../models/snippet.model';
 import { SnippetStoreService } from '../../services/snippet-store.service';
 import { AuthService } from '../../services/auth.service';
+import { ConfirmDialogComponent } from '../../components/confirm-dialog/confirm-dialog.component';
 
 @Component({
   selector: 'app-links',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, ConfirmDialogComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="links-page">
@@ -36,8 +37,12 @@ import { AuthService } from '../../services/auth.service';
         </button>
       </header>
 
+      @if (toastMessage()) {
+        <div class="toast-banner" role="status">{{ toastMessage() }}</div>
+      }
+
       @if (auth.isAdmin()) {
-        <form class="card add-form" (ngSubmit)="addLink()">
+        <form class="card add-form" (ngSubmit)="addLink()" novalidate>
           <h3>Add Reference Link</h3>
           <div class="form-row">
             <input
@@ -45,16 +50,18 @@ import { AuthService } from '../../services/auth.service';
               [(ngModel)]="newTitle"
               name="title"
               placeholder="Title"
+              [disabled]="saving()"
               required
             />
             <input
-              type="url"
+              type="text"
               [(ngModel)]="newUrl"
               name="url"
               placeholder="https://example.com"
+              [disabled]="saving()"
               required
             />
-            <select [(ngModel)]="newCategory" name="category">
+            <select [(ngModel)]="newCategory" name="category" [disabled]="saving()">
               <option value="general">General</option>
               @for (cat of categories; track cat.id) {
                 <option [value]="cat.id">{{ cat.label }}</option>
@@ -66,6 +73,7 @@ import { AuthService } from '../../services/auth.service';
               type="text"
               [(ngModel)]="newDescription"
               name="description"
+              [disabled]="saving()"
               placeholder="Optional notes or description"
             />
             <button type="submit" class="btn btn-primary" [disabled]="saving()">
@@ -73,7 +81,7 @@ import { AuthService } from '../../services/auth.service';
             </button>
           </div>
           @if (formError()) {
-            <p class="error-text">{{ formError() }}</p>
+            <p class="error-text" role="alert">{{ formError() }}</p>
           }
         </form>
       }
@@ -101,7 +109,7 @@ import { AuthService } from '../../services/auth.service';
                   <button
                     type="button"
                     class="mini-btn danger"
-                    (click)="deleteLink(item.id, item.title)"
+                    (click)="requestDeleteLink(item)"
                   >
                     Delete
                   </button>
@@ -119,6 +127,17 @@ import { AuthService } from '../../services/auth.service';
         </div>
       }
     </section>
+
+    @if (pendingDelete(); as target) {
+      <app-confirm-dialog
+        title="Delete Reference Link"
+        [message]="'Are you sure you want to delete link ' + target.title + '?'"
+        confirmLabel="Delete Link"
+        [busy]="deleting()"
+        (confirmed)="confirmDeleteLink()"
+        (cancelled)="pendingDelete.set(null)"
+      />
+    }
   `,
   styles: [
     `
@@ -174,7 +193,7 @@ import { AuthService } from '../../services/auth.service';
       }
       .links-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
         gap: 0.85rem;
       }
       .link-card {
@@ -234,6 +253,14 @@ import { AuthService } from '../../services/auth.service';
         margin: 0;
         font-size: 0.85rem;
       }
+      .toast-banner {
+        padding: 0.7rem 1rem;
+        border-radius: 8px;
+        background: var(--success-soft);
+        border: 1px solid var(--success);
+        color: var(--success);
+        font-size: 0.88rem;
+      }
     `,
   ],
 })
@@ -245,6 +272,9 @@ export class LinksComponent implements OnInit {
   readonly filterText = signal<string>('');
   readonly saving = signal<boolean>(false);
   readonly formError = signal<string | null>(null);
+  readonly toastMessage = signal<string | null>(null);
+  readonly pendingDelete = signal<SavedLink | null>(null);
+  readonly deleting = signal<boolean>(false);
 
   newTitle = '';
   newUrl = '';
@@ -270,21 +300,24 @@ export class LinksComponent implements OnInit {
 
   async addLink(): Promise<void> {
     this.formError.set(null);
-    if (!this.newTitle.trim() || !this.newUrl.trim()) {
+    const title = this.newTitle.trim();
+    const url = this.newUrl.trim();
+    if (!title || !url) {
       this.formError.set('Title and URL are required.');
       return;
     }
     this.saving.set(true);
     try {
       await this.store.createLink({
-        title: this.newTitle,
-        url: this.newUrl,
+        title,
+        url,
         category: this.newCategory,
         description: this.newDescription,
       });
       this.newTitle = '';
       this.newUrl = '';
       this.newDescription = '';
+      this.showToast(`Added link "${title}".`);
     } catch (err) {
       this.formError.set(err instanceof Error ? err.message : String(err));
     } finally {
@@ -292,8 +325,31 @@ export class LinksComponent implements OnInit {
     }
   }
 
-  async deleteLink(id: string, title: string): Promise<void> {
-    if (!window.confirm(`Delete link "${title}"?`)) return;
-    await this.store.deleteLink(id);
+  requestDeleteLink(item: SavedLink): void {
+    this.pendingDelete.set(item);
+  }
+
+  async confirmDeleteLink(): Promise<void> {
+    const item = this.pendingDelete();
+    if (!item) return;
+    this.deleting.set(true);
+    try {
+      await this.store.deleteLink(item.id);
+      this.pendingDelete.set(null);
+      this.showToast(`Deleted link "${item.title}".`);
+    } catch (err) {
+      this.formError.set(err instanceof Error ? err.message : String(err));
+    } finally {
+      this.deleting.set(false);
+    }
+  }
+
+  private showToast(msg: string): void {
+    this.toastMessage.set(msg);
+    setTimeout(() => {
+      if (this.toastMessage() === msg) {
+        this.toastMessage.set(null);
+      }
+    }, 3000);
   }
 }

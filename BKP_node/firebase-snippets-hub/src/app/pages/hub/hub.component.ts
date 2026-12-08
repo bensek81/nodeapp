@@ -9,7 +9,7 @@ import {
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import {
   DisplayMode,
@@ -25,6 +25,7 @@ import {
   ModalMode,
   SnippetModalComponent,
 } from '../../components/snippet-modal/snippet-modal.component';
+import { ConfirmDialogComponent } from '../../components/confirm-dialog/confirm-dialog.component';
 
 function buildMatcher(pattern: string, useRegex: boolean): ((val: string) => boolean) | null {
   const trimmed = pattern.trim();
@@ -50,6 +51,7 @@ function buildMatcher(pattern: string, useRegex: boolean): ((val: string) => boo
     FormsModule,
     CodeBlockComponent,
     SnippetModalComponent,
+    ConfirmDialogComponent,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './hub.component.html',
@@ -57,11 +59,13 @@ function buildMatcher(pattern: string, useRegex: boolean): ((val: string) => boo
 })
 export class HubComponent implements OnInit {
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   readonly store = inject(SnippetStoreService);
   readonly auth = inject(AuthService);
   private readonly exportService = inject(ExportService);
 
   private readonly routeParams = toSignal(this.route.paramMap);
+  readonly skeletonItems = [1, 2, 3, 4, 5, 6];
 
   // Search & Display Controls
   readonly keywordQuery = signal<string>('');
@@ -87,6 +91,10 @@ export class HubComponent implements OnInit {
   readonly savingSnippet = signal<boolean>(false);
   readonly actionMessage = signal<string | null>(null);
 
+  // Confirm delete dialog state
+  readonly pendingDeleteSnippet = signal<Snippet | null>(null);
+  readonly deletingSnippet = signal<boolean>(false);
+
   constructor() {
     effect(() => {
       const paramCat = this.routeParams()?.get('category');
@@ -97,12 +105,25 @@ export class HubComponent implements OnInit {
     });
   }
 
-  ngOnInit(): void {
-    void this.store.loadCategories();
-    const initialCat =
-      this.route.snapshot.paramMap.get('category') ||
-      this.store.selectedCategoryId();
-    void this.store.selectCategory(initialCat);
+  async ngOnInit(): Promise<void> {
+    const routeCat = this.route.snapshot.paramMap.get('category');
+    const hasPopulatedLocal = this.store.populatedCategories().length > 0;
+
+    if (routeCat) {
+      // Load route category immediately in parallel with background categories refresh
+      void this.store.loadCategories();
+      await this.store.selectCategory(routeCat);
+      return;
+    }
+
+    if (hasPopulatedLocal) {
+      // Instant paint from localStorage categories -> 0ms wait before IndexedDB / limit(50) fetch
+      void this.store.loadCategories();
+      await this.store.selectCategory(this.store.pickBestDefaultCategory());
+    } else {
+      await this.store.loadCategories();
+      await this.store.selectCategory(this.store.pickBestDefaultCategory());
+    }
   }
 
   /**
@@ -152,7 +173,6 @@ export class HubComponent implements OnInit {
       );
     }
 
-    // Apply Full Table View column filters when set
     const titleMatcher = buildMatcher(this.colTitleFilter(), this.useRegex());
     const descMatcher = buildMatcher(this.colDescFilter(), this.useRegex());
     const linkMatcher = buildMatcher(this.colLinkFilter(), this.useRegex());
@@ -191,6 +211,17 @@ export class HubComponent implements OnInit {
     return this.filteredSnippets().slice(start, start + size);
   });
 
+  readonly hasActiveFilters = computed<boolean>(() =>
+    Boolean(
+      this.keywordQuery() ||
+        this.searchQuery() ||
+        this.colTitleFilter() ||
+        this.colDescFilter() ||
+        this.colLinkFilter() ||
+        this.colDateFilter()
+    )
+  );
+
   onSearchChange(): void {
     this.currentPage.set(1);
   }
@@ -212,6 +243,10 @@ export class HubComponent implements OnInit {
   goToPage(page: number): void {
     const clamped = Math.min(Math.max(1, page), this.totalPages());
     this.currentPage.set(clamped);
+  }
+
+  switchToCategory(categoryId: string): void {
+    void this.router.navigate(['/c', categoryId]);
   }
 
   refreshActiveCategory(): void {
@@ -264,18 +299,28 @@ export class HubComponent implements OnInit {
     }
   }
 
-  async handleDeleteSnippet(snippet: Snippet): Promise<void> {
-    const confirmed = window.confirm(
-      `Delete snippet "${snippet.title}" from ${snippet.category}?`
-    );
-    if (!confirmed) return;
+  requestDeleteSnippet(snippet: Snippet): void {
+    this.pendingDeleteSnippet.set(snippet);
+  }
 
+  cancelDeleteSnippet(): void {
+    this.pendingDeleteSnippet.set(null);
+  }
+
+  async confirmDeleteSnippet(): Promise<void> {
+    const snippet = this.pendingDeleteSnippet();
+    if (!snippet) return;
+
+    this.deletingSnippet.set(true);
     try {
       await this.store.deleteSnippet(snippet);
+      this.pendingDeleteSnippet.set(null);
       this.showToast(`Deleted "${snippet.title}".`);
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
       this.showToast(`Error deleting snippet: ${msg}`);
+    } finally {
+      this.deletingSnippet.set(false);
     }
   }
 

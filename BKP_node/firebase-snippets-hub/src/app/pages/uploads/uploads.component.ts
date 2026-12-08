@@ -2,11 +2,12 @@ import { ChangeDetectionStrategy, Component, OnInit, inject, signal } from '@ang
 import { CommonModule } from '@angular/common';
 import { StorageService } from '../../services/storage.service';
 import { StorageFileItem } from '../../models/snippet.model';
+import { ConfirmDialogComponent } from '../../components/confirm-dialog/confirm-dialog.component';
 
 @Component({
   selector: 'app-uploads',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, ConfirmDialogComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="uploads-page">
@@ -26,8 +27,12 @@ import { StorageFileItem } from '../../models/snippet.model';
       </header>
 
       <div class="card upload-box">
-        <label class="file-drop">
-          <input type="file" (change)="onFileSelected($event)" />
+        <label class="file-drop" [class.disabled]="storage.uploadProgress() !== null">
+          <input
+            type="file"
+            (change)="onFileSelected($event)"
+            [disabled]="storage.uploadProgress() !== null"
+          />
           <span>Choose an image or file to upload (max 10 MB)</span>
         </label>
 
@@ -39,7 +44,13 @@ import { StorageFileItem } from '../../models/snippet.model';
         }
 
         @if (storage.error()) {
-          <p class="error-text">{{ storage.error() }}</p>
+          <div class="error-box" role="alert">
+            <p class="error-text">{{ storage.error() }}</p>
+            <small class="muted">
+              Note: If Firebase Storage is not initialized for your project yet, enable Storage in
+              Firebase Console and deploy <code>storage.rules</code>.
+            </small>
+          </div>
         }
       </div>
 
@@ -73,7 +84,7 @@ import { StorageFileItem } from '../../models/snippet.model';
                   <button
                     type="button"
                     class="mini-btn danger"
-                    (click)="deleteFile(file)"
+                    (click)="pendingDelete.set(file)"
                   >
                     Delete
                   </button>
@@ -84,6 +95,17 @@ import { StorageFileItem } from '../../models/snippet.model';
         </div>
       }
     </section>
+
+    @if (pendingDelete(); as target) {
+      <app-confirm-dialog
+        title="Delete Uploaded File"
+        [message]="'Are you sure you want to delete ' + target.name + ' from Firebase Storage?'"
+        confirmLabel="Delete File"
+        [busy]="deleting()"
+        (confirmed)="confirmDeleteFile()"
+        (cancelled)="pendingDelete.set(null)"
+      />
+    }
   `,
   styles: [
     `
@@ -124,8 +146,12 @@ import { StorageFileItem } from '../../models/snippet.model';
         gap: 0.5rem;
         align-items: center;
       }
-      .file-drop:hover {
+      .file-drop:hover:not(.disabled) {
         border-color: var(--accent);
+      }
+      .file-drop.disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
       }
       .progress-wrap {
         width: 100%;
@@ -199,6 +225,15 @@ import { StorageFileItem } from '../../models/snippet.model';
         text-align: center;
         color: var(--text-muted);
       }
+      .error-box {
+        padding: 0.75rem;
+        border-radius: 8px;
+        background: var(--danger-soft);
+        border: 1px solid var(--danger);
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
       .error-text {
         color: var(--danger);
         margin: 0;
@@ -210,6 +245,8 @@ import { StorageFileItem } from '../../models/snippet.model';
 export class UploadsComponent implements OnInit {
   readonly storage = inject(StorageService);
   readonly copiedPath = signal<string | null>(null);
+  readonly pendingDelete = signal<StorageFileItem | null>(null);
+  readonly deleting = signal<boolean>(false);
 
   ngOnInit(): void {
     void this.storage.listUploads();
@@ -236,8 +273,15 @@ export class UploadsComponent implements OnInit {
     setTimeout(() => this.copiedPath.set(null), 1800);
   }
 
-  async deleteFile(item: StorageFileItem): Promise<void> {
-    if (!window.confirm(`Delete "${item.name}" from Storage?`)) return;
-    await this.storage.deleteFile(item);
+  async confirmDeleteFile(): Promise<void> {
+    const item = this.pendingDelete();
+    if (!item) return;
+    this.deleting.set(true);
+    try {
+      await this.storage.deleteFile(item);
+      this.pendingDelete.set(null);
+    } finally {
+      this.deleting.set(false);
+    }
   }
 }

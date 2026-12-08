@@ -82,3 +82,24 @@ Version: '10.11.10-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribu
 2026-12-07 22:54:14 0 [Note] InnoDB: Buffer pool(s) load completed at 261207 22:54:14
 2026-12-07 22:54:15 0 [Note] E:\BKP_node\tools\mariadb\bin\mariadbd.exe: ready for connections.
 Version: '10.11.10-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-12-08 12:13:07 0 [Note] Starting MariaDB 10.11.10-MariaDB source revision 3d0fb150289716ca75cd64d62823cf715ee47646 server_uid eHxfmjFF+BWG6e4BVPJE19br8is= as process 6788
+2026-12-08 12:13:07 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-08 12:13:07 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-08 12:13:07 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2026-12-08 12:13:07 0 [Note] InnoDB: Initializing buffer pool, total size = 128.000MiB, chunk size = 2.000MiB
+2026-12-08 12:13:07 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-08 12:13:07 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-08 12:13:07 0 [Note] InnoDB: End of log at LSN=66177282
+2026-12-08 12:13:07 0 [Note] InnoDB: 128 rollback segments are active.
+2026-12-08 12:13:07 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-08 12:13:07 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-08 12:13:07 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-08 12:13:07 0 [Note] InnoDB: log sequence number 66177282; transaction id 1137
+2026-12-08 12:13:07 0 [Note] InnoDB: Loading buffer pool(s) from E:\BKP_node\tools\mariadb-data\ib_buffer_pool
+2026-12-08 12:13:07 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-08 12:13:07 0 [Note] mariadbd.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2026-12-08 12:13:07 0 [Note] Server socket created on IP: '::'.
+2026-12-08 12:13:07 0 [Note] Server socket created on IP: '0.0.0.0'.
+2026-12-08 12:13:08 0 [Note] InnoDB: Buffer pool(s) load completed at 261208 12:13:08
+2026-12-08 12:13:08 0 [Note] E:\BKP_node\tools\mariadb\bin\mariadbd.exe: ready for connections.
+Version: '10.11.10-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution

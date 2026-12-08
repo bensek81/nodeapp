@@ -1,5 +1,5 @@
 <section class="hub-page">
-  <!-- Category Header + Cache Stats -->
+  <!-- Category Header + Multi-Layer Cache Status -->
   <header class="hub-hero card">
     <div class="hero-main">
       <div class="hero-title-row">
@@ -10,10 +10,42 @@
         </span>
       </div>
       <p class="hero-sub">
-        @if (store.isActiveCategoryCached()) {
-          <span class="cache-ok">● Cached in memory ({{ store.activeSnippets().length | number }} loaded · 0 extra Firestore reads)</span>
-        } @else {
-          <span>Loading from Cloud Firestore...</span>
+        @if (store.snippetsLoading()) {
+          <span>Loading initial 50 snippets from Firestore...</span>
+        } @else if (store.isActiveCategoryCached()) {
+          <span class="cache-ok">
+            ● {{ store.activeSnippets().length | number }} loaded
+            @if (store.activeCacheSource() === 'memory') {
+              (Memory cache · 0ms)
+            } @else if (store.activeCacheSource() === 'indexeddb') {
+              (IndexedDB offline cache · {{ store.lastLoadDurationMs() ?? 0 }}ms)
+            } @else if (store.lastLoadDurationMs() !== null) {
+              (Fast batch · {{ store.lastLoadDurationMs() }}ms)
+            }
+          </span>
+          @if (store.isStreamingMore()) {
+            <span class="sync-pill">
+              · Syncing remaining chunks...
+              <button
+                type="button"
+                class="inline-link-btn"
+                (click)="store.pauseBackgroundStreaming()"
+              >
+                Pause
+              </button>
+            </span>
+          } @else if (store.streamingStoppedByUser() && !store.isActiveCategoryFullyLoaded()) {
+            <span class="sync-pill">
+              · Sync paused
+              <button
+                type="button"
+                class="inline-link-btn"
+                (click)="store.resumeBackgroundStreaming()"
+              >
+                Resume
+              </button>
+            </span>
+          }
         }
       </p>
     </div>
@@ -36,11 +68,11 @@
   </header>
 
   @if (actionMessage()) {
-    <div class="toast-banner">{{ actionMessage() }}</div>
+    <div class="toast-banner" role="status">{{ actionMessage() }}</div>
   }
 
   @if (store.errorMessage()) {
-    <div class="error-banner">{{ store.errorMessage() }}</div>
+    <div class="error-banner" role="alert">{{ store.errorMessage() }}</div>
   }
 
   <!-- Legacy-inspired Smart Search + Display Controls -->
@@ -136,7 +168,7 @@
           type="button"
           class="btn btn-ghost"
           (click)="clearSearch()"
-          [disabled]="!keywordQuery() && !searchQuery() && !colTitleFilter() && !colDescFilter() && !colLinkFilter() && !colDateFilter()"
+          [disabled]="!hasActiveFilters()"
         >
           Clear Filters
         </button>
@@ -160,22 +192,46 @@
     </div>
   </section>
 
-  <!-- Loading Skeleton / Empty State -->
+  <!-- Non-blocking Skeleton Loader / Empty State -->
   @if (store.snippetsLoading()) {
-    <div class="card loading-box">
-      <div class="spinner"></div>
-      <p>Fetching {{ store.activeCategory().label }} snippets from Firestore...</p>
+    <div class="cards-stack" aria-label="Loading snippets">
+      @for (s of skeletonItems; track s) {
+        <div class="card skeleton-card">
+          <div class="skeleton-row">
+            <div class="skeleton-line w-15"></div>
+            <div class="skeleton-line w-55"></div>
+          </div>
+          <div class="skeleton-block"></div>
+        </div>
+      }
     </div>
   } @else if (pagedSnippets().length === 0) {
     <div class="card empty-box">
       <h3>No snippets matched</h3>
-      <p>
-        @if (store.activeSnippets().length === 0) {
-          No documents found in category <strong>{{ store.activeCategory().id }}</strong> yet.
-        } @else {
-          Try clearing filters or broadening your search terms.
+      @if (store.activeSnippets().length === 0) {
+        <p>
+          No documents found in category <strong>{{ store.activeCategory().label }}</strong> yet.
+        </p>
+        @if (store.populatedCategories().length > 0) {
+          <div class="quick-cats">
+            <span class="muted">Browse populated categories:</span>
+            @for (cat of store.populatedCategories(); track cat.id) {
+              <button
+                type="button"
+                class="mini-btn"
+                (click)="switchToCategory(cat.id)"
+              >
+                {{ cat.label }} ({{ cat.count | number }})
+              </button>
+            }
+          </div>
         }
-      </p>
+      } @else {
+        <p>Try clearing filters or broadening your search terms.</p>
+        <button type="button" class="btn btn-secondary" (click)="clearSearch()">
+          Clear Filters
+        </button>
+      }
     </div>
   } @else {
     <!-- Pagination Header -->
@@ -243,7 +299,7 @@
                 <button type="button" class="mini-btn" (click)="openEditModal(item)">
                   Edit
                 </button>
-                <button type="button" class="mini-btn danger" (click)="handleDeleteSnippet(item)">
+                <button type="button" class="mini-btn danger" (click)="requestDeleteSnippet(item)">
                   Del
                 </button>
               }
@@ -280,7 +336,7 @@
                   <button type="button" class="mini-btn" (click)="openEditModal(item)">
                     Edit
                   </button>
-                  <button type="button" class="mini-btn danger" (click)="handleDeleteSnippet(item)">
+                  <button type="button" class="mini-btn danger" (click)="requestDeleteSnippet(item)">
                     Delete
                   </button>
                 }
@@ -339,7 +395,7 @@
                 <button type="button" class="mini-btn" (click)="openEditModal(item)">
                   Edit
                 </button>
-                <button type="button" class="mini-btn danger" (click)="handleDeleteSnippet(item)">
+                <button type="button" class="mini-btn danger" (click)="requestDeleteSnippet(item)">
                   Del
                 </button>
               }
@@ -349,7 +405,7 @@
       </div>
     }
 
-    <!-- MODE 4: Full Table View (replicates legacy crud-table with column filters) -->
+    <!-- MODE 4: Full Table View -->
     @if (displayMode() === 'all') {
       <div class="card table-section">
         <div class="table-filters">
@@ -431,7 +487,7 @@
                         <button type="button" class="mini-btn" (click)="openEditModal(item)">
                           Edit
                         </button>
-                        <button type="button" class="mini-btn danger" (click)="handleDeleteSnippet(item)">
+                        <button type="button" class="mini-btn danger" (click)="requestDeleteSnippet(item)">
                           Del
                         </button>
                       }
@@ -458,5 +514,16 @@
     (close)="closeModal()"
     (switchToEdit)="openEditModal($event)"
     (save)="handleSaveSnippet($event)"
+  />
+}
+
+@if (pendingDeleteSnippet(); as target) {
+  <app-confirm-dialog
+    title="Delete Snippet"
+    [message]="'Delete snippet ' + (target.title || 'Untitled snippet') + ' from ' + target.category + '? This will also update the category counter.'"
+    confirmLabel="Delete Snippet"
+    [busy]="deletingSnippet()"
+    (confirmed)="confirmDeleteSnippet()"
+    (cancelled)="cancelDeleteSnippet()"
   />
 }

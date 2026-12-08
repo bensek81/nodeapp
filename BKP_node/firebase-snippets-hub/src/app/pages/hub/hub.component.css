@@ -2,6 +2,8 @@
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .hub-hero {
@@ -11,6 +13,10 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 1.15rem 1.25rem;
+}
+
+.hero-main {
+  min-width: 0;
 }
 
 .hero-title-row {
@@ -53,6 +59,21 @@
 
 .cache-ok {
   color: var(--success);
+}
+
+.sync-pill {
+  color: var(--text-muted);
+  margin-left: 0.3rem;
+}
+
+.inline-link-btn {
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  padding: 0 0.2rem;
+  text-decoration: underline;
 }
 
 .hero-actions {
@@ -154,6 +175,7 @@
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  flex-wrap: wrap;
 }
 
 .page-indicator {
@@ -166,6 +188,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
+  min-width: 0;
 }
 
 .snippet-card {
@@ -173,6 +196,8 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .snippet-header {
@@ -188,12 +213,14 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.55rem;
+  min-width: 0;
 }
 
 .snippet-title-wrap h3 {
   margin: 0;
   font-size: 1rem;
   cursor: pointer;
+  word-break: break-word;
 }
 
 .snippet-title-wrap h3:hover {
@@ -299,6 +326,7 @@
   font-weight: 500;
   cursor: pointer;
   padding: 0;
+  min-width: 0;
 }
 
 .title-link:hover .title-text {
@@ -331,6 +359,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  min-width: 0;
 }
 
 .table-filters {
@@ -365,6 +394,7 @@
 
 .table-scroll {
   overflow-x: auto;
+  max-width: 100%;
 }
 
 .data-table {
@@ -399,6 +429,7 @@
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--text-muted);
+  word-break: break-word;
 }
 
 .col-link {
@@ -433,26 +464,78 @@
   white-space: nowrap;
 }
 
-.loading-box,
 .empty-box {
   padding: 2.5rem 1.5rem;
   text-align: center;
   color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
 }
 
-.spinner {
-  width: 28px;
-  height: 28px;
-  border: 3px solid var(--border-color);
-  border-top-color: var(--accent);
-  border-radius: 50%;
-  margin: 0 auto 0.75rem;
-  animation: spin 0.8s linear infinite;
+.quick-cats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
 }
 
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
+/* Skeleton Loader Cards */
+.skeleton-card {
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeleton-row {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.skeleton-line {
+  height: 16px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--surface-elevated) 25%,
+    var(--border-color) 50%,
+    var(--surface-elevated) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+.skeleton-line.w-15 {
+  width: 64px;
+}
+
+.skeleton-line.w-55 {
+  width: min(360px, 60%);
+}
+
+.skeleton-block {
+  height: 92px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    var(--surface-elevated) 25%,
+    var(--border-color) 50%,
+    var(--surface-elevated) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
   }
 }
 

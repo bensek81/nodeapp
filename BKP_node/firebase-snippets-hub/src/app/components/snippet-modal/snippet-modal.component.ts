@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  HostListener,
   computed,
   effect,
   inject,
@@ -26,14 +27,25 @@ export type ModalMode = 'view' | 'create' | 'edit';
   imports: [CommonModule, FormsModule, CodeBlockComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <div class="modal-backdrop" (click)="close.emit()">
-      <div class="modal-panel" (click)="$event.stopPropagation()">
+    <div class="modal-backdrop" (click)="onBackdropClick($event)">
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="snippet-modal-title"
+      >
         <header class="modal-header">
-          <div>
+          <div class="header-title-block">
             <span class="badge">{{ headerBadge() }}</span>
-            <h2>{{ headerTitle() }}</h2>
+            <h2 id="snippet-modal-title">{{ headerTitle() }}</h2>
           </div>
-          <button type="button" class="icon-btn" (click)="close.emit()" aria-label="Close">
+          <button
+            type="button"
+            class="icon-btn"
+            (click)="tryClose()"
+            [disabled]="saving()"
+            aria-label="Close modal"
+          >
             ✕
           </button>
         </header>
@@ -64,6 +76,7 @@ export type ModalMode = 'view' | 'create' | 'edit';
             <app-code-block
               [code]="item.description"
               [language]="languageHint()"
+              [eager]="true"
             />
           </div>
 
@@ -82,7 +95,7 @@ export type ModalMode = 'view' | 'create' | 'edit';
                   Edit Snippet
                 </button>
               }
-              <button type="button" class="btn btn-ghost" (click)="close.emit()">
+              <button type="button" class="btn btn-ghost" (click)="tryClose()">
                 Close
               </button>
             </div>
@@ -91,7 +104,7 @@ export type ModalMode = 'view' | 'create' | 'edit';
           <form class="modal-body form-grid" (ngSubmit)="submitForm()">
             <label>
               <span>Category</span>
-              <select [(ngModel)]="formCategory" name="category" required>
+              <select [(ngModel)]="formCategory" name="category" required [disabled]="saving()">
                 @for (cat of categories; track cat.id) {
                   <option [value]="cat.id">{{ cat.label }} ({{ cat.id }})</option>
                 }
@@ -105,6 +118,7 @@ export type ModalMode = 'view' | 'create' | 'edit';
                 [(ngModel)]="formTitle"
                 name="title"
                 required
+                [disabled]="saving()"
                 placeholder="e.g. Read file line by line in Node.js"
               />
             </label>
@@ -112,9 +126,10 @@ export type ModalMode = 'view' | 'create' | 'edit';
             <label>
               <span>Reference Link (optional)</span>
               <input
-                type="url"
+                type="text"
                 [(ngModel)]="formLink"
                 name="link"
+                [disabled]="saving()"
                 placeholder="https://..."
               />
             </label>
@@ -125,6 +140,7 @@ export type ModalMode = 'view' | 'create' | 'edit';
                 type="text"
                 [(ngModel)]="formKeywords"
                 name="keywords"
+                [disabled]="saving()"
                 placeholder="stream, readline, async"
               />
             </label>
@@ -134,20 +150,26 @@ export type ModalMode = 'view' | 'create' | 'edit';
               <textarea
                 [(ngModel)]="formDescription"
                 name="description"
-                rows="12"
+                rows="11"
                 required
+                [disabled]="saving()"
                 placeholder="Paste code or snippet notes..."
               ></textarea>
             </label>
 
             @if (formError()) {
-              <p class="form-error">{{ formError() }}</p>
+              <p class="form-error" role="alert">{{ formError() }}</p>
             }
 
             <footer class="modal-footer">
               <span></span>
               <div class="footer-right">
-                <button type="button" class="btn btn-ghost" (click)="close.emit()">
+                <button
+                  type="button"
+                  class="btn btn-ghost"
+                  (click)="tryClose()"
+                  [disabled]="saving()"
+                >
                   Cancel
                 </button>
                 <button type="submit" class="btn btn-primary" [disabled]="saving()">
@@ -192,9 +214,13 @@ export type ModalMode = 'view' | 'create' | 'edit';
         padding: 1rem 1.25rem;
         border-bottom: 1px solid var(--border-color);
       }
+      .header-title-block {
+        min-width: 0;
+      }
       .modal-header h2 {
         margin: 0.35rem 0 0;
         font-size: 1.1rem;
+        word-break: break-word;
       }
       .badge {
         display: inline-block;
@@ -214,7 +240,12 @@ export type ModalMode = 'view' | 'create' | 'edit';
         border-radius: 6px;
         width: 32px;
         height: 32px;
+        flex-shrink: 0;
         cursor: pointer;
+      }
+      .icon-btn:hover:not(:disabled) {
+        color: var(--text-primary);
+        border-color: var(--text-muted);
       }
       .modal-body {
         padding: 1.25rem;
@@ -300,8 +331,8 @@ export class SnippetModalComponent {
 
   readonly mode = input<ModalMode>('view');
   readonly snippet = input<Snippet | null>(null);
-  readonly defaultCategory = input<string>('javascript');
-  readonly languageHint = input<string>('javascript');
+  readonly defaultCategory = input<string>('cpp');
+  readonly languageHint = input<string>('cpp');
   readonly isAdmin = input<boolean>(false);
   readonly saving = input<boolean>(false);
 
@@ -312,7 +343,7 @@ export class SnippetModalComponent {
   readonly categories = LEGACY_CATEGORIES;
   readonly formError = signal<string | null>(null);
 
-  formCategory = 'javascript';
+  formCategory = 'cpp';
   formTitle = '';
   formLink = '';
   formKeywords = '';
@@ -351,6 +382,26 @@ export class SnippetModalComponent {
         this.formDescription = '';
       }
     });
+  }
+
+  @HostListener('document:keydown.escape', ['$event'])
+  onEscape(event: Event): void {
+    if (this.saving()) return;
+    event.preventDefault();
+    this.close.emit();
+  }
+
+  onBackdropClick(event: MouseEvent): void {
+    if (this.saving()) return;
+    if (event.target === event.currentTarget) {
+      this.close.emit();
+    }
+  }
+
+  tryClose(): void {
+    if (!this.saving()) {
+      this.close.emit();
+    }
   }
 
   download(format: ExportFormat): void {

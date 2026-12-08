@@ -6,11 +6,12 @@
         type="button"
         class="menu-btn"
         (click)="sidebarOpen.set(!sidebarOpen())"
-        aria-label="Toggle categories"
+        [attr.aria-expanded]="sidebarOpen()"
+        aria-label="Toggle navigation and categories"
       >
         ☰
       </button>
-      <a routerLink="/" class="brand">
+      <a routerLink="/" class="brand" (click)="closeSidebar()">
         <span class="brand-logo">&lt;/&gt;</span>
         <div>
           <strong>Snippets Hub</strong>
@@ -19,7 +20,7 @@
       </a>
     </div>
 
-    <nav class="topbar-nav">
+    <nav class="topbar-nav" aria-label="Main navigation">
       <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
         Snippets
       </a>
@@ -52,9 +53,36 @@
     </div>
   </header>
 
+  @if (sidebarOpen()) {
+    <div class="sidebar-backdrop" (click)="closeSidebar()"></div>
+  }
+
   <div class="layout-body">
-    <!-- Sidebar with 15 categories + counts -->
+    <!-- Sidebar with mobile nav + 15 categories + counts -->
     <aside class="sidebar" [class.open]="sidebarOpen()">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a
+          routerLink="/"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeSidebar()"
+        >
+          Snippets
+        </a>
+        <a routerLink="/links" routerLinkActive="active" (click)="closeSidebar()">
+          Links
+        </a>
+        @if (auth.isAdmin()) {
+          <a routerLink="/uploads" routerLinkActive="active" (click)="closeSidebar()">
+            Storage Uploads
+          </a>
+        } @else {
+          <a routerLink="/login" routerLinkActive="active" (click)="closeSidebar()">
+            Admin Login
+          </a>
+        }
+      </nav>
+
       <div class="sidebar-header">
         <span>Categories (15)</span>
         <small>{{ store.cachedCategoriesCount() }} cached</small>
@@ -76,7 +104,7 @@
     </aside>
 
     <!-- Main Workspace -->
-    <main class="main-content" (click)="sidebarOpen.set(false)">
+    <main class="main-content" (click)="closeSidebar()">
       <router-outlet />
     </main>
   </div>
