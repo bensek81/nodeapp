@@ -1,26 +1,19 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
 import {
-  DocumentData,
   Firestore,
-  QueryDocumentSnapshot,
   Timestamp,
   addDoc,
   collection,
   deleteDoc,
   doc,
   getDocs,
-  getDocsFromCache,
-  getDocsFromServer,
   increment,
-  limit,
   orderBy,
   query,
   runTransaction,
   serverTimestamp,
   setDoc,
-  startAfter,
   updateDoc,
-  where,
 } from '@angular/fire/firestore';
 import {
   CategorySummary,
@@ -30,75 +23,41 @@ import {
   Snippet,
   SnippetInput,
 } from '../models/snippet.model';
+import {
+  CacheSource,
+  INITIAL_PAGE_SIZE,
+  SnippetCacheService,
+  toDateSafe,
+} from './snippet-cache.service';
 
 const CATEGORIES_CACHE_KEY = 'fsh_categories_cache_v1';
-const INITIAL_BATCH_SIZE = 50;
-const CHUNK_BATCH_SIZE = 500;
-
-export type CacheSource = 'memory' | 'indexeddb' | 'server';
-
-interface CategoryCacheEntry {
-  items: Snippet[];
-  lastDoc: QueryDocumentSnapshot<DocumentData> | null;
-  fullyLoaded: boolean;
-  loadingMore: boolean;
-  source: CacheSource;
-}
-
-function toDateSafe(value: unknown): Date {
-  if (value instanceof Timestamp) {
-    return value.toDate();
-  }
-  if (value && typeof (value as { toDate?: () => Date }).toDate === 'function') {
-    return (value as { toDate: () => Date }).toDate();
-  }
-  if (value instanceof Date) return value;
-  if (typeof value === 'string' || typeof value === 'number') {
-    const parsed = new Date(value);
-    if (!Number.isNaN(parsed.getTime())) return parsed;
-  }
-  return new Date();
-}
-
-function mapDocToSnippet(
-  docSnap: QueryDocumentSnapshot<DocumentData>,
-  fallbackCategory: string
-): Snippet {
-  const data = docSnap.data();
-  const rawKeywords = Array.isArray(data['keywords'])
-    ? data['keywords'].map((k) => String(k))
-    : [];
-  return {
-    id: docSnap.id,
-    category: String(data['category'] ?? fallbackCategory),
-    legacyId: Number(data['legacyId'] ?? 0),
-    title: String(data['title'] ?? ''),
-    description: String(data['description'] ?? ''),
-    link: String(data['link'] ?? ''),
-    keywords: rawKeywords,
-    createdAt: toDateSafe(data['createdAt']),
-  };
-}
 
 @Injectable({ providedIn: 'root' })
 export class SnippetStoreService {
   private readonly firestore = inject(Firestore);
+  readonly cacheService = inject(SnippetCacheService);
 
-  private readonly cache = signal<ReadonlyMap<string, CategoryCacheEntry>>(new Map());
   private readonly categoriesLoadedOnce = signal<boolean>(false);
   private readonly linksLoaded = signal<boolean>(false);
-  private streamingPaused = false;
-  private activeToken = 0;
 
   readonly categories = signal<CategorySummary[]>(this.readInitialCategories());
   readonly selectedCategoryId = signal<string>('cpp');
   readonly categoriesLoading = signal<boolean>(false);
-  readonly snippetsLoading = signal<boolean>(false);
   readonly linksLoading = signal<boolean>(false);
   readonly errorMessage = signal<string | null>(null);
   readonly links = signal<SavedLink[]>([]);
-  readonly lastLoadDurationMs = signal<number | null>(null);
-  readonly streamingStoppedByUser = signal<boolean>(false);
+
+  constructor() {
+    this.cacheService.setExpectedCountLookup(
+      (catId) => this.categories().find((c) => c.id === catId)?.count ?? 0
+    );
+  }
+
+  readonly snippetsLoading = computed<boolean>(() => this.cacheService.activeLoading());
+  readonly pagingLoading = computed<boolean>(() => this.cacheService.pagingLoading());
+  readonly lastLoadDurationMs = computed<number | null>(() =>
+    this.cacheService.lastLoadDurationMs()
+  );
 
   readonly activeCategory = computed<CategorySummary>(() => {
     const id = this.selectedCategoryId();
@@ -114,39 +73,54 @@ export class SnippetStoreService {
     );
   });
 
-  private readonly activeEntry = computed<CategoryCacheEntry | undefined>(() => {
-    return this.cache().get(this.selectedCategoryId());
-  });
-
   readonly activeSnippets = computed<Snippet[]>(() => {
-    return this.activeEntry()?.items ?? [];
+    const id = this.selectedCategoryId();
+    return this.cacheService.getState(id)?.items ?? [];
   });
 
   readonly isActiveCategoryCached = computed<boolean>(() => {
-    return this.cache().has(this.selectedCategoryId());
+    return this.cacheService.getState(this.selectedCategoryId()) !== undefined;
   });
 
   readonly isActiveCategoryFullyLoaded = computed<boolean>(() => {
-    return this.activeEntry()?.fullyLoaded ?? false;
+    return this.cacheService.isFullyLoaded(this.selectedCategoryId());
   });
 
   readonly isStreamingMore = computed<boolean>(() => {
-    return this.activeEntry()?.loadingMore ?? false;
+    return this.cacheService.isPrefetching(this.selectedCategoryId());
+  });
+
+  readonly streamingStoppedByUser = computed<boolean>(() => {
+    return this.cacheService.isPaused(this.selectedCategoryId());
   });
 
   readonly activeCacheSource = computed<CacheSource | null>(() => {
-    return this.activeEntry()?.source ?? null;
+    return this.cacheService.getState(this.selectedCategoryId())?.source ?? null;
   });
 
   readonly totalSnippetsCount = computed<number>(() =>
     this.categories().reduce((sum, c) => sum + c.count, 0)
   );
 
-  readonly cachedCategoriesCount = computed<number>(() => this.cache().size);
+  readonly cachedCategoriesCount = computed<number>(() =>
+    this.cacheService.cachedCategoriesCount()
+  );
 
   readonly populatedCategories = computed<CategorySummary[]>(() =>
     this.categories().filter((c) => c.count > 0)
   );
+
+  getCategoryCachedCount(categoryId: string): number {
+    return this.cacheService.getCachedCount(categoryId);
+  }
+
+  isCategoryFullyCached(categoryId: string): boolean {
+    return this.cacheService.isFullyLoaded(categoryId);
+  }
+
+  isCategoryPrefetching(categoryId: string): boolean {
+    return this.cacheService.isPrefetching(categoryId);
+  }
 
   async loadCategories(force = false): Promise<void> {
     if ((this.categoriesLoadedOnce() || this.categoriesLoading()) && !force) return;
@@ -199,9 +173,6 @@ export class SnippetStoreService {
     }
   }
 
-  /**
-   * Pick the first populated category when landing on `/` without an explicit route param.
-   */
   pickBestDefaultCategory(): string {
     const current = this.categories().find((c) => c.id === this.selectedCategoryId());
     if (current && current.count > 0) return current.id;
@@ -209,220 +180,35 @@ export class SnippetStoreService {
     return firstPopulated?.id ?? this.selectedCategoryId();
   }
 
-  async selectCategory(categoryId: string, forceRefresh = false): Promise<void> {
-    const token = ++this.activeToken;
+  async selectCategory(
+    categoryId: string,
+    forceRefresh = false,
+    pageSize = INITIAL_PAGE_SIZE
+  ): Promise<void> {
     this.selectedCategoryId.set(categoryId);
     this.errorMessage.set(null);
-    this.streamingPaused = false;
-    this.streamingStoppedByUser.set(false);
+    await this.cacheService.loadCategoryFirstPage(categoryId, pageSize, forceRefresh);
 
-    const startedAt = typeof performance !== 'undefined' ? performance.now() : Date.now();
-    const existing = this.cache().get(categoryId);
-
-    // 1) In-memory cache hit (0ms, 0 reads)
-    if (!forceRefresh && existing && existing.items.length > 0) {
-      this.patchEntry(categoryId, { ...existing, source: 'memory', loadingMore: false });
-      this.lastLoadDurationMs.set(0);
-      if (!existing.fullyLoaded && existing.lastDoc) {
-        void this.streamRemainingChunks(categoryId, token);
-      }
-      return;
+    const err = this.cacheService.lastError();
+    if (err) {
+      this.errorMessage.set(err);
     }
+  }
 
-    const snippetsCol = collection(this.firestore, 'snippets');
+  async ensurePageLoaded(neededCount: number): Promise<void> {
+    await this.cacheService.ensurePageLoaded(this.selectedCategoryId(), neededCount);
+  }
 
-    // 2) IndexedDB persistent cache check (0ms network wait, 0 Firestore server reads)
-    if (!forceRefresh) {
-      try {
-        const cacheQuery = query(
-          snippetsCol,
-          where('category', '==', categoryId),
-          orderBy('legacyId', 'asc')
-        );
-        const cacheSnap = await getDocsFromCache(cacheQuery);
-        if (token !== this.activeToken) return;
-
-        if (!cacheSnap.empty) {
-          const cachedItems = cacheSnap.docs.map((d) => mapDocToSnippet(d, categoryId));
-          const expectedCount =
-            this.categories().find((c) => c.id === categoryId)?.count ?? 0;
-          const fullyLoaded =
-            expectedCount > 0 && cachedItems.length >= expectedCount;
-          const lastDoc = cacheSnap.docs[cacheSnap.docs.length - 1] ?? null;
-
-          this.patchEntry(categoryId, {
-            items: cachedItems,
-            lastDoc,
-            fullyLoaded,
-            loadingMore: false,
-            source: 'indexeddb',
-          });
-          this.lastLoadDurationMs.set(
-            Math.round(
-              (typeof performance !== 'undefined' ? performance.now() : Date.now()) -
-                startedAt
-            )
-          );
-
-          if (!fullyLoaded && lastDoc) {
-            void this.streamRemainingChunks(categoryId, token);
-          }
-          return;
-        }
-      } catch {
-        // IndexedDB cache miss or unavailable — proceed to fast initial server query
-      }
-    }
-
-    // 3) Fast Initial Server Query (limit 50 -> <300ms first paint)
-    this.snippetsLoading.set(true);
-    try {
-      const initialQuery = query(
-        snippetsCol,
-        where('category', '==', categoryId),
-        orderBy('legacyId', 'asc'),
-        limit(INITIAL_BATCH_SIZE)
-      );
-
-      let snap;
-      try {
-        snap = await getDocsFromServer(initialQuery);
-      } catch {
-        snap = await getDocs(initialQuery);
-      }
-      if (token !== this.activeToken) return;
-
-      const items = snap.docs.map((d) => mapDocToSnippet(d, categoryId));
-      const lastDoc = snap.docs[snap.docs.length - 1] ?? null;
-      const fullyLoaded = snap.docs.length < INITIAL_BATCH_SIZE;
-
-      this.patchEntry(categoryId, {
-        items,
-        lastDoc,
-        fullyLoaded,
-        loadingMore: false,
-        source: 'server',
-      });
-
-      this.lastLoadDurationMs.set(
-        Math.round(
-          (typeof performance !== 'undefined' ? performance.now() : Date.now()) -
-            startedAt
-        )
-      );
-
-      if (
-        this.categories().find((c) => c.id === categoryId)?.count === 0 &&
-        items.length > 0 &&
-        fullyLoaded
-      ) {
-        this.patchCategoryCount(categoryId, items.length, true);
-      }
-
-      if (!fullyLoaded && lastDoc) {
-        void this.streamRemainingChunks(categoryId, token);
-      }
-    } catch (err) {
-      if (token === this.activeToken) {
-        this.errorMessage.set(
-          this.formatError(`Failed to load "${categoryId}" snippets`, err)
-        );
-      }
-    } finally {
-      if (token === this.activeToken) {
-        this.snippetsLoading.set(false);
-      }
-    }
+  async searchRemoteWhilePartial(tokens: string[]): Promise<Snippet[]> {
+    return this.cacheService.searchRemoteWhilePartial(this.selectedCategoryId(), tokens);
   }
 
   pauseBackgroundStreaming(): void {
-    this.streamingPaused = true;
-    this.streamingStoppedByUser.set(true);
-    const id = this.selectedCategoryId();
-    const entry = this.cache().get(id);
-    if (entry?.loadingMore) {
-      this.patchEntry(id, { ...entry, loadingMore: false });
-    }
+    this.cacheService.pausePrefetch(this.selectedCategoryId());
   }
 
   resumeBackgroundStreaming(): void {
-    this.streamingPaused = false;
-    this.streamingStoppedByUser.set(false);
-    const id = this.selectedCategoryId();
-    const entry = this.cache().get(id);
-    if (entry && !entry.fullyLoaded && !entry.loadingMore && entry.lastDoc) {
-      void this.streamRemainingChunks(id, this.activeToken);
-    }
-  }
-
-  private async streamRemainingChunks(categoryId: string, token: number): Promise<void> {
-    const snippetsCol = collection(this.firestore, 'snippets');
-
-    while (token === this.activeToken && !this.streamingPaused) {
-      const current = this.cache().get(categoryId);
-      if (!current || current.fullyLoaded || !current.lastDoc) break;
-
-      this.patchEntry(categoryId, { ...current, loadingMore: true });
-
-      try {
-        const nextQuery = query(
-          snippetsCol,
-          where('category', '==', categoryId),
-          orderBy('legacyId', 'asc'),
-          startAfter(current.lastDoc),
-          limit(CHUNK_BATCH_SIZE)
-        );
-        const snap = await getDocs(nextQuery);
-        if (token !== this.activeToken || this.streamingPaused) {
-          const latest = this.cache().get(categoryId);
-          if (latest) {
-            this.patchEntry(categoryId, { ...latest, loadingMore: false });
-          }
-          break;
-        }
-
-        const incoming = snap.docs.map((d) => mapDocToSnippet(d, categoryId));
-        const latest = this.cache().get(categoryId);
-        if (!latest) break;
-
-        // Deduplicate by doc ID in case a new snippet was added mid-stream
-        const seen = new Set(latest.items.map((s) => s.id));
-        const merged = [...latest.items];
-        for (const item of incoming) {
-          if (!seen.has(item.id)) {
-            seen.add(item.id);
-            merged.push(item);
-          }
-        }
-
-        const lastDoc = snap.docs[snap.docs.length - 1] ?? latest.lastDoc;
-        const fullyLoaded = snap.docs.length < CHUNK_BATCH_SIZE;
-
-        this.patchEntry(categoryId, {
-          items: merged,
-          lastDoc,
-          fullyLoaded,
-          loadingMore: !fullyLoaded,
-          source: latest.source,
-        });
-
-        if (fullyLoaded) break;
-
-        // Yield to main thread so scroll, typing, and rendering remain responsive
-        await new Promise((resolve) => setTimeout(resolve, 45));
-      } catch (err) {
-        const latest = this.cache().get(categoryId);
-        if (latest) {
-          this.patchEntry(categoryId, { ...latest, loadingMore: false });
-        }
-        if (token === this.activeToken) {
-          this.errorMessage.set(
-            this.formatError(`Background sync paused for "${categoryId}"`, err)
-          );
-        }
-        break;
-      }
-    }
+    this.cacheService.resumePrefetch(this.selectedCategoryId());
   }
 
   async createSnippet(input: SnippetInput): Promise<Snippet> {
@@ -430,7 +216,7 @@ export class SnippetStoreService {
     const docRef = doc(collection(this.firestore, 'snippets'));
     const now = Timestamp.now();
 
-    const existingList = this.cache().get(category)?.items;
+    const existingList = this.cacheService.getState(category)?.items;
     const maxLegacyId = existingList
       ? existingList.reduce((max, item) => Math.max(max, item.legacyId), 0)
       : 0;
@@ -471,13 +257,7 @@ export class SnippetStoreService {
       createdAt: now.toDate(),
     };
 
-    const existing = this.cache().get(category);
-    if (existing) {
-      this.patchEntry(category, {
-        ...existing,
-        items: [created, ...existing.items],
-      });
-    }
+    this.cacheService.prependSnippet(created);
     this.patchCategoryCount(category, 1, false);
     return created;
   }
@@ -518,34 +298,14 @@ export class SnippetStoreService {
       ...updates,
     };
 
-    const nextCache = new Map(this.cache());
     if (prevCategory === nextCategory) {
-      const existing = nextCache.get(prevCategory);
-      if (existing) {
-        nextCache.set(prevCategory, {
-          ...existing,
-          items: existing.items.map((s) => (s.id === snippet.id ? updatedSnippet : s)),
-        });
-      }
+      this.cacheService.replaceSnippet(updatedSnippet);
     } else {
-      const oldEntry = nextCache.get(prevCategory);
-      if (oldEntry) {
-        nextCache.set(prevCategory, {
-          ...oldEntry,
-          items: oldEntry.items.filter((s) => s.id !== snippet.id),
-        });
-      }
-      const newEntry = nextCache.get(nextCategory);
-      if (newEntry) {
-        nextCache.set(nextCategory, {
-          ...newEntry,
-          items: [updatedSnippet, ...newEntry.items],
-        });
-      }
+      this.cacheService.removeSnippet(prevCategory, snippet.id);
+      this.cacheService.prependSnippet(updatedSnippet);
       this.patchCategoryCount(prevCategory, -1, false);
       this.patchCategoryCount(nextCategory, 1, false);
     }
-    this.cache.set(nextCache);
     return updatedSnippet;
   }
 
@@ -566,13 +326,7 @@ export class SnippetStoreService {
       );
     });
 
-    const existing = this.cache().get(snippet.category);
-    if (existing) {
-      this.patchEntry(snippet.category, {
-        ...existing,
-        items: existing.items.filter((s) => s.id !== snippet.id),
-      });
-    }
+    this.cacheService.removeSnippet(snippet.category, snippet.id);
     this.patchCategoryCount(snippet.category, -1, false);
   }
 
@@ -636,12 +390,6 @@ export class SnippetStoreService {
       { merge: true }
     );
     this.patchCategoryCount(categoryId, count, true);
-  }
-
-  private patchEntry(categoryId: string, entry: CategoryCacheEntry): void {
-    const nextCache = new Map(this.cache());
-    nextCache.set(categoryId, entry);
-    this.cache.set(nextCache);
   }
 
   private patchCategoryCount(categoryId: string, value: number, absolute: boolean): void {

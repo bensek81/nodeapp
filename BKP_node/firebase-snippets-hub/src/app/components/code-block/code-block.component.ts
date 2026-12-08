@@ -46,6 +46,8 @@ function escapeHtml(raw: string): string {
     .replace(/>/g, '&gt;');
 }
 
+export const COLLAPSE_LINE_LIMIT = 30;
+const MAX_COLLAPSED_CHARS = 3000;
 const MAX_HIGHLIGHT_CHARS = 25000;
 
 @Component({
@@ -55,20 +57,50 @@ const MAX_HIGHLIGHT_CHARS = 25000;
   template: `
     <div class="code-shell">
       <div class="code-toolbar">
-        <span class="lang-pill">{{ language() || 'auto' }}</span>
-        <button
-          type="button"
-          class="copy-btn"
-          (click)="copyCode()"
-          [class.copied]="copied()"
-        >
-          {{ copied() ? '✓ Copied' : 'Copy Code' }}
-        </button>
+        <div class="toolbar-left">
+          <span class="lang-pill">{{ language() || 'auto' }}</span>
+          @if (isTruncatable()) {
+            <span class="lines-pill">{{ totalLines() }} lines</span>
+          }
+        </div>
+        <div class="toolbar-actions">
+          @if (isTruncatable()) {
+            <button
+              type="button"
+              class="copy-btn"
+              (click)="toggleExpanded()"
+              data-testid="toggle-full-code"
+            >
+              {{ expanded() ? 'Collapse' : 'Show full code (' + totalLines() + ' lines)' }}
+            </button>
+          }
+          <button
+            type="button"
+            class="copy-btn"
+            (click)="copyCode()"
+            [class.copied]="copied()"
+          >
+            {{ copied() ? '✓ Copied' : 'Copy Code' }}
+          </button>
+        </div>
       </div>
+
       @if (highlightedHtml(); as html) {
-        <pre class="code-pre" [class.compact]="compact()"><code class="hljs" [innerHTML]="html"></code></pre>
+        <pre class="code-pre" [class.compact]="compact() && !expanded()"><code class="hljs" [innerHTML]="html"></code></pre>
       } @else {
-        <pre class="code-pre" [class.compact]="compact()"><code class="hljs">{{ code() }}</code></pre>
+        <pre class="code-pre" [class.compact]="compact() && !expanded()"><code class="hljs">{{ displayCode() }}</code></pre>
+      }
+
+      @if (isTruncatable() && !expanded()) {
+        <div class="collapse-footer">
+          <button
+            type="button"
+            class="show-more-btn"
+            (click)="toggleExpanded()"
+          >
+            Show full code ({{ totalLines() - previewLinesCount() }} more lines)
+          </button>
+        </div>
       }
     </div>
   `,
@@ -91,16 +123,30 @@ const MAX_HIGHLIGHT_CHARS = 25000;
         display: flex;
         align-items: center;
         justify-content: space-between;
+        gap: 0.5rem;
+        flex-wrap: wrap;
         padding: 0.4rem 0.75rem;
         background: var(--surface-elevated);
         border-bottom: 1px solid var(--border-color);
         font-size: 0.75rem;
+      }
+      .toolbar-left,
+      .toolbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
       }
       .lang-pill {
         font-family: var(--font-mono);
         text-transform: uppercase;
         letter-spacing: 0.04em;
         color: var(--text-muted);
+      }
+      .lines-pill {
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        color: var(--text-muted);
+        opacity: 0.85;
       }
       .copy-btn {
         border: 1px solid var(--border-color);
@@ -129,15 +175,34 @@ const MAX_HIGHLIGHT_CHARS = 25000;
         font-family: var(--font-mono);
         font-size: 0.84rem;
         line-height: 1.5;
-        max-height: 460px;
+        max-height: 520px;
         white-space: pre;
       }
       .code-pre.compact {
-        max-height: 240px;
+        max-height: 360px;
       }
       code.hljs {
         background: transparent;
         padding: 0;
+      }
+      .collapse-footer {
+        display: flex;
+        justify-content: center;
+        padding: 0.4rem 0.75rem;
+        background: var(--surface-elevated);
+        border-top: 1px solid var(--border-color);
+      }
+      .show-more-btn {
+        border: none;
+        background: transparent;
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 0.15rem 0.5rem;
+      }
+      .show-more-btn:hover {
+        text-decoration: underline;
       }
     `,
   ],
@@ -153,16 +218,45 @@ export class CodeBlockComponent implements AfterViewInit, OnDestroy {
   readonly eager = input<boolean>(false);
 
   readonly copied = signal<boolean>(false);
+  readonly expanded = signal<boolean>(false);
   readonly visible = signal<boolean>(
     typeof IntersectionObserver === 'undefined'
   );
+
+  readonly lines = computed<string[]>(() => (this.code() || '').split('\n'));
+  readonly totalLines = computed<number>(() => this.lines().length);
+
+  readonly isTruncatable = computed<boolean>(() => {
+    if (!this.compact()) return false;
+    const raw = this.code() || '';
+    return this.totalLines() > COLLAPSE_LINE_LIMIT || raw.length > MAX_COLLAPSED_CHARS;
+  });
+
+  readonly previewLinesCount = computed<number>(() =>
+    Math.min(COLLAPSE_LINE_LIMIT, this.totalLines())
+  );
+
+  /**
+   * Truncate to first 30 lines (and 3,000 chars) BEFORE highlighting/DOM layout
+   * so huge HTML/PHP snippets never stall Firefox's main thread.
+   */
+  readonly displayCode = computed<string>(() => {
+    const raw = this.code() || '';
+    if (!this.isTruncatable() || this.expanded()) {
+      return raw;
+    }
+    const slicedLines = this.lines().slice(0, COLLAPSE_LINE_LIMIT).join('\n');
+    return slicedLines.length > MAX_COLLAPSED_CHARS
+      ? slicedLines.slice(0, MAX_COLLAPSED_CHARS) + '\n...'
+      : slicedLines;
+  });
 
   readonly highlightedHtml = computed<SafeHtml | null>(() => {
     if (!this.visible() && !this.eager()) {
       return null;
     }
-    const raw = this.code() || '';
-    if (!raw || raw.length > MAX_HIGHLIGHT_CHARS) {
+    const target = this.displayCode();
+    if (!target || target.length > MAX_HIGHLIGHT_CHARS) {
       return null;
     }
     ensureLanguagesRegistered();
@@ -170,12 +264,12 @@ export class CodeBlockComponent implements AfterViewInit, OnDestroy {
     let html = '';
     try {
       if (lang && hljs.getLanguage(lang)) {
-        html = hljs.highlight(raw, { language: lang, ignoreIllegals: true }).value;
+        html = hljs.highlight(target, { language: lang, ignoreIllegals: true }).value;
       } else {
-        html = hljs.highlightAuto(raw).value;
+        html = hljs.highlightAuto(target).value;
       }
     } catch {
-      html = escapeHtml(raw);
+      html = escapeHtml(target);
     }
     return this.sanitizer.sanitize(SecurityContext.HTML, html) ?? '';
   });
@@ -201,6 +295,10 @@ export class CodeBlockComponent implements AfterViewInit, OnDestroy {
   ngOnDestroy(): void {
     this.observer?.disconnect();
     this.observer = null;
+  }
+
+  toggleExpanded(): void {
+    this.expanded.update((v) => !v);
   }
 
   async copyCode(): Promise<void> {

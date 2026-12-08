@@ -97,7 +97,21 @@
             (click)="selectCategory(cat.id)"
           >
             <span class="cat-name">{{ cat.label }}</span>
-            <span class="cat-count">{{ cat.count | number }}</span>
+            @if (store.getCategoryCachedCount(cat.id); as cachedCount) {
+              <span
+                class="cat-count cached"
+                [class.done]="store.isCategoryFullyCached(cat.id)"
+                [title]="cachedCount + ' / ' + cat.count + ' cached in memory'"
+              >
+                @if (store.isCategoryFullyCached(cat.id)) {
+                  {{ cachedCount | number }} ✓
+                } @else {
+                  {{ cachedCount | number }} / {{ cat.count | number }}
+                }
+              </span>
+            } @else {
+              <span class="cat-count">{{ cat.count | number }}</span>
+            }
           </button>
         }
       </div>

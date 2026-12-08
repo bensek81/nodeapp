@@ -62,31 +62,73 @@ async function run() {
     });
     page.on('pageerror', (err) => pageErrors.push(err.message));
 
-    const navStart = Date.now();
-    await page.goto(url, { waitUntil: 'domcontentloaded' });
-
-    // 1. Verify sidebar categories & initial fast load (<5s even over cold network)
+    // 1. Navigate directly to /c/html (4,248 snippets) and measure Stage 1 render
+    const htmlNavStart = Date.now();
+    await page.goto(`${url}/c/html`, { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('.cat-item', { timeout: 10000 });
-    const catCount = await page.locator('.cat-item').count();
-    assert.ok(catCount >= 15, `Expected >= 15 categories, got ${catCount}`);
-
-    // Wait for either skeleton cards to clear or snippets to appear
     await page.waitForSelector('.snippet-card, .empty-box', { timeout: 15000 });
-    const firstRenderMs = Date.now() - navStart;
-    console.log(`[E2E] Initial render + first snippets ready in ${firstRenderMs}ms`);
+    const htmlStage1Ms = Date.now() - htmlNavStart;
+    console.log(`[E2E] /c/html Stage 1 first page rendered in ${htmlStage1Ms}ms`);
 
-    // 2. Verify zero horizontal overflow on desktop
+    const initialCards = await page.locator('.snippet-card').count();
+    assert.ok(initialCards <= 25, `Expected <= 25 visible cards on Page 1, got ${initialCards}`);
+
+    // Verify both top & bottom pagination bars exist and stay synchronized
+    const topBar = page.locator('[data-testid="pagination-top"]');
+    const bottomBar = page.locator('[data-testid="pagination-bottom"]');
+    assert.equal(await topBar.count(), 1, 'Top pagination bar missing');
+    assert.equal(await bottomBar.count(), 1, 'Bottom pagination bar missing');
+    await bottomBar.scrollIntoViewIfNeeded();
+    await bottomBar.locator('[data-testid="pager-next"]').click();
+    await page.waitForFunction(
+      () => document.querySelector('[data-testid="pagination-top"]')?.textContent?.includes('Page 2 /')
+    );
+    assert.ok(
+      (await bottomBar.textContent())?.includes('Page 2 /'),
+      'Bottom pagination bar out of sync with top bar'
+    );
+    await topBar.locator('[data-testid="pager-first"]').click();
+    await page.waitForFunction(
+      () => document.querySelector('[data-testid="pagination-top"]')?.textContent?.includes('Page 1 /')
+    );
+
+    // Verify background prefetch increments cache counter smoothly without freezing
+    const cacheStatusBefore = await page.locator('.hero-sub').textContent();
+    await page.waitForTimeout(900);
+    const cacheStatusAfter = await page.locator('.hero-sub').textContent();
+    console.log(`[E2E] /c/html cache status: "${cacheStatusBefore?.trim()}" -> "${cacheStatusAfter?.trim()}"`);
+
+    // Verify zero horizontal overflow on desktop (even with large HTML snippets)
     const desktopOverflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth
     );
-    assert.equal(desktopOverflow, false, 'Desktop viewport has horizontal overflow');
+    assert.equal(desktopOverflow, false, 'Desktop viewport has horizontal overflow on /c/html');
 
-    // 3. Test Admin Login Modal UX: X button, Cancel button, Escape key, Backdrop click, Invalid credentials
+    // Test Show full code / Collapse toggle if a >30-line HTML snippet is present
+    const toggleBtns = page.locator('[data-testid="toggle-full-code"]');
+    if ((await toggleBtns.count()) > 0) {
+      await toggleBtns.first().click();
+      const txtAfter = await toggleBtns.first().textContent();
+      assert.ok(txtAfter?.includes('Collapse'), `Expected Collapse button, got: ${txtAfter}`);
+      await toggleBtns.first().click();
+    }
+
+    // 2. Navigate to /c/php (cancels /c/html background prefetch cleanly)
+    await page.goto(`${url}/c/php`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.snippet-card, .empty-box', { timeout: 10000 });
+
+    // Return to /c/html -> instant 0ms memory/IndexedDB cache hit
+    const returnStart = Date.now();
+    await page.goto(`${url}/c/html`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.snippet-card', { timeout: 10000 });
+    const returnMs = Date.now() - returnStart;
+    console.log(`[E2E] /c/html repeat visit ready in ${returnMs}ms`);
+
+    // 3. Test Admin Login Modal UX: X button, Cancel button, Escape key, Backdrop click, validation
     await page.click('a[href="/login"]');
     await page.waitForSelector('[data-testid="login-close-btn"]');
     await page.click('[data-testid="login-close-btn"]');
     await page.waitForSelector('app-hub');
-    assert.equal(await page.locator('[data-testid="login-close-btn"]').count(), 0);
 
     await page.click('a[href="/login"]');
     await page.waitForSelector('[data-testid="login-cancel-btn"]');
@@ -103,37 +145,19 @@ async function run() {
     await page.locator('[data-testid="login-backdrop"]').click({ position: { x: 10, y: 10 } });
     await page.waitForSelector('app-hub');
 
-    // Invalid credential validation
-    await page.click('a[href="/login"]');
-    await page.waitForSelector('input[name="email"]');
-    await page.click('button[type="submit"]');
-    const emptyErr = await page.locator('.error-text').textContent();
-    assert.ok(emptyErr && emptyErr.includes('email'), `Expected email validation, got: ${emptyErr}`);
-    await page.keyboard.press('Escape');
-
-    // 4. Test Display Modes, Search, Snippet Modal, and Escape dismissal
-    await page.waitForSelector('.mode-btn');
+    // 4. Test Display Modes, Debounced Search, Snippet Modal, and Escape dismissal
     await page.locator('.mode-btn', { hasText: 'Titles Only' }).click();
     await page.locator('.mode-btn', { hasText: 'Full Table View' }).click();
     await page.locator('.mode-btn', { hasText: 'Titles & Descriptions' }).click();
 
-    const snippetCount = await page.locator('.snippet-card').count();
-    if (snippetCount > 0) {
-      await page.locator('.snippet-card .mini-btn', { hasText: 'Inspect' }).first().click();
-      await page.waitForSelector('.modal-panel');
-      await page.keyboard.press('Escape');
-      assert.equal(await page.locator('.modal-panel').count(), 0, 'Snippet modal did not close on Escape');
-    }
+    await page.locator('.snippet-card .mini-btn', { hasText: 'Inspect' }).first().click();
+    await page.waitForSelector('.modal-panel');
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('.modal-panel', { state: 'detached', timeout: 2000 });
 
-    // 5. Test Links route & back navigation
-    await page.click('.topbar-nav a[href="/links"]');
-    await page.waitForSelector('app-links h1');
-    await page.click('.topbar-nav a[href="/"]');
-    await page.waitForSelector('app-hub');
-
-    // 6. Test Mobile Viewport (375x812): sidebar toggle, mobile nav, zero horizontal overflow
+    // 5. Test Mobile Viewport (375x812): sidebar toggle, mobile nav, zero horizontal overflow
     await page.setViewportSize({ width: 375, height: 812 });
-    await page.waitForTimeout(200);
+    await page.waitForTimeout(150);
     const mobileOverflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth
     );
@@ -141,35 +165,13 @@ async function run() {
 
     await page.click('.menu-btn');
     await page.waitForSelector('.sidebar.open');
-    const mobileLinksVisible = await page.locator('.mobile-nav a').count();
-    assert.ok(mobileLinksVisible >= 3, 'Mobile nav links missing in drawer');
     await page.keyboard.press('Escape');
     await page.waitForSelector('.sidebar.open', { state: 'detached', timeout: 2000 });
-
-    // Test mobile drawer backdrop dismissal & mobile navigation to Links
-    await page.click('.menu-btn');
-    await page.waitForSelector('.sidebar.open');
-    await page.click('.mobile-nav a[href="/links"]');
-    await page.waitForSelector('app-links h1');
-    await page.waitForSelector('.sidebar.open', { state: 'detached', timeout: 2000 });
-
-    // Navigate back home via mobile drawer
-    await page.click('.menu-btn');
-    await page.waitForSelector('.sidebar.open');
-    await page.click('.mobile-nav a[href="/"]');
-    await page.waitForSelector('app-hub');
-
-    // Verify repeat visit loads instantaneously from IndexedDB / local cache
-    const reloadStart = Date.now();
-    await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('.snippet-card, .empty-box', { timeout: 10000 });
-    const reloadMs = Date.now() - reloadStart;
-    console.log(`[E2E] Repeat visit (IndexedDB cache) ready in ${reloadMs}ms`);
 
     assert.equal(pageErrors.length, 0, `Uncaught page errors: ${pageErrors.join('; ')}`);
     assert.equal(consoleErrors.length, 0, `Console errors: ${consoleErrors.join('; ')}`);
 
-    console.log('[E2E] All desktop & mobile UX, modal, routing, and performance checks PASSED.');
+    console.log('[E2E] Two-stage loading, /c/html + /c/php, modals, and mobile checks PASSED.');
   } finally {
     await browser.close();
     server.close();

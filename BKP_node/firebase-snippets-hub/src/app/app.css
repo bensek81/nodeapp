@@ -209,8 +209,17 @@
 
 .cat-count {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.cat-count.cached {
+  color: var(--accent);
+}
+
+.cat-count.cached.done {
+  color: var(--success);
 }
 
 .cat-item.active .cat-count {
