@@ -1,3 +1,20 @@
+/**
+ * ============================================================================
+ * FICHIER : src/app/app.ts
+ * ----------------------------------------------------------------------------
+ * 1. Ce que fait ce fichier :
+ *    Composant racine de l'application (`<app-root>`). Il gère la barre de
+ *    navigation supérieure, le tiroir latéral mobile (fermeture par touche
+ *    `Échap` ou clic extérieur), le bouton Sombre/Clair et la navigation entre
+ *    les 15 catégories.
+ *
+ * 2. Comment il se connecte au reste de l'application :
+ *    Charge les compteurs de catégories via `ServiceStockageSnippets`, vérifie
+ *    l'état Admin via `ServiceAuth`, bascule le thème via `ServiceTheme`, et
+ *    affiche la page active dans `<router-outlet />`.
+ * ============================================================================
+ */
+
 import {
   ChangeDetectionStrategy,
   Component,
@@ -8,9 +25,9 @@ import {
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
-import { SnippetStoreService } from './services/snippet-store.service';
-import { AuthService } from './services/auth.service';
-import { ThemeService } from './services/theme.service';
+import { ServiceStockageSnippets } from './services/service-stockage-snippets';
+import { ServiceAuth } from './services/service-auth';
+import { ServiceTheme } from './services/service-theme';
 
 @Component({
   selector: 'app-root',
@@ -21,36 +38,44 @@ import { ThemeService } from './services/theme.service';
   styleUrl: './app.css',
 })
 export class App implements OnInit {
-  readonly store = inject(SnippetStoreService);
-  readonly auth = inject(AuthService);
-  readonly themeService = inject(ThemeService);
-  private readonly router = inject(Router);
+  readonly serviceStockage = inject(ServiceStockageSnippets);
+  readonly serviceAuth = inject(ServiceAuth);
+  readonly serviceTheme = inject(ServiceTheme);
+  private readonly routeur = inject(Router);
 
-  readonly sidebarOpen = signal<boolean>(false);
+  // Indique si le menu latéral est ouvert sur écran mobile
+  readonly menuLateralOuvert = signal<boolean>(false);
 
   ngOnInit(): void {
-    void this.store.loadCategories();
+    // Étape 1 : Charger les compteurs des 15 catégories au démarrage
+    void this.serviceStockage.chargerCategories();
   }
 
+  // Ferme le tiroir mobile quand l'utilisateur appuie sur Échap
   @HostListener('document:keydown.escape')
-  closeSidebarOnEscape(): void {
-    if (this.sidebarOpen()) {
-      this.sidebarOpen.set(false);
+  fermerMenuSurEchap(): void {
+    if (this.menuLateralOuvert()) {
+      this.menuLateralOuvert.set(false);
     }
   }
 
-  selectCategory(categoryId: string): void {
-    this.sidebarOpen.set(false);
-    void this.router.navigate(['/c', categoryId]);
+  // Navigue vers une catégorie et referme le tiroir mobile
+  ouvrirCategorie(idCategorie: string): void {
+    this.menuLateralOuvert.set(false);
+    void this.routeur.navigate(['/c', idCategorie]);
   }
 
-  closeSidebar(): void {
-    this.sidebarOpen.set(false);
+  fermerMenuLateral(): void {
+    this.menuLateralOuvert.set(false);
   }
 
-  async logout(): Promise<void> {
-    this.sidebarOpen.set(false);
-    await this.auth.logout();
-    void this.router.navigateByUrl('/');
+  basculerMenuLateral(): void {
+    this.menuLateralOuvert.update((ouvert) => !ouvert);
+  }
+
+  async seDeconnecter(): Promise<void> {
+    this.menuLateralOuvert.set(false);
+    await this.serviceAuth.seDeconnecter();
+    void this.routeur.navigateByUrl('/');
   }
 }

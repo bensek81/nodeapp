@@ -1,4 +1,19 @@
-export interface FirebaseWebConfig {
+/**
+ * ============================================================================
+ * FICHIER : src/environments/environment.ts
+ * ----------------------------------------------------------------------------
+ * 1. Ce que fait ce fichier :
+ *    Contient la configuration publique du projet Firebase pour le mode
+ *    développement (`ng serve`).
+ *
+ * 2. Comment il se connecte au reste de l'application :
+ *    Importé par `app.config.ts` pour initialiser Firebase App, Auth,
+ *    Firestore et Storage au démarrage de l'application Angular.
+ * ============================================================================
+ */
+
+// Étape 1 : Décrire la forme attendue de l'objet de configuration Firebase Web
+export interface ConfigurationFirebaseWeb {
   apiKey: string;
   authDomain: string;
   projectId: string;
@@ -7,7 +22,8 @@ export interface FirebaseWebConfig {
   appId: string;
 }
 
-export const environment: { production: boolean; firebase: FirebaseWebConfig } = {
+// Étape 2 : Exporter la configuration du projet `code-snippets-hub-67215`
+export const environment: { production: boolean; firebase: ConfigurationFirebaseWeb } = {
   production: false,
   firebase: {
     apiKey: 'AIzaSyANMbfTILrYZ1pBnVfKQMyRwOd8CxWr5V8',

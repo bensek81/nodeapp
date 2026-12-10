@@ -1,4 +1,20 @@
-export interface FirebaseWebConfig {
+/**
+ * ============================================================================
+ * FICHIER : src/environments/environment.production.ts
+ * ----------------------------------------------------------------------------
+ * 1. Ce que fait ce fichier :
+ *    Contient la configuration Firebase utilisée lors du build de production
+ *    (`ng build --configuration production`), grâce à `fileReplacements` dans
+ *    `angular.json`.
+ *
+ * 2. Comment il se connecte au reste de l'application :
+ *    Remplace automatiquement `environment.ts` pendant la compilation finale
+ *    avant le déploiement sur Firebase Hosting ou Cloudflare Pages.
+ * ============================================================================
+ */
+
+// Étape 1 : Déclarer l'interface localement pour éviter tout import circulaire
+export interface ConfigurationFirebaseWeb {
   apiKey: string;
   authDomain: string;
   projectId: string;
@@ -7,7 +23,8 @@ export interface FirebaseWebConfig {
   appId: string;
 }
 
-export const environment: { production: boolean; firebase: FirebaseWebConfig } = {
+// Étape 2 : Exporter la configuration de production
+export const environment: { production: boolean; firebase: ConfigurationFirebaseWeb } = {
   production: true,
   firebase: {
     apiKey: 'AIzaSyANMbfTILrYZ1pBnVfKQMyRwOd8CxWr5V8',

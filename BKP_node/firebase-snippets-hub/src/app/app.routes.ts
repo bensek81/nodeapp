@@ -1,32 +1,46 @@
+/**
+ * ============================================================================
+ * FICHIER : src/app/app.routes.ts
+ * ----------------------------------------------------------------------------
+ * 1. Ce que fait ce fichier :
+ *    Définit toutes les routes URL de l'application Angular avec chargement
+ *    paresseux (`loadComponent`) pour réduire la taille initiale du site.
+ *
+ * 2. Comment il se connecte au reste de l'application :
+ *    Fourni à `provideRouter(routes)` dans `app.config.ts`. Les URLs `/uploads`
+ *    sont protégées par `gardeAdmin`.
+ * ============================================================================
+ */
+
 import { Routes } from '@angular/router';
-import { adminGuard } from './guards/admin.guard';
+import { gardeAdmin } from './gardes/garde-admin';
 
 export const routes: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./pages/hub/hub.component').then((m) => m.HubComponent),
+      import('./pages/accueil/accueil.page').then((m) => m.PageAccueilHub),
   },
   {
     path: 'c/:category',
     loadComponent: () =>
-      import('./pages/hub/hub.component').then((m) => m.HubComponent),
+      import('./pages/accueil/accueil.page').then((m) => m.PageAccueilHub),
   },
   {
     path: 'links',
     loadComponent: () =>
-      import('./pages/links/links.component').then((m) => m.LinksComponent),
+      import('./pages/liens/liens.page').then((m) => m.PageLiens),
   },
   {
     path: 'uploads',
-    canActivate: [adminGuard],
+    canActivate: [gardeAdmin],
     loadComponent: () =>
-      import('./pages/uploads/uploads.component').then((m) => m.UploadsComponent),
+      import('./pages/fichiers/fichiers.page').then((m) => m.PageFichiers),
   },
   {
     path: 'login',
     loadComponent: () =>
-      import('./pages/login/login.component').then((m) => m.LoginComponent),
+      import('./pages/connexion/connexion.page').then((m) => m.PageConnexion),
   },
   {
     path: '**',

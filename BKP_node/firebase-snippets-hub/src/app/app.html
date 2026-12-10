@@ -1,32 +1,46 @@
+<!--
+  ============================================================================
+  FICHIER : src/app/app.html
+  ----------------------------------------------------------------------------
+  1. Ce que fait ce fichier :
+     Structure globale de l'interface (barre supérieure fixe + barre latérale
+     des 15 catégories avec compteurs de cache + zone centrale des pages).
+
+  2. Comment il se connecte au reste de l'application :
+     Lié au composant racine `App` (`app.ts`). La balise `<router-outlet />`
+     affiche dynamiquement la page correspondant à l'URL courante.
+  ============================================================================
+-->
+
 <div class="app-shell">
-  <!-- Topbar -->
+  <!-- Barre supérieure -->
   <header class="topbar">
     <div class="topbar-left">
       <button
         type="button"
         class="menu-btn"
-        (click)="sidebarOpen.set(!sidebarOpen())"
-        [attr.aria-expanded]="sidebarOpen()"
-        aria-label="Toggle navigation and categories"
+        (click)="basculerMenuLateral()"
+        [attr.aria-expanded]="menuLateralOuvert()"
+        aria-label="Ouvrir le menu et les catégories"
       >
         ☰
       </button>
-      <a routerLink="/" class="brand" (click)="closeSidebar()">
+      <a routerLink="/" class="brand" (click)="fermerMenuLateral()">
         <span class="brand-logo">&lt;/&gt;</span>
         <div>
           <strong>Snippets Hub</strong>
-          <small>{{ store.totalSnippetsCount() | number }} snippets · Firebase</small>
+          <small>{{ serviceStockage.totalTousSnippets() | number }} snippets · Firebase</small>
         </div>
       </a>
     </div>
 
-    <nav class="topbar-nav" aria-label="Main navigation">
+    <nav class="topbar-nav" aria-label="Navigation principale">
       <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
         Snippets
       </a>
-      <a routerLink="/links" routerLinkActive="active">Links</a>
-      @if (auth.isAdmin()) {
-        <a routerLink="/uploads" routerLinkActive="active">Storage Uploads</a>
+      <a routerLink="/links" routerLinkActive="active">Liens</a>
+      @if (serviceAuth.estConnecteAdmin()) {
+        <a routerLink="/uploads" routerLinkActive="active">Fichiers Storage</a>
       }
     </nav>
 
@@ -34,79 +48,83 @@
       <button
         type="button"
         class="btn btn-ghost"
-        (click)="themeService.toggle()"
-        [title]="'Switch to ' + (themeService.theme() === 'dark' ? 'light' : 'dark') + ' mode'"
+        (click)="serviceTheme.basculerTheme()"
+        [title]="serviceTheme.themeActuel() === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre'"
       >
-        {{ themeService.theme() === 'dark' ? '☀ Light' : '☾ Dark' }}
+        @if (serviceTheme.themeActuel() === 'dark') {
+          ☀ Clair
+        } @else {
+          ☾ Sombre
+        }
       </button>
 
-      @if (auth.isAdmin()) {
-        <span class="admin-pill" title="Signed in as Admin">
+      @if (serviceAuth.estConnecteAdmin()) {
+        <span class="admin-pill" title="Connecté en tant qu'administrateur">
           ● Admin
         </span>
-        <button type="button" class="btn btn-secondary" (click)="logout()">
-          Sign Out
+        <button type="button" class="btn btn-secondary" (click)="seDeconnecter()">
+          Déconnexion
         </button>
       } @else {
-        <a routerLink="/login" class="btn btn-primary">Admin Login</a>
+        <a routerLink="/login" class="btn btn-primary">Connexion Admin</a>
       }
     </div>
   </header>
 
-  @if (sidebarOpen()) {
-    <div class="sidebar-backdrop" (click)="closeSidebar()"></div>
+  @if (menuLateralOuvert()) {
+    <div class="sidebar-backdrop" (click)="fermerMenuLateral()"></div>
   }
 
   <div class="layout-body">
-    <!-- Sidebar with mobile nav + 15 categories + counts -->
-    <aside class="sidebar" [class.open]="sidebarOpen()">
-      <nav class="mobile-nav" aria-label="Mobile navigation">
+    <!-- Barre latérale : navigation mobile + liste des 15 catégories -->
+    <aside class="sidebar" [class.open]="menuLateralOuvert()">
+      <nav class="mobile-nav" aria-label="Navigation mobile">
         <a
           routerLink="/"
           routerLinkActive="active"
           [routerLinkActiveOptions]="{ exact: true }"
-          (click)="closeSidebar()"
+          (click)="fermerMenuLateral()"
         >
           Snippets
         </a>
-        <a routerLink="/links" routerLinkActive="active" (click)="closeSidebar()">
-          Links
+        <a routerLink="/links" routerLinkActive="active" (click)="fermerMenuLateral()">
+          Liens
         </a>
-        @if (auth.isAdmin()) {
-          <a routerLink="/uploads" routerLinkActive="active" (click)="closeSidebar()">
-            Storage Uploads
+        @if (serviceAuth.estConnecteAdmin()) {
+          <a routerLink="/uploads" routerLinkActive="active" (click)="fermerMenuLateral()">
+            Fichiers Storage
           </a>
         } @else {
-          <a routerLink="/login" routerLinkActive="active" (click)="closeSidebar()">
-            Admin Login
+          <a routerLink="/login" routerLinkActive="active" (click)="fermerMenuLateral()">
+            Connexion Admin
           </a>
         }
       </nav>
 
       <div class="sidebar-header">
-        <span>Categories (15)</span>
-        <small>{{ store.cachedCategoriesCount() }} cached</small>
+        <span>Catégories (15)</span>
+        <small>{{ serviceStockage.nombreCategoriesEnCache() }} en cache</small>
       </div>
 
       <div class="category-list">
-        @for (cat of store.categories(); track cat.id) {
+        @for (cat of serviceStockage.listeCategories(); track cat.id) {
           <button
             type="button"
             class="cat-item"
-            [class.active]="store.selectedCategoryId() === cat.id"
-            (click)="selectCategory(cat.id)"
+            [class.active]="serviceStockage.idCategorieActive() === cat.id"
+            (click)="ouvrirCategorie(cat.id)"
           >
-            <span class="cat-name">{{ cat.label }}</span>
-            @if (store.getCategoryCachedCount(cat.id); as cachedCount) {
+            <span class="cat-name">{{ cat.libelle }}</span>
+            @if (serviceStockage.obtenirNombreEnCache(cat.id); as nombreEnCache) {
               <span
                 class="cat-count cached"
-                [class.done]="store.isCategoryFullyCached(cat.id)"
-                [title]="cachedCount + ' / ' + cat.count + ' cached in memory'"
+                [class.done]="serviceStockage.estCategorieComplete(cat.id)"
+                [title]="nombreEnCache + ' / ' + cat.count + ' en cache mémoire'"
               >
-                @if (store.isCategoryFullyCached(cat.id)) {
-                  {{ cachedCount | number }} ✓
+                @if (serviceStockage.estCategorieComplete(cat.id)) {
+                  {{ nombreEnCache | number }} ✓
                 } @else {
-                  {{ cachedCount | number }} / {{ cat.count | number }}
+                  {{ nombreEnCache | number }} / {{ cat.count | number }}
                 }
               </span>
             } @else {
@@ -117,8 +135,8 @@
       </div>
     </aside>
 
-    <!-- Main Workspace -->
-    <main class="main-content" (click)="closeSidebar()">
+    <!-- Zone de contenu principale -->
+    <main class="main-content" (click)="fermerMenuLateral()">
       <router-outlet />
     </main>
   </div>

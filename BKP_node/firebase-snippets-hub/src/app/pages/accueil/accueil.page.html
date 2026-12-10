@@ -1,0 +1,553 @@
+<!--
+  ============================================================================
+  FICHIER : src/app/pages/accueil/accueil.page.html
+  ----------------------------------------------------------------------------
+  1. Ce que fait ce fichier :
+     Template HTML de la page principale `PageAccueilHub` :
+     - En-tête de la catégorie + état du cache en temps réel.
+     - Barre de recherche (mots-clés, termes, taille de page, 4 modes).
+     - Squelettes de chargement pendant la page 1.
+     - Barres de pagination synchronisées en haut et en bas de la liste.
+     - Affichage des snippets selon le mode choisi + fenêtres modales.
+
+  2. Comment il se connecte au reste de l'application :
+     Lié directement au composant `PageAccueilHub` (`accueil.page.ts`).
+  ============================================================================
+-->
+
+<section class="hub-page">
+  <!-- En-tête de la catégorie et statut du cache en deux étapes -->
+  <header class="hub-hero card">
+    <div class="hero-main">
+      <div class="hero-title-row">
+        <span class="cat-pill">{{ serviceStockage.categorieActive().id }}</span>
+        <h1>Snippets {{ serviceStockage.categorieActive().libelle }}</h1>
+        <span class="count-pill">
+          {{ serviceStockage.categorieActive().count | number }} au total
+        </span>
+      </div>
+      <p class="hero-sub">
+        @if (serviceStockage.chargementSnippets()) {
+          <span>Étape 1 : Chargement des {{ taillePage() }} premiers snippets...</span>
+        } @else if (serviceStockage.categorieActiveEnCache()) {
+          <span class="cache-ok">
+            ● {{ serviceStockage.snippetsActifs().length | number }} /
+            {{ (serviceStockage.categorieActive().count || serviceStockage.snippetsActifs().length) | number }} en cache
+            @if (serviceStockage.sourceCacheActive() === 'memoire') {
+              (Mémoire · 0ms)
+            } @else if (serviceStockage.sourceCacheActive() === 'indexeddb') {
+              (IndexedDB · {{ serviceStockage.dureeChargementMs() ?? 0 }}ms)
+            } @else if (serviceStockage.dureeChargementMs() !== null) {
+              (Première page · {{ serviceStockage.dureeChargementMs() }}ms)
+            }
+          </span>
+          @if (serviceStockage.chargementArrierePlanActif()) {
+            <span class="sync-pill">
+              · Chargement en arrière-plan...
+              <button
+                type="button"
+                class="inline-link-btn"
+                (click)="serviceStockage.mettreEnPauseChargement()"
+              >
+                Pause
+              </button>
+            </span>
+          } @else if (serviceStockage.chargementArrierePlanEnPause() && !serviceStockage.categorieActiveComplete()) {
+            <span class="sync-pill">
+              · Préchargement en pause
+              @if (serviceStockage.serviceCache.gardeQuotaActive()) {
+                (plafond de session atteint)
+              }
+              <button
+                type="button"
+                class="inline-link-btn"
+                (click)="serviceStockage.reprendreChargement()"
+              >
+                Reprendre
+              </button>
+            </span>
+          } @else if (serviceStockage.categorieActiveComplete()) {
+            <span class="sync-pill">· Entièrement en cache mémoire</span>
+          }
+        }
+      </p>
+    </div>
+
+    <div class="hero-actions">
+      <button
+        type="button"
+        class="btn btn-secondary"
+        (click)="actualiserCategorieActive()"
+        [disabled]="serviceStockage.chargementSnippets()"
+      >
+        ↻ Actualiser
+      </button>
+      @if (serviceAuth.estConnecteAdmin()) {
+        <button type="button" class="btn btn-primary" (click)="ouvrirFenetreCreation()">
+          + Nouveau Snippet
+        </button>
+      }
+    </div>
+  </header>
+
+  @if (messageNotification()) {
+    <div class="toast-banner" role="status">{{ messageNotification() }}</div>
+  }
+
+  @if (serviceStockage.messageErreur()) {
+    <div class="error-banner" role="alert">{{ serviceStockage.messageErreur() }}</div>
+  }
+
+  <!-- Panneau de recherche (déclenchement après 300ms) et choix du mode d'affichage -->
+  <section class="search-panel card">
+    <div class="search-grid">
+      <label class="field">
+        <span>Mot-clé</span>
+        <input
+          type="text"
+          [ngModel]="saisieMotCle()"
+          (ngModelChange)="surSaisieRechercheChangee('motCle', $event)"
+          (keydown.enter)="lancerRechercheMaintenant()"
+          placeholder="ex. array, async, sql..."
+        />
+      </label>
+
+      <label class="field">
+        <span>
+          Termes recherchés (titre, code, mots-clés)
+          @if (rechercheDistanteEnCours()) {
+            <small class="muted"> · recherche Firestore...</small>
+          }
+        </span>
+        <input
+          type="text"
+          [ngModel]="saisieRecherche()"
+          (ngModelChange)="surSaisieRechercheChangee('termes', $event)"
+          (keydown.enter)="lancerRechercheMaintenant()"
+          placeholder="Recherche instantanée best_match (300ms)..."
+        />
+      </label>
+
+      <label class="field small">
+        <span>Limite max</span>
+        <select
+          [ngModel]="limiteMaxResultats()"
+          (ngModelChange)="limiteMaxResultats.set(+$event); reinitialiserPage()"
+        >
+          <option [ngValue]="0">Tout ({{ totalConnu() | number }})</option>
+          <option [ngValue]="25">25</option>
+          <option [ngValue]="50">50</option>
+          <option [ngValue]="100">100</option>
+          <option [ngValue]="1000">1 000</option>
+          <option [ngValue]="10000">10 000</option>
+        </select>
+      </label>
+
+      <label class="field small">
+        <span>Par page</span>
+        <select
+          [ngModel]="taillePage()"
+          (ngModelChange)="taillePage.set(+$event); reinitialiserPage()"
+        >
+          <option [ngValue]="25">25 / page</option>
+          <option [ngValue]="50">50 / page</option>
+          <option [ngValue]="100">100 / page</option>
+          <option [ngValue]="250">250 / page</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="controls-bar">
+      <div class="mode-tabs" role="tablist" aria-label="Mode d'affichage">
+        <button
+          type="button"
+          class="mode-btn"
+          [class.active]="modeAffichage() === 'titles'"
+          (click)="changerModeAffichage('titles')"
+        >
+          Titres seuls
+        </button>
+        <button
+          type="button"
+          class="mode-btn"
+          [class.active]="modeAffichage() === 'titles_descriptions'"
+          (click)="changerModeAffichage('titles_descriptions')"
+        >
+          Titres &amp; Code
+        </button>
+        <button
+          type="button"
+          class="mode-btn"
+          [class.active]="modeAffichage() === 'titles_links'"
+          (click)="changerModeAffichage('titles_links')"
+        >
+          Titres &amp; Liens
+        </button>
+        <button
+          type="button"
+          class="mode-btn"
+          [class.active]="modeAffichage() === 'all'"
+          (click)="changerModeAffichage('all')"
+        >
+          Tableau complet
+        </button>
+      </div>
+
+      <div class="export-actions">
+        <button
+          type="button"
+          class="btn btn-ghost"
+          (click)="effacerFiltres()"
+          [disabled]="!filtresActifs() && !saisieMotCle() && !saisieRecherche()"
+        >
+          Effacer filtres
+        </button>
+        <button
+          type="button"
+          class="btn btn-secondary"
+          (click)="telechargerLot('js')"
+          [disabled]="totalFiltreEnCache() === 0"
+        >
+          ⬇ Exporter .js ({{ totalFiltreEnCache() }})
+        </button>
+        <button
+          type="button"
+          class="btn btn-secondary"
+          (click)="telechargerLot('txt')"
+          [disabled]="totalFiltreEnCache() === 0"
+        >
+          ⬇ Exporter .txt
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Squelettes pendant la page 1 / État vide / Liste avec double pagination -->
+  @if (serviceStockage.chargementSnippets() || (serviceStockage.chargementPagination() && snippetsPageCourante().length === 0)) {
+    <div class="cards-stack" aria-label="Chargement des snippets">
+      @for (squelette of cartesSquelettes; track squelette) {
+        <div class="card skeleton-card">
+          <div class="skeleton-row">
+            <div class="skeleton-line w-15"></div>
+            <div class="skeleton-line w-55"></div>
+          </div>
+          <div class="skeleton-block"></div>
+        </div>
+      }
+    </div>
+  } @else if (snippetsPageCourante().length === 0) {
+    <div class="card empty-box">
+      <h3>Aucun snippet trouvé</h3>
+      @if (serviceStockage.snippetsActifs().length === 0) {
+        <p>
+          Aucun document n'est encore présent dans la catégorie
+          <strong>{{ serviceStockage.categorieActive().libelle }}</strong>.
+        </p>
+        @if (serviceStockage.categoriesPeuplees().length > 0) {
+          <div class="quick-cats">
+            <span class="muted">Parcourir les catégories disponibles :</span>
+            @for (cat of serviceStockage.categoriesPeuplees(); track cat.id) {
+              <button
+                type="button"
+                class="mini-btn"
+                (click)="ouvrirCategorie(cat.id)"
+              >
+                {{ cat.libelle }} ({{ cat.count | number }})
+              </button>
+            }
+          </div>
+        }
+      } @else {
+        <p>Essayez d'effacer les filtres ou d'élargir vos termes de recherche.</p>
+        <button type="button" class="btn btn-secondary" (click)="effacerFiltres()">
+          Effacer filtres
+        </button>
+      }
+    </div>
+  } @else {
+    <!-- Barre de pagination du haut -->
+    <app-barre-pagination
+      data-testid="pagination-top"
+      [elementDebut]="elementDebutPage()"
+      [elementFin]="elementFinPage()"
+      [totalConnu]="totalConnu()"
+      [nombreEnCache]="totalFiltreEnCache()"
+      [completementCharge]="serviceStockage.categorieActiveComplete()"
+      [rechercheActive]="filtresActifs()"
+      [pageActuelle]="pageSecurisee()"
+      [totalPages]="totalPages()"
+      [occupe]="serviceStockage.chargementPagination()"
+      (pageChoisie)="allerPage($event, false)"
+      (finChoisie)="allerDernierePageEnCache(false)"
+    />
+
+    <!-- MODE 1 : Titres seuls -->
+    @if (modeAffichage() === 'titles') {
+      <div class="card list-view">
+        @for (element of snippetsPageCourante(); track element.id) {
+          <div class="title-row">
+            <button type="button" class="title-link" (click)="ouvrirFenetreLecture(element)">
+              <span class="id-badge">#{{ element.legacyId || element.id }}</span>
+              <span class="title-text">{{ element.title || 'Snippet sans titre' }}</span>
+            </button>
+            <div class="row-actions">
+              @if (element.score > 0) {
+                <span class="score-badge">score {{ element.score }}</span>
+              }
+              <button type="button" class="mini-btn" (click)="telechargerUnSnippet(element, 'js')">
+                .js
+              </button>
+              @if (serviceAuth.estConnecteAdmin()) {
+                <button type="button" class="mini-btn" (click)="ouvrirFenetreEdition(element)">
+                  Modifier
+                </button>
+                <button type="button" class="mini-btn danger" (click)="demanderSuppressionSnippet(element)">
+                  Suppr
+                </button>
+              }
+            </div>
+          </div>
+        }
+      </div>
+    }
+
+    <!-- MODE 2 : Titres & Descriptions (code coloré) -->
+    @if (modeAffichage() === 'titles_descriptions') {
+      <div class="cards-stack">
+        @for (element of snippetsPageCourante(); track element.id) {
+          <article class="snippet-card card">
+            <header class="snippet-header">
+              <div class="snippet-title-wrap">
+                <span class="id-badge">#{{ element.legacyId || element.id }}</span>
+                <h3 (click)="ouvrirFenetreLecture(element)">
+                  {{ element.title || 'Snippet sans titre' }}
+                </h3>
+                @if (element.score > 0) {
+                  <span class="score-badge">best_match : {{ element.score }}</span>
+                }
+              </div>
+              <div class="row-actions">
+                <button type="button" class="mini-btn" (click)="ouvrirFenetreLecture(element)">
+                  Voir
+                </button>
+                <button type="button" class="mini-btn" (click)="telechargerUnSnippet(element, 'js')">
+                  Télécharger .js
+                </button>
+                <button type="button" class="mini-btn" (click)="telechargerUnSnippet(element, 'txt')">
+                  .txt
+                </button>
+                @if (serviceAuth.estConnecteAdmin()) {
+                  <button type="button" class="mini-btn" (click)="ouvrirFenetreEdition(element)">
+                    Modifier
+                  </button>
+                  <button type="button" class="mini-btn danger" (click)="demanderSuppressionSnippet(element)">
+                    Supprimer
+                  </button>
+                }
+              </div>
+            </header>
+
+            @if (element.link || element.keywords.length > 0) {
+              <div class="snippet-meta">
+                @if (element.link) {
+                  <a [href]="element.link" target="_blank" rel="noopener noreferrer">
+                    ↗ {{ element.link }}
+                  </a>
+                }
+                @for (motCle of element.keywords; track motCle) {
+                  <span class="tag">{{ motCle }}</span>
+                }
+              </div>
+            }
+
+            <app-bloc-code
+              [code]="element.description"
+              [langage]="serviceStockage.categorieActive().indiceLangage"
+              [modeCompact]="true"
+            />
+          </article>
+        }
+      </div>
+    }
+
+    <!-- MODE 3 : Titres & Liens -->
+    @if (modeAffichage() === 'titles_links') {
+      <div class="card list-view">
+        @for (element of snippetsPageCourante(); track element.id) {
+          <div class="title-link-row">
+            <div class="tl-main">
+              <button type="button" class="title-link" (click)="ouvrirFenetreLecture(element)">
+                <span class="id-badge">#{{ element.legacyId || element.id }}</span>
+                <span class="title-text">{{ element.title || 'Snippet sans titre' }}</span>
+              </button>
+              <div class="tl-url">
+                @if (element.link) {
+                  <a [href]="element.link" target="_blank" rel="noopener noreferrer">
+                    {{ element.link }}
+                  </a>
+                } @else {
+                  <span class="muted">Aucun lien externe</span>
+                }
+              </div>
+            </div>
+            <div class="row-actions">
+              @if (element.score > 0) {
+                <span class="score-badge">score {{ element.score }}</span>
+              }
+              <button type="button" class="mini-btn" (click)="telechargerUnSnippet(element, 'js')">
+                .js
+              </button>
+              @if (serviceAuth.estConnecteAdmin()) {
+                <button type="button" class="mini-btn" (click)="ouvrirFenetreEdition(element)">
+                  Modifier
+                </button>
+                <button type="button" class="mini-btn danger" (click)="demanderSuppressionSnippet(element)">
+                  Suppr
+                </button>
+              }
+            </div>
+          </div>
+        }
+      </div>
+    }
+
+    <!-- MODE 4 : Tableau complet avec filtres par colonne -->
+    @if (modeAffichage() === 'all') {
+      <div class="card table-section">
+        <div class="table-filters">
+          <input
+            type="text"
+            [ngModel]="filtreColTitre()"
+            (ngModelChange)="filtreColTitre.set($event); reinitialiserPage()"
+            placeholder="Filtrer titre..."
+          />
+          <input
+            type="text"
+            [ngModel]="filtreColDescription()"
+            (ngModelChange)="filtreColDescription.set($event); reinitialiserPage()"
+            placeholder="Filtrer code / description..."
+          />
+          <input
+            type="text"
+            [ngModel]="filtreColLien()"
+            (ngModelChange)="filtreColLien.set($event); reinitialiserPage()"
+            placeholder="Filtrer lien..."
+          />
+          <input
+            type="text"
+            [ngModel]="filtreColDate()"
+            (ngModelChange)="filtreColDate.set($event); reinitialiserPage()"
+            placeholder="Filtrer date (AAAA-MM)..."
+          />
+          <label class="regex-toggle">
+            <input
+              type="checkbox"
+              [ngModel]="utiliserRegex()"
+              (ngModelChange)="utiliserRegex.set($event); reinitialiserPage()"
+            />
+            <span>Regex</span>
+          </label>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Titre</th>
+                <th>Description / Code</th>
+                <th>Lien</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (element of snippetsPageCourante(); track element.id) {
+                <tr>
+                  <td class="mono">#{{ element.legacyId || element.id }}</td>
+                  <td class="col-title">
+                    <button type="button" class="link-plain" (click)="ouvrirFenetreLecture(element)">
+                      {{ element.title || 'Sans titre' }}
+                    </button>
+                  </td>
+                  <td class="col-code">
+                    <code>{{ element.description.slice(0, 180) }}{{ element.description.length > 180 ? '…' : '' }}</code>
+                  </td>
+                  <td class="col-link">
+                    @if (element.link) {
+                      <a [href]="element.link" target="_blank" rel="noopener noreferrer">
+                        {{ element.link }}
+                      </a>
+                    } @else {
+                      <span class="muted">—</span>
+                    }
+                  </td>
+                  <td class="mono nowrap">{{ element.createdAt | date: 'yyyy-MM-dd' }}</td>
+                  <td class="nowrap">
+                    <div class="row-actions">
+                      <button type="button" class="mini-btn" (click)="ouvrirFenetreLecture(element)">
+                        Voir
+                      </button>
+                      <button type="button" class="mini-btn" (click)="telechargerUnSnippet(element, 'js')">
+                        .js
+                      </button>
+                      @if (serviceAuth.estConnecteAdmin()) {
+                        <button type="button" class="mini-btn" (click)="ouvrirFenetreEdition(element)">
+                          Modifier
+                        </button>
+                        <button type="button" class="mini-btn danger" (click)="demanderSuppressionSnippet(element)">
+                          Suppr
+                        </button>
+                      }
+                    </div>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    }
+
+    <!-- Barre de pagination du bas (remonte doucement en haut au clic) -->
+    <app-barre-pagination
+      data-testid="pagination-bottom"
+      [elementDebut]="elementDebutPage()"
+      [elementFin]="elementFinPage()"
+      [totalConnu]="totalConnu()"
+      [nombreEnCache]="totalFiltreEnCache()"
+      [completementCharge]="serviceStockage.categorieActiveComplete()"
+      [rechercheActive]="filtresActifs()"
+      [pageActuelle]="pageSecurisee()"
+      [totalPages]="totalPages()"
+      [occupe]="serviceStockage.chargementPagination()"
+      (pageChoisie)="allerPage($event, true)"
+      (finChoisie)="allerDernierePageEnCache(true)"
+    />
+  }
+</section>
+
+@if (fenetreOuverte()) {
+  <app-fenetre-snippet
+    [modeFenetre]="modeFenetre()"
+    [snippet]="snippetSelectionne()"
+    [categorieParDefaut]="serviceStockage.idCategorieActive()"
+    [indiceLangage]="serviceStockage.categorieActive().indiceLangage"
+    [estAdmin]="serviceAuth.estConnecteAdmin()"
+    [enregistrementEnCours]="enregistrementEnCours()"
+    (fermee)="fermerFenetre()"
+    (passerEnEdition)="ouvrirFenetreEdition($event)"
+    (enregistre)="enregistrerSnippet($event)"
+  />
+}
+
+@if (snippetASupprimer(); as cible) {
+  <app-dialogue-confirmation
+    titre="Supprimer le snippet"
+    [message]="'Supprimer le snippet ' + (cible.title || 'Sans titre') + ' de ' + cible.category + ' ? Le compteur de catégorie sera mis à jour.'"
+    texteConfirmer="Supprimer le snippet"
+    [enCours]="suppressionEnCours()"
+    (confirme)="confirmerSuppressionSnippet()"
+    (annule)="annulerSuppressionSnippet()"
+  />
+}
