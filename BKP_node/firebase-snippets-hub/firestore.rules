@@ -10,6 +10,8 @@ rules_version = '2';
 // - `snippets`, `categories`, `links`, and `keywords` are public catalog
 //   collections containing non-PII technical snippets and references, so
 //   unauthenticated read access is intentionally permitted.
+// - `admins` stores registered admin account metadata (email, createdAt,
+//   createdBy) and is restricted to authenticated admins (`isAuthenticated()`).
 // - Write operations require Firebase Authentication (`request.auth != null`).
 //   This assumes Firebase Authentication self-signup is disabled in the
 //   Firebase Console so only provisioned admin accounts can authenticate.
@@ -53,6 +55,13 @@ rules_version = '2';
 //   - link: string (required, 0..2000 chars)
 //   - description: string (required, 0..5000 chars)
 //   - createdAt: timestamp (required, immutable on update)
+//
+// Collection: admins
+// Document ID: {adminId} (Firebase Auth UID)
+// Fields:
+//   - email: string (required, 3..320 chars)
+//   - createdAt: timestamp (required, immutable on update)
+//   - createdBy: string (required, 1..320 chars)
 //
 // ===============================================================
 
@@ -150,6 +159,14 @@ service cloud.firestore {
              data.createdAt is timestamp;
     }
 
+    function isValidAdmin(data) {
+      return hasRequiredFields(['email', 'createdAt', 'createdBy']) &&
+             hasOnlyAllowedFields(['email', 'createdAt', 'createdBy']) &&
+             validStringLength('email', 3, 320) &&
+             validStringLength('createdBy', 1, 320) &&
+             data.createdAt is timestamp;
+    }
+
     // ===============================================================
     // Collection Rules
     // ===============================================================
@@ -188,6 +205,16 @@ service cloud.firestore {
       allow create: if isAuthenticated() && isValidKeyword(request.resource.data);
       allow update: if isAuthenticated() &&
                        isValidKeyword(request.resource.data) &&
+                       areImmutableFieldsUnchanged(['createdAt']);
+      allow delete: if isAuthenticated();
+    }
+
+    // Registered admin accounts: readable and writable by authenticated admins only.
+    match /admins/{adminId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated() && isValidAdmin(request.resource.data);
+      allow update: if isAuthenticated() &&
+                       isValidAdmin(request.resource.data) &&
                        areImmutableFieldsUnchanged(['createdAt']);
       allow delete: if isAuthenticated();
     }

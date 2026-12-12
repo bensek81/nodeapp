@@ -28,11 +28,18 @@ import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/rou
 import { ServiceStockageSnippets } from './services/service-stockage-snippets';
 import { ServiceAuth } from './services/service-auth';
 import { ServiceTheme } from './services/service-theme';
+import { ComposantFenetreAdmin } from './composants/fenetre-admin/fenetre-admin.composant';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, RouterOutlet, RouterLink, RouterLinkActive],
+  imports: [
+    CommonModule,
+    RouterOutlet,
+    RouterLink,
+    RouterLinkActive,
+    ComposantFenetreAdmin,
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './app.html',
   styleUrl: './app.css',
@@ -45,6 +52,9 @@ export class App implements OnInit {
 
   // Indique si le menu latéral est ouvert sur écran mobile
   readonly menuLateralOuvert = signal<boolean>(false);
+
+  // Indique si la fenêtre modale « Gestion du compte Admin » est ouverte
+  readonly fenetreAdminOuverte = signal<boolean>(false);
 
   ngOnInit(): void {
     // Étape 1 : Charger les compteurs des 15 catégories au démarrage
@@ -73,7 +83,17 @@ export class App implements OnInit {
     this.menuLateralOuvert.update((ouvert) => !ouvert);
   }
 
+  ouvrirFenetreAdmin(): void {
+    this.menuLateralOuvert.set(false);
+    this.fenetreAdminOuverte.set(true);
+  }
+
+  fermerFenetreAdmin(): void {
+    this.fenetreAdminOuverte.set(false);
+  }
+
   async seDeconnecter(): Promise<void> {
+    this.fenetreAdminOuverte.set(false);
     this.menuLateralOuvert.set(false);
     await this.serviceAuth.seDeconnecter();
     void this.routeur.navigateByUrl('/');

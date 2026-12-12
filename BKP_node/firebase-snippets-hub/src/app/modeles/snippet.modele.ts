@@ -36,10 +36,20 @@ export interface SnippetAvecScore extends Snippet {
 // Données saisies dans le formulaire de création ou modification d'un snippet
 export interface SaisieSnippet {
   category: string;
+  // Nom affiché optionnel fourni uniquement lors de la création d'une nouvelle catégorie
+  categoryDisplayName?: string;
   title: string;
   description: string;
   link: string;
   keywords: string[];
+}
+
+// Représente un compte administrateur enregistré dans la collection Firestore `admins`
+export interface AdminEnregistre {
+  uid: string;
+  email: string;
+  createdAt: Date | null;
+  createdBy: string;
 }
 
 // Résumé d'une catégorie (compteur lu en 1 requête sur la collection `categories`)
@@ -99,3 +109,49 @@ export const CATEGORIES_HERITEES: ReadonlyArray<{
   { id: 'tryit', libelle: 'TryIt Lab', indiceLangage: 'xml' },
   { id: 'test', libelle: 'Test / Sandbox', indiceLangage: 'javascript' },
 ];
+
+// Transforme un nom libre (ex. "Rust & Cargo" ou "TypeScript") en identifiant Firestore propre (ex. "rust-cargo", "typescript")
+export function normaliserSlugCategorie(nomSaisi: string): string {
+  // Étape 1 : Supprimer les accents, passer en minuscules et nettoyer les bords
+  const sansAccent = nomSaisi
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+
+  // Étape 2 : Remplacer tout caractère spécial par un tiret simple et limiter à 40 caractères
+  return sansAccent
+    .replace(/[^a-z0-9_-]+/g, '-')
+    .replace(/^[-_]+|[-_]+$/g, '')
+    .slice(0, 40);
+}
+
+// Associe un identifiant de catégorie à son langage de coloration syntaxique Highlight.js
+export function devinerIndiceLangage(idCategorie: string): string {
+  const slug = idCategorie.trim().toLowerCase();
+  const categorieConnue = CATEGORIES_HERITEES.find((c) => c.id === slug);
+  if (categorieConnue) {
+    return categorieConnue.indiceLangage;
+  }
+
+  const correspondances: Record<string, string> = {
+    ts: 'typescript',
+    typescript: 'typescript',
+    rust: 'rust',
+    go: 'go',
+    golang: 'go',
+    docker: 'dockerfile',
+    dockerfile: 'dockerfile',
+    yaml: 'yaml',
+    yml: 'yaml',
+    json: 'json',
+    bash: 'bash',
+    csharp: 'csharp',
+    cs: 'csharp',
+    ruby: 'ruby',
+    kotlin: 'kotlin',
+    swift: 'swift',
+  };
+
+  return correspondances[slug] ?? 'plaintext';
+}

@@ -59,9 +59,15 @@
       </button>
 
       @if (serviceAuth.estConnecteAdmin()) {
-        <span class="admin-pill" title="Connecté en tant qu'administrateur">
+        <button
+          type="button"
+          class="admin-pill admin-pill-btn"
+          (click)="ouvrirFenetreAdmin()"
+          title="Ouvrir la gestion du compte Admin"
+          data-testid="admin-pill-btn"
+        >
           ● Admin
-        </span>
+        </button>
         <button type="button" class="btn btn-secondary" (click)="seDeconnecter()">
           Déconnexion
         </button>
@@ -102,7 +108,7 @@
       </nav>
 
       <div class="sidebar-header">
-        <span>Catégories (15)</span>
+        <span>Catégories ({{ serviceStockage.listeCategories().length }})</span>
         <small>{{ serviceStockage.nombreCategoriesEnCache() }} en cache</small>
       </div>
 
@@ -140,4 +146,9 @@
       <router-outlet />
     </main>
   </div>
+
+  <!-- Modale de gestion du compte Admin (mot de passe et ajout d'administrateurs) -->
+  @if (fenetreAdminOuverte() && serviceAuth.estConnecteAdmin()) {
+    <app-fenetre-admin (fermee)="fermerFenetreAdmin()" />
+  }
 </div>

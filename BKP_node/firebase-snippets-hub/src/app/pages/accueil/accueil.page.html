@@ -533,6 +533,7 @@
     [snippet]="snippetSelectionne()"
     [categorieParDefaut]="serviceStockage.idCategorieActive()"
     [indiceLangage]="serviceStockage.categorieActive().indiceLangage"
+    [categoriesDisponibles]="serviceStockage.listeCategories()"
     [estAdmin]="serviceAuth.estConnecteAdmin()"
     [enregistrementEnCours]="enregistrementEnCours()"
     (fermee)="fermerFenetre()"

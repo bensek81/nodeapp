@@ -117,6 +117,18 @@
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
   background: var(--success-soft);
+  border: 1px solid transparent;
+}
+
+.admin-pill-btn {
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.admin-pill-btn:hover {
+  border-color: var(--success);
+  transform: translateY(-1px);
 }
 
 .layout-body {

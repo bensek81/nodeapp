@@ -114,4 +114,36 @@ describe('ComposantFenetreSnippet', () => {
     expect(boutonEnvoyer.disabled).toBe(true);
     expect(boutonEnvoyer.textContent).toContain('Enregistrement...');
   });
+
+  it('permet de créer une nouvelle catégorie normalisée depuis le formulaire', () => {
+    const fixture = TestBed.createComponent(ComposantFenetreSnippet);
+    fixture.componentRef.setInput('modeFenetre', 'creer');
+    fixture.componentRef.setInput('categorieParDefaut', 'cpp');
+    fixture.detectChanges();
+
+    const comp = fixture.componentInstance;
+    const saisiesEmises: SaisieSnippet[] = [];
+    comp.enregistre.subscribe((val) => saisiesEmises.push(val));
+
+    // Activer le mode création de catégorie via l'option dédiée
+    comp.surChangementSelectCategorie(comp.valeurNouvelleCategorie);
+    comp.modeCreationCategorie.set(true);
+    comp.champNouvelleCategorie = 'Rust & Cargo';
+    comp.champTitre = 'Boucle for en Rust';
+    comp.champDescription = 'for i in 0..5 { println!("{}", i); }';
+    fixture.detectChanges();
+
+    expect(comp.slugApercu()).toBe('rust-cargo');
+
+    comp.validerFormulaire();
+    expect(saisiesEmises.length).toBe(1);
+    expect(saisiesEmises[0]).toEqual({
+      category: 'rust-cargo',
+      categoryDisplayName: 'Rust & Cargo',
+      title: 'Boucle for en Rust',
+      description: 'for i in 0..5 { println!("{}", i); }',
+      link: '',
+      keywords: [],
+    });
+  });
 });

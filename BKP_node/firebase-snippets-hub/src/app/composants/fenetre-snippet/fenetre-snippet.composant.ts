@@ -29,13 +29,18 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import {
   CATEGORIES_HERITEES,
+  ResumeCategorie,
   SaisieSnippet,
   Snippet,
+  normaliserSlugCategorie,
 } from '../../modeles/snippet.modele';
 import { ComposantBlocCode } from '../bloc-code/bloc-code.composant';
 import { FormatExport, ServiceExport } from '../../services/service-export';
 
 export type ModeFenetreSnippet = 'voir' | 'creer' | 'modifier';
+
+// Valeur sentinelle sélectionnée dans la liste déroulante pour créer une nouvelle catégorie
+export const VALEUR_NOUVELLE_CATEGORIE = '__NOUVELLE_CATEGORIE__';
 
 @Component({
   selector: 'app-fenetre-snippet',
@@ -124,19 +129,59 @@ export type ModeFenetreSnippet = 'voir' | 'creer' | 'modifier';
           </footer>
         } @else {
           <form class="modal-body form-grid" (ngSubmit)="validerFormulaire()">
-            <label>
-              <span>Catégorie</span>
-              <select
-                [(ngModel)]="champCategorie"
-                name="category"
-                required
-                [disabled]="enregistrementEnCours()"
-              >
-                @for (cat of listeCategories; track cat.id) {
-                  <option [value]="cat.id">{{ cat.libelle }} ({{ cat.id }})</option>
-                }
-              </select>
-            </label>
+            <div class="category-field-group">
+              <div class="category-label-row">
+                <label for="snippet-category-select">Catégorie</label>
+                <button
+                  type="button"
+                  class="mini-btn"
+                  (click)="basculerModeNouvelleCategorie()"
+                  [disabled]="enregistrementEnCours()"
+                  data-testid="toggle-new-category-btn"
+                >
+                  @if (modeCreationCategorie()) {
+                    Choisir une catégorie existante
+                  } @else {
+                    + Nouvelle catégorie
+                  }
+                </button>
+              </div>
+
+              @if (!modeCreationCategorie()) {
+                <select
+                  id="snippet-category-select"
+                  [(ngModel)]="champCategorie"
+                  (ngModelChange)="surChangementSelectCategorie($event)"
+                  name="category"
+                  required
+                  [disabled]="enregistrementEnCours()"
+                  data-testid="snippet-category-select"
+                >
+                  @for (cat of optionsCategories(); track cat.id) {
+                    <option [value]="cat.id">{{ cat.libelle }} ({{ cat.id }})</option>
+                  }
+                  <option [value]="valeurNouvelleCategorie">
+                    + Créer une nouvelle catégorie...
+                  </option>
+                </select>
+              } @else {
+                <input
+                  id="snippet-new-category-input"
+                  type="text"
+                  [(ngModel)]="champNouvelleCategorie"
+                  name="newCategory"
+                  maxlength="40"
+                  required
+                  [disabled]="enregistrementEnCours()"
+                  placeholder="ex. Rust, Docker, TypeScript..."
+                  data-testid="new-category-input"
+                />
+                <small class="slug-preview">
+                  Identifiant Firestore :
+                  <code>{{ slugApercu() || 'a-definir' }}</code>
+                </small>
+              }
+            </div>
 
             <label>
               <span>Titre</span>
@@ -345,6 +390,38 @@ export type ModeFenetreSnippet = 'voir' | 'creer' | 'modifier';
         font-size: 0.85rem;
         margin: 0;
       }
+      .category-field-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+      .category-label-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+      .category-label-row label {
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+      .category-field-group input,
+      .category-field-group select {
+        background: var(--input-bg);
+        color: var(--text-primary);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 0.55rem 0.75rem;
+        font: inherit;
+      }
+      .slug-preview {
+        color: var(--text-muted);
+        font-size: 0.78rem;
+      }
+      .slug-preview code {
+        font-family: var(--font-mono);
+        color: var(--accent);
+      }
       .modal-footer {
         display: flex;
         align-items: center;
@@ -372,15 +449,27 @@ export class ComposantFenetreSnippet {
   readonly indiceLangage = input<string>('cpp');
   readonly estAdmin = input<boolean>(false);
   readonly enregistrementEnCours = input<boolean>(false);
+  readonly categoriesDisponibles = input<ResumeCategorie[]>([]);
 
   readonly fermee = output<void>();
   readonly passerEnEdition = output<Snippet>();
   readonly enregistre = output<SaisieSnippet>();
 
-  readonly listeCategories = CATEGORIES_HERITEES;
+  readonly valeurNouvelleCategorie = VALEUR_NOUVELLE_CATEGORIE;
   readonly erreurFormulaire = signal<string | null>(null);
+  readonly modeCreationCategorie = signal<boolean>(false);
+
+  // Liste fusionnée affichée dans le <select> (catégories Firestore ou liste héritée par défaut)
+  readonly optionsCategories = computed(() => {
+    const dynamiques = this.categoriesDisponibles();
+    if (dynamiques.length > 0) {
+      return dynamiques.map((c) => ({ id: c.id, libelle: c.libelle || c.name }));
+    }
+    return CATEGORIES_HERITEES.map((c) => ({ id: c.id, libelle: c.libelle }));
+  });
 
   champCategorie = 'cpp';
+  champNouvelleCategorie = '';
   champTitre = '';
   champLien = '';
   champMotsCles = '';
@@ -416,12 +505,16 @@ export class ComposantFenetreSnippet {
       this.erreurFormulaire.set(null);
 
       if (mode === 'modifier' && element) {
+        this.modeCreationCategorie.set(false);
+        this.champNouvelleCategorie = '';
         this.champCategorie = element.category;
         this.champTitre = element.title;
         this.champLien = element.link;
         this.champMotsCles = element.keywords.join(', ');
         this.champDescription = element.description;
       } else if (mode === 'creer') {
+        this.modeCreationCategorie.set(false);
+        this.champNouvelleCategorie = '';
         this.champCategorie = this.categorieParDefaut();
         this.champTitre = '';
         this.champLien = '';
@@ -429,6 +522,30 @@ export class ComposantFenetreSnippet {
         this.champDescription = '';
       }
     });
+  }
+
+  // Détecte si l'administrateur a choisi "+ Créer une nouvelle catégorie..." dans le menu
+  surChangementSelectCategorie(valeur: string): void {
+    if (valeur === VALEUR_NOUVELLE_CATEGORIE) {
+      this.modeCreationCategorie.set(true);
+      this.champNouvelleCategorie = '';
+      this.erreurFormulaire.set(null);
+    }
+  }
+
+  // Permet de basculer facilement entre la liste existante et la création d'une nouvelle catégorie
+  basculerModeNouvelleCategorie(): void {
+    const activer = !this.modeCreationCategorie();
+    this.modeCreationCategorie.set(activer);
+    this.erreurFormulaire.set(null);
+    if (!activer && this.champCategorie === VALEUR_NOUVELLE_CATEGORIE) {
+      this.champCategorie = this.categorieParDefaut();
+    }
+  }
+
+  // Calcule en direct le slug Firestore normalisé pendant la saisie
+  slugApercu(): string {
+    return normaliserSlugCategorie(this.champNouvelleCategorie);
   }
 
   @HostListener('document:keydown.escape', ['$event'])
@@ -464,6 +581,24 @@ export class ComposantFenetreSnippet {
 
   // Vérifie les champs obligatoires puis envoie l'objet au composant parent
   validerFormulaire(): void {
+    // Étape 1 : Déterminer la catégorie finale (existante ou nouvellement créée)
+    let categorieFinale = this.champCategorie;
+    let nomAfficheNouvelleCategorie: string | undefined;
+
+    if (this.modeCreationCategorie()) {
+      const nomSaisi = this.champNouvelleCategorie.trim();
+      const slug = normaliserSlugCategorie(nomSaisi);
+      if (!nomSaisi || !slug) {
+        this.erreurFormulaire.set(
+          'Veuillez saisir un nom de catégorie valide (lettres ou chiffres).'
+        );
+        return;
+      }
+      categorieFinale = slug;
+      nomAfficheNouvelleCategorie = nomSaisi.slice(0, 40);
+    }
+
+    // Étape 2 : Vérifier le titre et le code/description
     if (!this.champTitre.trim()) {
       this.erreurFormulaire.set('Le titre est obligatoire.');
       return;
@@ -473,6 +608,7 @@ export class ComposantFenetreSnippet {
       return;
     }
 
+    // Étape 3 : Nettoyer et dédoublonner la liste de mots-clés
     const motsUniques = Array.from(
       new Set(
         this.champMotsCles
@@ -482,12 +618,18 @@ export class ComposantFenetreSnippet {
       )
     );
 
-    this.enregistre.emit({
-      category: this.champCategorie,
+    // Étape 4 : Émettre l'objet prêt pour Firestore (sans champ optionnel si catégorie existante)
+    const saisie: SaisieSnippet = {
+      category: categorieFinale,
       title: this.champTitre.trim(),
       description: this.champDescription,
       link: this.champLien.trim(),
       keywords: motsUniques,
-    });
+    };
+    if (nomAfficheNouvelleCategorie) {
+      saisie.categoryDisplayName = nomAfficheNouvelleCategorie;
+    }
+
+    this.enregistre.emit(saisie);
   }
 }

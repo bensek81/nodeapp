@@ -40,6 +40,8 @@ import {
   SaisieLien,
   SaisieSnippet,
   Snippet,
+  devinerIndiceLangage,
+  normaliserSlugCategorie,
 } from '../modeles/snippet.modele';
 import {
   ServiceCacheSnippets,
@@ -158,12 +160,17 @@ export class ServiceStockageSnippets {
 
     try {
       const snap = await getDocs(collection(this.bddFirestore, 'categories'));
-      const carteDistante = new Map<string, { count: number; updatedAt: Date | null }>();
+      const carteDistante = new Map<
+        string,
+        { name: string; count: number; updatedAt: Date | null }
+      >();
 
       for (const docSnap of snap.docs) {
         const donnees = docSnap.data();
         const compteurBrut = Number(donnees['count'] ?? 0);
+        const nomBrut = String(donnees['name'] ?? docSnap.id).trim();
         carteDistante.set(docSnap.id, {
+          name: nomBrut || docSnap.id,
           count: Number.isFinite(compteurBrut) ? compteurBrut : 0,
           updatedAt: donnees['updatedAt'] ? convertirDateSure(donnees['updatedAt']) : null,
         });
@@ -182,17 +189,17 @@ export class ServiceStockageSnippets {
         };
       });
 
-      // Étape 2 : Ajouter d'éventuelles catégories supplémentaires créées manuellement
+      // Étape 2 : Ajouter les nouvelles catégories créées dynamiquement dans Firestore
       for (const [id, infoDistante] of carteDistante.entries()) {
         const existeDeja = CATEGORIES_HERITEES.some((c) => c.id === id);
         if (!existeDeja) {
           fusionnees.push({
             id,
-            name: id,
-            libelle: id.toUpperCase(),
+            name: infoDistante.name,
+            libelle: infoDistante.name || id,
             count: infoDistante.count,
             updatedAt: infoDistante.updatedAt,
-            indiceLangage: 'plaintext',
+            indiceLangage: devinerIndiceLangage(id),
           });
         }
       }
@@ -255,9 +262,11 @@ export class ServiceStockageSnippets {
     this.serviceCache.reprendreChargement(this.idCategorieActive());
   }
 
-  // Crée un nouveau snippet et incrémente le compteur de sa catégorie dans Firestore
+  // Crée un nouveau snippet et crée/incrémente le compteur de sa catégorie dans Firestore
   async creerSnippet(saisie: SaisieSnippet): Promise<Snippet> {
-    const categorie = saisie.category.trim().toLowerCase();
+    // Étape 1 : Normaliser le slug de catégorie et préparer son libellé affiché
+    const categorie = normaliserSlugCategorie(saisie.category) || saisie.category.trim().toLowerCase();
+    const nomAffiche = (saisie.categoryDisplayName || categorie).trim().slice(0, 40) || categorie;
     const docRef = doc(collection(this.bddFirestore, 'snippets'));
     const maintenant = Timestamp.now();
 
@@ -283,20 +292,35 @@ export class ServiceStockageSnippets {
       createdAt: maintenant,
     };
 
+    // Étape 2 : Lire d'abord la catégorie dans la transaction avant d'écrire
+    const catRef = doc(this.bddFirestore, 'categories', categorie);
     await runTransaction(this.bddFirestore, async (transaction) => {
+      const catSnap = await transaction.get(catRef);
       transaction.set(docRef, donneesFirestore);
-      const catRef = doc(this.bddFirestore, 'categories', categorie);
-      transaction.set(
-        catRef,
-        {
-          name: categorie,
-          count: increment(1),
+
+      if (!catSnap.exists()) {
+        // Nouvelle catégorie : création du document avec count = 1 et le nom saisi
+        transaction.set(catRef, {
+          name: nomAffiche,
+          count: 1,
           updatedAt: serverTimestamp(),
-        },
-        { merge: true }
-      );
+        });
+      } else {
+        // Catégorie existante : on conserve son `name` et on incrémente `count`
+        const nomExistant = String(catSnap.data()?.['name'] ?? nomAffiche).trim() || categorie;
+        transaction.set(
+          catRef,
+          {
+            name: nomExistant,
+            count: increment(1),
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+      }
     });
 
+    // Étape 3 : Mettre à jour le cache mémoire et la barre latérale sans recharger la page
     const snippetCree: Snippet = {
       id: docRef.id,
       category: categorie,
@@ -309,14 +333,17 @@ export class ServiceStockageSnippets {
     };
 
     this.serviceCache.ajouterSnippetEnTete(snippetCree);
-    this.ajusterCompteurCategorie(categorie, 1, false);
+    this.ajusterOuCreerCategorieLocale(categorie, nomAffiche, 1, false);
     return snippetCree;
   }
 
-  // Met à jour un snippet existant (et ajuste les compteurs s'il change de catégorie)
+  // Met à jour un snippet existant (et ajuste ou crée les catégories si elle change)
   async modifierSnippet(snippet: Snippet, saisie: SaisieSnippet): Promise<Snippet> {
     const ancienneCat = snippet.category;
-    const nouvelleCat = saisie.category.trim().toLowerCase();
+    const nouvelleCat =
+      normaliserSlugCategorie(saisie.category) || saisie.category.trim().toLowerCase();
+    const nomAffiche =
+      (saisie.categoryDisplayName || nouvelleCat).trim().slice(0, 40) || nouvelleCat;
     const snippetRef = doc(this.bddFirestore, 'snippets', snippet.id);
 
     const champsModifies = {
@@ -330,18 +357,42 @@ export class ServiceStockageSnippets {
     if (ancienneCat === nouvelleCat) {
       await updateDoc(snippetRef, champsModifies);
     } else {
+      const ancienneCatRef = doc(this.bddFirestore, 'categories', ancienneCat);
+      const nouvelleCatRef = doc(this.bddFirestore, 'categories', nouvelleCat);
+
       await runTransaction(this.bddFirestore, async (transaction) => {
+        // Étape 1 : Toutes les lectures avant les écritures (règle Firestore Transaction)
+        const [ancienSnap, nouveauSnap] = await Promise.all([
+          transaction.get(ancienneCatRef),
+          transaction.get(nouvelleCatRef),
+        ]);
+
+        // Étape 2 : Mettre à jour le snippet puis ajuster les deux compteurs de catégories
         transaction.update(snippetRef, champsModifies);
+
+        const ancienCompte = Math.max(0, Number(ancienSnap.data()?.['count'] ?? 1) - 1);
+        const ancienNom = String(ancienSnap.data()?.['name'] ?? ancienneCat).trim() || ancienneCat;
         transaction.set(
-          doc(this.bddFirestore, 'categories', ancienneCat),
-          { name: ancienneCat, count: increment(-1), updatedAt: serverTimestamp() },
+          ancienneCatRef,
+          { name: ancienNom, count: ancienCompte, updatedAt: serverTimestamp() },
           { merge: true }
         );
-        transaction.set(
-          doc(this.bddFirestore, 'categories', nouvelleCat),
-          { name: nouvelleCat, count: increment(1), updatedAt: serverTimestamp() },
-          { merge: true }
-        );
+
+        if (!nouveauSnap.exists()) {
+          transaction.set(nouvelleCatRef, {
+            name: nomAffiche,
+            count: 1,
+            updatedAt: serverTimestamp(),
+          });
+        } else {
+          const nomExistant =
+            String(nouveauSnap.data()?.['name'] ?? nomAffiche).trim() || nouvelleCat;
+          transaction.set(
+            nouvelleCatRef,
+            { name: nomExistant, count: increment(1), updatedAt: serverTimestamp() },
+            { merge: true }
+          );
+        }
       });
     }
 
@@ -355,8 +406,8 @@ export class ServiceStockageSnippets {
     } else {
       this.serviceCache.supprimerSnippetDuCache(ancienneCat, snippet.id);
       this.serviceCache.ajouterSnippetEnTete(snippetMisAJour);
-      this.ajusterCompteurCategorie(ancienneCat, -1, false);
-      this.ajusterCompteurCategorie(nouvelleCat, 1, false);
+      this.ajusterOuCreerCategorieLocale(ancienneCat, ancienneCat, -1, false);
+      this.ajusterOuCreerCategorieLocale(nouvelleCat, nomAffiche, 1, false);
     }
     return snippetMisAJour;
   }
@@ -380,7 +431,7 @@ export class ServiceStockageSnippets {
     });
 
     this.serviceCache.supprimerSnippetDuCache(snippet.category, snippet.id);
-    this.ajusterCompteurCategorie(snippet.category, -1, false);
+    this.ajusterOuCreerCategorieLocale(snippet.category, snippet.category, -1, false);
   }
 
   // Charge la liste des liens depuis la collection Firestore `links`
@@ -450,24 +501,43 @@ export class ServiceStockageSnippets {
       { name: idCategorie, count: compteur, updatedAt: serverTimestamp() },
       { merge: true }
     );
-    this.ajusterCompteurCategorie(idCategorie, compteur, true);
+    this.ajusterOuCreerCategorieLocale(idCategorie, idCategorie, compteur, true);
   }
 
-  private ajusterCompteurCategorie(
+  // Met à jour le compteur d'une catégorie existante ou ajoute une nouvelle catégorie dans la barre latérale
+  private ajusterOuCreerCategorieLocale(
     idCategorie: string,
+    nomAffiche: string,
     valeur: number,
     estValeurAbsolue: boolean
   ): void {
     this.listeCategories.update((liste) => {
-      const miseAJour = liste.map((cat) => {
-        if (cat.id !== idCategorie) {
-          return cat;
-        }
-        const nouveauTotal = estValeurAbsolue
-          ? valeur
-          : Math.max(0, cat.count + valeur);
-        return { ...cat, count: nouveauTotal, updatedAt: new Date() };
-      });
+      const existeDeja = liste.some((cat) => cat.id === idCategorie);
+      let miseAJour: ResumeCategorie[];
+
+      if (existeDeja) {
+        miseAJour = liste.map((cat) => {
+          if (cat.id !== idCategorie) {
+            return cat;
+          }
+          const nouveauTotal = estValeurAbsolue
+            ? valeur
+            : Math.max(0, cat.count + valeur);
+          return { ...cat, count: nouveauTotal, updatedAt: new Date() };
+        });
+      } else {
+        // Ajouter immédiatement la nouvelle catégorie dans la liste latérale et le <select>
+        const nouvelleCategorie: ResumeCategorie = {
+          id: idCategorie,
+          name: nomAffiche,
+          libelle: nomAffiche,
+          count: Math.max(0, valeur),
+          updatedAt: new Date(),
+          indiceLangage: devinerIndiceLangage(idCategorie),
+        };
+        miseAJour = [...liste, nouvelleCategorie];
+      }
+
       this.sauvegarderCategoriesLocales(miseAJour);
       return miseAJour;
     });
